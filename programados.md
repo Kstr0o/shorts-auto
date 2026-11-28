@@ -2,12 +2,6 @@
 
 | Sale (Madrid) | Streamer | Campana | Titulo | Enlace |
 |---|---|---|---|---|
-| Sun 22/11 16:30 | Kai Cenat | Kai Cenat | Kai Cenat Argues With His New GTA 6 Girlfriend! 😭 | https://youtube.com/shorts/urhUkGnGYfw |
-| Sun 22/11 18:00 | Lacy | Lacy | Lacy Tries To Shoot His Shot With Mandy! 😳 | https://youtube.com/shorts/d5CAJ4thdtE |
-| Sun 22/11 19:30 | Clix | Clix | Clix Crashes His Own Porsche In GTA 6! 😭 | https://youtube.com/shorts/_jGqzdrSgsM |
-| Sun 22/11 21:00 | Boeshi | Boeshi | Boeshi Can't Rage Because His Baby Is Asleep! 😭 | https://youtube.com/shorts/zn5ncO6O-Ks |
-| Sun 22/11 22:30 | AsianJeff | AsianJeff | AsianJeff Gets Caught Flirting In GTA 6! 😭 | https://youtube.com/shorts/2NAiwC3EsRc |
-| Mon 23/11 12:00 | Kai Cenat | Kai Cenat | Kai Cenat Can't Handle Jason And Lucia's Scene! 😳 | https://youtube.com/shorts/4huhilebIa4 |
 | Mon 23/11 13:30 | Clix | Clix | Clix Cheers When Nicole Dies Mid Heist! 💀 | https://youtube.com/shorts/l2F9IShYhe0 |
 | Mon 23/11 15:00 | Kai Cenat | Kai Cenat | Kai Cenat Gets His Own Bugatti In GTA 6! 😭 | https://youtube.com/shorts/jUE9CPbiL5s |
 | Mon 23/11 16:30 | Kai Cenat | Kai Cenat | Kai Cenat: Finding Skunk Ape! 💀 | https://youtube.com/shorts/1IGH7t2W8P0 |
@@ -42,3 +36,9 @@
 | Sat 28/11 13:30 | Lacy | Lacy | Lacy Gets Caught By Lucia In A Nightclub! 😭 | https://youtube.com/shorts/MuEDPdLrZVg |
 | Sat 28/11 15:00 | Kai Cenat | Kai Cenat | Kai Cenat Reacts To The Final Scene Of GTA 6! 😱 | https://youtube.com/shorts/UmUT7_uRl0I |
 | Sat 28/11 16:30 | AsianJeff | AsianJeff | AsianJeff Buys A Necklace And Plans To Cheat! 💀 | https://youtube.com/shorts/MXY4rxWagHA |
+| Sun 29/11 12:00 | N3on | - | N3on's Workout Turns Into A Wrestling Challenge! 😭 | https://youtube.com/shorts/pRRigwMs_zU |
+| Sun 29/11 13:30 | Kai Cenat | Kai Cenat | Kai Cenat Can't Believe That Was A Wall In GTA 6! 😭 | https://youtube.com/shorts/m_c6Abbe4uc |
+| Sun 29/11 15:00 | Lacy | Lacy | Lacy Offers To Restart His 90 Hour Game For One Fan! 💀 | https://youtube.com/shorts/X_eabHYMvUA |
+| Sun 29/11 16:30 | AsianJeff | AsianJeff | AsianJeff Goes From Fortnite To Fixing Sinks! 😭 | https://youtube.com/shorts/YJpqcs7FoqI |
+| Sun 29/11 18:00 | N3on | - | N3on Begs Chat For A Whole New Team! 💀 | https://youtube.com/shorts/1ypLI1g3PF4 |
+| Sun 29/11 19:30 | Lacy | Lacy | Lacy Claims He's Smarter Than The Whole World! 💀 | https://youtube.com/shorts/gMtOAydVgfI |
