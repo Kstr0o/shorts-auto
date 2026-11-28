@@ -100,6 +100,37 @@
 >   La pregunta "what should Toni do next?" va como cartel en pantalla en la escena del medio y en el comentario fijado,
 >   NO como frase final (era la mayor caida en 6 de 10 curvas). Seguir haciendo lo que proponen los comentarios: es lo que mejor funciona.
 
+> **DIBUJOS QUE CUENTAN LO QUE DICE LA FRASE (OBLIGATORIO desde el lote del 1/12, pedido del dueno 29/11).**
+> Cada escena dibuja LITERALMENTE lo que dice su frase: quien (el prota u otro personaje), que hace, con que objeto y que consecuencia.
+> Nada de decorados genericos (una mesa, una sirena, un cartel solo). Si la frase lo cuenta, se ve.
+> Ejemplo del dueno: "Apoyas la mano en la sarten. Te enteras al ver la ampolla" NO es una mesa: es el prota con la mano en la sarten
+> al fuego (`cocina` + `prota` con `brazo: agarra`) y despues mirandose la mano quemada (`prota` con `brazo: mira_mano`, `herida: mano`,
+> `cara: sorpresa`). "Te muerdes la lengua desayunando y sigues masticando" = prota comiendo (`brazo: boca`, `lleva: "🥪"`, `herida: lengua`).
+> "Andas con un tobillo roto" = prota caminando (`x` animada) con `herida: tobillo`. Muestra completa: `muestras/lit045.json`.
+>
+> **Y si (Laboratorio y Mad Maybe Lab):**
+> - Cada escena lleva `"dibujo"`: una linea con lo que se ve ("El prota apoya la mano en la sarten y luego se mira la ampolla").
+>   Primero se escribe el dibujo de la frase y despues las capas que lo hacen.
+> - Piezas para la accion (en `motor/lab.py`):
+>   - `prota` con poses `brazo`: `mira_mano`, `boca` (come o se tapa la boca), `cabeza`, `tripa`, `arriba` (los dos brazos), `agarra`
+>     (coge algo delante), ademas de `abajo`, `saluda`, `taza`, `apunta`, `frente`; `herida`: `mano` (quemadura con ampollas), `tobillo`, `lengua`;
+>     `suda`; `lleva`: un emoji en la mano ("📱", "🔑", "🍕"); `cara`: normal, sonrie, triste, sorpresa, miedo, seria.
+>     Para que cambie de pose a mitad de frase, dos `prota` en el mismo sitio, uno con `"sale": 0.5` y otro con `"en": 0.5`.
+>   - `objeto`: CUALQUIER cosa del guion como emoji grande (`"e": "🦴"`, `anim`: flota, bote, gira, late, tiembla, quieto). Si no hay pieza
+>     dibujada para algo, va con `objeto`: no hay excusa para un decorado generico.
+>   - `cocina` (fogon y sarten, `fuego`, `calor`, `dentro`), `fuego` (llamas), `golpe` (rayas de dolor; `tachado` = dolor que no llega),
+>     `senal` (aviso nervioso que viaja y se corta con `corta`), `olor` (ondas de olor; `tachado`), y las de siempre (`cuerpo`, `persona`, `gente`...).
+> - Los rotulos (`chip`, `cartel`, `hud`) acompanan al dibujo, nunca lo sustituyen. Los datos se ensenan con lo que miden
+>   (`contador`, `barra`) y, si se puede, con el prota viviendolo al lado.
+> - Comprobar: `python3 motor/literal.py episodios/ysiNNN.json` (sin IA) hasta **0 avisos**, igual que `ritmo.py`.
+>
+> **Broke Toons (Toni):** cada escena con la pose, el sitio y el objeto de lo que pasa en la frase (Toni comiendo, pagando, mirando el movil
+> con la factura...), no Toni de pie hablando delante de un fondo.
+> **Historias Sin Blanca (largos y anzuelos):** la `escena` y sus personajes hacen lo que dice la linea; los `inserto` ensenan el objeto exacto
+> del que se habla (la factura con su importe, el movil con el mensaje), y lo que no tenga plano va a `historias/hisNNN.js` como plano nuevo.
+> **Largos y anzuelos del Laboratorio (mapas):** el tipo de escena (`v.tipo`) ensena lo que dice la frase (si compara tamanos, `compara`;
+> si habla de gente, `cuadros`/`barras` de personas; si cuenta un viaje, `mapa` con `etiquetas` del recorrido), y el `doc` reacciona a lo que pasa.
+
 > **OBLIGATORIO CADA MARTES (decision del dueno 23/11):** la sesion de guiones escribe SIEMPRE, ademas de los Shorts, los **2 largos del Laboratorio**
 > de la semana (viernes y lunes, 18:00, voz Jorge) con sus 3 anzuelos cada uno, y los anade a `lote/cola_largos.json`. Aunque el prompt de la tarea
 > solo hable de episodios, esto forma parte de ella; los largos tambien pasan por la comprobacion de originalidad. Sin ellos el viernes sale vacio.

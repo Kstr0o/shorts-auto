@@ -29,6 +29,9 @@ Cada semana van **dos** historias (lunes y viernes). Para cada una, con id `hisN
 El lote las programa el **lunes y el viernes a las 17:00** (Madrid) y los anzuelos **después**: ese día a las 20:00 y los dos días siguientes a las 17:00.
 Validar antes: `python3 motor/historia.py historias/hisNNN_*.json`.
 
+> **Dibujos literales (desde el lote del 1/12, pedido del dueno):** cada `escena`, plano e `inserto` ensena lo que dice su linea
+> (quien, que hace, con que objeto, que le pasa). Ver "DIBUJOS QUE CUENTAN LO QUE DICE LA FRASE" en `lote/README.md`.
+
 ## Estilo del canal
 
 Inglés de EE. UU., segunda persona ("you"), premisa de un giro imposible (bucle temporal, solo tú tienes un poder,

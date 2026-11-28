@@ -836,10 +836,22 @@ def fotograma(esc, tl, dur, idi='es'):
 
 # ---------- piezas del formato "cuento" (un Y si contado como historia, con protagonista) ----------
 
+# poses de accion del prota: codo y mano derecha (relativos a los pies)
+_MANO= {'mira_mano': ((200, -300), (165, -470)), 'boca': ((165, -270), (55, -420)), 'cabeza': ((210, -420), (110, -590)),
+        'tripa': ((150, -230), (40, -280)), 'arriba': ((160, -420), (176, -575)), 'agarra': ((180, -300), (250, -360))}
+_HAND_RESTO= {'abajo': (123, -190), 'saluda': (178, -500), 'taza': (66, -400), 'apunta': (220, -430), 'frente': (232, -330)}
+
+
 def prota(c, p, t, idi):
-    """Personaje plano con cara; (x, y) son los pies. 'sin_cara' (0..1) le borra la cara y deja un interrogante."""
+    """Personaje plano con cara; (x, y) son los pies. 'sin_cara' (0..1) le borra la cara y deja un interrogante.
+    brazo: abajo, saluda, taza, apunta, frente y las poses de accion mira_mano (se mira la mano), boca (come o se tapa la boca),
+    cabeza (mano a la cabeza), tripa (mano a la tripa), arriba (los dos brazos arriba), agarra (coge algo delante).
+    herida: mano (quemadura con ampollas), tobillo (hinchado y rojo), lengua (mordida, sangra). suda: gotas de sudor.
+    lleva: emoji que sujeta en la mano derecha ("🍳", "📱", "🔑"...), tam_lleva su tamano. tiembla: la mano tiembla."""
     ropa, pelo, piel= col(c.get('ropa', 'turquesa')), col(c.get('pelo', '#3a2a4a')), col(c.get('piel', 'piel'))
     cara, mira= c.get('cara', 'normal'), c.get('mira', 0)
+    if c.get('brazo') == 'mira_mano' and 'mira' not in c:
+        mira= 1
     sc= max(0.0, min(1.0, c.get('sin_cara', 0)))
     f= c.get('x', 0) * 0.013
     quieto= c.get('quieto')
@@ -857,9 +869,40 @@ def prota(c, p, t, idi):
         bd= f'<line x1="98" y1="{-345 + dy:.1f}" x2="205" y2="{-420 + dy:.1f}" stroke="{ropa}" stroke-width="46" stroke-linecap="round"/><circle cx="220" cy="{-430 + dy:.1f}" r="26" fill="{piel}"/>'
     elif brazo == 'frente':
         bd= f'<line x1="98" y1="{-345 + dy:.1f}" x2="215" y2="{-330 + dy:.1f}" stroke="{ropa}" stroke-width="46" stroke-linecap="round"/><circle cx="232" cy="{-330 + dy:.1f}" r="26" fill="{piel}"/>'
+    elif brazo in _MANO:
+        # poses de accion: la mano derecha va a un sitio concreto (mirarse la mano, a la boca, a la cabeza, a la tripa...)
+        (cx_, cy_), (hx_, hy_)= _MANO[brazo]
+        tb= 6 * math.sin(t * 7) if brazo == 'mira_mano' and c.get('tiembla') else 0
+        bd= (f'<path d="M98,{-345 + dy:.1f} L{cx_},{cy_ + dy:.1f} L{hx_ + tb:.1f},{hy_ + dy:.1f}" fill="none" stroke="{ropa}" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>'
+              f'<circle cx="{hx_ + tb:.1f}" cy="{hy_ + dy:.1f}" r="27" fill="{piel}"/>')
+        if brazo == 'arriba':
+            bi= (f'<path d="M-98,{-345 + dy:.1f} L-160,{-420 + dy:.1f} L-175,{-560 + dy:.1f}" fill="none" stroke="{ropa}" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>'
+                 f'<circle cx="-176" cy="{-575 + dy:.1f}" r="27" fill="{piel}"/>')
     else:
         bd= f'<line x1="98" y1="{-345 + dy:.1f}" x2="122" y2="{-205 + dy:.1f}" stroke="{ropa}" stroke-width="46" stroke-linecap="round"/><circle cx="123" cy="{-190 + dy:.1f}" r="24" fill="{piel}"/>'
+    hx, hy0= _MANO.get(brazo, (None, _HAND_RESTO.get(brazo, (123, -190))))[1]
+    hy0+= dy
+    herida= c.get('herida')
+    if herida == 'tobillo':
+        # tobillo hinchado y rojo, con rayas de golpe
+        g+= ('<ellipse cx="-36" cy="-48" rx="44" ry="34" fill="#ff5a5f"/><ellipse cx="-36" cy="-48" rx="28" ry="20" fill="#c9303a" opacity="0.6"/>'
+             + ''.join(f'<line x1="{-36 + 58 * math.cos(a):.1f}" y1="{-48 + 46 * math.sin(a):.1f}" x2="{-36 + 84 * math.cos(a):.1f}" '
+                       f'y2="{-48 + 68 * math.sin(a):.1f}" stroke="#ff5a5f" stroke-width="8" stroke-linecap="round" opacity="{0.5 + 0.5 * math.sin(t * 8 + a):.2f}"/>'
+                       for a in (-2.6, -1.9, 3.0, 2.4)))
     g+= bi + bd + f'<rect x="-105" y="{-400 + dy:.1f}" width="210" height="{270 - dy:.1f}" rx="70" fill="{ropa}"/>'
+    if herida == 'mano':
+        # quemadura en la mano derecha: rojo, ampollas y calor que sale
+        g+= (f'<circle cx="{hx:.1f}" cy="{hy0:.1f}" r="30" fill="#ff5a5f"/><circle cx="{hx - 9:.1f}" cy="{hy0 - 8:.1f}" r="10" fill="#fff4e0"/>'
+             f'<circle cx="{hx + 10:.1f}" cy="{hy0 + 6:.1f}" r="7" fill="#fff4e0"/>')
+        for i in (-1, 0, 1):
+            ox= hx + i * 22
+            ph= (t * 1.4 + i * 0.33) % 1
+            g+= (f'<path d="M{ox:.1f},{hy0 - 40 - 50 * ph:.1f} q10,-14 0,-28 q-10,-14 0,-28" fill="none" stroke="#ff9f43" stroke-width="6" '
+                 f'stroke-linecap="round" opacity="{0.8 * (1 - ph):.2f}"/>')
+    lleva= c.get('lleva')
+    if lleva:
+        # objeto (emoji) en la mano derecha
+        g+= _emoji(hx + 30, hy0 + 20, lleva, c.get('tam_lleva', 120))
     hy= -485 + dy * 1.4
     if c.get('largo'):
         g+= f'<rect x="-122" y="{hy - 40:.1f}" width="244" height="190" rx="60" fill="{pelo}"/>'
@@ -888,6 +931,13 @@ def prota(c, p, t, idi):
         cs+= f'<ellipse cx="0" cy="{by + 4:.1f}" rx="15" ry="{20 if cara == "sorpresa" else 13}" fill="#1b2340"/>'
     else:
         cs+= f'<line x1="-18" y1="{by:.1f}" x2="18" y2="{by:.1f}" stroke="#1b2340" stroke-width="8" stroke-linecap="round"/>'
+    if c.get('herida') == 'lengua':
+        cs+= (f'<path d="M-18,{by + 2:.1f} Q-20,{by + 46:.1f} 0,{by + 48:.1f} Q20,{by + 46:.1f} 18,{by + 2:.1f} Z" fill="#ff5a5f"/>'
+              f'<circle cx="6" cy="{by + 58 + (t * 40) % 50:.1f}" r="7" fill="#c9303a"/>')
+    if c.get('suda'):
+        for i, lado in enumerate((-1, 1)):
+            ph= (t * 0.9 + i * 0.5) % 1
+            cs+= f'<path d="M{lado * 112:.1f},{hy - 40 + 60 * ph:.1f} q-9,16 0,22 q9,-6 0,-22 Z" fill="#8fd3ff" opacity="{1 - ph:.2f}"/>'
     g+= f'<g opacity="{1 - sc:.2f}">{cs}</g>'
     if sc > 0.02:
         g+= f'<g opacity="{sc:.2f}">{_txt(0, hy + 58, "?", 150, "gris")}</g>'
@@ -1615,3 +1665,126 @@ def amortiguador(c, p, t, idi):
 
 
 PIEZAS.update({'turismo': turismo, 'suspension': suspension, 'amortiguador': amortiguador})
+
+
+# ---------- piezas de accion: dibujan LITERALMENTE lo que dice la frase (pedido del dueno 29/11) ----------
+# Regla: si la frase dice "apoyas la mano en la sarten", sale el prota con la mano en la sarten y el fuego, no una mesa.
+
+def _emoji(x, y, s, tam, rot=0):
+    return (f'<text x="{x:.1f}" y="{y:.1f}" font-family="Noto Color Emoji" font-size="{tam:.1f}" text-anchor="middle" '
+            f'transform="rotate({rot:.1f} {x:.1f} {y - tam * 0.35:.1f})">{s}</text>')
+
+
+def objeto(c, p, t, idi):
+    """Cualquier cosa del guion como emoji grande: "e" (o "texto") es el emoji ("🍳", "🦴", "🔥", "🍕", "🧊", "💊"...).
+    anim: flota (por defecto), bote, gira, late, tiembla o quieto. 'tam' en px (por defecto 220)."""
+    x, y, tam= c.get('x', 540), c.get('y', 900), c.get('tam', 220)
+    a, rot, e= c.get('anim', 'flota'), c.get('rot', 0), 1.0
+    if a == 'flota':
+        y+= 10 * math.sin(t * 2.2 + x * 0.01)
+    elif a == 'bote':
+        y-= 60 * abs(math.sin(t * 3.2))
+    elif a == 'gira':
+        rot+= t * 90
+    elif a == 'late':
+        e= 1 + 0.08 * max(0.0, math.sin(t * 7)) ** 2
+    elif a == 'tiembla':
+        x+= 6 * math.sin(t * 40)
+    s= str(c.get('e', c.get('texto', '❓')))
+    g= _emoji(0, tam * 0.35, s, tam, 0)
+    if c.get('sombra', True):
+        g= f'<ellipse cx="0" cy="{tam * 0.55:.1f}" rx="{tam * 0.32:.1f}" ry="{tam * 0.07:.1f}" fill="#000" opacity="0.25"/>' + g
+    return _girado(x, y, rot, e, g)
+
+
+def fuego(c, p, t, idi):
+    """Llamas animadas con base en (x, y). 'ancho' y 'alto' en px; 'v' (0..1) las enciende o apaga."""
+    x, y, an, al= c.get('x', 540), c.get('y', 1200), c.get('ancho', 220), c.get('alto', 260)
+    v= max(0.0, min(1.0, c.get('v', 1.0)))
+    if v <= 0.01:
+        return ''
+    g= ''
+    for k, (col_, fa) in enumerate((('#ff5a1f', 1.0), ('#ff9f43', 0.72), ('#ffd60a', 0.45))):
+        n= 5
+        d= f'M{x - an / 2 * fa:.1f},{y:.1f} '
+        for i in range(n):
+            px= x - an / 2 * fa + an * fa * (i + 0.5) / n
+            h= al * fa * v * (0.65 + 0.35 * math.sin(t * (7 + i) + i * 1.7 + k)) * (1 - abs(i - (n - 1) / 2) / n)
+            d+= f'Q{px - an * fa / n / 2:.1f},{y - h * 0.5:.1f} {px:.1f},{y - h:.1f} Q{px + an * fa / n / 2:.1f},{y - h * 0.5:.1f} {px + an * fa / n / 2:.1f},{y - 10:.1f} '
+        d+= f'L{x + an / 2 * fa:.1f},{y:.1f} Z'
+        g+= f'<path d="{d}" fill="{col_}"/>'
+    return f'<ellipse cx="{x}" cy="{y}" rx="{an * 0.9:.1f}" ry="{al * 0.5:.1f}" fill="#ff9f43" opacity="{0.12 * v:.2f}"/>' + g
+
+
+def cocina(c, p, t, idi):
+    """Fogon con sarten encima (x, y = centro de la sarten). 'fuego' (0..1) enciende el fuego; 'calor' (0..1) pone la sarten al rojo y
+    saca ondas de calor; 'dentro' es un emoji que va en la sarten ("🍳", "🥩")."""
+    x, y, e= c.get('x', 540), c.get('y', 1150), c.get('escala', 1.0)
+    cal= max(0.0, min(1.0, c.get('calor', 0.6)))
+    g= ('<rect x="-300" y="60" width="600" height="300" rx="20" fill="#cfd6e6"/><rect x="-300" y="60" width="600" height="40" rx="12" fill="#9fb0d8"/>'
+        '<circle cx="-180" cy="230" r="26" fill="#4a4a58"/><circle cx="-100" cy="230" r="26" fill="#4a4a58"/>'
+        '<rect x="-200" y="40" width="400" height="26" rx="8" fill="#2a2a36"/>')
+    g+= fuego({'x': 0, 'y': 46, 'ancho': 300, 'alto': 110, 'v': c.get('fuego', 1.0)}, p, t, idi)
+    rojo= f'rgb({int(58 + 197 * cal)},{int(58 + 32 * cal)},{int(70 - 10 * cal)})'
+    g+= (f'<rect x="200" y="-14" width="230" height="30" rx="14" fill="#2a2a36"/><ellipse cx="0" cy="0" rx="210" ry="56" fill="{rojo}"/>'
+         f'<ellipse cx="0" cy="-8" rx="180" ry="40" fill="#1e1e28"/>')
+    if c.get('dentro'):
+        g+= _emoji(0, 20, c['dentro'], 110)
+    for i in range(3):
+        ph= (t * 0.8 + i / 3) % 1
+        ox= -100 + i * 100
+        g+= (f'<path d="M{ox},{-50 - 160 * ph:.1f} q22,-26 0,-52 q-22,-26 0,-52" fill="none" stroke="{"#ff9f43" if cal > 0.5 else "#dfe6f5"}" '
+             f'stroke-width="9" stroke-linecap="round" opacity="{(0.3 + 0.6 * cal) * (1 - ph):.2f}"/>')
+    return _girado(x, y, 0, e, g)
+
+
+def golpe(c, p, t, idi):
+    """Rayas de golpe o dolor alrededor de (x, y). 'tachado' pone una cruz encima (el dolor que NO llega). 'color' rojo por defecto."""
+    x, y, r= c.get('x', 540), c.get('y', 900), c.get('r', 90)
+    k= col(c.get('color', 'rojo'))
+    lat= 1 + 0.15 * math.sin(t * 10)
+    g= ''
+    for i in range(8):
+        a= i * math.pi / 4 + 0.2
+        g+= (f'<line x1="{x + r * math.cos(a):.1f}" y1="{y + r * math.sin(a):.1f}" x2="{x + r * 1.6 * lat * math.cos(a):.1f}" '
+             f'y2="{y + r * 1.6 * lat * math.sin(a):.1f}" stroke="{k}" stroke-width="12" stroke-linecap="round"/>')
+    pts= ' '.join(f'{x + (r * 0.75 if j % 2 else r * 0.35) * math.cos(j * math.pi / 6):.1f},{y + (r * 0.75 if j % 2 else r * 0.35) * math.sin(j * math.pi / 6):.1f}' for j in range(12))
+    g+= f'<polygon points="{pts}" fill="{k}" opacity="0.85"/>'
+    if c.get('tachado'):
+        g= f'<g opacity="0.45">{g}</g>' + cruz({'x': x, 'y': y, 'r': r * 1.2, 'color': 'blanco', 'grosor': 18}, p, t, idi)
+    return g
+
+
+def senal(c, p, t, idi):
+    """Senal nerviosa (o de lo que sea) que viaja de (x1, y1) a (x2, y2) por una linea a trazos. 'corta' (0..1) la para en ese punto
+    con una cruz roja: el aviso que no llega."""
+    x1, y1, x2, y2= c.get('x1', 300), c.get('y1', 1300), c.get('x2', 540), c.get('y2', 600)
+    k= col(c.get('color', 'amarillo'))
+    corta= c.get('corta')
+    g= f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{k}" stroke-width="10" stroke-dasharray="18 14" opacity="0.5"/>'
+    fin= corta if corta is not None else 1.0
+    for i in range(3):
+        q= ((t * 0.7 + i / 3) % 1) * fin
+        g+= f'<circle cx="{x1 + (x2 - x1) * q:.1f}" cy="{y1 + (y2 - y1) * q:.1f}" r="18" fill="{k}"/>'
+    if corta is not None:
+        cx, cy= x1 + (x2 - x1) * corta, y1 + (y2 - y1) * corta
+        g+= cruz({'x': cx, 'y': cy, 'r': 40, 'color': 'rojo', 'grosor': 16}, p, t, idi)
+    return g
+
+
+def olor(c, p, t, idi):
+    """Ondas de olor que suben desde (x, y). 'tachado' las cruza (no se huele)."""
+    x, y= c.get('x', 540), c.get('y', 1000)
+    k= col(c.get('color', '#b8f28a'))
+    g= ''
+    for i in (-1, 0, 1):
+        ph= (t * 0.6 + (i + 1) / 3) % 1
+        ox= x + i * 60
+        g+= (f'<path d="M{ox},{y - 220 * ph:.1f} q30,-30 0,-60 q-30,-30 0,-60 q30,-30 0,-60" fill="none" stroke="{k}" stroke-width="11" '
+             f'stroke-linecap="round" opacity="{0.9 * (1 - ph):.2f}"/>')
+    if c.get('tachado'):
+        g+= cruz({'x': x, 'y': y - 150, 'r': 90, 'color': 'rojo', 'grosor': 20}, p, t, idi)
+    return g
+
+
+PIEZAS.update({'objeto': objeto, 'fuego': fuego, 'cocina': cocina, 'golpe': golpe, 'senal': senal, 'olor': olor})
