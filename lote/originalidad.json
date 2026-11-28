@@ -5350,5 +5350,1285 @@
    "estuviera",
    "survived"
   ]
+ },
+ "lab006": {
+  "id": "lab006",
+  "fecha": "2026-11-28",
+  "titulo": "¿Y si intentaras conquistar los 5 lugares que ningún imperio pudo?",
+  "angulo": "Etiopía, Afganistán, Araucanía, Suiza y Japón con mapas a escala y por qué fallaron todos",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "lugares que nadie pudo conquistar",
+    "resultados": 25,
+    "casi_iguales": 2,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "El país que NINGÚN imperio pudo conquistar",
+      "vistas": 258749,
+      "fecha": "2024-12-18",
+      "canal": "Momentos Históricos "
+     },
+     {
+      "titulo": "El Imperio que Nadie Pudo Conquistar",
+      "vistas": 53,
+      "fecha": "2026-03-11",
+      "canal": "La Cara Real del Mundo"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "es": [
+    "lugares que nadie conoce",
+    "lugares que no existen"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "5",
+   "conquistar",
+   "imperio",
+   "intentara",
+   "lugar",
+   "ningun",
+   "pudo"
+  ]
+ },
+ "lab007": {
+  "id": "lab007",
+  "fecha": "2026-11-28",
+  "titulo": "¿Y si todos los países recuperaran a la vez su tamaño máximo?",
+  "angulo": "los máximos históricos de cada país superpuestos en un mapa: qué ciudades reclamarían varios a la vez",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "si todos los paises recuperaran su territorio",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "es": []
+  },
+  "veredicto": "unico",
+  "firma": [
+   "maximo",
+   "pais",
+   "recuperaran",
+   "tamano",
+   "vez"
+  ]
+ },
+ "lab008": {
+  "id": "lab008",
+  "fecha": "2026-11-28",
+  "titulo": "¿Y si cavaras un agujero desde tu casa: dónde saldrías?",
+  "angulo": "antípodas de Madrid, CDMX, Bogotá, Buenos Aires y Lima en el globo; casi todos salen al mar",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "donde saldrias si cavas un agujero",
+    "resultados": 25,
+    "casi_iguales": 1,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Si cavas un agujero desde tu casa… ¿dónde sales? 🌍",
+      "vistas": 3639,
+      "fecha": "2026-11-26",
+      "canal": "Todo en Claro"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "es": [
+    "que pasa si cavas un agujero en la tierra"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "agujero",
+   "casa",
+   "cavara",
+   "saldria"
+  ]
+ },
+ "lab009": {
+  "id": "lab009",
+  "fecha": "2026-11-28",
+  "titulo": "¿Y si cada país midiera lo que su economía?",
+  "angulo": "mapa con cada país del tamaño de su PIB, siluetas a escala contra países reales",
+  "propios": [
+   {
+    "video": "YSI_ES/rY7mGWOJMV0",
+    "titulo": "¿Y si cada país midiera lo que su población?",
+    "parecido": 0.67
+   },
+   {
+    "video": "lab004_es",
+    "titulo": "¿Y si cada país midiera lo que su población?",
+    "parecido": 0.67
+   }
+  ],
+  "fuera": {},
+  "motivos": [
+   "casi igual a nuestro YSI_ES/rY7mGWOJMV0 (0.67)"
+  ],
+  "veredicto": "repetido",
+  "firma": [
+   "economia",
+   "midiera",
+   "pai"
+  ]
+ },
+ "lab010": {
+  "id": "lab010",
+  "fecha": "2026-11-28",
+  "titulo": "¿Y si viajaras 1.000 años atrás sin moverte del sitio?",
+  "angulo": "qué había en tu ciudad hace mil años: Madrid Mayrit, CDMX un lago, Buenos Aires pampa",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "viajar 1000 años al pasado en tu ciudad",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "es": []
+  },
+  "veredicto": "unico",
+  "firma": [
+   "000",
+   "1",
+   "ano",
+   "atra",
+   "moverte",
+   "sitio",
+   "viajara"
+  ]
+ },
+ "lab011": {
+  "id": "lab011",
+  "fecha": "2026-11-28",
+  "titulo": "¿Y si el país más pequeño del mundo fuera el más grande?",
+  "angulo": "los países se intercambian el tamaño: el Vaticano del tamaño de Rusia, con siluetas a escala",
+  "propios": [
+   {
+    "video": "YSI_ES/C6i3oIrT7xE",
+    "titulo": "¿Y si todos los desiertos del mundo fueran un solo país?",
+    "parecido": 0.4
+   },
+   {
+    "video": "lab002_es",
+    "titulo": "¿Y si todos los desiertos del mundo fueran un solo país?",
+    "parecido": 0.4
+   }
+  ],
+  "fuera": {
+   "es": {
+    "q": "si el vaticano fuera el pais mas grande",
+    "resultados": 25,
+    "casi_iguales": 2,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Así es el país MÁS PEQUEÑO del mundo | VATICANO 🇻🇦",
+      "vistas": 4152465,
+      "fecha": "2023-01-30",
+      "canal": "Luisito Comunica"
+     },
+     {
+      "titulo": "¿Cuál Es el País Más Pequeño del Mundo? ¡Los 4 Más Sorprendentes!",
+      "vistas": 1349740,
+      "fecha": "2024-10-30",
+      "canal": "Dato Geogrficos"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "es": [
+    "el vaticano es un pais o ciudad",
+    "el vaticano es un país"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "fuera",
+   "grande",
+   "mundo",
+   "pai",
+   "pequeno"
+  ]
+ },
+ "lab012": {
+  "id": "lab012",
+  "fecha": "2026-11-28",
+  "titulo": "¿Y si cada país midiera lo que bebe de café?",
+  "angulo": "mapa del mundo redibujado por consumo de café: Finlandia gigante",
+  "propios": [
+   {
+    "video": "YSI_ES/rY7mGWOJMV0",
+    "titulo": "¿Y si cada país midiera lo que su población?",
+    "parecido": 0.57
+   },
+   {
+    "video": "lab004_es",
+    "titulo": "¿Y si cada país midiera lo que su población?",
+    "parecido": 0.57
+   }
+  ],
+  "fuera": {
+   "es": {
+    "q": "mapa paises consumo de cafe",
+    "resultados": 25,
+    "casi_iguales": 1,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "O Brasil é o país que mais bebe café? ☕",
+      "vistas": 1555,
+      "fecha": "2026-11-27",
+      "canal": "Trendou"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "es": [
+    "paises productores de cafe",
+    "mapa con cafe"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "bebe",
+   "cafe",
+   "midiera",
+   "pai"
+  ]
+ },
+ "lab013": {
+  "id": "lab013",
+  "fecha": "2026-11-28",
+  "titulo": "¿Y si cada país midiera lo que sus turistas?",
+  "angulo": "mapa por número de turistas: España segunda del mundo",
+  "propios": [
+   {
+    "video": "YSI_ES/rY7mGWOJMV0",
+    "titulo": "¿Y si cada país midiera lo que su población?",
+    "parecido": 0.67
+   },
+   {
+    "video": "lab004_es",
+    "titulo": "¿Y si cada país midiera lo que su población?",
+    "parecido": 0.67
+   }
+  ],
+  "fuera": {},
+  "motivos": [
+   "casi igual a nuestro YSI_ES/rY7mGWOJMV0 (0.67)"
+  ],
+  "veredicto": "repetido",
+  "firma": [
+   "midiera",
+   "pai",
+   "turista"
+  ]
+ },
+ "lab014": {
+  "id": "lab014",
+  "fecha": "2026-11-28",
+  "titulo": "¿Y si la Luna fuera un país en la Tierra?",
+  "angulo": "Luna, Marte, Plutón y Mercurio puestos a escala sobre el mapa de la Tierra",
+  "propios": [
+   {
+    "video": "YSI_ES/NXr5PTjxegE",
+    "titulo": "¿Y si la Tierra tuviera dos lunas? 🌙",
+    "parecido": 0.5
+   }
+  ],
+  "fuera": {
+   "es": {
+    "q": "la luna a escala sobre la tierra",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "es": [
+    "distancia real de la tierra a la luna",
+    "la luna superficie"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "fuera",
+   "luna",
+   "pai",
+   "tierra"
+  ]
+ },
+ "lab015": {
+  "id": "lab015",
+  "fecha": "2026-11-28",
+  "titulo": "La mitad de la humanidad vive dentro de este círculo: ¿y si saliera de él?",
+  "angulo": "el círculo donde vive la mitad del mundo, qué pasa si se vacía y quién queda fuera",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "la mitad de la humanidad vive en este circulo",
+    "resultados": 25,
+    "casi_iguales": 21,
+    "grandes_ultimo_ano": 1,
+    "ejemplos": [
+     {
+      "titulo": "En este círculo ⭕️ vive la mitad de la humanidad - El Mapa de Sebas #shorts",
+      "vistas": 299938,
+      "fecha": "2025-04-19",
+      "canal": "El Mapa de Sebas"
+     },
+     {
+      "titulo": "La Mitad de la Humanidad Vive Dentro de Este Círculo",
+      "vistas": 205096,
+      "fecha": "2025-12-26",
+      "canal": "Mapa y Fronteras"
+     },
+     {
+      "titulo": "La MITAD de la humanidad vive dentro de este círculo 🌏",
+      "vistas": 89363,
+      "fecha": "2026-11-19",
+      "canal": "Banderazo"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "es: 21 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [
+    "la mitad de la tierra",
+    "que pasaria si la mitad de la humanidad desapareciera"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "circulo",
+   "dentro",
+   "humanidad",
+   "mitad",
+   "saliera",
+   "vive"
+  ]
+ },
+ "lab016": {
+  "id": "lab016",
+  "fecha": "2026-11-28",
+  "titulo": "¿Y si todos los países que hablan español fueran uno solo?",
+  "angulo": "la unión hispanohablante a escala: superficie, población y capital contra los grandes",
+  "propios": [
+   {
+    "video": "YSI_ES/C6i3oIrT7xE",
+    "titulo": "¿Y si todos los desiertos del mundo fueran un solo país?",
+    "parecido": 0.4
+   },
+   {
+    "video": "lab002_es",
+    "titulo": "¿Y si todos los desiertos del mundo fueran un solo país?",
+    "parecido": 0.4
+   }
+  ],
+  "fuera": {
+   "es": {
+    "q": "si los paises hispanohablantes fueran uno",
+    "resultados": 25,
+    "casi_iguales": 1,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "¿Y si todos los países donde se habla español fueran UNO solo? 🌎 #shorts",
+      "vistas": 28482,
+      "fecha": "2026-11-04",
+      "canal": "CuriosidadesGlobales"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "es": [
+    "si los paises del mundial fueran personas"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "espanol",
+   "fueran",
+   "hablan",
+   "pais",
+   "solo"
+  ]
+ },
+ "lab017": {
+  "id": "lab017",
+  "fecha": "2026-11-28",
+  "titulo": "¿Y si cada país midiera lo que su mar?",
+  "angulo": "países por zona marítima: Francia la más grande del mundo, con cuadros y barras a escala",
+  "propios": [
+   {
+    "video": "YSI_ES/rY7mGWOJMV0",
+    "titulo": "¿Y si cada país midiera lo que su población?",
+    "parecido": 0.67
+   },
+   {
+    "video": "lab004_es",
+    "titulo": "¿Y si cada país midiera lo que su población?",
+    "parecido": 0.67
+   }
+  ],
+  "fuera": {},
+  "motivos": [
+   "casi igual a nuestro YSI_ES/rY7mGWOJMV0 (0.67)"
+  ],
+  "veredicto": "repetido",
+  "firma": [
+   "mar",
+   "midiera",
+   "pai"
+  ]
+ },
+ "lab018": {
+  "id": "lab018",
+  "fecha": "2026-11-28",
+  "titulo": "¿Y si pusieras cada país en el sitio de otro?",
+  "angulo": "el tamaño real sin Mercator: España sobre Brasil, Groenlandia sobre África",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "tamaño real de los paises mapa",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "es": [
+    "tamaño real de los paises en el mapa",
+    "tamaño real de los paises"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "otro",
+   "pai",
+   "pusiera",
+   "sitio"
+  ]
+ },
+ "lab019": {
+  "id": "lab019",
+  "fecha": "2026-11-28",
+  "titulo": "¿Y si estuvieran vivos a la vez todos los humanos que han existido?",
+  "angulo": "117.000 millones de personas a escala: dónde cabrían y qué país haría falta",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "todos los humanos que han existido vivos",
+    "resultados": 25,
+    "casi_iguales": 7,
+    "grandes_ultimo_ano": 1,
+    "ejemplos": [
+     {
+      "titulo": "¿Cuántos HUMANOS han EXISTIDO?",
+      "vistas": 1911082,
+      "fecha": "2026-06-28",
+      "canal": "El Escoces gamer"
+     },
+     {
+      "titulo": "7 especies de humanos que han existido según expertos | Al Rojo Vivo | Telemundo",
+      "vistas": 16951,
+      "fecha": "2020-07-19",
+      "canal": "Al Rojo Vivo"
+     },
+     {
+      "titulo": "🌍 La mayoría de los seres humanos que han existido ya no están vivos. 🤯 ¡Sígueme para más!",
+      "vistas": 2812,
+      "fecha": "2026-08-04",
+      "canal": "ᴀɴɢᴇʟ ɪɪ\n"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "es: 7 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [
+    "los humanos siguen evolucionando",
+    "especies de humanos que han existido",
+    "animales que creíamos extintos"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "estuvieran",
+   "existido",
+   "han",
+   "humano",
+   "vez",
+   "vivo"
+  ]
+ },
+ "lab020": {
+  "id": "lab020",
+  "fecha": "2026-11-28",
+  "titulo": "¿Y si los ríos fueran fronteras?",
+  "angulo": "el mapa redibujado por cuencas: el país del Amazonas, el del Nilo, el del Misisipi",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "mapa del mundo por cuencas de rios",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "es": [
+    "mapa de rios qgis",
+    "mapa del arqueologo bdo"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "frontera",
+   "fueran",
+   "rio"
+  ]
+ },
+ "his013": {
+  "id": "his013",
+  "fecha": "2026-11-28",
+  "titulo": "Your New Apartment Came With 9 Rules. Rule 9 Is About You.",
+  "angulo": "rules taped inside a new apartment, each rule is a chapter and the last one is about the narrator",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "apartment rules story",
+    "resultados": 25,
+    "casi_iguales": 2,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "My New Apartment Came With a List of Strange Rules.",
+      "vistas": 57366,
+      "fecha": "2025-05-22",
+      "canal": "Insomnia Rules"
+     },
+     {
+      "titulo": "My New Apartment Came With 7 Terrifying Rules (Part 1)",
+      "vistas": 30,
+      "fecha": "2026-11-18",
+      "canal": "Last Light Out"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "apartment rules creepypasta",
+    "apartment rules and regulations",
+    "apartment rules"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "9",
+   "apartment",
+   "came",
+   "new",
+   "rul",
+   "rule"
+  ]
+ },
+ "his014": {
+  "id": "his014",
+  "fecha": "2026-11-28",
+  "titulo": "Everyone Has a Countdown Over Their Head. Yours Hit Zero Yesterday.",
+  "angulo": "your timer reached zero but nothing happened and others start to notice",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "countdown over head story",
+    "resultados": 25,
+    "casi_iguales": 2,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Everyone Has a Countdown Above Their Head… 😨⏳ #Roblox",
+      "vistas": 17003,
+      "fecha": "2026-11-23",
+      "canal": "BloxPop Stories"
+     },
+     {
+      "titulo": "What If Everyone Had a Countdown Over Their Head?",
+      "vistas": 33,
+      "fecha": "2026-11-06",
+      "canal": "What if - what"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "countdown mp4",
+    "countdown overlay"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "countdown",
+   "everyone",
+   "has",
+   "head",
+   "hit",
+   "yesterday",
+   "your",
+   "zero"
+  ]
+ },
+ "his015": {
+  "id": "his015",
+  "fecha": "2026-11-28",
+  "titulo": "You Can Rewind 10 Seconds, Three Times a Day. Today You Used a Fourth.",
+  "angulo": "limited rewind power with a hidden cost when you break the daily limit",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "rewind 10 seconds power story",
+    "resultados": 25,
+    "casi_iguales": 17,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "What If You Could Rewind 10 Seconds?",
+      "vistas": 454,
+      "fecha": "2026-10-11",
+      "canal": "Ifclipse"
+     },
+     {
+      "titulo": "What If You Could Rewind 10 Seconds?",
+      "vistas": 268,
+      "fecha": "2026-11-25",
+      "canal": "Ifscript"
+     },
+     {
+      "titulo": "What If You Could Rewind 10 Seconds? (There’s a Catch)",
+      "vistas": 126,
+      "fecha": "2026-11-01",
+      "canal": "Fine Print Stories"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "en: 17 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "en": [
+    "rewind 10 seconds"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "10",
+   "fourth",
+   "rewind",
+   "second",
+   "three",
+   "tim",
+   "today",
+   "used"
+  ]
+ },
+ "his016": {
+  "id": "his016",
+  "fecha": "2026-11-28",
+  "titulo": "You Paused Time Three Years Ago. Today Something Else Moved.",
+  "angulo": "living alone in frozen time for years until another thing moves",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "paused time for years story",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "time to stop time",
+    "time is going by faster"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "ago",
+   "else",
+   "moved",
+   "paused",
+   "something",
+   "three",
+   "time",
+   "today",
+   "year"
+  ]
+ },
+ "his017": {
+  "id": "his017",
+  "fecha": "2026-11-28",
+  "titulo": "30 Nights Locked in a Mall After Closing. Something Restocks the Shelves.",
+  "angulo": "trapped in a mall every night, someone keeps restocking, no zombies",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "locked in a mall after closing",
+    "resultados": 25,
+    "casi_iguales": 6,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "“I Got Locked in the Mall After Closing 😱”",
+      "vistas": 1418,
+      "fecha": "2026-11-21",
+      "canal": "Ninjabro"
+     },
+     {
+      "titulo": "We Got Locked In The Mall After Closing… Something Knows Our Names",
+      "vistas": 1031,
+      "fecha": "2026-11-15",
+      "canal": "QuadroMotion"
+     },
+     {
+      "titulo": "You Get Locked in a Mall After Closing… 😨 #shorts",
+      "vistas": 158,
+      "fecha": "2026-11-22",
+      "canal": "What If You"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "en: 6 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "en": [
+    "locked in a mall after closing"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "30",
+   "after",
+   "closing",
+   "locked",
+   "mall",
+   "night",
+   "restock",
+   "shelv",
+   "something"
+  ]
+ },
+ "his018": {
+  "id": "his018",
+  "fecha": "2026-11-28",
+  "titulo": "Every Lie You Tell Comes True at Midnight.",
+  "angulo": "each lie becomes real at midnight, at home, work and on a date",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "every lie comes true story",
+    "resultados": 25,
+    "casi_iguales": 18,
+    "grandes_ultimo_ano": 2,
+    "ejemplos": [
+     {
+      "titulo": "#pov Every lie you tell comes true...",
+      "vistas": 3615017,
+      "fecha": "2023-04-18",
+      "canal": "Brianna Guidryy"
+     },
+     {
+      "titulo": "Every LIE Lila Tells Comes TRUE... Then She Lied About Me 🤥 #miraculous #miraculousladybug",
+      "vistas": 142350,
+      "fecha": "2026-11-24",
+      "canal": "Sir Von"
+     },
+     {
+      "titulo": "What If Every Lie You Told Came True?",
+      "vistas": 107791,
+      "fecha": "2026-10-27",
+      "canal": "Suddenly You"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "en: 18 casi iguales en el top 25, 2 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "en": [
+    "every lie they told came true story",
+    "every lie told becomes true",
+    "every lie comes true"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "com",
+   "every",
+   "lie",
+   "midnight",
+   "tell",
+   "true"
+  ]
+ },
+ "his019": {
+  "id": "his019",
+  "fecha": "2026-11-28",
+  "titulo": "You Wake Up and Nobody Remembers You. Except Your Dog.",
+  "angulo": "the whole world forgets you, only your dog remembers and leads you to why",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "nobody remembers you except your dog",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "nobody remembers you except your dog"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "dog",
+   "except",
+   "nobody",
+   "remember",
+   "wake"
+  ]
+ },
+ "his020": {
+  "id": "his020",
+  "fecha": "2026-11-28",
+  "titulo": "You Can Call Your Past Self for One Minute Every Night.",
+  "angulo": "a one minute call each night to your younger self, each call changes something",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "call your past self story",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": []
+  },
+  "veredicto": "unico",
+  "firma": [
+   "call",
+   "every",
+   "minute",
+   "night",
+   "one",
+   "past",
+   "self"
+  ]
+ },
+ "his021": {
+  "id": "his021",
+  "fecha": "2026-11-28",
+  "titulo": "You Woke Up at 12 With All Your Adult Memories. So Did Your Bully.",
+  "angulo": "back to age 12 with adult memories and your old bully remembers too",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "woke up 12 years old with memories",
+    "resultados": 25,
+    "casi_iguales": 10,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "What If You Woke Up 12 With All Your Memories?",
+      "vistas": 6687,
+      "fecha": "2026-11-01",
+      "canal": "FunNotSoFun"
+     },
+     {
+      "titulo": "What If You Woke Up in Kindergarten With All Your Memories?",
+      "vistas": 2816,
+      "fecha": "2026-11-13",
+      "canal": "Overclocked You"
+     },
+     {
+      "titulo": "What If You Woke Up at 16 With All Your Memories?",
+      "vistas": 298,
+      "fecha": "2026-10-25",
+      "canal": "Veliri"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "en: 10 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "en": [
+    "woke up 20 years later"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "12",
+   "adult",
+   "all",
+   "bully",
+   "memori",
+   "woke"
+  ]
+ },
+ "his022": {
+  "id": "his022",
+  "fecha": "2026-11-28",
+  "titulo": "The Whole City Fell Asleep at Noon. You Have 7 Days Before It Wakes Up.",
+  "angulo": "everyone asleep except you, 7 day countdown to fix what happened",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "whole city fell asleep story",
+    "resultados": 25,
+    "casi_iguales": 1,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "What If The Whole City Fell Asleep... Except You?",
+      "vistas": 28,
+      "fecha": "2026-11-10",
+      "canal": "Mr. Crazy Dave"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "sleep story new zealand",
+    "sleep story underwater city",
+    "sleep story city"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "7",
+   "asleep",
+   "before",
+   "city",
+   "fell",
+   "have",
+   "noon",
+   "wak",
+   "whole"
+  ]
+ },
+ "his023": {
+  "id": "his023",
+  "fecha": "2026-11-28",
+  "titulo": "You Get Paid $1 Million to Live Alone in an Empty Town for 30 Days.",
+  "angulo": "challenge in an empty town with odd rules, the town is not empty",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "paid to live alone in empty town",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "living alone in a city",
+    "living alone in abandoned ghost town"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "1",
+   "30",
+   "alone",
+   "empty",
+   "get",
+   "live",
+   "million",
+   "paid",
+   "town"
+  ]
+ },
+ "his024": {
+  "id": "his024",
+  "fecha": "2026-11-28",
+  "titulo": "Your Elevator Has a Floor 13. It Remembers Everyone Who Got Off.",
+  "angulo": "a hidden floor that keeps the people who stepped out, one per night",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "elevator floor 13 story",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "elevator floor 13",
+    "elevator no 13th floor"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "13",
+   "elevator",
+   "everyone",
+   "floor",
+   "got",
+   "has",
+   "off",
+   "remember"
+  ]
+ },
+ "his025": {
+  "id": "his025",
+  "fecha": "2026-11-28",
+  "titulo": "You Swap Bodies With a Stranger Every Sunday.",
+  "angulo": "a new life every week until you meet the person who has yours",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "swap bodies every week story",
+    "resultados": 25,
+    "casi_iguales": 4,
+    "grandes_ultimo_ano": 2,
+    "ejemplos": [
+     {
+      "titulo": "You Swap Bodies With Your Pet 🐕",
+      "vistas": 8764675,
+      "fecha": "2026-10-30",
+      "canal": "GreenBroRants"
+     },
+     {
+      "titulo": "In My Town, Everyone Swaps Bodies Every Morning 🔄",
+      "vistas": 106752,
+      "fecha": "2026-11-09",
+      "canal": "RealVoid"
+     },
+     {
+      "titulo": "You Swap Bodies At Sixteen 🎂",
+      "vistas": 26516,
+      "fecha": "2026-11-24",
+      "canal": "Deyser1"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "en: 4 casi iguales en el top 25, 2 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "en": [
+    "swap bodies for a day",
+    "swap body story",
+    "swap bodies movie"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "bodi",
+   "every",
+   "stranger",
+   "sunday",
+   "swap"
+  ]
+ },
+ "his026": {
+  "id": "his026",
+  "fecha": "2026-11-28",
+  "titulo": "You Get One Wish a Year. So Does Everyone Else.",
+  "angulo": "a yearly wish for everyone on Earth and what the world wished for",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "everyone gets one wish story",
+    "resultados": 25,
+    "casi_iguales": 13,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "IN THIS TOWN, EVERYONE GETS ONE FREE WISH 🪄 #roblox  #gameplay #story",
+      "vistas": 31708,
+      "fecha": "2026-10-05",
+      "canal": "Neevu "
+     },
+     {
+      "titulo": "In This World, EVERYONE gets ONE wish...😭 #roblox #rblx #stories",
+      "vistas": 28763,
+      "fecha": "2026-11-06",
+      "canal": "Linny"
+     },
+     {
+      "titulo": "In This World, Everyone Gets ONE Wish... 😭 #roblox #rblx #stories",
+      "vistas": 26381,
+      "fecha": "2026-11-12",
+      "canal": "Rbb │ Roblox"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "en: 13 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "en": []
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "else",
+   "everyone",
+   "get",
+   "one",
+   "wish",
+   "year"
+  ]
+ },
+ "his027": {
+  "id": "his027",
+  "fecha": "2026-11-28",
+  "titulo": "Your House Has a Room That Wasn't There Yesterday.",
+  "angulo": "a new room appears, bigger each night, with things from your future",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "room that wasn't there yesterday",
+    "resultados": 25,
+    "casi_iguales": 9,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "There&#39;s a Door in My Room That Wasn&#39;t There Yesterday… 🚪 | Roblox Story",
+      "vistas": 5133,
+      "fecha": "2026-11-16",
+      "canal": "Burorie"
+     },
+     {
+      "titulo": "I Found a Room in My House That Wasn&#39;t There Yesterday | Creepypasta",
+      "vistas": 3304,
+      "fecha": "2026-01-04",
+      "canal": "Macabre Horror"
+     },
+     {
+      "titulo": "THE ROOM THAT WASN&#39;T THERE",
+      "vistas": 1573,
+      "fecha": "2026-09-13",
+      "canal": "The Unsolved Chapter"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "en: 9 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "en": []
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "has",
+   "house",
+   "room",
+   "wasn",
+   "yesterday"
+  ]
  }
 }
