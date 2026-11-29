@@ -56,6 +56,11 @@ estimaciones, decirlo en la descripción.
   `clase`, `parque`, `ciudad`, `laboratorio`, `espacio`, `playa` o `ninguno` (fondo liso). `"ambiente"` cambia los colores de mapas y globos:
   `alegre`, `calido`, `fiesta`, `fresco`, `misterio`, `tension` o `noche`. Elige por la emoción del momento: `alegre`/`fiesta` cuando hay que reírse,
   `calido` para emocionar, `tension`/`misterio` solo en peligro o intriga. Si el guion no pone nada, cambian solos en cada capítulo.
+- **Música (28/11)**: sale sola del `ambiente` de cada capítulo (noche → curioso, alegre → juguetón, calido → cálido, fiesta → animado,
+  fresco → calma, misterio → misterio, tension → tensión) y cambia en cada capítulo. Con `"musica"` en una frase eliges el ánimo desde ahí:
+  `curioso`, `jugueton`, `animado`, `calido`, `calma`, `asombro`, `misterio`, `tension`, `epico` o `triste`. Cada ánimo tiene 3-6 versiones
+  que rotan solas de un vídeo a otro; los barridos, golpes de capítulo y toques de las cifras también cambian con cada vídeo
+  (`motor/sonido.py`, catálogo en `lote/sonido.md`). Usa `asombro` en la gran revelación y `epico` en el capítulo final.
 - **Presentador fijo ("el Doc")**: un científico de dibujo sale en una esquina en las escenas `dato`, `barras`, `cuadros`, `compara` y `ficha`,
   mueve la boca con la voz y parpadea. Con `"doc"` en una frase eliges su gesto desde esa frase: `habla`, `senala`, `sorpresa`, `piensa` o `rie`
   (también lo hace salir en mapas y globos); `"doc": false` lo quita en esa escena. Úsalo con `sorpresa` en las revelaciones y `senala` en las cifras.

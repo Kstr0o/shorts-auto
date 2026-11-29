@@ -12,7 +12,14 @@ import sys
 PLANOS = ['alarm', 'alley', 'arm', 'brass', 'bus', 'cafe', 'call', 'countdown', 'cup', 'face', 'lottery', 'memory', 'montage',
           'night', 'notes', 'outro', 'phone', 'reset', 'rules', 'shopext', 'sunset', 'title', 'bed3d', 'shop3d', 'street3d',
           'escena', 'inserto', 'cartel']   # escenas montadas (25/11)
-MOODS = ['tension', 'mystery', 'playful', 'sad', 'epic', 'calm', 'dark']  # 'happy' no existe en el estudio (tiro el render de his008)
+# moods del estudio (28/11): cada uno tiene 3-6 versiones que rotan solas de un video a otro. happy y funny son alias.
+MOODS = ['tension', 'suspense', 'mystery', 'dark', 'sad', 'warm', 'calm', 'hopeful', 'wonder', 'curious', 'playful', 'action', 'epic',
+         'triumph', 'happy', 'funny']
+# sonidos que un plano puede pedir con "sfx" (el resto de efectos los pone el montaje solo)
+SONIDOS = ['knock', 'door', 'notif', 'chime', 'phonebuzz', 'phonering', 'typing', 'paper', 'cash', 'coin', 'shutter', 'alarmbeep', 'scanbeep',
+           'clock', 'heartbeat', 'thunder', 'carpass', 'footstep', 'cheer', 'applause', 'whistle', 'success', 'error', 'tada', 'scratch',
+           'boing', 'slidedown', 'sigh', 'drone', 'riser', 'reverse', 'swell', 'impact', 'subdrop', 'thud', 'braam', 'stab', 'pianohit',
+           'stinger', 'shimmer', 'powerup', 'glitch', 'flash', 'freeze', 'slowmo', 'whoosh', 'swoosh', 'pop', 'ding']
 
 
 def extra_de(ruta):
@@ -39,6 +46,10 @@ def validar(ruta, extra=None):
         for p in ln.get('planos', []):
             if p.get('t') not in ok:
                 mal.append(f'linea {i}: plano desconocido {p.get("t")}')
+            pedidos = p.get('sfx') or []
+            for nom in ([pedidos] if isinstance(pedidos, str) else pedidos):
+                if nom not in SONIDOS:
+                    mal.append(f'linea {i}: sfx desconocido {nom} (vale {", ".join(SONIDOS)})')
     for m in g.get('musica', []):
         if len(m) != 3 or m[1] not in MOODS:
             mal.append(f'musica: {m} (formato [linea, mood, intensidad]; moods {MOODS})')
