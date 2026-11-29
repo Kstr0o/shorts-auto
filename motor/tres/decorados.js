@@ -1,4 +1,5 @@
-// Decorados de la biblioteca. Cada uno devuelve una escena con `camaras` (encuadres con nombre) y `mueve(t, opciones)`.
+// Decorados de la biblioteca. Son solo el sitio: cada uno devuelve una escena con `camaras` (encuadres generales con nombre),
+// `marcas` (sitios donde el guion coloca a los personajes) y, si hace falta, `mueve(t, opciones)`.
 import {THREE, W, camara, clamp, suave, mez, mez3, rnd, rampa, _mats, mat, luz, malla, caja, cil, esf, tex, cartel, texBrillo, brillo, escenario, HORAS, ANIMOS, _cielos, ambientar, ventana, foco, pega, monigote, sentar, brazo, alOido, cara, respira, movil, ondas, moverOndas} from './piezas.js';
 
 // ------------------------------------------------------------------ decorados
@@ -44,13 +45,8 @@ export function dormitorio() {
   // ventana con la ciudad fuera
   ventana(s, 1.9, 1.5, 1.9, 2.4, -2.89);
   
-  const tu = monigote({color: '#37c8b4', halo: '#ff7a2e'}); tu.position.set(-0.45, 0.2, -0.6); tu.rotation.y = 1.1; sentar(tu, 0.55); brazo(tu, 1, -0.75, -1.25, 0.05); brazo(tu, 0, -0.15, -0.3);
-  const mv = movil(); mv.position.set(0, -0.38, 0.03); mv.rotation.x = 1.0; tu.userData.codos[1].add(mv); s.add(tu);
-  const pl = foco(s, '#bfe6ff', 2.6, 0.2, 1.3, -0.3, 3.4);
-  const izq = ondas(3, '#ffd27a', 0.3), der = ondas(3, '#ff7a2e', 0.3); izq.position.set(-0.55, 1.65, 0); izq.rotation.y = Math.PI; der.position.set(0.55, 1.65, 0); tu.add(izq, der); izq.visible = der.visible = false;
-  s.userData.mueve = (t, o = {}) => { respira(tu, t, o.e === 'feliz' ? 0.8 : 1.6); cara(tu, o.e || (o.cerca ? 'miedo' : 'preocupado'), t, o.cerca ? [Math.sin(t * 3.1) * 1.2, 0] : [0.4, -0.6]); tu.userData.cabeza.rotation.x = o.cerca ? 0 : o.e === 'feliz' ? 0.05 : 0.28; tu.userData.cabeza.rotation.y = o.cerca ? Math.sin(t * 3.1) * 0.16 : 0;
-    pl.intensity = (2.2 + Math.sin(t * 9) * 0.25) * s.userData.f; izq.visible = der.visible = !!o.cerca; if (o.cerca) { moverOndas(izq, t, 1.1, 1.3); moverOndas(der, t + 0.4, 1.1, 1.3); } };
-  s.userData.camaras = {general: {de: [3.6, 2.6, 4.4], a: [2.8, 2.2, 3.5], mira: [-0.4, 1.2, -0.9], fov: 40}, primer: {de: [1.75, 1.7, 0.5], a: [1.3, 1.78, 0.28], mira: [-0.45, 1.83, -0.6], fov: 30, cerca: true}, lado: {de: [0.7, 1.55, 1.5], a: [0.4, 1.6, 1.2], mira: [-0.45, 1.8, -0.6], fov: 34, cerca: true}};
+  s.userData.camaras = {general: {de: [3.6, 2.6, 4.4], a: [2.8, 2.2, 3.5], mira: [-0.4, 1.2, -0.9], fov: 40}, ventana: {de: [-2.6, 1.9, 3.2], a: [-2.0, 1.8, 2.6], mira: [1.2, 1.6, -2.4], fov: 42}};
+  s.userData.marcas = {cama: {p: [-0.45, 0.2, -0.6], ry: 1.1, sentado: 0.55}, pie: {p: [1.3, 0, 0.4], ry: 0.5}, puerta: {p: [3.3, 0, 1.8], ry: -1.3}, ventana: {p: [1.9, 0, -1.9], ry: Math.PI}};
   return s;
 }
 
@@ -78,12 +74,12 @@ export function oficina() {
   for (const x of [-3, 3]) s.add(caja(0.1, 4.8, 5, new THREE.MeshBasicMaterial({color: '#9af2ff', transparent: true, opacity: 0.14}), x, 2.7, -43, false));
   for (const x of [-3, -1, 1, 3]) s.add(caja(0.08, 4.8, 0.08, '#16242c', x, 2.7, -40.5));
   s.add(cartel(2.6, 0.5, (g, w, h) => { g.fillStyle = '#16242c'; g.fillRect(0, 0, w, h); g.fillStyle = '#eafaff'; g.font = '700 62px Fredoka'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('MANAGER', w / 2, h / 2 + 4); }, 0, 4.4, -40.4));
-  const jefe = monigote({color: '#2c3e50', halo: '#3de0ff', pelo: 'corto', peloColor: '#b9c4cc', corbata: '#e8402e', k: 1.12}); jefe.position.set(0, 0.3, -40.9); alOido(jefe, 1); brazo(jefe, 0, 0.25, -0.5); const mv = movil('#eafaff'); mv.position.set(0, -0.36, 0); jefe.userData.codos[1].add(mv); s.add(jefe);
   foco(s, '#eafaff', 3, 0, 4.2, -40, 9);
   // tu silla vacia, la unica con la pantalla en rojo
   s.add(caja(2.4, 0.08, 1.2, '#c9d8e0', 0, 0.8, -8)); s.add(caja(2.2, 0.76, 0.08, '#6c8898', 0, 0.38, -8.5)); const pr = luz('#ff4a36'); s.add(caja(0.9, 0.56, 0.05, pr, 0, 1.28, -8.34)); s.add(caja(0.98, 0.64, 0.04, '#16242c', 0, 1.28, -8.37)); s.add(caja(0.6, 1.0, 0.1, '#22343e', 0.2, 0.7, -6.9)); const lr = foco(s, '#ff4a36', 2.2, 0, 1.5, -7.6, 4);
-  s.userData.mueve = (t, o = {}) => { pr.color.set(o.rojo ? '#ff4a36' : '#9af2ff'); lr.visible = !!o.rojo; respira(jefe, t); cara(jefe, o.e || 'mueca', t); jefe.userData.cabeza.rotation.y = Math.sin(t * 0.8) * 0.25; jefe.rotation.y = Math.sin(t * 0.5) * 0.2; };
-  s.userData.camaras = {general: {de: [0, 3.6, 2], a: [0, 2.6, -8], mira: [0, 1.6, -30], fov: 46}, mesa: {de: [2.4, 1.7, -4.6], a: [1.8, 1.62, -5.4], mira: [0, 1.25, -8.3], fov: 34}, jefe: {de: [-2.2, 2.2, -35], a: [-1.6, 2.0, -36.8], mira: [0, 1.9, -40.9], fov: 32}};
+  s.userData.mueve = (t, o = {}) => { pr.color.set(o.rojo ? '#ff4a36' : '#9af2ff'); lr.visible = !!o.rojo; };
+  s.userData.camaras = {general: {de: [0, 3.6, 2], a: [0, 2.6, -8], mira: [0, 1.6, -30], fov: 46}, mesa: {de: [2.4, 1.7, -4.6], a: [1.8, 1.62, -5.4], mira: [0, 1.25, -8.3], fov: 34}, despacho: {de: [-2.2, 2.2, -35], a: [-1.6, 2.0, -36.8], mira: [0, 1.9, -40.9], fov: 32}};
+  s.userData.marcas = {despacho: {p: [0, 0.3, -40.9], ry: 0}, mesa: {p: [0.05, 0.02, -7.2], ry: Math.PI, sentado: 0.5}, pasillo: {p: [1.9, 0, -3], ry: Math.PI}, entrada: {p: [0, 0, -1], ry: Math.PI}};
   return s;
 }
 
@@ -104,10 +100,9 @@ export function cocina() {
   s.add(cil(0.012, 0.012, 1.3, '#2a1410', 0.6, 3.3, 0.6, 6)); s.add(malla(new THREE.ConeGeometry(0.42, 0.34, 20, 1, true), new THREE.MeshToonMaterial({color: '#c8504a', gradientMap: rampa, side: THREE.DoubleSide}), 0.6, 2.6, 0.6)); s.add(esf(0.1, luz('#fff0c0'), 0.6, 2.5, 0.6, 12)); s.add(brillo('#ffd9a0', 1.8, 0.6, 2.48, 0.6, 0.7));
   const l = foco(s, '#ffcf8a', 9, 0.6, 2.35, 0.6, 9); l.castShadow = true; l.shadow.mapSize.set(1024, 1024); l.shadow.bias = -0.003;
   for (const [x, z, ry] of [[-0.75, 0.6, Math.PI / 2], [1.95, 0.6, -Math.PI / 2]]) { const g = new THREE.Group(); g.add(caja(0.5, 0.06, 0.5, '#7a4a26', 0, 0.5, 0)); g.add(caja(0.5, 0.6, 0.06, '#7a4a26', 0, 0.84, -0.24)); for (const a of [-0.2, 0.2]) for (const b of [-0.2, 0.2]) g.add(caja(0.05, 0.5, 0.05, '#5a3424', a, 0.25, b)); g.position.set(x, 0, z); g.rotation.y = ry; s.add(g); }
-  const mama = monigote({color: '#e86a9a', halo: '#ffb050', pelo: 'coleta', peloColor: '#5a2e1c'}); mama.position.set(-0.72, 0, 0.6); mama.rotation.y = Math.PI / 2 - 0.25; sentar(mama, 0.56); alOido(mama, 1); brazo(mama, 0, -0.55, -1.0, 0.1);
-  const mv = movil('#fff0e0'); mv.position.set(0, -0.36, 0); mama.userData.codos[1].add(mv); s.add(mama);
-  s.userData.mueve = (t, o = {}) => { const fz = o.e === 'feliz'; respira(mama, t, 0.8); cara(mama, o.e || 'triste', t, fz ? [0.3, 0] : [0.2, -0.8]); mama.userData.cabeza.rotation.x = fz ? Math.sin(t * 3) * 0.06 : 0.2 + Math.sin(t * 0.7) * 0.05; l.intensity = (9 + Math.sin(t * 13) * 0.2) * (0.35 + 0.65 * s.userData.f); };
-  s.userData.camaras = {general: {de: [3.6, 2.5, 4.8], a: [2.4, 2.2, 4.6], mira: [0.2, 1.2, 0.2], fov: 40}, primer: {de: [1.9, 1.5, 1.4], a: [1.6, 1.55, 1.15], mira: [-0.72, 1.55, 0.6], fov: 30}};
+  s.userData.mueve = t => { l.intensity = (9 + Math.sin(t * 13) * 0.2) * (0.35 + 0.65 * s.userData.f); };
+  s.userData.camaras = {general: {de: [3.6, 2.5, 4.8], a: [2.4, 2.2, 4.6], mira: [0.2, 1.2, 0.2], fov: 40}, mesa: {de: [0.6, 2.6, 3.6], a: [0.6, 2.3, 3.1], mira: [0.6, 1.0, 0.4], fov: 38}};
+  s.userData.marcas = {silla1: {p: [-0.72, 0, 0.6], ry: Math.PI / 2 - 0.25, sentado: 0.56}, silla2: {p: [1.92, 0, 0.6], ry: -Math.PI / 2 + 0.25, sentado: 0.56}, encimera: {p: [-1.6, 0, -1.55], ry: Math.PI}, puerta: {p: [3.4, 0, 2.6], ry: -2.3}};
   return s;
 }
 
@@ -123,10 +118,10 @@ export function puente() {
     const c = new THREE.Mesh(new THREE.ConeGeometry(2.3, 5, 24, 1, true), new THREE.MeshBasicMaterial({color: '#ffb050', transparent: true, opacity: 0.11, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide})); c.userData.haz = true; c.position.set(x - Math.sign(x) * 0.9, 2.5, z); s.add(c); conos.push(c);
     if (i < 4) foco(s, '#ffb050', 14, x - Math.sign(x) * 0.9, 4.6, z, 9); }
   const r = rnd(3); const tv = texVentanas(5, 10, '#000000', '#ff9a4a', 0.3, 5); for (let i = 0; i < 40; i++) { const h = 10 + r() * 30; const m = new THREE.MeshToonMaterial({color: '#b08a80', gradientMap: rampa, emissive: '#ffffff', emissiveMap: tv, emissiveIntensity: 0.6}); s.userData.emis.push(m); const b = new THREE.Mesh(new THREE.BoxGeometry(7, h, 7), m); b.position.set((r() - 0.5) * 240, h / 2 - 9, -130 - r() * 40); s.add(b); }
-  const el = monigote({color: '#3a2a2c', halo: '#ff3d2e', pelo: 'sombrero', peloColor: '#1c1012', gabardina: true, k: 1.15}); el.position.set(3.2, 0, -6); el.rotation.y = -0.45; alOido(el, 0); brazo(el, 1, 0.1, -0.2); const mv = movil('#ff8a6a'); mv.position.set(0, -0.36, 0); el.userData.codos[0].add(mv); s.add(el);
   const nb = []; for (let i = 0; i < 26; i++) { const b = brillo('#a04a3a', 14 + r() * 12, (r() - 0.5) * 30, 0.5 + r() * 3, 10 - r() * 80, 0.1); b.material.blending = THREE.NormalBlending; b.userData.fijo = true; s.add(b); nb.push(b); s.userData.bancos.push(b); }
-  s.userData.mueve = (t, o = {}) => { el.visible = !o.vacio; respira(el, t, 0.7); cara(el, 'serio', t); el.userData.cabeza.rotation.y = suave((t - 3) / 1.2) * 0.75; nb.forEach((b, i) => { b.position.x += Math.sin(i) * 0.004; }); if (s.userData.f === 1) conos[0].material.opacity = 0.11 + (Math.sin(t * 23) > 0.92 ? -0.07 : 0); };
-  s.userData.camaras = {general: {de: [-2.5, 1.2, 9], a: [-1.7, 1.5, 4.5], mira: [2.6, 2.0, -6], fov: 38}, primer: {de: [1.6, 1.9, -2.6], a: [1.9, 1.95, -3.4], mira: [3.2, 2.15, -6], fov: 28}, lejos: {de: [-2.5, 1.6, 12], a: [-1.2, 2.6, 7], mira: [0.5, 5, -18], fov: 44}, aerea: {de: [0, 4, 12], a: [0, 26, 36], mira: [0, 4, -20], miraA: [0, 12, -40], fov: 44}};
+  s.userData.mueve = t => { nb.forEach((b, i) => { b.position.x += Math.sin(i) * 0.004; }); if (s.userData.f === 1) conos[0].material.opacity = 0.11 + (Math.sin(t * 23) > 0.92 ? -0.07 : 0); };
+  s.userData.camaras = {general: {de: [-2.5, 1.2, 9], a: [-1.7, 1.5, 4.5], mira: [2.6, 2.0, -6], fov: 38}, lejos: {de: [-2.5, 1.6, 12], a: [-1.2, 2.6, 7], mira: [0.5, 5, -18], fov: 44}, aerea: {de: [0, 4, 12], a: [0, 26, 36], mira: [0, 4, -20], miraA: [0, 12, -40], fov: 44}};
+  s.userData.marcas = {farola: {p: [3.2, 0, -6], ry: -0.45}, acera: {p: [-3.2, 0, 4], ry: Math.PI}, centro: {p: [0, 0, 2], ry: 0}, lejos: {p: [-2.6, 0, -30], ry: 0}};
   return s;
 }
 

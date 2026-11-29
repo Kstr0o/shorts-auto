@@ -24,25 +24,37 @@ Coste medido (4 núcleos, 1080p): unos 0,46 s por fotograma, es decir, unos 14 s
 ## Guion
 
 ```json
-{"id": "his030", "hud": "DAY", "escenas": [
- {"sitio": "dormitorio", "hora": "noche", "animo": "tension", "dia": 6,
-  "texto": "You can hear every one of them.",
-  "planos": [{"cam": "general", "peso": 2.2}, {"cam": "primer", "peso": 2}], "e": "miedo"}
+{"id": "his030", "idioma": "en", "tono_voz": "misterio", "hud": "DAY",
+ "reparto": {"YOU": {"color": "#37c8b4", "halo": "#ff7a2e"},
+             "MAN": {"color": "#3a2a2c", "halo": "#ff3d2e", "pelo": "sombrero", "gabardina": true, "k": 1.15}},
+ "escenas": [
+  {"sitio": "dormitorio", "hora": "noche", "animo": "tension", "dia": 6,
+   "texto": "You can hear every one of them.",
+   "quien": [{"id": "YOU", "en": "cama", "pose": "movil", "objeto": "movil", "e": "miedo", "fx": "ondas"}],
+   "planos": [{"cam": "general", "peso": 2.2}, {"cam": "cara:YOU", "peso": 2}]}
 ]}
 ```
 
-- `sitio`: un decorado de la biblioteca o del archivo propio del largo.
+- `reparto`: los personajes del largo. `color` (ropa), `halo` (el aro de la cabeza), `pelo` (`corto`, `coleta`, `sombrero`),
+  `peloColor`, `gabardina`, `corbata` (color), `k` (tamaño).
+- `sitio`: un decorado de la biblioteca o del archivo propio del largo. El decorado es solo el sitio.
 - `hora`: `dia`, `tarde`, `noche`. `animo`: `neutro`, `alegre`, `calido`, `tension`, `misterio`, `triste`. Lo decide la
   historia: oscuro solo en tensión o misterio. El mismo sitio puede salir con luces distintas.
-- `texto`: la frase. Sin voz, la escena dura lo que tarda en leerse; `dur` la fija a mano.
-- `planos`: opcional. Si falta, el motor reparte un plano cada 2-3 s cambiando de cámara sin repetir la anterior.
-  `cam` es un nombre de `camaras` del decorado o un encuadre `{de, a, mira, fov}`.
-- El resto de campos (`e`, `rojo`, `vacio`...) son opciones que entiende cada decorado.
+- `texto`: la frase. La escena dura lo que dura su frase en la voz (sin voz, lo que tarda en leerse; `dur` la fija a mano).
+- `quien`: quién sale y qué hace, **literal a la frase**. `en` es una marca del sitio (`cama`, `mesa`, `farola`...; la lista
+  sale en el aviso si te equivocas) o `[x, z, giro]`. `pose`: quieto, sentado, telefono, movil, andar, correr, senalar,
+  arriba, susto, pensar, cruzado, caido, abrazo, saludar, teclear, llevar. `objeto` en la mano: movil, telefono, taza, papel,
+  carta, llave, billetes, maleta, caja, linterna. `e`: normal, feliz, preocupado, miedo, triste, serio, mueca.
+  Además `mano: "izq"`, `cabeza: [giro, inclinación]`, `mira: [x, y]`, `vel` (m/s al andar) y `fx: "ondas"`.
+- `planos`: opcional. `cam` es un encuadre general del sitio (`general`, `aerea`...), uno automático que sigue al personaje
+  (`cara:ID` primer plano, `medio:ID` cuerpo entero, `dos:A,B` los dos a la vez) o `{de, a, mira, fov}`. Si falta, el motor
+  alterna general, cara y medio cada 2-3 s sin repetir. `peso` reparte el tiempo.
+- Opciones propias de un sitio van en la escena (por ejemplo `rojo` en la oficina).
 
 ## Decorados propios de un largo
 
-Un archivo `.js` que exporta una función por sitio (ver `ejemplo_extra.js`, 25 líneas): recibe la biblioteca, monta la
-escena con piezas, y deja `s.userData.camaras` y `s.userData.mueve`. Los colores van claros y neutros: la hora y el
+Un archivo `.js` que exporta una función por sitio (ver `ejemplo_extra.js`, 25 líneas): recibe la biblioteca, monta el
+sitio con piezas y deja `s.userData.camaras` (encuadres generales) y `s.userData.marcas` (dónde se colocan los personajes). Los colores van claros y neutros: la hora y el
 sentimiento ponen la luz. Antes de darlo por bueno, `validar` tiene que salir sin avisos y hay que mirar los fotogramas.
 
 ## Voz, música y efectos

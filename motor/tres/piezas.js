@@ -137,3 +137,44 @@ export function respira(m, t, f = 1) { const u = m.userData; u.cuerpo.scale.y = 
 export function movil(c = '#bfe6ff') { const g = new THREE.Group(); g.add(caja(0.09, 0.17, 0.012, luz('#0d0a0c'), 0, 0, 0, false)); g.add(caja(0.078, 0.15, 0.002, luz(c), 0, 0, 0.008, false)); return g; }
 export function ondas(n, c, r0 = 0.5) { const g = new THREE.Group(); g.userData.aros = []; for (let i = 0; i < n; i++) { const a = new THREE.Mesh(new THREE.TorusGeometry(1, 0.02, 6, 48, Math.PI * 0.7), new THREE.MeshBasicMaterial({color: c, transparent: true, depthWrite: false})); a.rotation.z = -Math.PI * 0.35; g.add(a); g.userData.aros.push(a); } g.userData.r0 = r0; return g; }
 export function moverOndas(g, t, vel = 0.8, rmax = 1.4) { g.userData.aros.forEach((a, i) => { const k = (t * vel + i / g.userData.aros.length) % 1; a.scale.setScalar(g.userData.r0 + k * rmax); a.material.opacity = (1 - k) * 0.85; }); }
+
+// ------------------------------------------------------------------ poses: lo que hace el personaje (lo pide el guion)
+export const POSES = ['quieto', 'sentado', 'telefono', 'movil', 'andar', 'correr', 'senalar', 'arriba', 'susto', 'pensar', 'cruzado', 'caido', 'abrazo', 'saludar', 'teclear', 'llevar'];
+export function posar(m, pose = 'quieto', t = 0, o = {}) {
+  const u = m.userData, mano = o.mano === 'izq' ? 0 : 1, otra = 1 - mano, sen = Math.sin;
+  u.cuerpo.rotation.set(0, 0, 0); u.cuerpo.position.set(0, 0.95, 0); u.cabeza.rotation.set(0, 0, 0);
+  for (let i = 0; i < 2; i++) { u.piernas[i].rotation.x = 0; u.rodillas[i].rotation.x = 0; brazo(m, i, sen(t * 1.3 + i) * 0.04, -0.12); }
+  const sentado = o.sentado || pose === 'sentado' || pose === 'teclear';
+  if (sentado) { sentar(m, typeof o.sentado === 'number' ? o.sentado : 0.55); brazo(m, 0, -0.5, -0.95, 0.1); brazo(m, 1, -0.5, -0.95, 0.1); }
+  if (pose === 'telefono') { alOido(m, mano); if (!sentado) brazo(m, otra, 0.1, -0.25); }
+  else if (pose === 'movil') { brazo(m, mano, -0.75, -1.25, 0.05); u.cabeza.rotation.x = 0.28; }
+  else if (pose === 'andar' || pose === 'correr') {
+    const c = pose === 'correr', f = t * (c ? 11 : 6.2), amp = c ? 0.95 : 0.5;
+    for (let i = 0; i < 2; i++) { const s = sen(f + i * Math.PI); u.piernas[i].rotation.x = -s * amp; u.rodillas[i].rotation.x = Math.max(0, s) * (c ? 1.3 : 0.7); brazo(m, i, s * amp * 0.9, c ? -1.4 : -0.3); }
+    u.cuerpo.position.y += Math.abs(sen(f)) * (c ? 0.07 : 0.03); u.cuerpo.rotation.x = c ? 0.24 : 0.04;
+  }
+  else if (pose === 'senalar') brazo(m, mano, -1.5, -0.05, 0.05);
+  else if (pose === 'arriba') { brazo(m, 0, -2.9, -0.2, 0.35); brazo(m, 1, -2.9, -0.2, 0.35); }
+  else if (pose === 'susto') { for (let i = 0; i < 2; i++) brazo(m, i, -2.2 + sen(t * 31 + i) * 0.05, -1.6, 0.5); u.cuerpo.rotation.x = -0.12; }
+  else if (pose === 'pensar') { brazo(m, mano, -0.9, -2.1, 0.15); u.cabeza.rotation.z = 0.12; }
+  else if (pose === 'cruzado') { brazo(m, 0, -0.55, -1.7, -0.35); brazo(m, 1, -0.55, -1.7, -0.35); }
+  else if (pose === 'caido') { u.cuerpo.rotation.x = -1.45; u.cuerpo.position.y = 0.22; brazo(m, 0, -2.4, -0.3, 0.6); brazo(m, 1, -0.4, -0.5, 0.7); u.piernas[1].rotation.x = -0.5; u.rodillas[1].rotation.x = 0.9; }
+  else if (pose === 'abrazo') { brazo(m, 0, -1.3, -0.5, -0.2); brazo(m, 1, -1.3, -0.5, -0.2); }
+  else if (pose === 'saludar') brazo(m, mano, -2.7, -0.4 + sen(t * 8) * 0.4, 0.4);
+  else if (pose === 'teclear') { for (let i = 0; i < 2; i++) brazo(m, i, -1.0 + sen(t * 14 + i * 2) * 0.05, -0.7, 0.05); }
+  else if (pose === 'llevar') brazo(m, mano, -0.75, -1.25, 0.05);
+}
+
+// ------------------------------------------------------------------ objetos en la mano
+export const OBJETOS = {
+  movil: () => { const g = movil(); g.rotation.x = 1.0; g.position.z = 0.03; const l = new THREE.PointLight('#bfe6ff', 2.4, 3.2, 1.6); l.position.set(0, 0.1, 0.25); g.add(l); return g; },
+  telefono: () => movil('#eafaff'),
+  taza: () => { const g = new THREE.Group(); g.add(cil(0.07, 0.055, 0.12, '#f0e0c8', 0, 0, 0.06)); return g; },
+  papel: () => { const g = new THREE.Group(); const h = caja(0.26, 0.34, 0.006, luz('#fff6e6'), 0, 0.05, 0.05, false); h.rotation.x = 0.9; g.add(h); for (let i = 0; i < 5; i++) { const r = caja(0.18, 0.012, 0.002, luz('#8a8078'), 0, 0.1 - i * 0.045, 0.006, false); h.add(r); } return g; },
+  carta: () => { const g = new THREE.Group(); const h = caja(0.28, 0.18, 0.008, luz('#fff0d8'), 0, 0.02, 0.05, false); h.rotation.x = 0.9; h.add(caja(0.06, 0.05, 0.002, luz('#e8402e'), 0.08, 0.04, 0.006, false)); g.add(h); return g; },
+  llave: () => { const g = new THREE.Group(); g.add(malla(new THREE.TorusGeometry(0.04, 0.012, 6, 14), luz('#f4c233'), 0, -0.03, 0.02, false)); g.add(caja(0.016, 0.12, 0.012, luz('#f4c233'), 0, -0.12, 0.02, false)); return g; },
+  billetes: () => { const g = new THREE.Group(); for (let i = 0; i < 4; i++) { const b = caja(0.22, 0.11, 0.004, luz(i % 2 ? '#62ad52' : '#7fc86a'), 0, 0.02, 0.04 + i * 0.006, false); b.rotation.set(0.9, 0, (i - 1.5) * 0.14); g.add(b); } return g; },
+  maleta: () => { const g = new THREE.Group(); g.add(caja(0.5, 0.36, 0.14, '#8a5a34', 0, -0.26, 0)); g.add(caja(0.16, 0.04, 0.03, '#3a2420', 0, -0.06, 0)); return g; },
+  caja: () => { const g = new THREE.Group(); g.add(caja(0.42, 0.3, 0.34, '#c79a5a', 0, 0.05, 0.2)); g.add(caja(0.43, 0.03, 0.08, '#e8d2a0', 0, 0.2, 0.2)); return g; },
+  linterna: () => { const g = new THREE.Group(); const c = cil(0.035, 0.03, 0.2, '#3a3a44', 0, 0, 0.08, 10); c.rotation.x = Math.PI / 2; g.add(c); const l = new THREE.SpotLight('#fff0c0', 30, 14, 0.45, 0.5, 1.4); l.position.set(0, 0, 0.18); l.target.position.set(0, -0.2, 3); g.add(l, l.target); g.add(brillo('#fff0c0', 0.5, 0, 0, 0.2, 0.9)); return g; },
+};

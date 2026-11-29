@@ -1,13 +1,40 @@
 {
  "id": "muestra",
  "hud": "DAY",
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "BOSS": {
+   "color": "#2c3e50",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "peloColor": "#b9c4cc",
+   "corbata": "#e8402e",
+   "k": 1.12
+  },
+  "MOM": {
+   "color": "#e86a9a",
+   "halo": "#ffb050",
+   "pelo": "coleta",
+   "peloColor": "#5a2e1c"
+  },
+  "MAN": {
+   "color": "#3a2a2c",
+   "halo": "#ff3d2e",
+   "pelo": "sombrero",
+   "peloColor": "#1c1012",
+   "gabardina": true,
+   "k": 1.15
+  }
+ },
  "escenas": [
   {
    "sitio": "ciudad",
    "hora": "noche",
    "animo": "misterio",
    "dia": 6,
-   "dur": 4.8,
    "texto": "Right now, at 2:14 in the morning, three people in this city are saying your name on the phone.",
    "planos": [
     {
@@ -25,15 +52,24 @@
    "hora": "noche",
    "animo": "tension",
    "dia": 6,
-   "dur": 4.2,
    "texto": "You can hear every one of them. Both sides. Every word.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo",
+     "fx": "ondas"
+    }
+   ],
    "planos": [
     {
      "cam": "general",
      "peso": 2.2
     },
     {
-     "cam": "primer",
+     "cam": "cara:YOU",
      "peso": 2.0
     }
    ]
@@ -43,9 +79,16 @@
    "hora": "dia",
    "animo": "alegre",
    "dia": 0,
-   "dur": 2.4,
-   "e": "feliz",
    "texto": "Six days ago, your life was boring.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "feliz"
+    }
+   ],
    "planos": [
     {
      "cam": "general"
@@ -57,16 +100,33 @@
    "hora": "dia",
    "animo": "alegre",
    "dia": 0,
-   "dur": 4.0,
-   "e": "normal",
    "texto": "You had a desk, and a boss who never looked at you.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "teclear",
+     "e": "normal"
+    },
+    {
+     "id": "BOSS",
+     "en": "despacho",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "mueca",
+     "cabeza": [
+      0.3,
+      0
+     ]
+    }
+   ],
    "planos": [
     {
-     "cam": "general",
+     "cam": "mesa",
      "peso": 2.2
     },
     {
-     "cam": "jefe",
+     "cam": "despacho",
      "peso": 1.8
     }
    ]
@@ -76,18 +136,46 @@
    "hora": "tarde",
    "animo": "calido",
    "dia": 0,
-   "dur": 4.4,
-   "e": "feliz",
-   "texto": "And dinner at your mom's every single Sunday."
+   "texto": "And dinner at your mom's every single Sunday.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "silla2",
+     "pose": "sentado",
+     "objeto": "taza",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:MOM"
+    }
+   ]
   },
   {
    "sitio": "puente",
    "hora": "tarde",
    "animo": "calido",
    "dia": 0,
-   "dur": 2.4,
-   "vacio": true,
    "texto": "The bridge was just the way home.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "andar",
+     "objeto": "maleta",
+     "e": "normal"
+    }
+   ],
    "planos": [
     {
      "cam": "lejos"
@@ -99,7 +187,6 @@
    "hora": "noche",
    "animo": "tension",
    "dia": 6,
-   "dur": 2.0,
    "rojo": true,
    "texto": "Tonight, your boss is deciding.",
    "planos": [
@@ -113,15 +200,28 @@
    "hora": "noche",
    "animo": "tension",
    "dia": 6,
-   "dur": 5.2,
    "texto": "And a man you have never met is waiting on that bridge.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "farola",
+     "pose": "telefono",
+     "mano": "izq",
+     "objeto": "telefono",
+     "e": "serio",
+     "cabeza": [
+      0.5,
+      0
+     ]
+    }
+   ],
    "planos": [
     {
      "cam": "general",
      "peso": 2.4
     },
     {
-     "cam": "primer",
+     "cam": "cara:MAN",
      "peso": 2.8
     }
    ]
