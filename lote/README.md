@@ -34,6 +34,19 @@
 > **Prompt de la tarea programada (lo cambia el dueno):** "Sigue lote/README.md como fuente de verdad (seccion LOTE COMPLETO CADA MARTES):
 > cantidades, largos del Laboratorio y de Historias Sin Blanca, originalidad y cuota. Sin topes propios."
 
+> **TEMAS DE LOS LARGOS (OBLIGATORIO desde el lote del martes 1/12, decision del dueno 29/11).**
+> Los temas de los largos ya estan elegidos y comprobados: estan en `lote/temas_largos.json`. No se proponen temas nuevos de largos
+> mientras queden en esa lista; se coge el siguiente sin `"hecho": true` de cada lista, con SU id (ya sale "unico" en `lote/originalidad.json`,
+> no hace falta volver a comprobarlo), y al escribirlo se marca `"hecho": true` en el mismo commit.
+> - **Laboratorio = batallas y tacticas reales representadas tal cual** (lista `laboratorio_batallas`: tortuga romana, caballo de Troya,
+>   Cannas, Agincourt, Cajamarca, Termopilas). El dueno quiere ver la accion dibujada (monigotes, casas, murallas, escenarios, tramos 3D)
+>   y no mapas y cifras todo el rato. Se escriben SOLO si el motor de largos ya sabe dibujar batallas (formato documentado en `largos/LEEME.md`
+>   o en el motor 3D de `motor/tres/` ya fusionado en main). Si aun no existe ese formato, ese martes los 2 largos del Laboratorio salen de
+>   `laboratorio_reserva_mapas` (motor de mapas de siempre) para que el lunes y el viernes no queden vacios.
+> - **Historias Sin Blanca = cambio de cuerpo con giro propio y premisas de la misma familia** (lista `historias`, en ese orden).
+> - Sonido (dueno 29/11): efectos repetidos pocos y espaciados; muchas flechas o golpes seguidos cansan.
+> - Cuando se acaben las listas, se vuelve a proponer temas como siempre, en el mismo estilo (batallas reales en el Laboratorio).
+
 > **LARGOS MAS LARGOS Y MUCHO MAS ENTRETENIDOS (OBLIGATORIO desde el lote del 24/11, decision del dueno).**
 > Los largos pasan de ~11 a **14-16 min** (mas horas de visualizacion por vista y mas anuncios), pero SOLO si son mucho mas
 > entretenidos: mejores escenas, mas variadas, personajes con vida y cambios de ritmo constantes. Datos nuestros: el largo de HSB

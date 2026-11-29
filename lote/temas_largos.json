@@ -1,0 +1,107 @@
+{
+ "nota": "Temas elegidos por el dueno (29/11) para los largos. La sesion de guiones del martes coge los SIGUIENTES de cada lista, en orden, con ESE id (ya salen 'unico' en lote/originalidad.json). Al escribir uno, se pone \"hecho\": true. Ver la seccion TEMAS DE LOS LARGOS de lote/README.md.",
+ "laboratorio_batallas": [
+  {
+   "id": "lab021",
+   "titulo": "¿Y si te tocara estar dentro de la tortuga romana?",
+   "angulo": "la formación testudo representada con monigotes: cómo se cerraban los escudos, bajo flechas y piedras, hasta llegar al muro",
+   "originalidad": "unico",
+   "motor": "batallas"
+  },
+  {
+   "id": "lab022",
+   "titulo": "¿Y si fueras uno de los soldados escondidos en el caballo de Troya?",
+   "angulo": "el engaño paso a paso con la ciudad dibujada: la playa vacía, el caballo entrando por la puerta y la noche",
+   "originalidad": "unico",
+   "motor": "batallas"
+  },
+  {
+   "id": "lab023",
+   "titulo": "¿Y si te tocara luchar en Cannas contra Aníbal?",
+   "angulo": "la maniobra de tenaza animada con miles de monigotes: el centro que cede y los flancos que cierran",
+   "originalidad": "unico",
+   "motor": "batallas"
+  },
+  {
+   "id": "lab027",
+   "titulo": "¿Y si cargaras a caballo contra los arqueros de Agincourt?",
+   "angulo": "caballeros franceses en el barro contra arcos largos ingleses, con lluvia de flechas animada",
+   "originalidad": "unico",
+   "motor": "batallas"
+  },
+  {
+   "id": "lab031",
+   "titulo": "¿Y si estuvieras con Pizarro en Cajamarca?",
+   "angulo": "168 españoles contra miles en la plaza de Cajamarca, con la ciudad y la emboscada dibujadas",
+   "originalidad": "unico",
+   "motor": "batallas"
+  },
+  {
+   "id": "lab032",
+   "titulo": "¿Y si fueras uno de los 300 en las Termópilas?",
+   "angulo": "el paso estrecho animado: por qué 300 aguantaban a miles y cómo los rodearon",
+   "originalidad": "unico",
+   "motor": "batallas"
+  }
+ ],
+ "laboratorio_reserva_mapas": [
+  {
+   "id": "lab006",
+   "titulo": "¿Y si intentaras conquistar los 5 lugares que ningún imperio pudo?",
+   "angulo": "Etiopía, Afganistán, Araucanía, Suiza y Japón con mapas a escala y por qué fallaron todos",
+   "originalidad": "unico",
+   "motor": "mapas"
+  },
+  {
+   "id": "lab008",
+   "titulo": "¿Y si cavaras un agujero desde tu casa: dónde saldrías?",
+   "angulo": "antípodas de Madrid, CDMX, Bogotá, Buenos Aires y Lima en el globo; casi todos salen al mar",
+   "originalidad": "unico",
+   "motor": "mapas"
+  }
+ ],
+ "historias": [
+  {
+   "id": "his031",
+   "titulo": "Every Midnight You and a Stranger Swap Lives. Tonight She Didn't Swap Back.",
+   "angulo": "a nightly swap with the same stranger until one night she keeps your life",
+   "originalidad": "unico"
+  },
+  {
+   "id": "his028",
+   "titulo": "You Wake Up in a New Body Every Morning. All of Them Know Each Other.",
+   "angulo": "each body belongs to a stranger in the same city and they are all connected to the same secret",
+   "originalidad": "unico"
+  },
+  {
+   "id": "his029",
+   "titulo": "You Swap Bodies With Whoever Touches You Last Before Midnight.",
+   "angulo": "a touch decides whose life you live tomorrow, so you start choosing who touches you",
+   "originalidad": "unico"
+  },
+  {
+   "id": "his030",
+   "titulo": "You Swapped Bodies With Your Boss the Day He Planned to Fire You.",
+   "angulo": "office comedy and stakes: you have one day in his body to save your job and find out why",
+   "originalidad": "unico"
+  },
+  {
+   "id": "his033",
+   "titulo": "You Woke Up in the Body of the Person Who Will Replace You.",
+   "angulo": "you live one day as the person who will take your job, your flat and your friends",
+   "originalidad": "unico"
+  },
+  {
+   "id": "his013",
+   "titulo": "Your New Apartment Came With 9 Rules. Rule 9 Is About You.",
+   "angulo": "rules taped inside a new apartment, each rule is a chapter and the last one is about the narrator",
+   "originalidad": "unico"
+  },
+  {
+   "id": "his014",
+   "titulo": "Everyone Has a Countdown Over Their Head. Yours Hit Zero Yesterday.",
+   "angulo": "your timer reached zero but nothing happened and others start to notice",
+   "originalidad": "unico"
+  }
+ ]
+}
