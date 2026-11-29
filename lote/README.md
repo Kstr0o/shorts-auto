@@ -60,6 +60,12 @@
 >    epic, triumph), sin repetir el mismo en dos tramos seguidos, y un `"sfx"` en el plano cuando la frase nombra un sonido (llaman a la
 >    puerta, llega un mensaje). Laboratorio: `"ambiente"` variado (de el sale la musica) y `"musica": "asombro"` / `"epico"` en los picos.
 >    Las versiones de cada mood y los efectos rotan solos; no hay que elegirlos. Ver `lote/sonido.md`.
+> 5e. **Como lo hacen los canales grandes de video narrado (repaso 29/11):** (1) antes de cada dato, 1-2 frases de **que esta en juego**
+>    (por que importa al protagonista o al espectador); el dato es el premio. (2) Como mucho **2 preguntas abiertas a la vez**, y cada una
+>    se cierra en 3-5 min: nada de promesas que no se cumplen. (3) **Ningun nivel de energia dura mas de 3-4 min:** tras un tramo intenso
+>    (1-2 min) va un respiro corto, y al reves; la musica y el sitio cambian con el. (4) Los primeros 30 s cumplen exactamente lo que
+>    prometen titulo y miniatura. (5) **Guinos que vuelven:** un gesto, frase u objeto del personaje fijo (el Doc, el protagonista) que
+>    reaparece 2-3 veces por video y de un video a otro.
 > 5c. **Escenas de verdad (pedido del dueno 25/11, tras estudiar 5 videos de animacion que enganchan):** HSB se cuenta con
 >    `escena` (sitio completo + personajes + hora + rotulo "SITIO · HORA") y planos `{"t": "escena"}`: el montaje corta cada 2-3 s
 >    alternando general, medio, primer plano y hombro. 8-12 sitios distintos por largo (cambio cada 30-90 s), dialogos cortos con `habla`,
