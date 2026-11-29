@@ -1,0 +1,171 @@
+{
+ "id": "son002_s1_en",
+ "formato": "9:16",
+ "formato_yt": "short",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "titulo": "PRUEBA DE SONIDO (no se sube)",
+ "descripcion": "Muestra interna.",
+ "tags": [
+  "story",
+  "animation"
+ ],
+ "hud": "DAY",
+ "reparto": {
+  "YOU": {
+   "top": "hoodie",
+   "color": "#37c8b4",
+   "head": "none"
+  },
+  "LANDLORD": {
+   "top": "suit",
+   "color": "#5a5a7a",
+   "head": "cap",
+   "headColor": "#24304a"
+  },
+  "BARISTA": {
+   "top": "tshirt",
+   "color": "#c8504a",
+   "head": "ponytail",
+   "headColor": "#3a2014"
+  }
+ },
+ "musica": [
+  [
+   0,
+   "suspense",
+   0.55
+  ],
+  [
+   1,
+   "curious",
+   0.5
+  ],
+  [
+   3,
+   "playful",
+   0.5
+  ],
+  [
+   4,
+   "wonder",
+   0.55
+  ]
+ ],
+ "lineas": [
+  {
+   "texto": "Your landlord knocks at seven a.m. \"Rent is due Friday. Or you're out.\"",
+   "dia": 3,
+   "escena": {
+    "sitio": "casa",
+    "quien": [
+     "you",
+     "landlord"
+    ],
+    "hora": "dia",
+    "extras": 0,
+    "rotulo": "YOUR APARTMENT · 7:02 A.M.",
+    "etiquetas": {
+     "landlord": "THE LANDLORD"
+    }
+   },
+   "marcador": "RENT DUE: 3 DAYS",
+   "habla": "landlord",
+   "planos": [
+    {
+     "t": "escena",
+     "encuadre": "general",
+     "sfx": "knock"
+    },
+    {
+     "t": "escena",
+     "encuadre": "primer",
+     "e": "angry"
+    }
+   ]
+  },
+  {
+   "texto": "You check your account.",
+   "planos": [
+    {
+     "t": "inserto",
+     "obj": "movil",
+     "text": "BALANCE|$41.07",
+     "from": "BANK"
+    }
+   ]
+  },
+  {
+   "texto": "Then you notice it. Every coin you touch doubles overnight.",
+   "planos": [
+    {
+     "t": "cartel",
+     "l1": "EVERY COIN",
+     "l2": "x2",
+     "l3": "OVERNIGHT",
+     "color": "#ffd23f"
+    }
+   ]
+  },
+  {
+   "texto": "At the cafe, you pay with one quarter. The barista frowns. \"That's weird. My drawer is full.\"",
+   "escena": {
+    "sitio": "cafeteria",
+    "quien": [
+     "you",
+     "barista"
+    ],
+    "hora": "dia",
+    "extras": 4,
+    "rotulo": "THE CAFE · 9:15 A.M."
+   },
+   "marcador": "SAVINGS: $41",
+   "habla": "barista",
+   "planos": [
+    {
+     "t": "escena"
+    },
+    {
+     "t": "escena",
+     "encuadre": "hombro",
+     "e": "confused",
+     "sfx": "cash"
+    }
+   ]
+  },
+  {
+   "texto": "By Thursday night, rent isn't the problem anymore.",
+   "escena": {
+    "sitio": "dormitorio",
+    "quien": [
+     "you"
+    ],
+    "hora": "noche",
+    "extras": 0,
+    "rotulo": "THURSDAY · 11:40 P.M.",
+    "poses": {
+     "you": "think"
+    }
+   },
+   "marcador": "SAVINGS: $10,496",
+   "dia": 5,
+   "planos": [
+    {
+     "t": "escena",
+     "encuadre": "medio",
+     "e": "shocked"
+    }
+   ]
+  },
+  {
+   "texto": "Full story on the channel.",
+   "planos": [
+    {
+     "t": "outro",
+     "l1": "FULL STORY",
+     "l2": "ON THE CHANNEL"
+    }
+   ]
+  }
+ ]
+}

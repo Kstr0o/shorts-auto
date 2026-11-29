@@ -55,6 +55,11 @@
 > 5b. **Fondos que acompanen la emocion (pedido del dueno 24/11):** nada de un solo color todo el video. Laboratorio: `"lugar"` (cielo, casa, clase,
 >    parque, ciudad, laboratorio, espacio, playa) y `"ambiente"` (alegre, calido, fiesta, fresco, misterio, tension) segun el momento. HSB: escenarios
 >    variados y `"lugar"` en los planos `face` (ver `historias/LEEME.md`); momentos alegres con sitios luminosos, no siempre la noche roja.
+> 5d. **Sonido que acompane la emocion (pedido del dueno 28/11: "siempre usas la misma musica de tension"):** HSB: `"musica"` con
+>    al menos 6 moods distintos por largo (tension, suspense, mystery, dark, sad, warm, calm, hopeful, wonder, curious, playful, action,
+>    epic, triumph), sin repetir el mismo en dos tramos seguidos, y un `"sfx"` en el plano cuando la frase nombra un sonido (llaman a la
+>    puerta, llega un mensaje). Laboratorio: `"ambiente"` variado (de el sale la musica) y `"musica": "asombro"` / `"epico"` en los picos.
+>    Las versiones de cada mood y los efectos rotan solos; no hay que elegirlos. Ver `lote/sonido.md`.
 > 5c. **Escenas de verdad (pedido del dueno 25/11, tras estudiar 5 videos de animacion que enganchan):** HSB se cuenta con
 >    `escena` (sitio completo + personajes + hora + rotulo "SITIO · HORA") y planos `{"t": "escena"}`: el montaje corta cada 2-3 s
 >    alternando general, medio, primer plano y hombro. 8-12 sitios distintos por largo (cambio cada 30-90 s), dialogos cortos con `habla`,
