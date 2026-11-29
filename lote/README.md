@@ -111,6 +111,11 @@
 > **Y si (Laboratorio y Mad Maybe Lab):**
 > - Cada escena lleva `"dibujo"`: una linea con lo que se ve ("El prota apoya la mano en la sarten y luego se mira la ampolla").
 >   Primero se escribe el dibujo de la frase y despues las capas que lo hacen.
+>   - **Cada escena en SU sitio (pedido del dueno 29/11: "no el fondo azul repetitivo").** La primera capa es
+>     `{"t": "escenario", "lugar": "...", "hora": "dia|tarde|noche"}` con el sitio donde pasa la frase: `cocina`, `salon`, `dormitorio`, `bano`,
+>     `calle`, `parque`, `playa`, `hospital`, `laboratorio`, `oficina`, `clase`. El suelo esta en y=1300 (pies del prota en 1330-1400).
+>     Cambia de sitio cuando cambia lo que pasa (4 sitios distintos o mas por Short) y usa la hora para el paso del tiempo.
+>     El fondo liso (`cielo`) solo vale si el tema ES ese fondo (espacio con `planeta`, fondo del `mar`, plano tecnico con `cuadricula`).
 > - Piezas para la accion (en `motor/lab.py`):
 >   - `prota` con poses `brazo`: `mira_mano`, `boca` (come o se tapa la boca), `cabeza`, `tripa`, `arriba` (los dos brazos), `agarra`
 >     (coge algo delante), ademas de `abajo`, `saluda`, `taza`, `apunta`, `frente`; `herida`: `mano` (quemadura con ampollas), `tobillo`, `lengua`;

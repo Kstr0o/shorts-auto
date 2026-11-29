@@ -1788,3 +1788,158 @@ def olor(c, p, t, idi):
 
 
 PIEZAS.update({'objeto': objeto, 'fuego': fuego, 'cocina': cocina, 'golpe': golpe, 'senal': senal, 'olor': olor})
+
+
+# ---------- escenarios: cada escena pasa en SU sitio, no en el fondo azul de siempre (pedido del dueno 29/11) ----------
+
+_SUELO= 1300
+
+
+def _ventana(x, y, w, h, hora):
+    cielo_= {'dia': '#8fd3ff', 'tarde': '#ffb37a', 'noche': '#16224f'}[hora]
+    g= (f'<rect x="{x - 14}" y="{y - 14}" width="{w + 28}" height="{h + 28}" rx="10" fill="#f4f1e6"/><rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{cielo_}"/>')
+    if hora == 'noche':
+        g+= f'<circle cx="{x + w * 0.7:.0f}" cy="{y + h * 0.3:.0f}" r="{w * 0.12:.0f}" fill="#fff6c9"/>' + ''.join(
+            f'<circle cx="{x + w * fx:.0f}" cy="{y + h * fy:.0f}" r="4" fill="#fff"/>' for fx, fy in ((.2, .2), (.35, .6), (.5, .25), (.85, .7), (.15, .8)))
+    else:
+        g+= (f'<circle cx="{x + w * 0.72:.0f}" cy="{y + h * 0.3:.0f}" r="{w * 0.13:.0f}" fill="{"#fff3a8" if hora == "dia" else "#ff7a45"}"/>'
+             f'<ellipse cx="{x + w * 0.3:.0f}" cy="{y + h * 0.62:.0f}" rx="{w * 0.2:.0f}" ry="{h * 0.07:.0f}" fill="#fff" opacity="0.85"/>')
+    return g + (f'<rect x="{x + w / 2 - 6:.0f}" y="{y}" width="12" height="{h}" fill="#f4f1e6"/><rect x="{x}" y="{y + h / 2 - 6:.0f}" width="{w}" height="12" fill="#f4f1e6"/>')
+
+
+def _interior(pared, zocalo, suelo, suelo2, hora, tablas=True):
+    g= (f'<rect width="{W}" height="{_SUELO}" fill="{pared}"/><rect y="{_SUELO - 46}" width="{W}" height="46" fill="{zocalo}"/>'
+        f'<rect y="{_SUELO}" width="{W}" height="{H - _SUELO}" fill="{suelo}"/>')
+    if tablas:
+        for i in range(1, 6):
+            g+= f'<rect y="{_SUELO + i * 110}" width="{W}" height="6" fill="{suelo2}"/>'
+    else:
+        for ix in range(9):
+            for iy in range(6):
+                if (ix + iy) % 2:
+                    g+= f'<rect x="{ix * 120}" y="{_SUELO + iy * 110}" width="120" height="110" fill="{suelo2}"/>'
+    return g
+
+
+def _planta(x, y, e=1.0):
+    return (f'<g transform="translate({x} {y}) scale({e})"><rect x="-46" y="-90" width="92" height="90" rx="12" fill="#c9683f"/>'
+            '<ellipse cx="-40" cy="-170" rx="34" ry="86" fill="#3fae6a" transform="rotate(-22 -40 -170)"/>'
+            '<ellipse cx="40" cy="-170" rx="34" ry="86" fill="#3fae6a" transform="rotate(22 40 -170)"/><ellipse cx="0" cy="-200" rx="34" ry="100" fill="#58c783"/></g>')
+
+
+def escenario(c, p, t, idi):
+    """Sitio completo donde pasa la escena (va la PRIMERA capa; el suelo esta en y=1300, los pies del prota en ~1340-1400).
+    lugar: cocina, salon, dormitorio, bano, calle, parque, hospital, laboratorio, oficina, clase, playa.
+    hora: dia, tarde o noche (cambia la luz de la ventana o el cielo y oscurece el sitio)."""
+    lugar, hora= c.get('lugar', 'salon'), c.get('hora', 'dia')
+    if hora not in ('dia', 'tarde', 'noche'):
+        hora= 'dia'
+    g= ''
+    if lugar == 'cocina':
+        g= _interior('#ffe9c7', '#e8c48f', '#f4f4f6', '#d9d9e2', hora, tablas=False)
+        for y in range(760, 1000, 60):
+            for x in range(0, W, 60):
+                g+= f'<rect x="{x + 3}" y="{y + 3}" width="54" height="54" rx="6" fill="#fff8ea"/>'
+        for x in (40, 300, 800):
+            g+= f'<rect x="{x}" y="470" width="240" height="250" rx="14" fill="#ff9f6b"/><rect x="{x + 100}" y="670" width="40" height="14" rx="7" fill="#b85c2e"/>'
+        g+= _ventana(580, 500, 190, 200, hora)
+        g+= (f'<rect x="0" y="1000" width="{W}" height="34" fill="#8c93a8"/><rect x="0" y="1034" width="{W}" height="{_SUELO - 1034}" fill="#ffb07c"/>'
+             + ''.join(f'<rect x="{x}" y="1070" width="230" height="190" rx="12" fill="#ff9f6b"/><rect x="{x + 95}" y="1090" width="40" height="14" rx="7" fill="#b85c2e"/>' for x in (30, 290, 550, 810))
+             + '<rect x="60" y="800" width="170" height="200" rx="16" fill="#e9eef7"/><rect x="80" y="822" width="130" height="90" rx="8" fill="#33405e"/>')
+    elif lugar == 'salon':
+        g= _interior('#f7dcc0', '#d9b58c', '#c98d5a', '#b57a48', hora)
+        g+= _ventana(120, 520, 300, 330, hora)
+        g+= ('<rect x="640" y="540" width="300" height="220" rx="8" fill="#fff8ea"/><rect x="660" y="560" width="260" height="180" fill="#8fc7a8"/>'
+             '<polygon points="660,740 760,620 830,700 880,650 920,740" fill="#4f9e78"/>'
+             f'<rect x="560" y="{_SUELO - 250}" width="470" height="210" rx="40" fill="#5b7fd6"/><rect x="530" y="{_SUELO - 190}" width="70" height="160" rx="30" fill="#4a6cc0"/>'
+             f'<rect x="990" y="{_SUELO - 190}" width="70" height="160" rx="30" fill="#4a6cc0"/><rect x="600" y="{_SUELO - 150}" width="390" height="70" rx="26" fill="#7396ea"/>'
+             + _planta(110, _SUELO - 20, 1.2))
+    elif lugar == 'dormitorio':
+        g= _interior('#d9d3f2', '#b3a9dd', '#c98d5a', '#b57a48', hora)
+        g+= _ventana(650, 520, 300, 330, hora)
+        g+= (f'<rect x="40" y="{_SUELO - 330}" width="60" height="330" rx="16" fill="#8a5a3c"/><rect x="60" y="{_SUELO - 190}" width="560" height="150" rx="24" fill="#f4f1e6"/>'
+             f'<rect x="250" y="{_SUELO - 200}" width="380" height="160" rx="24" fill="#6f8fe6"/><rect x="100" y="{_SUELO - 250}" width="150" height="80" rx="30" fill="#ffffff"/>'
+             f'<rect x="60" y="{_SUELO - 50}" width="560" height="30" fill="#8a5a3c"/>'
+             f'<rect x="700" y="{_SUELO - 170}" width="180" height="170" rx="12" fill="#a8703f"/><rect x="760" y="{_SUELO - 300}" width="60" height="130" fill="#ffe08a"/>'
+             f'<polygon points="730,{_SUELO - 300} 850,{_SUELO - 300} 820,{_SUELO - 380} 760,{_SUELO - 380}" fill="#ffcf4a"/>')
+    elif lugar == 'bano':
+        g= _interior('#cfeef2', '#9fd6de', '#eef3f7', '#cfdbe6', hora, tablas=False)
+        for y in range(900, _SUELO - 46, 80):
+            g+= f'<rect y="{y}" width="{W}" height="5" fill="#b4e0e6"/>'
+        g+= ('<rect x="140" y="520" width="260" height="320" rx="130" fill="#e9fbff" stroke="#f4f1e6" stroke-width="18"/>'
+             f'<rect x="150" y="{_SUELO - 330}" width="240" height="60" rx="20" fill="#ffffff"/><rect x="250" y="{_SUELO - 270}" width="40" height="270" fill="#e3e9f2"/>'
+             f'<rect x="560" y="{_SUELO - 250}" width="470" height="250" rx="50" fill="#ffffff"/><rect x="590" y="{_SUELO - 230}" width="410" height="60" rx="30" fill="#bfe9f5"/>')
+    elif lugar in ('calle', 'parque', 'playa'):
+        a, b= {'dia': ('#6ec6ff', '#d4f1ff'), 'tarde': ('#ff8f5a', '#ffe0a3'), 'noche': ('#0b1238', '#2a3a7a')}[hora]
+        g= (f'<defs><linearGradient id="ge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{a}"/><stop offset="1" stop-color="{b}"/></linearGradient></defs>'
+            f'<rect width="{W}" height="{H}" fill="url(#ge)"/>')
+        g+= (f'<circle cx="840" cy="560" r="80" fill="{"#fff6c9" if hora == "noche" else ("#ff7a45" if hora == "tarde" else "#fff3a8")}"/>')
+        if hora != 'noche':
+            for nx, ny in ((180, 620), (620, 520)):
+                dx= (t * 14 + nx) % (W + 300) - 150
+                g+= f'<ellipse cx="{dx:.0f}" cy="{ny}" rx="110" ry="38" fill="#fff" opacity="0.9"/><ellipse cx="{dx + 70:.0f}" cy="{ny - 26}" rx="70" ry="34" fill="#fff" opacity="0.9"/>'
+        if lugar == 'calle':
+            r= random.Random(3)
+            x= -30
+            while x < W:
+                an, al= r.choice([200, 250, 300]), r.uniform(380, 640)
+                k= r.choice(['#ff9f6b', '#f2c96b', '#5fb7a6', '#e9776b', '#7d9be6'])
+                g+= f'<rect x="{x}" y="{_SUELO - 80 - al:.0f}" width="{an}" height="{al + 80:.0f}" fill="{k}"/>'
+                for fy in range(int(al // 110)):
+                    for fx in range(an // 80):
+                        on= hora == 'noche' and r.random() < 0.5
+                        g+= f'<rect x="{x + 24 + fx * 76}" y="{_SUELO - 50 - al + fy * 110:.0f}" width="44" height="64" rx="6" fill="{"#ffe08a" if on else ("#27345e" if hora == "noche" else "#eaf6ff")}"/>'
+                x+= an + 10
+            g+= (f'<rect y="{_SUELO - 80}" width="{W}" height="110" fill="#c9cddb"/><rect y="{_SUELO + 30}" width="{W}" height="{H - _SUELO}" fill="#4a5068"/>'
+                 + ''.join(f'<rect x="{x}" y="{_SUELO + 250}" width="120" height="16" rx="8" fill="#ffd60a"/>' for x in range(30, W, 230))
+                 + f'<rect x="930" y="{_SUELO - 520}" width="16" height="470" fill="#33405e"/><ellipse cx="900" cy="{_SUELO - 520}" rx="50" ry="16" fill="{"#fff6c9" if hora == "noche" else "#33405e"}"/>')
+        elif lugar == 'parque':
+            g+= (f'<ellipse cx="200" cy="{_SUELO + 40}" rx="700" ry="220" fill="#6fcf7f"/><ellipse cx="900" cy="{_SUELO + 60}" rx="700" ry="200" fill="#58bf6c"/>'
+                 f'<rect y="{_SUELO}" width="{W}" height="{H - _SUELO}" fill="#58bf6c"/>')
+            for tx, te in ((150, 1.0), (900, 0.8)):
+                g+= (f'<rect x="{tx - 22}" y="{_SUELO - 330 * te:.0f}" width="44" height="{330 * te:.0f}" fill="#8a5a3c"/>'
+                     f'<circle cx="{tx}" cy="{_SUELO - 400 * te:.0f}" r="{150 * te:.0f}" fill="#3fae6a"/><circle cx="{tx - 70 * te:.0f}" cy="{_SUELO - 330 * te:.0f}" r="{100 * te:.0f}" fill="#4cc06f"/>')
+            g+= f'<rect x="-50" y="{_SUELO + 150}" width="{W + 100}" height="150" rx="60" fill="#e8d3a6" transform="rotate(-3 540 {_SUELO + 200})"/>'
+        else:
+            g+= (f'<rect y="{_SUELO - 190}" width="{W}" height="200" fill="#2f9fe0"/>'
+                 + ''.join(f'<ellipse cx="{(x + t * 30) % (W + 200) - 100:.0f}" cy="{_SUELO - 150 + (x % 3) * 40}" rx="80" ry="8" fill="#fff" opacity="0.7"/>' for x in range(0, W + 200, 240))
+                 + f'<rect y="{_SUELO}" width="{W}" height="{H - _SUELO}" fill="#f2d89a"/><ellipse cx="540" cy="{_SUELO + 10}" rx="800" ry="50" fill="#f2d89a"/>'
+                 f'<rect x="180" y="{_SUELO - 330}" width="14" height="360" fill="#8a5a3c"/><path d="M20,{_SUELO - 320} Q187,{_SUELO - 520} 354,{_SUELO - 320} Z" fill="#ff5a5f"/>')
+    elif lugar == 'hospital':
+        g= _interior('#e3f4f1', '#a8d8d0', '#eef3f7', '#d5e0ea', hora, tablas=False)
+        g+= _ventana(90, 520, 260, 300, hora)
+        g+= ('<rect x="470" y="520" width="120" height="120" rx="20" fill="#ffffff"/><rect x="515" y="540" width="30" height="80" fill="#ff5a5f"/><rect x="490" y="565" width="80" height="30" fill="#ff5a5f"/>'
+             f'<rect x="600" y="{_SUELO - 200}" width="440" height="60" rx="16" fill="#ffffff"/><rect x="600" y="{_SUELO - 150}" width="440" height="60" fill="#8fd3ff"/>'
+             f'<rect x="1000" y="{_SUELO - 330}" width="40" height="330" rx="12" fill="#9fb0d8"/><rect x="610" y="{_SUELO - 90}" width="24" height="90" fill="#9fb0d8"/>'
+             f'<rect x="890" y="{_SUELO - 250}" width="120" height="60" rx="26" fill="#ffffff"/>'
+             f'<rect x="700" y="520" width="12" height="{_SUELO - 720}" fill="#9fb0d8"/><rect x="672" y="520" width="68" height="110" rx="14" fill="#bfe9f5"/>')
+    elif lugar == 'laboratorio':
+        g= _interior('#1d2a55', '#16204a', '#2b3a6e', '#243262', hora)
+        g+= (f'<rect x="60" y="560" width="420" height="260" rx="14" fill="#0c1838" stroke="#3d5bb0" stroke-width="8"/>'
+             + ''.join(f'<rect x="{100 + i * 60}" y="{760 - h}" width="36" height="{h}" fill="#35e0c2"/>' for i, h in enumerate((60, 110, 80, 150, 120, 170)))
+             + f'<rect x="560" y="{_SUELO - 260}" width="480" height="30" rx="10" fill="#9fb0d8"/><rect x="590" y="{_SUELO - 230}" width="30" height="230" fill="#6f7fa8"/><rect x="980" y="{_SUELO - 230}" width="30" height="230" fill="#6f7fa8"/>'
+             + ''.join(f'<path d="M{x},{_SUELO - 400} h40 v60 l40,80 h-120 l40,-80 Z" fill="#dff3ff" opacity="0.9"/><path d="M{x - 28},{_SUELO - 290} l-12,30 h120 l-12,-30 Z" fill="{k}"/>'
+                       for x, k in ((660, '#35e0c2'), (860, '#ff9f43'))))
+    elif lugar == 'oficina':
+        g= _interior('#dfe6f5', '#b4c0dc', '#8f9ab8', '#808bab', hora)
+        g+= _ventana(90, 500, 420, 330, hora)
+        g+= (f'<rect x="520" y="{_SUELO - 260}" width="520" height="34" rx="10" fill="#a8703f"/><rect x="560" y="{_SUELO - 226}" width="30" height="226" fill="#8a5a3c"/>'
+             f'<rect x="970" y="{_SUELO - 226}" width="30" height="226" fill="#8a5a3c"/><rect x="660" y="{_SUELO - 470}" width="260" height="170" rx="12" fill="#33405e"/>'
+             f'<rect x="676" y="{_SUELO - 454}" width="228" height="138" fill="#8fd3ff"/><rect x="775" y="{_SUELO - 300}" width="30" height="40" fill="#33405e"/>'
+             + _planta(120, _SUELO - 20, 1.1))
+    elif lugar == 'clase':
+        g= _interior('#f6e7c4', '#dcc592', '#c98d5a', '#b57a48', hora)
+        g+= ('<rect x="120" y="520" width="840" height="380" rx="12" fill="#8a5a3c"/><rect x="144" y="544" width="792" height="332" fill="#2f6b4f"/>'
+             '<path d="M200,640 h260 M200,710 h380 M200,780 h200" stroke="#f4f1e6" stroke-width="10" stroke-linecap="round" opacity="0.8"/>'
+             f'<rect x="620" y="{_SUELO - 220}" width="380" height="30" rx="10" fill="#a8703f"/><rect x="650" y="{_SUELO - 190}" width="26" height="190" fill="#8a5a3c"/><rect x="944" y="{_SUELO - 190}" width="26" height="190" fill="#8a5a3c"/>')
+    else:
+        g= _interior('#f7dcc0', '#d9b58c', '#c98d5a', '#b57a48', hora)
+    if hora == 'noche' and lugar not in ('laboratorio',):
+        g+= f'<rect width="{W}" height="{H}" fill="#0a1230" opacity="{0.38 if lugar in ("calle", "parque", "playa") else 0.3}"/>'
+    elif hora == 'tarde':
+        g+= f'<rect width="{W}" height="{H}" fill="#ff8a3c" opacity="0.12"/>'
+    return g
+
+
+LUGARES_ESC= ('cocina', 'salon', 'dormitorio', 'bano', 'calle', 'parque', 'playa', 'hospital', 'laboratorio', 'oficina', 'clase')
+PIEZAS.update({'escenario': escenario})

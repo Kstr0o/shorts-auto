@@ -3,6 +3,7 @@
 Uso: python3 motor/literal.py episodios/ysiNNN.json [...]
 Avisa cuando:
   - la escena no trae "dibujo" (una linea con lo que se ve: quien, que hace, con que objeto y que consecuencia);
+  - la escena no pasa en ningun sitio (falta la capa "escenario" y se queda el fondo azul liso);
   - la escena solo tiene decorado o rotulos (mesa, sirena, cartel, chip, texto...) y nada que haga la accion;
   - la frase nombra algo concreto (mano, fuego, sarten, comer, tobillo...) y la escena no tiene nada que lo muestre.
 Sale con codigo 1 si hay avisos.
@@ -14,6 +15,9 @@ import unicodedata
 
 DECORADO= {'mesa', 'sirena', 'hud', 'cartel', 'texto', 'chip', 'polvo', 'lluvia', 'ciudad', 'cuadricula', 'luces', 'bocadillo',
            'interrogacion', 'cruz', 'flecha', 'encuesta', 'suelo', 'nube', 'muro'}
+
+# piezas que ya son un sitio completo (o un fondo propio del tema: espacio, mar, mapa tecnico...)
+SITIOS= {'escenario', 'planeta', 'sol', 'mar', 'paisaje', 'sala', 'celda', 'ciudad', 'cuadricula', 'carretera', 'calzada', 'luna'}
 
 # palabra de la frase -> alguna de estas cosas tiene que estar en la escena (tipo de pieza, pose 'brazo', 'herida' o emoji de 'objeto'/'lleva')
 PISTAS= [
@@ -68,7 +72,9 @@ def avisos(ep):
         frase= _txt(esc.get('texto', ''), 'es') + ' ' + _txt(esc.get('texto', ''), 'en')
         if not str(esc.get('dibujo', '')).strip():
             out.append(f'escena {i + 1}: falta "dibujo" (que se ve: quien, que hace, con que, que le pasa)')
-        if not (cosas - DECORADO):
+        if not (cosas & SITIOS):
+            out.append(f'escena {i + 1}: falta el sitio (primera capa {{"t": "escenario", "lugar": ..., "hora": ...}}); nada de fondo azul liso')
+        if not (cosas - DECORADO - {'escenario'}):
             out.append(f'escena {i + 1}: solo decorado/rotulos ({", ".join(sorted(cosas))}); dibuja la accion de la frase')
         fn= _norm(frase)
         for pat, quiere in PISTAS:

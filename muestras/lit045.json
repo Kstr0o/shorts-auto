@@ -43,11 +43,16 @@
    "fondo": "lab",
    "capas": [
     {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "dia"
+    },
+    {
      "t": "prota",
      "ropa": "turquesa",
      "pelo": "#3a2a4a",
      "x": 540,
-     "y": 1340,
+     "y": 1400,
      "brazo": "arriba",
      "cara": "sonrie"
     },
@@ -93,7 +98,6 @@
      "superpower."
     ]
    },
-   "cielo": "noche",
    "cam": {
     "z": [
      1.0,
@@ -105,6 +109,11 @@
   {
    "fondo": "lab",
    "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "dia"
+    },
     {
      "t": "mesa",
      "x": 540,
@@ -125,7 +134,7 @@
      "ropa": "turquesa",
      "pelo": "#3a2a4a",
      "x": 430,
-     "y": 1340,
+     "y": 1400,
      "brazo": "boca",
      "lleva": "🥪",
      "tam_lleva": 110,
@@ -176,12 +185,16 @@
      "chewing."
     ]
    },
-   "cielo": "noche",
    "dibujo": "El prota desayunando un bocadillo, se muerde la lengua (sangra) y sigue masticando tan tranquilo."
   },
   {
    "fondo": "lab",
    "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "tarde"
+    },
     {
      "t": "cocina",
      "x": 700,
@@ -193,7 +206,7 @@
      "ropa": "turquesa",
      "pelo": "#3a2a4a",
      "x": 360,
-     "y": 1340,
+     "y": 1400,
      "brazo": "agarra",
      "cara": "normal",
      "sale": 0.5
@@ -203,7 +216,7 @@
      "ropa": "turquesa",
      "pelo": "#3a2a4a",
      "x": 360,
-     "y": 1340,
+     "y": 1400,
      "brazo": "mira_mano",
      "herida": "mano",
      "cara": "sorpresa",
@@ -244,7 +257,6 @@
      "blister."
     ]
    },
-   "cielo": "noche",
    "dibujo": "El prota apoya la mano en la sarten al fuego; luego se mira la mano con una ampolla, sorprendido.",
    "cam": {
     "z": {
@@ -271,6 +283,11 @@
    "fondo": "lab",
    "capas": [
     {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
      "t": "prota",
      "ropa": "turquesa",
      "pelo": "#3a2a4a",
@@ -278,7 +295,7 @@
       260,
       780
      ],
-     "y": 1340,
+     "y": 1330,
      "cara": "normal",
      "mira": 1,
      "herida": "tobillo",
@@ -343,12 +360,16 @@
      "more."
     ]
    },
-   "cielo": "noche",
    "dibujo": "El prota camina con el tobillo hinchado y rojo, tan normal; se ve el hueso roto."
   },
   {
    "fondo": "lab",
    "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
     {
      "t": "texto",
      "texto": {
@@ -367,7 +388,8 @@
      "escala": 0.75,
      "organos": [
       "cerebro"
-     ]
+     ],
+     "color": "#6f8fe6"
     },
     {
      "t": "fuego",
@@ -421,18 +443,22 @@
      "off"
     ]
    },
-   "cielo": "noche",
    "dibujo": "Un cuerpo: la senal del dolor sale de la mano hacia el cerebro y se corta a mitad de camino (el gen la apaga)."
   },
   {
    "fondo": "lab",
    "capas": [
     {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
      "t": "prota",
      "ropa": "turquesa",
      "pelo": "#3a2a4a",
      "x": 360,
-     "y": 1340,
+     "y": 1400,
      "cara": "triste",
      "herida": "tobillo",
      "brazo": "abajo"
@@ -509,45 +535,44 @@
      "smell."
     ]
    },
-   "cielo": "noche",
    "dibujo": "El prota lleno de tiritas y moratones, triste; a su lado una pizza cuyo olor no le llega (olor tachado)."
   },
   {
    "fondo": "lab",
    "capas": [
     {
-     "t": "sirena",
-     "y": 1000
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "noche"
     },
     {
-     "t": "fuego",
-     "x": 780,
-     "y": 1380,
-     "ancho": 220,
-     "alto": 240
+     "t": "cocina",
+     "x": 720,
+     "y": 1080,
+     "calor": 1.0
     },
     {
      "t": "prota",
      "ropa": "turquesa",
      "pelo": "#3a2a4a",
      "x": 360,
-     "y": 1340,
+     "y": 1400,
      "brazo": "arriba",
      "cara": "miedo",
      "suda": true
     },
     {
      "t": "golpe",
-     "x": 620,
-     "y": 1120,
+     "x": 600,
+     "y": 1010,
      "r": 55,
      "en": 0.15
     },
     {
      "t": "objeto",
      "e": "🚨",
-     "x": 800,
-     "y": 880,
+     "x": 860,
+     "y": 800,
      "tam": 150,
      "anim": "late",
      "sombra": false
@@ -577,18 +602,22 @@
      "alive."
     ]
    },
-   "cielo": "noche",
-   "dibujo": "El prota quita la mano del fuego a tiempo porque suena la alarma del dolor."
+   "dibujo": "En la cocina, el prota aparta las manos de la sarten al rojo a tiempo: suena la alarma del dolor."
   },
   {
    "fondo": "lab",
    "capas": [
     {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "tarde"
+    },
+    {
      "t": "prota",
      "ropa": "turquesa",
      "pelo": "#3a2a4a",
      "x": 480,
-     "y": 1340,
+     "y": 1400,
      "brazo": "cabeza",
      "cara": "triste",
      "herida": "tobillo"
@@ -631,7 +660,6 @@
      "feeling"
     ]
    },
-   "cielo": "noche",
    "dibujo": "El prota se da un golpe en el pie y le duele (y eso es bueno); vuelve la pregunta."
   }
  ],
