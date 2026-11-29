@@ -418,6 +418,37 @@ def efectos(total, sr, cortes, capitulos, sem=1, pops=(), suaves=()):
     return out
 
 
+# ---------------------------------------------------------------- mezcla para los Shorts
+DE_TONO= {'misterio': 'misterio', 'humor': 'jugueton', 'energia': 'animado', 'drama': 'tension'}   # campo "tono_voz" del episodio
+
+
+def mezclar_short(voz, sr, cortes, ident, animo='curioso'):
+    """Voz de un Short + cama de musica + barridos flojos en los cambios de escena. Devuelve el audio mezclado.
+    La voz manda: musica 20 dB por debajo mientras se habla. A partir del 55 % del video entra otra version del mismo animo
+    (un Short de 40-60 s con un solo bucle se hace plano). cortes: segundos donde empieza cada escena (sin la primera)."""
+    n= len(voz)
+    total= n / sr
+    sem= semilla(ident)
+    tramos= [(0.0, animo)]
+    medio= [c for c in cortes if 0.5 * total < c < 0.75 * total]
+    if total > 30 and medio:
+        tramos.append((medio[0], animo))
+    mus= musica(total, sr, tramos, sem)[:n]
+    mus= np.pad(mus, (0, n - len(mus)))
+    v= np.abs(voz)
+    k= int(0.3 * sr)
+    ven= np.convolve(v, np.ones(k) / k, mode='same')
+    duck= 1.0 - 0.55 * np.clip(ven / (ven.max() or 1) * 4, 0, 1)
+    hablada= voz[v > 0.02]
+    nivel= float(np.sqrt(np.mean(hablada ** 2))) if len(hablada) > sr else 0.1
+    fx= efectos(total, sr, [], [], sem + 1, (), cortes)[:n]
+    fx= np.pad(fx, (0, n - len(fx)))
+    f= min(n, int(0.5 * sr))
+    mus[n - f:]*= np.linspace(1, 0, f)
+    mezcla= voz + nivel * 10 ** (-20 / 20) / 0.2 * 2.2 * mus * duck + nivel * 0.9 * fx
+    return np.clip(mezcla / max(1.0, np.abs(mezcla).max() / 0.97), -1, 1).astype(np.float32)
+
+
 # ---------------------------------------------------------------- escuchar
 def _muestra(ruta, sr=32000, seg=7.0):
     import wave

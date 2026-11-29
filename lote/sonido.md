@@ -73,4 +73,8 @@ Escuchar todas: `python3 motor/sonido.py muestra todas.wav`.
 
 ## Shorts diarios (Broke Toons, Mad Maybe Lab y Laboratorio, `motor/render.py`)
 
-Hoy van solo con la voz, sin música ni efectos. `motor/sonido.py` ya sirve para ponerles una cama suave y barridos si se decide.
+Desde el 29/11 llevan cama de música y barridos flojos en los cambios de escena, con la misma biblioteca (`sonido.mezclar_short`).
+El ánimo sale del campo `"musica"` del episodio (`curioso`, `jugueton`, `animado`, `calido`, `calma`, `asombro`, `misterio`, `tension`,
+`epico`, `triste`) o, si no está, del `tono_voz` (misterio → misterio, humor → juguetón, energia → animado, drama → tensión); sin nada,
+los «Y si» van en `curioso` y las historias en `jugueton`. `"musica": false` deja el episodio solo con voz. A partir de la mitad entra
+otra versión del mismo ánimo. Lo ya renderizado no cambia.

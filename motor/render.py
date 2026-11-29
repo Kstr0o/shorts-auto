@@ -19,6 +19,7 @@ import anima
 import doodle
 import fondos
 import lab
+import sonido
 import voz
 from personajes import personaje
 import personajes
@@ -315,6 +316,15 @@ def render(ruta_ep, dir_salida, idioma):
         except voz.VozFallo as e:
             print(f'voz fallo ({e}); pruebo la siguiente', flush=True)
     audio= np.clip(np.concatenate(pista), -1, 1)
+    # musica de fondo y barridos (29/11, pedido del dueno): animo del campo "musica" o del tono de voz; "musica": false lo quita.
+    # Sintetizado en motor/sonido.py (sin pistas de terceros). El sonido nunca tira el video: si falla, sale solo con la voz.
+    if ep.get('musica', True) is not False and os.environ.get('SHORT_SONIDO', '1') != '0':
+        try:
+            animo= ep.get('musica') if ep.get('musica') in sonido.ANIMOS else sonido.DE_TONO.get(ep.get('tono_voz'), 'curioso' if ep.get('serie') == 'ysi' else 'jugueton')
+            audio= sonido.mezclar_short(audio.astype(np.float32), sr, [e['ini'] for e in escenas[1:]], base, animo)
+            print(f'SONIDO {base}: {animo}', flush=True)
+        except Exception as ex:
+            print('sonido: fallo, sigue solo con la voz:', ex, flush=True)
     wav_total= os.path.join(tmp, 'audio.wav')
     with wave.open(wav_total, 'wb') as w:
         w.setnchannels(1)

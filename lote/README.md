@@ -59,6 +59,8 @@
 >    al menos 6 moods distintos por largo (tension, suspense, mystery, dark, sad, warm, calm, hopeful, wonder, curious, playful, action,
 >    epic, triumph), sin repetir el mismo en dos tramos seguidos, y un `"sfx"` en el plano cuando la frase nombra un sonido (llaman a la
 >    puerta, llega un mensaje). Laboratorio: `"ambiente"` variado (de el sale la musica) y `"musica": "asombro"` / `"epico"` en los picos.
+>    **Shorts diarios:** `"musica"` en el episodio con el animo que pida el tema (curioso, jugueton, animado, calido, calma, asombro,
+>    misterio, tension, epico, triste); no pongas siempre el mismo.
 >    Las versiones de cada mood y los efectos rotan solos; no hay que elegirlos. Ver `lote/sonido.md`.
 > 5e. **Como lo hacen los canales grandes de video narrado (repaso 29/11):** (1) antes de cada dato, 1-2 frases de **que esta en juego**
 >    (por que importa al protagonista o al espectador); el dato es el premio. (2) Como mucho **2 preguntas abiertas a la vez**, y cada una
