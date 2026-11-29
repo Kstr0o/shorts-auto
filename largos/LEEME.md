@@ -18,6 +18,9 @@ Cada semana van **dos** largos (lunes y viernes). Para cada uno, con id `labNNN`
 El lote los programa el **lunes y el viernes a las 18:00** (Madrid) y los anzuelos **después**: ese día a las 22:00 y los dos días siguientes a las 16:30.
 Si un JSON no pasa la validación, ese vídeo se salta y se avisa en el log. Probar antes: `python3 motor/largo_mapas.py --validar largos/labNNN_es.json`.
 
+> **Dibujos literales (desde el lote del 1/12, pedido del dueno):** el tipo de escena de cada frase ensena lo que dice esa frase.
+> Ver "DIBUJOS QUE CUENTAN LO QUE DICE LA FRASE" en `lote/README.md`.
+
 ## Tema
 
 Siempre dentro del nicho del canal: «¿Y si...?» de ciencia, geografía, historia o datos que se cuente con **mapas a escala,
