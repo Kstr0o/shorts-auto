@@ -180,13 +180,15 @@ def _tramo(mood, dur, sr, sem, version, transporte=0):
     out= np.zeros(n, dtype=np.float32)
     tiempo= 60 / V['bpm']
     largo= 4 * tiempo * V['compases']
-    capas= set(V['capas'])
+    fijas, extra= set(V['capas'][:-1]), V['capas'][-1]      # la ultima capa entra y sale: un tramo largo no es un bucle identico
     orden= [int(x) for x in rng.permutation(4)]
     perc= {k: _golpe(k, sr, rng) for k in ('bombo', 'latido', 'shaker', 'palmas', 'aro', 'tic', 'tac')}
     raiz= V['raiz'] + transporte
     for ci, cs in enumerate(np.arange(0, dur, largo)):
         grado, tipo= V['prog'][ci % len(V['prog'])]
         tonos= [raiz + grado + x for x in ((0, 3, 7) if tipo == 'm' else (0, 4, 7))]
+        bloque= ci // (len(V['prog']) * 2)                  # cada 8 acordes (~20-40 s) cambia lo que suena
+        capas= fijas | ({extra} if bloque % 2 == 0 else set()) | ({'campana'} if bloque % 3 == 2 else set())
         cuatro= tonos + [tonos[0] + 12]
         i0= int(cs * sr)
         ln= int(min(largo + 1.2, dur + 2.0 - cs) * sr)
@@ -283,10 +285,16 @@ def musica(total, sr, tramos, sem=0):
         y= _tramo(mood, t1 - t0 + 1.5, sr, sem * 131 + i, sem + k, TRANSPORTE[(sem // 3 + i) % len(TRANSPORTE)])
         y= y[:int((t1 - t0 + 1.5) * sr)]
         f= min(len(y) // 2, int(1.5 * sr))
-        y[:f]*= np.sin(np.linspace(0, np.pi / 2, f)) ** 2
+        f0= f if i else int(0.2 * sr)                       # el video arranca con la musica ya arriba (gancho), sin subida lenta
+        y[:f0]*= np.sin(np.linspace(0, np.pi / 2, f0)) ** 2
         y[len(y) - f:]*= np.cos(np.linspace(0, np.pi / 2, f)) ** 2
         y/= (np.sqrt(np.mean(y ** 2)) or 1) * 8           # todos los tramos al mismo volumen medio
         _pon(out, y, int((t0 - (0.75 if i else 0)) * sr))
+    # hueco en la zona de la voz (1,2-3,5 kHz, -5 dB): se entiende mejor sin tener que bajar mas la musica
+    esp= np.fft.rfft(out)
+    fr= np.fft.rfftfreq(len(out), 1 / sr)
+    esp[(fr > 1200) & (fr < 3500)]*= 0.56
+    out= np.fft.irfft(esp, len(out)).astype(np.float32)
     out*= 0.2 / (np.sqrt(np.mean(out ** 2)) or 1)        # volumen medio fijo (la mezcla la baja y la aparta de la voz)
     return np.clip(out, -1.5, 1.5)
 
@@ -379,7 +387,7 @@ IMPACTOS= ['grave', 'caida', 'tambor', 'aspira', 'piano', 'campana']
 TOQUES= ['pop', 'burbuja', 'madera', 'clic', 'gota', 'dos', 'ding']
 
 
-def efectos(total, sr, cortes, capitulos, sem=1, pops=()):
+def efectos(total, sr, cortes, capitulos, sem=1, pops=(), suaves=()):
     """Barrido en cada cambio de escena, golpe al empezar cada capitulo y toque cuando aparece un texto o una cifra.
     Cada video usa una "paleta" (2 barridos, 2 golpes y 3 toques de los de arriba, segun su numero) y los va alternando
     con otro tono cada vez: dentro de un video suena coherente y de un video a otro cambia."""
@@ -389,9 +397,15 @@ def efectos(total, sr, cortes, capitulos, sem=1, pops=()):
     def paleta(lista, cuantos, salto):
         return [lista[(sem * salto + j * (len(lista) // cuantos or 1)) % len(lista)] for j in range(cuantos)]
     pb, pi, pt= paleta(BARRIDOS, 2, 1), paleta(IMPACTOS, 2, 1), paleta(TOQUES, 3, 1)
+    # barrido fuerte solo donde cambia el sitio o el ambiente (cortes); en el resto de cambios de escena (suaves), uno flojo
+    # cada dos: un efecto en cada corte cansa y deja de significar algo
     for k, c in enumerate(cortes):
         y= _barrido(pb[k % 2 if k % 5 else 0], sr, rng, 0.85 + 0.3 * rng.random())
         _pon(out, y, int(c * sr) - len(y) // 2, 0.5)
+    for k, c in enumerate(suaves):
+        if k % 2 == 0:
+            y= _barrido('corto' if k % 4 else 'aire', sr, rng, 0.9 + 0.3 * rng.random())
+            _pon(out, y, int(c * sr) - len(y) // 2, 0.22)
     for k, c in enumerate(capitulos):
         _pon(out, _impacto(pi[k % 2], sr, rng, 0.92 + 0.16 * rng.random()), int(c * sr), 0.9)
     ult= None

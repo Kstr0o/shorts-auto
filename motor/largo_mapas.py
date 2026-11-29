@@ -1353,7 +1353,7 @@ def pinta_presentador(ctx, W, H, lt, gt, hablando, gesto='habla', lado=-1):
 
 
 # ---------------------------------------------------------------- sonido (generado aqui: sin licencias)
-def mezclar_sonido(wav, total, cortes, capitulos, semilla=0, pops=(), silencios=(), tramos=None):
+def mezclar_sonido(wav, total, cortes, capitulos, semilla=0, pops=(), silencios=(), tramos=None, suaves=()):
     """Voz + musica (baja y que se aparta cuando se habla) + efectos, en el mismo wav.
     silencios: segundos de una revelacion; la musica se corta 1,2 s antes y vuelve despues (contraste).
     tramos: [(segundo, animo)] para la musica; la version de cada animo y los efectos rotan con la semilla (motor/sonido.py)."""
@@ -1372,9 +1372,13 @@ def mezclar_sonido(wav, total, cortes, capitulos, semilla=0, pops=(), silencios=
     for c in silencios:
         a, b= int(max(0, c - 1.2) * sr), int(min(n / sr, c + 0.6) * sr)
         duck[a:b]= 0.0
-    fx= sonido.efectos(n / sr, sr, cortes, capitulos, semilla + 1, pops)[:n]
+    fx= sonido.efectos(n / sr, sr, cortes, capitulos, semilla + 1, pops, suaves)[:n]
     fx= np.pad(fx, (0, n - len(fx)))
-    mezcla= voz + 0.10 * mus * duck + 0.09 * fx
+    # musica 20 dB por debajo de la voz (medida solo donde se habla) y otros 7 dB menos mientras suena la voz
+    hablada= voz[np.abs(voz) > 0.02]
+    nivel= float(np.sqrt(np.mean(hablada ** 2))) if len(hablada) > sr else 0.1
+    g_mus= nivel * 10 ** (-20 / 20) / 0.2 * 2.2            # mus sale con volumen medio 0,2; x2,2 compensa el apartado bajo la voz
+    mezcla= voz + g_mus * mus * duck + 0.09 * fx
     mezcla= np.clip(mezcla / max(1.0, np.abs(mezcla).max() / 0.95), -1, 1)
     with wave.open(wav, 'wb') as w:
         w.setnchannels(1)
@@ -1458,8 +1462,10 @@ def construir(guion, dir_salida, sin_voz=False, hasta=None, fotos=None):
                 animo= b.get('musica') or sonido.DE_AMBIENTE.get(amb_b, 'curioso')
                 if b.get('musica') or b.get('capitulo') or not tramos or (animo != tramos[-1][1] and ini - tramos[-1][0] > 20):
                     tramos.append((ini, animo))
-            mezclar_sonido(wav, total, [e['ini'] for e in escenas[1:]], caps_t, semilla=sonido.semilla(base),
-                           pops=pops, silencios=silencios, tramos=tramos)
+            fuertes= [e['ini'] for a, e in zip(escenas, escenas[1:]) if (a['lugar'], a['amb']) != (e['lugar'], e['amb'])]
+            suaves= [e['ini'] for e in escenas[1:] if e['ini'] not in fuertes]
+            mezclar_sonido(wav, total, fuertes, caps_t, semilla=sonido.semilla(base),
+                           pops=pops, silencios=silencios, tramos=tramos, suaves=suaves)
         except Exception as ex:  # el sonido nunca tira el video: sale solo con la voz
             print('sonido: fallo, sigue solo con la voz:', ex, flush=True)
     if hasta:

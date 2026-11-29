@@ -25,6 +25,18 @@ Cada vídeo tiene un número que sale de su id (`lab005` → 40, `lab005_s2` →
 No hay azar de verdad ni memoria guardada: el mismo guion da siempre el mismo sonido y dos vídeos seguidos nunca empiezan igual.
 Funciona en GitHub Actions sin IA.
 
+## Reglas de mezcla (29/11, sacadas de cómo sonorizan los canales grandes de vídeo narrado)
+
+- La voz manda: la música va unos 20 dB por debajo mientras se habla y sube sola en las pausas; además lleva un hueco en la zona
+  de la voz (1,2-3,5 kHz) para que se entienda sin bajarla más.
+- El vídeo arranca con la música ya arriba (gancho), sin subida lenta.
+- La música cambia cuando cambia la emoción, no por reloj; y dentro de un tramo largo entran y salen instrumentos cada 20-40 s
+  para que no sea un bucle idéntico.
+- Silencio justo antes de la revelación (0,7 s) y vuelve con el golpe: carteles en Historias, `"silencio": true` en el Laboratorio.
+- Efectos solo donde pasa algo (cambio de sitio, cifra, objeto, revelación), no en cada corte; nunca el mismo dos veces seguidas
+  y cada uno con otro tono. Los sonidos de dibujos animados (boing, scratch) solo si el guion los pide.
+- El ambiente de un sitio suena bajo y continuo mientras dure el sitio, sin cortarse en cada plano.
+
 ## Laboratorio del Y Si: largos y sus anzuelos (`motor/sonido.py`)
 
 | Ánimo | Versiones | Sale del ambiente | Para qué |
