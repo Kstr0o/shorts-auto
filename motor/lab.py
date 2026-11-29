@@ -836,10 +836,22 @@ def fotograma(esc, tl, dur, idi='es'):
 
 # ---------- piezas del formato "cuento" (un Y si contado como historia, con protagonista) ----------
 
+# poses de accion del prota: codo y mano derecha (relativos a los pies)
+_MANO= {'mira_mano': ((200, -300), (165, -470)), 'boca': ((165, -270), (55, -420)), 'cabeza': ((210, -420), (110, -590)),
+        'tripa': ((150, -230), (40, -280)), 'arriba': ((160, -420), (176, -575)), 'agarra': ((180, -300), (250, -360))}
+_HAND_RESTO= {'abajo': (123, -190), 'saluda': (178, -500), 'taza': (66, -400), 'apunta': (220, -430), 'frente': (232, -330)}
+
+
 def prota(c, p, t, idi):
-    """Personaje plano con cara; (x, y) son los pies. 'sin_cara' (0..1) le borra la cara y deja un interrogante."""
+    """Personaje plano con cara; (x, y) son los pies. 'sin_cara' (0..1) le borra la cara y deja un interrogante.
+    brazo: abajo, saluda, taza, apunta, frente y las poses de accion mira_mano (se mira la mano), boca (come o se tapa la boca),
+    cabeza (mano a la cabeza), tripa (mano a la tripa), arriba (los dos brazos arriba), agarra (coge algo delante).
+    herida: mano (quemadura con ampollas), tobillo (hinchado y rojo), lengua (mordida, sangra). suda: gotas de sudor.
+    lleva: emoji que sujeta en la mano derecha ("🍳", "📱", "🔑"...), tam_lleva su tamano. tiembla: la mano tiembla."""
     ropa, pelo, piel= col(c.get('ropa', 'turquesa')), col(c.get('pelo', '#3a2a4a')), col(c.get('piel', 'piel'))
     cara, mira= c.get('cara', 'normal'), c.get('mira', 0)
+    if c.get('brazo') == 'mira_mano' and 'mira' not in c:
+        mira= 1
     sc= max(0.0, min(1.0, c.get('sin_cara', 0)))
     f= c.get('x', 0) * 0.013
     quieto= c.get('quieto')
@@ -857,9 +869,40 @@ def prota(c, p, t, idi):
         bd= f'<line x1="98" y1="{-345 + dy:.1f}" x2="205" y2="{-420 + dy:.1f}" stroke="{ropa}" stroke-width="46" stroke-linecap="round"/><circle cx="220" cy="{-430 + dy:.1f}" r="26" fill="{piel}"/>'
     elif brazo == 'frente':
         bd= f'<line x1="98" y1="{-345 + dy:.1f}" x2="215" y2="{-330 + dy:.1f}" stroke="{ropa}" stroke-width="46" stroke-linecap="round"/><circle cx="232" cy="{-330 + dy:.1f}" r="26" fill="{piel}"/>'
+    elif brazo in _MANO:
+        # poses de accion: la mano derecha va a un sitio concreto (mirarse la mano, a la boca, a la cabeza, a la tripa...)
+        (cx_, cy_), (hx_, hy_)= _MANO[brazo]
+        tb= 6 * math.sin(t * 7) if brazo == 'mira_mano' and c.get('tiembla') else 0
+        bd= (f'<path d="M98,{-345 + dy:.1f} L{cx_},{cy_ + dy:.1f} L{hx_ + tb:.1f},{hy_ + dy:.1f}" fill="none" stroke="{ropa}" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>'
+              f'<circle cx="{hx_ + tb:.1f}" cy="{hy_ + dy:.1f}" r="27" fill="{piel}"/>')
+        if brazo == 'arriba':
+            bi= (f'<path d="M-98,{-345 + dy:.1f} L-160,{-420 + dy:.1f} L-175,{-560 + dy:.1f}" fill="none" stroke="{ropa}" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>'
+                 f'<circle cx="-176" cy="{-575 + dy:.1f}" r="27" fill="{piel}"/>')
     else:
         bd= f'<line x1="98" y1="{-345 + dy:.1f}" x2="122" y2="{-205 + dy:.1f}" stroke="{ropa}" stroke-width="46" stroke-linecap="round"/><circle cx="123" cy="{-190 + dy:.1f}" r="24" fill="{piel}"/>'
+    hx, hy0= _MANO.get(brazo, (None, _HAND_RESTO.get(brazo, (123, -190))))[1]
+    hy0+= dy
+    herida= c.get('herida')
+    if herida == 'tobillo':
+        # tobillo hinchado y rojo, con rayas de golpe
+        g+= ('<ellipse cx="-36" cy="-48" rx="44" ry="34" fill="#ff5a5f"/><ellipse cx="-36" cy="-48" rx="28" ry="20" fill="#c9303a" opacity="0.6"/>'
+             + ''.join(f'<line x1="{-36 + 58 * math.cos(a):.1f}" y1="{-48 + 46 * math.sin(a):.1f}" x2="{-36 + 84 * math.cos(a):.1f}" '
+                       f'y2="{-48 + 68 * math.sin(a):.1f}" stroke="#ff5a5f" stroke-width="8" stroke-linecap="round" opacity="{0.5 + 0.5 * math.sin(t * 8 + a):.2f}"/>'
+                       for a in (-2.6, -1.9, 3.0, 2.4)))
     g+= bi + bd + f'<rect x="-105" y="{-400 + dy:.1f}" width="210" height="{270 - dy:.1f}" rx="70" fill="{ropa}"/>'
+    if herida == 'mano':
+        # quemadura en la mano derecha: rojo, ampollas y calor que sale
+        g+= (f'<circle cx="{hx:.1f}" cy="{hy0:.1f}" r="30" fill="#ff5a5f"/><circle cx="{hx - 9:.1f}" cy="{hy0 - 8:.1f}" r="10" fill="#fff4e0"/>'
+             f'<circle cx="{hx + 10:.1f}" cy="{hy0 + 6:.1f}" r="7" fill="#fff4e0"/>')
+        for i in (-1, 0, 1):
+            ox= hx + i * 22
+            ph= (t * 1.4 + i * 0.33) % 1
+            g+= (f'<path d="M{ox:.1f},{hy0 - 40 - 50 * ph:.1f} q10,-14 0,-28 q-10,-14 0,-28" fill="none" stroke="#ff9f43" stroke-width="6" '
+                 f'stroke-linecap="round" opacity="{0.8 * (1 - ph):.2f}"/>')
+    lleva= c.get('lleva')
+    if lleva:
+        # objeto (emoji) en la mano derecha
+        g+= _emoji(hx + 30, hy0 + 20, lleva, c.get('tam_lleva', 120))
     hy= -485 + dy * 1.4
     if c.get('largo'):
         g+= f'<rect x="-122" y="{hy - 40:.1f}" width="244" height="190" rx="60" fill="{pelo}"/>'
@@ -888,6 +931,13 @@ def prota(c, p, t, idi):
         cs+= f'<ellipse cx="0" cy="{by + 4:.1f}" rx="15" ry="{20 if cara == "sorpresa" else 13}" fill="#1b2340"/>'
     else:
         cs+= f'<line x1="-18" y1="{by:.1f}" x2="18" y2="{by:.1f}" stroke="#1b2340" stroke-width="8" stroke-linecap="round"/>'
+    if c.get('herida') == 'lengua':
+        cs+= (f'<path d="M-18,{by + 2:.1f} Q-20,{by + 46:.1f} 0,{by + 48:.1f} Q20,{by + 46:.1f} 18,{by + 2:.1f} Z" fill="#ff5a5f"/>'
+              f'<circle cx="6" cy="{by + 58 + (t * 40) % 50:.1f}" r="7" fill="#c9303a"/>')
+    if c.get('suda'):
+        for i, lado in enumerate((-1, 1)):
+            ph= (t * 0.9 + i * 0.5) % 1
+            cs+= f'<path d="M{lado * 112:.1f},{hy - 40 + 60 * ph:.1f} q-9,16 0,22 q9,-6 0,-22 Z" fill="#8fd3ff" opacity="{1 - ph:.2f}"/>'
     g+= f'<g opacity="{1 - sc:.2f}">{cs}</g>'
     if sc > 0.02:
         g+= f'<g opacity="{sc:.2f}">{_txt(0, hy + 58, "?", 150, "gris")}</g>'
@@ -1615,3 +1665,281 @@ def amortiguador(c, p, t, idi):
 
 
 PIEZAS.update({'turismo': turismo, 'suspension': suspension, 'amortiguador': amortiguador})
+
+
+# ---------- piezas de accion: dibujan LITERALMENTE lo que dice la frase (pedido del dueno 29/11) ----------
+# Regla: si la frase dice "apoyas la mano en la sarten", sale el prota con la mano en la sarten y el fuego, no una mesa.
+
+def _emoji(x, y, s, tam, rot=0):
+    return (f'<text x="{x:.1f}" y="{y:.1f}" font-family="Noto Color Emoji" font-size="{tam:.1f}" text-anchor="middle" '
+            f'transform="rotate({rot:.1f} {x:.1f} {y - tam * 0.35:.1f})">{s}</text>')
+
+
+def objeto(c, p, t, idi):
+    """Cualquier cosa del guion como emoji grande: "e" (o "texto") es el emoji ("🍳", "🦴", "🔥", "🍕", "🧊", "💊"...).
+    anim: flota (por defecto), bote, gira, late, tiembla o quieto. 'tam' en px (por defecto 220)."""
+    x, y, tam= c.get('x', 540), c.get('y', 900), c.get('tam', 220)
+    a, rot, e= c.get('anim', 'flota'), c.get('rot', 0), 1.0
+    if a == 'flota':
+        y+= 10 * math.sin(t * 2.2 + x * 0.01)
+    elif a == 'bote':
+        y-= 60 * abs(math.sin(t * 3.2))
+    elif a == 'gira':
+        rot+= t * 90
+    elif a == 'late':
+        e= 1 + 0.08 * max(0.0, math.sin(t * 7)) ** 2
+    elif a == 'tiembla':
+        x+= 6 * math.sin(t * 40)
+    s= str(c.get('e', c.get('texto', '❓')))
+    g= _emoji(0, tam * 0.35, s, tam, 0)
+    if c.get('sombra', True):
+        g= f'<ellipse cx="0" cy="{tam * 0.55:.1f}" rx="{tam * 0.32:.1f}" ry="{tam * 0.07:.1f}" fill="#000" opacity="0.25"/>' + g
+    return _girado(x, y, rot, e, g)
+
+
+def fuego(c, p, t, idi):
+    """Llamas animadas con base en (x, y). 'ancho' y 'alto' en px; 'v' (0..1) las enciende o apaga."""
+    x, y, an, al= c.get('x', 540), c.get('y', 1200), c.get('ancho', 220), c.get('alto', 260)
+    v= max(0.0, min(1.0, c.get('v', 1.0)))
+    if v <= 0.01:
+        return ''
+    g= ''
+    for k, (col_, fa) in enumerate((('#ff5a1f', 1.0), ('#ff9f43', 0.72), ('#ffd60a', 0.45))):
+        n= 5
+        d= f'M{x - an / 2 * fa:.1f},{y:.1f} '
+        for i in range(n):
+            px= x - an / 2 * fa + an * fa * (i + 0.5) / n
+            h= al * fa * v * (0.65 + 0.35 * math.sin(t * (7 + i) + i * 1.7 + k)) * (1 - abs(i - (n - 1) / 2) / n)
+            d+= f'Q{px - an * fa / n / 2:.1f},{y - h * 0.5:.1f} {px:.1f},{y - h:.1f} Q{px + an * fa / n / 2:.1f},{y - h * 0.5:.1f} {px + an * fa / n / 2:.1f},{y - 10:.1f} '
+        d+= f'L{x + an / 2 * fa:.1f},{y:.1f} Z'
+        g+= f'<path d="{d}" fill="{col_}"/>'
+    return f'<ellipse cx="{x}" cy="{y}" rx="{an * 0.9:.1f}" ry="{al * 0.5:.1f}" fill="#ff9f43" opacity="{0.12 * v:.2f}"/>' + g
+
+
+def cocina(c, p, t, idi):
+    """Fogon con sarten encima (x, y = centro de la sarten). 'fuego' (0..1) enciende el fuego; 'calor' (0..1) pone la sarten al rojo y
+    saca ondas de calor; 'dentro' es un emoji que va en la sarten ("🍳", "🥩")."""
+    x, y, e= c.get('x', 540), c.get('y', 1150), c.get('escala', 1.0)
+    cal= max(0.0, min(1.0, c.get('calor', 0.6)))
+    g= ('<rect x="-300" y="60" width="600" height="300" rx="20" fill="#cfd6e6"/><rect x="-300" y="60" width="600" height="40" rx="12" fill="#9fb0d8"/>'
+        '<circle cx="-180" cy="230" r="26" fill="#4a4a58"/><circle cx="-100" cy="230" r="26" fill="#4a4a58"/>'
+        '<rect x="-200" y="40" width="400" height="26" rx="8" fill="#2a2a36"/>')
+    g+= fuego({'x': 0, 'y': 46, 'ancho': 300, 'alto': 110, 'v': c.get('fuego', 1.0)}, p, t, idi)
+    rojo= f'rgb({int(58 + 197 * cal)},{int(58 + 32 * cal)},{int(70 - 10 * cal)})'
+    g+= (f'<rect x="200" y="-14" width="230" height="30" rx="14" fill="#2a2a36"/><ellipse cx="0" cy="0" rx="210" ry="56" fill="{rojo}"/>'
+         f'<ellipse cx="0" cy="-8" rx="180" ry="40" fill="#1e1e28"/>')
+    if c.get('dentro'):
+        g+= _emoji(0, 20, c['dentro'], 110)
+    for i in range(3):
+        ph= (t * 0.8 + i / 3) % 1
+        ox= -100 + i * 100
+        g+= (f'<path d="M{ox},{-50 - 160 * ph:.1f} q22,-26 0,-52 q-22,-26 0,-52" fill="none" stroke="{"#ff9f43" if cal > 0.5 else "#dfe6f5"}" '
+             f'stroke-width="9" stroke-linecap="round" opacity="{(0.3 + 0.6 * cal) * (1 - ph):.2f}"/>')
+    return _girado(x, y, 0, e, g)
+
+
+def golpe(c, p, t, idi):
+    """Rayas de golpe o dolor alrededor de (x, y). 'tachado' pone una cruz encima (el dolor que NO llega). 'color' rojo por defecto."""
+    x, y, r= c.get('x', 540), c.get('y', 900), c.get('r', 90)
+    k= col(c.get('color', 'rojo'))
+    lat= 1 + 0.15 * math.sin(t * 10)
+    g= ''
+    for i in range(8):
+        a= i * math.pi / 4 + 0.2
+        g+= (f'<line x1="{x + r * math.cos(a):.1f}" y1="{y + r * math.sin(a):.1f}" x2="{x + r * 1.6 * lat * math.cos(a):.1f}" '
+             f'y2="{y + r * 1.6 * lat * math.sin(a):.1f}" stroke="{k}" stroke-width="12" stroke-linecap="round"/>')
+    pts= ' '.join(f'{x + (r * 0.75 if j % 2 else r * 0.35) * math.cos(j * math.pi / 6):.1f},{y + (r * 0.75 if j % 2 else r * 0.35) * math.sin(j * math.pi / 6):.1f}' for j in range(12))
+    g+= f'<polygon points="{pts}" fill="{k}" opacity="0.85"/>'
+    if c.get('tachado'):
+        g= f'<g opacity="0.45">{g}</g>' + cruz({'x': x, 'y': y, 'r': r * 1.2, 'color': 'blanco', 'grosor': 18}, p, t, idi)
+    return g
+
+
+def senal(c, p, t, idi):
+    """Senal nerviosa (o de lo que sea) que viaja de (x1, y1) a (x2, y2) por una linea a trazos. 'corta' (0..1) la para en ese punto
+    con una cruz roja: el aviso que no llega."""
+    x1, y1, x2, y2= c.get('x1', 300), c.get('y1', 1300), c.get('x2', 540), c.get('y2', 600)
+    k= col(c.get('color', 'amarillo'))
+    corta= c.get('corta')
+    g= f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{k}" stroke-width="10" stroke-dasharray="18 14" opacity="0.5"/>'
+    fin= corta if corta is not None else 1.0
+    for i in range(3):
+        q= ((t * 0.7 + i / 3) % 1) * fin
+        g+= f'<circle cx="{x1 + (x2 - x1) * q:.1f}" cy="{y1 + (y2 - y1) * q:.1f}" r="18" fill="{k}"/>'
+    if corta is not None:
+        cx, cy= x1 + (x2 - x1) * corta, y1 + (y2 - y1) * corta
+        g+= cruz({'x': cx, 'y': cy, 'r': 40, 'color': 'rojo', 'grosor': 16}, p, t, idi)
+    return g
+
+
+def olor(c, p, t, idi):
+    """Ondas de olor que suben desde (x, y). 'tachado' las cruza (no se huele)."""
+    x, y= c.get('x', 540), c.get('y', 1000)
+    k= col(c.get('color', '#b8f28a'))
+    g= ''
+    for i in (-1, 0, 1):
+        ph= (t * 0.6 + (i + 1) / 3) % 1
+        ox= x + i * 60
+        g+= (f'<path d="M{ox},{y - 220 * ph:.1f} q30,-30 0,-60 q-30,-30 0,-60 q30,-30 0,-60" fill="none" stroke="{k}" stroke-width="11" '
+             f'stroke-linecap="round" opacity="{0.9 * (1 - ph):.2f}"/>')
+    if c.get('tachado'):
+        g+= cruz({'x': x, 'y': y - 150, 'r': 90, 'color': 'rojo', 'grosor': 20}, p, t, idi)
+    return g
+
+
+PIEZAS.update({'objeto': objeto, 'fuego': fuego, 'cocina': cocina, 'golpe': golpe, 'senal': senal, 'olor': olor})
+
+
+# ---------- escenarios: cada escena pasa en SU sitio, no en el fondo azul de siempre (pedido del dueno 29/11) ----------
+
+_SUELO= 1300
+
+
+def _ventana(x, y, w, h, hora):
+    cielo_= {'dia': '#8fd3ff', 'tarde': '#ffb37a', 'noche': '#16224f'}[hora]
+    g= (f'<rect x="{x - 14}" y="{y - 14}" width="{w + 28}" height="{h + 28}" rx="10" fill="#f4f1e6"/><rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{cielo_}"/>')
+    if hora == 'noche':
+        g+= f'<circle cx="{x + w * 0.7:.0f}" cy="{y + h * 0.3:.0f}" r="{w * 0.12:.0f}" fill="#fff6c9"/>' + ''.join(
+            f'<circle cx="{x + w * fx:.0f}" cy="{y + h * fy:.0f}" r="4" fill="#fff"/>' for fx, fy in ((.2, .2), (.35, .6), (.5, .25), (.85, .7), (.15, .8)))
+    else:
+        g+= (f'<circle cx="{x + w * 0.72:.0f}" cy="{y + h * 0.3:.0f}" r="{w * 0.13:.0f}" fill="{"#fff3a8" if hora == "dia" else "#ff7a45"}"/>'
+             f'<ellipse cx="{x + w * 0.3:.0f}" cy="{y + h * 0.62:.0f}" rx="{w * 0.2:.0f}" ry="{h * 0.07:.0f}" fill="#fff" opacity="0.85"/>')
+    return g + (f'<rect x="{x + w / 2 - 6:.0f}" y="{y}" width="12" height="{h}" fill="#f4f1e6"/><rect x="{x}" y="{y + h / 2 - 6:.0f}" width="{w}" height="12" fill="#f4f1e6"/>')
+
+
+def _interior(pared, zocalo, suelo, suelo2, hora, tablas=True):
+    g= (f'<rect width="{W}" height="{_SUELO}" fill="{pared}"/><rect y="{_SUELO - 46}" width="{W}" height="46" fill="{zocalo}"/>'
+        f'<rect y="{_SUELO}" width="{W}" height="{H - _SUELO}" fill="{suelo}"/>')
+    if tablas:
+        for i in range(1, 6):
+            g+= f'<rect y="{_SUELO + i * 110}" width="{W}" height="6" fill="{suelo2}"/>'
+    else:
+        for ix in range(9):
+            for iy in range(6):
+                if (ix + iy) % 2:
+                    g+= f'<rect x="{ix * 120}" y="{_SUELO + iy * 110}" width="120" height="110" fill="{suelo2}"/>'
+    return g
+
+
+def _planta(x, y, e=1.0):
+    return (f'<g transform="translate({x} {y}) scale({e})"><rect x="-46" y="-90" width="92" height="90" rx="12" fill="#c9683f"/>'
+            '<ellipse cx="-40" cy="-170" rx="34" ry="86" fill="#3fae6a" transform="rotate(-22 -40 -170)"/>'
+            '<ellipse cx="40" cy="-170" rx="34" ry="86" fill="#3fae6a" transform="rotate(22 40 -170)"/><ellipse cx="0" cy="-200" rx="34" ry="100" fill="#58c783"/></g>')
+
+
+def escenario(c, p, t, idi):
+    """Sitio completo donde pasa la escena (va la PRIMERA capa; el suelo esta en y=1300, los pies del prota en ~1340-1400).
+    lugar: cocina, salon, dormitorio, bano, calle, parque, hospital, laboratorio, oficina, clase, playa.
+    hora: dia, tarde o noche (cambia la luz de la ventana o el cielo y oscurece el sitio)."""
+    lugar, hora= c.get('lugar', 'salon'), c.get('hora', 'dia')
+    if hora not in ('dia', 'tarde', 'noche'):
+        hora= 'dia'
+    g= ''
+    if lugar == 'cocina':
+        g= _interior('#ffe9c7', '#e8c48f', '#f4f4f6', '#d9d9e2', hora, tablas=False)
+        for y in range(760, 1000, 60):
+            for x in range(0, W, 60):
+                g+= f'<rect x="{x + 3}" y="{y + 3}" width="54" height="54" rx="6" fill="#fff8ea"/>'
+        for x in (40, 300, 800):
+            g+= f'<rect x="{x}" y="470" width="240" height="250" rx="14" fill="#ff9f6b"/><rect x="{x + 100}" y="670" width="40" height="14" rx="7" fill="#b85c2e"/>'
+        g+= _ventana(580, 500, 190, 200, hora)
+        g+= (f'<rect x="0" y="1000" width="{W}" height="34" fill="#8c93a8"/><rect x="0" y="1034" width="{W}" height="{_SUELO - 1034}" fill="#ffb07c"/>'
+             + ''.join(f'<rect x="{x}" y="1070" width="230" height="190" rx="12" fill="#ff9f6b"/><rect x="{x + 95}" y="1090" width="40" height="14" rx="7" fill="#b85c2e"/>' for x in (30, 290, 550, 810))
+             + '<rect x="60" y="800" width="170" height="200" rx="16" fill="#e9eef7"/><rect x="80" y="822" width="130" height="90" rx="8" fill="#33405e"/>')
+    elif lugar == 'salon':
+        g= _interior('#f7dcc0', '#d9b58c', '#c98d5a', '#b57a48', hora)
+        g+= _ventana(120, 520, 300, 330, hora)
+        g+= ('<rect x="640" y="540" width="300" height="220" rx="8" fill="#fff8ea"/><rect x="660" y="560" width="260" height="180" fill="#8fc7a8"/>'
+             '<polygon points="660,740 760,620 830,700 880,650 920,740" fill="#4f9e78"/>'
+             f'<rect x="560" y="{_SUELO - 250}" width="470" height="210" rx="40" fill="#5b7fd6"/><rect x="530" y="{_SUELO - 190}" width="70" height="160" rx="30" fill="#4a6cc0"/>'
+             f'<rect x="990" y="{_SUELO - 190}" width="70" height="160" rx="30" fill="#4a6cc0"/><rect x="600" y="{_SUELO - 150}" width="390" height="70" rx="26" fill="#7396ea"/>'
+             + _planta(110, _SUELO - 20, 1.2))
+    elif lugar == 'dormitorio':
+        g= _interior('#d9d3f2', '#b3a9dd', '#c98d5a', '#b57a48', hora)
+        g+= _ventana(650, 520, 300, 330, hora)
+        g+= (f'<rect x="40" y="{_SUELO - 330}" width="60" height="330" rx="16" fill="#8a5a3c"/><rect x="60" y="{_SUELO - 190}" width="560" height="150" rx="24" fill="#f4f1e6"/>'
+             f'<rect x="250" y="{_SUELO - 200}" width="380" height="160" rx="24" fill="#6f8fe6"/><rect x="100" y="{_SUELO - 250}" width="150" height="80" rx="30" fill="#ffffff"/>'
+             f'<rect x="60" y="{_SUELO - 50}" width="560" height="30" fill="#8a5a3c"/>'
+             f'<rect x="700" y="{_SUELO - 170}" width="180" height="170" rx="12" fill="#a8703f"/><rect x="760" y="{_SUELO - 300}" width="60" height="130" fill="#ffe08a"/>'
+             f'<polygon points="730,{_SUELO - 300} 850,{_SUELO - 300} 820,{_SUELO - 380} 760,{_SUELO - 380}" fill="#ffcf4a"/>')
+    elif lugar == 'bano':
+        g= _interior('#cfeef2', '#9fd6de', '#eef3f7', '#cfdbe6', hora, tablas=False)
+        for y in range(900, _SUELO - 46, 80):
+            g+= f'<rect y="{y}" width="{W}" height="5" fill="#b4e0e6"/>'
+        g+= ('<rect x="140" y="520" width="260" height="320" rx="130" fill="#e9fbff" stroke="#f4f1e6" stroke-width="18"/>'
+             f'<rect x="150" y="{_SUELO - 330}" width="240" height="60" rx="20" fill="#ffffff"/><rect x="250" y="{_SUELO - 270}" width="40" height="270" fill="#e3e9f2"/>'
+             f'<rect x="560" y="{_SUELO - 250}" width="470" height="250" rx="50" fill="#ffffff"/><rect x="590" y="{_SUELO - 230}" width="410" height="60" rx="30" fill="#bfe9f5"/>')
+    elif lugar in ('calle', 'parque', 'playa'):
+        a, b= {'dia': ('#6ec6ff', '#d4f1ff'), 'tarde': ('#ff8f5a', '#ffe0a3'), 'noche': ('#0b1238', '#2a3a7a')}[hora]
+        g= (f'<defs><linearGradient id="ge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{a}"/><stop offset="1" stop-color="{b}"/></linearGradient></defs>'
+            f'<rect width="{W}" height="{H}" fill="url(#ge)"/>')
+        g+= (f'<circle cx="840" cy="560" r="80" fill="{"#fff6c9" if hora == "noche" else ("#ff7a45" if hora == "tarde" else "#fff3a8")}"/>')
+        if hora != 'noche':
+            for nx, ny in ((180, 620), (620, 520)):
+                dx= (t * 14 + nx) % (W + 300) - 150
+                g+= f'<ellipse cx="{dx:.0f}" cy="{ny}" rx="110" ry="38" fill="#fff" opacity="0.9"/><ellipse cx="{dx + 70:.0f}" cy="{ny - 26}" rx="70" ry="34" fill="#fff" opacity="0.9"/>'
+        if lugar == 'calle':
+            r= random.Random(3)
+            x= -30
+            while x < W:
+                an, al= r.choice([200, 250, 300]), r.uniform(380, 640)
+                k= r.choice(['#ff9f6b', '#f2c96b', '#5fb7a6', '#e9776b', '#7d9be6'])
+                g+= f'<rect x="{x}" y="{_SUELO - 80 - al:.0f}" width="{an}" height="{al + 80:.0f}" fill="{k}"/>'
+                for fy in range(int(al // 110)):
+                    for fx in range(an // 80):
+                        on= hora == 'noche' and r.random() < 0.5
+                        g+= f'<rect x="{x + 24 + fx * 76}" y="{_SUELO - 50 - al + fy * 110:.0f}" width="44" height="64" rx="6" fill="{"#ffe08a" if on else ("#27345e" if hora == "noche" else "#eaf6ff")}"/>'
+                x+= an + 10
+            g+= (f'<rect y="{_SUELO - 80}" width="{W}" height="110" fill="#c9cddb"/><rect y="{_SUELO + 30}" width="{W}" height="{H - _SUELO}" fill="#4a5068"/>'
+                 + ''.join(f'<rect x="{x}" y="{_SUELO + 250}" width="120" height="16" rx="8" fill="#ffd60a"/>' for x in range(30, W, 230))
+                 + f'<rect x="930" y="{_SUELO - 520}" width="16" height="470" fill="#33405e"/><ellipse cx="900" cy="{_SUELO - 520}" rx="50" ry="16" fill="{"#fff6c9" if hora == "noche" else "#33405e"}"/>')
+        elif lugar == 'parque':
+            g+= (f'<ellipse cx="200" cy="{_SUELO + 40}" rx="700" ry="220" fill="#6fcf7f"/><ellipse cx="900" cy="{_SUELO + 60}" rx="700" ry="200" fill="#58bf6c"/>'
+                 f'<rect y="{_SUELO}" width="{W}" height="{H - _SUELO}" fill="#58bf6c"/>')
+            for tx, te in ((150, 1.0), (900, 0.8)):
+                g+= (f'<rect x="{tx - 22}" y="{_SUELO - 330 * te:.0f}" width="44" height="{330 * te:.0f}" fill="#8a5a3c"/>'
+                     f'<circle cx="{tx}" cy="{_SUELO - 400 * te:.0f}" r="{150 * te:.0f}" fill="#3fae6a"/><circle cx="{tx - 70 * te:.0f}" cy="{_SUELO - 330 * te:.0f}" r="{100 * te:.0f}" fill="#4cc06f"/>')
+            g+= f'<rect x="-50" y="{_SUELO + 150}" width="{W + 100}" height="150" rx="60" fill="#e8d3a6" transform="rotate(-3 540 {_SUELO + 200})"/>'
+        else:
+            g+= (f'<rect y="{_SUELO - 190}" width="{W}" height="200" fill="#2f9fe0"/>'
+                 + ''.join(f'<ellipse cx="{(x + t * 30) % (W + 200) - 100:.0f}" cy="{_SUELO - 150 + (x % 3) * 40}" rx="80" ry="8" fill="#fff" opacity="0.7"/>' for x in range(0, W + 200, 240))
+                 + f'<rect y="{_SUELO}" width="{W}" height="{H - _SUELO}" fill="#f2d89a"/><ellipse cx="540" cy="{_SUELO + 10}" rx="800" ry="50" fill="#f2d89a"/>'
+                 f'<rect x="180" y="{_SUELO - 330}" width="14" height="360" fill="#8a5a3c"/><path d="M20,{_SUELO - 320} Q187,{_SUELO - 520} 354,{_SUELO - 320} Z" fill="#ff5a5f"/>')
+    elif lugar == 'hospital':
+        g= _interior('#e3f4f1', '#a8d8d0', '#eef3f7', '#d5e0ea', hora, tablas=False)
+        g+= _ventana(90, 520, 260, 300, hora)
+        g+= ('<rect x="470" y="520" width="120" height="120" rx="20" fill="#ffffff"/><rect x="515" y="540" width="30" height="80" fill="#ff5a5f"/><rect x="490" y="565" width="80" height="30" fill="#ff5a5f"/>'
+             f'<rect x="600" y="{_SUELO - 200}" width="440" height="60" rx="16" fill="#ffffff"/><rect x="600" y="{_SUELO - 150}" width="440" height="60" fill="#8fd3ff"/>'
+             f'<rect x="1000" y="{_SUELO - 330}" width="40" height="330" rx="12" fill="#9fb0d8"/><rect x="610" y="{_SUELO - 90}" width="24" height="90" fill="#9fb0d8"/>'
+             f'<rect x="890" y="{_SUELO - 250}" width="120" height="60" rx="26" fill="#ffffff"/>'
+             f'<rect x="700" y="520" width="12" height="{_SUELO - 720}" fill="#9fb0d8"/><rect x="672" y="520" width="68" height="110" rx="14" fill="#bfe9f5"/>')
+    elif lugar == 'laboratorio':
+        g= _interior('#1d2a55', '#16204a', '#2b3a6e', '#243262', hora)
+        g+= (f'<rect x="60" y="560" width="420" height="260" rx="14" fill="#0c1838" stroke="#3d5bb0" stroke-width="8"/>'
+             + ''.join(f'<rect x="{100 + i * 60}" y="{760 - h}" width="36" height="{h}" fill="#35e0c2"/>' for i, h in enumerate((60, 110, 80, 150, 120, 170)))
+             + f'<rect x="560" y="{_SUELO - 260}" width="480" height="30" rx="10" fill="#9fb0d8"/><rect x="590" y="{_SUELO - 230}" width="30" height="230" fill="#6f7fa8"/><rect x="980" y="{_SUELO - 230}" width="30" height="230" fill="#6f7fa8"/>'
+             + ''.join(f'<path d="M{x},{_SUELO - 400} h40 v60 l40,80 h-120 l40,-80 Z" fill="#dff3ff" opacity="0.9"/><path d="M{x - 28},{_SUELO - 290} l-12,30 h120 l-12,-30 Z" fill="{k}"/>'
+                       for x, k in ((660, '#35e0c2'), (860, '#ff9f43'))))
+    elif lugar == 'oficina':
+        g= _interior('#dfe6f5', '#b4c0dc', '#8f9ab8', '#808bab', hora)
+        g+= _ventana(90, 500, 420, 330, hora)
+        g+= (f'<rect x="520" y="{_SUELO - 260}" width="520" height="34" rx="10" fill="#a8703f"/><rect x="560" y="{_SUELO - 226}" width="30" height="226" fill="#8a5a3c"/>'
+             f'<rect x="970" y="{_SUELO - 226}" width="30" height="226" fill="#8a5a3c"/><rect x="660" y="{_SUELO - 470}" width="260" height="170" rx="12" fill="#33405e"/>'
+             f'<rect x="676" y="{_SUELO - 454}" width="228" height="138" fill="#8fd3ff"/><rect x="775" y="{_SUELO - 300}" width="30" height="40" fill="#33405e"/>'
+             + _planta(120, _SUELO - 20, 1.1))
+    elif lugar == 'clase':
+        g= _interior('#f6e7c4', '#dcc592', '#c98d5a', '#b57a48', hora)
+        g+= ('<rect x="120" y="520" width="840" height="380" rx="12" fill="#8a5a3c"/><rect x="144" y="544" width="792" height="332" fill="#2f6b4f"/>'
+             '<path d="M200,640 h260 M200,710 h380 M200,780 h200" stroke="#f4f1e6" stroke-width="10" stroke-linecap="round" opacity="0.8"/>'
+             f'<rect x="620" y="{_SUELO - 220}" width="380" height="30" rx="10" fill="#a8703f"/><rect x="650" y="{_SUELO - 190}" width="26" height="190" fill="#8a5a3c"/><rect x="944" y="{_SUELO - 190}" width="26" height="190" fill="#8a5a3c"/>')
+    else:
+        g= _interior('#f7dcc0', '#d9b58c', '#c98d5a', '#b57a48', hora)
+    if hora == 'noche' and lugar not in ('laboratorio',):
+        g+= f'<rect width="{W}" height="{H}" fill="#0a1230" opacity="{0.38 if lugar in ("calle", "parque", "playa") else 0.3}"/>'
+    elif hora == 'tarde':
+        g+= f'<rect width="{W}" height="{H}" fill="#ff8a3c" opacity="0.12"/>'
+    return g
+
+
+LUGARES_ESC= ('cocina', 'salon', 'dormitorio', 'bano', 'calle', 'parque', 'playa', 'hospital', 'laboratorio', 'oficina', 'clase')
+PIEZAS.update({'escenario': escenario})

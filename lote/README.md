@@ -34,6 +34,19 @@
 > **Prompt de la tarea programada (lo cambia el dueno):** "Sigue lote/README.md como fuente de verdad (seccion LOTE COMPLETO CADA MARTES):
 > cantidades, largos del Laboratorio y de Historias Sin Blanca, originalidad y cuota. Sin topes propios."
 
+> **TEMAS DE LOS LARGOS (OBLIGATORIO desde el lote del martes 1/12, decision del dueno 29/11).**
+> Los temas de los largos ya estan elegidos y comprobados: estan en `lote/temas_largos.json`. No se proponen temas nuevos de largos
+> mientras queden en esa lista; se coge el siguiente sin `"hecho": true` de cada lista, con SU id (ya sale "unico" en `lote/originalidad.json`,
+> no hace falta volver a comprobarlo), y al escribirlo se marca `"hecho": true` en el mismo commit.
+> - **Laboratorio = batallas y tacticas reales representadas tal cual** (lista `laboratorio_batallas`: tortuga romana, caballo de Troya,
+>   Cannas, Agincourt, Cajamarca, Termopilas). El dueno quiere ver la accion dibujada (monigotes, casas, murallas, escenarios, tramos 3D)
+>   y no mapas y cifras todo el rato. Se escriben SOLO si el motor de largos ya sabe dibujar batallas (formato documentado en `largos/LEEME.md`
+>   o en el motor 3D de `motor/tres/` ya fusionado en main). Si aun no existe ese formato, ese martes los 2 largos del Laboratorio salen de
+>   `laboratorio_reserva_mapas` (motor de mapas de siempre) para que el lunes y el viernes no queden vacios.
+> - **Historias Sin Blanca = cambio de cuerpo con giro propio y premisas de la misma familia** (lista `historias`, en ese orden).
+> - Sonido (dueno 29/11): efectos repetidos pocos y espaciados; muchas flechas o golpes seguidos cansan.
+> - Cuando se acaben las listas, se vuelve a proponer temas como siempre, en el mismo estilo (batallas reales en el Laboratorio).
+
 > **LARGOS MAS LARGOS Y MUCHO MAS ENTRETENIDOS (OBLIGATORIO desde el lote del 24/11, decision del dueno).**
 > Los largos pasan de ~11 a **14-16 min** (mas horas de visualizacion por vista y mas anuncios), pero SOLO si son mucho mas
 > entretenidos: mejores escenas, mas variadas, personajes con vida y cambios de ritmo constantes. Datos nuestros: el largo de HSB
@@ -55,6 +68,19 @@
 > 5b. **Fondos que acompanen la emocion (pedido del dueno 24/11):** nada de un solo color todo el video. Laboratorio: `"lugar"` (cielo, casa, clase,
 >    parque, ciudad, laboratorio, espacio, playa) y `"ambiente"` (alegre, calido, fiesta, fresco, misterio, tension) segun el momento. HSB: escenarios
 >    variados y `"lugar"` en los planos `face` (ver `historias/LEEME.md`); momentos alegres con sitios luminosos, no siempre la noche roja.
+> 5d. **Sonido que acompane la emocion (pedido del dueno 28/11: "siempre usas la misma musica de tension"):** HSB: `"musica"` con
+>    al menos 6 moods distintos por largo (tension, suspense, mystery, dark, sad, warm, calm, hopeful, wonder, curious, playful, action,
+>    epic, triumph), sin repetir el mismo en dos tramos seguidos, y un `"sfx"` en el plano cuando la frase nombra un sonido (llaman a la
+>    puerta, llega un mensaje). Laboratorio: `"ambiente"` variado (de el sale la musica) y `"musica": "asombro"` / `"epico"` en los picos.
+>    **Shorts diarios:** `"musica"` en el episodio con el animo que pida el tema (curioso, jugueton, animado, calido, calma, asombro,
+>    misterio, tension, epico, triste); no pongas siempre el mismo.
+>    Las versiones de cada mood y los efectos rotan solos; no hay que elegirlos. Ver `lote/sonido.md`.
+> 5e. **Como lo hacen los canales grandes de video narrado (repaso 29/11):** (1) antes de cada dato, 1-2 frases de **que esta en juego**
+>    (por que importa al protagonista o al espectador); el dato es el premio. (2) Como mucho **2 preguntas abiertas a la vez**, y cada una
+>    se cierra en 3-5 min: nada de promesas que no se cumplen. (3) **Ningun nivel de energia dura mas de 3-4 min:** tras un tramo intenso
+>    (1-2 min) va un respiro corto, y al reves; la musica y el sitio cambian con el. (4) Los primeros 30 s cumplen exactamente lo que
+>    prometen titulo y miniatura. (5) **Guinos que vuelven:** un gesto, frase u objeto del personaje fijo (el Doc, el protagonista) que
+>    reaparece 2-3 veces por video y de un video a otro.
 > 5c. **Escenas de verdad (pedido del dueno 25/11, tras estudiar 5 videos de animacion que enganchan):** HSB se cuenta con
 >    `escena` (sitio completo + personajes + hora + rotulo "SITIO · HORA") y planos `{"t": "escena"}`: el montaje corta cada 2-3 s
 >    alternando general, medio, primer plano y hombro. 8-12 sitios distintos por largo (cambio cada 30-90 s), dialogos cortos con `habla`,
@@ -99,6 +125,42 @@
 > - **Broke Toons:** Toni "Day N" en **30-35 s como mucho** (unas 75-90 palabras): se alargo a 46-54 s y se hundio (11-231 vistas).
 >   La pregunta "what should Toni do next?" va como cartel en pantalla en la escena del medio y en el comentario fijado,
 >   NO como frase final (era la mayor caida en 6 de 10 curvas). Seguir haciendo lo que proponen los comentarios: es lo que mejor funciona.
+
+> **DIBUJOS QUE CUENTAN LO QUE DICE LA FRASE (OBLIGATORIO desde el lote del 1/12, pedido del dueno 29/11).**
+> Cada escena dibuja LITERALMENTE lo que dice su frase: quien (el prota u otro personaje), que hace, con que objeto y que consecuencia.
+> Nada de decorados genericos (una mesa, una sirena, un cartel solo). Si la frase lo cuenta, se ve.
+> Ejemplo del dueno: "Apoyas la mano en la sarten. Te enteras al ver la ampolla" NO es una mesa: es el prota con la mano en la sarten
+> al fuego (`cocina` + `prota` con `brazo: agarra`) y despues mirandose la mano quemada (`prota` con `brazo: mira_mano`, `herida: mano`,
+> `cara: sorpresa`). "Te muerdes la lengua desayunando y sigues masticando" = prota comiendo (`brazo: boca`, `lleva: "🥪"`, `herida: lengua`).
+> "Andas con un tobillo roto" = prota caminando (`x` animada) con `herida: tobillo`. Muestra completa: `muestras/lit045.json`.
+>
+> **Y si (Laboratorio y Mad Maybe Lab):**
+> - Cada escena lleva `"dibujo"`: una linea con lo que se ve ("El prota apoya la mano en la sarten y luego se mira la ampolla").
+>   Primero se escribe el dibujo de la frase y despues las capas que lo hacen.
+>   - **Cada escena en SU sitio (pedido del dueno 29/11: "no el fondo azul repetitivo").** La primera capa es
+>     `{"t": "escenario", "lugar": "...", "hora": "dia|tarde|noche"}` con el sitio donde pasa la frase: `cocina`, `salon`, `dormitorio`, `bano`,
+>     `calle`, `parque`, `playa`, `hospital`, `laboratorio`, `oficina`, `clase`. El suelo esta en y=1300 (pies del prota en 1330-1400).
+>     Cambia de sitio cuando cambia lo que pasa (4 sitios distintos o mas por Short) y usa la hora para el paso del tiempo.
+>     El fondo liso (`cielo`) solo vale si el tema ES ese fondo (espacio con `planeta`, fondo del `mar`, plano tecnico con `cuadricula`).
+> - Piezas para la accion (en `motor/lab.py`):
+>   - `prota` con poses `brazo`: `mira_mano`, `boca` (come o se tapa la boca), `cabeza`, `tripa`, `arriba` (los dos brazos), `agarra`
+>     (coge algo delante), ademas de `abajo`, `saluda`, `taza`, `apunta`, `frente`; `herida`: `mano` (quemadura con ampollas), `tobillo`, `lengua`;
+>     `suda`; `lleva`: un emoji en la mano ("📱", "🔑", "🍕"); `cara`: normal, sonrie, triste, sorpresa, miedo, seria.
+>     Para que cambie de pose a mitad de frase, dos `prota` en el mismo sitio, uno con `"sale": 0.5` y otro con `"en": 0.5`.
+>   - `objeto`: CUALQUIER cosa del guion como emoji grande (`"e": "🦴"`, `anim`: flota, bote, gira, late, tiembla, quieto). Si no hay pieza
+>     dibujada para algo, va con `objeto`: no hay excusa para un decorado generico.
+>   - `cocina` (fogon y sarten, `fuego`, `calor`, `dentro`), `fuego` (llamas), `golpe` (rayas de dolor; `tachado` = dolor que no llega),
+>     `senal` (aviso nervioso que viaja y se corta con `corta`), `olor` (ondas de olor; `tachado`), y las de siempre (`cuerpo`, `persona`, `gente`...).
+> - Los rotulos (`chip`, `cartel`, `hud`) acompanan al dibujo, nunca lo sustituyen. Los datos se ensenan con lo que miden
+>   (`contador`, `barra`) y, si se puede, con el prota viviendolo al lado.
+> - Comprobar: `python3 motor/literal.py episodios/ysiNNN.json` (sin IA) hasta **0 avisos**, igual que `ritmo.py`.
+>
+> **Broke Toons (Toni):** cada escena con la pose, el sitio y el objeto de lo que pasa en la frase (Toni comiendo, pagando, mirando el movil
+> con la factura...), no Toni de pie hablando delante de un fondo.
+> **Historias Sin Blanca (largos y anzuelos):** la `escena` y sus personajes hacen lo que dice la linea; los `inserto` ensenan el objeto exacto
+> del que se habla (la factura con su importe, el movil con el mensaje), y lo que no tenga plano va a `historias/hisNNN.js` como plano nuevo.
+> **Largos y anzuelos del Laboratorio (mapas):** el tipo de escena (`v.tipo`) ensena lo que dice la frase (si compara tamanos, `compara`;
+> si habla de gente, `cuadros`/`barras` de personas; si cuenta un viaje, `mapa` con `etiquetas` del recorrido), y el `doc` reacciona a lo que pasa.
 
 > **OBLIGATORIO CADA MARTES (decision del dueno 23/11):** la sesion de guiones escribe SIEMPRE, ademas de los Shorts, los **2 largos del Laboratorio**
 > de la semana (viernes y lunes, 18:00, voz Jorge) con sus 3 anzuelos cada uno, y los anade a `lote/cola_largos.json`. Aunque el prompt de la tarea

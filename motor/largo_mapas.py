@@ -22,6 +22,7 @@ from shapely import affinity
 
 AQUI= os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
+import sonido   # noqa: E402  (musica por animo y efectos variados, todo sintetizado)
 FPS= 30
 MOVER_CAMARA= os.environ.get('LARGO_CAMARA', '1') != '0'   # camara siempre en movimiento (24/11)
 PRESENTADOR= os.environ.get('LARGO_PRESENTADOR', '1') != '0'      # presentador fijo en los largos 16:9 (24/11)
@@ -362,6 +363,8 @@ def validar(ruta):
     for i, b in enumerate(g['beats']):
         if b.get('ambiente') and b['ambiente'] not in AMBIENTES:
             mal.append(f'frase {i}: ambiente desconocido {b["ambiente"]} (vale {", ".join(AMBIENTES)})')
+        if b.get('musica') and b['musica'] not in sonido.ANIMOS:
+            mal.append(f'frase {i}: musica desconocida {b["musica"]} (vale {", ".join(sonido.ANIMOS)})')
         if b.get('lugar') and b['lugar'] not in LUGARES and b['lugar'] != 'ninguno':
             mal.append(f'frase {i}: lugar desconocido {b["lugar"]} (vale {", ".join(LUGARES)} o ninguno)')
     if 'v' not in g['beats'][0]:
@@ -1350,115 +1353,17 @@ def pinta_presentador(ctx, W, H, lt, gt, hablando, gesto='habla', lado=-1):
 
 
 # ---------------------------------------------------------------- sonido (generado aqui: sin licencias)
-def _nota(f, n, sr, fase=0.0):
-    t= np.arange(n) / sr
-    return np.sin(2 * np.pi * f * t + fase)
-
-
-def _env(n, ataque, caida):
-    e= np.ones(n, dtype=np.float32)
-    a, c= min(n, int(ataque)), min(n, int(caida))
-    if a:
-        e[:a]= np.linspace(0, 1, a)
-    if c:
-        e[n - c:]*= np.linspace(1, 0, c)
-    return e
-
-
-def musica_fondo(total, sr, cambios, semilla=0):
-    """Cama musical suave en menor (pad + pulso + arpegio que entra y sale por capitulos).
-    cambios: segundos donde empieza cada capitulo; cada capitulo cambia de tonalidad y de capas."""
-    rng= np.random.default_rng(semilla)
-    n= int(total * sr)
-    out= np.zeros(n, dtype=np.float32)
-    raices= [110.0, 98.0, 123.47, 87.31, 103.83, 116.54]           # La, Sol, Si, Fa, Sol#, La#
-    prog= [(0, 3, 7), (8, 12, 15), (3, 7, 10), (10, 14, 17)]          # i - VI - III - VII (semitonos)
-    bordes= sorted({0.0, *[c for c in cambios if 0 < c < total]}) + [total]
-    compas= 2.4                                                      # segundos por acorde (100 bpm, 4 tiempos)
-    for k in range(len(bordes) - 1):
-        a, b= bordes[k], bordes[k + 1]
-        raiz= raices[(k + semilla) % len(raices)]
-        arpegio= k % 2 == 1
-        t= a
-        j= 0
-        while t < b - 0.05:
-            ac= prog[j % 4]
-            i0, ln= int(t * sr), int(min(compas, b - t) * sr)
-            env= _env(ln, 0.25 * sr, 0.4 * sr)
-            pad= sum(_nota(raiz * 2 ** (st / 12), ln, sr, rng.random() * 6) for st in ac) / 3
-            pad+= 0.5 * _nota(raiz / 2 * 2 ** (ac[0] / 12), ln, sr)   # bajo
-            trozo= 0.55 * pad * env
-            pulso= np.zeros(ln, dtype=np.float32)                   # latido suave en cada tiempo
-            for q in range(4):
-                p0= int(q * compas / 4 * sr)
-                if p0 >= ln:
-                    break
-                m= min(ln - p0, int(0.18 * sr))
-                pulso[p0:p0 + m]+= _nota(55.0, m, sr) * np.exp(-np.arange(m) / (0.05 * sr))
-            trozo+= 0.35 * pulso
-            if arpegio:                                              # arpegio en corcheas en capitulos alternos
-                for q in range(8):
-                    p0= int(q * compas / 8 * sr)
-                    if p0 >= ln:
-                        break
-                    m= min(ln - p0, int(0.22 * sr))
-                    f= raiz * 4 * 2 ** (ac[q % 3] / 12)
-                    trozo[p0:p0 + m]+= 0.18 * _nota(f, m, sr) * np.exp(-np.arange(m) / (0.07 * sr))
-            out[i0:i0 + ln]+= trozo[:max(0, min(ln, n - i0))]
-            t+= compas
-            j+= 1
-    pico= np.abs(out).max() or 1
-    return out / pico
-
-
-def efectos(total, sr, cortes, capitulos, semilla=1, pops=()):
-    """Woosh en cada cambio de escena, golpe grave al empezar cada capitulo y 'pop' cuando aparece un texto o una cifra."""
-    rng= np.random.default_rng(semilla)
-    n= int(total * sr)
-    out= np.zeros(n, dtype=np.float32)
-    lw= int(0.32 * sr)
-    ruido= rng.standard_normal(lw).astype(np.float32)
-    # ruido filtrado con un paso bajo que se abre: barrido tipo "woosh"
-    k= np.linspace(0.02, 0.35, lw)
-    woosh= np.zeros(lw, dtype=np.float32)
-    y= 0.0
-    for i in range(lw):
-        y+= k[i] * (ruido[i] - y)
-        woosh[i]= y
-    woosh*= np.sin(np.linspace(0, np.pi, lw)) ** 2
-    woosh/= np.abs(woosh).max() or 1
-    lg= int(0.6 * sr)
-    golpe= (_nota(48.0, lg, sr) * np.exp(-np.arange(lg) / (0.16 * sr))).astype(np.float32)
-    for c in cortes:
-        i0= int(max(0, c - 0.16) * sr)
-        m= min(lw, n - i0)
-        if m > 0:
-            out[i0:i0 + m]+= 0.5 * woosh[:m]
-    for c in capitulos:
-        i0= int(c * sr)
-        m= min(lg, n - i0)
-        if m > 0:
-            out[i0:i0 + m]+= 0.9 * golpe[:m]
-    lp= int(0.09 * sr)
-    pop= (_nota(880.0, lp, sr) * np.exp(-np.arange(lp) / (0.02 * sr))).astype(np.float32)
-    for c in pops:
-        i0= int(c * sr)
-        m= min(lp, n - i0)
-        if m > 0:
-            out[i0:i0 + m]+= 0.35 * pop[:m]
-    return out
-
-
-def mezclar_sonido(wav, total, cortes, capitulos, semilla=0, pops=(), silencios=()):
+def mezclar_sonido(wav, total, cortes, capitulos, semilla=0, pops=(), silencios=(), tramos=None, suaves=()):
     """Voz + musica (baja y que se aparta cuando se habla) + efectos, en el mismo wav.
-    silencios: segundos de una revelacion; la musica se corta 1,2 s antes y vuelve despues (contraste)."""
+    silencios: segundos de una revelacion; la musica se corta 1,2 s antes y vuelve despues (contraste).
+    tramos: [(segundo, animo)] para la musica; la version de cada animo y los efectos rotan con la semilla (motor/sonido.py)."""
     import wave
     with wave.open(wav, 'rb') as w:
         sr= w.getframerate()
         voz= np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32767
     n= max(len(voz), int(total * sr))
     voz= np.pad(voz, (0, n - len(voz)))
-    mus= musica_fondo(n / sr, sr, capitulos, semilla)[:n]
+    mus= sonido.musica(n / sr, sr, tramos or [(0, 'curioso')] + [(c, 'curioso') for c in capitulos], semilla)[:n]
     mus= np.pad(mus, (0, n - len(mus)))
     # se aparta de la voz: envolvente de la voz suavizada (~0,3 s)
     v= np.abs(voz)
@@ -1467,9 +1372,13 @@ def mezclar_sonido(wav, total, cortes, capitulos, semilla=0, pops=(), silencios=
     for c in silencios:
         a, b= int(max(0, c - 1.2) * sr), int(min(n / sr, c + 0.6) * sr)
         duck[a:b]= 0.0
-    fx= efectos(n / sr, sr, cortes, capitulos, semilla + 1, pops)[:n]
+    fx= sonido.efectos(n / sr, sr, cortes, capitulos, semilla + 1, pops, suaves)[:n]
     fx= np.pad(fx, (0, n - len(fx)))
-    mezcla= voz + 0.10 * mus * duck + 0.09 * fx
+    # musica 20 dB por debajo de la voz (medida solo donde se habla) y otros 7 dB menos mientras suena la voz
+    hablada= voz[np.abs(voz) > 0.02]
+    nivel= float(np.sqrt(np.mean(hablada ** 2))) if len(hablada) > sr else 0.1
+    g_mus= nivel * 10 ** (-20 / 20) / 0.2 * 2.2            # mus sale con volumen medio 0,2; x2,2 compensa el apartado bajo la voz
+    mezcla= voz + g_mus * mus * duck + 0.09 * fx
     mezcla= np.clip(mezcla / max(1.0, np.abs(mezcla).max() / 0.95), -1, 1)
     with wave.open(wav, 'wb') as w:
         w.setnchannels(1)
@@ -1546,8 +1455,17 @@ def construir(guion, dir_salida, sin_voz=False, hasta=None, fotos=None):
         try:
             pops= [e['ini'] + 0.35 for e in escenas if e['v'].get('tipo') in ('dato', 'ficha', 'barras', 'cuadros')] + cambios_hud
             silencios= [ini for b, (ini, _, _) in zip(g['beats'], tiempos) if b.get('silencio')]
-            mezclar_sonido(wav, total, [e['ini'] for e in escenas[1:]], caps_t, semilla=sum(map(ord, base)) % 6,
-                           pops=pops, silencios=silencios)
+            # musica: un tramo por capitulo, por cambio de ambiente o donde el guion ponga "musica"; el animo sale del ambiente
+            tramos= []
+            for b, (ini, _, _) in zip(g['beats'], tiempos):
+                amb_b= next((e['amb'] for e in reversed(escenas) if e['ini'] <= ini + 0.01), g.get('ambiente', 'noche'))
+                animo= b.get('musica') or sonido.DE_AMBIENTE.get(amb_b, 'curioso')
+                if b.get('musica') or b.get('capitulo') or not tramos or (animo != tramos[-1][1] and ini - tramos[-1][0] > 20):
+                    tramos.append((ini, animo))
+            fuertes= [e['ini'] for a, e in zip(escenas, escenas[1:]) if (a['lugar'], a['amb']) != (e['lugar'], e['amb'])]
+            suaves= [e['ini'] for e in escenas[1:] if e['ini'] not in fuertes]
+            mezclar_sonido(wav, total, fuertes, caps_t, semilla=sonido.semilla(base),
+                           pops=pops, silencios=silencios, tramos=tramos, suaves=suaves)
         except Exception as ex:  # el sonido nunca tira el video: sale solo con la voz
             print('sonido: fallo, sigue solo con la voz:', ex, flush=True)
     if hasta:

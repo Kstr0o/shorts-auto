@@ -98,6 +98,12 @@ def revisar(ruta):
         mus = len(g.get('musica', []))
         if mus < caps:
             av.append(f'{mus} cambios de musica para {caps} capitulos: al menos uno por capitulo')
+        moods = [m[1] for m in g.get('musica', []) if len(m) == 3]
+        if len(set(moods)) < 6:
+            av.append(f'solo {len(set(moods))} moods de musica distintos ({", ".join(sorted(set(moods)))}): usa al menos 6 segun la escena (historias/LEEME.md)')
+        seguidos = sum(1 for a, b in zip(moods, moods[1:]) if a == b)
+        if seguidos:
+            av.append(f'{seguidos} tramos de musica repiten el mood del anterior: cambia de mood o junta los tramos')
         base = re.sub(r'_[a-z]{2}$', '', os.path.splitext(os.path.basename(ruta))[0])
         js = os.path.join(os.path.dirname(ruta), base + '.js')
         nuevos = len(re.findall(r"reg2?\('[A-Za-z0-9_]+'", open(js, encoding='utf-8').read())) if os.path.exists(js) else 0

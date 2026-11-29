@@ -700,8 +700,13 @@ def sintetizar_qwen(textos, idioma, wav_out, tono='misterio'):
         m= _qwen['m']
         clave= tono if idioma == 'en' else 'es'
         if clave not in _qwen:
-            if idioma == 'es':
-                # 23/11: el usuario eligio su voz inglesa hablando espanol (solo el timbre, sin acento del ingles)
+            if idioma == 'es' and os.path.exists(os.path.join(DIR_QWEN, 'es_alvaro.wav')):
+                # 29/11: el usuario eligio Qwen clonando entera (timbre y acento de Espana) la referencia es_alvaro.wav;
+                # la de antes (solo timbre de la voz inglesa) sacaba acento mexicano
+                with open(os.path.join(DIR_QWEN, 'es_alvaro.txt'), encoding='utf-8') as f:
+                    _qwen[clave]= m.create_voice_clone_prompt(ref_audio=os.path.join(DIR_QWEN, 'es_alvaro.wav'), ref_text=f.read().strip())
+            elif idioma == 'es':
+                # 23/11: voz inglesa hablando espanol (solo el timbre); reserva si falta es_alvaro.wav
                 _qwen[clave]= m.create_voice_clone_prompt(ref_audio=os.path.join(DIR_QWEN, 'misterio.wav'), x_vector_only_mode=True)
             else:
                 with open(os.path.join(DIR_QWEN, f'{tono}.txt'), encoding='utf-8') as f:

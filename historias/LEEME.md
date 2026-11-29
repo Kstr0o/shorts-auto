@@ -29,6 +29,9 @@ Cada semana van **dos** historias (lunes y viernes). Para cada una, con id `hisN
 El lote las programa el **lunes y el viernes a las 17:00** (Madrid) y los anzuelos **después**: ese día a las 20:00 y los dos días siguientes a las 17:00.
 Validar antes: `python3 motor/historia.py historias/hisNNN_*.json`.
 
+> **Dibujos literales (desde el lote del 1/12, pedido del dueno):** cada `escena`, plano e `inserto` ensena lo que dice su linea
+> (quien, que hace, con que objeto, que le pasa). Ver "DIBUJOS QUE CUENTAN LO QUE DICE LA FRASE" en `lote/README.md`.
+
 ## Estilo del canal
 
 Inglés de EE. UU., segunda persona ("you"), premisa de un giro imposible (bucle temporal, solo tú tienes un poder,
@@ -62,7 +65,18 @@ volver atrás), giro final y pregunta a los comentarios. Historias propias: nada
   Úsalo en cada frase entre comillas de otro personaje (es lo que da vida a los diálogos).
 - `dia`: número que sale arriba a la izquierda (`hud` + número; sin `dia` no sale). Al cambiar de día hay fundido.
 - `capitulo`: donde empieza cada capítulo (salen en la descripción en `{capitulos}`).
-- `musica`: `[línea donde empieza, mood, intensidad 0-1]`. Moods seguros: tension, mystery, playful, sad (happy NO existe y tira el render).
+- `musica`: `[línea donde empieza, mood, intensidad 0-1]`. Elige el mood por lo que pasa en ese tramo, **no siempre tension y mystery**:
+  peligro o cuenta atrás `tension`, algo raro que aún no se entiende `mystery`, silencio antes del susto `suspense`, lo peor `dark`,
+  pérdida `sad`, familia o un gesto bueno `warm`, respiro `calm`, sale bien `hopeful`, descubrimiento `wonder`, pista o plan `curious`,
+  humor `playful`, persecución o prisa `action`, el gran momento `epic`, victoria `triumph`. Un largo usa **al menos 6 moods distintos**
+  y no repite el mismo en dos tramos seguidos. Cada mood tiene 3-6 versiones (otra tonalidad, tempo e instrumentos) que rotan solas
+  de un vídeo a otro y de un tramo a otro: no hay que elegirlas. Catálogo en `lote/sonido.md`.
+- `sfx` en un plano (`{"t": "escena", "sfx": "knock"}`): un sonido concreto que la frase nombra (llaman a la puerta, llega un mensaje,
+  suena la caja). Vale: knock, door, notif, chime, phonebuzz, phonering, typing, paper, cash, coin, shutter, alarmbeep, scanbeep, clock,
+  heartbeat, thunder, carpass, footstep, cheer, applause, whistle, success, error, tada, scratch, boing, slidedown, sigh, drone, riser,
+  reverse, swell, impact, subdrop, thud, braam, stab, pianohit, stinger, shimmer, powerup, glitch, flash, freeze, slowmo, whoosh, swoosh,
+  pop, ding. Uno cada 20-40 s como mucho. Los barridos, golpes de cartel, sonidos de los `inserto` (el móvil suena a móvil, la factura a
+  papel, los billetes a caja) y el ambiente de cada sitio los pone el montaje solo y también van variando.
 - `reparto`: ropa y colores de los personajes. Las claves son fijas: `YOU` (protagonista), `LENA` (segundo personaje:
   puede ser cualquiera), `MOM`, `DAD`, `BARISTA`, `BOSS`, `WORKER`. En las `escena` vale además cualquier clave nueva
   (`LANDLORD`, `RYAN`...) con su ropa. Ropa: `top` hoodie, trench, tshirt, suit; `head` none,
