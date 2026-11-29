@@ -36,7 +36,7 @@ let acum = 0, ultima = '';
 const TL = [];
 window.avisos = [];
 guion.escenas.forEach((e, i) => {
-  const pal = (e.texto || '').split(/\s+/).filter(Boolean), dur = e.dur ?? Math.max(1.8, pal.length * VEL + 0.5);
+  const pal = e.palabras ? e.palabras.map(w => w[0]) : (e.texto || '').split(/\s+/).filter(Boolean), dur = e.dur ?? Math.max(1.8, pal.length * VEL + 0.5);
   const s = dec(e.sitio), cams = s.userData.camaras, nombres = Object.keys(cams);
   const clave = c => `${e.sitio}:${e.hora}:${c}`;
   let planos = e.planos;
@@ -70,8 +70,14 @@ function rotulos(t, e) {
     g2.fillStyle = '#fff0e0'; g2.fillText(txt, 86, 87);
   }
   const pal = e._pal; if (!pal.length) return;
-  const dur = Math.min(e._fin - e._ini - 0.2, pal.length * VEL), i = Math.min(pal.length - 1, Math.floor((t - e._ini) / dur * pal.length));
-  if (t - e._ini > dur + 0.5) return;
+  let i;
+  if (e.palabras) {   // tiempos reales de la voz
+    const tt = t - e._ini; i = -1; e.palabras.forEach((w, k) => { if (tt >= w[1] - 0.04) i = k; });
+    if (i < 0 || tt > e.palabras[e.palabras.length - 1][2] + 0.45) return;
+  } else {
+    const dur = Math.min(e._fin - e._ini - 0.2, pal.length * VEL); i = Math.min(pal.length - 1, Math.floor((t - e._ini) / dur * pal.length));
+    if (t - e._ini > dur + 0.5) return;
+  }
   const g0 = Math.floor(i / 4) * 4, grupo = pal.slice(g0, g0 + 4);
   g2.font = '700 76px Fredoka'; const anchos = grupo.map(p => g2.measureText(p.toUpperCase() + ' ').width), total = anchos.reduce((a, b) => a + b, 0);
   let x = W / 2 - total / 2; const y = 940;

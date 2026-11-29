@@ -1,0 +1,124 @@
+{
+ "id": "muestra3d",
+ "hud": "DAY",
+ "escenas": [
+  {
+   "sitio": "ciudad",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 6,
+   "texto": "Right now, at 2:14 in the morning, three people in this city are saying your name on the phone.",
+   "planos": [
+    {
+     "cam": "aerea",
+     "peso": 2.6
+    },
+    {
+     "cam": "ventana",
+     "peso": 2.2
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 6,
+   "texto": "You can hear every one of them. Both sides. Every word.",
+   "planos": [
+    {
+     "cam": "general",
+     "peso": 2.2
+    },
+    {
+     "cam": "primer",
+     "peso": 2.0
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 0,
+   "e": "feliz",
+   "texto": "Six days ago, your life was boring.",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 0,
+   "e": "normal",
+   "texto": "You had a desk, and a boss who never looked at you.",
+   "planos": [
+    {
+     "cam": "general",
+     "peso": 2.2
+    },
+    {
+     "cam": "jefe",
+     "peso": 1.8
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 0,
+   "e": "feliz",
+   "texto": "And dinner at your mom's every single Sunday."
+  },
+  {
+   "sitio": "puente",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 0,
+   "vacio": true,
+   "texto": "The bridge was just the way home.",
+   "planos": [
+    {
+     "cam": "lejos"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 6,
+   "rojo": true,
+   "texto": "Tonight, your boss is deciding.",
+   "planos": [
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 6,
+   "texto": "And a man you have never met is waiting on that bridge.",
+   "planos": [
+    {
+     "cam": "general",
+     "peso": 2.4
+    },
+    {
+     "cam": "primer",
+     "peso": 2.8
+    }
+   ]
+  }
+ ],
+ "idioma": "en",
+ "tono_voz": "misterio"
+}
