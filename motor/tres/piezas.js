@@ -2,7 +2,9 @@
 // Los decorados (decorados.js y los propios de cada largo) se montan combinando lo que hay aqui.
 import * as THREE from 'three';
 export { THREE };
-export const W = 1920, H = 1080;
+// formato: ?formato=vertical (lo pone render3d.js segun el "formato" del guion) pinta 1080x1920 para Shorts
+export const VERTICAL = new URLSearchParams(location.search).get('formato') === 'vertical';
+export const W = VERTICAL ? 1080 : 1920, H = VERTICAL ? 1920 : 1080;
 export const camara = new THREE.PerspectiveCamera(40, W / H, 0.1, 500);
 
 // ------------------------------------------------------------------ utilidades

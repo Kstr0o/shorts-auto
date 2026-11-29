@@ -1,9 +1,15 @@
 name: Largo 3D (pruebas)
 
-# Render de prueba de un largo con el motor 3D (motor/tres): voz del canal, imagen repartida en 12 maquinas y union.
-# Deja el mp4 en la rama pruebas3d. No sube nada a YouTube y el lote semanal no lo usa todavia.
-# Que renderizar: ids de largos3d/render.txt (o el campo "ids" al lanzarlo a mano).
+# Render con el motor 3D (motor/tres): voz del canal, imagen repartida en varias maquinas a la vez (12 un largo, 2 un Short) y union.
+# - Pruebas: ids de largos3d/render.txt (o el campo "ids" al lanzarlo a mano). Deja el mp4 en la rama pruebas3d. No sube nada a YouTube.
+# - Lote semanal: lote_semanal.yml lo llama con los videos de lote/render_3d.json y recoge los artefactos video-<id> (mp4 + json).
 on:
+  workflow_call:
+    inputs:
+      ids:
+        description: 'Ids separados por espacios'
+        type: string
+        required: true
   workflow_dispatch:
     inputs:
       ids:
@@ -23,14 +29,17 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       ids: ${{ steps.l.outputs.ids }}
+      trozos: ${{ steps.l.outputs.trozos }}
     steps:
       - uses: actions/checkout@v4
       - id: l
         env:
-          IDS: ${{ github.event.inputs.ids }}
+          IDS: ${{ inputs.ids || github.event.inputs.ids }}
         run: |
           [ -n "$IDS" ] || IDS="$(grep -v '^#' largos3d/render.txt | xargs)"
-          echo "ids=$(python3 -c "import json,sys;print(json.dumps(sys.argv[1:]))" $IDS)" >> "$GITHUB_OUTPUT"
+          python3 motor/tres/montar3d.py lista $IDS > lista.json
+          echo "ids=$(python3 -c "import json;print(json.dumps(json.load(open('lista.json'))['ids']))")" >> "$GITHUB_OUTPUT"
+          echo "trozos=$(python3 -c "import json;print(json.dumps(json.load(open('lista.json'))['trozos']))")" >> "$GITHUB_OUTPUT"
 
   voz:
     needs: lista
@@ -56,7 +65,7 @@ jobs:
         env:
           VOZ_SUPERTONIC: M5
           VOZ_ES: qwen
-        run: python3 motor/tres/montar3d.py voz largos3d/${{ matrix.id }}.json
+        run: python3 motor/tres/montar3d.py voz ${{ matrix.id }}
       - name: Validar (un fotograma por plano)
         run: python3 motor/tres/montar3d.py validar
       - uses: actions/upload-artifact@v4
@@ -72,8 +81,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        id: ${{ fromJSON(needs.lista.outputs.ids) }}
-        trozo: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+        include: ${{ fromJSON(needs.lista.outputs.trozos) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -87,7 +95,7 @@ jobs:
           name: voz-${{ matrix.id }}
           path: motor/tres/_trabajo
       - name: Pintar el trozo
-        run: python3 motor/tres/montar3d.py trozo ${{ matrix.trozo }}/12
+        run: python3 motor/tres/montar3d.py trozo ${{ matrix.trozo }}/${{ matrix.de }}
       - uses: actions/upload-artifact@v4
         with:
           name: seg-${{ matrix.id }}-${{ matrix.trozo }}
@@ -114,17 +122,29 @@ jobs:
           path: motor/tres/_trabajo
           merge-multiple: true
       - name: Unir
-        run: python3 motor/tres/montar3d.py unir "$RUNNER_TEMP/${{ matrix.id }}.mp4"
+        run: python3 motor/tres/montar3d.py unir "$RUNNER_TEMP/sal/${{ matrix.id }}.mp4"
       - uses: actions/upload-artifact@v4
         with:
-          name: largo3d-${{ matrix.id }}
-          path: ${{ runner.temp }}/${{ matrix.id }}.mp4
+          name: video-${{ matrix.id }}
+          path: |
+            ${{ runner.temp }}/sal/*.mp4
+            ${{ runner.temp }}/sal/*.json
           retention-days: 3
-      - name: Dejar en la rama pruebas3d
-        run: |
-          mkdir sal && cd sal && git init -q -b pruebas3d
+
+  dejar:
+    # Solo en pruebas: los mp4 quedan en la rama pruebas3d (se rehace entera cada vez).
+    needs: unir
+    if: ${{ always() && github.workflow == 'Largo 3D (pruebas)' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: video-*
+          path: sal
+          merge-multiple: true
+      - run: |
+          cd sal && git init -q -b pruebas3d
           git config user.name "shorts-bot" && git config user.email "shorts-bot@users.noreply.github.com"
-          cp "$RUNNER_TEMP/${{ matrix.id }}.mp4" . && cp ../motor/tres/_trabajo/guion.json "${{ matrix.id }}_tiempos.json"
-          if [ "$(stat -c %s "${{ matrix.id }}.mp4")" -gt 95000000 ]; then split -b 90M -d -a 2 "${{ matrix.id }}.mp4" "${{ matrix.id }}.mp4.part" && rm "${{ matrix.id }}.mp4"; fi
-          git add -A && git commit -qm "Prueba 3D: ${{ matrix.id }}"
+          for f in *.mp4; do if [ "$(stat -c %s "$f")" -gt 95000000 ]; then split -b 90M -d -a 2 "$f" "$f.part" && rm "$f"; fi; done
+          git add -A && git commit -qm "Pruebas 3D"
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" pruebas3d

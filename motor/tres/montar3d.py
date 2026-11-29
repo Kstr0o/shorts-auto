@@ -1,14 +1,19 @@
 """Monta un largo 3D a partir de su guion: voz del canal con tiempos por palabra, render por trozos y union.
 
-    python3 motor/tres/montar3d.py voz   largos3d/his030.json     -> _trabajo/voz.wav y _trabajo/guion.json (con tiempos)
+    python3 motor/tres/montar3d.py voz   his030_en                -> _trabajo/voz.wav y _trabajo/guion.json (con tiempos)
     python3 motor/tres/montar3d.py trozo 2/4                      -> _trabajo/seg_02.mp4 (solo imagen)
-    python3 motor/tres/montar3d.py unir  salida/his030.mp4        -> une los trozos y pone la voz
+    python3 motor/tres/montar3d.py unir  salida/his030_en.mp4     -> une los trozos, pone la voz y deja al lado el .json para subirlo
+    python3 motor/tres/montar3d.py lista his030_en ep050_es       -> en cuantos trozos se reparte cada uno (para la matriz de Actions)
+
+Un id es largos3d/<id>.json. Los Shorts diarios van en un solo archivo con los dos idiomas (largos3d/ep050.json, con "texto",
+"titulo", "descripcion" y "tags" como {"es": ..., "en": ...}) y se piden como ep050_es y ep050_en.
 
 VOZ3D=sin salta la voz (tiempos estimados, video mudo): para probar la imagen sin descargar modelos.
 """
 import glob
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -18,6 +23,53 @@ sys.path.insert(0, AQUI)
 TRABAJO = os.path.join(AQUI, '_trabajo')
 sys.path.insert(0, os.path.join(AQUI, '..'))
 FPS = 30
+GUIONES = os.path.join(AQUI, '..', '..', 'largos3d')
+VERTICAL = ('vertical', '9:16')
+
+
+def ruta_de(vid):
+    """(archivo del guion, idioma que hay que sacar de el o None si el guion ya es de un solo idioma)."""
+    if vid.endswith('.json'):
+        return vid, None
+    r = os.path.join(GUIONES, vid + '.json')
+    if os.path.exists(r):
+        return r, None
+    base, _, idi = vid.rpartition('_')
+    return os.path.join(GUIONES, base + '.json'), idi
+
+
+def cargar(vid):
+    ruta, idi = ruta_de(vid)
+    with open(ruta, encoding='utf-8') as f:
+        g = json.load(f)
+    if idi:   # guion en dos idiomas: se queda con el pedido
+        def uno(v):
+            return v[idi] if isinstance(v, dict) and idi in v else v
+        for k in ('titulo', 'descripcion', 'tags', 'hud'):
+            if k in g:
+                g[k] = uno(g[k])
+        for e in g['escenas']:
+            for k in ('texto', 'di'):
+                if k in e:
+                    e[k] = uno(e[k])
+        g['idioma'] = idi
+    return g, ruta
+
+
+def validar_guion(ruta):
+    """Lo que el lote comprueba al planificar (sin navegador). Los sitios, marcas y camaras los comprueba `validar` al renderizar."""
+    try:
+        with open(ruta, encoding='utf-8') as f:
+            g = json.load(f)
+    except Exception as e:
+        return [f'json ilegible: {e}']
+    mal = [f'falta "{k}"' for k in ('titulo', 'descripcion', 'tags', 'reparto', 'escenas') if not g.get(k)]
+    for i, e in enumerate(g.get('escenas') or [], 1):
+        if not e.get('sitio'):
+            mal.append(f'escena {i}: falta "sitio"')
+        if not e.get('texto') and not e.get('dur'):
+            mal.append(f'escena {i}: sin "texto" ni "dur"')
+    return mal
 
 
 def _voz(textos, idioma, tono, wav):
@@ -37,13 +89,14 @@ def _voz(textos, idioma, tono, wav):
     raise SystemExit('no hay ninguna voz disponible')
 
 
-def cmd_voz(ruta):
-    with open(ruta, encoding='utf-8') as f:
-        g = json.load(f)
+def cmd_voz(vid):
+    g, ruta = cargar(vid)
     shutil.rmtree(TRABAJO, ignore_errors=True)
     os.makedirs(TRABAJO)
-    extra = ruta[:-5] + '.js'
-    if os.path.exists(extra):
+    base = os.path.basename(ruta)[:-5]
+    g.setdefault('id', base)
+    extra = os.path.join(os.path.dirname(ruta), re.sub(r'(_s\d+)?(_[a-z]{2})?$', '', base) + '.js')
+    if os.path.exists(extra):   # decorados propios: los del largo valen tambien para sus Shorts (his030_s2_en usa his030.js)
         shutil.copy(extra, os.path.join(TRABAJO, 'extra.js'))
     esc = [e for e in g['escenas'] if e.get('texto')]
     if os.environ.get('VOZ3D') != 'sin' and esc:
@@ -103,9 +156,24 @@ def cmd_unir(salida):
     audio = ['-i', wav] if os.path.exists(wav) else ['-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo']
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lista, *audio, '-c:v', 'copy', '-c:a', 'aac',
                     '-b:a', '160k', '-shortest', '-movflags', '+faststart', salida], check=True)
+    with open(os.path.join(TRABAJO, 'guion.json'), encoding='utf-8') as f:
+        g = json.load(f)
+    if g.get('titulo'):   # lo que necesita motor/subir.py
+        meta = {k: g[k] for k in ('titulo', 'descripcion', 'tags', 'formato', 'miniatura') if k in g}
+        with open(salida[:-4] + '.json', 'w', encoding='utf-8') as f:
+            json.dump({**meta, 'idioma': g.get('idioma', 'en'), 'voz': 'motor 3D'}, f, ensure_ascii=False, indent=1)
     print('hecho', salida)
+
+
+def cmd_lista(*vids):
+    """Para la matriz de Actions: un largo se pinta en 12 maquinas a la vez y un Short (vertical) en 2."""
+    trozos = []
+    for v in vids:
+        n = 2 if cargar(v)[0].get('formato') in VERTICAL else 12
+        trozos += [{'id': v, 'trozo': k, 'de': n} for k in range(1, n + 1)]
+    print(json.dumps({'ids': list(vids), 'trozos': trozos}))
 
 
 if __name__ == '__main__':
     orden, args = sys.argv[1], sys.argv[2:]
-    {'voz': cmd_voz, 'validar': cmd_validar, 'trozo': cmd_trozo, 'unir': cmd_unir}[orden](*args)
+    {'voz': cmd_voz, 'validar': cmd_validar, 'trozo': cmd_trozo, 'unir': cmd_unir, 'lista': cmd_lista}[orden](*args)

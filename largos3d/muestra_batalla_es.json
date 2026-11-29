@@ -1,0 +1,236 @@
+{
+ "id": "muestra_batalla",
+ "idioma": "es",
+ "tono_voz": "misterio",
+ "titulo": "¿Y si estuvieras en la primera fila?",
+ "descripcion": "Prueba del motor 3D con batallas. No se publica.",
+ "tags": [
+  "historia",
+  "batallas"
+ ],
+ "reparto": {
+  "TU": {
+   "color": "#c8221f",
+   "halo": "#f4c233"
+  },
+  "JEFE": {
+   "color": "#3d61a8",
+   "halo": "#3de0ff",
+   "k": 1.1
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "neutro",
+   "texto": "Estás en la primera fila. Delante, diez mil soldados que quieren lo mismo que tú: volver a casa.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": [
+      0,
+      22.5,
+      3.142
+     ],
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 420,
+     "filas": 7,
+     "en": [
+      0,
+      26,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233"
+    },
+    {
+     "n": 700,
+     "filas": 10,
+     "en": [
+      0,
+      -24,
+      0
+     ],
+     "color": "#3d61a8",
+     "curva": -8
+    }
+   ],
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "frente"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "tension",
+   "texto": "Suena un cuerno. La línea entera empieza a andar.",
+   "tropas": [
+    {
+     "n": 420,
+     "filas": 7,
+     "en": [
+      0,
+      26,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "avanza": 1.5
+    },
+    {
+     "n": 700,
+     "filas": 10,
+     "en": [
+      0,
+      -24,
+      0
+     ],
+     "color": "#3d61a8",
+     "curva": -8,
+     "avanza": 1.2
+    }
+   ],
+   "planos": [
+    {
+     "cam": "lado"
+    },
+    {
+     "cam": "cenital"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "texto": "Y detrás de la muralla, alguien da la orden que nadie quería oír.",
+   "quien": [
+    {
+     "id": "JEFE",
+     "en": "almena",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 40,
+     "filas": 1,
+     "sep": 2.4,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8"
+    },
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      16,
+      3.142
+     ],
+     "forma": "tortuga",
+     "color": "#c8221f",
+     "avanza": 1
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:JEFE"
+    },
+    {
+     "cam": "almena"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "tarde",
+   "animo": "tension",
+   "suelo": "barro",
+   "sfx": "golpe",
+   "texto": "Miras al cielo. Se ha vuelto negro. Son flechas.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": [
+      0,
+      12,
+      3.142
+     ],
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 420,
+     "filas": 7,
+     "en": [
+      0,
+      17,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "caidos": 0.12
+    },
+    {
+     "n": 300,
+     "filas": 3,
+     "en": [
+      0,
+      -26,
+      0
+     ],
+     "color": "#3d61a8",
+     "escudo": false,
+     "lanza": false
+    }
+   ],
+   "flechas": {
+    "de": [
+     0,
+     -26
+    ],
+    "a": [
+     0,
+     14
+    ],
+    "n": 300,
+    "ancho": 50
+   },
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "frente"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  }
+ ]
+}

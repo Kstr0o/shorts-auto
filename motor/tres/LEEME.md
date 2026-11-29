@@ -2,7 +2,8 @@
 
 Decorados con profundidad real, monigote del canal con volumen y cámara que se mueve en cada plano. three.js pintado con
 Chromium sin tarjeta gráfica (swiftshader): funciona en GitHub Actions, sin IA y sin modelos descargados.
-**Estado: en pruebas.** Lee guiones propios (abajo), todavía sin voz ni sonido, y el lote no lo usa.
+**Estado: piloto.** Voz, música y efectos del canal, formato horizontal y vertical. El lote semanal lo usa solo para los
+vídeos que tienen guion en `largos3d/` (ver `largos3d/LEEME.md` y la sección «Motor 3D» de `lote/README.md`).
 
     cd motor/tres && npm i
     node render3d.js /tmp/val validar                    # un fotograma por plano; falla si hay avisos o errores
@@ -17,7 +18,9 @@ Coste medido (4 núcleos, 1080p): unos 0,46 s por fotograma, es decir, unos 14 s
 ## Archivos
 
 - `piezas.js`: biblioteca (materiales planos, luces, luz por hora y sentimiento, ventanas, monigote, poses, caras).
-- `decorados.js`: sitios de la biblioteca: `ciudad`, `dormitorio`, `oficina`, `cocina`, `puente`.
+- `decorados.js`: sitios de historias: `ciudad`, `dormitorio`, `oficina`, `cocina`, `puente`, `salon`, `calle`, `cafeteria`,
+  `hospital`, `tienda`, `clase`, `laboratorio`, `parque`.
+- `batallas.js`: sitios de batalla con ejércitos: `llanura`, `muralla`, `desfiladero`, `playa`, `plaza`.
 - `escena.html`: lee el guion, reparte los planos, mueve la cámara y pone subtítulos y el chip del día.
 - `muestra.json`: guion de la muestra. `ejemplo_extra.js` + `ejemplo_extra.json`: un largo con un sitio propio (`parque`).
 
@@ -50,6 +53,54 @@ Coste medido (4 núcleos, 1080p): unos 0,46 s por fotograma, es decir, unos 14 s
   (`cara:ID` primer plano, `medio:ID` cuerpo entero, `dos:A,B` los dos a la vez) o `{de, a, mira, fov}`. Si falta, el motor
   alterna general, cara y medio cada 2-3 s sin repetir. `peso` reparte el tiempo.
 - Opciones propias de un sitio van en la escena (por ejemplo `rojo` en la oficina).
+- `"formato": "vertical"` en el guion pinta 1080x1920 para Shorts: subtítulos de 3 palabras (altura con `sub_y`, 1400 por
+  defecto; 330 para ponerlos arriba) y la cámara se abre sola. Los mismos sitios, marcas y cámaras valen para los dos formatos.
+- Para subirlo el guion lleva además `titulo`, `descripcion` y `tags`. Un Short diario en dos idiomas va en un solo archivo
+  con `texto`, `titulo`, `descripcion` y `tags` como `{"es": ..., "en": ...}`.
+
+## Sitios, cámaras y marcas
+
+| Sitio | Cámaras | Marcas | Opciones |
+|---|---|---|---|
+| `ciudad` | aerea, ventana | (sin personajes) | |
+| `dormitorio` | general, ventana | cama, pie, puerta, ventana | |
+| `oficina` | general, mesa, despacho | despacho, mesa, pasillo, entrada | `rojo` |
+| `cocina` | general, mesa | silla1, silla2, encimera, puerta | |
+| `puente` | general, lejos, aerea | farola, acera, centro, lejos | |
+| `salon` | general, sofa, tele | sofa, sofa2, tele, centro, puerta, ventana | `tele: false` |
+| `calle` | general, acera, alta | acera, parada, escaparate, paso, lejos | `trafico: false` |
+| `cafeteria` | general, mesa, barra | mesa1, mesa2, sola, barra, camarero, puerta | |
+| `hospital` | general, cama, puerta | cama, silla, pie, puerta, ventana | |
+| `tienda` | general, caja, pasillo | caja, cliente, cola, pasillo, estante, entrada | |
+| `clase` | general, pizarra, pupitres | pizarra, profe, pupitre, pupitre2, fondo, puerta | |
+| `laboratorio` | general, mesa, pantalla | mesa, delante, pantalla, pizarra, taburete | `pantalla: "#color"` |
+| `parque` | general, camino, alta | banco, banco2, camino, arbol, fuente | |
+| `llanura` | aerea, lado, frente, cenital | centro, colina, filaA, filaB | `suelo`: barro, arena, nieve |
+| `muralla` | general, puerta, almena, aerea | puerta, almena, almena2, campo, dentro | `puerta: "abierta"`, `caballo: z`, `caballoVel` |
+| `desfiladero` | general, aerea, paso, mar | muro, roca, paso, orilla | |
+| `playa` | general, orilla, aerea | orilla, tienda, fuego, duna | `barcos: false` |
+| `plaza` | general, aerea, puerta, centro | centro, puerta, esquina, entrada | |
+
+## Batallas: ejércitos desde el guion
+
+En los cinco sitios de batalla la escena puede llevar `tropas` (hasta 1.600 soldados en pantalla) y `flechas`:
+
+```json
+{"sitio": "llanura", "hora": "dia", "animo": "tension", "suelo": "barro",
+ "texto": "El centro cede y los flancos se cierran.",
+ "tropas": [{"n": 420, "filas": 7, "en": [0, 26, 3.14], "color": "#c8221f", "escudo": "#f4c233", "avanza": 1.5, "hasta": 14},
+            {"n": 700, "filas": 10, "en": [0, -24, 0], "color": "#3d61a8", "curva": -8},
+            {"n": 40, "filas": 2, "en": [-44, -10, 1.2], "color": "#3d61a8", "monta": true, "avanza": 5, "carga": true}],
+ "flechas": {"de": [0, -26], "a": [0, 14], "n": 300, "ancho": 50},
+ "planos": [{"cam": "aerea"}, {"cam": "lado"}, {"cam": "cenital"}]}
+```
+
+- `en`: `[x, z, giro]` del centro de la primera fila (giro 0 mira hacia la cámara, 3.14 hacia el fondo). `n` soldados en `filas`.
+- `avanza` (m/s), `hasta` (metros y se paran), `espera` (segundos antes de arrancar). El tiempo empieza en cada escena: para
+  seguir un avance en la escena siguiente, mueve `en`.
+- `curva`: metros que se adelantan (+) o retrasan (−) los flancos: media luna, cuña, tenaza. `forma: "tortuga"`: escudos arriba.
+- `monta: true` caballería, `carga: true` lanzas bajas, `caidos: 0.2` un 20 % en el suelo, `escudo: false`, `lanza: false`, `sep`.
+- Los personajes con nombre (`quien`) se colocan con `en: [x, z, giro]` delante o dentro de la formación.
 
 ## Decorados propios de un largo
 
@@ -59,10 +110,11 @@ sentimiento ponen la luz. Antes de darlo por bueno, `validar` tiene que salir si
 
 ## Voz, música y efectos
 
-`montar3d.py voz largos3d/ID.json` narra con la voz del canal (Qwen; reserva Supertonic y edge), mide cada palabra y fija
+`montar3d.py voz ID` narra con la voz del canal (Qwen; reserva Supertonic y edge), mide cada palabra y fija
 la duración de cada escena. `sonido3d.py` usa la biblioteca de sonido del canal (`motor/sonido.py`, reglas en
 `lote/sonido.md`): la música sigue el `animo` de cada escena (neutro → curioso, alegre → juguetón, cálido, tensión, misterio,
 triste; `"musica"` en la escena pide otro: `asombro`, `epico`, `animado`, `calma`) y va 20 dB bajo la voz. Efectos solo
 donde pasa algo y nunca dos en menos de 4 s: barrido al cambiar de sitio u hora y golpe al entrar en tensión o misterio.
 Por escena se puede pedir `"sfx": "golpe" | "pop"` y `"silencio": true` (la música calla antes de una revelación).
-`largo3d.yml` lo hace todo en GitHub: voz, validación, 12 trozos de imagen a la vez y unión; deja el mp4 en `pruebas3d`.
+`largo3d.yml` lo hace todo en GitHub: voz, validación, imagen en varias máquinas a la vez (12 un largo, 2 un Short) y unión.
+En pruebas deja el mp4 en `pruebas3d`; llamado desde el lote semanal, entrega `video-ID` (mp4 + json) para subirlo.

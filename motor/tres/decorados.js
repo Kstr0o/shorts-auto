@@ -125,3 +125,144 @@ export function puente() {
   return s;
 }
 
+
+// ------------------------------------------------------------------ mas sitios de historias (29/11): salon, calle, cafeteria, hospital, tienda, clase, laboratorio, parque
+function silla(s, x, z, ry, c = '#7a4a26') { const g = new THREE.Group(); g.add(caja(0.5, 0.06, 0.5, c, 0, 0.5, 0)); g.add(caja(0.5, 0.6, 0.06, c, 0, 0.84, -0.24)); for (const a of [-0.2, 0.2]) for (const b of [-0.2, 0.2]) g.add(caja(0.05, 0.5, 0.05, c, a, 0.25, b)); g.position.set(x, 0, z); g.rotation.y = ry; s.add(g); return g; }
+function letrero(w, h, txt, fondo, color, x, y, z, ry = 0) { const m = cartel(w, h, (g, W, H) => { g.fillStyle = fondo; g.fillRect(0, 0, W, H); g.fillStyle = color; g.font = `700 ${Math.round(H * 0.6)}px Fredoka`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(txt, W / 2, H / 2 + H * 0.04, W * 0.92); }, x, y, z); m.rotation.y = ry; return m; }
+function habitacion(w, d, alto, suelo, fondo, lados, o = {}) {   // caja abierta hacia la camara: suelo, pared del fondo y dos laterales
+  const s = escenario({n0: 14, n1: 70, sombra: Math.max(w, d) * 0.9, interior: true, ...o});
+  s.add(caja(w, 0.2, d, suelo, 0, -0.1, 0)); s.add(caja(w, alto, 0.2, fondo, 0, alto / 2, -d / 2)); for (const x of [-1, 1]) s.add(caja(0.2, alto, d, lados, x * w / 2, alto / 2, 0));
+  return s;
+}
+function lampara(s, x, y, z, c = '#c8504a', k = 8) { s.add(cil(0.012, 0.012, 1.2, '#2a1410', x, y + 0.75, z, 6)); s.add(malla(new THREE.ConeGeometry(0.4, 0.32, 20, 1, true), new THREE.MeshToonMaterial({color: c, gradientMap: rampa, side: THREE.DoubleSide}), x, y + 0.1, z)); s.add(esf(0.09, luz('#fff0c0'), x, y, z, 12)); s.add(brillo('#ffd9a0', 1.6, x, y, z, 0.7)); return foco(s, '#ffcf8a', k, x, y - 0.1, z, 9); }
+function planta(s, x, z, k = 1) { s.add(cil(0.2 * k, 0.15 * k, 0.4 * k, '#c8704a', x, 0.2 * k, z)); for (let i = 0; i < 5; i++) { const h = caja(0.1 * k, 0.9 * k, 0.03, '#4f9a4a', x, 0.8 * k, z); h.rotation.set(0.35, i * 1.26, 0.3); s.add(h); } }
+
+export function salon() {
+  const s = habitacion(10, 8, 4.2, '#b9875a', '#e8d4b8', '#dcc4a6');
+  s.add(malla(new THREE.CylinderGeometry(1.9, 1.9, 0.02, 32), '#6a8fa8', -0.6, 0.01, -0.2, false));                   // alfombra
+  s.add(caja(3.2, 0.45, 1.1, '#5a8a80', -1.0, 0.25, -3.1)); s.add(caja(3.2, 1.0, 0.3, '#4a7a70', -1.0, 0.75, -3.6)); for (const x of [-2.75, 0.75]) s.add(caja(0.3, 0.75, 1.1, '#4a7a70', x, 0.45, -3.1));   // sofa
+  for (const x of [-1.9, -0.1]) s.add(caja(0.7, 0.4, 0.16, '#f4c233', x, 0.72, -3.38));
+  s.add(caja(1.5, 0.08, 0.8, '#7a4a26', -1.0, 0.42, -1.5)); for (const a of [-0.65, 0.65]) for (const b of [-0.3, 0.3]) s.add(caja(0.06, 0.4, 0.06, '#5a3424', -1.0 + a, 0.2, -1.5 + b)); s.add(cil(0.07, 0.055, 0.12, '#f0e0c8', -0.7, 0.52, -1.4)); s.add(caja(0.34, 0.03, 0.24, '#c8504a', -1.3, 0.48, -1.6));
+  s.add(caja(0.5, 0.6, 2.2, '#5a3424', 4.55, 0.3, -1.4)); s.add(caja(0.08, 1.2, 2.0, '#16181c', 4.5, 1.4, -1.4)); const tele = luz('#9ad4ff'); s.add(caja(0.02, 1.08, 1.86, tele, 4.45, 1.4, -1.4, false)); const lt = foco(s, '#9ad4ff', 3, 3.6, 1.4, -1.4, 6);   // tele
+  ventana(s, 2.2, 1.6, 2.4, 2.5, -3.89, '#6a4030'); s.add(caja(1.0, 1.3, 0.05, '#f0e0c8', -3.3, 2.5, -3.86)); s.add(caja(0.8, 1.1, 0.02, '#e8603a', -3.3, 2.5, -3.82, false)); s.add(caja(0.6, 0.6, 0.05, '#f0e0c8', -2.2, 2.9, -3.86)); s.add(caja(0.46, 0.46, 0.02, '#37c8b4', -2.2, 2.9, -3.82, false));
+  s.add(cil(0.03, 0.03, 1.7, '#3a3a44', -3.9, 0.85, -3.2, 8)); s.add(cil(0.16, 0.26, 0.34, '#f4e0b8', -3.9, 1.85, -3.2)); s.add(brillo('#ffd9a0', 1.8, -3.9, 1.8, -3.2, 0.7)); foco(s, '#ffcf8a', 7, -3.9, 1.8, -3.0, 8);
+  planta(s, 3.9, -3.3, 1.3); s.add(caja(0.12, 2.3, 1.1, '#8a5a34', -4.9, 1.15, 1.6));                                  // puerta en la pared izquierda
+  s.userData.mueve = (t, o = {}) => { tele.color.set(o.tele === false ? '#16181c' : '#9ad4ff').multiplyScalar(o.tele === false ? 1 : 0.85 + Math.sin(t * 9) * 0.1); lt.visible = o.tele !== false; };
+  s.userData.camaras = {general: {de: [3.4, 2.6, 5.2], a: [2.6, 2.3, 4.4], mira: [-0.8, 1.1, -1.6], fov: 40}, sofa: {de: [-1.6, 1.8, 3.4], a: [-1.2, 1.7, 2.8], mira: [-1, 1.0, -3], fov: 38}, tele: {de: [-3.6, 2.1, 2.6], a: [-3.0, 2.0, 2.2], mira: [3.8, 1.2, -1.6], fov: 42}};
+  s.userData.marcas = {sofa: {p: [-1.7, 0, -2.75], ry: 0, sentado: 0.56}, sofa2: {p: [-0.3, 0, -2.75], ry: 0, sentado: 0.56}, tele: {p: [2.4, 0, -1.2], ry: Math.PI / 2}, centro: {p: [0.9, 0, 0.4], ry: 0}, puerta: {p: [-3.9, 0, 1.6], ry: 1.2}, ventana: {p: [2.4, 0, -2.9], ry: Math.PI}};
+  return s;
+}
+
+export function calle() {
+  const s = escenario({n0: 30, n1: 150, sombra: 30});
+  s.add(caja(200, 0.2, 9, '#5a5a62', 0, -0.1, -4)); s.add(caja(200, 0.3, 30, '#b8b0a4', 0, 0, 15.5)); s.add(caja(200, 0.3, 5, '#b8b0a4', 0, 0, -11));
+  for (let x = -60; x < 60; x += 5) s.add(caja(2.2, 0.02, 0.16, luz('#f0e8d8', 0.8), x, 0.02, -4, false)); for (let i = 0; i < 7; i++) s.add(caja(0.6, 0.02, 7.6, luz('#f0e8d8', 0.85), 9 + i * 1.1, 0.02, -4, false));
+  const r = rnd(12), tv = texVentanas(5, 6, '#000000', '#ffc070', 0.35, 31), cristal = luz('#cfeaff'); s.userData.cristales.push(cristal);
+  const tiendas = [['BAKERY', '#e8603a'], ['BOOKS', '#37a8b4'], ['CAFE', '#f4c233'], ['MARKET', '#62ad52'], ['PHARMACY', '#5aa0e0'], ['FLOWERS', '#e86a9a'], ['BANK', '#8a6fd0'], ['LAUNDRY', '#37c8b4']];
+  for (let i = -6; i < 8; i++) {                                                   // fila de edificios con una tienda en cada bajo
+    const x = i * 8.4, h = 9 + r() * 9, pared = ['#d8a888', '#c9b49a', '#b89a8a', '#e0c4a0'][Math.floor(r() * 4)], [nombre, c] = tiendas[(i + 16) % 8];
+    const lado = new THREE.MeshToonMaterial({color: pared, gradientMap: rampa, emissive: '#ffffff', emissiveMap: tv, emissiveIntensity: 0.6}); s.userData.emis.push(lado);
+    const b = new THREE.Mesh(new THREE.BoxGeometry(8, h, 8), [mat(pared), mat(pared), mat('#6a5450'), mat(pared), lado, mat(pared)]); b.position.set(x, h / 2 + 3.4, -17.6); b.castShadow = b.receiveShadow = true; s.add(b);
+    s.add(caja(8, 3.4, 8, pared, x, 1.7, -17.6)); s.add(caja(5.2, 2.2, 0.1, cristal, x - 0.9, 1.5, -13.58, false)); s.add(caja(1.1, 2.3, 0.1, '#5a3a2a', x + 2.9, 1.3, -13.58, false));
+    const toldo = caja(7.4, 0.12, 1.8, c, x, 3.0, -12.8); toldo.rotation.x = 0.25; s.add(toldo); s.add(letrero(4.6, 0.7, nombre, '#fff6e6', '#2a1a14', x, 3.9, -13.55));
+  }
+  for (let x = -40; x <= 40; x += 16) { for (const z of [1.2, -9.2]) { s.add(cil(0.07, 0.09, 4.6, '#2a2a30', x + (z < 0 ? 8 : 0), 2.3, z, 8)); s.add(esf(0.22, luz('#fff0c0'), x + (z < 0 ? 8 : 0), 4.7, z, 12)); s.add(brillo('#ffd9a0', 2.6, x + (z < 0 ? 8 : 0), 4.7, z, 0.85)); } if (Math.abs(x) < 20) foco(s, '#ffcf8a', 12, x, 4.4, 1.2, 10); }
+  for (let x = -34; x <= 38; x += 12) { s.add(cil(0.16, 0.2, 2.2, '#8a5a34', x, 1.2, 0.9, 8)); s.add(malla(new THREE.IcosahedronGeometry(1.4, 1), '#62ad52', x, 3.2, 0.9)); }
+  s.add(caja(2.2, 0.08, 0.55, '#b9773f', -4, 0.67, 3.2)); s.add(caja(2.2, 0.5, 0.08, '#b9773f', -4, 1.0, 2.94)); for (const x of [-4.9, -3.1]) s.add(caja(0.08, 0.5, 0.5, '#3a3a44', x, 0.4, 3.2));   // banco de la parada
+  s.add(cil(0.05, 0.05, 2.8, '#3a3a44', -5.6, 1.55, 2.9, 8)); s.add(letrero(0.7, 0.7, 'BUS', '#5aa0e0', '#ffffff', -5.6, 2.8, 2.95));
+  const coche = (x, z, c) => { const g = new THREE.Group(); g.add(caja(4.0, 0.7, 1.7, c, 0, 0.6, 0)); g.add(caja(2.2, 0.6, 1.5, c, -0.2, 1.2, 0)); g.add(caja(2.0, 0.44, 1.52, luz('#cfeaff', 0.8), -0.2, 1.22, 0, false)); for (const a of [-1.3, 1.3]) for (const b of [-0.85, 0.85]) { const w = cil(0.34, 0.34, 0.2, '#16181c', a, 0.34, b, 14); w.rotation.x = Math.PI / 2; g.add(w); } g.position.set(x, 0, z); s.add(g); return g; };
+  coche(-14, -1.2, '#e8603a'); coche(20, -6.8, '#5aa0e0'); const pasa = coche(-60, -5.6, '#f4c233');
+  s.userData.mueve = (t, o = {}) => { pasa.visible = o.trafico !== false; pasa.position.x = -50 + ((t * 9) % 100); };
+  s.userData.camaras = {general: {de: [6, 2.6, 11], a: [4.6, 2.3, 9.6], mira: [0, 2.2, -8], fov: 42}, acera: {de: [-10, 1.7, 4.4], a: [-8.6, 1.7, 4.2], mira: [3, 1.5, 2.2], fov: 38}, alta: {de: [-4, 15, 16], a: [-2, 12, 14], mira: [0, 1, -6], fov: 44}};
+  s.userData.marcas = {acera: {p: [0.5, 0.15, 2.4], ry: 0}, parada: {p: [-4, 0.15, 3.3], ry: 0, sentado: 0.6}, escaparate: {p: [-1, 0.15, -12.2], ry: 0}, paso: {p: [12, 0, -1], ry: Math.PI}, lejos: {p: [-12, 0.15, 2.2], ry: Math.PI / 2}};
+  return s;
+}
+
+export function cafeteria() {
+  const s = habitacion(12, 9, 4.2, '#8a6a52', '#e6d2b4', '#d8c0a0');
+  s.add(caja(6.4, 1.1, 0.8, '#6a4030', -2.2, 0.55, -3.3)); s.add(caja(6.6, 0.08, 1.0, '#f0e0c8', -2.2, 1.14, -3.3)); s.add(caja(1.0, 0.7, 0.6, '#3a3a44', -4.2, 1.5, -3.4)); s.add(cil(0.05, 0.05, 0.3, '#c9d8e0', -4.2, 1.3, -3.0, 8));
+  s.add(caja(1.6, 0.5, 0.7, new THREE.MeshBasicMaterial({color: '#eafaff', transparent: true, opacity: 0.3}), -1.2, 1.43, -3.3, false)); for (let i = 0; i < 4; i++) s.add(cil(0.14, 0.14, 0.1, ['#e8a05a', '#c8504a', '#f4c233', '#e86a9a'][i], -1.8 + i * 0.4, 1.25, -3.3, 12));
+  s.add(caja(6.4, 0.08, 0.4, '#6a4030', -2.2, 2.3, -4.2)); const r = rnd(8); for (let i = 0; i < 12; i++) s.add(cil(0.09, 0.08, 0.2 + r() * 0.12, ['#f0e0c8', '#c8504a', '#37c8b4', '#f4c233'][i % 4], -5 + i * 0.5, 2.48, -4.2, 10));
+  s.add(cartel(3.2, 1.0, (g, W, H) => { g.fillStyle = '#2a3a34'; g.fillRect(0, 0, W, H); g.fillStyle = '#fff6e6'; g.font = '700 46px Fredoka'; g.fillText('COFFEE  2.50', 24, 50); g.fillText('TEA     2.00', 24, 100); g.fillStyle = '#f4c233'; g.fillText('CAKE    3.00', 24, 150); }, -2.2, 3.3, -4.38));
+  ventana(s, 2.6, 1.9, 3.8, 2.3, -4.39, '#6a4030');
+  for (const [x, z] of [[2.4, -0.6], [-2.6, 0.4], [3.6, 2.4]]) { s.add(cil(0.75, 0.75, 0.06, '#b9773f', x, 0.86, z, 24)); s.add(cil(0.08, 0.3, 0.84, '#5a3424', x, 0.42, z)); silla(s, x - 1.1, z, Math.PI / 2); silla(s, x + 1.1, z, -Math.PI / 2); s.add(cil(0.08, 0.065, 0.13, '#f0e0c8', x - 0.3, 0.96, z + 0.1)); }
+  const l = lampara(s, 2.4, 2.7, -0.6); lampara(s, -2.6, 2.7, 0.4, '#37a8b4', 6); planta(s, 5.3, -3.6, 1.4);
+  s.add(caja(0.12, 2.4, 1.2, '#8a5a34', -5.9, 1.2, 2.4));
+  s.userData.camaras = {general: {de: [5, 2.7, 6.2], a: [4, 2.4, 5.4], mira: [0, 1.2, -1.2], fov: 42}, mesa: {de: [2.4, 2.2, 3.4], a: [2.4, 2.0, 2.8], mira: [2.4, 1.0, -0.8], fov: 38}, barra: {de: [1.6, 1.9, 0.8], a: [1.0, 1.8, 0.4], mira: [-2.6, 1.4, -3.4], fov: 40}};
+  s.userData.marcas = {mesa1: {p: [1.33, 0, -0.6], ry: Math.PI / 2 - 0.2, sentado: 0.56}, mesa2: {p: [3.47, 0, -0.6], ry: -Math.PI / 2 + 0.2, sentado: 0.56}, barra: {p: [-2.4, 0, -2.3], ry: Math.PI}, camarero: {p: [-3.0, 0, -3.95], ry: 0}, puerta: {p: [-4.8, 0, 2.4], ry: 1.3}, sola: {p: [-3.67, 0, 0.4], ry: Math.PI / 2 - 0.2, sentado: 0.56}};
+  return s;
+}
+
+export function hospital() {
+  const s = habitacion(9, 8, 4, '#b8ccd0', '#e4f0ee', '#d4e6e4');
+  s.add(caja(9, 0.9, 0.06, '#a8d0c8', 0, 1.0, -3.88, false));
+  s.add(caja(1.3, 0.2, 2.5, '#c9d8e0', -1.4, 0.55, -2.4)); s.add(caja(1.25, 0.2, 2.4, '#f4f8f8', -1.4, 0.74, -2.4)); s.add(caja(1.25, 0.14, 1.5, '#8ac0d8', -1.4, 0.87, -1.95)); s.add(caja(0.9, 0.16, 0.5, '#ffffff', -1.4, 0.9, -3.3)); s.add(caja(1.3, 1.0, 0.08, '#c9d8e0', -1.4, 0.9, -3.68));
+  for (const x of [-2.0, -0.8]) for (const z of [-3.5, -1.3]) s.add(cil(0.04, 0.04, 0.5, '#8a9aa0', x, 0.25, z, 8));
+  s.add(cil(0.025, 0.025, 2.2, '#8a9aa0', -2.6, 1.1, -3.2, 8)); s.add(caja(0.22, 0.34, 0.08, new THREE.MeshBasicMaterial({color: '#cfeaff', transparent: true, opacity: 0.7}), -2.6, 2.0, -3.2, false));
+  s.add(caja(0.6, 1.1, 0.5, '#e8f0f4', 0.2, 0.55, -3.5)); s.add(caja(0.8, 0.6, 0.1, '#16242c', 0.2, 1.5, -3.5)); const lat = cartel(0.72, 0.52, (g, W, H) => { g.fillStyle = '#0a1a14'; g.fillRect(0, 0, W, H); g.strokeStyle = '#4af08a'; g.lineWidth = 8; g.beginPath(); g.moveTo(0, H * 0.6); for (let i = 0; i < 4; i++) { const x = i * W / 4; g.lineTo(x + 40, H * 0.6); g.lineTo(x + 56, H * 0.2); g.lineTo(x + 72, H * 0.85); g.lineTo(x + 88, H * 0.6); } g.lineTo(W, H * 0.6); g.stroke(); }, 0.2, 1.5, -3.44); s.add(lat); foco(s, '#4af08a', 1.4, 0.2, 1.5, -3.0, 3);
+  ventana(s, 2.0, 1.6, 2.6, 2.4, -3.89, '#c9d8e0'); silla(s, 0.6, -1.6, -Math.PI / 2 - 0.4, '#5a8a98');
+  const cortina = caja(0.06, 2.6, 2.4, '#a8d0c8', -3.2, 1.9, -2.4); s.add(cortina); s.add(caja(0.12, 2.4, 1.2, '#f4f8f8', 4.4, 1.2, 1.4)); s.add(letrero(0.9, 0.34, '214', '#16242c', '#eafaff', 4.33, 2.8, 1.4, -Math.PI / 2));
+  for (const x of [-2, 2]) s.add(caja(2.4, 0.05, 0.8, luz('#f4fcff'), x, 3.98, -0.5, false));
+  s.userData.camaras = {general: {de: [3.4, 2.5, 4.6], a: [2.8, 2.2, 3.8], mira: [-0.8, 1.1, -2.2], fov: 40}, cama: {de: [-1.0, 2.6, 1.2], a: [-1.2, 2.3, 0.6], mira: [-1.4, 0.9, -2.6], fov: 38}, puerta: {de: [-3.2, 1.8, 2.8], a: [-2.6, 1.8, 2.4], mira: [3.6, 1.4, 0.6], fov: 42}};
+  s.userData.marcas = {cama: {p: [-1.4, 0.38, -2.9], ry: 0, sentado: 0.56}, silla: {p: [0.55, 0, -1.6], ry: -Math.PI / 2 - 0.4, sentado: 0.56}, pie: {p: [-0.4, 0, -0.2], ry: Math.PI + 0.5}, puerta: {p: [3.5, 0, 1.4], ry: -Math.PI / 2}, ventana: {p: [2.6, 0, -2.9], ry: Math.PI}};
+  return s;
+}
+
+export function tienda() {
+  const s = escenario({n0: 18, n1: 80, sombra: 20, interior: true});
+  s.add(caja(24, 0.2, 40, '#d8d4c8', 0, -0.1, -12)); const techo = caja(24, 0.2, 40, '#f0f0ea', 0, 4.6, -12, false); techo.castShadow = false; s.add(techo); s.add(caja(24, 4.6, 0.2, '#c8dcd4', 0, 2.3, -32)); for (const x of [-12, 12]) s.add(caja(0.2, 4.6, 40, '#d4e4dc', x, 2.3, -12));
+  for (let z = 2; z > -30; z -= 5) for (const x of [-6, 0, 6]) s.add(caja(3.2, 0.05, 0.8, luz('#f8fcff'), x, 4.48, z, false));
+  const filas = [-8.5, -4.2, 4.2, 8.5], prod = [], r = rnd(17), cols = ['#e8603a', '#37c8b4', '#f4c233', '#8a6fd0', '#e86a9a', '#5aa0e0', '#62ad52', '#f0d8c8'];
+  for (const x of filas) { s.add(caja(1.2, 2.2, 20, '#e8e4d8', x, 1.1, -18)); for (let j = 0; j < 4; j++) { s.add(caja(1.5, 0.05, 20, '#b8b4a8', x, 0.5 + j * 0.55, -18)); for (let z = -8.4; z > -27.8; z -= 0.42) for (const sx of [-1, 1]) prod.push([x + sx * 0.6, 0.68 + j * 0.55, z]); } }
+  const im = new THREE.InstancedMesh(new THREE.BoxGeometry(0.2, 0.3, 0.3), new THREE.MeshToonMaterial({color: '#ffffff', gradientMap: rampa}), prod.length), M4 = new THREE.Matrix4(), col = new THREE.Color(); prod.forEach(([x, y, z], i) => { im.setMatrixAt(i, M4.makeTranslation(x, y, z)); im.setColorAt(i, col.set(cols[Math.floor(i / 6 + r() * 1.6) % cols.length])); }); s.add(im);
+  s.add(caja(1.0, 0.95, 3.2, '#5a6a72', 2.2, 0.47, -2.4)); s.add(caja(0.8, 0.04, 2.2, '#16181c', 2.2, 0.97, -2.0)); s.add(caja(0.5, 0.4, 0.4, '#e8f0f4', 2.2, 1.2, -3.6)); const pant = luz('#9af2ff'); s.add(caja(0.4, 0.3, 0.04, pant, 2.2, 1.6, -3.7, false)); s.add(cil(0.03, 0.03, 1.2, '#8a9aa0', 2.7, 1.6, -3.8, 6)); s.add(letrero(0.5, 0.5, '3', '#e8603a', '#ffffff', 2.7, 2.4, -3.8));
+  for (const [x, c] of [[1.9, '#e8603a'], [2.2, '#62ad52'], [2.5, '#f4c233']]) s.add(caja(0.2, 0.26, 0.2, c, x, 1.12, -1.6));
+  s.add(letrero(5, 0.9, 'SALE  -50%', '#e8402e', '#fff6e6', 0, 3.6, -31.85)); const carro = new THREE.Group(); carro.add(caja(0.6, 0.5, 0.9, '#8a9aa0', 0, 0.75, 0)); carro.add(caja(0.04, 0.3, 0.04, '#8a9aa0', 0, 1.1, 0.5)); carro.add(caja(0.6, 0.04, 0.04, '#e8603a', 0, 1.24, 0.5)); for (const a of [-0.25, 0.25]) for (const b of [-0.35, 0.35]) carro.add(esf(0.07, '#16181c', a, 0.07, b, 8)); carro.position.set(0.4, 0, -6.2); s.add(carro);
+  s.userData.camaras = {general: {de: [-3, 3.2, 3.5], a: [-2.2, 2.8, 2], mira: [1, 1.3, -10], fov: 46}, caja: {de: [5.2, 2.0, 0.4], a: [4.8, 1.9, -0.2], mira: [2.2, 1.2, -2.8], fov: 38}, pasillo: {de: [0, 1.7, -4], a: [0, 1.9, -7], mira: [0, 1.4, -28], fov: 44}};
+  s.userData.marcas = {caja: {p: [3.2, 0, -2.6], ry: -Math.PI / 2}, cliente: {p: [1.2, 0, -2.2], ry: Math.PI / 2}, cola: {p: [1.2, 0, -0.6], ry: Math.PI}, pasillo: {p: [0.4, 0, -7.0], ry: Math.PI}, estante: {p: [-2.9, 0, -12], ry: -Math.PI / 2}, entrada: {p: [-2, 0, 1], ry: Math.PI}};
+  return s;
+}
+
+export function clase() {
+  const s = habitacion(11, 11, 4.2, '#b89a72', '#e6dcc0', '#dcd0b0');
+  s.add(caja(5.2, 1.7, 0.08, '#6a4030', 0, 2.2, -5.36)); s.add(cartel(5, 1.5, (g, W, H) => { g.fillStyle = '#2f5a48'; g.fillRect(0, 0, W, H); g.strokeStyle = '#eaf4ea'; g.lineWidth = 5; g.font = '700 54px Fredoka'; g.fillStyle = '#eaf4ea'; g.fillText('?', 60, 80); g.beginPath(); g.moveTo(140, 110); g.lineTo(300, 40); g.lineTo(420, 120); g.stroke(); g.beginPath(); g.arc(120, 100, 0, 0, 7); g.stroke(); for (let i = 0; i < 3; i++) g.fillRect(30, 30 + i * 0, 0, 0); }, 0, 2.2, -5.31));
+  s.add(caja(5.2, 0.06, 0.12, '#6a4030', 0, 1.32, -5.26)); s.add(caja(2.2, 0.08, 1.0, '#8a5a34', 3.0, 0.9, -3.6)); s.add(caja(2.0, 0.86, 0.06, '#7a4a26', 3.0, 0.45, -3.2)); s.add(cil(0.2, 0.2, 0.26, '#e8603a', 3.6, 1.07, -3.6));
+  const sitios = []; for (let j = 0; j < 4; j++) for (const x of [-3.3, -1.1, 1.1, 3.3]) sitios.push([x, -1.4 + j * 1.7]);
+  const n = sitios.length, M4 = new THREE.Matrix4(), inst = (geo, c) => { const i = new THREE.InstancedMesh(geo, mat(c), n); i.castShadow = i.receiveShadow = true; s.add(i); return i; };
+  const tab = inst(new THREE.BoxGeometry(1.2, 0.06, 0.7), '#d8b888'), pat = inst(new THREE.BoxGeometry(1.1, 0.74, 0.05), '#7a8a92'), as = inst(new THREE.BoxGeometry(0.5, 0.06, 0.5), '#5a8a98'), re = inst(new THREE.BoxGeometry(0.5, 0.5, 0.06), '#5a8a98');
+  sitios.forEach(([x, z], i) => { tab.setMatrixAt(i, M4.makeTranslation(x, 0.78, z)); pat.setMatrixAt(i, M4.makeTranslation(x, 0.38, z - 0.3)); as.setMatrixAt(i, M4.makeTranslation(x, 0.5, z + 0.7)); re.setMatrixAt(i, M4.makeTranslation(x, 0.8, z + 0.95)); });
+  const cristal = luz('#cfeaff'); s.userData.cristales.push(cristal); for (const z of [-3, 0, 3]) { s.add(caja(0.1, 1.8, 2.2, cristal, -5.38, 2.4, z, false)); s.add(caja(0.14, 0.08, 2.4, '#f4f0e0', -5.36, 1.48, z)); }
+  s.add(cil(0.3, 0.3, 0.05, '#f4f0e0', 4.0, 3.4, -5.3, 20).rotateX(Math.PI / 2)); s.add(caja(0.12, 2.4, 1.2, '#8a5a34', 5.4, 1.2, -3.2)); for (const x of [-2.5, 2.5]) for (const z of [-2, 2.5]) s.add(caja(2.2, 0.05, 0.7, luz('#fcfcf4'), x, 4.18, z, false));
+  s.userData.camaras = {general: {de: [3.8, 2.8, 5.2], a: [3.0, 2.5, 4.2], mira: [-0.5, 1.3, -3], fov: 44}, pizarra: {de: [-1.6, 1.8, -0.4], a: [-1.2, 1.8, -1.2], mira: [0.6, 1.8, -5], fov: 38}, pupitres: {de: [-3.6, 2.2, -4.4], a: [-3.0, 2.0, -3.8], mira: [1.2, 1.0, 1.6], fov: 44}};
+  s.userData.marcas = {pizarra: {p: [-1.2, 0, -4.4], ry: 0.3}, profe: {p: [3.0, 0, -4.4], ry: 0}, pupitre: {p: [-1.1, 0, 0.98], ry: Math.PI, sentado: 0.56}, pupitre2: {p: [1.1, 0, 0.98], ry: Math.PI, sentado: 0.56}, fondo: {p: [3.3, 0, 4.38], ry: Math.PI, sentado: 0.56}, puerta: {p: [4.5, 0, -3.2], ry: -Math.PI / 2}};
+  return s;
+}
+
+export function laboratorio() {
+  const s = habitacion(11, 8, 4.2, '#8a9aa8', '#dce8ec', '#ccdce2');
+  s.add(caja(5.0, 0.95, 1.2, '#e8f0f4', -1.2, 0.47, -1.2)); s.add(caja(5.2, 0.08, 1.4, '#3a4a54', -1.2, 0.99, -1.2));
+  const liq = ['#4af08a', '#ff7a2e', '#9a6aff', '#37c8ff', '#f4c233'].map(c => luz(c)); liq.forEach((m, i) => { const x = -3.0 + i * 0.75; s.add(cil(0.05, 0.05, 0.22, new THREE.MeshBasicMaterial({color: '#eafaff', transparent: true, opacity: 0.35}), x, 1.4, -1.3, 10)); s.add(esf(0.16, m, x, 1.2, -1.3, 14)); s.add(brillo(m.color, 0.9, x, 1.2, -1.3, 0.5)); });
+  s.add(caja(0.5, 0.5, 0.4, '#5a6a72', 0.8, 1.28, -1.3)); s.add(cil(0.04, 0.04, 0.5, '#8a9aa0', 0.8, 1.7, -1.2, 8).rotateX(0.6));
+  s.add(caja(3.4, 2.0, 0.1, '#16242c', 2.6, 2.3, -3.86)); const pant = luz('#7ae8ff'); s.add(caja(3.2, 1.8, 0.02, pant, 2.6, 2.3, -3.8, false)); foco(s, '#7ae8ff', 4, 2.6, 2.3, -2.8, 8);
+  s.add(cartel(2.8, 1.6, (g, W, H) => { g.fillStyle = '#2f5a48'; g.fillRect(0, 0, W, H); g.fillStyle = '#eaf4ea'; g.font = '700 150px Fredoka'; g.textAlign = 'center'; g.fillText('?', W / 2, H * 0.68); g.strokeStyle = '#eaf4ea'; g.lineWidth = 6; g.strokeRect(20, 20, W - 40, H - 40); }, -2.8, 2.4, -3.88));
+  s.add(caja(1.6, 3.0, 0.5, '#e8f0f4', -4.6, 1.5, -3.5)); const r = rnd(6); for (let j = 0; j < 4; j++) for (let i = 0; i < 5; i++) s.add(cil(0.08, 0.08, 0.2 + r() * 0.14, ['#4af08a', '#ff7a2e', '#9a6aff', '#f0d8c8'][Math.floor(r() * 4)], -5.2 + i * 0.3, 0.55 + j * 0.72, -3.2, 8));
+  s.add(cil(0.22, 0.22, 0.06, '#3a4a54', 1.4, 0.7, 0.4, 16)); s.add(cil(0.04, 0.16, 0.7, '#8a9aa0', 1.4, 0.35, 0.4, 8));
+  for (const x of [-2.5, 2.5]) s.add(caja(2.4, 0.05, 0.8, luz('#f4fcff'), x, 4.18, -0.5, false));
+  s.userData.mueve = (t, o = {}) => { pant.color.set(o.pantalla || '#7ae8ff'); };
+  s.userData.camaras = {general: {de: [3.8, 2.6, 5.0], a: [3.0, 2.3, 4.2], mira: [-0.6, 1.3, -1.6], fov: 42}, mesa: {de: [-1.2, 1.9, 2.6], a: [-1.2, 1.7, 2.0], mira: [-1.2, 1.2, -1.3], fov: 36}, pantalla: {de: [-1.6, 1.9, 1.6], a: [-1.0, 1.9, 1.2], mira: [2.6, 2.1, -3.8], fov: 40}};
+  s.userData.marcas = {mesa: {p: [-1.2, 0, -2.2], ry: 0}, delante: {p: [-0.6, 0, 0.2], ry: 0}, pantalla: {p: [1.6, 0, -2.6], ry: 0.5}, pizarra: {p: [-2.8, 0, -2.9], ry: 0.2}, taburete: {p: [1.4, 0.16, 0.4], ry: 0, sentado: 0.56}};
+  return s;
+}
+
+export function parque() {
+  const s = escenario({n0: 25, n1: 120, sombra: 18});
+  s.add(caja(120, 0.2, 120, '#7fb85a', 0, -0.1, 0)); s.add(caja(3.2, 0.02, 120, '#e2d2a8', 0, 0.01, 0, false));
+  const r = rnd(4);
+  for (let i = 0; i < 26; i++) { const x = (i % 2 ? 1 : -1) * (4 + r() * 12), z = 8 - i * 3.2 + r() * 2, k = 0.9 + r() * 0.7; s.add(cil(0.18 * k, 0.24 * k, 2.2 * k, '#8a5a34', x, 1.1 * k, z, 8)); s.add(malla(new THREE.IcosahedronGeometry(1.5 * k, 1), ['#4f9a4a', '#62ad52', '#3f8a44'][i % 3], x, 3.1 * k, z)); }
+  for (const z of [0, -9, -18]) { s.add(cil(0.06, 0.08, 3.4, '#3a3a44', 2.2, 1.7, z + 3, 8)); s.add(esf(0.2, luz('#fff0c0'), 2.2, 3.5, z + 3, 12)); s.add(brillo('#ffd9a0', 2.2, 2.2, 3.5, z + 3, 0.8)); foco(s, '#ffcf8a', 10, 2.2, 3.3, z + 3, 8); }
+  s.add(caja(2.0, 0.08, 0.55, '#b9773f', -2.4, 0.52, 0)); s.add(caja(2.0, 0.5, 0.08, '#b9773f', -2.4, 0.86, -0.26)); for (const x of [-3.2, -1.6]) s.add(caja(0.08, 0.5, 0.5, '#3a3a44', x, 0.25, 0));
+  s.add(malla(new THREE.CylinderGeometry(4, 4, 0.04, 32), '#6aa8c8', 9, 0.02, -8, false)); s.add(cil(0.9, 1.1, 0.5, '#c9c0b0', 9, 0.25, -8, 20));
+  s.userData.camaras = {general: {de: [3.5, 2.2, 7], a: [2.6, 1.9, 6], mira: [-2, 1.2, -1], fov: 40}, camino: {de: [0, 1.4, 9], a: [0, 2.2, 5], mira: [0, 1.6, -20], fov: 46}, alta: {de: [10, 12, 14], a: [8, 10, 12], mira: [0, 1, -4], fov: 44}};
+  s.userData.marcas = {banco: {p: [-1.9, 0, 0.12], ry: 0.3, sentado: 0.58}, banco2: {p: [-2.9, 0, 0.12], ry: 0.1, sentado: 0.58}, camino: {p: [0.6, 0, -9], ry: 0}, arbol: {p: [3.6, 0, 1.5], ry: -0.9}, fuente: {p: [6.4, 0, -6.4], ry: 0.8}};
+  return s;
+}

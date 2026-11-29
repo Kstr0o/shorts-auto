@@ -12,7 +12,8 @@ html,body{margin:0;background:#000;overflow:hidden}
 // Un largo puede traer sus propios decorados (?extra=archivo.js que exporta funciones como las de decorados.js).
 import * as P from './piezas.js';
 import * as BIBLIO from './decorados.js';
-const {THREE, W, H, camara, ambientar} = P;
+import * as BATALLAS from './batallas.js';
+const {THREE, W, H, VERTICAL, camara, ambientar} = P;
 
 const renderer = new THREE.WebGLRenderer({antialias: true});
 renderer.setSize(W, H); renderer.setPixelRatio(1);
@@ -26,7 +27,7 @@ const mez = (a, b, k) => a + (b - a) * k, mez3 = (a, b, k) => a.map((v, i) => me
 
 const q = new URLSearchParams(location.search);
 const guion = await (await fetch(q.get('guion') || 'muestra.json')).json();
-const FAB = {...BIBLIO, ...(q.get('extra') ? await import('./' + q.get('extra')) : {})};
+const FAB = {...BIBLIO, ...BATALLAS, ...(q.get('extra') ? await import('./' + q.get('extra')) : {})};
 const D = {};
 const dec = n => { if (!FAB[n]) throw new Error('decorado desconocido: ' + n); return D[n] ||= FAB[n](P); };
 
@@ -63,6 +64,8 @@ guion.escenas.forEach((e, i) => {
     const d = dur * peso[k] / total; if (d > 6) window.avisos.push(`escena ${i + 1}: plano de ${d.toFixed(1)} s (maximo 6)`);
     TL.push({e, s, ini: t, dur: d, eIni: acum, o: {...c, ...e, ...p}}); t += d; ultima = typeof p.cam === 'string' ? clave(p.cam) : '';
   });
+  if (e.tropas && !s.userData.tropas) window.avisos.push(`escena ${i + 1}: ${e.sitio} no admite tropas (solo los sitios de batalla)`);
+  if ((e.tropas || []).reduce((n, g) => n + (g.n || 0), 0) > BATALLAS.MAX) window.avisos.push(`escena ${i + 1}: mas de ${BATALLAS.MAX} soldados`);
   if (!P.HORAS[e.hora || 'noche']) window.avisos.push(`escena ${i + 1}: hora desconocida "${e.hora}"`);
   if (!P.ANIMOS[e.animo || 'neutro']) window.avisos.push(`escena ${i + 1}: animo desconocido "${e.animo}"`);
   e._ini = acum; e._pal = pal; e._fin = acum + dur; acum += dur;
@@ -109,7 +112,7 @@ function camaraAuto(s, o) {
   const lado = (o.lado ?? (o.n % 2 ? -1 : 1)) * 0.45;
   if (tipo === 'dos' && A[1]) {
     A[1].userData.cabeza.getWorldPosition(_w); const d = Math.max(2.4, _v.distanceTo(_w)), cx = (_v.x + _w.x) / 2, cy = (_v.y + _w.y) / 2, cz = (_v.z + _w.z) / 2;
-    const nx = -(_w.z - _v.z) / (d || 1), nz = (_w.x - _v.x) / (d || 1), r = d * 1.5 + 1.6;
+    const nx = -(_w.z - _v.z) / (d || 1), nz = (_w.x - _v.x) / (d || 1), r = (d * 1.5 + 1.6) * (VERTICAL ? 1.75 : 1);
     return {de: [cx + nx * r * 1.08, cy + 0.3, cz + nz * r * 1.08], a: [cx + nx * r, cy + 0.2, cz + nz * r], mira: [cx, cy - 0.25, cz], fov: 36};
   }
   const ry = A[0].rotation.y + lado, r = tipo === 'cara' ? 2.1 : 4.4, baja = tipo === 'cara' ? 0 : 0.45;
@@ -122,8 +125,8 @@ function rotulos(t, e) {
   g2.textBaseline = 'middle'; g2.textAlign = 'left';
   if (guion.hud && e.dia != null) {
     g2.font = '700 40px Fredoka'; const txt = `${guion.hud} ${e.dia}`, an = g2.measureText(txt).width + 60;
-    g2.fillStyle = 'rgba(20,8,8,.82)'; redonda(g2, 56, 50, an, 68, 18); g2.fill(); g2.strokeStyle = '#ff7a2e'; g2.lineWidth = 3; g2.stroke();
-    g2.fillStyle = '#fff0e0'; g2.fillText(txt, 86, 87);
+    const hy = VERTICAL ? 150 : 0; g2.fillStyle = 'rgba(20,8,8,.82)'; redonda(g2, 56, 50 + hy, an, 68, 18); g2.fill(); g2.strokeStyle = '#ff7a2e'; g2.lineWidth = 3; g2.stroke();
+    g2.fillStyle = '#fff0e0'; g2.fillText(txt, 86, 87 + hy);
   }
   const pal = e._pal; if (!pal.length) return;
   let i;
@@ -134,15 +137,16 @@ function rotulos(t, e) {
     const dur = Math.min(e._fin - e._ini - 0.2, pal.length * VEL); i = Math.min(pal.length - 1, Math.floor((t - e._ini) / dur * pal.length));
     if (t - e._ini > dur + 0.5) return;
   }
-  const g0 = Math.floor(i / 4) * 4, grupo = pal.slice(g0, g0 + 4);
-  g2.font = '700 76px Fredoka'; const anchos = grupo.map(p => g2.measureText(p.toUpperCase() + ' ').width), total = anchos.reduce((a, b) => a + b, 0);
-  let x = W / 2 - total / 2; const y = 940;
+  const N = VERTICAL ? 3 : 4, g0 = Math.floor(i / N) * N, grupo = pal.slice(g0, g0 + N);   // en vertical, 3 palabras y mas grandes
+  let px = VERTICAL ? 88 : 76, anchos, total;
+  do { g2.font = `700 ${px}px Fredoka`; anchos = grupo.map(p => g2.measureText(p.toUpperCase() + ' ').width); total = anchos.reduce((a, b) => a + b, 0); px -= 6; } while (total > W - 100);
+  let x = W / 2 - total / 2; const y = guion.sub_y ?? (VERTICAL ? 1400 : 940);
   grupo.forEach((p, k) => { const act = g0 + k === i; g2.lineWidth = 14; g2.lineJoin = 'round'; g2.strokeStyle = '#140608'; g2.strokeText(p.toUpperCase(), x, y); g2.fillStyle = act ? '#ffa53d' : '#fff0e0'; g2.fillText(p.toUpperCase(), x, y); x += anchos[k]; });
 }
 function acabado(grado) {
   // el sentimiento tine la imagen y cierra o abre la vineta
   if (grado.tinte) { g2.globalCompositeOperation = 'soft-light'; g2.globalAlpha = grado.tinte[1] * 2; g2.fillStyle = grado.tinte[0]; g2.fillRect(0, 0, W, H); g2.globalAlpha = 1; g2.globalCompositeOperation = 'source-over'; }
-  const v = g2.createRadialGradient(W / 2, H / 2, H * 0.45, W / 2, H / 2, H * 1.05); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, `rgba(10,4,8,${grado.vin})`); g2.fillStyle = v; g2.fillRect(0, 0, W, H);
+  const R = Math.hypot(W, H) / 2, v = g2.createRadialGradient(W / 2, H / 2, R * 0.44, W / 2, H / 2, R * 1.03); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, `rgba(10,4,8,${grado.vin})`); g2.fillStyle = v; g2.fillRect(0, 0, W, H);
 }
 
 window.pintar = (t, limpio = false) => {
@@ -151,7 +155,8 @@ window.pintar = (t, limpio = false) => {
   colocar(s, p.e, t - p.eIni);
   s.userData.mueve?.(t - p.eIni, p.o);
   const o = p.o.auto ? {...p.o, ...camaraAuto(s, p.o)} : p.o;
-  camara.fov = mez(o.fov, o.fovA ?? o.fov, k); camara.updateProjectionMatrix();
+  camara.fov = mez(o.fov, o.fovA ?? o.fov, k); if (VERTICAL) camara.fov = Math.atan(Math.tan(camara.fov * Math.PI / 360) * 1.55) * 360 / Math.PI;   // en vertical se abre para que quepa el sitio
+  camara.updateProjectionMatrix();
   camara.position.set(...mez3(o.de, o.a || o.de, k)); camara.position.y += Math.sin(t * 1.7) * 0.012; camara.lookAt(...mez3(o.mira, o.miraA || o.mira, k));
   renderer.render(s, camara);
   g2.filter = `saturate(${s.userData.grado.sat})`; g2.drawImage(renderer.domElement, 0, 0); g2.filter = 'none';

@@ -20,10 +20,11 @@ const srv = http.createServer((req, res) => {
   fs.createReadStream(f).pipe(res);
 }).listen(0, '127.0.0.1', async () => {
   const browser = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
-  const page = await browser.newPage({ viewport: { width: 1920, height: 1080 } });
+  const guion = process.env.GUION || 'muestra.json', vertical = /^(vertical|9:16)$/.test(JSON.parse(fs.readFileSync(path.join(raiz, guion), 'utf8')).formato || '');
+  const page = await browser.newPage({ viewport: vertical ? { width: 1080, height: 1920 } : { width: 1920, height: 1080 } });
   page.on('console', m => console.log('pagina:', m.text()));
   page.on('pageerror', e => { console.log('error:', e.message); process.exitCode = 1; });
-  const q = new URLSearchParams({ guion: process.env.GUION || 'muestra.json' }); if (process.env.EXTRA) q.set('extra', process.env.EXTRA);
+  const q = new URLSearchParams({ guion }); if (process.env.EXTRA) q.set('extra', process.env.EXTRA); if (vertical) q.set('formato', 'vertical');
   await page.goto(`http://127.0.0.1:${srv.address().port}/escena.html?${q}`);
   await page.waitForFunction('window.listo === true', null, { timeout: 60000 });
   const dur = await page.evaluate('window.duracion');
