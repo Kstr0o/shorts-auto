@@ -2,11 +2,6 @@
 
 | Sale (Madrid) | Streamer | Campana | Titulo | Enlace |
 |---|---|---|---|---|
-| Mon 23/11 13:30 | Clix | Clix | Clix Cheers When Nicole Dies Mid Heist! 💀 | https://youtube.com/shorts/l2F9IShYhe0 |
-| Mon 23/11 15:00 | Kai Cenat | Kai Cenat | Kai Cenat Gets His Own Bugatti In GTA 6! 😭 | https://youtube.com/shorts/jUE9CPbiL5s |
-| Mon 23/11 16:30 | Kai Cenat | Kai Cenat | Kai Cenat: Finding Skunk Ape! 💀 | https://youtube.com/shorts/1IGH7t2W8P0 |
-| Mon 23/11 18:00 | Lacy | Lacy | Lacy: "Hey, Oh Damn, I Was Not Trying To Wake" 😳 | https://youtube.com/shorts/BC_PRkzaJh0 |
-| Mon 23/11 19:30 | N3on | - | N3on Reacts To GTA 6 For The First Time! 😳 | https://youtube.com/shorts/QOfsJACPmgc |
 | Mon 23/11 21:00 | Lacy | Lacy | Lacy Tries To Adopt A Dog And Kills It Instead! 💀 | https://youtube.com/shorts/1qEJb89cYC0 |
 | Mon 23/11 22:30 | Kai Cenat | Kai Cenat | Kai Cenat Catches A Sneaky Pic In A GTA 6 Scene! 😳 | https://youtube.com/shorts/AXKluroeaiM |
 | Tue 24/11 12:00 | Clix | Clix | Clix Crashes Out Trying To Fly In GTA 6! 😭 | https://youtube.com/shorts/ymV3b_dDPUo |
@@ -42,3 +37,8 @@
 | Sun 29/11 16:30 | AsianJeff | AsianJeff | AsianJeff Goes From Fortnite To Fixing Sinks! 😭 | https://youtube.com/shorts/YJpqcs7FoqI |
 | Sun 29/11 18:00 | N3on | - | N3on Begs Chat For A Whole New Team! 💀 | https://youtube.com/shorts/1ypLI1g3PF4 |
 | Sun 29/11 19:30 | Lacy | Lacy | Lacy Claims He's Smarter Than The Whole World! 💀 | https://youtube.com/shorts/gMtOAydVgfI |
+| Mon 30/11 12:00 | N3on | - | N3on Tries To Rob A Grandma In GTA 6! 💀 | https://youtube.com/shorts/K18Mk5BbR0k |
+| Mon 30/11 13:30 | Kai Cenat | Kai Cenat | Kai Cenat Offers A Stranger Money And Gets Slapped! 😭 | https://youtube.com/shorts/hZeQnesy8TE |
+| Mon 30/11 15:00 | Lacy | Lacy | Lacy Gets The Ending Where Jason Goes To Jail! 😭 | https://youtube.com/shorts/Nu_0nsx8AYc |
+| Mon 30/11 16:30 | AsianJeff | AsianJeff | AsianJeff Tries To Steal A Car And None Of Them Work! 💀 | https://youtube.com/shorts/p1RRTAfyNcQ |
+| Mon 30/11 18:00 | Kai Cenat | Kai Cenat | Kai Cenat Finds Out He Got The Worst Ending! 😭 | https://youtube.com/shorts/YRz6hUV46IQ |
