@@ -14,6 +14,7 @@ import subprocess
 import sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, AQUI)
 TRABAJO = os.path.join(AQUI, '_trabajo')
 sys.path.insert(0, os.path.join(AQUI, '..'))
 FPS = 30
@@ -56,6 +57,12 @@ def cmd_voz(ruta):
             e['palabras'] = [[w['p'], round(w['ini'] - cortes[i], 3), round(w['fin'] - cortes[i], 3)] for w in por[i]]
     with open(os.path.join(TRABAJO, 'guion.json'), 'w', encoding='utf-8') as f:
         json.dump(g, f, ensure_ascii=False)
+    for e in g['escenas']:                                          # sin voz: lo que tarda en leerse (igual que el motor)
+        e.setdefault('dur', round(max(1.8, len(e.get('texto', '').split()) * 0.34 + 0.5), 3))
+    with open(os.path.join(TRABAJO, 'guion.json'), 'w', encoding='utf-8') as f:
+        json.dump(g, f, ensure_ascii=False)
+    import sonido3d
+    sonido3d.mezclar(TRABAJO)
     print('escenas', len(g['escenas']), 'con voz', sum('palabras' in e for e in g['escenas']))
 
 
@@ -92,7 +99,7 @@ def cmd_unir(salida):
     with open(lista, 'w') as f:
         f.writelines(f"file '{s}'\n" for s in segs)
     os.makedirs(os.path.dirname(os.path.abspath(salida)), exist_ok=True)
-    wav = os.path.join(TRABAJO, 'voz.wav')
+    wav = os.path.join(TRABAJO, 'mezcla.wav')
     audio = ['-i', wav] if os.path.exists(wav) else ['-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo']
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lista, *audio, '-c:v', 'copy', '-c:a', 'aac',
                     '-b:a', '160k', '-shortest', '-movflags', '+faststart', salida], check=True)

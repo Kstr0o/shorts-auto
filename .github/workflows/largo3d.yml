@@ -1,6 +1,6 @@
 name: Largo 3D (pruebas)
 
-# Render de prueba de un largo con el motor 3D (motor/tres): voz del canal, imagen repartida en 4 maquinas y union.
+# Render de prueba de un largo con el motor 3D (motor/tres): voz del canal, imagen repartida en 12 maquinas y union.
 # Deja el mp4 en la rama pruebas3d. No sube nada a YouTube y el lote semanal no lo usa todavia.
 # Que renderizar: ids de largos3d/render.txt (o el campo "ids" al lanzarlo a mano).
 on:
@@ -73,7 +73,7 @@ jobs:
       fail-fast: false
       matrix:
         id: ${{ fromJSON(needs.lista.outputs.ids) }}
-        trozo: [1, 2, 3, 4]
+        trozo: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -87,7 +87,7 @@ jobs:
           name: voz-${{ matrix.id }}
           path: motor/tres/_trabajo
       - name: Pintar el trozo
-        run: python3 motor/tres/montar3d.py trozo ${{ matrix.trozo }}/4
+        run: python3 motor/tres/montar3d.py trozo ${{ matrix.trozo }}/12
       - uses: actions/upload-artifact@v4
         with:
           name: seg-${{ matrix.id }}-${{ matrix.trozo }}

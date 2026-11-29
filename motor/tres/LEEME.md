@@ -44,3 +44,12 @@ Coste medido (4 núcleos, 1080p): unos 0,46 s por fotograma, es decir, unos 14 s
 Un archivo `.js` que exporta una función por sitio (ver `ejemplo_extra.js`, 25 líneas): recibe la biblioteca, monta la
 escena con piezas, y deja `s.userData.camaras` y `s.userData.mueve`. Los colores van claros y neutros: la hora y el
 sentimiento ponen la luz. Antes de darlo por bueno, `validar` tiene que salir sin avisos y hay que mirar los fotogramas.
+
+## Voz, música y efectos
+
+`montar3d.py voz largos3d/ID.json` narra con la voz del canal (Qwen; reserva Supertonic y edge), mide cada palabra y fija
+la duración de cada escena. `sonido3d.py` genera la música según el `animo` de cada escena (modo, tempo y capas distintos
+para alegre, cálido, tensión, misterio, triste) y la baja cuando habla la voz. Efectos, pocos y espaciados: barrido al
+cambiar de sitio u hora y golpe grave al entrar en tensión o misterio, nunca dos en menos de 4 s. Por escena se puede
+pedir `"sfx": "golpe" | "pop"` y `"silencio": true` (la música calla antes de una revelación).
+`largo3d.yml` lo hace todo en GitHub: voz, validación, 12 trozos de imagen a la vez y unión; deja el mp4 en `pruebas3d`.
