@@ -1,0 +1,173 @@
+{
+ "id": "muestra_short",
+ "formato": "vertical",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "titulo": "Your Phone Has One New Voicemail. It Was Sent Tomorrow 📞",
+ "descripcion": "Prueba del motor 3D en vertical. No se publica.\n\n#story #animation",
+ "tags": [
+  "story",
+  "animation"
+ ],
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "MAN": {
+   "color": "#5a5a7a",
+   "halo": "#3de0ff",
+   "pelo": "corto"
+  },
+  "GIRL": {
+   "color": "#e86a9a",
+   "halo": "#f4c233",
+   "pelo": "coleta"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Your phone has one new voicemail. It was sent tomorrow.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general",
+     "peso": 1.2
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 2,
+   "texto": "The voice is yours. It says: do not take the bus.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "parada",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "preocupado"
+    },
+    {
+     "id": "GIRL",
+     "en": "acera",
+     "pose": "movil",
+     "objeto": "movil"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:YOU"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "The bus comes. Everyone gets on. You stay.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "parada",
+     "pose": "sentado",
+     "e": "serio"
+    },
+    {
+     "id": "MAN",
+     "en": "lejos",
+     "pose": "andar"
+    },
+    {
+     "id": "GIRL",
+     "en": "acera",
+     "pose": "andar",
+     "gira": 1.57
+    }
+   ],
+   "planos": [
+    {
+     "cam": "acera"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 2,
+   "texto": "That night, a second voicemail. Thank you. Now call mom.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sola",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "feliz"
+    },
+    {
+     "id": "MAN",
+     "en": "camarero",
+     "pose": "quieto"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 3,
+   "texto": "Your phone has one new voicemail.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "ventana"
+    }
+   ]
+  }
+ ]
+}

@@ -7,6 +7,8 @@
 Largos (16:9, unos 11 min) de lote/cola_largos.json: cada id (p. ej. lab002) es largos/<id>_es.json y sus Shorts anzuelo
 largos/<id>_s1_es.json, _s2_, _s3_. Van en el dia y la hora de config.json "largos"; los anzuelos siempre DESPUES del largo
 y solo se suben cuando el largo ya esta subido (su descripcion puede llevar {enlace_largo}). Listas para la matriz: lote/render_largos.json (motor de mapas) y lote/render_historias.json (estudio privado, Historias Sin Blanca).
+Motor 3D (motor/tres): si existe largos3d/<video>.json (largo o anzuelo) o largos3d/<episodio>.json (Short diario en dos idiomas),
+ese video se hace en 3D y va a lote/render_3d.json; lo demas sigue igual.
 
 Variables: CUOTA_SUBIDAS_DIA (20: 4 canales x 2 Shorts + largos; el limite real de la API es 100 al dia, 1 unidad por subida), YT_* (claves), DIR_LISTOS (rama listos, por defecto ./listos).
 Originalidad: un episodio o largo solo entra si lote/originalidad.json lo da por "unico" (motor/originalidad.py).
@@ -25,6 +27,9 @@ MAD = ZoneInfo('Europe/Madrid')
 PST = ZoneInfo('America/Los_Angeles')  # la cuota de YouTube se repone a medianoche del Pacifico
 UTC = dt.timezone.utc
 import originalidad  # noqa: E402  (regla: ningun guion entra sin su comprobacion de originalidad)
+sys.path.insert(0, os.path.join(RAIZ, 'motor', 'tres'))
+import montar3d  # noqa: E402  (motor 3D: solo se usa para los videos que tienen guion en largos3d/)
+D3 = os.path.join(RAIZ, 'largos3d')
 
 
 def cargar(nombre, defecto):
@@ -84,6 +89,8 @@ def plan_largos(cfg, pl, ocup, margen, avisos):
     def validar(c, ruta):
         if not os.path.exists(ruta):
             return ['no existe el json']
+        if ruta.startswith(D3):
+            return montar3d.validar_guion(ruta)
         return historia.validar(ruta) if c.get('motor') == 'kaz' else largo_mapas.validar(ruta)
     ya = {v['video'] for v in pl['videos']}
     # LOTE_HOY (AAAA-MM-DD): planificar como si fuera ese dia (para repetir un plan que fallo pasada la medianoche)
@@ -109,6 +116,10 @@ def plan_largos(cfg, pl, ocup, margen, avisos):
                 vid = f'{lid}_{c["idioma"]}'
                 carpeta = os.path.join(RAIZ, c.get('carpeta', 'largos'))
                 ruta = os.path.join(carpeta, vid + '.json')
+                en3d = os.path.exists(os.path.join(D3, vid + '.json'))  # con guion 3D, el largo y sus anzuelos van por motor/tres
+                if en3d:
+                    carpeta, ruta = D3, os.path.join(D3, vid + '.json')
+                motor = 'tres' if en3d else c.get('motor', 'mapas')
                 mal = validar(c, ruta)
                 if not mal:  # regla de originalidad: el largo (sus anzuelos van con el) tiene que estar comprobado
                     o = originalidad.estado(lid, json.load(open(ruta, encoding='utf-8')).get('titulo'))
@@ -118,7 +129,7 @@ def plan_largos(cfg, pl, ocup, margen, avisos):
                     continue
                 pl['videos'].append({'video': vid, 'canal': canal, 'publishAt': iso(cuando), 'estado': 'pendiente', 'tipo': 'largo'})
                 ocup[canal].append(cuando)
-                nuevos.append((c.get('motor', 'mapas'), vid))
+                nuevos.append((motor, vid))
                 for n, a in enumerate(c.get('anzuelos', []), 1):
                     sid = f'{lid}_s{n}_{c["idioma"]}'
                     rs = os.path.join(carpeta, sid + '.json')
@@ -136,7 +147,7 @@ def plan_largos(cfg, pl, ocup, margen, avisos):
                         h += margen
                     pl['videos'].append({'video': sid, 'canal': canal, 'publishAt': iso(h), 'estado': 'pendiente', 'tipo': 'anzuelo', 'largo': vid})
                     ocup[canal].append(h)
-                    nuevos.append((c.get('motor', 'mapas'), sid))
+                    nuevos.append((motor, sid))
                 hechos += 1
                 break
         if pend:
@@ -183,7 +194,7 @@ def plan():
                 huecos.append((hora(h['es']), hora(h['en'], h['en_dia_mas']), serie, c['canal']))
     huecos.sort(key=lambda x: x[0])
     total += len(largos)
-    nuevos = []
+    nuevos, tres = [], []
     for es, en, serie, canal in huecos:
         if total + 2 > tope or not any(e.startswith(serie) for e in pendientes):
             continue
@@ -197,23 +208,30 @@ def plan():
         if ep is None:
             continue
         ruta = os.path.join(RAIZ, 'episodios', ep + '.json')
+        en3d = os.path.exists(os.path.join(D3, ep + '.json'))  # Short diario con guion 3D (los dos idiomas en un archivo)
+        if en3d:
+            ruta = os.path.join(D3, ep + '.json')
         if not os.path.exists(ruta):
             avisos.append(f'{ep}: no existe el json'); pendientes.remove(ep); continue
-        mal = valido(ruta) or originalidad.estado(ep, json.load(open(ruta, encoding='utf-8')).get('titulo'))
+        mal = valido(ruta) or (en3d and '; '.join(montar3d.validar_guion(ruta))) or originalidad.estado(ep, json.load(open(ruta, encoding='utf-8')).get('titulo'))
         if mal:
             avisos.append(f'{ep}: {mal}'); pendientes.remove(ep); continue
         pendientes.remove(ep)
         for idi, h in horas:
             pl['videos'].append({'video': f'{ep}_{idi.lower()}', 'canal': f'{canal}_{idi}', 'publishAt': iso(h), 'estado': 'pendiente'})
             ocup[f'{canal}_{idi}'].append(h)
+            if en3d:
+                tres.append(f'{ep}_{idi.lower()}')
         total += len(horas)
-        nuevos.append(ep)
+        if not en3d:
+            nuevos.append(ep)
     guardar('plan.json', pl)
     guardar('render.json', nuevos)
-    guardar('render_largos.json', [v for m, v in largos if m != 'kaz'])
+    guardar('render_largos.json', [v for m, v in largos if m not in ('kaz', 'tres')])
+    guardar('render_3d.json', [v for m, v in largos if m == 'tres'] + tres)
     guardar('render_historias.json', [v for m, v in largos if m == 'kaz'])
     print('largos y anzuelos planificados:', [v for _, v in largos])
-    print('episodios planificados:', nuevos)
+    print('episodios planificados:', nuevos, 'en 3D:', tres)
     print('avisos:', avisos)
     print(f'videos pendientes de subir: {total} (tope por cuota: {tope})')
     if pendientes:

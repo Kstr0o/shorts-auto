@@ -1,0 +1,69 @@
+{
+ "id": "ejemplo_extra",
+ "hud": "DAY",
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "MAN": {
+   "color": "#3a2a2c",
+   "halo": "#ff3d2e",
+   "pelo": "sombrero",
+   "peloColor": "#1c1012",
+   "gabardina": true,
+   "k": 1.15
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "parque",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 1,
+   "texto": "On day one, you sat on your usual bench and nothing happened at all.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "banco",
+     "pose": "sentado",
+     "objeto": "papel",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "parque",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 6,
+   "texto": "On day six, you sat on the same bench and heard them coming.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "banco",
+     "pose": "susto",
+     "e": "miedo"
+    },
+    {
+     "id": "MAN",
+     "en": "camino",
+     "pose": "andar",
+     "objeto": "linterna",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:MAN"
+    },
+    {
+     "cam": "dos:YOU,MAN"
+    }
+   ]
+  }
+ ]
+}

@@ -38,6 +38,7 @@ jobs:
       episodios: ${{ steps.p.outputs.episodios }}
       largos: ${{ steps.p.outputs.largos }}
       historias: ${{ steps.p.outputs.historias }}
+      tres: ${{ steps.p.outputs.tres }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -51,6 +52,7 @@ jobs:
           echo "episodios=$(python3 -c "import json;print(json.dumps(json.load(open('lote/render.json'))))")" >> "$GITHUB_OUTPUT"
           echo "largos=$(python3 -c "import json;print(json.dumps(json.load(open('lote/render_largos.json'))))")" >> "$GITHUB_OUTPUT"
           echo "historias=$(python3 -c "import json;print(json.dumps(json.load(open('lote/render_historias.json'))))")" >> "$GITHUB_OUTPUT"
+          echo "tres=$(python3 -c "import json;print(' '.join(json.load(open('lote/render_3d.json'))))")" >> "$GITHUB_OUTPUT"
       - name: Guardar plan
         run: |
           git config user.name "shorts-bot" && git config user.email "shorts-bot@users.noreply.github.com"
@@ -218,9 +220,17 @@ jobs:
             salida/*.json
           retention-days: 3
 
+  render_3d:
+    # Videos con guion en largos3d/ (motor 3D, motor/tres): voz, imagen repartida en varias maquinas y union. Ver largo3d.yml.
+    needs: plan
+    if: ${{ needs.plan.outputs.tres != '' && github.event.inputs.solo_plan != '1' }}
+    uses: ./.github/workflows/largo3d.yml
+    with:
+      ids: ${{ needs.plan.outputs.tres }}
+
   publicar:
-    needs: [plan, render, render_largos, render_historias]
-    if: ${{ always() && (needs.render.result != 'skipped' || needs.render_largos.result != 'skipped' || needs.render_historias.result != 'skipped') && github.event.inputs.solo_plan != '1' }}
+    needs: [plan, render, render_largos, render_historias, render_3d]
+    if: ${{ always() && (needs.render.result != 'skipped' || needs.render_largos.result != 'skipped' || needs.render_historias.result != 'skipped' || needs.render_3d.result != 'skipped') && github.event.inputs.solo_plan != '1' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

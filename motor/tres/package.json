@@ -1,0 +1,9 @@
+{
+  "name": "tres",
+  "private": true,
+  "description": "Motor 3D propio de los largos (three.js + Chromium sin GPU). Sin IA.",
+  "dependencies": {
+    "three": "0.169.0",
+    "@fontsource/fredoka": "5.1.0"
+  }
+}

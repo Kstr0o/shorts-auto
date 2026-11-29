@@ -285,3 +285,22 @@ Largos: `lote.py plan` los coloca primero (config `largos`: lunes y viernes, 17:
 Los mp4 de mas de 100 MB van a `listos` en trozos `.partNN` y se unen al subir.
 
 Huecos y horas: `lote/config.json`. Estado: `lote/plan.json`. Un episodio con ingles incompleto se salta y se avisa en el log.
+
+## Motor 3D (piloto desde el 29/11, decision del dueno: los lotes semanales pasan a 3D, Shorts y largos)
+
+Decorados con profundidad, monigote con volumen y camara que se mueve (`motor/tres/`). **Un video se hace en 3D si su guion esta en
+`largos3d/`**; si no, se hace con el motor de siempre. El id va en `lote/cola_largos.json` o `lote/cola_auto.json` igual que hasta ahora,
+pasa por originalidad igual y todas las reglas de guion de este documento (ganchos, estructura, cierre en bucle, sonido) siguen valiendo.
+
+- **Que escribir en 3D:** de momento **un largo por semana con sus anzuelos** (piloto) hasta que el dueno diga de pasar todo. El resto, como siempre.
+- **Formato:** `motor/tres/LEEME.md` (tabla de sitios, camaras y marcas). Largo: `largos3d/hisNNN_en.json` o `largos3d/labNNN_es.json`;
+  anzuelos `largos3d/hisNNN_s1_en.json`... con `"formato": "vertical"`; Short diario `largos3d/epNNN.json` con los dos idiomas.
+- **Sitios por canal:** Historias Sin Blanca y Broke Toons: dormitorio, salon, cocina, oficina, calle, cafeteria, tienda, hospital, clase,
+  parque, puente, ciudad. Laboratorio y Mad Maybe: llanura, muralla, desfiladero, playa, plaza (con `tropas` y `flechas`), laboratorio, clase
+  y ciudad. Si el largo pide un sitio que no hay, se escribe en `largos3d/<id>.js` (**3-5 sitios propios por largo como mucho**).
+- **Cada escena:** `sitio`, `hora` (dia, tarde, noche) y `animo` (neutro, alegre, calido, tension, misterio, triste) **segun lo que pasa**:
+  oscuro solo en tension o misterio, y que cambien a lo largo del video (pedido del dueno). `quien` con pose, objeto y cara
+  **literales a la frase**. Una frase por escena (6-9 s como mucho); 8-12 sitios distintos por largo.
+- **Comprobar antes de dar el guion por bueno:** `cd motor/tres && npm i && VOZ3D=sin python3 montar3d.py voz <id> && python3 montar3d.py validar`
+  tiene que acabar sin avisos (marcas, camaras, poses y sitios que no existen salen ahi), y hay que mirar los fotogramas de
+  `motor/tres/_trabajo/val/`. Un guion con avisos no se renderiza.

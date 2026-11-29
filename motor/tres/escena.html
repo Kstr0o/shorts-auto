@@ -1,0 +1,168 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Fredoka;font-weight:700;src:url(./node_modules/@fontsource/fredoka/files/fredoka-latin-700-normal.woff2) format('woff2')}
+html,body{margin:0;background:#000;overflow:hidden}
+</style></head>
+<body>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+<script type="module">
+// Motor 3D de los largos. Lee un guion (?guion=archivo.json) y lo pinta fotograma a fotograma:
+// cada escena dice sitio, hora, sentimiento, frase y opciones; el motor reparte los planos y mueve la camara.
+// Un largo puede traer sus propios decorados (?extra=archivo.js que exporta funciones como las de decorados.js).
+import * as P from './piezas.js';
+import * as BIBLIO from './decorados.js';
+import * as BATALLAS from './batallas.js';
+const {THREE, W, H, VERTICAL, camara, ambientar} = P;
+
+const renderer = new THREE.WebGLRenderer({antialias: true});
+renderer.setSize(W, H); renderer.setPixelRatio(1);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+const lienzo = document.createElement('canvas'); lienzo.width = W; lienzo.height = H;
+document.body.appendChild(lienzo);
+const g2 = lienzo.getContext('2d');
+const suave = t => { t = Math.max(0, Math.min(1, t)); return t * t * (3 - 2 * t); };
+const mez = (a, b, k) => a + (b - a) * k, mez3 = (a, b, k) => a.map((v, i) => mez(v, b[i], k));
+
+const q = new URLSearchParams(location.search);
+const guion = await (await fetch(q.get('guion') || 'muestra.json')).json();
+const FAB = {...BIBLIO, ...BATALLAS, ...(q.get('extra') ? await import('./' + q.get('extra')) : {})};
+const D = {};
+const dec = n => { if (!FAB[n]) throw new Error('decorado desconocido: ' + n); return D[n] ||= FAB[n](P); };
+
+// ---- del guion a la linea de tiempo: cada escena dura lo que su frase (o su `dur`, o lo que diga la voz) y se trocea en planos de 2-3 s
+const VEL = 0.34;   // segundos por palabra mientras no haya voz
+let acum = 0, ultima = '';
+const TL = [];
+window.avisos = [];
+guion.escenas.forEach((e, i) => {
+  const pal = e.palabras ? e.palabras.map(w => w[0]) : (e.texto || '').split(/\s+/).filter(Boolean), dur = e.dur ?? Math.max(1.8, pal.length * VEL + 0.5);
+  const s = dec(e.sitio), cams = s.userData.camaras, nombres = Object.keys(cams);
+  const clave = c => `${e.sitio}:${e.hora}:${c}`;
+  const quien = e.quien || [];
+  quien.forEach(q => {
+    if (!guion.reparto?.[q.id]) window.avisos.push(`escena ${i + 1}: "${q.id}" no esta en el reparto`);
+    if (typeof q.en === 'string' && !s.userData.marcas?.[q.en]) window.avisos.push(`escena ${i + 1}: la marca "${q.en}" no existe en ${e.sitio} (hay: ${Object.keys(s.userData.marcas || {}).join(', ')})`);
+    if (q.pose && !P.POSES.includes(q.pose)) window.avisos.push(`escena ${i + 1}: pose desconocida "${q.pose}"`);
+    if (q.objeto && !P.OBJETOS[q.objeto]) window.avisos.push(`escena ${i + 1}: objeto desconocido "${q.objeto}"`);
+  });
+  let planos = e.planos;
+  if (!planos) {   // camara automatica: general del sitio, cara de quien sale, otro encuadre... sin repetir el anterior
+    const rueda = [nombres[0], ...quien.flatMap((q, k) => [`cara:${q.id}`, nombres[(k + 1) % nombres.length], `medio:${q.id}`])].filter((c, k, a) => a.indexOf(c) === k);
+    const n = Math.max(1, Math.round(dur / 2.4)); planos = [];
+    for (let k = 0; k < n; k++) planos.push({cam: rueda[(k + (clave(rueda[0]) === ultima ? 1 : 0)) % rueda.length]});
+  }
+  const peso = planos.map(p => p.peso || 1), total = peso.reduce((a, b) => a + b, 0);
+  let t = acum;
+  planos.forEach((p, k) => {
+    const auto = typeof p.cam === 'string' && /^(cara|medio|dos):/.test(p.cam);
+    if (auto && p.cam.split(':')[1].split(',').some(id => !quien.find(q => q.id === id))) { window.avisos.push(`escena ${i + 1}: la camara "${p.cam}" pide a alguien que no sale en la escena`); return; }
+    const c = auto ? {auto: p.cam, n: TL.length} : typeof p.cam === 'string' ? cams[p.cam] : p.cam;
+    if (!c) { window.avisos.push(`escena ${i + 1}: la camara "${p.cam}" no existe en ${e.sitio} (hay: ${nombres.join(', ')})`); return; }
+    if (typeof p.cam === 'string' && clave(p.cam) === ultima) window.avisos.push(`escena ${i + 1}: dos planos seguidos con la camara "${p.cam}"`);
+    const d = dur * peso[k] / total; if (d > 6) window.avisos.push(`escena ${i + 1}: plano de ${d.toFixed(1)} s (maximo 6)`);
+    TL.push({e, s, ini: t, dur: d, eIni: acum, o: {...c, ...e, ...p}}); t += d; ultima = typeof p.cam === 'string' ? clave(p.cam) : '';
+  });
+  if (e.tropas && !s.userData.tropas) window.avisos.push(`escena ${i + 1}: ${e.sitio} no admite tropas (solo los sitios de batalla)`);
+  if ((e.tropas || []).reduce((n, g) => n + (g.n || 0), 0) > BATALLAS.MAX) window.avisos.push(`escena ${i + 1}: mas de ${BATALLAS.MAX} soldados`);
+  if (!P.HORAS[e.hora || 'noche']) window.avisos.push(`escena ${i + 1}: hora desconocida "${e.hora}"`);
+  if (!P.ANIMOS[e.animo || 'neutro']) window.avisos.push(`escena ${i + 1}: animo desconocido "${e.animo}"`);
+  e._ini = acum; e._pal = pal; e._fin = acum + dur; acum += dur;
+});
+window.duracion = acum;
+window.planos = TL.map(p => ({ini: p.ini, dur: p.dur, sitio: p.e.sitio}));
+
+// ---- personajes: el guion dice quien sale, en que marca del sitio, que hace, con que cara y que lleva en la mano
+function actor(s, id) {
+  const A = s.userData.actores ||= {};
+  if (!A[id]) { A[id] = P.monigote(guion.reparto?.[id] || {}); A[id].userData.objs = {}; s.add(A[id]); }
+  return A[id];
+}
+function colocar(s, e, t) {
+  for (const id in s.userData.actores || {}) s.userData.actores[id].visible = false;
+  for (const q of e.quien || []) {
+    const m = actor(s, q.id), u = m.userData, k = guion.reparto?.[q.id]?.k || 1;
+    const mk = typeof q.en === 'string' ? s.userData.marcas[q.en] : {p: [q.en[0], q.en[3] || 0, q.en[1]], ry: q.en[2] || 0};
+    const ry = mk.ry + (q.gira || 0), vel = q.vel ?? (q.pose === 'andar' ? 1.1 : q.pose === 'correr' ? 3.4 : 0);
+    m.visible = true; m.rotation.y = ry;
+    m.position.set(mk.p[0] + Math.sin(ry) * vel * t, mk.p[1], mk.p[2] + Math.cos(ry) * vel * t);
+    P.posar(m, q.pose, t, {sentado: q.sentado ?? mk.sentado, mano: q.mano});
+    P.respira(m, t, q.e === 'miedo' ? 1.6 : 1);
+    P.cara(m, q.e || 'normal', t, q.e === 'miedo' ? [Math.sin(t * 3.1) * 1.1, 0] : q.mira || [0, 0]);
+    if (q.cabeza) { u.cabeza.rotation.y += q.cabeza[0]; u.cabeza.rotation.x += q.cabeza[1] || 0; }
+    for (const n in u.objs) u.objs[n].visible = false;
+    if (q.objeto) {
+      const mano = q.mano === 'izq' ? 0 : 1, clave = q.objeto + mano;
+      if (!u.objs[clave]) { const o = P.OBJETOS[q.objeto](); o.position.y = -0.36; u.codos[mano].add(o); u.objs[clave] = o; }
+      u.objs[clave].visible = true;
+    }
+    if (q.fx === 'ondas' || u.ondas) {   // oye voces: aros que salen de los dos lados de la cabeza
+      if (!u.ondas) { u.ondas = [P.ondas(3, '#ffd27a', 0.3), P.ondas(3, '#ff7a2e', 0.3)]; u.ondas[0].position.set(-0.55, 1.65 + (mk.sentado ? -0.4 : 0), 0); u.ondas[0].rotation.y = Math.PI; u.ondas[1].position.set(0.55, 1.65 + (mk.sentado ? -0.4 : 0), 0); m.add(...u.ondas); }
+      u.ondas.forEach((o, i) => { o.visible = q.fx === 'ondas'; P.moverOndas(o, t + i * 0.4, 1.1, 1.3); });
+    }
+  }
+}
+const _v = new THREE.Vector3(), _w = new THREE.Vector3();
+function camaraAuto(s, o) {
+  // cara:ID (primer plano), medio:ID (cuerpo entero) y dos:A,B (los dos a la vez), calculadas donde este el personaje
+  const [tipo, ids] = o.auto.split(':'), A = ids.split(',').map(id => s.userData.actores[id]);
+  A.forEach(m => m.updateWorldMatrix(true, true));
+  A[0].userData.cabeza.getWorldPosition(_v);
+  const lado = (o.lado ?? (o.n % 2 ? -1 : 1)) * 0.45;
+  if (tipo === 'dos' && A[1]) {
+    A[1].userData.cabeza.getWorldPosition(_w); const d = Math.max(2.4, _v.distanceTo(_w)), cx = (_v.x + _w.x) / 2, cy = (_v.y + _w.y) / 2, cz = (_v.z + _w.z) / 2;
+    const nx = -(_w.z - _v.z) / (d || 1), nz = (_w.x - _v.x) / (d || 1), r = (d * 1.5 + 1.6) * (VERTICAL ? 1.75 : 1);
+    return {de: [cx + nx * r * 1.08, cy + 0.3, cz + nz * r * 1.08], a: [cx + nx * r, cy + 0.2, cz + nz * r], mira: [cx, cy - 0.25, cz], fov: 36};
+  }
+  const ry = A[0].rotation.y + lado, r = tipo === 'cara' ? 2.1 : 4.4, baja = tipo === 'cara' ? 0 : 0.45;
+  return {de: [_v.x + Math.sin(ry) * r * 1.1, _v.y + 0.05 - baja * 0.4, _v.z + Math.cos(ry) * r * 1.1], a: [_v.x + Math.sin(ry) * r, _v.y + 0.08 - baja * 0.4, _v.z + Math.cos(ry) * r], mira: [_v.x, _v.y - baja, _v.z], fov: tipo === 'cara' ? 30 : 36};
+}
+
+function redonda(g, x, y, w, h, r) { g.beginPath(); g.roundRect(x, y, w, h, r); }
+function rotulos(t, e) {
+  // chip del dia arriba a la izquierda y subtitulo por grupos de 4 palabras con la palabra dicha en naranja
+  g2.textBaseline = 'middle'; g2.textAlign = 'left';
+  if (guion.hud && e.dia != null) {
+    g2.font = '700 40px Fredoka'; const txt = `${guion.hud} ${e.dia}`, an = g2.measureText(txt).width + 60;
+    const hy = VERTICAL ? 150 : 0; g2.fillStyle = 'rgba(20,8,8,.82)'; redonda(g2, 56, 50 + hy, an, 68, 18); g2.fill(); g2.strokeStyle = '#ff7a2e'; g2.lineWidth = 3; g2.stroke();
+    g2.fillStyle = '#fff0e0'; g2.fillText(txt, 86, 87 + hy);
+  }
+  const pal = e._pal; if (!pal.length) return;
+  let i;
+  if (e.palabras) {   // tiempos reales de la voz
+    const tt = t - e._ini; i = -1; e.palabras.forEach((w, k) => { if (tt >= w[1] - 0.04) i = k; });
+    if (i < 0 || tt > e.palabras[e.palabras.length - 1][2] + 0.45) return;
+  } else {
+    const dur = Math.min(e._fin - e._ini - 0.2, pal.length * VEL); i = Math.min(pal.length - 1, Math.floor((t - e._ini) / dur * pal.length));
+    if (t - e._ini > dur + 0.5) return;
+  }
+  const N = VERTICAL ? 3 : 4, g0 = Math.floor(i / N) * N, grupo = pal.slice(g0, g0 + N);   // en vertical, 3 palabras y mas grandes
+  let px = VERTICAL ? 88 : 76, anchos, total;
+  do { g2.font = `700 ${px}px Fredoka`; anchos = grupo.map(p => g2.measureText(p.toUpperCase() + ' ').width); total = anchos.reduce((a, b) => a + b, 0); px -= 6; } while (total > W - 100);
+  let x = W / 2 - total / 2; const y = guion.sub_y ?? (VERTICAL ? 1400 : 940);
+  grupo.forEach((p, k) => { const act = g0 + k === i; g2.lineWidth = 14; g2.lineJoin = 'round'; g2.strokeStyle = '#140608'; g2.strokeText(p.toUpperCase(), x, y); g2.fillStyle = act ? '#ffa53d' : '#fff0e0'; g2.fillText(p.toUpperCase(), x, y); x += anchos[k]; });
+}
+function acabado(grado) {
+  // el sentimiento tine la imagen y cierra o abre la vineta
+  if (grado.tinte) { g2.globalCompositeOperation = 'soft-light'; g2.globalAlpha = grado.tinte[1] * 2; g2.fillStyle = grado.tinte[0]; g2.fillRect(0, 0, W, H); g2.globalAlpha = 1; g2.globalCompositeOperation = 'source-over'; }
+  const R = Math.hypot(W, H) / 2, v = g2.createRadialGradient(W / 2, H / 2, R * 0.44, W / 2, H / 2, R * 1.03); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, `rgba(10,4,8,${grado.vin})`); g2.fillStyle = v; g2.fillRect(0, 0, W, H);
+}
+
+window.pintar = (t, limpio = false) => {
+  const p = TL.find(p => t < p.ini + p.dur) || TL[TL.length - 1], s = p.s, tl = t - p.ini, k = suave(tl / p.dur) * 0.5 + (tl / p.dur) * 0.5;
+  ambientar(s, p.o.hora, p.o.animo);
+  colocar(s, p.e, t - p.eIni);
+  s.userData.mueve?.(t - p.eIni, p.o);
+  const o = p.o.auto ? {...p.o, ...camaraAuto(s, p.o)} : p.o;
+  camara.fov = mez(o.fov, o.fovA ?? o.fov, k); if (VERTICAL) camara.fov = Math.atan(Math.tan(camara.fov * Math.PI / 360) * 1.55) * 360 / Math.PI;   // en vertical se abre para que quepa el sitio
+  camara.updateProjectionMatrix();
+  camara.position.set(...mez3(o.de, o.a || o.de, k)); camara.position.y += Math.sin(t * 1.7) * 0.012; camara.lookAt(...mez3(o.mira, o.miraA || o.mira, k));
+  renderer.render(s, camara);
+  g2.filter = `saturate(${s.userData.grado.sat})`; g2.drawImage(renderer.domElement, 0, 0); g2.filter = 'none';
+  acabado(s.userData.grado); if (!limpio) rotulos(t, p.e);
+  return lienzo.toDataURL('image/jpeg', 0.93);
+};
+await document.fonts.load('700 40px Fredoka');
+window.listo = true;
+</script></body></html>

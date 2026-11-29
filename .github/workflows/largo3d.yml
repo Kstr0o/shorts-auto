@@ -1,0 +1,150 @@
+name: Largo 3D (pruebas)
+
+# Render con el motor 3D (motor/tres): voz del canal, imagen repartida en varias maquinas a la vez (12 un largo, 2 un Short) y union.
+# - Pruebas: ids de largos3d/render.txt (o el campo "ids" al lanzarlo a mano). Deja el mp4 en la rama pruebas3d. No sube nada a YouTube.
+# - Lote semanal: lote_semanal.yml lo llama con los videos de lote/render_3d.json y recoge los artefactos video-<id> (mp4 + json).
+on:
+  workflow_call:
+    inputs:
+      ids:
+        description: 'Ids separados por espacios'
+        type: string
+        required: true
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: 'Ids de largos3d/ separados por espacios (vacio = largos3d/render.txt)'
+        default: ''
+  push:
+    branches: ['claude/**']
+    paths: ['largos3d/render.txt']
+
+permissions:
+  contents: write
+
+concurrency: largo-3d
+
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    outputs:
+      ids: ${{ steps.l.outputs.ids }}
+      trozos: ${{ steps.l.outputs.trozos }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        env:
+          IDS: ${{ inputs.ids || github.event.inputs.ids }}
+        run: |
+          [ -n "$IDS" ] || IDS="$(grep -v '^#' largos3d/render.txt | xargs)"
+          python3 motor/tres/montar3d.py lista $IDS > lista.json
+          echo "ids=$(python3 -c "import json;print(json.dumps(json.load(open('lista.json'))['ids']))")" >> "$GITHUB_OUTPUT"
+          echo "trozos=$(python3 -c "import json;print(json.dumps(json.load(open('lista.json'))['trozos']))")" >> "$GITHUB_OUTPUT"
+
+  voz:
+    needs: lista
+    if: ${{ needs.lista.outputs.ids != '[]' }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        id: ${{ fromJSON(needs.lista.outputs.ids) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - uses: actions/setup-node@v4
+        with: {node-version: '22'}
+      - name: Dependencias
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q numpy edge-tts supertonic==1.3.1 soundfile
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu qwen-tts faster-whisper || echo "qwen no disponible: voz de reserva"
+          cd motor/tres && npm i --no-audit --no-fund && npm i --no-save --no-audit --no-fund playwright@1.49.1 && npx playwright install --with-deps chromium
+      - name: Voz y tiempos
+        env:
+          VOZ_SUPERTONIC: M5
+          VOZ_ES: qwen
+        run: python3 motor/tres/montar3d.py voz ${{ matrix.id }}
+      - name: Validar (un fotograma por plano)
+        run: python3 motor/tres/montar3d.py validar
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voz-${{ matrix.id }}
+          path: motor/tres/_trabajo
+          include-hidden-files: true
+          retention-days: 2
+
+  imagen:
+    needs: [lista, voz]
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJSON(needs.lista.outputs.trozos) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: '22'}
+      - name: Dependencias
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          cd motor/tres && npm i --no-audit --no-fund && npm i --no-save --no-audit --no-fund playwright@1.49.1 && npx playwright install --with-deps chromium
+      - uses: actions/download-artifact@v4
+        with:
+          name: voz-${{ matrix.id }}
+          path: motor/tres/_trabajo
+      - name: Pintar el trozo
+        run: python3 motor/tres/montar3d.py trozo ${{ matrix.trozo }}/${{ matrix.de }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: seg-${{ matrix.id }}-${{ matrix.trozo }}
+          path: motor/tres/_trabajo/seg_*.mp4
+          retention-days: 2
+
+  unir:
+    needs: [lista, imagen]
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        id: ${{ fromJSON(needs.lista.outputs.ids) }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/download-artifact@v4
+        with:
+          name: voz-${{ matrix.id }}
+          path: motor/tres/_trabajo
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: seg-${{ matrix.id }}-*
+          path: motor/tres/_trabajo
+          merge-multiple: true
+      - name: Unir
+        run: python3 motor/tres/montar3d.py unir "$RUNNER_TEMP/sal/${{ matrix.id }}.mp4"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ matrix.id }}
+          path: |
+            ${{ runner.temp }}/sal/*.mp4
+            ${{ runner.temp }}/sal/*.json
+          retention-days: 3
+
+  dejar:
+    # Solo en pruebas: los mp4 quedan en la rama pruebas3d (se rehace entera cada vez).
+    needs: unir
+    if: ${{ always() && github.workflow == 'Largo 3D (pruebas)' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: video-*
+          path: sal
+          merge-multiple: true
+      - run: |
+          cd sal && git init -q -b pruebas3d
+          git config user.name "shorts-bot" && git config user.email "shorts-bot@users.noreply.github.com"
+          for f in *.mp4; do if [ "$(stat -c %s "$f")" -gt 95000000 ]; then split -b 90M -d -a 2 "$f" "$f.part" && rm "$f"; fi; done
+          git add -A && git commit -qm "Pruebas 3D"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" pruebas3d
