@@ -44,15 +44,57 @@ function cartel(w, h, pinta, x, y, z, px = 512) { const m = new THREE.Mesh(new T
 const texBrillo = tex(128, 128, (g, w) => { const r = g.createRadialGradient(w / 2, w / 2, 0, w / 2, w / 2, w / 2); r.addColorStop(0, 'rgba(255,255,255,1)'); r.addColorStop(0.35, 'rgba(255,255,255,.35)'); r.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = r; g.fillRect(0, 0, w, w); });
 function brillo(c, tam, x, y, z, op = 0.8) { const s = new THREE.Sprite(new THREE.SpriteMaterial({map: texBrillo, color: c, transparent: true, opacity: op, blending: THREE.AdditiveBlending, depthWrite: false})); s.scale.set(tam, tam, 1); s.position.set(x, y, z); return s; }
 
-function escenario(o) {
-  const s = new THREE.Scene();
-  s.background = new THREE.Color(o.fondo); s.fog = new THREE.Fog(o.niebla || o.fondo, o.n0 || 12, o.n1 || 60);
-  s.add(new THREE.HemisphereLight(o.cielo || '#ffffff', o.suelo || '#333333', o.amb ?? 1.2));
-  const d = new THREE.DirectionalLight(o.sol || '#ffffff', o.solK ?? 1.6);
-  d.position.set(...(o.solPos || [6, 12, 8])); d.castShadow = true; d.shadow.mapSize.set(2048, 2048);
-  const k = o.sombra || 14; Object.assign(d.shadow.camera, {left: -k, right: k, top: k, bottom: -k, near: 0.5, far: 60}); d.shadow.bias = -0.0015;
-  s.add(d); s.userData.sol = d;
+function escenario(o = {}) {
+  const s = new THREE.Scene(); const u = s.userData;
+  s.fog = new THREE.Fog('#000000', o.n0 || 12, o.n1 || 60);
+  u.hemi = new THREE.HemisphereLight('#ffffff', '#333333', 1); s.add(u.hemi);
+  const d = new THREE.DirectionalLight('#ffffff', 1); d.castShadow = true; d.shadow.mapSize.set(2048, 2048);
+  const k = o.sombra || 14; Object.assign(d.shadow.camera, {left: -k, right: k, top: k, bottom: -k, near: 0.5, far: 120}); d.shadow.bias = -0.0015;
+  s.add(d); u.sol = d; u.interior = !!o.interior; u.f = 1; u.ventanas = []; u.cristales = []; u.emis = []; u.bancos = [];
   return s;
+}
+
+// ------------------------------------------------------------------ la luz la decide la historia: hora del dia + sentimiento
+const HORAS = {
+  dia:   {cielo: ['#4f9fe0', '#a9d8ff', '#e6f5ff'], hemi: ['#ffffff', '#c8d2dc', 1.75], sol: ['#fff3d8', 1.5, [0.45, 1, 0.6]], niebla: '#d4e9f8', f: 0.12, cristal: '#cfeaff'},
+  tarde: {cielo: ['#5a4a94', '#f0865a', '#ffd9a0'], hemi: ['#ffd2b0', '#7a5a60', 1.35], sol: ['#ffac64', 1.7, [-0.9, 0.42, 0.5]], niebla: '#f2b890', f: 0.55, cristal: '#ffb46a'},
+  noche: {cielo: ['#070a20', '#1a1c4a', '#3a2a5a'], hemi: ['#8f9ee0', '#221c34', 0.85], sol: ['#a9b8ff', 0.5, [-0.5, 1, -0.4]], niebla: '#171a3c', f: 1, cristal: '#161a3a'},
+};
+// k: cuanta luz; tinte: color que se mezcla encima; sat: saturacion; vin: fuerza de la vineta; cerca: la niebla se acerca
+const ANIMOS = {
+  neutro:   {k: 1, tinte: null, sat: 1, vin: 0.4},
+  alegre:   {k: 1.1, tinte: ['#ffe9a0', 0.1], sat: 1.15, vin: 0.2},
+  calido:   {k: 1, tinte: ['#ff9a40', 0.16], sat: 1.08, vin: 0.35},
+  tension:  {k: 0.8, tinte: ['#ff2a14', 0.2], sat: 1.1, vin: 0.75, cerca: 0.8},
+  misterio: {k: 0.82, tinte: ['#3048e0', 0.2], sat: 0.9, vin: 0.65, cerca: 0.7},
+  triste:   {k: 0.85, tinte: ['#5a7a9a', 0.2], sat: 0.55, vin: 0.55},
+};
+const _cielos = {};
+function ambientar(s, hora = 'noche', animo = 'neutro') {
+  const h = HORAS[hora], a = ANIMOS[animo], u = s.userData;
+  s.background = _cielos[hora] ||= tex(8, 256, (g, w, hh) => { const gr = g.createLinearGradient(0, 0, 0, hh); h.cielo.forEach((c, i) => gr.addColorStop(i / (h.cielo.length - 1) * 0.75, c)); g.fillStyle = gr; g.fillRect(0, 0, w, hh); });
+  u.n0 ??= s.fog.near; u.n1 ??= s.fog.far; s.fog.color.set(h.niebla); s.fog.near = u.n0 * (a.cerca || 1); s.fog.far = u.n1 * (a.cerca || 1);
+  u.hemi.color.set(h.hemi[0]); u.hemi.groundColor.set(h.hemi[1]); u.hemi.intensity = h.hemi[2] * a.k * (u.interior && hora === 'noche' ? 0.8 : 1);
+  u.sol.color.set(h.sol[0]); u.sol.intensity = h.sol[1] * a.k * (u.interior ? 0.7 : 1); u.sol.position.set(h.sol[2][0] * 40, h.sol[2][1] * 40, h.sol[2][2] * 40);
+  u.f = h.f;
+  s.traverse(o => {
+    if (o.isPointLight) { o.userData.k ??= o.intensity; o.intensity = o.userData.k * h.f; }
+    else if ((o.isSprite || o.userData.haz) && !o.userData.fijo) { o.userData.op ??= o.material.opacity; o.material.opacity = o.userData.op * (0.25 + 0.75 * h.f); }
+  });
+  u.ventanas.forEach(v => { v.material.map = v.userData.tex[hora]; });
+  u.cristales.forEach(m => m.color.set(h.cristal));
+  u.emis.forEach(m => { m.emissiveIntensity = 0.6 * (hora === 'noche' ? 1 : hora === 'tarde' ? 0.45 : 0); });
+  u.bancos.forEach(b => b.material.color.set(h.niebla));
+  u.grado = a;
+}
+// ventana con lo que se ve fuera, pintada para cada hora
+function ventana(s, w, h, x, y, z, marco = '#3a2420') {
+  const pinta = hora => (g, W, H) => { const c = HORAS[hora].cielo, gr = g.createLinearGradient(0, 0, 0, H); c.forEach((k, i) => gr.addColorStop(i / (c.length - 1), k)); g.fillStyle = gr; g.fillRect(0, 0, W, H);
+    if (hora === 'noche') { g.fillStyle = '#fff0e0'; g.beginPath(); g.arc(W * 0.74, H * 0.26, 30, 0, 7); g.fill(); }
+    const q = rnd(9); for (let i = 0; i < 9; i++) { const bw = 40 + q() * 40, bh = 60 + q() * 200; g.fillStyle = hora === 'noche' ? '#10102a' : hora === 'tarde' ? '#5a3040' : '#8aa6c0'; g.fillRect(i * 58, H - bh, bw, bh); g.fillStyle = hora === 'dia' ? '#b8d0e4' : '#ffc060'; for (let k = 0; k < 8; k++) if (q() < 0.5) g.fillRect(i * 58 + 8 + (k % 2) * 16, H - bh + 14 + Math.floor(k / 2) * 30, 8, 12); }
+    g.strokeStyle = marco; g.lineWidth = 18; g.strokeRect(0, 0, W, H); g.beginPath(); g.moveTo(W / 2, 0); g.lineTo(W / 2, H); g.moveTo(0, H / 2); g.lineTo(W, H / 2); g.stroke(); };
+  const m = cartel(w, h, pinta('noche'), x, y, z); m.userData.tex = {noche: m.material.map, dia: tex(512, Math.round(512 * h / w), pinta('dia')), tarde: tex(512, Math.round(512 * h / w), pinta('tarde'))};
+  s.add(m); s.userData.ventanas.push(m); return m;
 }
 function foco(s, c, k, x, y, z, dist = 12) { const p = new THREE.PointLight(c, k, dist, 1.6); p.position.set(x, y, z); s.add(p); return p; }
 
@@ -78,6 +120,7 @@ function monigote(o = {}) {
   }
   u.boca = caja(0.1, 0.02, 0.006, crema, 0, 0, 0, false); u.cabeza.add(u.boca); pega(u.boca, 0, -0.4);
   u.bocaO = malla(new THREE.CircleGeometry(0.036, 16), crema, 0, 0, 0, false); u.bocaO.scale.set(0.8, 1.15, 1); u.cabeza.add(u.bocaO); pega(u.bocaO, 0, -0.42); u.bocaO.visible = false;
+  u.bocaS = malla(new THREE.TorusGeometry(0.055, 0.011, 6, 16, Math.PI), crema, 0, 0, 0, false); u.cabeza.add(u.bocaS); pega(u.bocaS, 0, -0.28); u.bocaS.rotation.z = Math.PI; u.bocaS.visible = false;
   if (pelo === 'coleta') { u.cabeza.add(malla(new THREE.SphereGeometry(0.325, 24, 16, 0, Math.PI * 2, 0, Math.PI * 0.42), peloColor, 0, 0.02, -0.02, false)); u.cabeza.add(esf(0.13, peloColor, 0, 0.18, -0.36, 12)); }
   if (pelo === 'corto') u.cabeza.add(malla(new THREE.SphereGeometry(0.325, 24, 16, 0, Math.PI * 2, 0, Math.PI * 0.36), peloColor, 0, 0.02, -0.02, false));
   if (pelo === 'sombrero') { u.cabeza.add(cil(0.46, 0.46, 0.03, peloColor, 0, 0.2, 0, 20)); u.cabeza.add(cil(0.25, 0.28, 0.24, peloColor, 0, 0.32, 0, 20)); }
@@ -100,10 +143,10 @@ function alOido(m, i = 1) { brazo(m, i, -0.55, -2.35, 0.3); }
 function cara(m, e, t = 0, mira = [0, 0]) {
   const u = m.userData;
   const par = (t * 0.31 + m.id * 0.37) % 1 < 0.035 ? 0.1 : 1;
-  const E = {miedo: [1.25, 0.3, 0.52], preocupado: [1, 0.24, 0.42], serio: [0.8, -0.2, 0.36], triste: [0.85, 0.32, 0.38], mueca: [0.75, -0.3, 0.36]}[e] || [1, 0, 0.42];
+  const E = {miedo: [1.25, 0.3, 0.52], preocupado: [1, 0.24, 0.42], serio: [0.8, -0.2, 0.36], triste: [0.85, 0.32, 0.38], mueca: [0.75, -0.3, 0.36], feliz: [1, 0.06, 0.46], normal: [0.9, 0, 0.42]}[e] || [1, 0, 0.42];
   u.ojos.forEach((o, i) => { pega(o, (i ? 1 : -1) * 0.36 + mira[0] * 0.13, 0.1 + mira[1] * 0.08); o.scale.set(E[0], E[0] * par, 1); });
   u.cejas.forEach((c, i) => { pega(c, (i ? 1 : -1) * 0.36 + mira[0] * 0.08, E[2]); c.rotation.z = (i ? -1 : 1) * E[1]; });
-  u.boca.visible = e !== 'miedo'; u.bocaO.visible = e === 'miedo'; u.boca.rotation.z = e === 'mueca' ? 0.2 : 0;
+  u.boca.visible = e !== 'miedo' && e !== 'feliz'; u.bocaO.visible = e === 'miedo'; u.bocaS.visible = e === 'feliz'; u.boca.rotation.z = e === 'mueca' ? 0.2 : 0;
 }
 function respira(m, t, f = 1) { const u = m.userData; u.cuerpo.scale.y = 1 + Math.sin(t * 2.1 * f + m.id) * 0.012; u.cabeza.rotation.z = Math.sin(t * 0.9 + m.id) * 0.03; }
 
@@ -112,17 +155,18 @@ function ondas(n, c, r0 = 0.5) { const g = new THREE.Group(); g.userData.aros = 
 function moverOndas(g, t, vel = 0.8, rmax = 1.4) { g.userData.aros.forEach((a, i) => { const k = (t * vel + i / g.userData.aros.length) % 1; a.scale.setScalar(g.userData.r0 + k * rmax); a.material.opacity = (1 - k) * 0.85; }); }
 
 // ------------------------------------------------------------------ decorados
-function texVentanas(cols, filas, pared, enc, p, seed) { const r = rnd(seed); return tex(cols * 24, filas * 30, (g, w, h) => { g.fillStyle = pared; g.fillRect(0, 0, w, h); for (let i = 0; i < cols; i++) for (let j = 0; j < filas; j++) { g.fillStyle = r() < p ? enc : '#120a0c'; g.fillRect(i * 24 + 6, j * 30 + 8, 12, 16); } }); }
+function texVentanas(cols, filas, pared, enc, p, seed) { const r = rnd(seed); return tex(cols * 24, filas * 30, (g, w, h) => { g.fillStyle = pared; g.fillRect(0, 0, w, h); for (let i = 0; i < cols; i++) for (let j = 0; j < filas; j++) { g.fillStyle = r() < p ? enc : (pared === '#000000' ? '#000000' : '#3a2c34'); g.fillRect(i * 24 + 6, j * 30 + 8, 12, 16); } }); }
 
 function ciudad() {
-  const s = escenario({fondo: '#170809', niebla: '#3a1210', n0: 30, n1: 150, cielo: '#7a3a3a', suelo: '#1a0808', amb: 1.0, sol: '#ff9a6a', solK: 0.7, solPos: [-20, 30, -10], sombra: 60});
-  s.add(caja(400, 0.2, 400, '#1c0c0c', 0, -0.1, 0, false));
-  const r = rnd(7); const texs = [0, 1, 2, 3].map(i => texVentanas(6, 12, ['#2a1414', '#33191a', '#241012', '#3a1e1c'][i], ['#ffb050', '#ffd08a', '#ff8a4a', '#ffc070'][i], 0.28, 11 + i));
+  const s = escenario({n0: 40, n1: 190, sombra: 70});
+  s.add(caja(400, 0.2, 400, '#5a4e50', 0, -0.1, 0, false));
+  const r = rnd(7); const texs = [0, 1, 2, 3].map(i => texVentanas(6, 12, ['#a8705e', '#b98468', '#8f6258', '#c4957a'][i], ['#ffb050', '#ffd08a', '#ff8a4a', '#ffc070'][i], 0.28, 11 + i));
+  const texsE = [0, 1, 2, 3].map(i => texVentanas(6, 12, '#000000', ['#ffb050', '#ffd08a', '#ff8a4a', '#ffc070'][i], 0.28, 11 + i));
   for (let x = -9; x <= 9; x++) for (let z = -10; z <= 4; z++) {
     if (Math.abs(x) < 1 && z > -3) continue;
-    const h = 5 + r() * 16 + (r() < 0.12 ? 14 : 0), w = 4.2 + r() * 1.6, t = texs[Math.floor(r() * 4)];
-    const lado = new THREE.MeshToonMaterial({color: '#ffffff', map: t, gradientMap: rampa, emissive: '#ffffff', emissiveMap: t, emissiveIntensity: 0.55});
-    const techo = mat('#1a0b0c');
+    const h = 5 + r() * 16 + (r() < 0.12 ? 14 : 0), w = 4.2 + r() * 1.6, ti = Math.floor(r() * 4), t = texs[ti];
+    const lado = new THREE.MeshToonMaterial({color: '#ffffff', map: t, gradientMap: rampa, emissive: '#ffffff', emissiveMap: texsE[ti], emissiveIntensity: 0.6}); s.userData.emis.push(lado);
+    const techo = mat('#6a5450');
     const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, w), [lado, lado, techo, techo, lado, lado]); b.position.set(x * 7.2 + (r() - 0.5), h / 2, z * 7.2 + (r() - 0.5)); b.castShadow = b.receiveShadow = true; s.add(b);
   }
   for (let x = -9; x <= 9; x++) s.add(caja(0.12, 0.02, 400, luz('#ffb050', 0.5), x * 7.2 + 3.6, 0.02, 0, false));
@@ -130,7 +174,7 @@ function ciudad() {
   const llamadas = [[-10.8, 16, -21.6], [7.2, 22, -36], [18, 13, -14.4]].map(([x, y, z], i) => {
     const g = new THREE.Group(); g.position.set(x, y, z);
     g.add(brillo('#ffe2a0', 7, 0, 0, 0, 1)); const on = ondas(3, '#ffd27a', 0.6); on.rotation.z = Math.PI / 2; g.add(on); g.userData.on = on;
-    const haz = new THREE.Mesh(new THREE.CylinderGeometry(0.25, 0.25, 60, 8), new THREE.MeshBasicMaterial({color: '#ffd27a', transparent: true, opacity: 0.35, blending: THREE.AdditiveBlending, depthWrite: false})); haz.position.y = 30; g.add(haz);
+    const haz = new THREE.Mesh(new THREE.CylinderGeometry(0.25, 0.25, 60, 8), new THREE.MeshBasicMaterial({color: '#ffd27a', transparent: true, opacity: 0.35, blending: THREE.AdditiveBlending, depthWrite: false})); haz.userData.haz = true; haz.position.y = 30; g.add(haz);
     s.add(g); return g;
   });
   s.userData.mueve = t => llamadas.forEach((g, i) => { moverOndas(g.userData.on, t + i * 0.3, 0.7, 3.5); g.userData.on.quaternion.copy(camara.quaternion); });
@@ -138,35 +182,35 @@ function ciudad() {
 }
 
 function dormitorio() {
-  const s = escenario({fondo: '#1c0c10', niebla: '#2a1014', n0: 8, n1: 30, cielo: '#b07a80', suelo: '#40242a', amb: 1.5, sol: '#ffb070', solK: 0.8, solPos: [-5, 6, 4], sombra: 7});
-  s.add(caja(9, 0.2, 8, '#3a2224', 0, -0.1, 0)); s.add(caja(9, 4.2, 0.2, '#4a2a2c', 0, 2.1, -3)); s.add(caja(0.2, 4.2, 8, '#42262a', -4.2, 2.1, 0)); s.add(caja(0.2, 4.2, 8, '#42262a', 4.2, 2.1, 0));
-  s.add(caja(9, 0.14, 0.06, '#2a1416', 0, 0.07, -2.88));
+  const s = escenario({n0: 14, n1: 60, sombra: 8, interior: true});
+  s.add(caja(9, 0.2, 8, '#a8704e', 0, -0.1, 0)); s.add(caja(9, 4.2, 0.2, '#e2c2ae', 0, 2.1, -3)); s.add(caja(0.2, 4.2, 8, '#d6b4a0', -4.2, 2.1, 0)); s.add(caja(0.2, 4.2, 8, '#d6b4a0', 4.2, 2.1, 0));
+  s.add(caja(9, 0.14, 0.06, '#6a4030', 0, 0.07, -2.88));
   // cama, mesilla, alfombra, estanteria: cosas en varias distancias para que se note el fondo
-  s.add(caja(2.3, 0.3, 3.3, '#2a1618', -1.3, 0.3, -1.2)); s.add(caja(2.2, 0.26, 3.2, '#c8504a', -1.3, 0.56, -1.2)); s.add(caja(2.3, 1.2, 0.14, '#2a1618', -1.3, 0.75, -2.85)); s.add(caja(1.5, 0.2, 0.6, '#f0d8c8', -1.3, 0.78, -2.3));
+  s.add(caja(2.3, 0.3, 3.3, '#6a4030', -1.3, 0.3, -1.2)); s.add(caja(2.2, 0.26, 3.2, '#c8504a', -1.3, 0.56, -1.2)); s.add(caja(2.3, 1.2, 0.14, '#6a4030', -1.3, 0.75, -2.85)); s.add(caja(1.5, 0.2, 0.6, '#f0d8c8', -1.3, 0.78, -2.3));
   s.add(caja(2.25, 0.3, 1.5, '#a03c38', -1.3, 0.6, -0.2));
-  s.add(caja(0.7, 0.62, 0.6, '#2a1618', 0.45, 0.31, -2.55));
+  s.add(caja(0.7, 0.62, 0.6, '#6a4030', 0.45, 0.31, -2.55));
   const hora = cartel(0.5, 0.2, (g, w, h) => { g.fillStyle = '#140608'; g.fillRect(0, 0, w, h); g.fillStyle = '#ff4a36'; g.font = '700 150px Fredoka'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('2:14', w / 2, h / 2 + 8); }, 0.45, 0.75, -2.28); s.add(hora); s.add(caja(0.56, 0.26, 0.2, '#0d0a0c', 0.45, 0.75, -2.4));
   foco(s, '#ff4a36', 1.6, 0.45, 0.9, -1.9, 3);
   s.add(malla(new THREE.CylinderGeometry(1.5, 1.5, 0.02, 32), '#7a2e2a', 1.2, 0.01, 0.2, false));
-  s.add(caja(1.6, 2.6, 0.4, '#2a1618', 2.9, 1.3, -2.7)); const r = rnd(5); for (let j = 0; j < 4; j++) for (let i = 0; i < 7; i++) s.add(caja(0.14, 0.34 + r() * 0.14, 0.26, ['#ff7a2e', '#37c8b4', '#f0d8c8', '#c8504a', '#ffb050'][Math.floor(r() * 5)], 2.3 + i * 0.2, 0.42 + j * 0.62, -2.52));
+  s.add(caja(1.6, 2.6, 0.4, '#6a4030', 2.9, 1.3, -2.7)); const r = rnd(5); for (let j = 0; j < 4; j++) for (let i = 0; i < 7; i++) s.add(caja(0.14, 0.34 + r() * 0.14, 0.26, ['#ff7a2e', '#37c8b4', '#f0d8c8', '#c8504a', '#ffb050'][Math.floor(r() * 5)], 2.3 + i * 0.2, 0.42 + j * 0.62, -2.52));
   // ventana con la ciudad fuera
-  s.add(cartel(1.9, 1.5, (g, w, h) => { const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#2a0a10'); gr.addColorStop(1, '#a03a20'); g.fillStyle = gr; g.fillRect(0, 0, w, h); const q = rnd(9); for (let i = 0; i < 9; i++) { const bw = 40 + q() * 40, bh = 80 + q() * 220; g.fillStyle = '#160809'; g.fillRect(i * 58, h - bh, bw, bh); g.fillStyle = '#ffb050'; for (let k = 0; k < 8; k++) if (q() < 0.5) g.fillRect(i * 58 + 8 + (k % 2) * 16, h - bh + 14 + Math.floor(k / 2) * 30, 8, 12); } g.strokeStyle = '#1c0c0e'; g.lineWidth = 16; g.strokeRect(0, 0, w, h); g.beginPath(); g.moveTo(w / 2, 0); g.lineTo(w / 2, h); g.moveTo(0, h / 2); g.lineTo(w, h / 2); g.stroke(); }, 1.9, 2.4, -2.89));
-  foco(s, '#ff8a4a', 2.2, 1.9, 2.3, -2.2, 6);
+  ventana(s, 1.9, 1.5, 1.9, 2.4, -2.89);
+  
   const tu = monigote({color: '#37c8b4', halo: '#ff7a2e'}); tu.position.set(-0.45, 0.2, -0.6); tu.rotation.y = 1.1; sentar(tu, 0.55); brazo(tu, 1, -0.75, -1.25, 0.05); brazo(tu, 0, -0.15, -0.3);
   const mv = movil(); mv.position.set(0, -0.38, 0.03); mv.rotation.x = 1.0; tu.userData.codos[1].add(mv); s.add(tu);
   const pl = foco(s, '#bfe6ff', 2.6, 0.2, 1.3, -0.3, 3.4);
   const izq = ondas(3, '#ffd27a', 0.3), der = ondas(3, '#ff7a2e', 0.3); izq.position.set(-0.55, 1.65, 0); izq.rotation.y = Math.PI; der.position.set(0.55, 1.65, 0); tu.add(izq, der); izq.visible = der.visible = false;
-  s.userData.mueve = (t, o = {}) => { respira(tu, t, 1.6); cara(tu, o.cerca ? 'miedo' : 'preocupado', t, o.cerca ? [Math.sin(t * 3.1) * 1.2, 0] : [0.4, -0.6]); tu.userData.cabeza.rotation.x = o.cerca ? 0 : 0.28; tu.userData.cabeza.rotation.y = o.cerca ? Math.sin(t * 3.1) * 0.16 : 0;
-    pl.intensity = 2.2 + Math.sin(t * 9) * 0.25; izq.visible = der.visible = !!o.cerca; if (o.cerca) { moverOndas(izq, t, 1.1, 1.3); moverOndas(der, t + 0.4, 1.1, 1.3); } };
+  s.userData.mueve = (t, o = {}) => { respira(tu, t, o.e === 'feliz' ? 0.8 : 1.6); cara(tu, o.e || (o.cerca ? 'miedo' : 'preocupado'), t, o.cerca ? [Math.sin(t * 3.1) * 1.2, 0] : [0.4, -0.6]); tu.userData.cabeza.rotation.x = o.cerca ? 0 : o.e === 'feliz' ? 0.05 : 0.28; tu.userData.cabeza.rotation.y = o.cerca ? Math.sin(t * 3.1) * 0.16 : 0;
+    pl.intensity = (2.2 + Math.sin(t * 9) * 0.25) * s.userData.f; izq.visible = der.visible = !!o.cerca; if (o.cerca) { moverOndas(izq, t, 1.1, 1.3); moverOndas(der, t + 0.4, 1.1, 1.3); } };
   return s;
 }
 
 function oficina() {
-  const s = escenario({fondo: '#0c1a24', niebla: '#143040', n0: 14, n1: 55, cielo: '#cfe8ff', suelo: '#20303a', amb: 1.5, sol: '#eaf6ff', solK: 0.9, solPos: [4, 14, 6], sombra: 22});
-  s.add(caja(26, 0.2, 60, '#3a5262', 0, -0.1, -20)); s.add(caja(26, 0.2, 60, '#d8e6ee', 0, 5.1, -20, false));
-  s.add(caja(0.2, 5.2, 60, '#587686', -13, 2.6, -20)); s.add(caja(0.2, 5.2, 60, '#587686', 13, 2.6, -20)); s.add(caja(26, 5.2, 0.2, '#4a6676', 0, 2.6, -48));
+  const s = escenario({n0: 18, n1: 75, sombra: 24, interior: true});
+  s.add(caja(26, 0.2, 60, '#7a94a4', 0, -0.1, -20)); const techo = caja(26, 0.2, 60, '#e8f0f4', 0, 5.1, -20, false); techo.castShadow = false; s.add(techo);
+  s.add(caja(0.2, 5.2, 60, '#a8c0cc', -13, 2.6, -20)); s.add(caja(0.2, 5.2, 60, '#a8c0cc', 13, 2.6, -20)); s.add(caja(26, 5.2, 0.2, '#98b2c0', 0, 2.6, -48));
   for (let z = 2; z > -48; z -= 6) for (const x of [-7, 0, 7]) { s.add(caja(3.4, 0.05, 1.0, luz('#eafaff'), x, 4.98, z, false)); }
-  for (let z = -2; z > -48; z -= 8) { s.add(caja(0.12, 2.2, 3.4, luz('#ffb050', 0.9), -12.85, 2.6, z, false)); s.add(caja(0.12, 2.2, 3.4, luz('#ffb050', 0.9), 12.85, 2.6, z, false)); }
+  const cristal = luz('#ffb050'); s.userData.cristales.push(cristal); for (let z = -2; z > -48; z -= 8) { s.add(caja(0.12, 2.2, 3.4, cristal, -12.85, 2.6, z, false)); s.add(caja(0.12, 2.2, 3.4, cristal, 12.85, 2.6, z, false)); }
   // filas de mesas con pantallas y gente sentada (instancias: cuesta lo mismo pintar 10 que 120)
   const sitios = []; for (let z = -5; z > -44; z -= 3.4) for (const x of [-9.4, -6.6, -3.8, 3.8, 6.6, 9.4]) sitios.push([x, z]);
   const n = sitios.length, M4 = new THREE.Matrix4(), col = new THREE.Color(), r = rnd(21);
@@ -188,13 +232,13 @@ function oficina() {
   const jefe = monigote({color: '#2c3e50', halo: '#3de0ff', pelo: 'corto', peloColor: '#b9c4cc', corbata: '#e8402e', k: 1.12}); jefe.position.set(0, 0.3, -40.9); alOido(jefe, 1); brazo(jefe, 0, 0.25, -0.5); const mv = movil('#eafaff'); mv.position.set(0, -0.36, 0); jefe.userData.codos[1].add(mv); s.add(jefe);
   foco(s, '#eafaff', 3, 0, 4.2, -40, 9);
   // tu silla vacia, la unica con la pantalla en rojo
-  s.add(caja(2.4, 0.08, 1.2, '#c9d8e0', 0, 0.8, -8)); s.add(caja(2.2, 0.76, 0.08, '#6c8898', 0, 0.38, -8.5)); s.add(caja(0.9, 0.56, 0.05, luz('#ff4a36'), 0, 1.28, -8.34)); s.add(caja(0.98, 0.64, 0.04, '#16242c', 0, 1.28, -8.37)); s.add(caja(0.6, 1.0, 0.1, '#22343e', 0.2, 0.7, -6.9)); foco(s, '#ff4a36', 2.2, 0, 1.5, -7.6, 4);
-  s.userData.mueve = t => { respira(jefe, t); cara(jefe, 'mueca', t); jefe.userData.cabeza.rotation.y = Math.sin(t * 0.8) * 0.25; jefe.rotation.y = Math.sin(t * 0.5) * 0.2; };
+  s.add(caja(2.4, 0.08, 1.2, '#c9d8e0', 0, 0.8, -8)); s.add(caja(2.2, 0.76, 0.08, '#6c8898', 0, 0.38, -8.5)); const pr = luz('#ff4a36'); s.add(caja(0.9, 0.56, 0.05, pr, 0, 1.28, -8.34)); s.add(caja(0.98, 0.64, 0.04, '#16242c', 0, 1.28, -8.37)); s.add(caja(0.6, 1.0, 0.1, '#22343e', 0.2, 0.7, -6.9)); const lr = foco(s, '#ff4a36', 2.2, 0, 1.5, -7.6, 4);
+  s.userData.mueve = (t, o = {}) => { pr.color.set(o.rojo ? '#ff4a36' : '#9af2ff'); lr.visible = !!o.rojo; respira(jefe, t); cara(jefe, o.e || 'mueca', t); jefe.userData.cabeza.rotation.y = Math.sin(t * 0.8) * 0.25; jefe.rotation.y = Math.sin(t * 0.5) * 0.2; };
   return s;
 }
 
 function cocina() {
-  const s = escenario({fondo: '#2a1410', niebla: '#3a1c14', n0: 8, n1: 30, cielo: '#ffcf9a', suelo: '#4a2a20', amb: 1.0, sol: '#ffd9a8', solK: 0.5, solPos: [4, 7, 5], sombra: 8});
+  const s = escenario({n0: 14, n1: 60, sombra: 8, interior: true});
   s.add(caja(10, 0.2, 8, '#8a5a3c', 0, -0.1, 0)); s.add(caja(10, 4, 0.2, '#e8c89a', 0, 2, -3)); s.add(caja(0.2, 4, 8, '#dcb888', -4.6, 2, 0)); s.add(caja(0.2, 4, 8, '#dcb888', 4.6, 2, 0));
   s.add(caja(10, 1.1, 0.06, '#c8504a', 0, 0.55, -2.88, false));
   // encimera, armarios, nevera, fogon
@@ -202,7 +246,7 @@ function cocina() {
   for (let i = 0; i < 5; i++) { s.add(caja(0.9, 0.7, 0.03, '#e0cba8', -3.7 + i * 1.04, 0.47, -1.98)); s.add(esf(0.035, luz('#5a3424'), -3.4 + i * 1.04, 0.6, -1.95, 8)); s.add(caja(0.95, 0.9, 0.5, '#f0e0c8', -3.7 + i * 1.04, 3.0, -2.65)); }
   s.add(caja(1.1, 2.5, 1.0, '#eaf2f0', 2.4, 1.25, -2.4)); s.add(caja(0.05, 0.6, 0.05, '#8a9a98', 1.98, 1.6, -1.88));
   s.add(cil(0.2, 0.24, 0.3, '#c8504a', -2.6, 1.17, -2.4)); s.add(cil(0.12, 0.12, 0.36, '#37c8b4', -0.4, 1.2, -2.5)); s.add(caja(0.5, 0.34, 0.3, '#f4c233', -1.4, 1.19, -2.5));
-  s.add(cartel(1.5, 1.2, (g, w, h) => { const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#1a1030'); gr.addColorStop(1, '#5a2a40'); g.fillStyle = gr; g.fillRect(0, 0, w, h); g.fillStyle = '#fff0e0'; g.beginPath(); g.arc(w * 0.72, h * 0.3, 34, 0, 7); g.fill(); g.strokeStyle = '#5a3424'; g.lineWidth = 18; g.strokeRect(0, 0, w, h); g.beginPath(); g.moveTo(w / 2, 0); g.lineTo(w / 2, h); g.stroke(); }, 0.6, 2.5, -2.89));
+  ventana(s, 1.5, 1.2, 0.6, 2.5, -2.89, '#5a3424');
   // mesa con dos tazas (una sin tocar) y la lampara encima
   s.add(cil(1.15, 1.15, 0.08, '#b9773f', 0.6, 0.86, 0.6, 28)); s.add(cil(0.1, 0.36, 0.84, '#7a4a26', 0.6, 0.42, 0.6));
   s.add(cil(0.09, 0.07, 0.14, '#f0e0c8', 0.25, 0.97, 0.75)); s.add(cil(0.09, 0.07, 0.14, '#c8504a', 1.1, 0.97, 0.35));
@@ -212,25 +256,25 @@ function cocina() {
   for (const [x, z, ry] of [[-0.75, 0.6, Math.PI / 2], [1.95, 0.6, -Math.PI / 2]]) { const g = new THREE.Group(); g.add(caja(0.5, 0.06, 0.5, '#7a4a26', 0, 0.5, 0)); g.add(caja(0.5, 0.6, 0.06, '#7a4a26', 0, 0.84, -0.24)); for (const a of [-0.2, 0.2]) for (const b of [-0.2, 0.2]) g.add(caja(0.05, 0.5, 0.05, '#5a3424', a, 0.25, b)); g.position.set(x, 0, z); g.rotation.y = ry; s.add(g); }
   const mama = monigote({color: '#e86a9a', halo: '#ffb050', pelo: 'coleta', peloColor: '#5a2e1c'}); mama.position.set(-0.72, 0, 0.6); mama.rotation.y = Math.PI / 2 - 0.25; sentar(mama, 0.56); alOido(mama, 1); brazo(mama, 0, -0.55, -1.0, 0.1);
   const mv = movil('#fff0e0'); mv.position.set(0, -0.36, 0); mama.userData.codos[1].add(mv); s.add(mama);
-  s.userData.mueve = t => { respira(mama, t, 0.8); cara(mama, 'triste', t, [0.2, -0.8]); mama.userData.cabeza.rotation.x = 0.2 + Math.sin(t * 0.7) * 0.05; l.intensity = 9 + Math.sin(t * 13) * 0.2; };
+  s.userData.mueve = (t, o = {}) => { const fz = o.e === 'feliz'; respira(mama, t, 0.8); cara(mama, o.e || 'triste', t, fz ? [0.3, 0] : [0.2, -0.8]); mama.userData.cabeza.rotation.x = fz ? Math.sin(t * 3) * 0.06 : 0.2 + Math.sin(t * 0.7) * 0.05; l.intensity = (9 + Math.sin(t * 13) * 0.2) * (0.35 + 0.65 * s.userData.f); };
   return s;
 }
 
 function puente() {
-  const s = escenario({fondo: '#1c0a0e', niebla: '#3a1416', n0: 12, n1: 95, cielo: '#b06a6a', suelo: '#2a1216', amb: 1.5, sol: '#ffa070', solK: 0.9, solPos: [-10, 20, -10], sombra: 30});
-  const rio = malla(new THREE.PlaneGeometry(400, 400), luz('#1a0c10'), 0, -9, 0, false); rio.rotation.x = -Math.PI / 2; s.add(rio);
-  s.add(caja(9, 0.5, 160, '#5a3a3c', 0, -0.25, -40)); for (let z = 20; z > -110; z -= 5) s.add(caja(0.16, 0.02, 2.2, luz('#ffb050', 0.6), 0, 0.02, z, false));
-  for (const x of [-4.4, 4.4]) { s.add(caja(0.14, 0.14, 160, '#3a2022', x, 1.15, -40)); const n = 80, p = new THREE.InstancedMesh(new THREE.BoxGeometry(0.1, 1.15, 0.1), mat('#3a2022'), n), M = new THREE.Matrix4(); for (let i = 0; i < n; i++) p.setMatrixAt(i, M.makeTranslation(x, 0.57, 20 - i * 2)); p.castShadow = true; s.add(p); }
-  for (const z of [-18, -78]) { for (const x of [-5, 5]) s.add(caja(1.1, 30, 1.1, '#3a1c1e', x, 13, z)); s.add(caja(11, 1.2, 1.1, '#3a1c1e', 0, 22, z)); s.add(caja(11, 1.2, 1.1, '#3a1c1e', 0, 27.4, z)); s.add(brillo('#ff4a36', 3, 5, 28.4, z, 0.9)); s.add(brillo('#ff4a36', 3, -5, 28.4, z, 0.9)); }
-  for (const x of [-5, 5]) { const pts = []; for (let z = 30; z >= -126; z -= 2) { const k = ((z + 18 + 600) % 60) / 60; pts.push(new THREE.Vector3(x, 4 + 24 * Math.pow(Math.abs(k - 0.5) * 2, 2), z)); if (Math.round(z) % 6 === 0) { const y = pts[pts.length - 1].y; s.add(cil(0.03, 0.03, y - 1.1, '#3a1c1e', x, (y + 1.1) / 2, z, 5)); } } s.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 160, 0.09, 6), mat('#4a2224'))); }
+  const s = escenario({n0: 16, n1: 130, sombra: 34});
+  const rio = malla(new THREE.PlaneGeometry(400, 400), mat('#4a86a8'), 0, -9, 0, false); rio.rotation.x = -Math.PI / 2; s.add(rio);
+  s.add(caja(9, 0.5, 160, '#7a6e70', 0, -0.25, -40)); for (let z = 20; z > -110; z -= 5) s.add(caja(0.16, 0.02, 2.2, luz('#ffb050', 0.6), 0, 0.02, z, false));
+  for (const x of [-4.4, 4.4]) { s.add(caja(0.14, 0.14, 160, '#8a4a40', x, 1.15, -40)); const n = 80, p = new THREE.InstancedMesh(new THREE.BoxGeometry(0.1, 1.15, 0.1), mat('#8a4a40'), n), M = new THREE.Matrix4(); for (let i = 0; i < n; i++) p.setMatrixAt(i, M.makeTranslation(x, 0.57, 20 - i * 2)); p.castShadow = true; s.add(p); }
+  for (const z of [-18, -78]) { for (const x of [-5, 5]) s.add(caja(1.1, 30, 1.1, '#d2482e', x, 13, z)); s.add(caja(11, 1.2, 1.1, '#d2482e', 0, 22, z)); s.add(caja(11, 1.2, 1.1, '#d2482e', 0, 27.4, z)); s.add(brillo('#ff4a36', 3, 5, 28.4, z, 0.9)); s.add(brillo('#ff4a36', 3, -5, 28.4, z, 0.9)); }
+  for (const x of [-5, 5]) { const pts = []; for (let z = 30; z >= -126; z -= 2) { const k = ((z + 18 + 600) % 60) / 60; pts.push(new THREE.Vector3(x, 4 + 24 * Math.pow(Math.abs(k - 0.5) * 2, 2), z)); if (Math.round(z) % 6 === 0) { const y = pts[pts.length - 1].y; s.add(cil(0.03, 0.03, y - 1.1, '#d2482e', x, (y + 1.1) / 2, z, 5)); } } s.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 160, 0.09, 6), mat('#d2482e'))); }
   const conos = [];
   for (let i = 0, z = 6; z > -100; z -= 12, i++) { const x = i % 2 ? 4.1 : -4.1; s.add(cil(0.07, 0.09, 5, '#1c0c0e', x, 2.5, z, 8)); s.add(caja(1.0, 0.08, 0.1, '#1c0c0e', x - Math.sign(x) * 0.45, 5, z)); s.add(brillo('#ffc070', 2.6, x - Math.sign(x) * 0.9, 4.9, z, 0.95));
-    const c = new THREE.Mesh(new THREE.ConeGeometry(2.3, 5, 24, 1, true), new THREE.MeshBasicMaterial({color: '#ffb050', transparent: true, opacity: 0.11, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide})); c.position.set(x - Math.sign(x) * 0.9, 2.5, z); s.add(c); conos.push(c);
+    const c = new THREE.Mesh(new THREE.ConeGeometry(2.3, 5, 24, 1, true), new THREE.MeshBasicMaterial({color: '#ffb050', transparent: true, opacity: 0.11, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide})); c.userData.haz = true; c.position.set(x - Math.sign(x) * 0.9, 2.5, z); s.add(c); conos.push(c);
     if (i < 4) foco(s, '#ffb050', 14, x - Math.sign(x) * 0.9, 4.6, z, 9); }
-  const r = rnd(3); const tv = texVentanas(5, 10, '#1a0a0c', '#ff9a4a', 0.3, 5); for (let i = 0; i < 40; i++) { const h = 10 + r() * 30; const m = new THREE.MeshBasicMaterial({map: tv, color: '#aa7766'}); const b = new THREE.Mesh(new THREE.BoxGeometry(7, h, 7), m); b.position.set((r() - 0.5) * 240, h / 2 - 9, -130 - r() * 40); s.add(b); }
+  const r = rnd(3); const tv = texVentanas(5, 10, '#000000', '#ff9a4a', 0.3, 5); for (let i = 0; i < 40; i++) { const h = 10 + r() * 30; const m = new THREE.MeshToonMaterial({color: '#b08a80', gradientMap: rampa, emissive: '#ffffff', emissiveMap: tv, emissiveIntensity: 0.6}); s.userData.emis.push(m); const b = new THREE.Mesh(new THREE.BoxGeometry(7, h, 7), m); b.position.set((r() - 0.5) * 240, h / 2 - 9, -130 - r() * 40); s.add(b); }
   const el = monigote({color: '#3a2a2c', halo: '#ff3d2e', pelo: 'sombrero', peloColor: '#1c1012', gabardina: true, k: 1.15}); el.position.set(3.2, 0, -6); el.rotation.y = -0.45; alOido(el, 0); brazo(el, 1, 0.1, -0.2); const mv = movil('#ff8a6a'); mv.position.set(0, -0.36, 0); el.userData.codos[0].add(mv); s.add(el);
-  const nb = []; for (let i = 0; i < 26; i++) { const b = brillo('#a04a3a', 14 + r() * 12, (r() - 0.5) * 30, 0.5 + r() * 3, 10 - r() * 80, 0.1); b.material.blending = THREE.NormalBlending; s.add(b); nb.push(b); }
-  s.userData.mueve = t => { respira(el, t, 0.7); cara(el, 'serio', t); el.userData.cabeza.rotation.y = suave((t - 3) / 1.2) * 0.75; nb.forEach((b, i) => { b.position.x += Math.sin(i) * 0.004; }); conos[0].material.opacity = 0.11 + (Math.sin(t * 23) > 0.92 ? -0.07 : 0); };
+  const nb = []; for (let i = 0; i < 26; i++) { const b = brillo('#a04a3a', 14 + r() * 12, (r() - 0.5) * 30, 0.5 + r() * 3, 10 - r() * 80, 0.1); b.material.blending = THREE.NormalBlending; b.userData.fijo = true; s.add(b); nb.push(b); s.userData.bancos.push(b); }
+  s.userData.mueve = (t, o = {}) => { el.visible = !o.vacio; respira(el, t, 0.7); cara(el, 'serio', t); el.userData.cabeza.rotation.y = suave((t - 3) / 1.2) * 0.75; nb.forEach((b, i) => { b.position.x += Math.sin(i) * 0.004; }); if (s.userData.f === 1) conos[0].material.opacity = 0.11 + (Math.sin(t * 23) > 0.92 ? -0.07 : 0); };
   return s;
 }
 
@@ -238,29 +282,32 @@ function puente() {
 const camara = new THREE.PerspectiveCamera(40, W / H, 0.1, 500);
 const D = {};
 const dec = n => D[n] ||= ({ciudad, dormitorio, oficina, cocina, puente})[n]();
-// [decorado, segundos, {de, a, mira, miraA, fov, fovA, ...opciones}]
+// [decorado, segundos, {hora, animo, de, a, mira, miraA, fov, ...opciones del decorado}]
+const N = {hora: 'noche'}, DIA = {hora: 'dia', animo: 'alegre'}, TARDE = {hora: 'tarde', animo: 'calido'};
 const PLANOS = [
-  ['ciudad', 2.8, {de: [0, 62, 50], a: [0, 44, 30], mira: [0, 8, -30], fov: 42}],
-  ['ciudad', 2.6, {de: [-22, 20, -4], a: [-17, 18, -10], mira: [-10.8, 16, -21.6], miraA: [-6, 17, -26], fov: 34}],
-  ['dormitorio', 2.6, {de: [3.6, 2.6, 4.4], a: [2.8, 2.2, 3.5], mira: [-0.4, 1.2, -0.9], fov: 40}],
-  ['dormitorio', 2.2, {de: [1.75, 1.7, 0.5], a: [1.3, 1.78, 0.28], mira: [-0.45, 1.83, -0.6], fov: 30, cerca: true}],
-  ['dormitorio', 1.9, {de: [0.7, 1.55, 1.5], a: [0.4, 1.6, 1.2], mira: [-0.45, 1.8, -0.6], fov: 34, cerca: true}],
-  ['oficina', 2.4, {de: [0, 3.6, 2], a: [0, 2.6, -8], mira: [0, 1.6, -30], fov: 46}],
-  ['oficina', 1.8, {de: [2.4, 1.7, -4.6], a: [1.8, 1.62, -5.4], mira: [0, 1.25, -8.3], fov: 34}],
-  ['oficina', 2.0, {de: [-2.2, 2.2, -35], a: [-1.6, 2.0, -36.8], mira: [0, 1.9, -40.9], fov: 32}],
-  ['cocina', 2.4, {de: [3.6, 2.5, 4.8], a: [2.4, 2.2, 4.6], mira: [0.2, 1.2, 0.2], fov: 40}],
-  ['cocina', 2.0, {de: [1.9, 1.5, 1.4], a: [1.6, 1.55, 1.15], mira: [-0.72, 1.55, 0.6], fov: 30}],
-  ['puente', 2.2, {de: [-2.5, 1.2, 9], a: [-1.7, 1.5, 4.5], mira: [2.6, 2.0, -6], fov: 38}],
-  ['puente', 2.6, {de: [1.6, 1.9, -2.6], a: [1.9, 1.95, -3.4], mira: [3.2, 2.15, -6], fov: 28, t0: 2.2}],
-  ['puente', 2.8, {de: [0, 4, 12], a: [0, 26, 36], mira: [0, 4, -20], miraA: [0, 12, -40], fov: 44, t0: 4.8}],
+  ['ciudad', 2.6, {...N, animo: 'misterio', de: [0, 62, 50], a: [0, 44, 30], mira: [0, 8, -30], fov: 42}],
+  ['ciudad', 2.2, {...N, animo: 'misterio', de: [-22, 20, -4], a: [-17, 18, -10], mira: [-10.8, 16, -21.6], miraA: [-6, 17, -26], fov: 34}],
+  ['dormitorio', 2.2, {...N, animo: 'tension', de: [3.6, 2.6, 4.4], a: [2.8, 2.2, 3.5], mira: [-0.4, 1.2, -0.9], fov: 40}],
+  ['dormitorio', 2.0, {...N, animo: 'tension', de: [1.75, 1.7, 0.5], a: [1.3, 1.78, 0.28], mira: [-0.45, 1.83, -0.6], fov: 30, cerca: true}],
+  ['dormitorio', 2.4, {...DIA, de: [3.6, 2.6, 4.4], a: [2.8, 2.2, 3.5], mira: [-0.4, 1.2, -0.9], fov: 40, e: 'feliz'}],
+  ['oficina', 2.2, {...DIA, de: [0, 3.6, 2], a: [0, 2.6, -8], mira: [0, 1.6, -30], fov: 46, e: 'normal'}],
+  ['oficina', 1.8, {...DIA, de: [-2.2, 2.2, -35], a: [-1.6, 2.0, -36.8], mira: [0, 1.9, -40.9], fov: 32, e: 'normal'}],
+  ['cocina', 2.4, {...TARDE, de: [3.6, 2.5, 4.8], a: [2.4, 2.2, 4.6], mira: [0.2, 1.2, 0.2], fov: 40, e: 'feliz'}],
+  ['cocina', 2.0, {...TARDE, de: [1.9, 1.5, 1.4], a: [1.6, 1.55, 1.15], mira: [-0.72, 1.55, 0.6], fov: 30, e: 'feliz'}],
+  ['puente', 2.4, {...TARDE, de: [-2.5, 1.6, 12], a: [-1.2, 2.6, 7], mira: [0.5, 5, -18], fov: 44, vacio: true}],
+  ['oficina', 2.0, {...N, animo: 'tension', de: [2.4, 1.7, -4.6], a: [1.8, 1.62, -5.4], mira: [0, 1.25, -8.3], fov: 34, rojo: true}],
+  ['puente', 2.4, {...N, animo: 'tension', de: [-2.5, 1.2, 9], a: [-1.7, 1.5, 4.5], mira: [2.6, 2.0, -6], fov: 38}],
+  ['puente', 2.8, {...N, animo: 'tension', de: [1.6, 1.9, -2.6], a: [1.9, 1.95, -3.4], mira: [3.2, 2.15, -6], fov: 28, t0: 2.4}],
 ];
 const FRASES = [
-  [0.0, 5.4, 'Right now, at 2:14 in the morning, three people in this city are saying your name on the phone.'],
-  [5.4, 10.2, 'You can hear every single one of them.'],
-  [10.2, 12.1, 'Both sides. Every word.'],
-  [12.1, 18.3, 'Your boss is deciding if you keep your job.'],
-  [18.3, 22.7, 'Your mom is deciding whether to tell you something.'],
-  [22.7, 30.3, 'And a man you have never met is deciding what happens to you on Saturday.'],
+  [0.0, 4.8, 'Right now, at 2:14 in the morning, three people in this city are saying your name on the phone.'],
+  [4.8, 9.0, 'You can hear every one of them. Both sides. Every word.'],
+  [9.0, 11.4, 'Six days ago, your life was boring.'],
+  [11.4, 15.4, 'You had a desk, and a boss who never looked at you.'],
+  [15.4, 19.8, "And dinner at your mom's every single Sunday."],
+  [19.8, 22.2, 'The bridge was just the way home.'],
+  [22.2, 24.2, 'Tonight, your boss is deciding.'],
+  [24.2, 29.4, 'And a man you have never met is waiting on that bridge.'],
 ];
 let acum = 0; const TL = PLANOS.map(([d, dur, o]) => { const p = {d, dur, o, ini: acum}; acum += dur; return p; });
 window.duracion = acum;
@@ -270,7 +317,7 @@ function rotulos(t) {
   // chip del dia arriba a la izquierda y subtitulo por grupos de 4 palabras con la palabra dicha en naranja
   g2.font = '700 40px Fredoka'; g2.textBaseline = 'middle'; g2.textAlign = 'left';
   g2.fillStyle = 'rgba(20,8,8,.82)'; redonda(g2, 56, 50, 176, 68, 18); g2.fill(); g2.strokeStyle = '#ff7a2e'; g2.lineWidth = 3; g2.stroke();
-  g2.fillStyle = '#fff0e0'; g2.fillText('DAY 6', 86, 87);
+  g2.fillStyle = '#fff0e0'; g2.fillText(t >= 9 && t < 22.2 ? 'DAY 0' : 'DAY 6', 86, 87);
   const f = FRASES.find(f => t >= f[0] && t < f[1]); if (!f) return;
   const pal = f[2].split(' '), dur = Math.min(f[1] - f[0] - 0.2, pal.length * 0.34), i = Math.min(pal.length - 1, Math.floor((t - f[0]) / dur * pal.length));
   if (t - f[0] > dur + 0.5) return;
@@ -279,9 +326,10 @@ function rotulos(t) {
   let x = W / 2 - total / 2; const y = 940;
   grupo.forEach((p, k) => { const act = g0 + k === i; g2.lineWidth = 14; g2.lineJoin = 'round'; g2.strokeStyle = '#140608'; g2.strokeText(p.toUpperCase(), x, y); g2.fillStyle = act ? '#ffa53d' : '#fff0e0'; g2.fillText(p.toUpperCase(), x, y); x += anchos[k]; });
 }
-function acabado(t) {
-  // vineta y grano como en el resto del canal; fundido corto al cambiar de sitio
-  const v = g2.createRadialGradient(W / 2, H / 2, H * 0.45, W / 2, H / 2, H * 1.05); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(10,2,2,.62)'); g2.fillStyle = v; g2.fillRect(0, 0, W, H);
+function acabado(grado) {
+  // el sentimiento tine la imagen y cierra o abre la vineta
+  if (grado.tinte) { g2.globalCompositeOperation = 'soft-light'; g2.globalAlpha = grado.tinte[1] * 2; g2.fillStyle = grado.tinte[0]; g2.fillRect(0, 0, W, H); g2.globalAlpha = 1; g2.globalCompositeOperation = 'source-over'; }
+  const v = g2.createRadialGradient(W / 2, H / 2, H * 0.45, W / 2, H / 2, H * 1.05); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, `rgba(10,4,8,${grado.vin})`); g2.fillStyle = v; g2.fillRect(0, 0, W, H);
 }
 
 window.pintar = (t, limpio = false) => {
@@ -289,10 +337,11 @@ window.pintar = (t, limpio = false) => {
   const s = dec(p.d);
   camara.fov = mez(o.fov, o.fovA ?? o.fov, k); camara.updateProjectionMatrix();
   camara.position.set(...mez3(o.de, o.a, k)); camara.position.y += Math.sin(t * 1.7) * 0.012; camara.lookAt(...mez3(o.mira, o.miraA || o.mira, k));
+  ambientar(s, o.hora, o.animo);
   s.userData.mueve?.((o.t0 || 0) + tl, o);
   renderer.render(s, camara);
-  g2.drawImage(renderer.domElement, 0, 0);
-  acabado(t); if (!limpio) rotulos(t);
+  g2.filter = `saturate(${s.userData.grado.sat})`; g2.drawImage(renderer.domElement, 0, 0); g2.filter = 'none';
+  acabado(s.userData.grado); if (!limpio) rotulos(t);
   return lienzo.toDataURL('image/jpeg', 0.93);
 };
 document.fonts.load('700 40px Fredoka').then(() => { window.listo = true; });

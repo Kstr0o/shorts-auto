@@ -12,3 +12,10 @@ Coste medido (4 núcleos, 1080p): unos 0,46 s por fotograma, es decir, unos 14 s
 
 Es una muestra: el montaje (`PLANOS`, `FRASES`) está escrito dentro de `escena.html`. Todavía no lee guiones ni lleva voz,
 y el lote no lo usa.
+
+## Luz según la historia
+
+Cada plano lleva `hora` (`dia`, `tarde`, `noche`) y `animo` (`neutro`, `alegre`, `calido`, `tension`, `misterio`, `triste`).
+La hora cambia el cielo, el sol, lo que se ve por las ventanas y cuánto pesan lámparas y pantallas; el ánimo sube o baja
+la luz, tiñe la imagen, cambia la saturación y cierra o abre la viñeta. El mismo decorado sirve para un recuerdo feliz de
+día y para la escena tensa de noche (tablas `HORAS` y `ANIMOS` en `escena.html`).
