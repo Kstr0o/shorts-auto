@@ -25,7 +25,7 @@ Cada vídeo tiene un número que sale de su id (`lab005` → 40, `lab005_s2` →
 No hay azar de verdad ni memoria guardada: el mismo guion da siempre el mismo sonido y dos vídeos seguidos nunca empiezan igual.
 Funciona en GitHub Actions sin IA.
 
-## Laboratorio del Y Si y Mad Maybe Lab (`motor/sonido.py`)
+## Laboratorio del Y Si: largos y sus anzuelos (`motor/sonido.py`)
 
 | Ánimo | Versiones | Sale del ambiente | Para qué |
 |---|---|---|---|
@@ -48,7 +48,7 @@ campana) y 7 toques para textos y cifras (pop, burbuja, madera, clic, gota, dos 
 
 Escuchar todas: `python3 motor/sonido.py muestra todas.wav`.
 
-## Historias Sin Blanca y Broke Toons (estudio privado)
+## Historias Sin Blanca: largos y sus anzuelos (estudio privado)
 
 - Música: 14 moods (tension, suspense, mystery, dark, sad, warm, calm, hopeful, wonder, curious, playful, action, epic, triumph)
   con 3-6 versiones cada uno: **51 versiones** (antes 1 por mood, y los guiones solo usaban 4 moods).
@@ -58,3 +58,7 @@ Escuchar todas: `python3 motor/sonido.py muestra todas.wav`.
   de noche, lluvia, lluvia en la ventana, viento, zumbido).
 - Cada sitio de una `escena` tiene 2-3 ambientes posibles (y otros de noche); cada `inserto` suena a su objeto; el guion puede pedir
   un sonido concreto con `"sfx"` (lista en `historias/LEEME.md`).
+
+## Shorts diarios (Broke Toons, Mad Maybe Lab y Laboratorio, `motor/render.py`)
+
+Hoy van solo con la voz, sin música ni efectos. `motor/sonido.py` ya sirve para ponerles una cama suave y barridos si se decide.
