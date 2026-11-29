@@ -1,173 +1,154 @@
 {
- "fecha": "2026-11-28",
- "creado": "2026-11-28T19:57:06Z",
+ "fecha": "2026-11-29",
+ "creado": "2026-11-29T19:59:08Z",
  "fuente": "claude",
  "clips": [
   {
-   "id": "n3on_ce42990d-504_8176",
-   "key": "n3on",
-   "inicio": 8207.1,
-   "fin": 8244.9,
-   "titulo": "N3on's Workout Turns Into A Wrestling Challenge! 😭",
-   "texto_arriba": "HIS TRAINER SAYS HE'S WEAK IN THE LEGS",
-   "acciones": [
-    {
-     "t": 18.0,
-     "texto": "MOUTH HURTS"
-    }
-   ],
-   "descripcion": "N3on gets coached through a workout and ends up challenging everyone to a wrestling match.",
-   "tags": [
-    "N3on",
-    "Kick",
-    "Workout"
-   ],
-   "claves": [
-    "WORKOUT",
-    "WRESTLED",
-    "THREE SECONDS"
-   ],
-   "color": "#FFD400",
-   "picante": false,
-   "nota": 9,
-   "gancho": "All right, watch this.",
-   "origen": "https://kick.com/n3on/clips/clip_01M85V6Y404NZT537MG4ZRQ1Q8"
-  },
-  {
-   "id": "n3on_acf25d31-d9b_5161",
-   "key": "n3on",
-   "inicio": 5175.0,
-   "fin": 5199.6,
-   "titulo": "N3on Begs Chat For A Whole New Team! 💀",
-   "texto_arriba": "HE'S DONE WITH HIS OWN TEAM",
-   "acciones": [],
-   "descripcion": "N3on has had enough and asks chat to help him find a brand new team.",
-   "tags": [
-    "N3on",
-    "Kick",
-    "Streamer"
-   ],
-   "claves": [
-    "NEW TEAM",
-    "ENOUGH IS ENOUGH"
-   ],
-   "color": "#FFD400",
-   "picante": false,
-   "nota": 9,
-   "gancho": "I was shivering the other day.",
-   "origen": "https://kick.com/n3on/clips/clip_01M886H7FR08585YNM2MTKFG2E"
-  },
-  {
-   "id": "kaicenat_2939504732_10820",
+   "id": "kaicenat_2932305259_30905",
    "key": "kaicenat",
-   "inicio": 10827.3,
-   "fin": 10857.5,
-   "titulo": "Kai Cenat Can't Believe That Was A Wall In GTA 6! 😭",
-   "texto_arriba": "SOMETHING TRIPS HIM OUT IN GTA 6",
+   "inicio": 30920.0,
+   "fin": 30951.0,
+   "titulo": "Kai Cenat Offers A Stranger Money And Gets Slapped! 😭",
+   "texto_arriba": "HE OFFERS HER FIVE BANDS",
    "acciones": [
     {
-     "t": 21.0,
-     "texto": "HOW WAS THAT A WALL"
+     "t": 17,
+     "texto": "HELL NAH"
+    },
+    {
+     "t": 27,
+     "texto": "GETS SLAPPED"
     }
    ],
-   "descripcion": "Kai Cenat gets completely tricked by something in GTA 6 and can't believe it.",
+   "descripcion": "Kai Cenat tries to pay a stranger in GTA 6 for a favor and it goes very wrong.",
    "tags": [
     "GTA6",
+    "Kai Cenat",
     "KaiCenat",
-    "Twitch"
+    "GTA 6"
    ],
    "claves": [
-    "WALL",
-    "TRIPPED"
+    "FIVE BANDS",
+    "SLAPPED"
+   ],
+   "color": "#FFD400",
+   "picante": true,
+   "nota": 9,
+   "gancho": "no no no no it's like that",
+   "origen": "https://www.twitch.tv/kaicenat/clip/AthleticGloriousHerringWOOP-eZvDjzYCcZTNOtht"
+  },
+  {
+   "id": "kaicenat_2935613960_26595",
+   "key": "kaicenat",
+   "inicio": 26609.5,
+   "fin": 26653.5,
+   "titulo": "Kai Cenat Finds Out He Got The Worst Ending! 😭",
+   "texto_arriba": "HE COMPARES THE GTA 6 ENDINGS",
+   "acciones": [
+    {
+     "t": 31,
+     "texto": "WORST ONE"
+    }
+   ],
+   "descripcion": "Kai Cenat sees the other GTA 6 endings and realises his was the worst one.",
+   "tags": [
+    "GTA6",
+    "Kai Cenat",
+    "KaiCenat",
+    "GTA 6 Ending"
+   ],
+   "claves": [
+    "ENDINGS",
+    "WORST ONE"
    ],
    "color": "#00E5FF",
    "picante": false,
    "nota": 8,
-   "gancho": "Yo, what the fuck?",
-   "origen": "https://www.twitch.tv/kaicenat/clip/MistyFastChickpeaBatChest-1l50Cnz_nbghKxmh"
+   "gancho": "Wait, both of the endings are good.",
+   "origen": "https://www.twitch.tv/kaicenat/clip/ApatheticSplendidGrouseDAESuppy-cUPr0DVodtjALdUz"
   },
   {
-   "id": "lacy_2936518555_4111",
+   "id": "lacy_2937465519_20826",
    "key": "lacy",
-   "inicio": 4111.0,
-   "fin": 4140.0,
-   "titulo": "Lacy Offers To Restart His 90 Hour Game For One Fan! 💀",
-   "texto_arriba": "SOMEONE MISSED PART OF HIS STREAM",
-   "acciones": [],
-   "descripcion": "Lacy jokes that he will restart his whole 90 hour GTA 6 save because one viewer missed the content.",
+   "inicio": 20862.0,
+   "fin": 20897.2,
+   "titulo": "Lacy Gets The Ending Where Jason Goes To Jail! 😭",
+   "texto_arriba": "JASON GOES TO JAIL, LUCIA GOES FREE",
+   "acciones": [
+    {
+     "t": 29,
+     "texto": "LIBERTY CITY"
+    }
+   ],
+   "descripcion": "Lacy reaches a GTA 6 ending where Jason ends up in jail and Lucia walks free.",
    "tags": [
     "GTA6",
     "Lacy",
-    "Twitch"
+    "GTA 6 Ending"
    ],
    "claves": [
-    "RESTART",
-    "90 HOURS"
+    "JAIL",
+    "LUCIA",
+    "LIBERTY CITY"
    ],
-   "color": "#FFD400",
-   "picante": false,
+   "color": "#00E5FF",
+   "picante": true,
    "nota": 8,
-   "gancho": "I got you bro, I don't want you to miss any of the content.",
-   "origen": "https://www.twitch.tv/lacy/clip/OilyKawaiiSnoodDerp-tzsXCiXagywtBJNq"
+   "gancho": "Yeah, at least Lucia's free.",
+   "origen": "https://www.twitch.tv/lacy/clip/SmoothMotionlessTriangleAMPEnergy-AbNn610rDM2_oJTh"
   },
   {
-   "id": "lacy_2942722041_2415",
-   "key": "lacy",
-   "inicio": 2440.0,
-   "fin": 2474.9,
-   "titulo": "Lacy Claims He's Smarter Than The Whole World! 💀",
-   "texto_arriba": "HE EXPLAINS WHY OTHERS DO HIS LAUNDRY",
-   "acciones": [
-    {
-     "t": 15.0,
-     "texto": "TOP 0.0001%"
-    }
-   ],
-   "descripcion": "Lacy explains why he has people do everything for him: his genius needs to focus on important things.",
+   "id": "n3on_a4f32477-1d9_7955",
+   "key": "n3on",
+   "inicio": 7978.4,
+   "fin": 8000.5,
+   "titulo": "N3on Tries To Rob A Grandma In GTA 6! 💀",
+   "texto_arriba": "HE ROBS AN OLD LADY IN GTA 6",
+   "acciones": [],
+   "descripcion": "N3on decides to rob an old lady in GTA 6 and it does not go smoothly.",
    "tags": [
-    "Lacy",
-    "Twitch",
-    "Streamer"
+    "GTA6",
+    "N3on",
+    "GTA 6"
    ],
    "claves": [
-    "GENIUS",
-    "INTELLIGENCE",
-    "LAUNDRY"
+    "ROB",
+    "GRANDMA"
    ],
    "color": "#FFD400",
    "picante": false,
-   "nota": 8,
-   "gancho": "I capitalized off of everything in a very smart way.",
-   "origen": "https://www.twitch.tv/videos/2942722041?t=40m40s"
+   "nota": 9,
+   "gancho": "Come on, give me your money!",
+   "origen": "https://kick.com/n3on/clips/clip_01M832ZV7QV6D9Q1EA21VKTZBD"
   },
   {
-   "id": "asianjeff_2933231152_10462",
+   "id": "asianjeff_2933231152_5809",
    "key": "asianjeff",
-   "inicio": 10476.0,
-   "fin": 10511.2,
-   "titulo": "AsianJeff Goes From Fortnite To Fixing Sinks! 😭",
-   "texto_arriba": "HIS FIRST JOB IN GTA 6 IS A PLUMBER",
+   "inicio": 5825.4,
+   "fin": 5854.0,
+   "titulo": "AsianJeff Tries To Steal A Car And None Of Them Work! 💀",
+   "texto_arriba": "HE TRIES TO STEAL A CAR",
    "acciones": [
     {
-     "t": 21.0,
-     "texto": "DIRTY DISHES"
+     "t": 15,
+     "texto": "DOESN'T WORK"
     }
    ],
-   "descripcion": "AsianJeff takes a plumbing job in GTA 6 and gets mad at how dirty the house is.",
+   "descripcion": "AsianJeff tries to steal a car in GTA 6 but every single one fails.",
    "tags": [
     "GTA6",
     "AsianJeff",
-    "Twitch"
+    "GTA 6"
    ],
    "claves": [
-    "SINK",
-    "DISHES"
+    "STEAL",
+    "DOESN'T WORK"
    ],
    "color": "#FFD400",
    "picante": false,
    "nota": 7,
-   "gancho": "Sorry, sorry, sorry.",
-   "origen": "https://www.twitch.tv/asianjeff/clip/PlausibleMiniatureHerdWutFace-sX3jtguHX9HiwYAg"
+   "gancho": "good thing the cops aren't coming for me yet",
+   "origen": "https://www.twitch.tv/asianjeff/clip/EntertainingAmazingDurianTwitchRPG-OEHe_4VaGY3XLnRS"
   }
  ]
 }
