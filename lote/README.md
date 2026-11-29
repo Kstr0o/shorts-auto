@@ -292,7 +292,11 @@ Decorados con profundidad, monigote con volumen y camara que se mueve (`motor/tr
 `largos3d/`**; si no, se hace con el motor de siempre. El id va en `lote/cola_largos.json` o `lote/cola_auto.json` igual que hasta ahora,
 pasa por originalidad igual y todas las reglas de guion de este documento (ganchos, estructura, cierre en bucle, sonido) siguen valiendo.
 
-- **Que escribir en 3D:** de momento **un largo por semana con sus anzuelos** (piloto) hasta que el dueno diga de pasar todo. El resto, como siempre.
+- **Que escribir en 3D (pedido del dueno 29/11: "todo lo posible y asequible en 3D"):** por defecto **todo**: los largos de Historias Sin
+  Blanca y del Laboratorio con sus anzuelos, y los Shorts diarios cuya historia pase en los sitios de la tabla. Se deja en el motor de
+  siempre solo lo que no encaje: un video que necesite mas de 3-5 sitios propios, graficos que el 3D no tiene (mapas, cifras, contadores,
+  planos tecnicos de "como funciona") o un guion que no consiga pasar `validar` sin avisos. Orden si falta tiempo: primero los largos,
+  luego sus anzuelos, luego los Shorts diarios. En el resumen final di que videos van en 3D y cuales no y por que.
 - **Formato:** `motor/tres/LEEME.md` (tabla de sitios, camaras y marcas). Largo: `largos3d/hisNNN_en.json` o `largos3d/labNNN_es.json`;
   anzuelos `largos3d/hisNNN_s1_en.json`... con `"formato": "vertical"`; Short diario `largos3d/epNNN.json` con los dos idiomas.
 - **Sitios por canal:** Historias Sin Blanca y Broke Toons: dormitorio, salon, cocina, oficina, calle, cafeteria, tienda, hospital, clase,
