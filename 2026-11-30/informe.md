@@ -1,7 +1,7 @@
 # Informe de los canales 2026-11-30
 
 ## Historias Sin Blanca
-Suscriptores: 18. Videos: 42.
+Suscriptores: 20. Videos: 42.
 
 Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados):
 - Every screen on Earth shows a countdown. Except yours (Part 1) ⏳ [2026-11-19T12:00]: 1144 vistas, 80% visto, 12 likes, 0 compartidos, +1 subs
