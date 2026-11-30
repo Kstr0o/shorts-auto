@@ -2940,39 +2940,49 @@
  },
  "ep047": {
   "id": "ep047",
-  "fecha": "2026-11-25",
-  "titulo": "Day 32 of 100 to become a millionaire: a KARAOKE taxi on a bike 🎤",
-  "angulo": "taxi de karaoke en bicicleta: canta tan mal que los clientes pagan por bajarse",
+  "fecha": "2026-11-30",
+  "titulo": {
+   "es": "Día 33 de 100 para ser millonario: una PIRÁMIDE (su madre es la primera) 🔺",
+   "en": "Day 33 of 100 to become a millionaire: a PYRAMID SCHEME (his mom is recruit #1) 🔺"
+  },
+  "angulo": "Toni monta una estafa piramidal con una servilleta, recluta a su madre primero, y ella le obliga a devolver todo y pagar los aperitivos",
   "propios": [
    {
-    "video": "TONI_EN/TSiwagHdukY",
-    "titulo": "Day 5 of 100 to become a millionaire: DELIVERY guy with no bike 🍕 #shorts",
-    "parecido": 0.53
+    "video": "TONI_EN/Iwne3VF2yrA",
+    "titulo": "Day 1 of 100 to become a millionaire: selling AIR 💨 #shorts",
+    "parecido": 0.5
    },
    {
-    "video": "ep013",
-    "titulo": "Day 5 of 100 to become a millionaire: DELIVERY guy with no bike 🍕 #shorts",
-    "parecido": 0.53
+    "video": "ep001",
+    "titulo": "Day 1 of 100 to become a millionaire: selling AIR 💨 #shorts",
+    "parecido": 0.5
    },
    {
-    "video": "TONI_EN/3w_P336AlDI",
-    "titulo": "Day 15 of 100 to become a millionaire: BABYSITTING 👶 #shorts",
+    "video": "TONI_ES/liwcvA0lw9o",
+    "titulo": "Día 9 de 100 para ser millonario: su MARCA DE CAMISETAS 👕",
     "parecido": 0.46
    },
    {
-    "video": "TONI_EN/xhfG5Jn8xo0",
-    "titulo": "Day 11 of 100 to become a millionaire: a RESTAURANT 🍝 #shorts",
+    "video": "ep031",
+    "titulo": "Día 21 de 100 para ser millonario: un GIMNASIO sin pesas 🏋️",
     "parecido": 0.46
    },
    {
-    "video": "TONI_EN/ToCKxlAvaeo",
-    "titulo": "Day 10 of 100 to become a millionaire: SKYDIVING lessons 🪂",
+    "video": "ep041",
+    "titulo": "Día 28 de 100 para ser millonario: un PAYASO que no para de llorar 🤡",
     "parecido": 0.46
    }
   ],
   "fuera": {
+   "es": {
+    "q": "toni estafa piramidal madre",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   },
    "en": {
-    "q": "bike karaoke taxi funny",
+    "q": "pyramid scheme his mom funny",
     "resultados": 25,
     "casi_iguales": 0,
     "grandes_ultimo_ano": 0,
@@ -2983,19 +2993,30 @@
    "ninguno nuestro igual y pocos o ningun video casi igual fuera"
   ],
   "autocompletar": {
+   "es": [
+    "tony flores oficial"
+   ],
    "en": [
-    "taxi bicycle"
+    "pyramid scheme funny video",
+    "pyramid scheme parody"
    ]
   },
   "veredicto": "unico",
   "firma": [
+   "1",
    "100",
-   "32",
+   "33",
    "become",
-   "bike",
-   "karaoke",
+   "madre",
    "millionaire",
-   "taxi"
+   "millonario",
+   "mom",
+   "piramide",
+   "primera",
+   "pyramid",
+   "recruit",
+   "scheme",
+   "ser"
   ]
  },
  "ysi058": {
