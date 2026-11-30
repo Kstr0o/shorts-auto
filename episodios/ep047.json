@@ -1,0 +1,361 @@
+{
+ "n": 47,
+ "formato": "toni",
+ "tono_voz": "humor",
+ "titulo_fijo": {
+  "es": "DÍA 33: UNA PIRÁMIDE (SU MADRE, LA PRIMERA)",
+  "en": "DAY 33: A PYRAMID SCHEME (MOM IS RECRUIT #1)"
+ },
+ "titulo": {
+  "es": "Día 33 de 100 para ser millonario: una PIRÁMIDE (su madre es la primera) 🔺",
+  "en": "Day 33 of 100 to become a millionaire: a PYRAMID SCHEME (his mom is recruit #1) 🔺"
+ },
+ "descripcion": {
+  "es": "Toni debe 38€. Día 33: monta una pirámide con una servilleta y recluta primero a su madre. Sale fatal.\nLas estafas piramidales son estafas de verdad. Esto es ficción.\n\nSerie de humor y ficción. No es asesoramiento financiero.\n#humor #animacion",
+  "en": "Toni owes $38. Day 33: he starts a pyramid scheme on a napkin and recruits his mom first. It goes badly.\nPyramid schemes are real scams. This is fiction.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "es": [
+   "humor",
+   "animacion",
+   "toni",
+   "dinero",
+   "piramide"
+  ],
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "pyramid scheme"
+  ]
+ },
+ "originalidad": "Pirámide dibujada en una servilleta con su madre como primera reclutada, que le obliga a devolver todo: es una parodia con fracaso claro, no una explicación del esquema.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 46,
+  "descartados": [
+   "Toni's mom is about to find out who's at the top.",
+   "Never recruit your own mother."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "🔺 PIRÁMIDE",
+      "en": "🔺 PYRAMID"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "es": "Día 33. Toni monta una pirámide. Su primera reclutada: su madre.",
+    "en": "Day 33. Toni starts a pyramid scheme. Recruit number one: his mom."
+   },
+   "destacar": {
+    "es": [
+     "33.",
+     "madre."
+    ],
+    "en": [
+     "33.",
+     "mom."
+    ]
+   }
+  },
+  {
+   "fondo": "rayos",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 540
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "5 €",
+      "en": "$5"
+     },
+     "etiqueta": {
+      "es": "ENTRADA",
+      "en": "ENTRY FEE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "La entrada cuesta cinco euros. La pirámide es un dibujo en una servilleta.",
+    "en": "Entry fee: five bucks. The pyramid is a drawing on a napkin."
+   },
+   "destacar": {
+    "es": [
+     "cinco",
+     "servilleta."
+    ],
+    "en": [
+     "five",
+     "napkin."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 300
+    },
+    {
+     "n": "madre",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "+5 €",
+      "en": "+$5"
+     },
+     "etiqueta": {
+      "es": "MADRE PAGA",
+      "en": "MOM PAYS"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Mamá paga cinco. Él promete diez por cada amiga que traiga.",
+    "en": "Mom pays five. He promises ten for every friend she brings."
+   },
+   "destacar": {
+    "es": [
+     "cinco.",
+     "diez"
+    ],
+    "en": [
+     "five.",
+     "ten"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "arriba",
+     "x": 300
+    },
+    {
+     "n": "madre",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "+15 €",
+      "en": "+$15"
+     },
+     "etiqueta": {
+      "es": "3 AMIGAS",
+      "en": "3 FRIENDS"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "¿QUÉ HACE TONI MAÑANA?",
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "es": "Trae a tres amigas. Quince euros más. Toni se siente millonario.",
+    "en": "She brings three friends. Fifteen more dollars. Toni feels like a billionaire."
+   },
+   "destacar": {
+    "es": [
+     "tres",
+     "millonario."
+    ],
+    "en": [
+     "three",
+     "billionaire."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 300,
+     "sudor": true
+    },
+    {
+     "n": "madre",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "¿QUIÉN ESTÁ ARRIBA?",
+      "en": "WHO'S AT THE TOP?"
+     },
+     "y": 560,
+     "tam": 100,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "es": "Entonces mamá pregunta: ¿quién está arriba? Toni. Solo Toni.",
+    "en": "Then Mom asks one thing: who's at the top? Toni. Only Toni."
+   },
+   "destacar": {
+    "es": [
+     "arriba?",
+     "Solo"
+    ],
+    "en": [
+     "top?",
+     "Only"
+    ]
+   }
+  },
+  {
+   "fondo": "rayos_rojo",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 300
+    },
+    {
+     "n": "madre",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "-20 €",
+      "en": "-$20"
+     },
+     "etiqueta": {
+      "es": "DEVOLUCIONES",
+      "en": "REFUNDS"
+     },
+     "color": "#e63946",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Mamá le hace devolver todo y pagar veinte por los aperitivos que sirvió.",
+    "en": "Mom makes him refund everyone, plus twenty for the snacks she served."
+   },
+   "destacar": {
+    "es": [
+     "devolver",
+     "veinte"
+    ],
+    "en": [
+     "refund",
+     "twenty"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "-58 €",
+      "en": "-$58"
+     },
+     "etiqueta": {
+      "es": "BALANCE DÍA 33",
+      "en": "DAY 33 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Ahora debe 58. La pirámide tenía una planta y una madre muy enfadada.",
+    "en": "He owes 58 now. The pyramid had one floor, and an angry mom."
+   },
+   "destacar": {
+    "es": [
+     "58.",
+     "enfadada."
+    ],
+    "en": [
+     "58",
+     "angry"
+    ]
+   }
+  }
+ ],
+ "idea_de": {
+  "usuario": "@Livi384",
+  "comentario": "Day two of asking for pyramid scheme"
+ }
+}
