@@ -53,3 +53,39 @@ Encajan con nuestros datos: el bucle de las 3:07 de HSB (1.005 vistas), los impe
 | Mad Maybe | "Why your [parte del cuerpo]..." en menos de 20 s | frente a how/why (~1.000, 74 %) |
 
 Sin cambiar de nicho, originalidad.yml antes de cada guion y sin tocar lo programado.
+
+## Semana 23-29/11/2026 (datos por API del 30/11)
+
+Suscriptores: 107 (Laboratorio 64, Historias Sin Blanca 18, Mad Maybe 16, Broke Toons 9), +27 en la semana. Vistas de los videos de la semana: unas 30.000 (la anterior unas 46.000). Acumuladas: unas 97.100.
+
+| Tipo | Videos | Mediana 24 h | % visto | Likes/100 | Subs | Comentarios |
+| --- | --- | --- | --- | --- | --- | --- |
+| Lab mapas/reparto | 3 | 1.025 | 46 | 1,1 | 2 | 0 |
+| Lab Y si | 13 | 965 | 68 | 1,8 | 16 | 2 |
+| MM what if | 10 | 945 | 70 | 1,7 | 4 | 4 |
+| MM how/why | 2 | 384 | 56 | 1,5 | 0 | 0 |
+| HSB Dia N ES | 4 | 197 | 57 | 1,4 | 0 | 2 |
+| BT Dia N EN | 13 | 96 | 55 | 1,5 | 1 | 0 |
+| HSB historias EN (22-25 s, bus/bucle) | 5 | 64 | 63 | 0,9 | 0 | 1 |
+| Largos de mas de 60 s | 4 | 3 | 10 | | 0 | 0 |
+
+### Conclusiones
+
+- Laboratorio y los what if de Mad Maybe siguen estables (~950-1.000 a 24 h). Los mapas de reparto/imperios se mantienen arriba.
+- HSB cae: las historias del autobus/bucle de 22-25 s tienen mediana de 64 (la semana pasada, las historias de ~30 s rondaban 950). Hay 2 aciertos (536 y 973). La prueba de 15-25 s no sale bien en HSB, pero la muestra es pequena y se mezcla con el cambio de serie.
+- Broke Toons: segunda semana floja seguida (mediana 96). La prueba "When you..." aun no se ha hecho.
+- Los largos de mas de 60 s fracasan otra vez (4 videos, 2-33 vistas): van 6 de 6.
+- Franjas: EN 00:00 (393) frente a 15:00 (185), segunda semana con la misma tendencia. ES 20:30 (965) frente a 13:00 (819).
+- Siguen sin probarse: "When you" en BT, "Why your [parte del cuerpo]" en MM y Y si de 15-25 s en Lab/MM.
+
+### Cambios propuestos
+
+1. Dejar de hacer videos de mas de 60 s en todos los canales.
+2. HSB: volver a historias de ~30 s con premisa fuerte. El bucle sirve como tema, pero no la duracion de 22-25 s.
+3. Broke Toons: lanzar ya la prueba "When you..." (3-4 videos), ya que el Dia N lleva 2 semanas flojo. Se decide el 7/12.
+4. Mad Maybe: mas what if; probar 2 "Why your..." en lugar de how/why de objetos.
+5. Ingles: dar prioridad a la franja de 00:00 frente a la de 15:00.
+
+### Monetizacion
+
+107 de 1.000 subs y unas 97.100 de 10 M vistas (20 M desde el 1/2/2027). Al ritmo actual (+27 subs a la semana) faltan unas 33 semanas para los subs. Las vistas siguen muy lejos.
