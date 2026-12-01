@@ -2,10 +2,6 @@
 
 | Sale (Madrid) | Streamer | Campana | Titulo | Enlace |
 |---|---|---|---|---|
-| Tue 24/11 16:30 | N3on | - | N3on Finds His New Lucia And Gets Heartbroken! 💀 | https://youtube.com/shorts/aVk9D_36H08 |
-| Tue 24/11 18:00 | Lacy | Lacy | Lacy Counts Down The Release Of GTA 6 Live! 😱 | https://youtube.com/shorts/7PaFZPw1ETo |
-| Tue 24/11 19:30 | AsianJeff | AsianJeff | AsianJeff Thinks She Likes Him, Ends Up Fixing A Sink! 😭 | https://youtube.com/shorts/-W090hOlE50 |
-| Tue 24/11 21:00 | N3on | - | N3on Robs A Store In GTA 6 And It Goes Wrong! 😭 | https://youtube.com/shorts/0BrmuYfeYP0 |
 | Wed 25/11 12:00 | N3on | - | N3on Gets A Surprise Dance In GTA 6! 😳 | https://youtube.com/shorts/lwFONMHbtSc |
 | Wed 25/11 13:30 | Kai Cenat | Kai Cenat | Kai Cenat Can't Get Speed To Call His Car! 😭 | https://youtube.com/shorts/2a_bn1JYfsQ |
 | Wed 25/11 15:00 | Lacy | Lacy | Lacy Gets Way Too Curious About Jason In GTA 6! 💀 | https://youtube.com/shorts/HeDK7Cj7lYI |
@@ -42,3 +38,7 @@
 | Tue 01/12 15:00 | Kai Cenat | Kai Cenat | Kai Cenat Plans His Next Crazy GTA 6 Challenge! 😭 | https://youtube.com/shorts/V1WCLkn43FQ |
 | Tue 01/12 16:30 | AsianJeff | AsianJeff | AsianJeff Says Lucia Lifts More Than His Ex! 😭 | https://youtube.com/shorts/uRYzAwr-lZQ |
 | Tue 01/12 18:00 | Lacy | Lacy | Lacy Gets Way Too Hyped At The GTA 6 Gym! 😭 | https://youtube.com/shorts/f3sZm5JSVbM |
+| Wed 02/12 12:00 | Kai Cenat | Kai Cenat | Kai Cenat Loses The Bag In GTA 6 Vs Speed! 💀 | https://youtube.com/shorts/h-_7kgye78s |
+| Wed 02/12 13:30 | AsianJeff | AsianJeff | AsianJeff Gets Threatened By An Angry Homeowner! 😭 | https://youtube.com/shorts/md7T2zHVH54 |
+| Wed 02/12 15:00 | Kai Cenat | Kai Cenat | Kai Cenat Kicks A Witness For Calling The Cops! 😭 | https://youtube.com/shorts/wrulhRFWwak |
+| Wed 02/12 16:30 | Kai Cenat | Kai Cenat | Kai Cenat Promises A Win And Loses All His Money! 💀 | https://youtube.com/shorts/exMGyFUAW7o |
