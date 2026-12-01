@@ -1,0 +1,194 @@
+{
+ "id": "his028_s4_en",
+ "formato": "vertical",
+ "idioma": "en",
+ "tono_voz": "drama",
+ "hud": "DAY",
+ "titulo": "Six People Got Off the Bus. The Seventh Went Back In 🌉",
+ "descripcion": "What happened on the bridge at 7:14.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "new body every day",
+  "animated story",
+  "mystery story"
+ ],
+ "originalidad": "The rescue told as the origin of the chat.",
+ "gancho": {
+  "formula": "resultado-ajeno",
+  "nota": 0,
+  "descartados": [
+   "The bus hung over the river.",
+   "Seven fourteen on the bridge."
+  ]
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "TESS": {
+   "color": "#2a5a8a",
+   "halo": "#f4c233",
+   "pelo": "coleta",
+   "peloColor": "#c8a050"
+  },
+  "KAI": {
+   "color": "#e04a6a",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "peloColor": "#1a1a1a",
+   "k": 0.95
+  },
+  "OWEN": {
+   "color": "#8a8a7a",
+   "halo": "#ffd27a",
+   "pelo": "corto",
+   "peloColor": "#e8e8e8",
+   "k": 0.95
+  },
+  "DOC": {
+   "color": "#f0f0f4",
+   "halo": "#3de0ff",
+   "pelo": "coleta",
+   "peloColor": "#2a1a10",
+   "gabardina": true
+  },
+  "JUNE": {
+   "color": "#7a5ac8",
+   "halo": "#ff7a2e",
+   "pelo": "coleta"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "tension",
+   "texto": "Six people got out of the bus. The seventh went back in.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "arriba",
+     "e": "serio"
+    },
+    {
+     "id": "KAI",
+     "en": "acera",
+     "pose": "caido",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "lejos"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "tension",
+   "texto": "Three years ago, at seven fourteen, a truck hits the bus on a bridge.",
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "lejos"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "tension",
+   "texto": "It hangs over the river. One passenger opens the back door and pulls people out.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "arriba",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "lejos"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "tension",
+   "texto": "The kid. The old man. The driver. Three more.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "farola",
+     "pose": "arriba",
+     "e": "serio"
+    },
+    {
+     "id": "TESS",
+     "en": "lejos",
+     "pose": "caido",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "triste",
+   "texto": "Then the railing gives way. That passenger was you.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "farola",
+     "pose": "caido",
+     "e": "triste"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "lejos"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "calido",
+   "texto": "Now you wake up inside them, one by one. Because six people got out of the bus.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "caido"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  }
+ ]
+}

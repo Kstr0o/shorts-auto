@@ -1,0 +1,284 @@
+{
+ "id": "lab021_s3_es",
+ "formato": "vertical",
+ "idioma": "es",
+ "tono_voz": "misterio",
+ "hud": "DÍA",
+ "titulo": "Se arrodillaron delante del enemigo a propósito 🛡️",
+ "descripcion": "Partia, 36 a. C.: los romanos de Marco Antonio se arrodillaron en tortuga y los partos creyeron que se rendían. Lo cuenta Plutarco.\n\nVídeo completo: {enlace_largo}\n\n#historia #roma",
+ "tags": [
+  "tortuga romana",
+  "testudo",
+  "partos",
+  "marco antonio",
+  "plutarco"
+ ],
+ "originalidad": "El engaño de la tortuga arrodillada contado desde dentro de la fila, un uso de la formación que casi nadie cuenta.",
+ "gancho": {
+  "formula": "contrario",
+  "nota": 0,
+  "descartados": [
+   "El engaño más raro de las legiones romanas.",
+   "¿Por qué se arrodillaban los romanos?"
+  ]
+ },
+ "reparto": {
+  "TU": {
+   "color": "#c8221f",
+   "halo": "#f4c233"
+  },
+  "MARCO": {
+   "color": "#b5452f",
+   "halo": "#ffd27a",
+   "pelo": "corto"
+  },
+  "CENT": {
+   "color": "#8a1414",
+   "halo": "#ff3d2e",
+   "pelo": "sombrero",
+   "k": 1.1
+  },
+  "ENEM": {
+   "color": "#3d61a8",
+   "halo": "#3de0ff",
+   "pelo": "corto"
+  },
+  "DOC": {
+   "color": "#e8e8f0",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "gabardina": true
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 420,
+   "texto": "Miles de romanos se arrodillan delante del enemigo. Es una trampa.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": [
+      0,
+      22,
+      3.142
+     ],
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 420,
+     "filas": 7,
+     "en": [
+      0,
+      26,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "frente"
+    }
+   ],
+   "suelo": "arena"
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 420,
+   "texto": "Partia, año treinta y seis antes de Cristo. Llevan días bajo las flechas de jinetes que nunca se acercan.",
+   "tropas": [
+    {
+     "n": 200,
+     "filas": 3,
+     "en": [
+      -20,
+      -20,
+      1.2
+     ],
+     "color": "#3d61a8",
+     "monta": true,
+     "escudo": false,
+     "avanza": 5
+    }
+   ],
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "lado"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 420,
+   "texto": "Desde la colina, los partos ven a todos de rodillas y piensan: se rinden.",
+   "quien": [
+    {
+     "id": "ENEM",
+     "en": "colina",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:ENEM"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 420,
+   "texto": "Guardan los arcos y bajan con lanzas a rematarlos de cerca.",
+   "tropas": [
+    {
+     "n": 300,
+     "filas": 4,
+     "en": [
+      0,
+      -10,
+      0
+     ],
+     "color": "#3d61a8",
+     "monta": true,
+     "escudo": false,
+     "avanza": 4,
+     "carga": true
+    },
+    {
+     "n": 420,
+     "filas": 7,
+     "en": [
+      0,
+      26,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "lado"
+    },
+    {
+     "cam": "frente"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 420,
+   "texto": "Entonces la tortuga entera se pone de pie con un grito.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": [
+      0,
+      22,
+      3.142
+     ],
+     "pose": "arriba",
+     "e": "serio"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 420,
+     "filas": 7,
+     "en": [
+      0,
+      26,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "avanza": 2,
+     "carga": true
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "lado"
+    }
+   ],
+   "musica": "epico",
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 420,
+   "texto": "Plutarco cuenta que pusieron en fuga a los partos. Por eso, si ves a un romano de rodillas, no te acerques.",
+   "tropas": [
+    {
+     "n": 420,
+     "filas": 7,
+     "en": [
+      0,
+      18,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "avanza": 2
+    },
+    {
+     "n": 300,
+     "filas": 4,
+     "en": [
+      0,
+      -6,
+      3.142
+     ],
+     "color": "#3d61a8",
+     "monta": true,
+     "escudo": false,
+     "avanza": 5,
+     "caidos": 0.15
+    }
+   ],
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "frente"
+    },
+    {
+     "cam": "lado"
+    }
+   ]
+  }
+ ]
+}

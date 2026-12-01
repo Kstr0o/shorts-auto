@@ -1,0 +1,321 @@
+{
+ "n": 49,
+ "formato": "toni",
+ "tono_voz": "humor",
+ "titulo_fijo": {
+  "es": "DÍA 35: DETECTIVE DE MASCOTAS",
+  "en": "DAY 35: A PET DETECTIVE"
+ },
+ "titulo": {
+  "es": "Día 35 de 100 para ser millonario: DETECTIVE de mascotas (la única perdida es la suya) 🐈",
+  "en": "Day 35 of 100 to become a millionaire: a PET DETECTIVE (the only lost pet is his) 🐈"
+ },
+ "descripcion": {
+  "es": "Toni debe 51€. Día 35: abre una agencia de detectives de mascotas. El único caso es su propio gato.\n\nSerie de humor y ficción. No es asesoramiento financiero.\n#humor #animacion",
+  "en": "Toni owes $51. Day 35: he opens a pet detective agency. The only case is his own cat.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "es": [
+   "humor",
+   "animacion",
+   "toni",
+   "dinero",
+   "detective"
+  ],
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "pet detective"
+  ]
+ },
+ "originalidad": "Toni monta una agencia de mascotas perdidas y el único caso es su propio gato escondido en su cuarto: humor de fracaso con giro propio.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 49
+ },
+ "escenas": [
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "🔍 DETECTIVE",
+      "en": "🔍 DETECTIVE"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "es": "Día 35. Toni es detective de mascotas. Primer caso: su propio gato.",
+    "en": "Day 35. Toni is a pet detective. First case: his own cat."
+   },
+   "destacar": {
+    "es": [
+     "35.",
+     "gato."
+    ],
+    "en": [
+     "35.",
+     "cat."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "-3 €",
+      "en": "-$3"
+     },
+     "etiqueta": {
+      "es": "CARTELES",
+      "en": "POSTERS"
+     },
+     "color": "#e63946",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Imprime carteles por todo el barrio. Tres euros. Recompensa: diez.",
+    "en": "He prints posters all over the block. Three dollars. Reward: ten."
+   },
+   "destacar": {
+    "es": [
+     "Tres",
+     "diez."
+    ],
+    "en": [
+     "Three",
+     "ten."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "movil",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "SE BUSCA 🐈",
+      "en": "MISSING 🐈"
+     },
+     "y": 650,
+     "tam": 100,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "¿QUÉ HACE TONI MAÑANA?",
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "es": "Busca toda la noche. Debajo de coches. En la papelera. Nada.",
+    "en": "He searches all night. Under cars. In the trash. Nothing."
+   },
+   "destacar": {
+    "es": [
+     "noche.",
+     "Nada."
+    ],
+    "en": [
+     "night.",
+     "Nothing."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "arriba",
+     "x": 300
+    },
+    {
+     "n": "colega",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    }
+   ],
+   "objetos": [],
+   "texto": {
+    "es": "Por la mañana llama su colega. El gato está en su cama. La de Toni.",
+    "en": "In the morning his friend calls. The cat is on his bed. Toni's bed."
+   },
+   "destacar": {
+    "es": [
+     "colega.",
+     "cama."
+    ],
+    "en": [
+     "friend",
+     "bed."
+    ]
+   }
+  },
+  {
+   "fondo": "rayos_rojo",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 300
+    },
+    {
+     "n": "colega",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "-10 €",
+      "en": "-$10"
+     },
+     "etiqueta": {
+      "es": "RECOMPENSA",
+      "en": "REWARD"
+     },
+     "color": "#e63946",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "El colega lo encontró, así que cobra la recompensa. Diez euros.",
+    "en": "His friend found it, so his friend gets the reward. Ten dollars."
+   },
+   "destacar": {
+    "es": [
+     "recompensa.",
+     "Diez"
+    ],
+    "en": [
+     "reward.",
+     "Ten"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "enfadado",
+     "pose": "cruzado",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "CASO CERRADO",
+      "en": "CASE CLOSED"
+     },
+     "y": 650,
+     "tam": 100,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "es": "El gato nunca salió del cuarto. Llevaba dos días durmiendo encima del portátil.",
+    "en": "The cat never left the room. It slept on his laptop for two days."
+   },
+   "destacar": {
+    "es": [
+     "cuarto.",
+     "portátil."
+    ],
+    "en": [
+     "room.",
+     "laptop"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "-64 €",
+      "en": "-$64"
+     },
+     "etiqueta": {
+      "es": "BALANCE DÍA 35",
+      "en": "DAY 35 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Ahora debe 64. La agencia tiene un caso resuelto y cero clientes.",
+    "en": "He owes 64 now. The agency has one solved case and zero clients."
+   },
+   "destacar": {
+    "es": [
+     "64.",
+     "cero"
+    ],
+    "en": [
+     "64",
+     "zero"
+    ]
+   }
+  }
+ ]
+}

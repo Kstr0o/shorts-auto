@@ -1,0 +1,446 @@
+{
+ "n": 112,
+ "serie": "ysi",
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "energia",
+ "musica": "asombro",
+ "titulo": {
+  "es": "¿Y si tu ciudad entera tuviera que mudarse 3 kilómetros? 🏘️",
+  "en": "What if your whole town had to move 3 km away? 🏘️"
+ },
+ "descripcion": {
+  "es": "Kiruna, Suecia: la mina de hierro que da vida a la ciudad está agrietando el suelo bajo ella. Así que están trasladando la ciudad entera unos 3 kilómetros, con casas e iglesia incluidas.\n\nVídeo divulgativo.\n\n#curiosidades #geografia",
+  "en": "Kiruna, Sweden: the iron mine that keeps the town alive is cracking the ground beneath it. So they're moving the whole town about 3 km, houses and church included.\n\nScience explainer.\n\n#science #geography"
+ },
+ "tags": {
+  "es": [
+   "kiruna",
+   "ciudad que se muda",
+   "suecia",
+   "mina de hierro"
+  ],
+  "en": [
+   "kiruna",
+   "town moving",
+   "sweden",
+   "iron mine"
+  ]
+ },
+ "originalidad": "La mudanza de Kiruna contada como si fuera tu casa la que viaja por la carretera, con la iglesia de madera como prueba final.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Tu casa viaja por la carretera en un camión.",
+   "Esta ciudad se está mudando entera."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "camion",
+     "x": 540,
+     "y": 1300
+    },
+    {
+     "t": "casa",
+     "x": 540,
+     "y": 1050,
+     "escala": 0.8
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 200,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "3 KILÓMETROS",
+      "en": "3 KILOMETERS"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    },
+    {
+     "t": "hud",
+     "texto": {
+      "es": "KIRUNA · SUECIA",
+      "en": "KIRUNA · SWEDEN"
+     },
+     "fija": true,
+     "y": 440
+    }
+   ],
+   "texto": {
+    "es": "¿Y si tu ciudad entera tuviera que mudarse tres kilómetros?",
+    "en": "What if your whole town had to move 3 km away?"
+   },
+   "destacar": {
+    "es": [
+     "tuviera",
+     "kilómetros?"
+    ],
+    "en": [
+     "3",
+     "away?"
+    ]
+   },
+   "dibujo": "La casa del prota encima de un camión por la carretera.",
+   "cam": {
+    "z": [
+     1.0,
+     1.12
+    ]
+   }
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "tarde"
+    },
+    {
+     "t": "casa",
+     "x": 350,
+     "y": 1300
+    },
+    {
+     "t": "casa",
+     "x": 760,
+     "y": 1300
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "❄️",
+     "x": 820,
+     "y": 700,
+     "tam": 120,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "es": "En Kiruna, en Suecia, está pasando ahora.",
+    "en": "In Kiruna, Sweden, it's happening right now."
+   },
+   "destacar": {
+    "es": [
+     "pasando",
+     "ahora."
+    ],
+    "en": [
+     "happening",
+     "now."
+    ]
+   },
+   "dibujo": "El prota en una calle nevada con casas de colores."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "oficina",
+     "hora": "noche"
+    },
+    {
+     "t": "objeto",
+     "e": "⛏️",
+     "x": 540,
+     "y": 950,
+     "tam": 200,
+     "anim": "quieto"
+    },
+    {
+     "t": "persona",
+     "x": 300,
+     "y": 1400,
+     "color": "amarillo"
+    }
+   ],
+   "texto": {
+    "es": "Debajo hay una mina de hierro enorme. Da trabajo a casi todos.",
+    "en": "Underneath is a huge iron mine. It employs almost everyone."
+   },
+   "destacar": {
+    "es": [
+     "trabajo",
+     "todos."
+    ],
+    "en": [
+     "Underneath",
+     "everyone."
+    ]
+   },
+   "dibujo": "Corte del suelo: la mina bajo la ciudad con un minero picando."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "grieta",
+     "x": 540,
+     "y": 1250
+    },
+    {
+     "t": "casa",
+     "x": 760,
+     "y": 1300
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 300,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "miedo"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿TE MUDARÍAS?",
+      "en": "WOULD YOU MOVE?"
+     },
+     "y": 1540,
+     "tam": 60,
+     "fija": true,
+     "en": 0.25
+    }
+   ],
+   "texto": {
+    "es": "Pero cuanto más cavan, más se agrieta el suelo de la ciudad.",
+    "en": "But the deeper they dig, the more the town's ground cracks."
+   },
+   "destacar": {
+    "es": [
+     "agrieta",
+     "ciudad."
+    ],
+    "en": [
+     "deeper",
+     "cracks."
+    ]
+   },
+   "dibujo": "Grietas que avanzan hacia la casa del prota."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "camion",
+     "x": 540,
+     "y": 1300
+    },
+    {
+     "t": "casa",
+     "x": 540,
+     "y": 1050,
+     "escala": 0.8
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "CASA EN CAMIÓN",
+      "en": "HOUSE ON A TRUCK"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "turquesa",
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Así que mueven la ciudad. Algunas casas, en camiones, enteras.",
+    "en": "So they're moving the town. Some houses go whole, on trucks."
+   },
+   "destacar": {
+    "es": [
+     "camiones,",
+     "enteras."
+    ],
+    "en": [
+     "they're",
+     "trucks."
+    ]
+   },
+   "dibujo": "Un camión lleva una casa entera por la carretera."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "tarde"
+    },
+    {
+     "t": "objeto",
+     "e": "⛪",
+     "x": 540,
+     "y": 950,
+     "tam": 240,
+     "anim": "bote"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 250,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 5,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 900,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true,
+     "suf": {
+      "es": " km",
+      "en": " km"
+     }
+    }
+   ],
+   "texto": {
+    "es": "La iglesia de madera de 1912 viajó así, a paso de hombre.",
+    "en": "The 1912 wooden church traveled that way, at walking pace."
+   },
+   "destacar": {
+    "es": [
+     "1912",
+     "hombre."
+    ],
+    "en": [
+     "1912",
+     "pace."
+    ]
+   },
+   "dibujo": "Una iglesia de madera sobre un camión y el prota andando al lado."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "noche"
+    },
+    {
+     "t": "casa",
+     "x": 760,
+     "y": 1300
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 380,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "triste",
+     "lleva": "📦"
+    }
+   ],
+   "texto": {
+    "es": "El centro nuevo se construye al lado. El viejo se vacía calle a calle.",
+    "en": "The new center is built nearby. The old one empties street by street."
+   },
+   "destacar": {
+    "es": [
+     "construye",
+     "calle."
+    ],
+    "en": [
+     "empties",
+     "street."
+    ]
+   },
+   "dibujo": "Una calle vacía con casas cerradas y el prota yéndose con una caja."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "saluda",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🛏️",
+     "x": 820,
+     "y": 1150,
+     "tam": 140,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "Imagina despertar en tu misma cama, pero tres kilómetros más allá.",
+    "en": "Imagine waking up in the same bed, but three kilometers away."
+   },
+   "destacar": {
+    "es": [
+     "kilómetros",
+     "allá."
+    ],
+    "en": [
+     "kilometers",
+     "away."
+    ]
+   },
+   "dibujo": "El prota en su cama mirando por la ventana un paisaje distinto."
+  }
+ ]
+}

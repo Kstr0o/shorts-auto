@@ -1,0 +1,325 @@
+{
+ "n": 59,
+ "formato": "toni",
+ "tono_voz": "humor",
+ "titulo_fijo": {
+  "es": "DÍA 44: ENVOLVER REGALOS CON PERIÓDICO",
+  "en": "DAY 44: GIFT WRAPPING WITH NEWSPAPER"
+ },
+ "titulo": {
+  "es": "Día 44 de 100 para ser millonario: ENVUELVE regalos con periódico viejo 🎁",
+  "en": "Day 44 of 100 to become a millionaire: GIFT WRAPPING with newspaper 🎁"
+ },
+ "descripcion": {
+  "es": "Toni debe 49€. Día 44: envuelve regalos con periódicos viejos. Un titular arruina una sorpresa.\n\nSerie de humor y ficción. No es asesoramiento financiero.\n#humor #animacion",
+  "en": "Toni owes $49. Day 44: he wraps gifts in old newspaper. One headline ruins a surprise.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "es": [
+   "humor",
+   "animacion",
+   "toni",
+   "dinero",
+   "envolver regalos"
+  ],
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "gift wrapping"
+  ]
+ },
+ "originalidad": "Toni envuelve regalos de Navidad con periódicos viejos y un titular desvela la sorpresa: chiste propio con fracaso, no un tutorial.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 49
+ },
+ "escenas": [
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "🎁 ENVUELVO",
+      "en": "🎁 GIFT WRAP"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "es": "Día 44. Toni envuelve regalos. El papel es periódico del año pasado.",
+    "en": "Day 44. Toni wraps gifts. The paper is last year's newspaper."
+   },
+   "destacar": {
+    "es": [
+     "44.",
+     "periódico"
+    ],
+    "en": [
+     "44.",
+     "newspaper."
+    ]
+   }
+  },
+  {
+   "fondo": "rayos",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 540
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "2 €",
+      "en": "$2"
+     },
+     "etiqueta": {
+      "es": "POR REGALO",
+      "en": "PER GIFT"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Dos euros por regalo. Lazo hecho con cordones de zapato.",
+    "en": "Two dollars a gift. Bows made from shoelaces."
+   },
+   "destacar": {
+    "es": [
+     "Dos",
+     "zapato."
+    ],
+    "en": [
+     "Two",
+     "shoelaces."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "+16 €",
+      "en": "+$16"
+     },
+     "etiqueta": {
+      "es": "8 REGALOS",
+      "en": "8 GIFTS"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Envuelve ocho. Dieciséis euros. Le sobran cordones.",
+    "en": "He wraps eight. Sixteen dollars. Plenty of shoelaces left."
+   },
+   "destacar": {
+    "es": [
+     "ocho.",
+     "Dieciséis"
+    ],
+    "en": [
+     "eight.",
+     "Sixteen"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "arriba",
+     "x": 300
+    },
+    {
+     "n": "colega",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "📰 BICIS A MITAD DE PRECIO",
+      "en": "📰 BIKES HALF PRICE"
+     },
+     "y": 650,
+     "tam": 80,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "¿QUÉ HACE TONI MAÑANA?",
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "es": "Pero en un regalo el titular dice: bicis a mitad de precio. Es una bici.",
+    "en": "But one gift's headline says: bikes half price. It's a bike."
+   },
+   "destacar": {
+    "es": [
+     "titular",
+     "bici."
+    ],
+    "en": [
+     "headline",
+     "bike."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 300,
+     "sudor": true
+    },
+    {
+     "n": "colega",
+     "expr": "enfadado",
+     "pose": "cruzado",
+     "x": 790,
+     "girar": true
+    }
+   ],
+   "objetos": [],
+   "texto": {
+    "es": "El hermano pequeño de su colega lo lee. Adiós sorpresa.",
+    "en": "His friend's little brother reads it. Surprise over."
+   },
+   "destacar": {
+    "es": [
+     "pequeño",
+     "sorpresa."
+    ],
+    "en": [
+     "brother",
+     "Surprise"
+    ]
+   }
+  },
+  {
+   "fondo": "rayos_rojo",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "-8 €",
+      "en": "-$8"
+     },
+     "etiqueta": {
+      "es": "DEVOLVER + PAPEL",
+      "en": "REFUND + PAPER"
+     },
+     "color": "#e63946",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Devuelve dos euros y gasta seis en papel de verdad para todos.",
+    "en": "He refunds two dollars and spends six on real paper for everyone."
+   },
+   "destacar": {
+    "es": [
+     "dos",
+     "seis"
+    ],
+    "en": [
+     "two",
+     "six"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "-41 €",
+      "en": "-$41"
+     },
+     "etiqueta": {
+      "es": "BALANCE DÍA 44",
+      "en": "DAY 44 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Ahora debe 41. Envuelve su propio regalo con el mismo periódico. Ya sabe lo que es.",
+    "en": "He owes 41 now. He wraps his own present in the same paper. He already knows what it is."
+   },
+   "destacar": {
+    "es": [
+     "41.",
+     "periódico."
+    ],
+    "en": [
+     "41",
+     "paper."
+    ]
+   }
+  }
+ ]
+}

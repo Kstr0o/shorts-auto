@@ -1,0 +1,202 @@
+{
+ "id": "his028_s3_en",
+ "formato": "vertical",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "titulo": "I Walked Down the Hospital Hall and Found My Own Body 🏥",
+ "descripcion": "Room 409.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "new body every day",
+  "animated story",
+  "mystery story"
+ ],
+ "originalidad": "Finding your own body in a coma while you are inside a visitor's body.",
+ "gancho": {
+  "formula": "revelacion",
+  "nota": 0,
+  "descartados": [
+   "Room 409.",
+   "Six strangers visited me for three years."
+  ]
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "TESS": {
+   "color": "#2a5a8a",
+   "halo": "#f4c233",
+   "pelo": "coleta",
+   "peloColor": "#c8a050"
+  },
+  "KAI": {
+   "color": "#e04a6a",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "peloColor": "#1a1a1a",
+   "k": 0.95
+  },
+  "OWEN": {
+   "color": "#8a8a7a",
+   "halo": "#ffd27a",
+   "pelo": "corto",
+   "peloColor": "#e8e8e8",
+   "k": 0.95
+  },
+  "DOC": {
+   "color": "#f0f0f4",
+   "halo": "#3de0ff",
+   "pelo": "coleta",
+   "peloColor": "#2a1a10",
+   "gabardina": true
+  },
+  "JUNE": {
+   "color": "#7a5ac8",
+   "halo": "#ff7a2e",
+   "pelo": "coleta"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 3,
+   "texto": "I woke up in a hospital and walked down the hall to my own body.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "puerta",
+     "pose": "andar",
+     "e": "preocupado",
+     "vel": 0.4
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "Today I'm an old man named Owen.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "A napkin said: room four-oh-nine.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "cama",
+     "pose": "sentado",
+     "objeto": "papel",
+     "e": "pensar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "In the bed, with tubes in its nose, is me. In a coma. For three years.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    },
+    {
+     "id": "OWEN",
+     "en": "pie",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 3,
+   "texto": "Six strangers have visited me every day.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "silla",
+     "pose": "sentado",
+     "objeto": "papel",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "And the old man whose body I'm in? He's in mine right now. Down the hall, in room four-oh-nine.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "caido"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cama"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  }
+ ]
+}

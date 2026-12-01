@@ -1,0 +1,185 @@
+{
+ "id": "his028_s7_en",
+ "formato": "vertical",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "titulo": "I Woke Up in My Own Body. Then My Sister Didn't 💬",
+ "descripcion": "The last message in the 7:14 chat.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "new body every day",
+  "animated story",
+  "mystery story"
+ ],
+ "originalidad": "Ending that restarts the mystery with the sister.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 0,
+  "descartados": [
+   "Three years later, I opened my eyes.",
+   "Do you know a woman named June?"
+  ]
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "TESS": {
+   "color": "#2a5a8a",
+   "halo": "#f4c233",
+   "pelo": "coleta",
+   "peloColor": "#c8a050"
+  },
+  "KAI": {
+   "color": "#e04a6a",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "peloColor": "#1a1a1a",
+   "k": 0.95
+  },
+  "OWEN": {
+   "color": "#8a8a7a",
+   "halo": "#ffd27a",
+   "pelo": "corto",
+   "peloColor": "#e8e8e8",
+   "k": 0.95
+  },
+  "DOC": {
+   "color": "#f0f0f4",
+   "halo": "#3de0ff",
+   "pelo": "coleta",
+   "peloColor": "#2a1a10",
+   "gabardina": true
+  },
+  "JUNE": {
+   "color": "#7a5ac8",
+   "halo": "#ff7a2e",
+   "pelo": "coleta"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 8,
+   "texto": "I woke up in my own body for the first time in three years.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 8,
+   "texto": "For three years I woke up as the six people I saved.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "lejos"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 8,
+   "texto": "Last night they left me alone with the driver. Only one body left.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "caido"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 8,
+   "texto": "Weeks later, the chat buzzes: I just woke up in a stranger's body. Do you know a woman named June?",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa1",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 8,
+   "texto": "June is my sister. And she just woke up in her own body for the last time.",
+   "quien": [
+    {
+     "id": "JUNE",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  }
+ ]
+}

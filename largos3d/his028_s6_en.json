@@ -1,0 +1,203 @@
+{
+ "id": "his028_s6_en",
+ "formato": "vertical",
+ "idioma": "en",
+ "tono_voz": "drama",
+ "hud": "DAY",
+ "titulo": "Every Note Said Don't Trust the Next One. She Wrote Them All ✉️",
+ "descripcion": "Who wrote the warnings.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "new body every day",
+  "animated story",
+  "mystery story"
+ ],
+ "originalidad": "The warnings were a confession from the driver.",
+ "gancho": {
+  "formula": "revelacion",
+  "nota": 0,
+  "descartados": [
+   "She was speeding that night.",
+   "Friday, they switch off the machines."
+  ]
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "TESS": {
+   "color": "#2a5a8a",
+   "halo": "#f4c233",
+   "pelo": "coleta",
+   "peloColor": "#c8a050"
+  },
+  "KAI": {
+   "color": "#e04a6a",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "peloColor": "#1a1a1a",
+   "k": 0.95
+  },
+  "OWEN": {
+   "color": "#8a8a7a",
+   "halo": "#ffd27a",
+   "pelo": "corto",
+   "peloColor": "#e8e8e8",
+   "k": 0.95
+  },
+  "DOC": {
+   "color": "#f0f0f4",
+   "halo": "#3de0ff",
+   "pelo": "coleta",
+   "peloColor": "#2a1a10",
+   "gabardina": true
+  },
+  "JUNE": {
+   "color": "#7a5ac8",
+   "halo": "#ff7a2e",
+   "pelo": "coleta"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 7,
+   "texto": "Every note said: don't trust the next one. They were all written by the same person.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "parada",
+     "pose": "quieto",
+     "objeto": "carta",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "acera"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 7,
+   "texto": "Today I'm the bus driver again.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 7,
+   "texto": "In her pocket, a confession. She was speeding the night of the crash.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "farola",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "lejos"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 7,
+   "texto": "Every time she's in my body, she hears the river. She can't do it again.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "lejos"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 7,
+   "texto": "So she told the hospital yes. Friday, they switch off the machines.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "puerta",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "serio"
+    }
+   ],
+   "silencio": true,
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 7,
+   "texto": "And it was her who signed every note. Don't trust the next one.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "parada",
+     "pose": "sentado",
+     "objeto": "carta",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "acera"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "id": "lab022_s3_es",
+ "formato": "vertical",
+ "idioma": "es",
+ "tono_voz": "misterio",
+ "hud": "HORAS DENTRO:",
+ "titulo": "Puede que el caballo de Troya no fuera un caballo 🐴",
+ "descripcion": "La arqueología no ha encontrado el caballo de Troya. Tres teorías de qué pudo ser: un ariete (Pausanias), un terremoto o un barco.\n\nVídeo completo: {enlace_largo}\n\n#historia #grecia",
+ "tags": [
+  "caballo de troya",
+  "existio el caballo de troya",
+  "troya",
+  "pausanias"
+ ],
+ "originalidad": "Junta las tres explicaciones (ariete de Pausanias, terremoto y barco) en 30 segundos con el escenario dibujado.",
+ "gancho": {
+  "formula": "contrario",
+  "nota": 0,
+  "descartados": [
+   "Nadie ha encontrado el caballo de Troya.",
+   "Tres teorías sobre el caballo de Troya."
+  ]
+ },
+ "reparto": {
+  "TU": {
+   "color": "#3d61a8",
+   "halo": "#f4c233"
+  },
+  "ULI": {
+   "color": "#24407a",
+   "halo": "#ffd27a",
+   "pelo": "corto",
+   "k": 1.1
+  },
+  "ANT": {
+   "color": "#5a7ac8",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "k": 0.95
+  },
+  "SIN": {
+   "color": "#6a6a8a",
+   "halo": "#ff7a2e",
+   "pelo": "corto"
+  },
+  "LAO": {
+   "color": "#e8e0c8",
+   "halo": "#ff3d2e",
+   "pelo": "sombrero",
+   "gabardina": true
+  },
+  "HEL": {
+   "color": "#e86a9a",
+   "halo": "#f4c233",
+   "pelo": "coleta"
+  },
+  "CAS": {
+   "color": "#a03a6a",
+   "halo": "#3de0ff",
+   "pelo": "coleta"
+  },
+  "TRO": {
+   "color": "#c8221f",
+   "halo": "#ffd27a",
+   "pelo": "corto"
+  },
+  "EPE": {
+   "color": "#8a5a34",
+   "halo": "#f4c233",
+   "pelo": "corto"
+  },
+  "DOC": {
+   "color": "#e8e8f0",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "gabardina": true
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "texto": "Puede que el caballo de Troya no fuera un caballo.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "calido",
+   "texto": "Troya existió, pero nadie ha encontrado ni una tabla del caballo. Hay tres teorías.",
+   "tropas": [
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#c8221f",
+     "sep": 2.4,
+     "escudo": "#e8d080"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "calido",
+   "texto": "Un ariete con forma de animal, como pensaba el griego Pausanias.",
+   "tropas": [
+    {
+     "n": 30,
+     "filas": 3,
+     "en": [
+      0,
+      -10,
+      3.142
+     ],
+     "color": "#3d61a8",
+     "escudo": "#f4c233",
+     "forma": "tortuga",
+     "avanza": 0.4
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "texto": "Un terremoto, porque Poseidón era el dios de los caballos y de los terremotos.",
+   "puerta": "abierta",
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "playa",
+   "hora": "dia",
+   "animo": "calido",
+   "texto": "O un barco: algunos llevaban una cabeza de caballo en la proa y se les llamaba caballos.",
+   "musica": "asombro",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "orilla"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "texto": "Tú decides. Pero si no era un caballo, ¿qué metieron los troyanos en su ciudad?",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "senalar",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  }
+ ]
+}

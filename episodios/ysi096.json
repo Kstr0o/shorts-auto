@@ -1,0 +1,453 @@
+{
+ "n": 96,
+ "serie": "ysi",
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "energia",
+ "musica": "jugueton",
+ "titulo": {
+  "es": "¿Y si una ola de melaza inundara tu calle? 🍯",
+  "en": "What if a wave of molasses flooded your street? 🍯"
+ },
+ "descripcion": {
+  "es": "Boston, enero de 1919: un tanque con más de ocho millones de litros de melaza revienta y una ola marrón recorre el barrio. Por qué algo tan dulce era tan difícil de escapar.\n\nVídeo divulgativo sobre un hecho real.\n\n#curiosidades #historia",
+  "en": "Boston, January 1919: a tank holding over two million gallons of molasses bursts and a brown wave sweeps the neighborhood. Why something so sweet was so hard to escape.\n\nScience explainer about a real event.\n\n#science #history"
+ },
+ "tags": {
+  "es": [
+   "inundacion de melaza",
+   "boston 1919",
+   "melaza",
+   "historia rara"
+  ],
+  "en": [
+   "boston molasses flood",
+   "molasses wave",
+   "1919",
+   "weird history"
+  ]
+ },
+ "originalidad": "La gran inundación de melaza explicada por su física: una ola espesa que se vuelve más pegajosa al enfriarse, contado desde la calle.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Ocho millones de litros de melaza.",
+   "La ola más dulce de la historia fue mortal."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "🛢️",
+     "x": 780,
+     "y": 950,
+     "tam": 260,
+     "anim": "tiembla"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 330,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "8 MILLONES DE LITROS",
+      "en": "2 MILLION GALLONS"
+     },
+     "y": 590,
+     "tam": 70,
+     "fija": true
+    },
+    {
+     "t": "hud",
+     "texto": {
+      "es": "BOSTON · 1919",
+      "en": "BOSTON · 1919"
+     },
+     "fija": true,
+     "y": 440
+    }
+   ],
+   "texto": {
+    "es": "¿Y si una ola de melaza inundara tu calle? En Boston, pasó.",
+    "en": "What if a wave of molasses flooded your street? In Boston, one did."
+   },
+   "destacar": {
+    "es": [
+     "inundara",
+     "pasó."
+    ],
+    "en": [
+     "molasses",
+     "did."
+    ]
+   },
+   "dibujo": "El prota en la calle con un tanque enorme detrás; la melaza empieza a salir.",
+   "cam": {
+    "z": [
+     1.0,
+     1.12
+    ]
+   }
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "🛢️",
+     "x": 540,
+     "y": 950,
+     "tam": 260,
+     "anim": "tiembla"
+    },
+    {
+     "t": "golpe",
+     "x": 540,
+     "y": 800,
+     "r": 90
+    },
+    {
+     "t": "objeto",
+     "e": "🔩",
+     "x": 800,
+     "y": 700,
+     "tam": 90,
+     "anim": "gira"
+    }
+   ],
+   "texto": {
+    "es": "Mediodía. Un tanque gigante de melaza revienta con un ruido de metralleta.",
+    "en": "Noon. A giant molasses tank bursts with a sound like machine guns."
+   },
+   "destacar": {
+    "es": [
+     "Mediodía.",
+     "metralleta."
+    ],
+    "en": [
+     "molasses",
+     "guns."
+    ]
+   },
+   "dibujo": "El tanque se parte con rayas de golpe y remaches volando."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "casa",
+     "x": 700,
+     "y": 1300
+    },
+    {
+     "t": "objeto",
+     "e": "🌊",
+     "x": 420,
+     "y": 950,
+     "tam": 280,
+     "anim": "bote"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "HASTA 7 METROS",
+      "en": "UP TO 25 FEET"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "rojo",
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Sale una ola marrón más alta que una casa.",
+    "en": "A brown wave comes out, taller than a house."
+   },
+   "destacar": {
+    "es": [
+     "marrón",
+     "casa."
+    ],
+    "en": [
+     "taller",
+     "house."
+    ]
+   },
+   "dibujo": "Una ola marrón enorme por encima de una casa."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 300,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🌊",
+     "x": 800,
+     "y": 1100,
+     "tam": 240,
+     "anim": "bote"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 56,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 900,
+     "tam": 150,
+     "color": "rojo",
+     "fija": true,
+     "suf": {
+      "es": " km/h",
+      "en": " km/h"
+     }
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿HACIA DÓNDE CORRES?",
+      "en": "WHICH WAY DO YOU RUN?"
+     },
+     "y": 1540,
+     "tam": 60,
+     "fija": true,
+     "en": 0.25
+    }
+   ],
+   "texto": {
+    "es": "Va a unos cincuenta kilómetros por hora. No puedes correr más.",
+    "en": "It moves at about thirty-five miles an hour. You can't outrun it."
+   },
+   "destacar": {
+    "es": [
+     "kilómetros",
+     "más."
+    ],
+    "en": [
+     "thirty-five",
+     "it."
+    ]
+   },
+   "dibujo": "El prota corriendo por la calle con la ola detrás; contador de velocidad."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "tarde"
+    },
+    {
+     "t": "coche",
+     "x": 350,
+     "y": 1250
+    },
+    {
+     "t": "casa",
+     "x": 780,
+     "y": 1300,
+     "escala": 0.9
+    },
+    {
+     "t": "objeto",
+     "e": "🍯",
+     "x": 540,
+     "y": 900,
+     "tam": 180,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "es": "Arrastra carros, casas y hasta un tramo del tren elevado.",
+    "en": "It drags carts, houses, even part of the elevated railway."
+   },
+   "destacar": {
+    "es": [
+     "Arrastra",
+     "elevado."
+    ],
+    "en": [
+     "elevated",
+     "railway."
+    ]
+   },
+   "dibujo": "Un coche y una casa arrastrados por la melaza."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "miedo",
+     "tiembla": true
+    },
+    {
+     "t": "objeto",
+     "e": "🍯",
+     "x": 540,
+     "y": 1250,
+     "tam": 260,
+     "anim": "quieto"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "SE ESPESA CON EL FRÍO",
+      "en": "THICKENS IN THE COLD"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "rojo",
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Y lo peor: con el frío de enero, la melaza se espesa. Quien cae, se queda pegado.",
+    "en": "And worse: in the January cold, molasses thickens. Whoever falls, gets stuck."
+   },
+   "destacar": {
+    "es": [
+     "melaza",
+     "pegado."
+    ],
+    "en": [
+     "molasses",
+     "stuck."
+    ]
+   },
+   "dibujo": "El prota hundido hasta la cintura en melaza, intentando sacar los brazos."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "gente",
+     "x": 540,
+     "y": 1350
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 300,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "triste",
+     "lleva": "🧹"
+    }
+   ],
+   "texto": {
+    "es": "Murieron veintiuna personas. Recoger la melaza del puerto llevó semanas.",
+    "en": "Twenty-one people died. Cleaning the harbor took weeks."
+   },
+   "destacar": {
+    "es": [
+     "veintiuna",
+     "semanas."
+    ],
+    "en": [
+     "Twenty-one",
+     "weeks."
+    ]
+   },
+   "dibujo": "Gente limpiando la calle con cubos; el prota con una fregona."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "olor",
+     "x": 760,
+     "y": 900
+    }
+   ],
+   "texto": {
+    "es": "Y dicen que el barrio olió a dulce durante años. Por la ola de melaza que inundó la calle.",
+    "en": "And people said the neighborhood smelled sweet for years. From the molasses wave that flooded the street."
+   },
+   "destacar": {
+    "es": [
+     "durante",
+     "calle."
+    ],
+    "en": [
+     "neighborhood",
+     "street."
+    ]
+   },
+   "dibujo": "El prota en la calle limpia oliendo el aire dulce."
+  }
+ ]
+}

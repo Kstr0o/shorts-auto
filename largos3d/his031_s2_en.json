@@ -1,0 +1,197 @@
+{
+ "id": "his031_s2_en",
+ "formato": "vertical",
+ "idioma": "en",
+ "tono_voz": "drama",
+ "hud": "DAY",
+ "titulo": "The Stranger Living My Life Paid My Rent. Then She Called My Mom 💸",
+ "descripcion": "A stranger shares your life every other day, and she is too nice.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "body swap story",
+  "animated story",
+  "midnight swap"
+ ],
+ "originalidad": "A kindness that turns into a warning sign.",
+ "gancho": {
+  "formula": "resultado-ajeno",
+  "nota": 0,
+  "descartados": [
+   "Someone paid your rent and you don't know why.",
+   "Your mom says you sound happier."
+  ]
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "NORA": {
+   "color": "#3a2a4c",
+   "halo": "#f4c233",
+   "pelo": "coleta",
+   "peloColor": "#1a1018"
+  },
+  "BEN": {
+   "color": "#e0a030",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "k": 1.05
+  },
+  "LEO": {
+   "color": "#2a2a2c",
+   "halo": "#ff3d2e",
+   "pelo": "corto",
+   "gabardina": true,
+   "corbata": "#8a1414",
+   "k": 1.1
+  },
+  "MOM": {
+   "color": "#d86a7a",
+   "halo": "#ffd27a",
+   "pelo": "coleta",
+   "peloColor": "#9a8a7a"
+  },
+  "IRIS": {
+   "color": "#6aa86a",
+   "halo": "#ffffff",
+   "pelo": "coleta",
+   "peloColor": "#c87a3a"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 20,
+   "texto": "The stranger living your life paid your rent. Then she called your mom.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla1",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "susto"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 20,
+   "texto": "Every midnight you swap lives with Nora. She has a penthouse. You have forty-one dollars.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "farola",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "pensar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "lejos"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 20,
+   "texto": "Rent day comes, and your fridge is full. Memo: groceries.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "encimera",
+     "pose": "susto",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 20,
+   "texto": "Then your mom calls: same time Sunday, sweetheart?",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla1",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "susto"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 20,
+   "texto": "Nora has been calling her every Sunday, in your voice.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "ventana",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 20,
+   "texto": "She wasn't helping you. She was moving in. Starting with your mom.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "encimera",
+     "pose": "cruzado",
+     "e": "serio"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "mesa"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  }
+ ]
+}

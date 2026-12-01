@@ -1,0 +1,416 @@
+{
+ "n": 119,
+ "serie": "ysi",
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "misterio",
+ "titulo": {
+  "es": "¿Y si una de tus manos empezara a hacer cosas sola? ✋",
+  "en": "What if one of your hands started acting on its own? ✋"
+ },
+ "descripcion": {
+  "es": "El síndrome de la mano ajena es real y raro: tras algunas operaciones o lesiones del cerebro, una mano actúa por su cuenta, como si fuera de otra persona.\n\nVídeo divulgativo.\n\n#curiosidades #cerebro",
+  "en": "Alien hand syndrome is real and rare: after some brain surgeries or injuries, one hand acts on its own, as if it belonged to someone else.\n\nScience explainer.\n\n#science #brain"
+ },
+ "tags": {
+  "es": [
+   "sindrome de la mano ajena",
+   "mano que se mueve sola",
+   "cerebro",
+   "curiosidades"
+  ],
+  "en": [
+   "alien hand syndrome",
+   "hand moves on its own",
+   "brain",
+   "weird facts"
+  ]
+ },
+ "originalidad": "Lo cuenta como un día tuyo con una mano que no obedece, con el puente entre los dos lados del cerebro como explicación.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Tu mano izquierda no te obedece.",
+   "Abrochas la camisa. Tu otra mano la desabrocha."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "mira_mano",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "✋",
+     "x": 800,
+     "y": 900,
+     "tam": 170,
+     "anim": "tiembla"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "NO ES TUYA",
+      "en": "NOT YOURS"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si una de tus manos empezara a hacer cosas sola?",
+    "en": "What if one of your hands started acting on its own?"
+   },
+   "destacar": {
+    "es": [
+     "empezara",
+     "sola?"
+    ],
+    "en": [
+     "started",
+     "own?"
+    ]
+   },
+   "dibujo": "El prota mira asustado su propia mano, que se mueve sola.",
+   "cam": {
+    "z": [
+     1.0,
+     1.12
+    ]
+   }
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "👕",
+     "x": 780,
+     "y": 950,
+     "tam": 160,
+     "anim": "tiembla"
+    }
+   ],
+   "texto": {
+    "es": "Te abrochas la camisa. Tu mano izquierda te la desabrocha.",
+    "en": "You button your shirt. Your left hand unbuttons it."
+   },
+   "destacar": {
+    "es": [
+     "izquierda",
+     "desabrocha."
+    ],
+    "en": [
+     "unbuttons",
+     "it."
+    ]
+   },
+   "dibujo": "El prota abrochándose la camisa mientras la otra mano tira de ella."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "miedo"
+    },
+    {
+     "t": "vaso",
+     "x": 760,
+     "y": 1050
+    },
+    {
+     "t": "golpe",
+     "x": 760,
+     "y": 950,
+     "r": 40
+    }
+   ],
+   "texto": {
+    "es": "Coges una taza para beber. La otra mano la aparta.",
+    "en": "You pick up a cup to drink. Your other hand pushes it away."
+   },
+   "destacar": {
+    "es": [
+     "Coges",
+     "aparta."
+    ],
+    "en": [
+     "pushes",
+     "away."
+    ]
+   },
+   "dibujo": "El prota con una taza y la otra mano empujándola."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "🧠",
+     "x": 700,
+     "y": 900,
+     "tam": 200,
+     "anim": "late"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 330,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "MANO AJENA",
+      "en": "ALIEN HAND"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "rojo",
+     "en": 0.3
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿QUÉ HARÍA LA TUYA?",
+      "en": "WHAT WOULD YOURS DO?"
+     },
+     "y": 1540,
+     "tam": 60,
+     "fija": true,
+     "en": 0.25
+    }
+   ],
+   "texto": {
+    "es": "Es el síndrome de la mano ajena. Es real.",
+    "en": "It's called alien hand syndrome. It's real."
+   },
+   "destacar": {
+    "es": [
+     "síndrome",
+     "real."
+    ],
+    "en": [
+     "syndrome.",
+     "real."
+    ]
+   },
+   "dibujo": "Un cerebro grande con la mano al lado, el prota señalando."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "cuerpo",
+     "x": 540,
+     "y": 1000
+    },
+    {
+     "t": "senal",
+     "x1": 420,
+     "y1": 700,
+     "x2": 660,
+     "y2": 700
+    }
+   ],
+   "texto": {
+    "es": "Tu cerebro tiene dos mitades unidas por un puente de nervios.",
+    "en": "Your brain has two halves joined by a bridge of nerves."
+   },
+   "destacar": {
+    "es": [
+     "cerebro",
+     "nervios."
+    ],
+    "en": [
+     "halves",
+     "nerves."
+    ]
+   },
+   "dibujo": "Un cerebro con dos mitades y una señal que cruza de un lado a otro."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "noche"
+    },
+    {
+     "t": "cuerpo",
+     "x": 540,
+     "y": 1000
+    },
+    {
+     "t": "senal",
+     "x1": 420,
+     "y1": 700,
+     "x2": 660,
+     "y2": 700,
+     "corta": true
+    },
+    {
+     "t": "golpe",
+     "x": 540,
+     "y": 700,
+     "r": 60
+    }
+   ],
+   "texto": {
+    "es": "Si ese puente se corta o se daña, cada mitad hace su plan.",
+    "en": "If that bridge is cut or damaged, each half makes its own plan."
+   },
+   "destacar": {
+    "es": [
+     "puente",
+     "plan."
+    ],
+    "en": [
+     "damaged,",
+     "plan."
+    ]
+   },
+   "dibujo": "La señal que cruza se corta a la mitad."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "triste"
+    },
+    {
+     "t": "objeto",
+     "e": "💤",
+     "x": 800,
+     "y": 800,
+     "tam": 120,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "es": "Algunas personas tienen que sujetar esa mano con la otra para dormir.",
+    "en": "Some people have to hold that hand down with the other one to sleep."
+   },
+   "destacar": {
+    "es": [
+     "personas",
+     "dormir."
+    ],
+    "en": [
+     "people",
+     "sleep."
+    ]
+   },
+   "dibujo": "El prota en la cama sujetando una mano con la otra."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "mira_mano",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "✋",
+     "x": 800,
+     "y": 1050,
+     "tam": 150,
+     "anim": "tiembla"
+    }
+   ],
+   "texto": {
+    "es": "Y ahí, quieta, parece normal. Hasta que empieza a hacer cosas sola.",
+    "en": "And there, still, it looks normal. Until it starts acting on its own."
+   },
+   "destacar": {
+    "es": [
+     "empieza",
+     "sola."
+    ],
+    "en": [
+     "normal.",
+     "own."
+    ]
+   },
+   "dibujo": "La mano del prota en la sábana, quieta; de repente se mueve un dedo."
+  }
+ ]
+}

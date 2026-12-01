@@ -1,0 +1,330 @@
+{
+ "n": 61,
+ "formato": "toni",
+ "tono_voz": "humor",
+ "titulo_fijo": {
+  "es": "DÍA 46: UNA RADIO DESDE SU VENTANA",
+  "en": "DAY 46: A RADIO STATION FROM HIS WINDOW"
+ },
+ "titulo": {
+  "es": "Día 46 de 100 para ser millonario: una RADIO desde su ventana 📻",
+  "en": "Day 46 of 100 to become a millionaire: a RADIO STATION from his window 📻"
+ },
+ "descripcion": {
+  "es": "Toni debe 56€. Día 46: monta una radio con un megáfono en la ventana y vende cuñas a la panadería.\n\nSerie de humor y ficción. No es asesoramiento financiero.\n#humor #animacion",
+  "en": "Toni owes $56. Day 46: he starts a radio station with a megaphone in his window and sells ads to the bakery.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "es": [
+   "humor",
+   "animacion",
+   "toni",
+   "dinero",
+   "radio"
+  ],
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "radio station"
+  ]
+ },
+ "originalidad": "Toni hace 'radio' a gritos con un megáfono desde la ventana y su madre se lo confisca: parodia de fracaso propia de la serie.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 46
+ },
+ "escenas": [
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "📻 RADIO TONI",
+      "en": "📻 TONI FM"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "es": "Día 46. Toni abre una radio. La antena es un megáfono en la ventana.",
+    "en": "Day 46. Toni starts a radio station. The antenna is a megaphone in his window."
+   },
+   "destacar": {
+    "es": [
+     "46.",
+     "ventana."
+    ],
+    "en": [
+     "46.",
+     "window."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 300
+    },
+    {
+     "n": "banquero",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "+8 €",
+      "en": "+$8"
+     },
+     "etiqueta": {
+      "es": "CUÑA",
+      "en": "AD SLOT"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "La panadería compra una cuña. Ocho euros por gritar su nombre cada hora.",
+    "en": "The bakery buys an ad. Eight dollars to shout its name every hour."
+   },
+   "destacar": {
+    "es": [
+     "panadería",
+     "Ocho"
+    ],
+    "en": [
+     "bakery",
+     "Eight"
+    ]
+   }
+  },
+  {
+   "fondo": "rayos",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 540
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "📢 ¡PAN CALIENTE!",
+      "en": "📢 HOT BREAD!"
+     },
+     "y": 650,
+     "tam": 100,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "es": "Las siete de la mañana. ¡Buenos días, barrio! ¡Pan caliente!",
+    "en": "Seven in the morning. Good morning, block! Hot bread!"
+   },
+   "destacar": {
+    "es": [
+     "siete",
+     "caliente!"
+    ],
+    "en": [
+     "Seven",
+     "bread!"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 300,
+     "sudor": true
+    },
+    {
+     "n": "colega",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "¿QUÉ HACE TONI MAÑANA?",
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "es": "Los vecinos se quejan. El bebé de enfrente no ha dormido nada.",
+    "en": "The neighbors complain. The baby across the street hasn't slept at all."
+   },
+   "destacar": {
+    "es": [
+     "quejan.",
+     "bebé"
+    ],
+    "en": [
+     "complain.",
+     "baby"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 300
+    },
+    {
+     "n": "madre",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "📢❌",
+      "en": "📢❌"
+     },
+     "y": 650,
+     "tam": 130,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "es": "Su madre le quita el megáfono. La radio sale del aire.",
+    "en": "Mom takes the megaphone. The station goes off the air."
+   },
+   "destacar": {
+    "es": [
+     "megáfono.",
+     "aire."
+    ],
+    "en": [
+     "megaphone.",
+     "air."
+    ]
+   }
+  },
+  {
+   "fondo": "rayos_rojo",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "-2 €",
+      "en": "-$2"
+     },
+     "etiqueta": {
+      "es": "PILAS",
+      "en": "BATTERIES"
+     },
+     "color": "#e63946",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Pierde dos euros en pilas. Le quedan seis de ganancia.",
+    "en": "He spent two dollars on batteries. Six bucks profit."
+   },
+   "destacar": {
+    "es": [
+     "pilas.",
+     "seis"
+    ],
+    "en": [
+     "batteries.",
+     "Six"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "-50 €",
+      "en": "-$50"
+     },
+     "etiqueta": {
+      "es": "BALANCE DÍA 46",
+      "en": "DAY 46 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Ahora debe 50. La panadería vendió más que nunca. Toni no probó ni una barra.",
+    "en": "He owes 50 now. The bakery had its best day ever. Toni didn't get a single loaf."
+   },
+   "destacar": {
+    "es": [
+     "50.",
+     "barra."
+    ],
+    "en": [
+     "50",
+     "loaf."
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,315 @@
+{
+ "n": 54,
+ "formato": "toni",
+ "tono_voz": "humor",
+ "titulo_fijo": {
+  "es": "DÍA 39: NIÑERO DE PLANTAS",
+  "en": "DAY 39: A PLANT BABYSITTER"
+ },
+ "titulo": {
+  "es": "Día 39 de 100 para ser millonario: NIÑERO de plantas 🪴",
+  "en": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴"
+ },
+ "descripcion": {
+  "es": "Toni debe 58€. Día 39: cuida las plantas de los vecinos mientras viajan. Todas se marchitan.\n\nSerie de humor y ficción. No es asesoramiento financiero.\n#humor #animacion",
+  "en": "Toni owes $58. Day 39: he babysits the neighbors' plants while they travel. They all wilt.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "es": [
+   "humor",
+   "animacion",
+   "toni",
+   "dinero",
+   "plantas"
+  ],
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "plant sitter"
+  ]
+ },
+ "originalidad": "Toni cuida plantas de vecinos y las ahoga de tanto cariño: comedia de fracaso con su propio giro, no un consejo de jardinería.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 50
+ },
+ "escenas": [
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "🪴 NIÑERO",
+      "en": "🪴 PLANT SITTER"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "es": "Día 39. Toni cuida plantas ajenas. Ninguna ha sobrevivido a Toni.",
+    "en": "Day 39. Toni babysits other people's plants. None have survived Toni."
+   },
+   "destacar": {
+    "es": [
+     "39.",
+     "ajenas."
+    ],
+    "en": [
+     "39.",
+     "plants."
+    ]
+   }
+  },
+  {
+   "fondo": "rayos",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 540
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "+12 €",
+      "en": "+$12"
+     },
+     "etiqueta": {
+      "es": "4 PLANTAS",
+      "en": "4 PLANTS"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Cuatro vecinos de vacaciones. Tres euros por planta. Doce euros.",
+    "en": "Four neighbors on vacation. Three dollars a plant. Twelve dollars."
+   },
+   "destacar": {
+    "es": [
+     "Cuatro",
+     "Doce"
+    ],
+    "en": [
+     "Four",
+     "Twelve"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "💧💧💧",
+      "en": "💧💧💧"
+     },
+     "y": 650,
+     "tam": 120,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "es": "Las riega cada hora. Les pone música. Les lee cuentos.",
+    "en": "He waters them every hour. Plays them music. Reads them stories."
+   },
+   "destacar": {
+    "es": [
+     "hora.",
+     "cuentos."
+    ],
+    "en": [
+     "hour.",
+     "stories."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "🥀",
+      "en": "🥀"
+     },
+     "y": 650,
+     "tam": 140,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "¿QUÉ HACE TONI MAÑANA?",
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "es": "El tercer día están amarillas. El cuarto, tumbadas.",
+    "en": "By day three they're yellow. By day four, they're lying down."
+   },
+   "destacar": {
+    "es": [
+     "amarillas.",
+     "tumbadas."
+    ],
+    "en": [
+     "yellow.",
+     "down."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 300
+    },
+    {
+     "n": "colega",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    }
+   ],
+   "objetos": [],
+   "texto": {
+    "es": "Su colega se lo explica: las plantas también se ahogan.",
+    "en": "His friend explains it: plants can drown too."
+   },
+   "destacar": {
+    "es": [
+     "colega",
+     "ahogan."
+    ],
+    "en": [
+     "friend",
+     "drown"
+    ]
+   }
+  },
+  {
+   "fondo": "rayos_rojo",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "movil",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "-20 €",
+      "en": "-$20"
+     },
+     "etiqueta": {
+      "es": "PLANTAS NUEVAS",
+      "en": "NEW PLANTS"
+     },
+     "color": "#e63946",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Compra cuatro iguales antes de que vuelvan. Veinte euros.",
+    "en": "He buys four look-alikes before they get back. Twenty dollars."
+   },
+   "destacar": {
+    "es": [
+     "iguales",
+     "Veinte"
+    ],
+    "en": [
+     "look-alikes",
+     "Twenty"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "-66 €",
+      "en": "-$66"
+     },
+     "etiqueta": {
+      "es": "BALANCE DÍA 39",
+      "en": "DAY 39 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Ahora debe 66. Una vecina dice que su planta nunca había estado tan bonita.",
+    "en": "He owes 66 now. One neighbor says her plant has never looked better."
+   },
+   "destacar": {
+    "es": [
+     "66.",
+     "bonita."
+    ],
+    "en": [
+     "66",
+     "better."
+    ]
+   }
+  }
+ ]
+}

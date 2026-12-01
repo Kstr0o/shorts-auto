@@ -1,0 +1,3551 @@
+{
+ "id": "his028_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "TESS": {
+   "color": "#2a5a8a",
+   "halo": "#f4c233",
+   "pelo": "coleta",
+   "peloColor": "#c8a050"
+  },
+  "KAI": {
+   "color": "#e04a6a",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "peloColor": "#1a1a1a",
+   "k": 0.95
+  },
+  "OWEN": {
+   "color": "#8a8a7a",
+   "halo": "#ffd27a",
+   "pelo": "corto",
+   "peloColor": "#e8e8e8",
+   "k": 0.95
+  },
+  "DOC": {
+   "color": "#f0f0f4",
+   "halo": "#3de0ff",
+   "pelo": "coleta",
+   "peloColor": "#2a1a10",
+   "gabardina": true
+  },
+  "JUNE": {
+   "color": "#7a5ac8",
+   "halo": "#ff7a2e",
+   "pelo": "coleta"
+  }
+ },
+ "titulo": "You Wake Up in a New Body Every Morning. All of Them Know Each Other.",
+ "descripcion": "Every morning you wake up in a different body: a bus driver, a barista, an old man in a hospital. Each one has the same group chat, called 7:14, and each one leaves you a note: don't trust the next one. Then you find room 409, and your own body.\n\nAn original animated story. Fiction.\n\n#story #animation",
+ "tags": [
+  "body swap story",
+  "new body every day",
+  "animated story",
+  "mystery story",
+  "story time"
+ ],
+ "paquete": {
+  "titulo": "You Wake Up in a New Body Every Morning. All of Them Know Each Other.",
+  "miniatura": "a phone group chat named 7:14 with six faces, a hospital bed behind; text: THEY ALL KNOW ME"
+ },
+ "promesa": "By the end of this, you'll know who keeps writing: don't trust the next one. And why.",
+ "originalidad": "The bodies are not random: they are the six people you saved, who share a chat and take turns inside your coma; the mystery is solved through their notes and a confession.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 0,
+  "descartados": [
+   "Six strangers have been visiting you for three years.",
+   "Today you're a bus driver. You've never driven a bus."
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Every morning you wake up in a different body. And all of them know each other.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "cama",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "capitulo": "Intro",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Today you're a bus driver. Yesterday you were nobody, because yesterday you were still you.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "On her phone there's a group chat called seven fourteen. Six people.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "cama",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "pensar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "The last message, sent at six in the morning, says: day one. It's started.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "cama",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "By the end of this, you'll know who keeps writing: don't trust the next one. And why.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "lejos"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 1,
+   "texto": "Let's start with the bus driver.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "parada",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 1,
+   "texto": "Her name is Tess. Her uniform is on a chair, ironed, like she knew she wouldn't be the one wearing it.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "pie",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "pensar"
+    }
+   ],
+   "capitulo": "Day one: the driver",
+   "planos": [
+    {
+     "cam": "ventana"
+    },
+    {
+     "cam": "cara:TESS"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 1,
+   "texto": "Pinned to the uniform there's a note. Drive route nine. Be nice to the old man at the third stop.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "pie",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 1,
+   "texto": "And under it, smaller: don't trust the next one.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "pie",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 1,
+   "texto": "You've never driven a bus. You find out that bodies remember things you don't. Her hands know the way.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "acera"
+    },
+    {
+     "cam": "alta"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 1,
+   "texto": "Every stop, someone says good morning, Tess. You smile and nod like you've known them for years.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "acera",
+     "pose": "saludar",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "acera"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 1,
+   "texto": "A kid at the back asks why you're driving so slowly today. You say: new brakes.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "acera"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "At the third stop, an old man gets on, looks straight into your eyes and says: good morning. First day?",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "parada",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "TESS",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "acera"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Not Tess's first day. Yours.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "You want to stop the bus and ask him everything. But there are forty people on board and a schedule.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "acera",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "acera"
+    },
+    {
+     "cam": "alta"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "He gets off at the hospital. He doesn't look back.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "puerta",
+     "pose": "andar",
+     "vel": 0.8
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "All day, the group chat buzzes in Tess's pocket. You don't dare open it while driving.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "parada",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "acera"
+    },
+    {
+     "cam": "alta"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "At the end of the shift, you finally read it. They're talking about you. Like a weather report.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "sola",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "She's on route nine. She's doing fine. Has she asked about the bridge yet?",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "sola",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "The bridge. You write one message: who are you people?",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "sola",
+     "pose": "teclear",
+     "objeto": "movil",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "The chat goes silent. Five people typing. Then nothing.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "sola",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "neutro",
+   "dia": 1,
+   "texto": "At the depot, another driver pats you on the shoulder and says: you look better today, Tess. Lighter.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "parada",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "acera"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "neutro",
+   "dia": 1,
+   "texto": "Lighter. As if Tess carried something heavy every day, and today, for once, she left it at home.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "parada",
+     "pose": "pensar",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "acera"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "You go home to Tess's flat and try to find your own life online. Your name. Your address.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "sofa",
+     "pose": "teclear",
+     "objeto": "movil",
+     "e": "pensar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "sofa"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Your number is disconnected. Your social media hasn't posted in three years.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "sofa",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "sofa"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "Three years. You remember last week. Or what felt like last week.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "ventana",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "sofa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "You check Tess's fridge. There's a photo on it: six people on a beach, laughing. The old man is one of them.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "encimera",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "pensar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Six strangers who know each other well enough to go to the beach together. And somehow, they all know you.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "encimera",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Midnight. You fall asleep on Tess's couch with her phone in your hand.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "sofa",
+     "pose": "caido",
+     "e": "triste"
+    }
+   ],
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "sofa"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 2,
+   "texto": "Day two. You wake up to an alarm, and the arm turning it off is covered in tattoos.",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "cama",
+     "pose": "susto",
+     "e": "mueca"
+    }
+   ],
+   "capitulo": "Day two: the barista",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 2,
+   "texto": "You're nineteen. Your name is Kai. You work at a coffee shop and you're already late.",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "acera",
+     "pose": "correr",
+     "e": "mueca",
+     "vel": 2
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "acera"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 2,
+   "texto": "You make your first coffee ever. A customer looks at it, looks at you, and quietly pours it in a plant.",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "barra",
+     "pose": "quieto",
+     "objeto": "taza",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "Kai's phone has the same group chat. Seven fourteen. Same six people.",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "barra",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "Yesterday's driver is in it. So is Kai. So is an old man called Owen.",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "barra",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "pensar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "And there's a note taped inside Kai's apron. Make the old man's coffee with three sugars. Don't trust the next one.",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "barra",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "Every body leaves a note. Every note warns you about the next body.",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "camarero",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 2,
+   "texto": "At ten, Owen walks in. Three sugars. He sits at the window.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "mesa1",
+     "pose": "sentado",
+     "objeto": "taza",
+     "e": "feliz"
+    },
+    {
+     "id": "KAI",
+     "en": "barra",
+     "pose": "quieto"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 2,
+   "texto": "This time you don't let him go. You sit down in front of him with your apron still on.",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "mesa2",
+     "pose": "sentado",
+     "e": "serio"
+    },
+    {
+     "id": "OWEN",
+     "en": "mesa1",
+     "pose": "sentado",
+     "objeto": "taza"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 2,
+   "texto": "You say: I'm not Kai. He says: I know, dear. Kai never sits down.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "mesa1",
+     "pose": "sentado",
+     "objeto": "taza",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 2,
+   "texto": "You ask what's happening. He says: we promised we wouldn't tell you. Not until you asked about the bridge.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "mesa1",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "So you ask. What happened on the bridge?",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "mesa2",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "Owen's hands start shaking. His coffee spills. And Kai's manager shouts your name from the counter.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "mesa1",
+     "pose": "susto",
+     "e": "miedo"
+    },
+    {
+     "id": "KAI",
+     "en": "mesa2",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "mesa"
+    },
+    {
+     "cam": "barra"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "When you look back, Owen is gone. He left a ten-dollar tip and a napkin.",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "mesa1",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "pensar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "On the napkin: room four-oh-nine. Tomorrow, you'll be closer.",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "mesa1",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "You run outside. The street is full of people. Owen is nowhere. He moves fast for an old man.",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "acera",
+     "pose": "correr",
+     "e": "preocupado",
+     "vel": 2
+    }
+   ],
+   "planos": [
+    {
+     "cam": "acera"
+    },
+    {
+     "cam": "alta"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "tarde",
+   "animo": "alegre",
+   "dia": 2,
+   "texto": "Kai's manager fires you at six. Sorry, Kai.",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 2,
+   "texto": "Back home, Kai's little sister is doing homework at the kitchen table. She doesn't look up.",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "mesa"
+    },
+    {
+     "cam": "cara:KAI"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 2,
+   "texto": "She just says: you were weird today. Weirder. Did you see her?",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "Her. Not him. Not Owen. Her. Everyone in this city seems to be talking about you except you.",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "pensar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 2,
+   "texto": "You spend Kai's last two hours of the day writing the longest apology note of your life.",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "cama",
+     "pose": "teclear",
+     "objeto": "papel",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "Day three. You wake up and everything hurts.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "cama",
+     "pose": "caido",
+     "e": "mueca"
+    }
+   ],
+   "capitulo": "Day three: room 409",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "You're in a hospital bed. Your hands are old and spotted. You're Owen.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cama"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "A nurse says: big day tomorrow, Owen. Surgery at eight. No coffee tonight.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pie",
+     "pose": "senalar",
+     "e": "feliz"
+    },
+    {
+     "id": "OWEN",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 3,
+   "texto": "You ask her what surgery. She laughs: your heart, silly. Don't worry, you've got a strong one.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "Room four-oh-nine is down the hall. You walk there in a hospital gown, holding onto the wall.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "puerta",
+     "pose": "andar",
+     "e": "preocupado",
+     "vel": 0.4
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 3,
+   "texto": "The door is open. There's a bed. Machines. A window with flowers someone keeps replacing.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "And in the bed, with tubes in its nose, is your body.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    },
+    {
+     "id": "OWEN",
+     "en": "pie",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "silencio": true,
+   "musica": "asombro",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "Three years thinner. Hair longer. But you. Asleep.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 3,
+   "texto": "You touch your own hand with Owen's fingers. It's warm. Someone has been putting lotion on it.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "caido"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cama"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 3,
+   "texto": "The chart at the foot of the bed says: coma. Admitted three years ago. Seven fourteen in the evening.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "pie",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 3,
+   "texto": "Seven fourteen. The name of the chat.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "pie",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "pensar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "Owen sits down in the chair next to your bed. Your body. His body. You're not sure anymore.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "caido"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cama"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "On the nightstand there's a notebook. Six different handwritings. Dates every single day for three years.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "silla",
+     "pose": "sentado",
+     "objeto": "papel",
+     "e": "pensar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 3,
+   "texto": "Tess: read her the news. Kai: played her music. Owen: told her about my wife.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "silla",
+     "pose": "sentado",
+     "objeto": "papel",
+     "e": "triste"
+    }
+   ],
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 3,
+   "texto": "Six strangers have been visiting you. Every day. For three years.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "And now you know what the bridge is. Because the first page of the notebook is a newspaper clipping.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "silla",
+     "pose": "sentado",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cama"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": null,
+   "texto": "Route nine. A rainy evening, three years ago. Seven fourteen.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "capitulo": "The bridge",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": null,
+   "texto": "A truck skids on the bridge and hits the bus. The bus goes through the railing.",
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "lejos"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": null,
+   "texto": "It doesn't fall. It hangs there, half over the river, with six passengers inside.",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "acera",
+     "pose": "susto",
+     "e": "miedo"
+    },
+    {
+     "id": "OWEN",
+     "en": "farola",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "lejos"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": null,
+   "texto": "And one passenger walks to the back, opens the emergency door, and starts pulling people out.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "arriba",
+     "e": "serio"
+    },
+    {
+     "id": "KAI",
+     "en": "acera",
+     "pose": "caido",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "lejos"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": null,
+   "texto": "Kai first, because he was the youngest. Then Owen. Then the driver. Then three more.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "arriba",
+     "e": "serio"
+    },
+    {
+     "id": "TESS",
+     "en": "lejos",
+     "pose": "caido",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "lejos"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": null,
+   "texto": "Six people out. Then the railing gives way.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": null,
+   "texto": "The passenger who went back in was you.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "farola",
+     "pose": "caido",
+     "e": "triste"
+    }
+   ],
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "lejos"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "They pulled you out of the river nine minutes later. Your heart started again. You didn't wake up.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 3,
+   "texto": "Owen closes the notebook. Now you understand the chat. Seven fourteen. The six people you saved.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 3,
+   "texto": "All of them know each other because all of them owe you their lives.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 3,
+   "texto": "But one thing doesn't fit. Why are you inside them? And where do they go when you are?",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "pie",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "Then you look at your own body, and its eyes are moving under the lids.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "Someone is in there. Right now. Owen is in there.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "pie",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 3,
+   "texto": "When you wake up in one of them, they wake up in you. In a coma. Unable to move, or speak, for a whole day.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cama"
+    },
+    {
+     "cam": "puerta"
+    },
+    {
+     "cam": "cara:OWEN"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "Don't trust the next one, the notes said. Because not all of them want to keep doing this.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "silla",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "You stay in that chair until the nurse wheels Owen back to his room. You don't sleep. You watch your own chest go up and down.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "caido"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 6,
+   "texto": "Day four. You're Priya, an accountant. Day five, a plumber called Sam. Day six, Tess again.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "entrada",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "pensar"
+    }
+   ],
+   "capitulo": "The chat",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 6,
+   "texto": "Priya, the accountant, keeps a spreadsheet in her laptop called room four-oh-nine. Every bill, every month, divided by six.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "teclear",
+     "e": "pensar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 6,
+   "texto": "Sam, the plumber, has fixed the hospital's broken sink on your floor three times, for free, just to walk past your door.",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 6,
+   "texto": "Now you read the chat from the beginning. All three years of it.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "sofa",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "sofa"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 6,
+   "texto": "At first it was just visits. Who's bringing flowers. Who's reading to her this week.",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "silla",
+     "pose": "sentado",
+     "objeto": "papel",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 6,
+   "texto": "Birthday messages for you. Photos of your window from the parking lot. A vote on which music you'd like.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "sofa",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "sofa"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 6,
+   "texto": "Then, three weeks ago, Owen woke up one morning inside your body. In the coma. For a whole day.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 6,
+   "texto": "Then Kai. Then Tess. One by one, a day each, in rotation.",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "acera",
+     "pose": "andar",
+     "e": "preocupado",
+     "vel": 1
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "acera"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 6,
+   "texto": "Owen says it's a gift: you're out, living, while they keep your body company.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "mesa1",
+     "pose": "sentado",
+     "objeto": "taza",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 6,
+   "texto": "Kai says it's a sign. That you're trying to wake up and need their help.",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "barra",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 6,
+   "texto": "But Tess, the driver, writes the same thing every time it's her turn. I can't. I can't be in there.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "sofa"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 6,
+   "texto": "And three days ago, someone new wrote in the chat. Not one of the six.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "sofa",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "sofa"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 6,
+   "texto": "Doctor Amara. Your doctor. The hospital wants to talk to your family about Friday.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "puerta",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 6,
+   "texto": "Friday. Three years. No improvement. The machines.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pie",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 6,
+   "texto": "Doctor Amara isn't a villain. She has eleven patients waiting for that bed and three years of scans that never changed.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "ventana",
+     "pose": "pensar",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cama"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 6,
+   "texto": "You have no family left in the city. Only your sister, June, and she can't afford to fight it.",
+   "quien": [
+    {
+     "id": "JUNE",
+     "en": "silla1",
+     "pose": "sentado",
+     "objeto": "papel",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 6,
+   "texto": "The bills are on her kitchen table. Three years of them. Paid by someone, anonymously, every month.",
+   "quien": [
+    {
+     "id": "JUNE",
+     "en": "silla1",
+     "pose": "sentado",
+     "objeto": "billetes",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 6,
+   "texto": "Six someones. Each one paying a sixth.",
+   "quien": [
+    {
+     "id": "JUNE",
+     "en": "encimera",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 7,
+   "texto": "Day seven. Thursday. You wake up and your hands are on a steering wheel.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "capitulo": "Thursday",
+   "planos": [
+    {
+     "cam": "acera"
+    },
+    {
+     "cam": "alta"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 7,
+   "texto": "Not a bed. A wheel. Tess fell asleep in the bus depot, and now you're her again.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "parada",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "acera"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 7,
+   "texto": "In her pocket there's a note, and this one isn't a warning. It's a confession.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "parada",
+     "pose": "quieto",
+     "objeto": "carta",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "acera"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 7,
+   "texto": "I was driving too fast that night. The truck skidded, but I was late and I was speeding.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "farola",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "lejos"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 7,
+   "texto": "Every time I'm in your body, I hear the river. I can't do it again.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "lejos"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 7,
+   "texto": "So I told the doctor yes. Friday is fine. I'm sorry.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "puerta",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "serio"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 7,
+   "texto": "Tess signed. As the closest thing to family the hospital could find, she signed.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pie",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "triste"
+    }
+   ],
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "cama"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 7,
+   "texto": "The note ends with one line. Don't trust the next one. I wrote it in every note. It was always about me.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "parada",
+     "pose": "sentado",
+     "objeto": "carta",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "acera"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 7,
+   "texto": "You sit in the empty bus for a long time.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "parada",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 7,
+   "texto": "For three years, the woman who was driving that bus has been visiting the person who paid for her mistake.",
+   "planos": [
+    {
+     "cam": "cama"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 7,
+   "texto": "And then, three weeks ago, she started having to lie in that person's bed, inside that person's silence.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "farola",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "lejos"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 7,
+   "texto": "You don't hate her. That surprises you more than anything.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "parada",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 7,
+   "texto": "Then you open the chat and type with Tess's thumbs: everyone. Room four-oh-nine. Tonight. Before midnight.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "parada",
+     "pose": "teclear",
+     "objeto": "movil",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "acera"
+    },
+    {
+     "cam": "alta"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 7,
+   "texto": "And one more line, just for Tess: I'm not angry. Come too.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "parada",
+     "pose": "teclear",
+     "objeto": "movil",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "acera"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 7,
+   "texto": "Five people start typing at once.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "parada",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "pensar"
+    }
+   ],
+   "sfx": "pop",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 7,
+   "texto": "Eleven at night. Room four-oh-nine has never had this many people in it.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "KAI",
+     "en": "ventana",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "caido"
+    }
+   ],
+   "capitulo": "Room 409",
+   "planos": [
+    {
+     "cam": "cama"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 7,
+   "texto": "Owen, in a wheelchair, the day before his surgery. Kai, unemployed, thanks to you.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "KAI",
+     "en": "pie",
+     "pose": "cruzado",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 7,
+   "texto": "June, your sister, who doesn't understand why six strangers are crying at your bed.",
+   "quien": [
+    {
+     "id": "JUNE",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 7,
+   "texto": "And Tess, who is you, standing in the doorway with her own confession in her hand.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "pie",
+     "pose": "quieto",
+     "objeto": "carta",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 7,
+   "texto": "Nobody knows exactly what to do. There's no manual for this. So they just do what they've done for three years. They sit with you.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "KAI",
+     "en": "ventana",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "caido"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 7,
+   "texto": "Owen tells your body about his wife again. Kai plays the same song he always plays. Badly, on his phone.",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "ventana",
+     "pose": "quieto",
+     "objeto": "movil",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "neutro",
+   "dia": 7,
+   "texto": "Kai has a theory. You always wake up in whoever was closest to your body when they fell asleep.",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "ventana",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "neutro",
+   "dia": 7,
+   "texto": "So maybe, if no one else is near you at midnight, there's only one body left to wake up in.",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "pie",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 7,
+   "texto": "One by one, they say goodbye to your body. Owen holds its hand the longest.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "caido"
+    }
+   ],
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 7,
+   "texto": "Then they leave. All of them. They wait in the parking lot and stare at your window.",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "preocupado"
+    },
+    {
+     "id": "OWEN",
+     "en": "parada",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "acera"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 7,
+   "texto": "Only Tess stays. Because tonight, Tess is you.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "caido"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 7,
+   "texto": "Eleven fifty-nine. You lie down on the floor next to your own bed and close Tess's eyes.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "pie",
+     "pose": "caido",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cama"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 7,
+   "texto": "The last thing you see with Tess's eyes is your own hand, hanging off the bed, a few centimeters from hers.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "pie",
+     "pose": "caido",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "caido"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 7,
+   "texto": "Midnight.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "caido"
+    }
+   ],
+   "sfx": "golpe",
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 8,
+   "texto": "The first thing you feel is heavy. Like being buried in sand. The second thing is a hand on yours.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "caido",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cama"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 8,
+   "texto": "You open your eyes. Your eyes. The ceiling is the ceiling of room four-oh-nine.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "musica": "asombro",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 8,
+   "texto": "And holding your hand is Tess. The real Tess. Shaking, crying, saying sorry over and over.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 8,
+   "texto": "You can't talk yet. So you squeeze her hand twice. It means: I know.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 8,
+   "texto": "Outside, in the parking lot, five phones buzz at the same time.",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "acera",
+     "pose": "arriba",
+     "objeto": "movil",
+     "e": "feliz"
+    },
+    {
+     "id": "OWEN",
+     "en": "parada",
+     "pose": "saludar",
+     "e": "feliz"
+    }
+   ],
+   "sfx": "pop",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "acera"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 8,
+   "texto": "Kai runs up four floors because the elevator is too slow. Owen gets there before him, in a wheelchair, somehow.",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "puerta",
+     "pose": "correr",
+     "e": "feliz",
+     "vel": 2
+    },
+    {
+     "id": "OWEN",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 8,
+   "texto": "Doctor Amara tears up the Friday papers in front of June.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pie",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "feliz"
+    },
+    {
+     "id": "JUNE",
+     "en": "puerta",
+     "pose": "abrazo",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 8,
+   "texto": "Tess drives route nine again. Slower now. Every day at seven fourteen, she honks twice on the bridge.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "centro",
+     "pose": "saludar",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "lejos"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 40,
+   "texto": "Weeks later, you're in a wheelchair at the coffee shop. Kai got his job back. You made the manager an offer.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa1",
+     "pose": "sentado",
+     "objeto": "taza",
+     "e": "feliz"
+    },
+    {
+     "id": "KAI",
+     "en": "barra",
+     "pose": "saludar",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 40,
+   "texto": "Owen comes in at ten. Three sugars. He survived his surgery, and he sits at your table now.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "mesa2",
+     "pose": "sentado",
+     "objeto": "taza",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 40,
+   "texto": "Tess comes on Sundays. She doesn't say sorry anymore. She just brings the newspaper and reads you the weather, like she did for three years.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "mesa2",
+     "pose": "sentado",
+     "objeto": "papel",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    },
+    {
+     "cam": "barra"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 40,
+   "texto": "You still can't drink coffee without spilling it. Nobody here minds.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa1",
+     "pose": "sentado",
+     "objeto": "taza",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 40,
+   "texto": "Everything is fine. Until the phone in your pocket buzzes. The seven fourteen chat.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa1",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "preocupado"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "mesa"
+    },
+    {
+     "cam": "barra"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 40,
+   "texto": "A number you don't know has been added to the group.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa1",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 40,
+   "texto": "Its first message: I just woke up in a stranger's body. Do any of you know a woman named June?",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa1",
+     "pose": "susto",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "mesa"
+    },
+    {
+     "cam": "barra"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 40,
+   "texto": "Your sister. Every morning, someone wakes up in a different body. And now it's starting again.",
+   "quien": [
+    {
+     "id": "JUNE",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "musica": "tension",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,438 @@
+{
+ "n": 106,
+ "serie": "ysi",
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "humor",
+ "musica": "jugueton",
+ "titulo": {
+  "es": "¿Y si te cayera hielo azul de un avión en el tejado? 🧊",
+  "en": "What if frozen blue ice from a plane crashed through your roof? 🧊"
+ },
+ "descripcion": {
+  "es": "El hielo azul es agua de los baños de los aviones que se escapa, se congela en el fuselaje y a veces cae al bajar. Ha atravesado tejados de verdad.\n\nVídeo divulgativo.\n\n#curiosidades #aviones",
+  "en": "Blue ice is toilet water that leaks from planes, freezes on the outside, and sometimes falls as they descend. It has gone through real roofs.\n\nScience explainer.\n\n#science #aviation"
+ },
+ "tags": {
+  "es": [
+   "hielo azul avion",
+   "hielo que cae del cielo",
+   "aviones",
+   "curiosidades"
+  ],
+  "en": [
+   "blue ice from planes",
+   "ice falling from sky",
+   "aviation",
+   "weird facts"
+  ]
+ },
+ "originalidad": "Explica de dónde sale el hielo azul con el viaje del agua desde el baño del avión hasta tu tejado, con remate de humor.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Un bloque de hielo atraviesa tu tejado. No hay nubes.",
+   "Este hielo azul viene de un baño."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "🧊",
+     "x": 540,
+     "y": 800,
+     "tam": 200,
+     "anim": "gira"
+    },
+    {
+     "t": "golpe",
+     "x": 540,
+     "y": 650,
+     "r": 90
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 330,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "CIELO DESPEJADO",
+      "en": "CLEAR SKY"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si te cayera hielo azul de un avión en el tejado? Pasa.",
+    "en": "What if frozen blue ice from a plane crashed through your roof? It happens."
+   },
+   "destacar": {
+    "es": [
+     "cayera",
+     "Pasa."
+    ],
+    "en": [
+     "crashed",
+     "happens."
+    ]
+   },
+   "dibujo": "Un bloque de hielo azul atraviesa el tejado de la casa del prota.",
+   "cam": {
+    "z": [
+     1.0,
+     1.12
+    ]
+   }
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 400,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "grieta",
+     "x": 700,
+     "y": 500
+    }
+   ],
+   "texto": {
+    "es": "Estás en el sofá. Cielo despejado. De repente, un agujero en el techo.",
+    "en": "You're on the couch. Clear sky. Suddenly, a hole in the ceiling."
+   },
+   "destacar": {
+    "es": [
+     "despejado.",
+     "techo."
+    ],
+    "en": [
+     "Suddenly,",
+     "ceiling."
+    ]
+   },
+   "dibujo": "El prota en el sofá del salón mirando un agujero en el techo."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "🧊",
+     "x": 700,
+     "y": 1250,
+     "tam": 170,
+     "anim": "quieto"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 380,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "seria"
+    }
+   ],
+   "texto": {
+    "es": "En el suelo, un bloque de hielo. Azul.",
+    "en": "On the floor, a block of ice. Blue."
+   },
+   "destacar": {
+    "es": [
+     "bloque",
+     "Azul."
+    ],
+    "en": [
+     "floor,",
+     "Blue."
+    ]
+   },
+   "dibujo": "Un bloque de hielo azul en el suelo del salón y el prota inclinado mirándolo."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "avion",
+     "x": 540,
+     "y": 700,
+     "escala": 1.2
+    },
+    {
+     "t": "objeto",
+     "e": "🚽",
+     "x": 540,
+     "y": 1000,
+     "tam": 130,
+     "anim": "quieto"
+    },
+    {
+     "t": "flecha",
+     "x1": 540,
+     "y1": 800,
+     "x2": 540,
+     "y2": 1250,
+     "color": "turquesa"
+    }
+   ],
+   "texto": {
+    "es": "Viene de un avión. Del depósito de los baños.",
+    "en": "It came from a plane. From the toilet tank."
+   },
+   "destacar": {
+    "es": [
+     "depósito",
+     "baños."
+    ],
+    "en": [
+     "toilet",
+     "tank."
+    ]
+   },
+   "dibujo": "Un avión en el cielo con una flecha desde su baño hacia abajo."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "noche"
+    },
+    {
+     "t": "avion",
+     "x": 540,
+     "y": 800,
+     "escala": 1.3
+    },
+    {
+     "t": "objeto",
+     "e": "🧊",
+     "x": 620,
+     "y": 880,
+     "tam": 110,
+     "anim": "late"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 10,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 900,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true,
+     "suf": {
+      "es": " km",
+      "en": " km"
+     }
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿LO TOCARÍAS?",
+      "en": "WOULD YOU TOUCH IT?"
+     },
+     "y": 1540,
+     "tam": 60,
+     "fija": true,
+     "en": 0.25
+    }
+   ],
+   "texto": {
+    "es": "El azul es desinfectante. Si hay una fuga, se congela por fuera a diez kilómetros.",
+    "en": "The blue is disinfectant. If there's a leak, it freezes on the outside at six miles up."
+   },
+   "destacar": {
+    "es": [
+     "desinfectante.",
+     "kilómetros."
+    ],
+    "en": [
+     "disinfectant.",
+     "up."
+    ]
+   },
+   "dibujo": "Hielo azul creciendo pegado al avión en el cielo frío."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "tarde"
+    },
+    {
+     "t": "avion",
+     "x": 400,
+     "y": 700
+    },
+    {
+     "t": "objeto",
+     "e": "🧊",
+     "x": 700,
+     "y": 1000,
+     "tam": 140,
+     "anim": "gira"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "SE SUELTA",
+      "en": "IT BREAKS OFF"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "rojo",
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Cuando el avión baja y hace menos frío, el bloque se suelta.",
+    "en": "When the plane descends into warmer air, the block breaks off."
+   },
+   "destacar": {
+    "es": [
+     "Cuando",
+     "suelta."
+    ],
+    "en": [
+     "descends",
+     "off."
+    ]
+   },
+   "dibujo": "El bloque de hielo se separa del avión y cae."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "casa",
+     "x": 780,
+     "y": 1300
+    },
+    {
+     "t": "persona",
+     "x": 540,
+     "y": 1400,
+     "color": "morado"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 300,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "sonrie",
+     "lleva": "💵"
+    }
+   ],
+   "texto": {
+    "es": "Las aerolíneas pagan los daños. Los aviones modernos casi no lo sufren.",
+    "en": "Airlines pay for the damage. Modern planes rarely leak."
+   },
+   "destacar": {
+    "es": [
+     "aerolíneas",
+     "sufren."
+    ],
+    "en": [
+     "Airlines",
+     "leak."
+    ]
+   },
+   "dibujo": "Un señor de traje entrega dinero al prota delante de la casa con el tejado roto."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🧊",
+     "x": 780,
+     "y": 600,
+     "tam": 100,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "es": "Si oyes un golpe y no hay nubes, mira el techo. Puede ser hielo azul.",
+    "en": "If you hear a crash and there are no clouds, check the ceiling. It might be blue ice."
+   },
+   "destacar": {
+    "es": [
+     "golpe",
+     "azul."
+    ],
+    "en": [
+     "ceiling.",
+     "ice."
+    ]
+   },
+   "dibujo": "El prota mira al techo del salón con cara de sospecha."
+  }
+ ]
+}

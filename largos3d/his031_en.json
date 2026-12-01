@@ -1,0 +1,3957 @@
+{
+ "id": "his031_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "NORA": {
+   "color": "#3a2a4c",
+   "halo": "#f4c233",
+   "pelo": "coleta",
+   "peloColor": "#1a1018"
+  },
+  "BEN": {
+   "color": "#e0a030",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "k": 1.05
+  },
+  "LEO": {
+   "color": "#2a2a2c",
+   "halo": "#ff3d2e",
+   "pelo": "corto",
+   "gabardina": true,
+   "corbata": "#8a1414",
+   "k": 1.1
+  },
+  "MOM": {
+   "color": "#d86a7a",
+   "halo": "#ffd27a",
+   "pelo": "coleta",
+   "peloColor": "#9a8a7a"
+  },
+  "IRIS": {
+   "color": "#6aa86a",
+   "halo": "#ffffff",
+   "pelo": "coleta",
+   "peloColor": "#c87a3a"
+  }
+ },
+ "titulo": "Every Midnight You and a Stranger Swap Lives. Tonight She Didn't Swap Back.",
+ "descripcion": "Every midnight you swap lives with Nora, a stranger with a penthouse across the river. You make rules. She pays your rent. She calls your mom. Then you find a list of nine names in her drawer, and yours is the only one not crossed out. On day 41, she doesn't swap back.\n\nAn original animated story. Fiction.\n\n#story #animation",
+ "tags": [
+  "body swap story",
+  "swap lives",
+  "animated story",
+  "midnight swap",
+  "story time"
+ ],
+ "paquete": {
+  "titulo": "Every Midnight You and a Stranger Swap Lives. Tonight She Didn't Swap Back.",
+  "miniatura": "you in a stranger's bed at night holding a phone with the text I'M KEEPING IT; text: SHE KEPT MY LIFE"
+ },
+ "promesa": "By the end of this, you'll know why a woman with a penthouse wanted a life like yours.",
+ "originalidad": "The swap is nightly and with the same stranger, the rich one is the one who wants the broke life (for the mom who calls), and the list of nine kept lives turns it into a mystery with a last twist.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 0,
+  "descartados": [
+   "You have $41 and someone wants your life.",
+   "You wake up in a penthouse in a stranger's body."
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 41,
+   "texto": "At midnight, you and a stranger swap lives. Tonight, she didn't swap back.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "cama",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "capitulo": "Intro",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 41,
+   "texto": "You're still in her body. Her penthouse. Her silk sheets. And your phone just lit up.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "ventana",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "sofa"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 41,
+   "texto": "A text from your own number: I'm sorry. I'm keeping it.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "ventana",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 41,
+   "texto": "Keeping what? Your life. The one with forty-one dollars in the bank.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "ventana"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 41,
+   "texto": "By the end of this, you'll know why a woman with a penthouse wanted a life like yours.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "farola",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "lejos"
+    }
+   ]
+  },
+  {
+   "sitio": "ciudad",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "But to get there, we have to go back to the first midnight.",
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "noche",
+   "animo": "neutro",
+   "dia": 1,
+   "texto": "Forty-one days earlier. You clean offices at night. Your shift ends at eleven.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pasillo",
+     "pose": "llevar",
+     "objeto": "caja",
+     "e": "triste"
+    }
+   ],
+   "capitulo": "The first midnight",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 1,
+   "texto": "Your bank app says forty-one dollars. Rent is due on Friday.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "parada",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "neutro",
+   "dia": 1,
+   "texto": "Your roommate Ben has already left a note on the fridge. It just says: Friday. Underlined twice.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "encimera",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "mesa"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 1,
+   "texto": "You go to bed at eleven fifty-eight, too tired to even take your shoes off.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "caido",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Midnight. Something pulls you backwards, like falling asleep on a train.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "caido",
+     "e": "miedo",
+     "fx": "ondas"
+    }
+   ],
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "You open your eyes, and the ceiling is three times higher than yours.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "cama",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "ventana"
+    },
+    {
+     "cam": "cara:NORA"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "The bed is huge. The window shows the whole city, and the river, and your side of the river.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "ventana",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "sofa"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "You walk to the bathroom mirror. The face in it is not yours.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "pie",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "A woman, maybe thirty. Dark hair. A scar on her chin you've never seen in your life.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "Her phone is on the nightstand. The lock screen says Nora.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "cama",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 1,
+   "texto": "You don't sleep. You sit on the floor and wait for something, anything, to make sense.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "sofa"
+    },
+    {
+     "cam": "tele"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 2,
+   "texto": "Morning comes, and nothing makes sense. So you do the only thing you can think of.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "centro",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "pensar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "sofa"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 2,
+   "texto": "You call your own number.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "ventana",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "It rings four times. Then someone picks up and screams with your voice.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "ventana"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "Across the river, in your tiny room, Nora is staring at your face in your cracked mirror.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "You both talk at the same time. Who are you. What did you do. Where is my body.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "centro",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "sofa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 2,
+   "texto": "Then she says something that stops you cold: your fridge is empty. Like, completely empty.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "encimera",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 2,
+   "texto": "You agree on one thing: don't tell anyone. Not yet.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "farola",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 2,
+   "texto": "You spend the day as her. She spends the day as you. Nobody notices.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "acera",
+     "pose": "andar",
+     "e": "preocupado",
+     "vel": 1
+    }
+   ],
+   "planos": [
+    {
+     "cam": "acera"
+    },
+    {
+     "cam": "alta"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "And at midnight, you both go to bed holding your breath.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "cama",
+     "pose": "caido",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "alegre",
+   "dia": 3,
+   "texto": "You wake up in your own bed, with your own shoes still on.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "susto",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "ventana"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "alegre",
+   "dia": 3,
+   "texto": "You laugh so loud that Ben bangs on the wall.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "sfx": "pop",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 3,
+   "texto": "Then you see it. A sticky note on your mirror, in handwriting that isn't yours.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "ventana"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 3,
+   "texto": "It says: same time tomorrow?",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "ciudad",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 7,
+   "texto": "It happens again the next midnight. And the next. Every single night.",
+   "capitulo": "The rules",
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 7,
+   "texto": "One day you're you. The next day you're her. Like sharing a coat you can't take off.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "andar",
+     "e": "pensar",
+     "vel": 1
+    },
+    {
+     "id": "NORA",
+     "en": "lejos",
+     "pose": "andar",
+     "e": "pensar",
+     "vel": 1
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "lejos"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 7,
+   "texto": "So you make rules, in a shared note on both phones.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "sola",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 7,
+   "texto": "Rule one: don't ruin each other's life.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "sola",
+     "pose": "teclear",
+     "objeto": "movil",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "neutro",
+   "dia": 7,
+   "texto": "Rule two: be in bed by midnight, every night, wherever you are.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "movil",
+     "objeto": "movil"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "neutro",
+   "dia": 7,
+   "texto": "Rule three: write down everything that happened today, so the other one isn't lost tomorrow.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla1",
+     "pose": "teclear",
+     "objeto": "movil",
+     "e": "pensar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 7,
+   "texto": "Her notes are short and polite. Meeting at ten. Brother called. Don't answer.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "sofa",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "pensar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "sofa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 7,
+   "texto": "Your notes are long and messy. Mostly apologies about the fridge.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "encimera",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 9,
+   "texto": "Her life is a glass building with her name on the door. She designs bridges.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "despacho",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "mesa"
+    },
+    {
+     "cam": "despacho"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 9,
+   "texto": "On your first day there, you hide in her office and pretend to read plans upside down.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "mesa",
+     "pose": "pensar",
+     "objeto": "papel",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 9,
+   "texto": "An assistant brings you coffee without asking. You almost cry.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "mesa",
+     "pose": "quieto",
+     "objeto": "taza",
+     "e": "feliz"
+    }
+   ],
+   "sfx": "pop",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "noche",
+   "animo": "alegre",
+   "dia": 9,
+   "texto": "On her days in your life, she cleans offices at night. Badly.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pasillo",
+     "pose": "llevar",
+     "objeto": "caja",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "mesa"
+    },
+    {
+     "cam": "despacho"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 9,
+   "texto": "Your supervisor calls you the next morning: who taught you to mop in circles?",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "acera"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 9,
+   "texto": "You write in the note: please don't get me fired. She writes back: sorry. Learning.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla1",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 9,
+   "texto": "There are small disasters. She doesn't know you're allergic to cats, and spends your day petting your neighbor's.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "acera"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 9,
+   "texto": "You wake up the next time as you with your eyes swollen shut. Rule five: no cats.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 9,
+   "texto": "You don't know she's left-handed, and sign one of her contracts like a child.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "mesa",
+     "pose": "teclear",
+     "objeto": "papel",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 9,
+   "texto": "Her assistant stares at the signature for a long time, then says nothing. Rich people are allowed to be weird.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "mesa",
+     "pose": "quieto",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 14,
+   "texto": "And slowly, without planning it, you start to look forward to her days.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "sofa",
+     "pose": "sentado",
+     "objeto": "taza",
+     "e": "feliz"
+    }
+   ],
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "sofa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 14,
+   "texto": "The hot water that never runs out. The fridge that's always full. The silence.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "encimera",
+     "pose": "quieto",
+     "objeto": "taza",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 14,
+   "texto": "On her days, you walk to the middle of the bridge at sunset and look at your own building.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "pensar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "lejos"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 14,
+   "texto": "Somewhere in there, someone with your face is eating your cereal. It should feel scary. It feels like company.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "farola",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "lejos"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 14,
+   "texto": "But it's a strange silence. Nobody calls Nora. Nobody texts her except her brother.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "sofa",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "sofa"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 14,
+   "texto": "And her brother, Leo, never asks how she is. He asks if she signed.",
+   "quien": [
+    {
+     "id": "LEO",
+     "en": "acera",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "acera"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 14,
+   "texto": "Signed what? There's a folder in her desk with his sticky notes all over it. Sign here. Sign here.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "despacho",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 14,
+   "texto": "You leave the folder alone. Rule one.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "despacho",
+     "pose": "cruzado",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 14,
+   "texto": "Rule one. The rule she wrote. You wonder, for the first time, why she wrote it first.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "cama",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "ventana"
+    },
+    {
+     "cam": "cara:NORA"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 20,
+   "texto": "Day twenty. Friday. Rent day. And it's your day to be you.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "encimera",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "capitulo": "Friday",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 20,
+   "texto": "You have forty-one dollars and a speech ready for Ben about next week.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "encimera",
+     "pose": "pensar",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 20,
+   "texto": "Ben comes into the kitchen, and he's smiling.",
+   "quien": [
+    {
+     "id": "BEN",
+     "en": "puerta",
+     "pose": "saludar",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 20,
+   "texto": "He says: thanks for the rent, man. Early, for once. And the groceries.",
+   "quien": [
+    {
+     "id": "BEN",
+     "en": "silla2",
+     "pose": "senalar",
+     "e": "feliz"
+    }
+   ],
+   "sfx": "pop",
+   "planos": [
+    {
+     "cam": "mesa"
+    },
+    {
+     "cam": "cara:BEN"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 20,
+   "texto": "You open the fridge. It's full. Real food. Vegetables you can't name.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "encimera",
+     "pose": "susto",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 20,
+   "texto": "Your bank app says: transfer received. Rent covered. Plus two hundred dollars. Memo: groceries, rule one.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla1",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 20,
+   "texto": "You write: you didn't have to do that. She writes: I know.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "farola",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "lejos"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 20,
+   "texto": "Then the phone rings. It's your mom. You haven't called her in five months.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla1",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 20,
+   "texto": "You pick up, ready to say sorry. And your mom says: same time Sunday, sweetheart?",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla1",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "susto"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 20,
+   "texto": "Same time Sunday. Nora has been calling your mom. Every Sunday. For three weeks.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "ventana",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "feliz"
+    }
+   ],
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "sofa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 20,
+   "texto": "Your mom laughs on the phone in a way you haven't heard since you were a kid.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "encimera",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 20,
+   "texto": "She says: you sound different lately. Happier.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "silla2",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 20,
+   "texto": "You don't know whether to be grateful or terrified.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 20,
+   "texto": "You hang up and sit on the kitchen floor for a while.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "encimera",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 20,
+   "texto": "Ben finds you there and doesn't ask anything. He just sits down next to you with two spoons and a tub of ice cream. Her ice cream.",
+   "quien": [
+    {
+     "id": "BEN",
+     "en": "encimera",
+     "pose": "sentado",
+     "objeto": "caja",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    },
+    {
+     "cam": "cara:BEN"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 20,
+   "texto": "That night you write a new rule in the note. Rule four: no secrets.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "teclear",
+     "objeto": "movil",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 20,
+   "texto": "She takes a long time to answer. Then she writes: okay.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "pensar"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 20,
+   "texto": "She was lying.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "sofa"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 30,
+   "texto": "Day thirty. You're Nora today, and you can't find her passport for a work trip.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "pie",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "capitulo": "The drawer",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 30,
+   "texto": "Bottom drawer. Under the sweaters. There's a small wooden box.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "pie",
+     "pose": "llevar",
+     "objeto": "caja",
+     "e": "pensar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 30,
+   "texto": "Inside: an old pocket watch, stopped at twelve. And a folded sheet of paper.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "cama",
+     "pose": "sentado",
+     "objeto": "papel",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "ventana"
+    },
+    {
+     "cam": "cara:NORA"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 30,
+   "texto": "It's a list of names. Nine names, in her handwriting.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "cama",
+     "pose": "sentado",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 30,
+   "texto": "Eight of them are crossed out.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "cama",
+     "pose": "sentado",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 30,
+   "texto": "The ninth one is not. The ninth one is yours.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "cama",
+     "pose": "susto",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "musica": "asombro",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 30,
+   "texto": "Your full name. Your street. And next to it, the date of the first midnight.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "pie",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "ventana"
+    },
+    {
+     "cam": "cara:NORA"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 30,
+   "texto": "This was never random. She chose you.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 30,
+   "texto": "You take a photo of the list and put everything back exactly where it was.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "pie",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "ventana"
+    },
+    {
+     "cam": "cara:NORA"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 30,
+   "texto": "You search the first crossed-out name. Iris Calloway.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "sola",
+     "pose": "teclear",
+     "objeto": "movil",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 30,
+   "texto": "A news story from four years ago. A dentist who quit her job, sold her flat and moved away overnight.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "sola",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "mesa"
+    },
+    {
+     "cam": "barra"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 30,
+   "texto": "Her family said she became a different person. Literally. Different laugh, different handwriting.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "sola",
+     "pose": "pensar",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "tienda",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 30,
+   "texto": "You find her. She works in a flower shop two towns away.",
+   "quien": [
+    {
+     "id": "IRIS",
+     "en": "caja",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "NORA",
+     "en": "entrada",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "caja"
+    }
+   ]
+  },
+  {
+   "sitio": "tienda",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 30,
+   "texto": "You walk in wearing Nora's face, and the woman behind the counter goes white.",
+   "quien": [
+    {
+     "id": "IRIS",
+     "en": "caja",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "caja"
+    }
+   ]
+  },
+  {
+   "sitio": "tienda",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 30,
+   "texto": "She whispers: did she let you go too?",
+   "quien": [
+    {
+     "id": "IRIS",
+     "en": "caja",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "NORA",
+     "en": "cliente",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "tienda",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 30,
+   "texto": "Too. The word sits in your stomach like a stone.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "cliente",
+     "pose": "pensar",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "caja"
+    }
+   ]
+  },
+  {
+   "sitio": "tienda",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 30,
+   "texto": "Iris tells you everything in the back room, between buckets of roses.",
+   "quien": [
+    {
+     "id": "IRIS",
+     "en": "estante",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "NORA",
+     "en": "pasillo",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "caja"
+    }
+   ]
+  },
+  {
+   "sitio": "tienda",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 30,
+   "texto": "The watch doesn't make you swap with anyone. It looks for someone who has what you don't.",
+   "quien": [
+    {
+     "id": "IRIS",
+     "en": "estante",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "caja"
+    }
+   ]
+  },
+  {
+   "sitio": "tienda",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 30,
+   "texto": "And when you find a life you want to keep, you just don't go to sleep at midnight.",
+   "quien": [
+    {
+     "id": "IRIS",
+     "en": "estante",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "caja"
+    }
+   ]
+  },
+  {
+   "sitio": "tienda",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 30,
+   "texto": "Iris was the first life Nora kept. Nora left her a dentist's body and a dentist's debts.",
+   "quien": [
+    {
+     "id": "IRIS",
+     "en": "caja",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "caja"
+    }
+   ]
+  },
+  {
+   "sitio": "ciudad",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 30,
+   "texto": "Then Nora got bored. Or lonely. And moved on. Eight times.",
+   "planos": [
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 30,
+   "texto": "Wait. If Iris was the first one, then whose body is Nora's?",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "farola",
+     "pose": "pensar",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "lejos"
+    }
+   ]
+  },
+  {
+   "sitio": "tienda",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 30,
+   "texto": "Iris shakes her head. Nobody knows. Not even her, maybe.",
+   "quien": [
+    {
+     "id": "IRIS",
+     "en": "caja",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "tienda",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 30,
+   "texto": "Before you leave, Iris grabs your arm. She says: when she stops writing to you, it's already happening.",
+   "quien": [
+    {
+     "id": "IRIS",
+     "en": "entrada",
+     "pose": "senalar",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "caja"
+    },
+    {
+     "cam": "pasillo"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 30,
+   "texto": "You take the train back with the photo of the list open on your phone the whole way.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "parada",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "acera"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 30,
+   "texto": "You get home at eleven fifty-five. You run up the stairs of the penthouse.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "puerta",
+     "pose": "correr",
+     "e": "miedo",
+     "vel": 2
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "sofa"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 31,
+   "texto": "You make it to bed. Midnight. And you wake up as you.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "susto",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 31,
+   "texto": "For now.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 33,
+   "texto": "You don't tell her what you know. You pretend. Like she did.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa1",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "serio"
+    }
+   ],
+   "capitulo": "Acting normal",
+   "planos": [
+    {
+     "cam": "mesa"
+    },
+    {
+     "cam": "barra"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 33,
+   "texto": "You keep writing in the note. Cheerful. Normal. Today was fine. Ben says hi.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa1",
+     "pose": "teclear",
+     "objeto": "movil",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 34,
+   "texto": "But now you read her notes differently. Every nice thing feels like a test drive.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "sofa",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "pensar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "sofa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 34,
+   "texto": "The rent. The groceries. Your mom. She wasn't helping you. She was moving in.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "encimera",
+     "pose": "cruzado",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 34,
+   "texto": "So you test her. You write: I think I'm going to tell Ben about us.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "teclear",
+     "objeto": "movil",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 34,
+   "texto": "Her answer comes in four seconds. Don't. Please. Not yet.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "preocupado"
+    }
+   ],
+   "sfx": "pop",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 34,
+   "texto": "Not yet. What happens after yet?",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "farola",
+     "pose": "pensar",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "lejos"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 36,
+   "texto": "On her days, you start opening drawers you never touched. Rule one is dead anyway.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "despacho",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 36,
+   "texto": "Leo's folder. You finally read it.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "despacho",
+     "pose": "sentado",
+     "objeto": "papel",
+     "e": "pensar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 36,
+   "texto": "It's a transfer. Everything Nora owns goes to Leo if she signs. The firm, the penthouse, the money.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "despacho",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "mesa"
+    },
+    {
+     "cam": "despacho"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 36,
+   "texto": "Leo walks into the office without knocking.",
+   "quien": [
+    {
+     "id": "LEO",
+     "en": "entrada",
+     "pose": "andar",
+     "e": "serio",
+     "vel": 1
+    },
+    {
+     "id": "NORA",
+     "en": "despacho",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 36,
+   "texto": "He sits down, smiles, and says: you're different lately, sis. Did you finally decide?",
+   "quien": [
+    {
+     "id": "LEO",
+     "en": "mesa",
+     "pose": "sentado",
+     "e": "mueca"
+    },
+    {
+     "id": "NORA",
+     "en": "despacho",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "mesa"
+    },
+    {
+     "cam": "despacho"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 36,
+   "texto": "Then he leans in and says one more thing, very quietly. You won't be needing any of it.",
+   "quien": [
+    {
+     "id": "LEO",
+     "en": "mesa",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 36,
+   "texto": "He knows. Leo knows about the watch.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "acera",
+     "pose": "andar",
+     "e": "miedo",
+     "vel": 1.4
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 36,
+   "texto": "You go home and do something you've never done as Nora. You check her bank history.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "sofa",
+     "pose": "teclear",
+     "objeto": "movil",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "sofa"
+    },
+    {
+     "cam": "tele"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 36,
+   "texto": "Eleven years of transfers to Leo. Every month. Like rent. Like someone paying to stay somewhere.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "sofa",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "sofa"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 36,
+   "texto": "That night you write to her: who is Leo, really?",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "cama",
+     "pose": "teclear",
+     "objeto": "movil",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 36,
+   "texto": "No answer. For the first time in forty days, the note stays empty.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "cama",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "ventana"
+    },
+    {
+     "cam": "cara:NORA"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 41,
+   "texto": "Day forty-one. Midnight.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "cama",
+     "pose": "caido",
+     "e": "miedo"
+    }
+   ],
+   "capitulo": "She didn't swap back",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 41,
+   "texto": "You lie in Nora's bed and wait for the pull. The falling feeling. The train.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "cama",
+     "pose": "caido",
+     "e": "preocupado",
+     "fx": "ondas"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "ventana"
+    },
+    {
+     "cam": "cara:NORA"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 41,
+   "texto": "It doesn't come.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "cama",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 41,
+   "texto": "Twelve oh one. Twelve oh five. Twelve thirty. You're still her.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "ventana",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "sofa"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 41,
+   "texto": "Then the text from your own number. I'm sorry. I'm keeping it.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "ventana",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "sofa"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 41,
+   "texto": "You run. Across the bridge, in her shoes, in the middle of the night.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "centro",
+     "pose": "correr",
+     "e": "miedo",
+     "vel": 3
+    }
+   ],
+   "musica": "tension",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "lejos"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 41,
+   "texto": "Your apartment is dark. Your bed is empty. Ben is asleep on the couch.",
+   "quien": [
+    {
+     "id": "BEN",
+     "en": "sofa",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "sofa"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 41,
+   "texto": "He opens one eye, sees a stranger, and screams.",
+   "quien": [
+    {
+     "id": "BEN",
+     "en": "sofa",
+     "pose": "susto",
+     "e": "miedo"
+    },
+    {
+     "id": "NORA",
+     "en": "puerta",
+     "pose": "arriba",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 41,
+   "texto": "You say: Ben, it's me. Where am I? He says: you went to your mom's. You said you wanted to see her.",
+   "quien": [
+    {
+     "id": "BEN",
+     "en": "sofa2",
+     "pose": "quieto",
+     "e": "preocupado"
+    },
+    {
+     "id": "NORA",
+     "en": "centro",
+     "pose": "senalar",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "sofa"
+    },
+    {
+     "cam": "tele"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 41,
+   "texto": "Nora's phone buzzes in your hand. Leo. Five missed calls. Then a text: where is the watch?",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "acera",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "pop",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "acera"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 41,
+   "texto": "You touch your coat pocket. The watch is there. You grabbed it from her drawer before you ran, without thinking.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "acera",
+     "pose": "quieto",
+     "objeto": "llave",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "acera"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 41,
+   "texto": "Your mom's house is two hours away by night bus.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "parada",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 41,
+   "texto": "You spend the whole ride looking at Nora's reflection in the window.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "parada",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "acera"
+    },
+    {
+     "cam": "alta"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 41,
+   "texto": "Who would steal a life with forty-one dollars in it?",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "lejos",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 42,
+   "texto": "Four in the morning. Your mom's kitchen light is on.",
+   "capitulo": "Your mom's kitchen",
+   "planos": [
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 42,
+   "texto": "Through the window, you see yourself. Your body. Making tea for your mom.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "encimera",
+     "pose": "quieto",
+     "objeto": "taza",
+     "e": "feliz"
+    },
+    {
+     "id": "MOM",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 42,
+   "texto": "Your mom is laughing. That laugh again.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 42,
+   "texto": "You knock. Your own face opens the door, and it isn't surprised at all.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "NORA",
+     "en": "silla1",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "mesa"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 42,
+   "texto": "Your mom says: oh, a friend of yours? At this hour? I'll make more tea.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "encimera",
+     "pose": "quieto",
+     "objeto": "taza",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 42,
+   "texto": "You sit at your mom's table, in a stranger's body, across from yourself.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 42,
+   "texto": "And Nora finally tells you the truth, in your voice.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 42,
+   "texto": "She doesn't know whose body she was born in. She's been jumping for eleven years.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla2",
+     "pose": "pensar",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "mesa"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 42,
+   "texto": "Every life she kept had money. And every one of them was empty.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "sofa"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 42,
+   "texto": "Leo isn't her brother. He's the man who sold her the watch. And he wants it back, with everything she owns.",
+   "quien": [
+    {
+     "id": "LEO",
+     "en": "despacho",
+     "pose": "cruzado",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 42,
+   "texto": "She says every new body felt like a hotel. Nice sheets. No one waiting for you to come home.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 42,
+   "texto": "She found you because the watch showed her your mom's phone calls. The ones you weren't answering.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 42,
+   "texto": "Then she says: your life is the first one where someone calls me just to talk.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "MOM",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 42,
+   "texto": "Forty-one dollars. And a mom who calls on Sundays. That was the treasure.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 42,
+   "texto": "You look at your mom, humming at the stove, and you understand Nora completely.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 42,
+   "texto": "Which makes it worse. Because it's still your life.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 42,
+   "texto": "You put the pocket watch on the table.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "silla1",
+     "pose": "quieto",
+     "objeto": "llave",
+     "e": "serio"
+    }
+   ],
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 42,
+   "texto": "Nora goes pale in your face. Without the watch, she can't jump again. Neither of you can.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla2",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "neutro",
+   "dia": 42,
+   "texto": "So you make the last deal. Tonight at midnight, you both go to sleep. Holding the watch together.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "silla1",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "silla2",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 42,
+   "texto": "You get your life back. And she gets one thing from yours: Sunday calls with your mom. As a friend.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "encimera",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "neutro",
+   "dia": 42,
+   "texto": "You also make her promise one more thing: she signs nothing for Leo. Not the penthouse, not the firm.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "silla1",
+     "pose": "senalar",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "silla2",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "neutro",
+   "dia": 42,
+   "texto": "Your mom comes back with three cups of tea and asks why everyone looks so serious at five in the morning.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "encimera",
+     "pose": "llevar",
+     "objeto": "taza",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "neutro",
+   "dia": 42,
+   "texto": "Nora says, with your mouth: we were just talking about Sundays.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "neutro",
+   "dia": 42,
+   "texto": "She agrees. She cries a little. You both do.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "NORA",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 43,
+   "texto": "Midnight. The falling feeling. The train.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "caido",
+     "e": "preocupado",
+     "fx": "ondas"
+    }
+   ],
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 43,
+   "texto": "You wake up in your old bedroom at your mom's, in your own body, shoes still on. Forty-one dollars. Perfect.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "susto",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "ventana"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 43,
+   "texto": "Then you see it. A sticky note on your mirror, in handwriting that isn't yours, and isn't Nora's either.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 43,
+   "texto": "It says: thanks for the watch. Same time tomorrow? Leo.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "susto",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 43,
+   "texto": "Your heart stops. Leo was in your mom's house. While you slept. While you swapped.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "ventana"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 43,
+   "texto": "You check the table. The watch is gone.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 43,
+   "texto": "And somewhere across the river, a man is lying in bed, holding it, waiting for midnight.",
+   "quien": [
+    {
+     "id": "LEO",
+     "en": "farola",
+     "pose": "quieto",
+     "objeto": "llave",
+     "e": "mueca"
+    }
+   ],
+   "musica": "tension",
+   "planos": [
+    {
+     "cam": "lejos"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 43,
+   "texto": "At midnight, you and a stranger swap lives. And this time, you know exactly who.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "caido",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  }
+ ]
+}

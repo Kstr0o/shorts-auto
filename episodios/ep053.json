@@ -1,0 +1,333 @@
+{
+ "n": 53,
+ "formato": "toni",
+ "tono_voz": "humor",
+ "titulo_fijo": {
+  "es": "DÍA 38: UN ADIVINO CON UNA GALLETA",
+  "en": "DAY 38: A FORTUNE TELLER WITH ONE COOKIE"
+ },
+ "titulo": {
+  "es": "Día 38 de 100 para ser millonario: ADIVINO con una sola galleta de la suerte 🥠",
+  "en": "Day 38 of 100 to become a millionaire: a FORTUNE TELLER with one cookie 🥠"
+ },
+ "descripcion": {
+  "es": "Toni debe 67€. Día 38: lee el futuro con una sola galleta de la suerte que usa todo el día.\n\nSerie de humor y ficción. No es asesoramiento financiero.\n#humor #animacion",
+  "en": "Toni owes $67. Day 38: he reads the future from one fortune cookie he reuses all day.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "es": [
+   "humor",
+   "animacion",
+   "toni",
+   "dinero",
+   "adivino"
+  ],
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "fortune teller"
+  ]
+ },
+ "originalidad": "Toni adivina el futuro con la misma galleta para todos hasta que la rompe y lee su propio mensaje: humor de fracaso, sin tarot ni copiar a nadie.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 49
+ },
+ "escenas": [
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "🥠 FUTURO 1 €",
+      "en": "🥠 FUTURE $1"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "es": "Día 38. Toni lee el futuro. Herramienta: una galleta de la suerte.",
+    "en": "Day 38. Toni reads the future. His only tool: one fortune cookie."
+   },
+   "destacar": {
+    "es": [
+     "38.",
+     "suerte."
+    ],
+    "en": [
+     "38.",
+     "cookie."
+    ]
+   }
+  },
+  {
+   "fondo": "rayos",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 540
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "«TE ESPERA ALGO BUENO»",
+      "en": "\"GOOD THINGS ARE COMING\""
+     },
+     "y": 650,
+     "tam": 90,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "es": "El papel dice: te espera algo bueno. Se lo lee a todo el mundo.",
+    "en": "The paper says: good things are coming. He reads it to everyone."
+   },
+   "destacar": {
+    "es": [
+     "bueno.",
+     "todo"
+    ],
+    "en": [
+     "coming.",
+     "everyone."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 300
+    },
+    {
+     "n": "colega",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "+9 €",
+      "en": "+$9"
+     },
+     "etiqueta": {
+      "es": "9 FUTUROS",
+      "en": "9 FUTURES"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Nueve clientes, un euro cada uno. Todos con el mismo futuro maravilloso.",
+    "en": "Nine customers, a dollar each. All with the same wonderful future."
+   },
+   "destacar": {
+    "es": [
+     "Nueve",
+     "mismo"
+    ],
+    "en": [
+     "Nine",
+     "same"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "arriba",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "🥠💥",
+      "en": "🥠💥"
+     },
+     "y": 650,
+     "tam": 120,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "¿QUÉ HACE TONI MAÑANA?",
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "es": "El décimo cliente aprieta la galleta. Se rompe. Sale otro papel.",
+    "en": "Customer ten squeezes the cookie. It cracks. A second paper falls out."
+   },
+   "destacar": {
+    "es": [
+     "décimo",
+     "papel."
+    ],
+    "en": [
+     "ten",
+     "paper"
+    ]
+   }
+  },
+  {
+   "fondo": "rayos_rojo",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "«PAGA LO QUE DEBES»",
+      "en": "\"PAY WHAT YOU OWE\""
+     },
+     "y": 650,
+     "tam": 100,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "es": "Toni lo lee en voz alta: paga lo que debes.",
+    "en": "Toni reads it out loud: pay what you owe."
+   },
+   "destacar": {
+    "es": [
+     "alta:",
+     "debes."
+    ],
+    "en": [
+     "loud:",
+     "owe."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 300
+    },
+    {
+     "n": "madre",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "-2 €",
+      "en": "-$2"
+     },
+     "etiqueta": {
+      "es": "A MAMÁ",
+      "en": "TO MOM"
+     },
+     "color": "#e63946",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Se asusta tanto que le paga dos euros a su madre. Solo por si acaso.",
+    "en": "It scares him so much he pays Mom two dollars. Just in case."
+   },
+   "destacar": {
+    "es": [
+     "dos",
+     "acaso."
+    ],
+    "en": [
+     "two",
+     "case."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "-58 €",
+      "en": "-$58"
+     },
+     "etiqueta": {
+      "es": "BALANCE DÍA 38",
+      "en": "DAY 38 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Ahora debe 58. Se comió la galleta. El futuro sabía a cartón.",
+    "en": "He owes 58 now. He ate the cookie. The future tasted like cardboard."
+   },
+   "destacar": {
+    "es": [
+     "58.",
+     "cartón."
+    ],
+    "en": [
+     "58",
+     "cardboard."
+    ]
+   }
+  }
+ ]
+}

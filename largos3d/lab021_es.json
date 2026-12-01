@@ -1,0 +1,4393 @@
+{
+ "id": "lab021_es",
+ "idioma": "es",
+ "tono_voz": "misterio",
+ "hud": "DÍA",
+ "titulo": "¿Y si te tocara estar dentro de la tortuga romana? 🛡️",
+ "descripcion": "Te alistas en la legión y te toca la formación más famosa de Roma: la tortuga (testudo). La vives desde dentro: cómo se cierra, por qué aguanta las flechas, por qué se rompe con las piedras (Cremona, año 69, según Tácito), cómo servía de rampa para subir murallas (Heracleo, según Tito Livio) y el día en que los romanos se arrodillaron a propósito para engañar a los partos (Plutarco, Vida de Antonio).\n\nLos personajes (Marco, el centurión Casio) son inventados; los hechos son de las fuentes antiguas citadas. Pesos del escudo según reconstrucciones modernas.\n\n#historia #roma",
+ "tags": [
+  "tortuga romana",
+  "testudo",
+  "legion romana",
+  "formacion testudo",
+  "roma",
+  "historia",
+  "batallas"
+ ],
+ "paquete": {
+  "titulo": "¿Y si te tocara estar dentro de la tortuga romana? 🛡️",
+  "miniatura": "techo de escudos rojos visto desde dentro con flechas asomando; texto: DIEZ KILOS ENCIMA"
+ },
+ "promesa": "Al final verás el día en que la tortuga se arrodilló a propósito y engañó a un ejército entero.",
+ "originalidad": "No explica la formación desde fuera: la vives dentro como recluta, con los tres usos reales (flechas, rampa de Heracleo, engaño a los partos) y el día que se rompió en Cremona.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 0,
+  "descartados": [
+   "Diez kilos de madera son lo único entre tú y mil flechas.",
+   "¿Cuánto aguantarías dentro de la tortuga romana?"
+  ]
+ },
+ "musica": "tension",
+ "reparto": {
+  "TU": {
+   "color": "#c8221f",
+   "halo": "#f4c233"
+  },
+  "MARCO": {
+   "color": "#b5452f",
+   "halo": "#ffd27a",
+   "pelo": "corto"
+  },
+  "CENT": {
+   "color": "#8a1414",
+   "halo": "#ff3d2e",
+   "pelo": "sombrero",
+   "k": 1.1
+  },
+  "ENEM": {
+   "color": "#3d61a8",
+   "halo": "#3de0ff",
+   "pelo": "corto"
+  },
+  "DOC": {
+   "color": "#e8e8f0",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "gabardina": true
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "Está oscuro, hace un calor horrible y tienes un escudo de diez kilos encima de la cabeza.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "campo",
+     "pose": "arriba",
+     "e": "miedo"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      16,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga",
+     "avanza": 0.6
+    },
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:TU"
+    }
+   ],
+   "capitulo": "Intro"
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "Fuera, sobre tu techo de escudos, llueven flechas y piedras como granizo.",
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      16,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga",
+     "avanza": 0.6
+    },
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4
+    }
+   ],
+   "flechas": {
+    "de": [
+     0,
+     -20
+    ],
+    "a": [
+     0,
+     16
+    ],
+    "n": 160,
+    "ancho": 24
+   },
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "almena"
+    }
+   ],
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "Estás dentro de la tortuga romana, la formación más famosa de Roma.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "campo",
+     "pose": "arriba",
+     "e": "preocupado"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      14,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga",
+     "avanza": 0.5
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 1,
+   "texto": "Y la pregunta es sencilla: ¿saldrías vivo de ahí dentro?",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:DOC"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 1,
+   "texto": "Hoy vas a vivirlo desde dentro, paso a paso, como un soldado más.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pizarra",
+     "pose": "pensar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:DOC"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Y al final verás el día en que la tortuga se arrodilló a propósito y engañó a un ejército entero.",
+   "tropas": [
+    {
+     "n": 420,
+     "filas": 7,
+     "en": [
+      0,
+      26,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga"
+    },
+    {
+     "n": 300,
+     "filas": 3,
+     "en": [
+      0,
+      -26,
+      0
+     ],
+     "color": "#3d61a8",
+     "escudo": false,
+     "lanza": false
+    }
+   ],
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "frente"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 1,
+   "texto": "Pero antes, tienes que aprender a sujetar el escudo.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "mesa",
+     "pose": "llevar",
+     "objeto": "caja",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:DOC"
+    }
+   ]
+  },
+  {
+   "sitio": "ciudad",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 1,
+   "texto": "Roma, hace dos mil años. Acabas de alistarte en la legión.",
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "ventana"
+    }
+   ],
+   "capitulo": "El escudo",
+   "musica": "calma"
+  },
+  {
+   "sitio": "plaza",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 1,
+   "texto": "Te dan una túnica, unas sandalias con clavos, una espada corta y dos jabalinas.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "centro",
+     "pose": "llevar",
+     "objeto": "caja",
+     "e": "feliz"
+    },
+    {
+     "id": "CENT",
+     "en": "esquina",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:TU"
+    },
+    {
+     "cam": "dos:TU,CENT"
+    }
+   ]
+  },
+  {
+   "sitio": "plaza",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 1,
+   "texto": "Y te dan el escudo: el scutum, curvo, de madera, casi tan alto como tú.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "centro",
+     "pose": "llevar",
+     "objeto": "caja",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 1,
+   "texto": "Según las reconstrucciones, pesa entre seis y diez kilos.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pantalla",
+     "pose": "senalar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "pantalla"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 1,
+   "texto": "Ahora imagina llevarlo con el brazo estirado durante media hora.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "arriba",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:DOC"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "plaza",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 1,
+   "texto": "Tu centurión se llama Casio y no ha sonreído en veinte años.",
+   "quien": [
+    {
+     "id": "CENT",
+     "en": "centro",
+     "pose": "cruzado",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:CENT"
+    },
+    {
+     "cam": "medio:CENT"
+    }
+   ]
+  },
+  {
+   "sitio": "plaza",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 1,
+   "texto": "Te mira las manos y dice: esas manos van a sangrar antes del invierno.",
+   "quien": [
+    {
+     "id": "CENT",
+     "en": "centro",
+     "pose": "senalar",
+     "e": "serio"
+    },
+    {
+     "id": "TU",
+     "en": "esquina",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:CENT,TU"
+    },
+    {
+     "cam": "cara:TU"
+    }
+   ]
+  },
+  {
+   "sitio": "plaza",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 1,
+   "texto": "A tu lado forma Marco, un panadero de Ostia que se ha alistado por la paga.",
+   "quien": [
+    {
+     "id": "MARCO",
+     "en": "esquina",
+     "pose": "saludar",
+     "e": "feliz"
+    },
+    {
+     "id": "TU",
+     "en": "centro",
+     "pose": "quieto"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:MARCO"
+    },
+    {
+     "cam": "dos:TU,MARCO"
+    }
+   ]
+  },
+  {
+   "sitio": "plaza",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 1,
+   "texto": "Marco tiene una manía: cuenta en voz alta todo lo que le cae encima.",
+   "quien": [
+    {
+     "id": "MARCO",
+     "en": "esquina",
+     "pose": "pensar",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:MARCO"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "plaza",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 1,
+   "texto": "Recuérdalo. Esa manía va a importar.",
+   "quien": [
+    {
+     "id": "MARCO",
+     "en": "esquina",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:MARCO"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 30,
+   "texto": "El primer mes no hay batallas. Hay marchas.",
+   "tropas": [
+    {
+     "n": 200,
+     "filas": 5,
+     "en": [
+      0,
+      10,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "avanza": 1.2
+    }
+   ],
+   "planos": [
+    {
+     "cam": "lado"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 30,
+   "texto": "Treinta kilómetros con todo el equipo a cuestas, unos treinta kilos.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "filaA",
+     "pose": "andar",
+     "e": "preocupado",
+     "vel": 1
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:TU"
+    },
+    {
+     "cam": "frente"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 30,
+   "texto": "Por eso a los legionarios los llamaban las mulas de Mario.",
+   "quien": [
+    {
+     "id": "MARCO",
+     "en": "filaB",
+     "pose": "andar",
+     "e": "mueca",
+     "vel": 1
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:MARCO"
+    },
+    {
+     "cam": "lado"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "noche",
+   "animo": "neutro",
+   "dia": 30,
+   "texto": "Y cada noche, aunque solo vayáis a dormir una vez en ese sitio, toca cavar una zanja y levantar una empalizada.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "filaA",
+     "pose": "llevar",
+     "objeto": "caja",
+     "e": "mueca"
+    },
+    {
+     "id": "MARCO",
+     "en": "filaB",
+     "pose": "llevar",
+     "objeto": "caja",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:TU,MARCO"
+    },
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "lado"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "noche",
+   "animo": "neutro",
+   "dia": 30,
+   "texto": "Tus manos se llenan de ampollas. Casio tenía razón, y todavía no es invierno.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "filaA",
+     "pose": "pensar",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 30,
+   "texto": "Y por la tarde, cuando ya no sientes los pies, empieza el ejercicio que todos odian.",
+   "quien": [
+    {
+     "id": "CENT",
+     "en": "colina",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:CENT"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 30,
+   "texto": "Casio grita una sola palabra: ¡Tortuga!",
+   "quien": [
+    {
+     "id": "CENT",
+     "en": "colina",
+     "pose": "arriba",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:CENT"
+    }
+   ],
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 31,
+   "texto": "Así se cierra una tortuga, y tú estás en la segunda fila.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pizarra",
+     "pose": "senalar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:DOC"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "capitulo": "Cerrar la tortuga"
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 31,
+   "texto": "La primera fila planta los escudos delante, de pie, uno pegado al otro, como una pared.",
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      16,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "frente"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 31,
+   "texto": "Los de los lados giran el suyo hacia fuera. Ya tienes paredes por tres lados.",
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      16,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "curva": 2
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cenital"
+    },
+    {
+     "cam": "lado"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 31,
+   "texto": "Y todos los demás, tú incluido, levantáis el escudo por encima de la cabeza.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": [
+      0,
+      12,
+      3.142
+     ],
+     "pose": "arriba",
+     "e": "preocupado"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      16,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 31,
+   "texto": "Cada escudo pisa un poco el de delante, como las tejas de un tejado.",
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      16,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cenital"
+    },
+    {
+     "cam": "lado"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 31,
+   "texto": "Desde arriba ya no se ve ni un soldado. Solo una caja roja con patas.",
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      16,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga",
+     "avanza": 0.5
+    }
+   ],
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "cenital"
+    }
+   ],
+   "musica": "asombro"
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 31,
+   "texto": "Por eso la llamaban testudo, tortuga: un caparazón que anda.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "saludar",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:DOC"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 31,
+   "texto": "Pero dentro de la tortuga la cosa cambia.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": [
+      0,
+      12,
+      3.142
+     ],
+     "pose": "arriba",
+     "e": "miedo"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      16,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 31,
+   "texto": "No ves nada. Solo la espalda del de delante y rayas de luz entre los escudos.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": [
+      0,
+      12,
+      3.142
+     ],
+     "pose": "arriba",
+     "e": "preocupado"
+    },
+    {
+     "id": "MARCO",
+     "en": [
+      1.5,
+      12,
+      3.142
+     ],
+     "pose": "arriba",
+     "e": "mueca"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      16,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:TU,MARCO"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 31,
+   "texto": "Huele a sudor, a cuero y a ajo, porque Marco ha desayunado ajo.",
+   "quien": [
+    {
+     "id": "MARCO",
+     "en": [
+      1.5,
+      12,
+      3.142
+     ],
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:MARCO"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 31,
+   "texto": "Marco susurra: si me tiro un pedo aquí dentro, ¿cuenta como arma secreta?",
+   "quien": [
+    {
+     "id": "MARCO",
+     "en": [
+      1.5,
+      12,
+      3.142
+     ],
+     "pose": "arriba",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:MARCO"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 31,
+   "texto": "Nadie se ríe en voz alta. Pero la tortuga entera tiembla un poco.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": [
+      0,
+      12,
+      3.142
+     ],
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      16,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "lado"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 31,
+   "texto": "Y no puedes ir a tu ritmo. Si das un paso más largo, abres un agujero en el techo.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": [
+      0,
+      12,
+      3.142
+     ],
+     "pose": "andar",
+     "e": "miedo",
+     "vel": 0.6
+    }
+   ],
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      16,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga",
+     "avanza": 0.6
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:TU"
+    },
+    {
+     "cam": "lado"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 31,
+   "texto": "Por eso se avanza a la voz: un paso, otro paso, todos a la vez.",
+   "quien": [
+    {
+     "id": "CENT",
+     "en": "colina",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      16,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga",
+     "avanza": 0.6
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:CENT"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 31,
+   "texto": "A los diez minutos te arden los hombros. A los veinte, los brazos tiemblan.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": [
+      0,
+      12,
+      3.142
+     ],
+     "pose": "arriba",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 31,
+   "texto": "Y el primero que baja el escudo se lleva un golpe de vara del centurión.",
+   "quien": [
+    {
+     "id": "CENT",
+     "en": [
+      3,
+      11,
+      3.142
+     ],
+     "pose": "senalar",
+     "e": "serio"
+    },
+    {
+     "id": "TU",
+     "en": [
+      0,
+      12,
+      3.142
+     ],
+     "pose": "arriba",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:CENT,TU"
+    },
+    {
+     "cam": "aerea"
+    }
+   ],
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 31,
+   "texto": "Casio repite lo mismo cada día: un escudo bajado es un hermano muerto.",
+   "quien": [
+    {
+     "id": "CENT",
+     "en": "colina",
+     "pose": "cruzado",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:CENT"
+    },
+    {
+     "cam": "frente"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 31,
+   "texto": "Y hay un problema que casi nadie piensa: las esquinas.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pizarra",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:DOC"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 31,
+   "texto": "El soldado de la esquina tiene que tapar dos lados a la vez con un solo escudo.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "pensar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:DOC"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 31,
+   "texto": "Es lógico pensar que ahí no ponían a un novato como tú, sino a alguien que ya hubiera aguantado mucho.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "senalar",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:DOC"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 31,
+   "texto": "Y el del centro tampoco descansa: sujeta su escudo y además empuja al de delante para que nadie se pare.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": [
+      0,
+      12,
+      3.142
+     ],
+     "pose": "arriba",
+     "e": "mueca"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      16,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga",
+     "avanza": 0.5
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "cenital"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 120,
+   "texto": "Lo repetís tantas veces que al final cerráis la tortuga en pocos segundos, sin pensar.",
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      16,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "lado"
+    }
+   ]
+  },
+  {
+   "sitio": "plaza",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 120,
+   "texto": "Entonces llega la orden que todos esperabais: la legión sale de campaña.",
+   "quien": [
+    {
+     "id": "CENT",
+     "en": "centro",
+     "pose": "senalar",
+     "e": "serio"
+    },
+    {
+     "id": "TU",
+     "en": "esquina",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:TU"
+    }
+   ],
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 150,
+   "texto": "Una ciudad enemiga, con una muralla alta y la puerta cerrada.",
+   "tropas": [
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4
+    }
+   ],
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "capitulo": "Bajo las flechas"
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 150,
+   "texto": "Vuestra misión: llegar hasta el muro. Así de simple, así de horrible.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "campo",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "MARCO",
+     "en": [
+      2,
+      14,
+      3.142
+     ],
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:TU,MARCO"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 150,
+   "texto": "Desde ahí arriba, los defensores ven perfectamente a cualquiera que cruce el campo.",
+   "quien": [
+    {
+     "id": "ENEM",
+     "en": "almena",
+     "pose": "senalar",
+     "e": "mueca"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4
+    }
+   ],
+   "planos": [
+    {
+     "cam": "almena"
+    },
+    {
+     "cam": "cara:ENEM"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 150,
+   "texto": "Por eso no cruzáis el campo como personas. Lo cruzáis como tortuga.",
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      16,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga",
+     "avanza": 0.7
+    },
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4
+    }
+   ],
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 150,
+   "texto": "¡Tortuga! Los escudos suben, el techo se cierra, y todo se vuelve rojo y oscuro.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": [
+      0,
+      14,
+      3.142
+     ],
+     "pose": "arriba",
+     "e": "miedo"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      16,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga",
+     "avanza": 0.7
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 150,
+   "texto": "Las primeras flechas suenan como golpes en una puerta: toc, toc, toc.",
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      16,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga",
+     "avanza": 0.7
+    },
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4
+    }
+   ],
+   "flechas": {
+    "de": [
+     0,
+     -20
+    ],
+    "a": [
+     0,
+     16
+    ],
+    "n": 160,
+    "ancho": 24
+   },
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "almena"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 150,
+   "texto": "Marco empieza a contar: una, dos, siete, quince...",
+   "quien": [
+    {
+     "id": "MARCO",
+     "en": [
+      1.5,
+      14,
+      3.142
+     ],
+     "pose": "arriba",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:MARCO"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 150,
+   "texto": "Algunas atraviesan la madera unos centímetros. La punta asoma justo encima de tu frente.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": [
+      0,
+      14,
+      3.142
+     ],
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 150,
+   "texto": "Pero no pasan. El escudo aguanta.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": [
+      0,
+      14,
+      3.142
+     ],
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 150,
+   "texto": "Y aquí está el truco que nadie te cuenta.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:DOC"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 150,
+   "texto": "Las flechas que caen desde arriba llegan inclinadas y resbalan sobre los escudos curvos.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pantalla",
+     "pose": "senalar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "pantalla"
+    },
+    {
+     "cam": "cara:DOC"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 150,
+   "texto": "Un tejado inclinado no detiene la lluvia: la manda a otra parte. La tortuga hace lo mismo.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pizarra",
+     "pose": "pensar",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 150,
+   "texto": "Así que cien flechas que matarían a cien soldados sueltos apenas hieren a nadie dentro.",
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      10,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga",
+     "avanza": 0.7
+    },
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4
+    }
+   ],
+   "flechas": {
+    "de": [
+     0,
+     -20
+    ],
+    "a": [
+     0,
+     16
+    ],
+    "n": 160,
+    "ancho": 24
+   },
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 150,
+   "texto": "Desde la muralla lo ven, y cambian de idea.",
+   "quien": [
+    {
+     "id": "ENEM",
+     "en": "almena",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:ENEM"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 150,
+   "texto": "Primero prueban con flechas encendidas.",
+   "quien": [
+    {
+     "id": "ENEM",
+     "en": "almena",
+     "pose": "llevar",
+     "objeto": "linterna",
+     "e": "mueca"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4
+    }
+   ],
+   "flechas": {
+    "de": [
+     0,
+     -20
+    ],
+    "a": [
+     0,
+     16
+    ],
+    "n": 160,
+    "ancho": 24
+   },
+   "planos": [
+    {
+     "cam": "almena"
+    }
+   ],
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 150,
+   "texto": "Pero el historiador Polibio cuenta que el escudo llevaba lona y piel de becerro por fuera, y hierro en los bordes.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "mesa",
+     "pose": "llevar",
+     "objeto": "papel"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "mesa"
+    },
+    {
+     "cam": "cara:DOC"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 150,
+   "texto": "Aguanta el fuego mucho más de lo que parece. La tortuga sigue andando.",
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      9,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga",
+     "avanza": 0.7
+    },
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4
+    }
+   ],
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 150,
+   "texto": "Dejan los arcos y cogen jabalinas, más pesadas y más rápidas.",
+   "quien": [
+    {
+     "id": "ENEM",
+     "en": "almena",
+     "pose": "llevar",
+     "e": "mueca"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:ENEM"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 150,
+   "texto": "La primera atraviesa el escudo de Marco de lado a lado y se queda clavada.",
+   "quien": [
+    {
+     "id": "MARCO",
+     "en": [
+      1.5,
+      10,
+      3.142
+     ],
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:MARCO"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 150,
+   "texto": "Ahora su escudo pesa el doble y no se puede mover bien.",
+   "quien": [
+    {
+     "id": "MARCO",
+     "en": [
+      1.5,
+      10,
+      3.142
+     ],
+     "pose": "arriba",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:MARCO"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 150,
+   "texto": "Por eso las jabalinas romanas eran blandas detrás de la punta: para hacer esto mismo al enemigo.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "mesa",
+     "pose": "senalar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:DOC"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 150,
+   "texto": "Marco no suelta el escudo. Si lo suelta, el agujero es tuyo.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": [
+      0,
+      8,
+      3.142
+     ],
+     "pose": "arriba",
+     "e": "miedo"
+    },
+    {
+     "id": "MARCO",
+     "en": [
+      1.5,
+      8,
+      3.142
+     ],
+     "pose": "arriba",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:TU,MARCO"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 150,
+   "texto": "Cincuenta metros. Treinta. Diez.",
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      4,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga",
+     "avanza": 0.5
+    },
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4
+    }
+   ],
+   "planos": [
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 150,
+   "texto": "Notas la sombra del muro. Lo habéis conseguido.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": [
+      0,
+      2,
+      3.142
+     ],
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 150,
+   "texto": "Y entonces, desde arriba, deja de llover flechas.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": [
+      0,
+      2,
+      3.142
+     ],
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 150,
+   "texto": "¿Y qué tira alguien que ya no tira flechas?",
+   "quien": [
+    {
+     "id": "ENEM",
+     "en": "almena",
+     "pose": "llevar",
+     "objeto": "caja",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "almena"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 200,
+   "texto": "Cremona, norte de Italia, año sesenta y nueve.",
+   "tropas": [
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4
+    },
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      6,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "aerea"
+    }
+   ],
+   "capitulo": "Cuando la tortuga se rompe"
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 200,
+   "texto": "Este asalto ocurrió de verdad, y lo contó el historiador Tácito.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pizarra",
+     "pose": "llevar",
+     "objeto": "papel"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:DOC"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 200,
+   "texto": "Las legiones llegaron en tortuga hasta el pie de la muralla.",
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      4,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga",
+     "avanza": 0.3
+    },
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4
+    }
+   ],
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 200,
+   "texto": "Y los defensores empezaron a dejar caer piedras enormes.",
+   "quien": [
+    {
+     "id": "ENEM",
+     "en": "almena",
+     "pose": "arriba",
+     "e": "serio"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4
+    }
+   ],
+   "planos": [
+    {
+     "cam": "almena"
+    }
+   ],
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 200,
+   "texto": "Una flecha resbala. Una piedra de ese tamaño no resbala: aplasta.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:DOC"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 200,
+   "texto": "Dentro, el golpe te dobla las rodillas. El escudo te cae sobre el casco.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": [
+      0,
+      4,
+      3.142
+     ],
+     "pose": "caido",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 200,
+   "texto": "Y dentro nadie ve hacia arriba. Te enteras de la piedra cuando ya la tienes encima.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": [
+      0,
+      4,
+      3.142
+     ],
+     "pose": "caido",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:TU"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 200,
+   "texto": "El ruido es lo peor: madera que se parte, gente que grita, y nadie sabe por dónde llega la siguiente.",
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      4,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga",
+     "caidos": 0.1
+    },
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4
+    }
+   ],
+   "planos": [
+    {
+     "cam": "puerta"
+    },
+    {
+     "cam": "almena"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 200,
+   "texto": "Marco deja de contar.",
+   "quien": [
+    {
+     "id": "MARCO",
+     "en": [
+      1.5,
+      4,
+      3.142
+     ],
+     "pose": "caido",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:MARCO"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 200,
+   "texto": "Cuando un escudo cae, se abre un hueco. Y por el hueco entra la siguiente piedra.",
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      4,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga",
+     "caidos": 0.2
+    },
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4
+    }
+   ],
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 200,
+   "texto": "Tácito cuenta que la tortuga se deshizo, y los soldados quedaron al descubierto bajo la muralla.",
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      5,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "caidos": 0.3
+    },
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4
+    }
+   ],
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 200,
+   "texto": "Y lo peor no fue eso. Los de arriba empujaron una máquina de guerra entera muralla abajo.",
+   "quien": [
+    {
+     "id": "ENEM",
+     "en": "almena2",
+     "pose": "senalar",
+     "e": "mueca"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4
+    }
+   ],
+   "planos": [
+    {
+     "cam": "almena"
+    },
+    {
+     "cam": "cara:ENEM"
+    }
+   ],
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 200,
+   "texto": "Ese es el gran secreto de la tortuga: no es una armadura. Es un acuerdo.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:DOC"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "musica": "asombro"
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 200,
+   "texto": "Funciona mientras sesenta personas aguantan a la vez. En cuanto una falla, falla para todos.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pantalla",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "pantalla"
+    },
+    {
+     "cam": "medio:DOC"
+    }
+   ]
+  },
+  {
+   "sitio": "plaza",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 200,
+   "texto": "Por eso los centuriones eran tan duros con un simple escudo bajado.",
+   "quien": [
+    {
+     "id": "CENT",
+     "en": "centro",
+     "pose": "cruzado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:CENT"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "plaza",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 200,
+   "texto": "Y por eso Casio te hizo repetirlo hasta que te sangraron las manos.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "esquina",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "CENT",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:TU,CENT"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 200,
+   "texto": "En Cremona no se rindieron. Volvieron a cerrar la tortuga.",
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      6,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga",
+     "avanza": 0.4
+    },
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4
+    }
+   ],
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 200,
+   "texto": "Cada vez que se rompía, la rehacían, con los heridos dentro, hasta que la ciudad cayó.",
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      3,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga",
+     "caidos": 0.1
+    },
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4,
+     "caidos": 0.3
+    }
+   ],
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "musica": "epico"
+  },
+  {
+   "sitio": "muralla",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 200,
+   "texto": "Y tú sales de allí con una pregunta: si la tortuga no puede con las piedras, ¿cómo se sube una muralla?",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "campo",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 230,
+   "texto": "La respuesta es lo más raro que hicieron nunca con una tortuga.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "saludar",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:DOC"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "capitulo": "La tortuga rampa"
+  },
+  {
+   "sitio": "plaza",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 230,
+   "texto": "Grecia, año ciento sesenta y nueve antes de Cristo. Lo cuenta Tito Livio.",
+   "quien": [
+    {
+     "id": "MARCO",
+     "en": "centro",
+     "pose": "saludar",
+     "e": "feliz"
+    },
+    {
+     "id": "TU",
+     "en": "esquina",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:TU,MARCO"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "ciudad",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 230,
+   "texto": "En Roma, los jóvenes tenían un juego de circo: hacer una tortuga y subirse encima de ella.",
+   "planos": [
+    {
+     "cam": "ventana"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 230,
+   "texto": "Una segunda tortuga se montaba sobre la primera, corriendo por el techo de escudos.",
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      10,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga"
+    },
+    {
+     "n": 24,
+     "filas": 4,
+     "en": [
+      0,
+      14,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga",
+     "avanza": 1
+    }
+   ],
+   "planos": [
+    {
+     "cam": "lado"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 230,
+   "texto": "Un juego de feria. Hasta que alguien pensó: esto sirve para una muralla.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pizarra",
+     "pose": "pensar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:DOC"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 231,
+   "texto": "En el asedio de Heracleo lo hicieron de verdad.",
+   "tropas": [
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4
+    },
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      3,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 231,
+   "texto": "La primera tortuga se pega al muro. Los de atrás se agachan para que el techo quede en cuesta.",
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      3,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga",
+     "curva": -3
+    },
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 231,
+   "texto": "Y tú, con Marco, subes corriendo por encima de los escudos de tus compañeros.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": [
+      0,
+      6,
+      3.142
+     ],
+     "pose": "correr",
+     "e": "miedo",
+     "vel": 2
+    },
+    {
+     "id": "MARCO",
+     "en": [
+      1.5,
+      7,
+      3.142
+     ],
+     "pose": "correr",
+     "e": "mueca",
+     "vel": 2
+    }
+   ],
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      3,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:TU"
+    },
+    {
+     "cam": "dos:TU,MARCO"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 231,
+   "texto": "Cada escudo cruje bajo tus sandalias. Debajo, alguien gruñe. Es Marco contando.",
+   "quien": [
+    {
+     "id": "MARCO",
+     "en": [
+      1.5,
+      7,
+      3.142
+     ],
+     "pose": "arriba",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:MARCO"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 231,
+   "texto": "Arriba del todo, la almena queda a la altura de tu pecho.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "almena",
+     "pose": "arriba",
+     "e": "preocupado"
+    },
+    {
+     "id": "ENEM",
+     "en": "almena2",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "almena"
+    },
+    {
+     "cam": "dos:TU,ENEM"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 231,
+   "texto": "Los defensores no se esperaban ver aparecer gente desde un techo que anda.",
+   "quien": [
+    {
+     "id": "ENEM",
+     "en": "almena2",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:ENEM"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 231,
+   "texto": "Livio cuenta que así entraron en la ciudad.",
+   "tropas": [
+    {
+     "n": 40,
+     "filas": 2,
+     "en": [
+      0,
+      -12,
+      0
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "avanza": 1
+    },
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4,
+     "caidos": 0.4
+    }
+   ],
+   "planos": [
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 231,
+   "texto": "Fíjate en lo que acaba de pasar: la misma formación que te protegía ahora te sirve de escalera.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:DOC"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 231,
+   "texto": "Y los de abajo, los que hacen de escalón con los brazos temblando, son los que más sufren y los que nadie recuerda.",
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      3,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "puerta"
+    },
+    {
+     "cam": "almena"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 231,
+   "texto": "Y no es la única vez que el techo de escudos fue un puente.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "senalar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:DOC"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "desfiladero",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 231,
+   "texto": "El historiador Dion Casio escribió que la tortuga era tan fuerte que podían pasar por encima hombres...",
+   "tropas": [
+    {
+     "n": 80,
+     "filas": 8,
+     "en": [
+      0,
+      0,
+      0
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "paso"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "desfiladero",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 231,
+   "texto": "...y que en un barranco se llegó a pasar con caballos y carros por encima.",
+   "tropas": [
+    {
+     "n": 80,
+     "filas": 8,
+     "en": [
+      0,
+      0,
+      0
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga"
+    },
+    {
+     "n": 6,
+     "filas": 1,
+     "en": [
+      0,
+      10,
+      3.142
+     ],
+     "color": "#3d61a8",
+     "monta": true,
+     "avanza": 1
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "aerea"
+    }
+   ],
+   "musica": "asombro"
+  },
+  {
+   "sitio": "desfiladero",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 231,
+   "texto": "Imagina estar debajo, con un caballo pisándote el escudo.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "paso",
+     "pose": "arriba",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    }
+   ]
+  },
+  {
+   "sitio": "desfiladero",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 231,
+   "texto": "Marco lo dice mejor que nadie: no pesa el caballo. Pesa no poder moverte.",
+   "quien": [
+    {
+     "id": "MARCO",
+     "en": "roca",
+     "pose": "cruzado",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:MARCO"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "desfiladero",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 231,
+   "texto": "Y justo ahí, cuando crees que ya lo has visto todo, llega la campaña más dura de todas.",
+   "planos": [
+    {
+     "cam": "mar"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 400,
+   "texto": "Año treinta y seis antes de Cristo. Marco Antonio invade Partia, en el actual Irán.",
+   "tropas": [
+    {
+     "n": 420,
+     "filas": 7,
+     "en": [
+      0,
+      26,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "avanza": 1
+    }
+   ],
+   "planos": [
+    {
+     "cam": "lado"
+    },
+    {
+     "cam": "frente"
+    }
+   ],
+   "suelo": "arena",
+   "capitulo": "La tortuga que se arrodilló"
+  },
+  {
+   "sitio": "llanura",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 400,
+   "texto": "Y los partos no luchan como nadie que hayas visto.",
+   "tropas": [
+    {
+     "n": 300,
+     "filas": 3,
+     "en": [
+      0,
+      -26,
+      0
+     ],
+     "color": "#3d61a8",
+     "monta": true,
+     "escudo": false
+    }
+   ],
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "lado"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 400,
+   "texto": "Plutarco dice que Antonio llevaba unos cien mil hombres. Parece imposible perder con eso.",
+   "tropas": [
+    {
+     "n": 800,
+     "filas": 10,
+     "en": [
+      0,
+      20,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "avanza": 1
+    }
+   ],
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "lado"
+    }
+   ],
+   "suelo": "arena"
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 400,
+   "texto": "Pero diecisiete años antes, en Carras, estos mismos jinetes habían destrozado a otro ejército romano.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pantalla",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "pantalla"
+    },
+    {
+     "cam": "cara:DOC"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 400,
+   "texto": "Allí las flechas no se acababan nunca, porque traían camellos cargados de flechas de repuesto.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 400,
+   "texto": "Son jinetes con arco. Atacan, disparan, se alejan, y vuelven.",
+   "tropas": [
+    {
+     "n": 200,
+     "filas": 3,
+     "en": [
+      -20,
+      -20,
+      1.2
+     ],
+     "color": "#3d61a8",
+     "monta": true,
+     "escudo": false,
+     "avanza": 5,
+     "carga": false
+    }
+   ],
+   "planos": [
+    {
+     "cam": "lado"
+    },
+    {
+     "cam": "aerea"
+    }
+   ],
+   "suelo": "arena"
+  },
+  {
+   "sitio": "llanura",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 400,
+   "texto": "No hay muralla a la que llegar. No hay enemigo al que alcanzar. Solo flechas.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": [
+      0,
+      22,
+      3.142
+     ],
+     "pose": "arriba",
+     "e": "miedo"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      26,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga"
+    }
+   ],
+   "flechas": {
+    "de": [
+     0,
+     -26
+    ],
+    "a": [
+     0,
+     14
+    ],
+    "n": 300,
+    "ancho": 50
+   },
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 420,
+   "texto": "El ejército se retira hacia casa, con sed, con hambre y con flechas cada día.",
+   "tropas": [
+    {
+     "n": 420,
+     "filas": 7,
+     "en": [
+      0,
+      20,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "caidos": 0.1,
+     "avanza": 0.8
+    }
+   ],
+   "planos": [
+    {
+     "cam": "lado"
+    },
+    {
+     "cam": "aerea"
+    }
+   ],
+   "suelo": "arena"
+  },
+  {
+   "sitio": "llanura",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 420,
+   "texto": "Plutarco cuenta que algunos comieron una hierba que les hacía perder la cabeza: se pasaban el día moviendo piedras.",
+   "quien": [
+    {
+     "id": "MARCO",
+     "en": [
+      1.5,
+      22,
+      3.142
+     ],
+     "pose": "llevar",
+     "objeto": "caja",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:MARCO"
+    },
+    {
+     "cam": "aerea"
+    }
+   ],
+   "suelo": "arena"
+  },
+  {
+   "sitio": "desfiladero",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 420,
+   "texto": "Y otros, muertos de sed, bebieron de un río de agua mala y enfermaron.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "orilla",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "mar"
+    },
+    {
+     "cam": "cara:TU"
+    }
+   ]
+  },
+  {
+   "sitio": "desfiladero",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 420,
+   "texto": "Marco ya no cuenta las flechas. Dice que no le quedan números.",
+   "quien": [
+    {
+     "id": "MARCO",
+     "en": [
+      1.5,
+      22,
+      3.142
+     ],
+     "pose": "arriba",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:MARCO"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 420,
+   "texto": "Y una mañana, otra vez, los jinetes aparecen en la colina.",
+   "quien": [
+    {
+     "id": "ENEM",
+     "en": "colina",
+     "pose": "senalar",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:ENEM"
+    },
+    {
+     "cam": "aerea"
+    }
+   ],
+   "suelo": "arena",
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 420,
+   "texto": "¡Tortuga! Pero esta vez el centurión grita otra cosa.",
+   "quien": [
+    {
+     "id": "CENT",
+     "en": [
+      3,
+      24,
+      3.142
+     ],
+     "pose": "arriba",
+     "e": "serio"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      26,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:CENT"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 420,
+   "texto": "De rodillas. Todos. Escudos arriba.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": [
+      0,
+      22,
+      3.142
+     ],
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 420,
+     "filas": 7,
+     "en": [
+      0,
+      26,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 420,
+   "texto": "Desde la colina, los partos ven a miles de romanos arrodillados.",
+   "quien": [
+    {
+     "id": "ENEM",
+     "en": "colina",
+     "pose": "pensar",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:ENEM"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 420,
+   "texto": "Y piensan lo que pensaría cualquiera: están agotados, se rinden.",
+   "quien": [
+    {
+     "id": "ENEM",
+     "en": "colina",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:ENEM"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 420,
+   "texto": "Así que guardan los arcos, cogen las lanzas y bajan a rematarlos de cerca.",
+   "tropas": [
+    {
+     "n": 300,
+     "filas": 4,
+     "en": [
+      0,
+      -24,
+      0
+     ],
+     "color": "#3d61a8",
+     "monta": true,
+     "escudo": false,
+     "avanza": 4,
+     "carga": true
+    },
+    {
+     "n": 420,
+     "filas": 7,
+     "en": [
+      0,
+      26,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "lado"
+    },
+    {
+     "cam": "frente"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 420,
+   "texto": "Cincuenta metros. Treinta. Diez. Igual que cuando tú llegabas al muro, pero al revés.",
+   "tropas": [
+    {
+     "n": 300,
+     "filas": 4,
+     "en": [
+      0,
+      8,
+      0
+     ],
+     "color": "#3d61a8",
+     "monta": true,
+     "escudo": false,
+     "avanza": 3,
+     "carga": true
+    },
+    {
+     "n": 420,
+     "filas": 7,
+     "en": [
+      0,
+      26,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cenital"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 420,
+   "texto": "Y entonces, con un grito, la tortuga entera se pone de pie.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": [
+      0,
+      22,
+      3.142
+     ],
+     "pose": "arriba",
+     "e": "serio"
+    },
+    {
+     "id": "MARCO",
+     "en": [
+      1.5,
+      22,
+      3.142
+     ],
+     "pose": "arriba",
+     "e": "serio"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 420,
+     "filas": 7,
+     "en": [
+      0,
+      26,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "avanza": 2,
+     "carga": true
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:TU,MARCO"
+    },
+    {
+     "cam": "aerea"
+    }
+   ],
+   "musica": "epico",
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "llanura",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 420,
+   "texto": "Plutarco cuenta que los romanos cayeron sobre los primeros y pusieron en fuga al resto.",
+   "tropas": [
+    {
+     "n": 420,
+     "filas": 7,
+     "en": [
+      0,
+      18,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "avanza": 2
+    },
+    {
+     "n": 300,
+     "filas": 4,
+     "en": [
+      0,
+      -6,
+      3.142
+     ],
+     "color": "#3d61a8",
+     "monta": true,
+     "escudo": false,
+     "avanza": 5,
+     "caidos": 0.15
+    }
+   ],
+   "planos": [
+    {
+     "cam": "lado"
+    },
+    {
+     "cam": "frente"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 420,
+   "texto": "La misma formación que te protegía de lejos acababa de convertirse en una trampa.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "senalar",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:DOC"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 420,
+   "texto": "No ganó la madera ni el hierro. Ganó que sesenta, cien o mil personas se movieron como una.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pizarra",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:DOC"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 421,
+   "texto": "Marco, de vuelta en la fila, se pone a contar otra vez.",
+   "quien": [
+    {
+     "id": "MARCO",
+     "en": [
+      1.5,
+      22,
+      3.142
+     ],
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "TU",
+     "en": [
+      0,
+      22,
+      3.142
+     ],
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:TU,MARCO"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "llanura",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 421,
+   "texto": "Pero ya no cuenta flechas. Cuenta compañeros. Y le salen todos.",
+   "quien": [
+    {
+     "id": "MARCO",
+     "en": [
+      1.5,
+      22,
+      3.142
+     ],
+     "pose": "saludar",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:MARCO"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 422,
+   "texto": "Ahora vuelve al principio: está oscuro, hace calor y tienes un escudo de diez kilos sobre la cabeza.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "campo",
+     "pose": "arriba",
+     "e": "serio"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      16,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga",
+     "avanza": 0.6
+    },
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:TU"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 422,
+   "texto": "Sabes que aguanta flechas y que las piedras lo rompen. Sabes que solo funciona si nadie lo baja.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "campo",
+     "pose": "arriba",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 422,
+   "texto": "Ese es el truco de toda la tortuga: diez kilos de madera no salvan a nadie. Sesenta escudos a la vez, sí.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "campo",
+     "pose": "arriba",
+     "e": "serio"
+    },
+    {
+     "id": "MARCO",
+     "en": [
+      2,
+      14,
+      3.142
+     ],
+     "pose": "arriba",
+     "e": "serio"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      16,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:TU,MARCO"
+    },
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 422,
+   "texto": "Así que dime: ¿tú en qué fila te pondrías? ¿Delante, en un lado, o en el techo?",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "senalar",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:DOC"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  }
+ ]
+}

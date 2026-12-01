@@ -1,0 +1,454 @@
+{
+ "n": 102,
+ "serie": "ysi",
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "energia",
+ "musica": "calma",
+ "titulo": {
+  "es": "¿Y si en tu ciudad no lloviera en 14 años? 🏜️",
+  "en": "What if it didn't rain in your city for 14 years? 🏜️"
+ },
+ "descripcion": {
+  "es": "Arica, Chile: entre 1903 y 1918 pasó 173 meses seguidos sin lluvia medible, el récord mundial. Cómo se vive en una ciudad donde casi nunca llueve.\n\nVídeo divulgativo.\n\n#curiosidades #geografia",
+  "en": "Arica, Chile: between 1903 and 1918 it went 173 months in a row without measurable rain, the world record. How you live in a city where it almost never rains.\n\nScience explainer.\n\n#science #geography"
+ },
+ "tags": {
+  "es": [
+   "ciudad sin lluvia",
+   "arica",
+   "desierto de atacama",
+   "record"
+  ],
+  "en": [
+   "city with no rain",
+   "arica chile",
+   "atacama desert",
+   "record"
+  ]
+ },
+ "originalidad": "El récord de Arica (173 meses sin lluvia) contado como tu vida diaria en esa ciudad, con el giro de que la ciudad no está en ruinas sino viva.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "173 meses sin una gota.",
+   "Un paraguas que nunca vas a usar."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "seria",
+     "lleva": "🌂"
+    },
+    {
+     "t": "objeto",
+     "e": "☀️",
+     "x": 820,
+     "y": 700,
+     "tam": 160,
+     "anim": "late"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "173 MESES",
+      "en": "173 MONTHS"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    },
+    {
+     "t": "hud",
+     "texto": {
+      "es": "ARICA · CHILE",
+      "en": "ARICA · CHILE"
+     },
+     "fija": true,
+     "y": 440
+    }
+   ],
+   "texto": {
+    "es": "¿Y si en tu ciudad no lloviera en catorce años? En Arica, pasó.",
+    "en": "What if it didn't rain in your city for 14 years? In Arica, it didn't."
+   },
+   "destacar": {
+    "es": [
+     "lloviera",
+     "pasó."
+    ],
+    "en": [
+     "14",
+     "didn't."
+    ]
+   },
+   "dibujo": "El prota en una calle soleada con un paraguas cerrado que no usa.",
+   "cam": {
+    "z": [
+     1.0,
+     1.12
+    ]
+   }
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "tarde"
+    },
+    {
+     "t": "objeto",
+     "e": "📅",
+     "x": 380,
+     "y": 900,
+     "tam": 170,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🧪",
+     "x": 760,
+     "y": 1000,
+     "tam": 170,
+     "anim": "quieto"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 1903,
+      "a": 1918,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 900,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Desde octubre de 1903 hasta enero de 1918. Ni una gota medible.",
+    "en": "From October 1903 to January 1918. Not one measurable drop."
+   },
+   "destacar": {
+    "es": [
+     "1903",
+     "medible."
+    ],
+    "en": [
+     "1903",
+     "drop."
+    ]
+   },
+   "dibujo": "Un calendario que pasa años y un pluviómetro vacío."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "🏜️",
+     "x": 760,
+     "y": 950,
+     "tam": 240,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🌵",
+     "x": 900,
+     "y": 1150,
+     "tam": 140,
+     "anim": "quieto"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 300,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sorpresa"
+    }
+   ],
+   "texto": {
+    "es": "Arica está junto al desierto de Atacama, de los más secos del mundo.",
+    "en": "Arica sits next to the Atacama, one of the driest deserts on Earth."
+   },
+   "destacar": {
+    "es": [
+     "desierto",
+     "mundo."
+    ],
+    "en": [
+     "Atacama,",
+     "Earth."
+    ]
+   },
+   "dibujo": "El prota mirando un paisaje de arena y rocas sin nada verde."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "👕",
+     "x": 760,
+     "y": 900,
+     "tam": 170,
+     "anim": "flota"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 380,
+     "y": 1400,
+     "brazo": "mira_mano",
+     "cara": "mueca"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "HUMEDAD BAJA",
+      "en": "LOW HUMIDITY"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "rojo",
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Tu ropa se seca en minutos. Tu piel, también.",
+    "en": "Your laundry dries in minutes. So does your skin."
+   },
+   "destacar": {
+    "es": [
+     "minutos.",
+     "también."
+    ],
+    "en": [
+     "laundry",
+     "skin."
+    ]
+   },
+   "dibujo": "El prota tendiendo ropa que se seca al instante y rascándose la piel seca."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "taza",
+     "cara": "normal"
+    },
+    {
+     "t": "vaso",
+     "x": 800,
+     "y": 1000
+    },
+    {
+     "t": "gota",
+     "x": 800,
+     "y": 850
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿VIVIRÍAS AHÍ?",
+      "en": "WOULD YOU LIVE THERE?"
+     },
+     "y": 1540,
+     "tam": 60,
+     "fija": true,
+     "en": 0.25
+    }
+   ],
+   "texto": {
+    "es": "¿El agua? Llega de ríos de los Andes y de pozos.",
+    "en": "Water? It arrives from Andes rivers and wells."
+   },
+   "destacar": {
+    "es": [
+     "Llega",
+     "pozos."
+    ],
+    "en": [
+     "arrives",
+     "wells."
+    ]
+   },
+   "dibujo": "El prota llenando un vaso de un grifo; detrás, montañas con un río."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "tarde"
+    },
+    {
+     "t": "objeto",
+     "e": "🕸️",
+     "x": 540,
+     "y": 900,
+     "tam": 240,
+     "anim": "quieto"
+    },
+    {
+     "t": "gota",
+     "x": 540,
+     "y": 1150
+    },
+    {
+     "t": "objeto",
+     "e": "🪣",
+     "x": 540,
+     "y": 1280,
+     "tam": 130,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "En la costa de Atacama hasta atrapan la niebla con redes para beber.",
+    "en": "On the Atacama coast, people even catch fog in nets to drink."
+   },
+   "destacar": {
+    "es": [
+     "Atacama",
+     "beber."
+    ],
+    "en": [
+     "Atacama",
+     "drink."
+    ]
+   },
+   "dibujo": "Una red grande en la que la niebla deja gotas que caen a un cubo."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "dia"
+    },
+    {
+     "t": "gente",
+     "x": 700,
+     "y": 1350
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 300,
+     "y": 1400,
+     "brazo": "saluda",
+     "cara": "sonrie"
+    }
+   ],
+   "texto": {
+    "es": "Y aun así, es una ciudad viva, con playas y doscientas mil personas.",
+    "en": "And still, it's a living city, with beaches and two hundred thousand people."
+   },
+   "destacar": {
+    "es": [
+     "doscientas",
+     "personas."
+    ],
+    "en": [
+     "thousand",
+     "people."
+    ]
+   },
+   "dibujo": "El prota en la playa de Arica con gente alrededor, sonriendo al sol."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "sonrie",
+     "lleva": "🌂"
+    },
+    {
+     "t": "polvo",
+     "y": 1300
+    },
+    {
+     "t": "objeto",
+     "e": "💧",
+     "x": 820,
+     "y": 760,
+     "tam": 90,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "es": "Solo tienes que acostumbrarte a una cosa: guardar el paraguas catorce años.",
+    "en": "You just have to get used to one thing: keeping the umbrella shut for fourteen years."
+   },
+   "destacar": {
+    "es": [
+     "acostumbrarte",
+     "años."
+    ],
+    "en": [
+     "umbrella",
+     "years."
+    ]
+   },
+   "dibujo": "El prota guarda el paraguas en un armario lleno de polvo."
+  }
+ ]
+}

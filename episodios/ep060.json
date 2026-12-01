@@ -1,0 +1,325 @@
+{
+ "n": 60,
+ "formato": "toni",
+ "tono_voz": "humor",
+ "titulo_fijo": {
+  "es": "DÍA 45: LUCES DE NAVIDAD QUE APAGAN EL BARRIO",
+  "en": "DAY 45: A CHRISTMAS LIGHTS SHOW THAT KILLS THE POWER"
+ },
+ "titulo": {
+  "es": "Día 45 de 100 para ser millonario: un show de LUCES DE NAVIDAD que apaga el barrio 🎄",
+  "en": "Day 45 of 100 to become a millionaire: a CHRISTMAS LIGHTS show that kills the power 🎄"
+ },
+ "descripcion": {
+  "es": "Toni debe 41€. Día 45: vende entradas para ver las luces de su ventana. Deja a oscuras a toda la calle.\n\nSerie de humor y ficción. No es asesoramiento financiero.\n#humor #animacion",
+  "en": "Toni owes $41. Day 45: he sells tickets to his window light show. The whole block goes dark.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "es": [
+   "humor",
+   "animacion",
+   "toni",
+   "dinero",
+   "luces de navidad"
+  ],
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "christmas lights"
+  ]
+ },
+ "originalidad": "Toni cobra entrada por las luces de su ventana y funde la luz de toda la calle: especial de diciembre con fracaso propio.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 48
+ },
+ "escenas": [
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "🎄 SHOW DE LUCES",
+      "en": "🎄 LIGHT SHOW"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "es": "Día 45. Toni vende entradas para ver su ventana. Tiene luces de Navidad.",
+    "en": "Day 45. Toni sells tickets to look at his window. It has Christmas lights."
+   },
+   "destacar": {
+    "es": [
+     "45.",
+     "Navidad."
+    ],
+    "en": [
+     "45.",
+     "lights."
+    ]
+   }
+  },
+  {
+   "fondo": "rayos",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 540
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "1 €",
+      "en": "$1"
+     },
+     "etiqueta": {
+      "es": "ENTRADA",
+      "en": "TICKET"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Un euro la entrada. Para que valga la pena, pone dos mil bombillas.",
+    "en": "A dollar a ticket. To make it worth it, he plugs in two thousand bulbs."
+   },
+   "destacar": {
+    "es": [
+     "euro",
+     "bombillas."
+    ],
+    "en": [
+     "dollar",
+     "bulbs."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 300
+    },
+    {
+     "n": "colega",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "+20 €",
+      "en": "+$20"
+     },
+     "etiqueta": {
+      "es": "20 VECINOS",
+      "en": "20 NEIGHBORS"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Veinte vecinos en la acera. Cuenta atrás. Tres, dos, uno.",
+    "en": "Twenty neighbors on the sidewalk. Countdown. Three, two, one."
+   },
+   "destacar": {
+    "es": [
+     "Veinte",
+     "uno."
+    ],
+    "en": [
+     "Twenty",
+     "one."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "arriba",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "💡💥",
+      "en": "💡💥"
+     },
+     "y": 650,
+     "tam": 140,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "¿QUÉ HACE TONI MAÑANA?",
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "es": "Se enciende todo durante un segundo. Luego, toda la calle a oscuras.",
+    "en": "Everything lights up for one second. Then the whole block goes dark."
+   },
+   "destacar": {
+    "es": [
+     "segundo.",
+     "oscuras."
+    ],
+    "en": [
+     "second.",
+     "dark."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 300,
+     "sudor": true
+    },
+    {
+     "n": "madre",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    }
+   ],
+   "objetos": [],
+   "texto": {
+    "es": "Los vecinos ven el espectáculo más corto de la historia.",
+    "en": "The neighbors just saw the shortest show in history."
+   },
+   "destacar": {
+    "es": [
+     "corto",
+     "historia."
+    ],
+    "en": [
+     "shortest",
+     "history."
+    ]
+   }
+  },
+  {
+   "fondo": "rayos_rojo",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "-35 €",
+      "en": "-$35"
+     },
+     "etiqueta": {
+      "es": "ELECTRICISTA",
+      "en": "ELECTRICIAN"
+     },
+     "color": "#e63946",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "El electricista cobra treinta y cinco. Paga Toni.",
+    "en": "The electrician charges thirty-five. Toni pays."
+   },
+   "destacar": {
+    "es": [
+     "treinta",
+     "Toni."
+    ],
+    "en": [
+     "thirty-five.",
+     "Toni"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "-56 €",
+      "en": "-$56"
+     },
+     "etiqueta": {
+      "es": "BALANCE DÍA 45",
+      "en": "DAY 45 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Ahora debe 56. Esta noche solo brilla una cosa en el barrio: su cara de vergüenza.",
+    "en": "He owes 56 now. Only one thing glows on the block tonight: his red face."
+   },
+   "destacar": {
+    "es": [
+     "56.",
+     "vergüenza."
+    ],
+    "en": [
+     "56",
+     "red"
+    ]
+   }
+  }
+ ]
+}

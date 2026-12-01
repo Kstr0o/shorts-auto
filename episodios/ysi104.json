@@ -1,0 +1,471 @@
+{
+ "n": 104,
+ "serie": "ysi",
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "drama",
+ "musica": "tension",
+ "titulo": {
+  "es": "¿Y si nadie supiera que sigues vivo a 700 metros bajo tierra? ⛏️",
+  "en": "What if nobody knew you were alive 700 meters underground? ⛏️"
+ },
+ "descripcion": {
+  "es": "Mina San José, Chile, 2010: 33 mineros pasaron 17 días a 700 metros sin que nadie supiera si estaban vivos. Así aguantaron hasta la nota que lo cambió todo.\n\nVídeo divulgativo sobre un hecho real.\n\n#curiosidades #supervivencia",
+  "en": "San José mine, Chile, 2010: 33 miners spent 17 days 700 meters down with no one knowing if they were alive. This is how they held on until the note that changed everything.\n\nScience explainer about a real event.\n\n#science #survival"
+ },
+ "tags": {
+  "es": [
+   "mineros de chile",
+   "33 mineros",
+   "mina san jose",
+   "supervivencia"
+  ],
+  "en": [
+   "chilean miners",
+   "33 miners",
+   "san jose mine",
+   "survival"
+  ]
+ },
+ "originalidad": "No es el rescate famoso: son los 17 días antes de que nadie supiera que vivían, con el racionamiento de comida como marcador.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Diecisiete días sin que nadie supiera que vivías.",
+   "Una cucharada de atún cada dos días."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "oficina",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "miedo",
+     "lleva": "🔦"
+    },
+    {
+     "t": "objeto",
+     "e": "⛏️",
+     "x": 820,
+     "y": 1000,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "700 METROS",
+      "en": "700 METERS"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    },
+    {
+     "t": "hud",
+     "texto": {
+      "es": "CHILE · 2010",
+      "en": "CHILE · 2010"
+     },
+     "fija": true,
+     "y": 440
+    }
+   ],
+   "texto": {
+    "es": "¿Y si nadie supiera que sigues vivo a setecientos metros bajo tierra?",
+    "en": "What if nobody knew you were alive 700 meters underground?"
+   },
+   "destacar": {
+    "es": [
+     "setecientos",
+     "tierra?"
+    ],
+    "en": [
+     "700",
+     "underground?"
+    ]
+   },
+   "dibujo": "El prota con casco y linterna en un túnel oscuro de la mina.",
+   "cam": {
+    "z": [
+     1.0,
+     1.12
+    ]
+   }
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "oficina",
+     "hora": "noche"
+    },
+    {
+     "t": "grieta",
+     "x": 540,
+     "y": 900
+    },
+    {
+     "t": "gente",
+     "x": 540,
+     "y": 1350
+    },
+    {
+     "t": "golpe",
+     "x": 540,
+     "y": 700,
+     "r": 90
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 33,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 900,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Agosto de 2010. La mina se derrumba. Treinta y tres mineros quedan atrapados.",
+    "en": "August 2010. The mine collapses. Thirty-three miners are trapped."
+   },
+   "destacar": {
+    "es": [
+     "2010.",
+     "atrapados."
+    ],
+    "en": [
+     "2010.",
+     "trapped."
+    ]
+   },
+   "dibujo": "Rocas cayendo y tapando la salida del túnel; los mineros detrás."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "gente",
+     "x": 540,
+     "y": 1350
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "SIN NOTICIAS",
+      "en": "NO NEWS"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "rojo",
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Arriba, nadie sabe si están vivos.",
+    "en": "Up top, nobody knows if they're alive."
+   },
+   "destacar": {
+    "es": [
+     "Arriba,",
+     "vivos."
+    ],
+    "en": [
+     "they're",
+     "alive."
+    ]
+   },
+   "dibujo": "Familias en la calle frente a la mina, mirando al suelo con miedo."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "oficina",
+     "hora": "noche"
+    },
+    {
+     "t": "mesa",
+     "x": 540,
+     "y": 1180,
+     "ancho": 600
+    },
+    {
+     "t": "objeto",
+     "e": "🥫",
+     "x": 540,
+     "y": 1080,
+     "tam": 130,
+     "anim": "quieto"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 300,
+     "y": 1400,
+     "brazo": "tripa",
+     "cara": "triste"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿CÓMO LA REPARTIRÍAS?",
+      "en": "HOW WOULD YOU SPLIT IT?"
+     },
+     "y": 1540,
+     "tam": 60,
+     "fija": true,
+     "en": 0.25
+    }
+   ],
+   "texto": {
+    "es": "Abajo hay comida para dos días. Y son treinta y tres.",
+    "en": "Down below, there's food for two days. And they're thirty-three."
+   },
+   "destacar": {
+    "es": [
+     "treinta",
+     "tres."
+    ],
+    "en": [
+     "there's",
+     "thirty-three."
+    ]
+   },
+   "dibujo": "El prota en el refugio con unas pocas latas sobre una mesa."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "oficina",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "boca",
+     "cara": "triste",
+     "lleva": "🥄"
+    },
+    {
+     "t": "objeto",
+     "e": "🥫",
+     "x": 800,
+     "y": 1000,
+     "tam": 130,
+     "anim": "quieto"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 48,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 900,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true,
+     "suf": {
+      "es": " h",
+      "en": " h"
+     }
+    }
+   ],
+   "texto": {
+    "es": "La reparten: una cucharada de atún y un sorbo de leche cada dos días.",
+    "en": "They split it: a spoonful of tuna and a sip of milk every two days."
+   },
+   "destacar": {
+    "es": [
+     "cucharada",
+     "días."
+    ],
+    "en": [
+     "spoonful",
+     "days."
+    ]
+   },
+   "dibujo": "El prota comiendo una cucharada de atún con cara de hambre."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "oficina",
+     "hora": "noche"
+    },
+    {
+     "t": "objeto",
+     "e": "🔩",
+     "x": 540,
+     "y": 800,
+     "tam": 180,
+     "anim": "gira"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 300,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "hud",
+     "texto": {
+      "es": "DÍA 17",
+      "en": "DAY 17"
+     },
+     "fija": true,
+     "y": 440
+    }
+   ],
+   "texto": {
+    "es": "Día diecisiete. Una sonda perfora el techo del refugio.",
+    "en": "Day seventeen. A drill breaks through the shelter's roof."
+   },
+   "destacar": {
+    "es": [
+     "diecisiete.",
+     "refugio."
+    ],
+    "en": [
+     "seventeen.",
+     "roof."
+    ]
+   },
+   "dibujo": "Una broca atraviesa el techo y el prota la señala."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "oficina",
+     "hora": "noche"
+    },
+    {
+     "t": "objeto",
+     "e": "📝",
+     "x": 700,
+     "y": 950,
+     "tam": 170,
+     "anim": "quieto"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 380,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "sonrie"
+    }
+   ],
+   "texto": {
+    "es": "Le atan una nota: estamos bien en el refugio los 33.",
+    "en": "They tie a note to it: we are fine in the shelter, the 33."
+   },
+   "destacar": {
+    "es": [
+     "33."
+    ],
+    "en": [
+     "33."
+    ]
+   },
+   "dibujo": "El prota ata un papel con la nota a la broca."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "gente",
+     "x": 700,
+     "y": 1350
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 380,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "sonrie"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 17,
+      "a": 69,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 900,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true,
+     "pre": {
+      "es": "DÍA ",
+      "en": "DAY "
+     }
+    }
+   ],
+   "texto": {
+    "es": "Los sacaron vivos al día sesenta y nueve. Los treinta y tres. Todos sabían ya que seguían vivos a setecientos metros.",
+    "en": "All thirty-three came out alive on day sixty-nine. By then, everyone knew they were alive 700 meters down."
+   },
+   "destacar": {
+    "es": [
+     "setecientos",
+     "metros."
+    ],
+    "en": [
+     "700",
+     "down."
+    ]
+   },
+   "dibujo": "El prota sale de una cápsula a la luz de la calle con la gente aplaudiendo."
+  }
+ ]
+}

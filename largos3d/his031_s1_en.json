@@ -1,0 +1,199 @@
+{
+ "id": "his031_s1_en",
+ "formato": "vertical",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "titulo": "You Wake Up in a Stranger's Body and Call Your Own Number 📞",
+ "descripcion": "Every midnight you and a stranger swap lives.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "body swap story",
+  "animated story",
+  "midnight swap"
+ ],
+ "originalidad": "The swap shown through calling your own number and hearing your own voice scream.",
+ "gancho": {
+  "formula": "revelacion",
+  "nota": 0,
+  "descartados": [
+   "Your phone rings. It's your own number.",
+   "Midnight. You fall asleep as you."
+  ]
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "NORA": {
+   "color": "#3a2a4c",
+   "halo": "#f4c233",
+   "pelo": "coleta",
+   "peloColor": "#1a1018"
+  },
+  "BEN": {
+   "color": "#e0a030",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "k": 1.05
+  },
+  "LEO": {
+   "color": "#2a2a2c",
+   "halo": "#ff3d2e",
+   "pelo": "corto",
+   "gabardina": true,
+   "corbata": "#8a1414",
+   "k": 1.1
+  },
+  "MOM": {
+   "color": "#d86a7a",
+   "halo": "#ffd27a",
+   "pelo": "coleta",
+   "peloColor": "#9a8a7a"
+  },
+  "IRIS": {
+   "color": "#6aa86a",
+   "halo": "#ffffff",
+   "pelo": "coleta",
+   "peloColor": "#c87a3a"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "You wake up in a penthouse, in a stranger's body.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "cama",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "The mirror shows a woman with a scar on her chin. Her phone says Nora.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "pie",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "ventana"
+    },
+    {
+     "cam": "cara:NORA"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "So you call your own number. It rings four times.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "ventana",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "Someone picks up and screams. With your voice.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 2,
+   "texto": "Across the river, Nora is in your body, staring at your empty fridge.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "encimera",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 3,
+   "texto": "At midnight you swap back. And on your mirror, a note: same time tomorrow?",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  }
+ ]
+}

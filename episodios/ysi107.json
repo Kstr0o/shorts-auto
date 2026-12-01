@@ -1,0 +1,406 @@
+{
+ "n": 107,
+ "serie": "ysi",
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "curioso",
+ "titulo": {
+  "es": "¿Y si un dolor de cabeza te cambiara el acento para siempre? 🗣️",
+  "en": "What if one headache gave you a foreign accent for life? 🗣️"
+ },
+ "descripcion": {
+  "es": "El síndrome del acento extranjero es real y muy raro: tras un ictus, un golpe o incluso una migraña fuerte, alguien empieza a hablar con un acento que nunca aprendió. El caso más famoso, en Noruega en 1941.\n\nVídeo divulgativo.\n\n#curiosidades #cerebro",
+  "en": "Foreign accent syndrome is real and very rare: after a stroke, a head injury or even a severe migraine, someone starts speaking with an accent they never learned. The most famous case was in Norway, 1941.\n\nScience explainer.\n\n#science #brain"
+ },
+ "tags": {
+  "es": [
+   "sindrome del acento extranjero",
+   "cambio de acento",
+   "cerebro",
+   "curiosidades"
+  ],
+  "en": [
+   "foreign accent syndrome",
+   "accent change",
+   "brain",
+   "weird facts"
+  ]
+ },
+ "originalidad": "Lo cuenta como tu mañana después de una migraña, con el caso noruego de 1941 como prueba y la explicación de que el cerebro no aprende un idioma sino que cambia el ritmo.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Te despiertas hablando como de otro país.",
+   "Una migraña. Y tu voz ya no es tuya."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "miedo"
+    },
+    {
+     "t": "golpe",
+     "x": 540,
+     "y": 760,
+     "r": 60
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "UN SOLO DOLOR",
+      "en": "ONE HEADACHE"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si un dolor de cabeza te cambiara el acento para siempre?",
+    "en": "What if one headache gave you a foreign accent for life?"
+   },
+   "destacar": {
+    "es": [
+     "cambiara",
+     "siempre?"
+    ],
+    "en": [
+     "headache",
+     "life?"
+    ]
+   },
+   "dibujo": "El prota en la cama agarrándose la cabeza con rayas de dolor.",
+   "cam": {
+    "z": [
+     1.0,
+     1.12
+    ]
+   }
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "triste"
+    },
+    {
+     "t": "objeto",
+     "e": "🛏️",
+     "x": 820,
+     "y": 1150,
+     "tam": 140,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "Te acuestas con una migraña horrible.",
+    "en": "You go to bed with a terrible migraine."
+   },
+   "destacar": {
+    "es": [
+     "acuestas",
+     "horrible."
+    ],
+    "en": [
+     "terrible",
+     "migraine."
+    ]
+   },
+   "dibujo": "El prota tumbado con la mano en la frente y la luz apagada."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 400,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "bocadillo",
+     "x": 760,
+     "y": 800,
+     "texto": {
+      "es": "¡BUENOS DÍAS!",
+      "en": "GOOD MORNING!"
+     }
+    }
+   ],
+   "texto": {
+    "es": "Por la mañana dices buenos días. Y suenas como de otro país.",
+    "en": "In the morning you say good morning. And you sound like you're from another country."
+   },
+   "destacar": {
+    "es": [
+     "mañana",
+     "país."
+    ],
+    "en": [
+     "morning",
+     "country."
+    ]
+   },
+   "dibujo": "El prota en la cocina hablando con un bocadillo de texto que suena raro."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "gente",
+     "x": 760,
+     "y": 1350
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 330,
+     "y": 1400,
+     "brazo": "boca",
+     "cara": "triste"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿QUÉ ACENTO TE TOCARÍA?",
+      "en": "WHICH ACCENT WOULD YOU GET?"
+     },
+     "y": 1540,
+     "tam": 60,
+     "fija": true,
+     "en": 0.25
+    }
+   ],
+   "texto": {
+    "es": "Tu familia se ríe. Tú no. No puedes evitarlo.",
+    "en": "Your family laughs. You don't. You can't stop it."
+   },
+   "destacar": {
+    "es": [
+     "familia",
+     "evitarlo."
+    ],
+    "en": [
+     "family",
+     "it."
+    ]
+   },
+   "dibujo": "Gente riéndose alrededor del prota, que se tapa la boca agobiado."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "🧠",
+     "x": 700,
+     "y": 900,
+     "tam": 200,
+     "anim": "late"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 330,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "MUY RARO",
+      "en": "VERY RARE"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "turquesa",
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Es el síndrome del acento extranjero. Real y muy raro.",
+    "en": "It's called foreign accent syndrome. It's real and very rare."
+   },
+   "destacar": {
+    "es": [
+     "extranjero.",
+     "raro."
+    ],
+    "en": [
+     "syndrome.",
+     "rare."
+    ]
+   },
+   "dibujo": "Un cerebro con una zona del habla iluminada junto al prota."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "cuerpo",
+     "x": 540,
+     "y": 1000
+    },
+    {
+     "t": "senal",
+     "x1": 540,
+     "y1": 700,
+     "x2": 540,
+     "y2": 820,
+     "corta": true
+    }
+   ],
+   "texto": {
+    "es": "El cerebro no aprende otro idioma. Cambia el ritmo y las vocales.",
+    "en": "Your brain doesn't learn a new language. It changes your rhythm and vowels."
+   },
+   "destacar": {
+    "es": [
+     "cerebro",
+     "vocales."
+    ],
+    "en": [
+     "language.",
+     "vowels."
+    ]
+   },
+   "dibujo": "Una señal que viaja del cerebro a la boca y se corta a medio camino."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "tarde"
+    },
+    {
+     "t": "persona",
+     "x": 380,
+     "y": 1400,
+     "color": "rojo"
+    },
+    {
+     "t": "gente",
+     "x": 800,
+     "y": 1350
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "NORUEGA · 1941",
+      "en": "NORWAY · 1941"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "rojo",
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Noruega, 1941: una mujer herida en un bombardeo empieza a sonar alemana. Sus vecinos le dan la espalda.",
+    "en": "In Norway in 1941, a woman injured in an air raid started sounding German. Her neighbors stopped talking to her."
+   },
+   "destacar": {
+    "es": [
+     "1941:",
+     "espalda."
+    ],
+    "en": [
+     "1941,",
+     "her."
+    ]
+   },
+   "dibujo": "Una mujer en la calle con una venda en la cabeza y la gente dándole la espalda."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "seria"
+    }
+   ],
+   "texto": {
+    "es": "A veces se pasa en meses. A veces dura toda la vida. Por un dolor de cabeza.",
+    "en": "Sometimes it fades in months. Sometimes it lasts a lifetime. From one headache."
+   },
+   "destacar": {
+    "es": [
+     "veces",
+     "cabeza."
+    ],
+    "en": [
+     "Sometimes",
+     "headache."
+    ]
+   },
+   "dibujo": "El prota en la cama de noche otra vez, con la mano en la cabeza, como al principio."
+  }
+ ]
+}

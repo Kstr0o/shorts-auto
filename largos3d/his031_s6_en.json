@@ -1,0 +1,200 @@
+{
+ "id": "his031_s6_en",
+ "formato": "vertical",
+ "idioma": "en",
+ "tono_voz": "drama",
+ "hud": "DAY",
+ "titulo": "She Has a Penthouse. She Stole My Life With $41 in It.",
+ "descripcion": "Why someone rich would keep a broke life.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "body swap story",
+  "animated story",
+  "midnight swap"
+ ],
+ "originalidad": "The rich one steals the broke life, and the reason is a mom who calls.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 0,
+  "descartados": [
+   "I'm keeping it, the text said.",
+   "Why would anyone steal a broke life?"
+  ]
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "NORA": {
+   "color": "#3a2a4c",
+   "halo": "#f4c233",
+   "pelo": "coleta",
+   "peloColor": "#1a1018"
+  },
+  "BEN": {
+   "color": "#e0a030",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "k": 1.05
+  },
+  "LEO": {
+   "color": "#2a2a2c",
+   "halo": "#ff3d2e",
+   "pelo": "corto",
+   "gabardina": true,
+   "corbata": "#8a1414",
+   "k": 1.1
+  },
+  "MOM": {
+   "color": "#d86a7a",
+   "halo": "#ffd27a",
+   "pelo": "coleta",
+   "peloColor": "#9a8a7a"
+  },
+  "IRIS": {
+   "color": "#6aa86a",
+   "halo": "#ffffff",
+   "pelo": "coleta",
+   "peloColor": "#c87a3a"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 41,
+   "texto": "At midnight, you swap lives with a stranger. Tonight, she didn't swap back.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "cama",
+     "pose": "caido",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 41,
+   "texto": "Twelve oh one. Twelve thirty. You're still in her penthouse.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "ventana",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 41,
+   "texto": "A text from your own number: I'm sorry. I'm keeping it.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "ventana",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "sofa"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 41,
+   "texto": "You find her at your mom's, making tea, in your body.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "encimera",
+     "pose": "quieto",
+     "objeto": "taza",
+     "e": "feliz"
+    },
+    {
+     "id": "MOM",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 41,
+   "texto": "She says: your life is the first one where someone calls me just to talk.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "mesa"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 41,
+   "texto": "Tonight at midnight, one of you won't swap back.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  }
+ ]
+}

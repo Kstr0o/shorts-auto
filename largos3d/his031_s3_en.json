@@ -1,0 +1,195 @@
+{
+ "id": "his031_s3_en",
+ "formato": "vertical",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "titulo": "Nine Names in Her Drawer. Mine Is the Only One Not Crossed Out 📝",
+ "descripcion": "The stranger you swap lives with has been choosing.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "body swap story",
+  "animated story",
+  "midnight swap"
+ ],
+ "originalidad": "The swap turns into a mystery through a physical list.",
+ "gancho": {
+  "formula": "prueba",
+  "nota": 0,
+  "descartados": [
+   "She chose you on purpose.",
+   "There's a pocket watch stopped at midnight."
+  ]
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "NORA": {
+   "color": "#3a2a4c",
+   "halo": "#f4c233",
+   "pelo": "coleta",
+   "peloColor": "#1a1018"
+  },
+  "BEN": {
+   "color": "#e0a030",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "k": 1.05
+  },
+  "LEO": {
+   "color": "#2a2a2c",
+   "halo": "#ff3d2e",
+   "pelo": "corto",
+   "gabardina": true,
+   "corbata": "#8a1414",
+   "k": 1.1
+  },
+  "MOM": {
+   "color": "#d86a7a",
+   "halo": "#ffd27a",
+   "pelo": "coleta",
+   "peloColor": "#9a8a7a"
+  },
+  "IRIS": {
+   "color": "#6aa86a",
+   "halo": "#ffffff",
+   "pelo": "coleta",
+   "peloColor": "#c87a3a"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 30,
+   "texto": "In her drawer there's a list of nine names. Eight are crossed out.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "cama",
+     "pose": "sentado",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 30,
+   "texto": "You're in Nora's body today. Every midnight you two swap lives.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 30,
+   "texto": "Next to the list, a pocket watch stopped at twelve.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "cama",
+     "pose": "sentado",
+     "objeto": "llave",
+     "e": "pensar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 30,
+   "texto": "The ninth name isn't crossed out. The ninth name is yours.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "cama",
+     "pose": "susto",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 30,
+   "texto": "With your street, and the date of your first swap.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "pie",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 30,
+   "texto": "This was never random. She chose you. And she crossed out the other eight.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "lejos"
+    }
+   ]
+  }
+ ]
+}

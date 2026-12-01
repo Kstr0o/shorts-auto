@@ -1,0 +1,3377 @@
+{
+ "id": "lab022_es",
+ "idioma": "es",
+ "tono_voz": "misterio",
+ "hud": "HORAS DENTRO:",
+ "titulo": "¿Y si fueras uno de los soldados escondidos en el caballo de Troya? 🐴",
+ "descripcion": "Vives el engaño del caballo de Troya desde dentro: diez años de asedio, la playa vacía, la mentira de Sinón, la lanza de Laocoonte, la puerta en la que se atascó cuatro veces, la voz de Helena (Odisea, canto 4) y la noche en que se abrió la trampilla. Al final, qué pudo ser de verdad: las teorías del ariete (Pausanias), el terremoto y el barco.\n\nEl caballo es una leyenda (Homero, Virgilio y autores posteriores); la arqueología no ha encontrado rastro de él. Troya sí existió (Hisarlik, Turquía). Las horas del marcador son una recreación.\n\n#historia #grecia",
+ "tags": [
+  "caballo de troya",
+  "troya",
+  "ulises",
+  "odisea",
+  "eneida",
+  "historia",
+  "batallas"
+ ],
+ "paquete": {
+  "titulo": "¿Y si fueras uno de los soldados escondidos en el caballo de Troya? 🐴",
+  "miniatura": "soldados apretados a oscuras dentro del caballo con una rendija de luz; texto: NO CONTESTES"
+ },
+ "promesa": "Al final verás qué pudo ser de verdad este caballo, porque hay una pista que casi nadie cuenta.",
+ "originalidad": "Contado desde dentro del caballo con las horas que pasan, la escena de la voz de Helena de la Odisea y las tres teorías de qué fue de verdad, en vez del resumen de la leyenda.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 0,
+  "descartados": [
+   "El caballo de Troya pudo no ser un caballo.",
+   "¿Cuántos soldados cabían en el caballo de Troya?"
+  ]
+ },
+ "reparto": {
+  "TU": {
+   "color": "#3d61a8",
+   "halo": "#f4c233"
+  },
+  "ULI": {
+   "color": "#24407a",
+   "halo": "#ffd27a",
+   "pelo": "corto",
+   "k": 1.1
+  },
+  "ANT": {
+   "color": "#5a7ac8",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "k": 0.95
+  },
+  "SIN": {
+   "color": "#6a6a8a",
+   "halo": "#ff7a2e",
+   "pelo": "corto"
+  },
+  "LAO": {
+   "color": "#e8e0c8",
+   "halo": "#ff3d2e",
+   "pelo": "sombrero",
+   "gabardina": true
+  },
+  "HEL": {
+   "color": "#e86a9a",
+   "halo": "#f4c233",
+   "pelo": "coleta"
+  },
+  "CAS": {
+   "color": "#a03a6a",
+   "halo": "#3de0ff",
+   "pelo": "coleta"
+  },
+  "TRO": {
+   "color": "#c8221f",
+   "halo": "#ffd27a",
+   "pelo": "corto"
+  },
+  "EPE": {
+   "color": "#8a5a34",
+   "halo": "#f4c233",
+   "pelo": "corto"
+  },
+  "DOC": {
+   "color": "#e8e8f0",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "gabardina": true
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 16,
+   "texto": "Llevas dieciséis horas a oscuras dentro de un caballo de madera. Y fuera, alguien te llama con la voz de tu mujer.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "fila1",
+     "pose": "sentado",
+     "e": "miedo"
+    },
+    {
+     "id": "ANT",
+     "en": "fila2",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "capitulo": "Intro",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    },
+    {
+     "cam": "cara:TU"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 16,
+   "texto": "No puedes contestar. Si contestas, morís todos.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "fila1",
+     "pose": "sentado",
+     "e": "miedo"
+    },
+    {
+     "id": "ULI",
+     "en": "fila3",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": null,
+   "texto": "Hoy eres uno de los soldados escondidos en el caballo de Troya.",
+   "caballo": -8,
+   "puerta": "abierta",
+   "planos": [
+    {
+     "cam": "puerta"
+    },
+    {
+     "cam": "almena"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": null,
+   "texto": "Vas a vivir el engaño entero desde dentro: la playa vacía, la puerta, la fiesta y la noche.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "senalar",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": null,
+   "texto": "Y al final verás qué pudo ser de verdad este caballo, porque hay una pista que casi nadie cuenta.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pizarra",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "neutro",
+   "dia": null,
+   "texto": "Pero primero, tienes que meterte dentro.",
+   "caballo": 12,
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": null,
+   "texto": "Troya, en la costa de la actual Turquía. Una ciudad con murallas altísimas.",
+   "tropas": [
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#c8221f",
+     "sep": 2.4,
+     "escudo": "#e8d080"
+    }
+   ],
+   "capitulo": "Diez años",
+   "planos": [
+    {
+     "cam": "puerta"
+    },
+    {
+     "cam": "almena"
+    }
+   ]
+  },
+  {
+   "sitio": "playa",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": null,
+   "texto": "Según la leyenda, los griegos llevan diez años acampados en la playa delante de ella.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "fuego",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "orilla"
+    }
+   ]
+  },
+  {
+   "sitio": "playa",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": null,
+   "texto": "Diez años de asaltos, de heridos y de comer lo mismo cada noche junto al fuego.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "fuego",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "ANT",
+     "en": "tienda",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "orilla"
+    }
+   ]
+  },
+  {
+   "sitio": "playa",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": null,
+   "texto": "A tu lado está Anticlo, un soldado joven que cada noche le habla a la luna de su mujer.",
+   "quien": [
+    {
+     "id": "ANT",
+     "en": "orilla",
+     "pose": "pensar",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "orilla"
+    }
+   ]
+  },
+  {
+   "sitio": "playa",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": null,
+   "texto": "Él cuenta los días que lleva sin verla. Va por más de tres mil.",
+   "quien": [
+    {
+     "id": "ANT",
+     "en": "orilla",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "TU",
+     "en": "fuego",
+     "pose": "sentado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "orilla"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": null,
+   "texto": "Los griegos lo han probado todo: asaltos de día, asaltos de noche, escaleras y desafíos entre campeones.",
+   "tropas": [
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#c8221f",
+     "sep": 2.4,
+     "escudo": "#e8d080"
+    },
+    {
+     "n": 200,
+     "filas": 6,
+     "en": [
+      0,
+      12,
+      3.142
+     ],
+     "color": "#3d61a8",
+     "escudo": "#f4c233",
+     "avanza": 0.8
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": null,
+   "texto": "Y cada vez, la muralla aguanta y los troyanos vuelven a cerrar la puerta.",
+   "tropas": [
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#c8221f",
+     "sep": 2.4,
+     "escudo": "#e8d080"
+    },
+    {
+     "n": 200,
+     "filas": 6,
+     "en": [
+      0,
+      14,
+      3.142
+     ],
+     "color": "#3d61a8",
+     "escudo": "#f4c233",
+     "caidos": 0.15
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "playa",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": null,
+   "texto": "En el campamento hay hambre, enfermedades y hombres que ya ni recuerdan la cara de sus hijos.",
+   "quien": [
+    {
+     "id": "ANT",
+     "en": "fuego",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "TU",
+     "en": "tienda",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "orilla"
+    }
+   ]
+  },
+  {
+   "sitio": "playa",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": null,
+   "texto": "Y una mañana, el más listo de todos tiene una idea.",
+   "quien": [
+    {
+     "id": "ULI",
+     "en": "tienda",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "orilla"
+    }
+   ]
+  },
+  {
+   "sitio": "playa",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": null,
+   "texto": "Se llama Ulises, y su plan no tiene nada que ver con atacar.",
+   "quien": [
+    {
+     "id": "ULI",
+     "en": "duna",
+     "pose": "senalar",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "orilla"
+    }
+   ]
+  },
+  {
+   "sitio": "playa",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": null,
+   "texto": "Si no podemos entrar por la fuerza, dice, haremos que ellos nos metan dentro.",
+   "quien": [
+    {
+     "id": "ULI",
+     "en": "duna",
+     "pose": "arriba",
+     "e": "feliz"
+    },
+    {
+     "id": "TU",
+     "en": "fuego",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "orilla"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": null,
+   "texto": "La idea es un regalo. Un caballo gigante de madera, hueco por dentro.",
+   "caballo": 14,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": null,
+   "texto": "En la Eneida, Virgilio cuenta que lo construyeron con tablas de abeto, como un barco.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "mesa",
+     "pose": "llevar",
+     "objeto": "papel"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": null,
+   "texto": "Tiene sentido: los griegos tenían cientos de barcos y carpinteros de barcos.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "senalar",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "playa",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": null,
+   "texto": "El encargado se llama Epeo. Y el caballo, por fuera, es una ofrenda a la diosa Atenea.",
+   "quien": [
+    {
+     "id": "EPE",
+     "en": "tienda",
+     "pose": "llevar",
+     "objeto": "caja",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "orilla"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": null,
+   "texto": "Por dentro, es una caja con bancos, una trampilla y sitio para un grupo de soldados.",
+   "quien": [
+    {
+     "id": "EPE",
+     "en": "trampilla",
+     "pose": "senalar",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "playa",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": null,
+   "texto": "Por si alguien lo ve construir, los griegos cuentan que es para pedir a la diosa un buen viaje de vuelta.",
+   "quien": [
+    {
+     "id": "EPE",
+     "en": "duna",
+     "pose": "llevar",
+     "objeto": "caja"
+    },
+    {
+     "id": "ULI",
+     "en": "tienda",
+     "pose": "senalar",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "orilla"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": null,
+   "texto": "Epeo trabaja días enteros. Desde las murallas, los troyanos ven crecer algo enorme en la playa y no entienden qué es.",
+   "quien": [
+    {
+     "id": "TRO",
+     "en": "almena",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "caballo": 16,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    },
+    {
+     "cam": "almena"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": null,
+   "texto": "Y le escriben una dedicatoria: los griegos, a Atenea, como ofrenda por su regreso.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "mesa",
+     "pose": "llevar",
+     "objeto": "carta",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "playa",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": null,
+   "texto": "Ulises te mira y dice tu nombre.",
+   "quien": [
+    {
+     "id": "ULI",
+     "en": "tienda",
+     "pose": "senalar",
+     "e": "serio"
+    },
+    {
+     "id": "TU",
+     "en": "fuego",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "playa",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": null,
+   "texto": "Te ha tocado entrar.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "fuego",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "orilla"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": null,
+   "texto": "¿Cuántos ibais dentro? Ni los antiguos se ponían de acuerdo.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pizarra",
+     "pose": "pensar"
+    }
+   ],
+   "capitulo": "Entrar",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": null,
+   "texto": "Unos autores hablan de treinta, otros de cincuenta. Lo que todos cuentan es que eran los mejores.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pantalla",
+     "pose": "senalar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 0,
+   "texto": "Subes por una escalera de cuerda y la trampilla se cierra debajo de tus pies.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "trampilla",
+     "pose": "arriba",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 0,
+   "texto": "Dentro huele a resina, a madera recién cortada y a hombres que no se han lavado en una semana.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "fila1",
+     "pose": "sentado",
+     "e": "mueca"
+    },
+    {
+     "id": "ANT",
+     "en": "fila2",
+     "pose": "sentado",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 0,
+   "texto": "La única luz es un pequeño farol, y Ulises lo apaga.",
+   "quien": [
+    {
+     "id": "ULI",
+     "en": "fondo",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 0,
+   "texto": "No puedes estirar las piernas. No puedes toser. Y nadie sabe cuántas horas o días tocará estar ahí.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "fila1",
+     "pose": "sentado",
+     "e": "preocupado"
+    },
+    {
+     "id": "ANT",
+     "en": "fila2",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 0,
+   "texto": "Ulises da una sola orden en susurros: aquí dentro nadie habla, pase lo que pase.",
+   "quien": [
+    {
+     "id": "ULI",
+     "en": "fondo",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 0,
+   "texto": "Anticlo asiente. Todavía no sabe que esa orden va a ser para él.",
+   "quien": [
+    {
+     "id": "ANT",
+     "en": "fila2",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "playa",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Mientras tanto, fuera, el resto del ejército hace algo rarísimo.",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "orilla"
+    }
+   ]
+  },
+  {
+   "sitio": "playa",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "Queman su propio campamento.",
+   "quien": [
+    {
+     "id": "SIN",
+     "en": "fuego",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "playa",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Suben a los barcos y se van. Pero no a casa.",
+   "barcos": false,
+   "planos": [
+    {
+     "cam": "orilla"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "desfiladero",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Se esconden detrás de una isla cercana, Ténedos, donde desde Troya no se les ve.",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "En la playa solo queda el caballo y un hombre.",
+   "quien": [
+    {
+     "id": "SIN",
+     "en": [
+      4,
+      16,
+      3.142
+     ],
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "caballo": 14,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "Ese hombre es Sinón, y su trabajo es mentir mejor que nadie en el mundo.",
+   "quien": [
+    {
+     "id": "SIN",
+     "en": [
+      4,
+      16,
+      3.142
+     ],
+     "pose": "pensar",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 3,
+   "texto": "Amanece. Los troyanos abren los ojos y no se lo creen.",
+   "quien": [
+    {
+     "id": "TRO",
+     "en": "almena",
+     "pose": "susto",
+     "e": "feliz"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#c8221f",
+     "sep": 2.4,
+     "escudo": "#e8d080"
+    }
+   ],
+   "capitulo": "El mentiroso",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "playa",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 3,
+   "texto": "Diez años de griegos en su playa, y de repente no hay nadie.",
+   "quien": [
+    {
+     "id": "TRO",
+     "en": "orilla",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "barcos": false,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "orilla"
+    }
+   ]
+  },
+  {
+   "sitio": "playa",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 3,
+   "texto": "Salen corriendo de la ciudad. Por primera vez en años pisan la arena sin miedo.",
+   "quien": [
+    {
+     "id": "TRO",
+     "en": "duna",
+     "pose": "correr",
+     "e": "feliz",
+     "vel": 2
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "orilla"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 3,
+   "texto": "Y entonces lo ven: un caballo de madera más alto que una casa.",
+   "quien": [
+    {
+     "id": "TRO",
+     "en": [
+      3,
+      20,
+      3.142
+     ],
+     "pose": "susto",
+     "e": "preocupado"
+    }
+   ],
+   "caballo": 14,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 4,
+   "texto": "Dentro, oyes voces que rodean el caballo. Discuten qué hacer contigo.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "fila1",
+     "pose": "sentado",
+     "e": "miedo"
+    },
+    {
+     "id": "ANT",
+     "en": "fila2",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 4,
+   "texto": "Unos quieren llevarlo a la ciudad. Otros, quemarlo. Otros, tirarlo por un acantilado.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "fila1",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 4,
+   "texto": "Lo peor de estar dentro no es el calor ni el hambre. Es que tu vida depende de una votación que no puedes oír bien.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "fila1",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    },
+    {
+     "cam": "cara:TU"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 4,
+   "texto": "Entonces llega corriendo un sacerdote, Laocoonte.",
+   "quien": [
+    {
+     "id": "LAO",
+     "en": [
+      3,
+      20,
+      3.142
+     ],
+     "pose": "correr",
+     "e": "serio",
+     "vel": 2
+    }
+   ],
+   "caballo": 14,
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 4,
+   "texto": "Y grita una frase que se repite desde hace dos mil años: temo a los griegos incluso cuando traen regalos.",
+   "quien": [
+    {
+     "id": "LAO",
+     "en": [
+      3,
+      20,
+      3.142
+     ],
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "puerta"
+    },
+    {
+     "cam": "almena"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 4,
+   "texto": "Coge una lanza y la clava en el costado del caballo.",
+   "quien": [
+    {
+     "id": "LAO",
+     "en": [
+      3,
+      20,
+      3.142
+     ],
+     "pose": "arriba",
+     "e": "serio"
+    }
+   ],
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 4,
+   "texto": "Dentro, la punta entra a un palmo de tu cara.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "fila1",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 4,
+   "texto": "Virgilio cuenta que el caballo sonó hueco. Por un momento, todo el plan cuelga de un hilo.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "fila1",
+     "pose": "sentado",
+     "e": "miedo"
+    },
+    {
+     "id": "ULI",
+     "en": "fila3",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 4,
+   "texto": "Y en ese momento, unos pastores traen a rastras a un prisionero griego. Es Sinón.",
+   "quien": [
+    {
+     "id": "SIN",
+     "en": [
+      3,
+      20,
+      3.142
+     ],
+     "pose": "caido",
+     "e": "miedo"
+    },
+    {
+     "id": "TRO",
+     "en": [
+      5,
+      19,
+      3.142
+     ],
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "caballo": 14,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 4,
+   "texto": "Llora, tiembla y cuenta su historia.",
+   "quien": [
+    {
+     "id": "SIN",
+     "en": [
+      3,
+      20,
+      3.142
+     ],
+     "pose": "susto",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 4,
+   "texto": "Dice que los griegos querían sacrificarlo y que escapó. Que el caballo es una ofrenda a Atenea.",
+   "quien": [
+    {
+     "id": "SIN",
+     "en": [
+      3,
+      20,
+      3.142
+     ],
+     "pose": "senalar",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "puerta"
+    },
+    {
+     "cam": "almena"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 4,
+   "texto": "Y que lo hicieron enorme a propósito, para que no cupiera por la puerta de Troya.",
+   "quien": [
+    {
+     "id": "SIN",
+     "en": [
+      3,
+      20,
+      3.142
+     ],
+     "pose": "arriba",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 4,
+   "texto": "Porque si los troyanos lo meten en su ciudad, la diosa protegerá Troya para siempre.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "pensar",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 4,
+   "texto": "Fíjate en el truco: Sinón no les pide que metan el caballo. Les dice que no cabe.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pizarra",
+     "pose": "senalar",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 4,
+   "texto": "Y lo que no cabe, de repente, todos quieren meterlo.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "saludar",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "playa",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 4,
+   "texto": "Para rematar, según la leyenda, dos serpientes salen del mar y matan a Laocoonte y a sus hijos.",
+   "barcos": false,
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "orilla"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 4,
+   "texto": "Los troyanos lo entienden como un castigo de los dioses por herir el caballo.",
+   "quien": [
+    {
+     "id": "TRO",
+     "en": [
+      3,
+      20,
+      3.142
+     ],
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "caballo": 14,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 4,
+   "texto": "Ya nadie duda. El caballo entra en Troya.",
+   "quien": [
+    {
+     "id": "TRO",
+     "en": [
+      5,
+      18,
+      3.142
+     ],
+     "pose": "senalar",
+     "e": "feliz"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#c8221f",
+     "sep": 2.4,
+     "escudo": "#e8d080"
+    }
+   ],
+   "caballo": 14,
+   "musica": "asombro",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "alegre",
+   "dia": 8,
+   "texto": "Atan cuerdas a sus patas y le ponen ruedas. Toda la ciudad tira.",
+   "tropas": [
+    {
+     "n": 120,
+     "filas": 4,
+     "en": [
+      0,
+      0,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": false,
+     "lanza": false,
+     "avanza": 1
+    }
+   ],
+   "capitulo": "La puerta",
+   "caballo": 10,
+   "caballoVel": 1.2,
+   "planos": [
+    {
+     "cam": "puerta"
+    },
+    {
+     "cam": "almena"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 8,
+   "texto": "Dentro, cada piedra del camino es un golpe en tu espalda.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "fila1",
+     "pose": "sentado",
+     "e": "mueca"
+    },
+    {
+     "id": "ANT",
+     "en": "fila2",
+     "pose": "sentado",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 8,
+   "texto": "Pero Sinón tenía razón: el caballo no cabe por la puerta.",
+   "caballo": -8,
+   "puerta": "abierta",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 8,
+   "texto": "Y Virgilio cuenta lo que hicieron los troyanos: abrir un trozo de su propia muralla.",
+   "tropas": [
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#c8221f",
+     "sep": 2.4,
+     "escudo": "#e8d080"
+    }
+   ],
+   "caballo": -6,
+   "puerta": "abierta",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 8,
+   "texto": "La muralla que había aguantado diez años de guerra, rota por ellos mismos.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 8,
+   "texto": "En la entrada, el caballo se atasca. Una vez.",
+   "caballo": -12,
+   "caballoVel": 0.3,
+   "puerta": "abierta",
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 8,
+   "texto": "Dentro, las armas chocan entre sí. Clanc.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "fila1",
+     "pose": "susto",
+     "e": "miedo"
+    },
+    {
+     "id": "ANT",
+     "en": "fila2",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 8,
+   "texto": "Se atasca otra vez. Y otra. Y otra.",
+   "caballo": -13,
+   "caballoVel": 0.2,
+   "puerta": "abierta",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 8,
+   "texto": "Virgilio dice que se paró cuatro veces en la puerta, y que las cuatro veces sonaron las armas de dentro.",
+   "quien": [
+    {
+     "id": "ULI",
+     "en": "fila3",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "trampilla"
+    },
+    {
+     "cam": "cara:ULI"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 8,
+   "texto": "Y aun así, nadie fuera lo oyó. O nadie quiso oírlo.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "fila1",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "plaza",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 8,
+   "texto": "Solo una persona grita que es una trampa: Casandra, la hija del rey.",
+   "quien": [
+    {
+     "id": "CAS",
+     "en": "centro",
+     "pose": "senalar",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "plaza",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 8,
+   "texto": "La leyenda dice que estaba condenada a decir siempre la verdad y que nadie la creyera.",
+   "quien": [
+    {
+     "id": "CAS",
+     "en": "centro",
+     "pose": "arriba",
+     "e": "triste"
+    },
+    {
+     "id": "TRO",
+     "en": "esquina",
+     "pose": "cruzado",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "plaza",
+   "hora": "noche",
+   "animo": "alegre",
+   "dia": 14,
+   "texto": "Se ríen de ella. Y empieza la fiesta.",
+   "quien": [
+    {
+     "id": "TRO",
+     "en": "centro",
+     "pose": "saludar",
+     "e": "feliz"
+    },
+    {
+     "id": "CAS",
+     "en": "esquina",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "musica": "animado",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "ciudad",
+   "hora": "noche",
+   "animo": "alegre",
+   "dia": 14,
+   "texto": "Troya celebra que la guerra ha terminado, con el enemigo dentro de su plaza.",
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 14,
+   "texto": "Dentro del caballo, oyes la música, las risas y las copas. Y no puedes moverte.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "fila1",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "ANT",
+     "en": "fila2",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "plaza",
+   "hora": "noche",
+   "animo": "alegre",
+   "dia": 14,
+   "texto": "Alguien apoya la espalda en una pata del caballo y se pone a cantar. Está a dos palmos de ti.",
+   "quien": [
+    {
+     "id": "TRO",
+     "en": "centro",
+     "pose": "saludar",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 14,
+   "texto": "Si estornudas, se acabó Troya. O se acabó para ti.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "fila1",
+     "pose": "sentado",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 14,
+   "texto": "Llevas catorce horas ahí dentro. Las piernas ya no las sientes.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "fila1",
+     "pose": "sentado",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 14,
+   "texto": "Y entonces todo se queda en silencio. Unos pasos se acercan al caballo.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "fila1",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "plaza",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 14,
+   "texto": "Es Helena, la mujer por la que empezó la guerra, según la leyenda.",
+   "quien": [
+    {
+     "id": "HEL",
+     "en": "centro",
+     "pose": "andar",
+     "e": "serio",
+     "vel": 0.4
+    }
+   ],
+   "capitulo": "La voz",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 14,
+   "texto": "Esto no lo cuenta Virgilio. Lo cuenta la Odisea, de Homero.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "mesa",
+     "pose": "llevar",
+     "objeto": "papel",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "plaza",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 14,
+   "texto": "Helena da vueltas alrededor del caballo, despacio, y empieza a llamar a los griegos por su nombre.",
+   "quien": [
+    {
+     "id": "HEL",
+     "en": "centro",
+     "pose": "andar",
+     "e": "serio",
+     "vel": 0.4
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "plaza",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 14,
+   "texto": "Pero no con su voz. Imita la voz de sus mujeres.",
+   "quien": [
+    {
+     "id": "HEL",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "mueca"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 16,
+   "texto": "Dentro, oyes un nombre. Y la voz que lo dice es la de alguien que llevas diez años sin oír.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "fila1",
+     "pose": "sentado",
+     "e": "miedo",
+     "fx": "ondas"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 16,
+   "texto": "Se te cierra la garganta. Quieres contestar. Todos quieren contestar.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "fila1",
+     "pose": "sentado",
+     "e": "triste",
+     "fx": "ondas"
+    },
+    {
+     "id": "ULI",
+     "en": "fila3",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 16,
+   "texto": "Y Anticlo, el que contaba los días, abre la boca para responder.",
+   "quien": [
+    {
+     "id": "ANT",
+     "en": "fila2",
+     "pose": "arriba",
+     "e": "triste",
+     "fx": "ondas"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 16,
+   "texto": "Ulises se lanza sobre él y le tapa la boca con las dos manos.",
+   "quien": [
+    {
+     "id": "ULI",
+     "en": "fila4",
+     "pose": "abrazo",
+     "e": "serio"
+    },
+    {
+     "id": "ANT",
+     "en": "fila2",
+     "pose": "caido",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 16,
+   "texto": "La Odisea cuenta que no lo soltó hasta que Helena se fue.",
+   "quien": [
+    {
+     "id": "ULI",
+     "en": "fila4",
+     "pose": "abrazo",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 16,
+   "texto": "Ulises sabe que Helena no está jugando. Si un solo griego contesta, los troyanos sabrán que el caballo está lleno.",
+   "quien": [
+    {
+     "id": "ULI",
+     "en": "fila4",
+     "pose": "abrazo",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 16,
+   "texto": "Ese es el momento más peligroso de todo el plan. No la lanza ni la puerta. Una voz conocida.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 16,
+   "texto": "Diez años de guerra estuvieron a punto de perderse por una palabra.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pantalla",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 16,
+   "texto": "Fuera, los pasos se alejan. Dentro, Anticlo llora sin hacer ruido.",
+   "quien": [
+    {
+     "id": "ANT",
+     "en": "fila2",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "TU",
+     "en": "fila1",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 16,
+   "texto": "Nadie dentro dice nada. Pero todos han oído su propio nombre, y todos saben que ninguna de esas voces era real.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "fila1",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "ULI",
+     "en": "fila3",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    },
+    {
+     "cam": "cara:TU"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 16,
+   "texto": "Y tú le pones una mano en el hombro. Ya falta poco.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "fila1",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "ANT",
+     "en": "fila2",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "noche",
+   "animo": "neutro",
+   "dia": 16,
+   "texto": "Piensa en lo que pide este plan: no hace falta ser el más fuerte. Hace falta ser el que mejor aguanta sin hacer nada.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "pensar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    },
+    {
+     "cam": "pantalla"
+    }
+   ]
+  },
+  {
+   "sitio": "ciudad",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 19,
+   "texto": "Medianoche. La ciudad duerme borracha.",
+   "capitulo": "La noche",
+   "planos": [
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "plaza",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 19,
+   "texto": "Fuera, alguien da tres golpes suaves en la madera. Es Sinón.",
+   "quien": [
+    {
+     "id": "SIN",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 19,
+   "texto": "La trampilla se abre. Entra aire fresco por primera vez en diecinueve horas.",
+   "quien": [
+    {
+     "id": "ULI",
+     "en": "trampilla",
+     "pose": "senalar",
+     "e": "serio"
+    },
+    {
+     "id": "TU",
+     "en": "fila1",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 19,
+   "texto": "Virgilio dice que bajasteis deslizándoos por una cuerda.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "trampilla",
+     "pose": "arriba",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "plaza",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 19,
+   "texto": "Pisas el suelo de Troya. Las piernas te fallan y casi te caes.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "entrada",
+     "pose": "caido",
+     "e": "mueca"
+    },
+    {
+     "id": "ANT",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 19,
+   "texto": "Los guardias de la puerta están dormidos. Sinón enciende una antorcha.",
+   "quien": [
+    {
+     "id": "SIN",
+     "en": "dentro",
+     "pose": "llevar",
+     "objeto": "linterna",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 19,
+   "texto": "Y vosotros abrís desde dentro la puerta que nadie había podido abrir desde fuera en diez años.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "puerta",
+     "pose": "arriba",
+     "e": "serio"
+    }
+   ],
+   "puerta": "abierta",
+   "musica": "epico",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "playa",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 19,
+   "texto": "En la isla, los barcos ven la señal de fuego y vuelven en silencio.",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "orilla"
+    }
+   ]
+  },
+  {
+   "sitio": "plaza",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 19,
+   "texto": "Los troyanos se despiertan con el enemigo ya dentro, y con la puerta abierta a sus espaldas.",
+   "quien": [
+    {
+     "id": "TRO",
+     "en": "centro",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 19,
+   "texto": "Esa noche Troya cae. La guerra que duró diez años se decide en unas horas.",
+   "tropas": [
+    {
+     "n": 300,
+     "filas": 6,
+     "en": [
+      0,
+      10,
+      3.142
+     ],
+     "color": "#3d61a8",
+     "escudo": "#f4c233",
+     "avanza": 1.5
+    }
+   ],
+   "puerta": "abierta",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": null,
+   "texto": "Y ahora viene la parte que casi nadie te cuenta.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": null,
+   "texto": "¿Existió de verdad el caballo de Troya?",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "capitulo": "¿Existió?",
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": null,
+   "texto": "Troya sí existió. Está en una colina de Turquía llamada Hisarlik.",
+   "tropas": [
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#c8221f",
+     "sep": 2.4,
+     "escudo": "#e8d080"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "puerta"
+    },
+    {
+     "cam": "almena"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": null,
+   "texto": "Allí los arqueólogos han encontrado más de nueve ciudades, una encima de otra.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pantalla",
+     "pose": "senalar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": null,
+   "texto": "Y una de ellas, de hace más de tres mil años, acabó destruida y quemada.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pantalla",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": null,
+   "texto": "El primero que excavó allí en serio fue un comerciante alemán, Heinrich Schliemann, en el siglo diecinueve, con la Ilíada en la mano.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "mesa",
+     "pose": "llevar",
+     "objeto": "papel"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    },
+    {
+     "cam": "pantalla"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": null,
+   "texto": "Cavó tan deprisa que destrozó parte de las capas que buscaba.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "susto",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": null,
+   "texto": "Pero el caballo no aparece en ningún sitio. Ni un trozo de madera. Nada.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "cruzado",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": null,
+   "texto": "Así que hay tres teorías. La primera la escribió un viajero griego, Pausanias, hace casi dos mil años.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pizarra",
+     "pose": "senalar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": null,
+   "texto": "Pausanias decía que el caballo era una máquina para romper murallas, y que pensar otra cosa era tomar a los troyanos por tontos.",
+   "tropas": [
+    {
+     "n": 30,
+     "filas": 3,
+     "en": [
+      0,
+      -10,
+      3.142
+     ],
+     "color": "#3d61a8",
+     "escudo": "#f4c233",
+     "forma": "tortuga",
+     "avanza": 0.4
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    },
+    {
+     "cam": "almena"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": null,
+   "texto": "Un ariete cubierto de pieles, con forma de animal, que los poetas convirtieron en caballo.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "pensar",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": null,
+   "texto": "Los troyanos tenían fama de criar caballos. Un ariete con forma de caballo habría sido casi una burla.",
+   "tropas": [
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#c8221f",
+     "sep": 2.4,
+     "escudo": "#e8d080"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "ciudad",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": null,
+   "texto": "La segunda teoría habla de un terremoto.",
+   "planos": [
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": null,
+   "texto": "El dios de los caballos, Poseidón, era también el dios de los terremotos.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pantalla",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": null,
+   "texto": "Si un terremoto abrió la muralla, el caballo de Poseidón sería la forma poética de contarlo.",
+   "puerta": "abierta",
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "playa",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": null,
+   "texto": "Y la tercera es la más curiosa: un barco.",
+   "musica": "asombro",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "playa",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": null,
+   "texto": "Algunos barcos de la época llevaban una cabeza de caballo en la proa, y se les llamaba caballos.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "orilla",
+     "pose": "senalar",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "orilla"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": null,
+   "texto": "Así que quizá el regalo que entró en Troya no tenía patas. Tenía remos.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "saludar",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "plaza",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": null,
+   "texto": "Hay incluso quien piensa que el caballo nunca fue un objeto, sino una forma de decir traición: alguien de dentro abrió la puerta.",
+   "quien": [
+    {
+     "id": "SIN",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "mueca"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": null,
+   "texto": "Ninguna está demostrada. Pero todas tienen algo en común con la leyenda.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pizarra",
+     "pose": "pensar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "ciudad",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": null,
+   "texto": "Puede que el caballo fuera un ariete, un terremoto, un barco o un traidor. Lo que no cambia es el final.",
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "ventana"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": null,
+   "texto": "El enemigo no tumbó la muralla. La abrieron los de dentro, porque se fiaron de un regalo.",
+   "caballo": -8,
+   "puerta": "abierta",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 16,
+   "texto": "Anticlo, en la leyenda, nunca llegó a contestar a aquella voz.",
+   "quien": [
+    {
+     "id": "ANT",
+     "en": "fila2",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 16,
+   "texto": "Y tú sigues ahí: a oscuras, dentro del caballo, con alguien fuera que te llama con la voz de tu mujer.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "fila1",
+     "pose": "sentado",
+     "e": "miedo",
+     "fx": "ondas"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    },
+    {
+     "cam": "cara:TU"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 16,
+   "texto": "Fuera, la voz vuelve a decir tu nombre, más bajito, casi pegada a la madera.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "fila1",
+     "pose": "sentado",
+     "e": "miedo",
+     "fx": "ondas"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": null,
+   "texto": "Dime la verdad: ¿tú habrías contestado?",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "senalar",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "id": "his031_s5_en",
+ "formato": "vertical",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "titulo": "Her Brother Said: You Won't Be Needing Any of It 🖋️",
+ "descripcion": "The man behind the swap.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "body swap story",
+  "animated story",
+  "midnight swap"
+ ],
+ "originalidad": "The villain revealed through a folder and a bank history.",
+ "gancho": {
+  "formula": "resultado-ajeno",
+  "nota": 0,
+  "descartados": [
+   "Sign here. Sign here. Sign here.",
+   "Eleven years of payments to the same man."
+  ]
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "NORA": {
+   "color": "#3a2a4c",
+   "halo": "#f4c233",
+   "pelo": "coleta",
+   "peloColor": "#1a1018"
+  },
+  "BEN": {
+   "color": "#e0a030",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "k": 1.05
+  },
+  "LEO": {
+   "color": "#2a2a2c",
+   "halo": "#ff3d2e",
+   "pelo": "corto",
+   "gabardina": true,
+   "corbata": "#8a1414",
+   "k": 1.1
+  },
+  "MOM": {
+   "color": "#d86a7a",
+   "halo": "#ffd27a",
+   "pelo": "coleta",
+   "peloColor": "#9a8a7a"
+  },
+  "IRIS": {
+   "color": "#6aa86a",
+   "halo": "#ffffff",
+   "pelo": "coleta",
+   "peloColor": "#c87a3a"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 36,
+   "texto": "Her brother leans in and says: you won't be needing any of it.",
+   "quien": [
+    {
+     "id": "LEO",
+     "en": "mesa",
+     "pose": "senalar",
+     "e": "serio"
+    },
+    {
+     "id": "NORA",
+     "en": "despacho",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 36,
+   "texto": "You're in Nora's body. Every midnight you swap lives with her.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "despacho",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 36,
+   "texto": "Leo wants her to sign a folder: the penthouse, the firm, the money. Everything.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "despacho",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "mesa"
+    },
+    {
+     "cam": "despacho"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 36,
+   "texto": "Then you check her bank: eleven years of payments to Leo. Every month. Like rent.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "sofa",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "sofa"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 36,
+   "texto": "Leo isn't her brother. He knows about the swap.",
+   "quien": [
+    {
+     "id": "LEO",
+     "en": "acera",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "mueca"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 36,
+   "texto": "And he's still waiting for an answer.",
+   "quien": [
+    {
+     "id": "LEO",
+     "en": "despacho",
+     "pose": "cruzado",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "mesa"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,478 @@
+{
+ "n": 92,
+ "serie": "ysi",
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "misterio",
+ "titulo": {
+  "es": "¿Y si te congelaras entera y despertaras horas después? 🧊",
+  "en": "What if you froze solid and woke up hours later? 🧊"
+ },
+ "descripcion": {
+  "es": "Minnesota, diciembre de 1980: una chica de 19 años pasó unas seis horas en la nieve a 30 bajo cero. La encontraron rígida. Y se recuperó.\n\nVídeo divulgativo sobre un caso real.\n\n#curiosidades #cuerpohumano",
+  "en": "Minnesota, December 1980: a 19-year-old lay in the snow for about six hours at -22°F. She was found frozen stiff. And she recovered.\n\nScience explainer about a real case.\n\n#science #humanbody"
+ },
+ "tags": {
+  "es": [
+   "congelada y sobrevive",
+   "hipotermia",
+   "caso real",
+   "cuerpo humano"
+  ],
+  "en": [
+   "frozen solid survived",
+   "hypothermia",
+   "true story",
+   "human body"
+  ]
+ },
+ "originalidad": "Caso real de Minnesota 1980 contado como si te pasara a ti, con la temperatura del cuerpo como marcador y el giro de que el frío fue lo que la salvó.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Seis horas en la nieve a 30 bajo cero.",
+   "La encontraron dura como una tabla."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "miedo",
+     "tiembla": true
+    },
+    {
+     "t": "objeto",
+     "e": "❄️",
+     "x": 300,
+     "y": 800,
+     "tam": 140,
+     "anim": "flota"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "-30 °C",
+      "en": "-22 °F"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    },
+    {
+     "t": "hud",
+     "texto": {
+      "es": "MINNESOTA · 1980",
+      "en": "MINNESOTA · 1980"
+     },
+     "fija": true,
+     "y": 440
+    }
+   ],
+   "texto": {
+    "es": "¿Y si te congelaras entera y despertaras horas después? A ella le pasó.",
+    "en": "What if you froze solid and woke up hours later? She did."
+   },
+   "destacar": {
+    "es": [
+     "despertaras",
+     "pasó."
+    ],
+    "en": [
+     "froze",
+     "did."
+    ]
+   },
+   "dibujo": "La prota tirada en la nieve de noche, rígida y escarchada.",
+   "cam": {
+    "z": [
+     1.0,
+     1.12
+    ]
+   }
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "noche"
+    },
+    {
+     "t": "coche",
+     "x": 250,
+     "y": 1300
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 700,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "seria",
+     "tiembla": true
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "3 KM A PIE",
+      "en": "2 MILES ON FOOT"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "amarillo",
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Diecinueve años. Su coche se para de noche y camina tres kilómetros.",
+    "en": "Nineteen. Her car dies at night, so she walks two miles."
+   },
+   "destacar": {
+    "es": [
+     "Diecinueve",
+     "kilómetros."
+    ],
+    "en": [
+     "Nineteen.",
+     "miles."
+    ]
+   },
+   "dibujo": "La prota andando sola por la calle nevada con el coche parado detrás."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "miedo",
+     "tiembla": true
+    },
+    {
+     "t": "reloj",
+     "x": 820,
+     "y": 800
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 6,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 900,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true,
+     "suf": {
+      "es": " h",
+      "en": " h"
+     }
+    }
+   ],
+   "texto": {
+    "es": "A pocos metros de la puerta, cae en la nieve. Seis horas.",
+    "en": "A few steps from the door, she falls in the snow. Six hours."
+   },
+   "destacar": {
+    "es": [
+     "metros",
+     "horas."
+    ],
+    "en": [
+     "steps",
+     "hours."
+    ]
+   },
+   "dibujo": "La prota cae en la nieve delante de una casa; un reloj avanza seis horas."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "seria",
+     "quieto": true
+    },
+    {
+     "t": "objeto",
+     "e": "💉",
+     "x": 780,
+     "y": 950,
+     "tam": 150,
+     "anim": "tiembla"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿LA DARÍAS POR MUERTA?",
+      "en": "WOULD YOU CALL IT?"
+     },
+     "y": 1540,
+     "tam": 60,
+     "fija": true,
+     "en": 0.25
+    }
+   ],
+   "texto": {
+    "es": "Dura como una tabla. La aguja no le entra en la piel.",
+    "en": "She's found stiff as a board. A needle won't go into her skin."
+   },
+   "destacar": {
+    "es": [
+     "tabla.",
+     "piel."
+    ],
+    "en": [
+     "needle",
+     "skin."
+    ]
+   },
+   "dibujo": "La prota en una camilla del hospital, rígida, y una jeringa que no entra."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 400,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "seria",
+     "quieto": true
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 37,
+      "a": 27,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 900,
+     "tam": 150,
+     "color": "rojo",
+     "fija": true,
+     "suf": {
+      "es": " °C",
+      "en": " °C"
+     }
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "TEMPERATURA",
+      "en": "BODY TEMP"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "rojo",
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Su cuerpo está a veintisiete grados. Casi nadie vuelve de ahí.",
+    "en": "Her body is at twenty-seven degrees Celsius. Almost nobody survives that."
+   },
+   "destacar": {
+    "es": [
+     "veintisiete",
+     "ahí."
+    ],
+    "en": [
+     "twenty-seven",
+     "that."
+    ]
+   },
+   "dibujo": "Un termómetro que baja de 37 a 27 grados junto a la prota quieta en la cama."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "cuerpo",
+     "x": 540,
+     "y": 1000
+    },
+    {
+     "t": "objeto",
+     "e": "🫀",
+     "x": 360,
+     "y": 820,
+     "tam": 120,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "🧠",
+     "x": 720,
+     "y": 820,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "Pero el frío lo frenó todo: corazón, cerebro, oxígeno.",
+    "en": "But the cold slowed everything: heart, brain, oxygen."
+   },
+   "destacar": {
+    "es": [
+     "corazón,",
+     "oxígeno."
+    ],
+    "en": [
+     "everything:",
+     "oxygen."
+    ]
+   },
+   "dibujo": "Corazón y cerebro dentro del cuerpo latiendo muy despacio."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "saluda",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "🛏️",
+     "x": 820,
+     "y": 1100,
+     "tam": 140,
+     "anim": "quieto"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "CASI SIN SECUELAS",
+      "en": "ALMOST NO DAMAGE"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "turquesa",
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "La calientan poco a poco. Habla. Y se recupera casi sin secuelas.",
+    "en": "They warm her slowly. She talks. And recovers almost fully."
+   },
+   "destacar": {
+    "es": [
+     "calientan",
+     "secuelas."
+    ],
+    "en": [
+     "recovers",
+     "fully."
+    ]
+   },
+   "dibujo": "La prota en la cama con mantas, abre los ojos y saluda sonriendo."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "❄️",
+     "x": 760,
+     "y": 800,
+     "tam": 140,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "es": "Por eso los médicos dicen: nadie está muerto hasta estar caliente. Ella estaba congelada.",
+    "en": "That's why doctors say: you're not dead until you're warm. She was frozen."
+   },
+   "destacar": {
+    "es": [
+     "caliente.",
+     "congelada."
+    ],
+    "en": [
+     "doctors",
+     "frozen."
+    ]
+   },
+   "dibujo": "La prota de pie en la calle nevada otra vez, mirando atrás, como al principio."
+  }
+ ]
+}

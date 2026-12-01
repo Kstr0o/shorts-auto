@@ -1,0 +1,432 @@
+{
+ "n": 110,
+ "serie": "ysi",
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "energia",
+ "musica": "tension",
+ "titulo": {
+  "es": "¿Y si tu ciudad se hundiera medio metro cada año? 🏙️",
+  "en": "What if your city sank half a meter every year? 🏙️"
+ },
+ "descripcion": {
+  "es": "Algunas zonas de Ciudad de México se hunden hasta unos 50 centímetros al año porque se saca agua del suelo sobre el que está construida, un antiguo lago. Por eso hay edificios torcidos.\n\nVídeo divulgativo.\n\n#curiosidades #geografia",
+  "en": "Some parts of Mexico City sink up to about 50 centimeters a year because water is pumped from the ground it sits on, an old lake bed. That's why some buildings lean.\n\nScience explainer.\n\n#science #geography"
+ },
+ "tags": {
+  "es": [
+   "ciudad de mexico se hunde",
+   "hundimiento",
+   "lago de texcoco",
+   "geografia"
+  ],
+  "en": [
+   "mexico city sinking",
+   "subsidence",
+   "lake texcoco",
+   "geography"
+  ]
+ },
+ "originalidad": "Lo cuenta desde tu casa en una ciudad que baja, con el antiguo lago y el agua del subsuelo como causa y los edificios torcidos como prueba.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Tu casa baja medio metro al año.",
+   "Esta ciudad está construida encima de un lago."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "casa",
+     "x": 540,
+     "y": 1320
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 250,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "50 CM AL AÑO",
+      "en": "20 INCHES A YEAR"
+     },
+     "y": 590,
+     "tam": 70,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si tu ciudad se hundiera medio metro cada año?",
+    "en": "What if your city sank half a meter every year?"
+   },
+   "destacar": {
+    "es": [
+     "hundiera",
+     "año?"
+    ],
+    "en": [
+     "meter",
+     "year?"
+    ]
+   },
+   "dibujo": "La casa del prota bajando poco a poco en el suelo de la calle.",
+   "cam": {
+    "z": [
+     1.0,
+     1.12
+    ]
+   }
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "tarde"
+    },
+    {
+     "t": "ciudad",
+     "y": 1200
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "seria"
+    },
+    {
+     "t": "hud",
+     "texto": {
+      "es": "CIUDAD DE MÉXICO",
+      "en": "MEXICO CITY"
+     },
+     "fija": true,
+     "y": 440
+    }
+   ],
+   "texto": {
+    "es": "En algunas zonas de Ciudad de México pasa.",
+    "en": "In parts of Mexico City, it does."
+   },
+   "destacar": {
+    "es": [
+     "algunas",
+     "pasa."
+    ],
+    "en": [
+     "Mexico",
+     "does."
+    ]
+   },
+   "dibujo": "El prota en una calle de ciudad grande con edificios."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "casa",
+     "x": 400,
+     "y": 1100
+    },
+    {
+     "t": "mar",
+     "y": 1300,
+     "olas": 2
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "UN LAGO DEBAJO",
+      "en": "A LAKE UNDERNEATH"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "turquesa",
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "La ciudad está construida encima de un antiguo lago.",
+    "en": "The city is built on top of an old lake."
+   },
+   "destacar": {
+    "es": [
+     "construida",
+     "lago."
+    ],
+    "en": [
+     "built",
+     "lake."
+    ]
+   },
+   "dibujo": "Corte del suelo bajo la ciudad: agua debajo de las casas."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 400,
+     "y": 1400,
+     "brazo": "taza",
+     "cara": "normal"
+    },
+    {
+     "t": "vaso",
+     "x": 760,
+     "y": 1000
+    },
+    {
+     "t": "gota",
+     "x": 760,
+     "y": 850
+    }
+   ],
+   "texto": {
+    "es": "Y para beber, se saca agua del suelo. Mucha.",
+    "en": "And to drink, water is pumped from the ground. A lot."
+   },
+   "destacar": {
+    "es": [
+     "beber,",
+     "Mucha."
+    ],
+    "en": [
+     "pumped",
+     "lot."
+    ]
+   },
+   "dibujo": "El prota llenando un vaso del grifo; una bomba saca agua del suelo."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "tarde"
+    },
+    {
+     "t": "casa",
+     "x": 540,
+     "y": 1350
+    },
+    {
+     "t": "grieta",
+     "x": 540,
+     "y": 1250
+    },
+    {
+     "t": "gota",
+     "x": 300,
+     "y": 1150
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 50,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 900,
+     "tam": 150,
+     "color": "rojo",
+     "fija": true,
+     "suf": {
+      "es": " cm",
+      "en": " cm"
+     }
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿COMPRARÍAS AHÍ?",
+      "en": "WOULD YOU BUY THERE?"
+     },
+     "y": 1540,
+     "tam": 60,
+     "fija": true,
+     "en": 0.25
+    }
+   ],
+   "texto": {
+    "es": "Sin el agua, el barro se aprieta. Y todo lo de encima baja.",
+    "en": "Without the water, the mud compresses. And everything on top sinks."
+   },
+   "destacar": {
+    "es": [
+     "aprieta.",
+     "baja."
+    ],
+    "en": [
+     "compresses.",
+     "sinks."
+    ]
+   },
+   "dibujo": "La casa baja sobre un suelo que se agrieta."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "casa",
+     "x": 700,
+     "y": 1350
+    },
+    {
+     "t": "objeto",
+     "e": "⛪",
+     "x": 320,
+     "y": 950,
+     "tam": 180,
+     "anim": "quieto",
+     "rot": 8
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "sorpresa"
+    }
+   ],
+   "texto": {
+    "es": "Por eso hay iglesias torcidas y escalones que crecen en la puerta de las casas.",
+    "en": "That's why there are leaning churches and new steps appearing at front doors."
+   },
+   "destacar": {
+    "es": [
+     "escalones",
+     "casas."
+    ],
+    "en": [
+     "appearing",
+     "doors."
+    ]
+   },
+   "dibujo": "El prota baja escalones nuevos en la puerta de su casa, que se ha hundido."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "noche"
+    },
+    {
+     "t": "objeto",
+     "e": "🚇",
+     "x": 380,
+     "y": 950,
+     "tam": 170,
+     "anim": "quieto"
+    },
+    {
+     "t": "grieta",
+     "x": 700,
+     "y": 1250
+    },
+    {
+     "t": "gota",
+     "x": 700,
+     "y": 1100
+    }
+   ],
+   "texto": {
+    "es": "Algunos tubos del metro y del agua se doblan con el suelo.",
+    "en": "Some subway and water pipes bend with the ground."
+   },
+   "destacar": {
+    "es": [
+     "Algunos",
+     "suelo."
+    ],
+    "en": [
+     "subway",
+     "ground."
+    ]
+   },
+   "dibujo": "Una tubería doblada saliendo del suelo con agua goteando."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "casa",
+     "x": 540,
+     "y": 1380
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 250,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    }
+   ],
+   "texto": {
+    "es": "Y tu casa, sin moverte del sitio, está cada año medio metro más abajo.",
+    "en": "And your house, without going anywhere, is half a meter lower every year."
+   },
+   "destacar": {
+    "es": [
+     "moverte",
+     "abajo."
+    ],
+    "en": [
+     "anywhere,",
+     "year."
+    ]
+   },
+   "dibujo": "La casa del prota en la calle, un poco más hundida que al principio."
+  }
+ ]
+}

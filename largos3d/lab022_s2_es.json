@@ -1,0 +1,232 @@
+{
+ "id": "lab022_s2_es",
+ "formato": "vertical",
+ "idioma": "es",
+ "tono_voz": "misterio",
+ "hud": "HORAS DENTRO:",
+ "titulo": "Rompieron su propia muralla para meter el caballo de Troya 🐴",
+ "descripcion": "Según la Eneida, el caballo de Troya no cabía por la puerta y los troyanos rompieron su muralla para meterlo. El truco de Sinón.\n\nVídeo completo: {enlace_largo}\n\n#historia #grecia",
+ "tags": [
+  "caballo de troya",
+  "eneida",
+  "sinon",
+  "troya"
+ ],
+ "originalidad": "Se centra en la psicología del engaño de Sinón (lo hicieron para que no cupiera) y la muralla rota por los propios troyanos.",
+ "gancho": {
+  "formula": "contrario",
+  "nota": 0,
+  "descartados": [
+   "El truco del caballo de Troya fue una frase.",
+   "Así metieron el caballo en Troya."
+  ]
+ },
+ "reparto": {
+  "TU": {
+   "color": "#3d61a8",
+   "halo": "#f4c233"
+  },
+  "ULI": {
+   "color": "#24407a",
+   "halo": "#ffd27a",
+   "pelo": "corto",
+   "k": 1.1
+  },
+  "ANT": {
+   "color": "#5a7ac8",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "k": 0.95
+  },
+  "SIN": {
+   "color": "#6a6a8a",
+   "halo": "#ff7a2e",
+   "pelo": "corto"
+  },
+  "LAO": {
+   "color": "#e8e0c8",
+   "halo": "#ff3d2e",
+   "pelo": "sombrero",
+   "gabardina": true
+  },
+  "HEL": {
+   "color": "#e86a9a",
+   "halo": "#f4c233",
+   "pelo": "coleta"
+  },
+  "CAS": {
+   "color": "#a03a6a",
+   "halo": "#3de0ff",
+   "pelo": "coleta"
+  },
+  "TRO": {
+   "color": "#c8221f",
+   "halo": "#ffd27a",
+   "pelo": "corto"
+  },
+  "EPE": {
+   "color": "#8a5a34",
+   "halo": "#f4c233",
+   "pelo": "corto"
+  },
+  "DOC": {
+   "color": "#e8e8f0",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "gabardina": true
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "misterio",
+   "texto": "El caballo de Troya no cabía por la puerta. Y eso era el plan.",
+   "caballo": -8,
+   "puerta": "abierta",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "Sinón, el espía que dejaron en la playa, dijo que lo hicieron enorme a propósito.",
+   "quien": [
+    {
+     "id": "SIN",
+     "en": [
+      3,
+      20,
+      3.142
+     ],
+     "pose": "senalar",
+     "e": "triste"
+    }
+   ],
+   "caballo": 14,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "Para que los troyanos no pudieran meterlo y ganarse la protección de la diosa.",
+   "quien": [
+    {
+     "id": "SIN",
+     "en": [
+      3,
+      20,
+      3.142
+     ],
+     "pose": "arriba",
+     "e": "triste"
+    },
+    {
+     "id": "TRO",
+     "en": [
+      5,
+      19,
+      3.142
+     ],
+     "pose": "pensar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "¿Y qué hicieron? Romper su propia muralla.",
+   "tropas": [
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#c8221f",
+     "sep": 2.4,
+     "escudo": "#e8d080"
+    }
+   ],
+   "caballo": -6,
+   "puerta": "abierta",
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "Virgilio cuenta que se atascó cuatro veces en la entrada, y que dentro sonaron las armas.",
+   "caballo": -13,
+   "caballoVel": 0.2,
+   "puerta": "abierta",
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "puerta"
+    },
+    {
+     "cam": "almena"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "Nadie lo oyó. Porque cuando te dicen que algo no cabe, solo piensas en meterlo.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "fila1",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  }
+ ]
+}

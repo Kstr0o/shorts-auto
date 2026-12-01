@@ -6,14 +6,16 @@
    "titulo": "¿Y si te tocara estar dentro de la tortuga romana?",
    "angulo": "la formación testudo representada con monigotes: cómo se cerraban los escudos, bajo flechas y piedras, hasta llegar al muro",
    "originalidad": "unico",
-   "motor": "batallas"
+   "motor": "batallas",
+   "hecho": true
   },
   {
    "id": "lab022",
    "titulo": "¿Y si fueras uno de los soldados escondidos en el caballo de Troya?",
    "angulo": "el engaño paso a paso con la ciudad dibujada: la playa vacía, el caballo entrando por la puerta y la noche",
    "originalidad": "unico",
-   "motor": "batallas"
+   "motor": "batallas",
+   "hecho": true
   },
   {
    "id": "lab023",
@@ -65,13 +67,15 @@
    "id": "his031",
    "titulo": "Every Midnight You and a Stranger Swap Lives. Tonight She Didn't Swap Back.",
    "angulo": "a nightly swap with the same stranger until one night she keeps your life",
-   "originalidad": "unico"
+   "originalidad": "unico",
+   "hecho": true
   },
   {
    "id": "his028",
    "titulo": "You Wake Up in a New Body Every Morning. All of Them Know Each Other.",
    "angulo": "each body belongs to a stranger in the same city and they are all connected to the same secret",
-   "originalidad": "unico"
+   "originalidad": "unico",
+   "hecho": true
   },
   {
    "id": "his029",

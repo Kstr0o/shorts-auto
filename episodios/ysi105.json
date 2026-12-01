@@ -1,0 +1,459 @@
+{
+ "n": 105,
+ "serie": "ysi",
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "misterio",
+ "titulo": {
+  "es": "¿Y si te picara una medusa más pequeña que tu uña? 🪼",
+  "en": "What if a jellyfish smaller than your fingernail stung you? 🪼"
+ },
+ "descripcion": {
+  "es": "La medusa irukandji, de Australia, mide alrededor de un centímetro. Su picadura casi no duele. Lo malo llega media hora después.\n\nVídeo divulgativo.\n\n#curiosidades #animales",
+  "en": "The Irukandji jellyfish, from Australia, is about a centimeter across. Its sting barely hurts. The bad part comes half an hour later.\n\nScience explainer.\n\n#science #animals"
+ },
+ "tags": {
+  "es": [
+   "medusa irukandji",
+   "medusa mas pequeña",
+   "sindrome de irukandji",
+   "animales peligrosos"
+  ],
+  "en": [
+   "irukandji jellyfish",
+   "tiny jellyfish",
+   "irukandji syndrome",
+   "dangerous animals"
+  ]
+ },
+ "originalidad": "Contado minuto a minuto desde el picotazo que casi no notas hasta el síndrome, con la sensación de muerte inminente como giro.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Un centímetro. Y es de las más peligrosas.",
+   "No duele. Media hora después, sí."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 400,
+     "y": 1400,
+     "brazo": "mira_mano",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🪼",
+     "x": 760,
+     "y": 950,
+     "tam": 90,
+     "anim": "flota"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "1 CENTÍMETRO",
+      "en": "1 CENTIMETER"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    },
+    {
+     "t": "hud",
+     "texto": {
+      "es": "AUSTRALIA",
+      "en": "AUSTRALIA"
+     },
+     "fija": true,
+     "y": 440
+    }
+   ],
+   "texto": {
+    "es": "¿Y si te picara una medusa más pequeña que tu uña?",
+    "en": "What if a jellyfish smaller than your fingernail stung you?"
+   },
+   "destacar": {
+    "es": [
+     "pequeña",
+     "uña?"
+    ],
+    "en": [
+     "fingernail",
+     "you?"
+    ]
+   },
+   "dibujo": "El prota en la playa mirándose el dedo; una medusa diminuta al lado de su uña.",
+   "cam": {
+    "z": [
+     1.0,
+     1.12
+    ]
+   }
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "dia"
+    },
+    {
+     "t": "mar",
+     "y": 1150,
+     "olas": 4
+    },
+    {
+     "t": "objeto",
+     "e": "🪼",
+     "x": 700,
+     "y": 1250,
+     "tam": 80,
+     "anim": "flota"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 400,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "sonrie"
+    }
+   ],
+   "texto": {
+    "es": "Es la irukandji, del norte de Australia. Casi invisible en el agua.",
+    "en": "It's called Irukandji. It lives off northern Australia. It's nearly invisible in water."
+   },
+   "destacar": {
+    "es": [
+     "irukandji,",
+     "agua."
+    ],
+    "en": [
+     "Irukandji.",
+     "water."
+    ]
+   },
+   "dibujo": "El prota nadando en el mar; la medusa transparente cerca."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "dia"
+    },
+    {
+     "t": "mar",
+     "y": 1200,
+     "olas": 3
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "mira_mano",
+     "cara": "normal",
+     "herida": "mano"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "UN PICOR",
+      "en": "AN ITCH"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "amarillo",
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Te roza el brazo. Notas un picor, como un mosquito. Sigues nadando.",
+    "en": "It brushes your arm. A small itch, like a mosquito. You keep swimming."
+   },
+   "destacar": {
+    "es": [
+     "mosquito.",
+     "nadando."
+    ],
+    "en": [
+     "mosquito.",
+     "swimming."
+    ]
+   },
+   "dibujo": "El prota se rasca la mano en el agua, tranquilo."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "tripa",
+     "cara": "miedo"
+    },
+    {
+     "t": "golpe",
+     "x": 540,
+     "y": 1050,
+     "r": 60
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 30,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 900,
+     "tam": 150,
+     "color": "rojo",
+     "fija": true,
+     "suf": {
+      "es": " min",
+      "en": " min"
+     }
+    }
+   ],
+   "texto": {
+    "es": "Minuto treinta. Empieza un dolor fuerte en la espalda y la tripa.",
+    "en": "Minute thirty. Strong pain starts in your back and stomach."
+   },
+   "destacar": {
+    "es": [
+     "treinta.",
+     "tripa."
+    ],
+    "en": [
+     "Minute",
+     "stomach."
+    ]
+   },
+   "dibujo": "El prota en la toalla doblado agarrándose la tripa, con rayas de dolor."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 400,
+     "y": 1400,
+     "brazo": "tripa",
+     "cara": "miedo",
+     "suda": true
+    },
+    {
+     "t": "objeto",
+     "e": "🫀",
+     "x": 760,
+     "y": 900,
+     "tam": 140,
+     "anim": "late"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿TE METERÍAS AL AGUA?",
+      "en": "WOULD YOU SWIM THERE?"
+     },
+     "y": 1540,
+     "tam": 60,
+     "fija": true,
+     "en": 0.25
+    }
+   ],
+   "texto": {
+    "es": "Vómitos, sudor, el corazón disparado.",
+    "en": "Vomiting, sweating, your heart racing."
+   },
+   "destacar": {
+    "es": [
+     "Vómitos,",
+     "disparado."
+    ],
+    "en": [
+     "Vomiting,",
+     "racing."
+    ]
+   },
+   "dibujo": "El prota sudando con el corazón latiendo muy fuerte en el pecho."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🌩️",
+     "x": 760,
+     "y": 750,
+     "tam": 150,
+     "anim": "tiembla"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "SENSACIÓN DE MUERTE",
+      "en": "SENSE OF DOOM"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "rojo",
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Y lo más raro: una sensación horrible de que vas a morir.",
+    "en": "And the strangest part: a horrible feeling that you're about to die."
+   },
+   "destacar": {
+    "es": [
+     "sensación",
+     "morir."
+    ],
+    "en": [
+     "strangest",
+     "die."
+    ]
+   },
+   "dibujo": "El prota en la cama del hospital con cara de pánico; una nube oscura encima."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "persona",
+     "x": 760,
+     "y": 1400,
+     "color": "blanco"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 380,
+     "y": 1400,
+     "brazo": "saluda",
+     "cara": "sonrie"
+    }
+   ],
+   "texto": {
+    "es": "Es el síndrome de irukandji. Con hospital, casi todos se recuperan.",
+    "en": "Doctors call it Irukandji syndrome. With a hospital, almost everyone recovers."
+   },
+   "destacar": {
+    "es": [
+     "irukandji.",
+     "recuperan."
+    ],
+    "en": [
+     "Irukandji",
+     "recovers."
+    ]
+   },
+   "dibujo": "Un médico atiende al prota, que ya está mejor."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "dia"
+    },
+    {
+     "t": "mar",
+     "y": 1200,
+     "olas": 3
+    },
+    {
+     "t": "objeto",
+     "e": "🕸️",
+     "x": 760,
+     "y": 1100,
+     "tam": 180,
+     "anim": "quieto"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 380,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "seria"
+    }
+   ],
+   "texto": {
+    "es": "Por eso en esas playas hay redes y trajes de cuerpo entero. Por una medusa más pequeña que tu uña.",
+    "en": "That's why those beaches have nets and full-body suits. Because of a jellyfish smaller than your fingernail."
+   },
+   "destacar": {
+    "es": [
+     "pequeña",
+     "uña."
+    ],
+    "en": [
+     "full-body",
+     "fingernail."
+    ]
+   },
+   "dibujo": "El prota en la playa con traje de cuerpo entero junto a una red en el agua."
+  }
+ ]
+}

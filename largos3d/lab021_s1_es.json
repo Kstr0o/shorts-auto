@@ -1,0 +1,305 @@
+{
+ "id": "lab021_s1_es",
+ "formato": "vertical",
+ "idioma": "es",
+ "tono_voz": "misterio",
+ "hud": "DÍA",
+ "titulo": "¿Y si te cayeran cien flechas dentro de la tortuga romana? 🛡️",
+ "descripcion": "Por qué las flechas resbalaban sobre la tortuga romana (testudo) y por qué un solo escudo bajado lo estropeaba todo.\n\nVídeo completo, con Cremona, Heracleo y el engaño a los partos: {enlace_largo}\n\n#historia #roma",
+ "tags": [
+  "tortuga romana",
+  "testudo",
+  "legion romana"
+ ],
+ "originalidad": "Desde dentro de la tortuga y con el porqué físico de que las flechas resbalen, no la formación vista desde fuera.",
+ "gancho": {
+  "formula": "dato",
+  "nota": 0,
+  "descartados": [
+   "Así se protegían los romanos de las flechas.",
+   "¿Qué había dentro de la tortuga romana?"
+  ]
+ },
+ "reparto": {
+  "TU": {
+   "color": "#c8221f",
+   "halo": "#f4c233"
+  },
+  "MARCO": {
+   "color": "#b5452f",
+   "halo": "#ffd27a",
+   "pelo": "corto"
+  },
+  "CENT": {
+   "color": "#8a1414",
+   "halo": "#ff3d2e",
+   "pelo": "sombrero",
+   "k": 1.1
+  },
+  "ENEM": {
+   "color": "#3d61a8",
+   "halo": "#3de0ff",
+   "pelo": "corto"
+  },
+  "DOC": {
+   "color": "#e8e8f0",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "gabardina": true
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "Cien flechas te caen encima y no te toca ni una.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "campo",
+     "pose": "arriba",
+     "e": "miedo"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      16,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga",
+     "avanza": 0.6
+    },
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4
+    }
+   ],
+   "flechas": {
+    "de": [
+     0,
+     -20
+    ],
+    "a": [
+     0,
+     16
+    ],
+    "n": 160,
+    "ancho": 24
+   },
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:TU"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "Estás dentro de la tortuga romana, con un escudo de diez kilos sobre la cabeza.",
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      16,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga",
+     "avanza": 0.6
+    },
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4
+    }
+   ],
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 1,
+   "texto": "Las flechas que caen desde arriba llegan inclinadas.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pantalla",
+     "pose": "senalar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:DOC"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 1,
+   "texto": "Y resbalan sobre los escudos curvos, como la lluvia en un tejado.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "delante",
+     "pose": "pensar",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:DOC"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "Alguna atraviesa la madera. La punta asoma justo encima de tu frente.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": [
+      0,
+      12,
+      3.142
+     ],
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "Pero no pasa. Por eso el que baja el escudo lo paga caro.",
+   "quien": [
+    {
+     "id": "CENT",
+     "en": [
+      3,
+      11,
+      3.142
+     ],
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:CENT"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "Un escudo solo no salva a nadie. Sesenta a la vez hacen que cien flechas no toquen a nadie.",
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      16,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga",
+     "avanza": 0.6
+    },
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4
+    }
+   ],
+   "flechas": {
+    "de": [
+     0,
+     -20
+    ],
+    "a": [
+     0,
+     16
+    ],
+    "n": 160,
+    "ancho": 24
+   },
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  }
+ ]
+}

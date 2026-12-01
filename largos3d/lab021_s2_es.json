@@ -1,0 +1,323 @@
+{
+ "id": "lab021_s2_es",
+ "formato": "vertical",
+ "idioma": "es",
+ "tono_voz": "misterio",
+ "hud": "DÍA",
+ "titulo": "El día que la tortuga romana se rompió (Cremona, año 69) 🪨",
+ "descripcion": "En Cremona, año 69, los defensores rompieron la tortuga romana con piedras enormes, según Tácito. Lo que hicieron los legionarios después.\n\nVídeo completo: {enlace_largo}\n\n#historia #roma",
+ "tags": [
+  "tortuga romana",
+  "testudo",
+  "cremona",
+  "tacito"
+ ],
+ "originalidad": "Cuenta el fallo real de la tortuga (Cremona según Tácito) en vez de presentarla como invencible.",
+ "gancho": {
+  "formula": "contrario",
+  "nota": 0,
+  "descartados": [
+   "La tortuga romana tenía un punto débil.",
+   "Cremona, año 69: la tortuga se rompe."
+  ]
+ },
+ "reparto": {
+  "TU": {
+   "color": "#c8221f",
+   "halo": "#f4c233"
+  },
+  "MARCO": {
+   "color": "#b5452f",
+   "halo": "#ffd27a",
+   "pelo": "corto"
+  },
+  "CENT": {
+   "color": "#8a1414",
+   "halo": "#ff3d2e",
+   "pelo": "sombrero",
+   "k": 1.1
+  },
+  "ENEM": {
+   "color": "#3d61a8",
+   "halo": "#3de0ff",
+   "pelo": "corto"
+  },
+  "DOC": {
+   "color": "#e8e8f0",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "gabardina": true
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 200,
+   "texto": "Una flecha resbala. Una piedra enorme no resbala.",
+   "quien": [
+    {
+     "id": "ENEM",
+     "en": "almena",
+     "pose": "arriba",
+     "e": "serio"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4
+    },
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      4,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "almena"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 200,
+   "texto": "Cremona, año sesenta y nueve. Las legiones llegan en tortuga al pie de la muralla.",
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      4,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga",
+     "avanza": 0.3
+    },
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4
+    }
+   ],
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 200,
+   "texto": "Desde arriba les sueltan piedras enormes.",
+   "quien": [
+    {
+     "id": "ENEM",
+     "en": "almena",
+     "pose": "arriba",
+     "e": "mueca"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:ENEM"
+    }
+   ],
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 200,
+   "texto": "Un escudo cae, se abre un hueco y por el hueco entra la siguiente.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": [
+      0,
+      4,
+      3.142
+     ],
+     "pose": "caido",
+     "e": "miedo"
+    }
+   ],
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      4,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga",
+     "caidos": 0.2
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 200,
+   "texto": "Tácito cuenta que la tortuga se deshizo bajo la muralla.",
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      5,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "caidos": 0.3
+    },
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4
+    }
+   ],
+   "planos": [
+    {
+     "cam": "puerta"
+    },
+    {
+     "cam": "almena"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 200,
+   "texto": "Y la volvieron a cerrar. Una y otra vez, hasta que la ciudad cayó.",
+   "tropas": [
+    {
+     "n": 64,
+     "filas": 8,
+     "en": [
+      0,
+      3,
+      3.142
+     ],
+     "color": "#c8221f",
+     "escudo": "#f4c233",
+     "forma": "tortuga",
+     "avanza": 0.4
+    },
+    {
+     "n": 40,
+     "filas": 1,
+     "en": [
+      -30,
+      -20,
+      0
+     ],
+     "color": "#3d61a8",
+     "sep": 2.4,
+     "caidos": 0.3
+    }
+   ],
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "musica": "epico"
+  },
+  {
+   "sitio": "muralla",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 200,
+   "texto": "Porque contra una flecha basta un escudo. Contra una piedra enorme hace falta volver a levantarlo.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "campo",
+     "pose": "arriba",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  }
+ ]
+}

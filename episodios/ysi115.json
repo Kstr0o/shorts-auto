@@ -1,0 +1,406 @@
+{
+ "n": 115,
+ "serie": "ysi",
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "energia",
+ "musica": "jugueton",
+ "titulo": {
+  "es": "¿Y si te faltara un músculo y nunca lo hubieras notado? 💪",
+  "en": "What if you were missing a muscle and never knew? 💪"
+ },
+ "descripcion": {
+  "es": "El palmar largo es un tendón de la muñeca que no tiene mucha gente, según el estudio entre un 10 y un 20 % aproximadamente. Se comprueba en 2 segundos, y los cirujanos lo usan como repuesto.\n\nVídeo divulgativo.\n\n#curiosidades #cuerpohumano",
+  "en": "The palmaris longus is a wrist tendon many people don't have, roughly 10 to 20% depending on the study. You can check in 2 seconds, and surgeons use it as a spare part.\n\nScience explainer.\n\n#science #humanbody"
+ },
+ "tags": {
+  "es": [
+   "palmar largo",
+   "musculo que falta",
+   "prueba de la muñeca",
+   "cuerpo humano"
+  ],
+  "en": [
+   "palmaris longus",
+   "missing muscle",
+   "wrist test",
+   "human body"
+  ]
+ },
+ "originalidad": "Te hace la prueba en directo con tu muñeca y explica por qué ese músculo sobra y para qué lo quieren los cirujanos.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Junta el pulgar y el meñique.",
+   "Hay gente a la que le falta este músculo."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "mira_mano",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "PRUEBA EN 2 SEGUNDOS",
+      "en": "2-SECOND TEST"
+     },
+     "y": 590,
+     "tam": 70,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si te faltara un músculo y nunca lo hubieras notado?",
+    "en": "What if you were missing a muscle and never knew?"
+   },
+   "destacar": {
+    "es": [
+     "hubieras",
+     "notado?"
+    ],
+    "en": [
+     "missing",
+     "knew?"
+    ]
+   },
+   "dibujo": "El prota se mira la muñeca con curiosidad.",
+   "cam": {
+    "z": [
+     1.0,
+     1.12
+    ]
+   }
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 400,
+     "y": 1400,
+     "brazo": "mira_mano",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🤏",
+     "x": 780,
+     "y": 950,
+     "tam": 180,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "es": "Haz esto: junta el pulgar y el meñique y dobla un poco la muñeca.",
+    "en": "Try this: touch your thumb to your pinky and bend your wrist a little."
+   },
+   "destacar": {
+    "es": [
+     "meñique",
+     "muñeca."
+    ],
+    "en": [
+     "touch",
+     "little."
+    ]
+   },
+   "dibujo": "El prota junta el pulgar y el meñique mirando su mano."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "✋",
+     "x": 540,
+     "y": 950,
+     "tam": 260,
+     "anim": "quieto"
+    },
+    {
+     "t": "flecha",
+     "x1": 300,
+     "y1": 1250,
+     "x2": 520,
+     "y2": 1050,
+     "color": "amarillo"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "PALMAR LARGO",
+      "en": "PALMARIS LONGUS"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "turquesa",
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "¿Ves un tendón saliendo en el centro? Es el palmar largo.",
+    "en": "See a tendon popping up in the middle? That's the palmaris longus."
+   },
+   "destacar": {
+    "es": [
+     "saliendo",
+     "largo."
+    ],
+    "en": [
+     "palmaris",
+     "longus."
+    ]
+   },
+   "dibujo": "Una mano grande con una línea en el centro de la muñeca señalada."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "gente",
+     "x": 540,
+     "y": 1350,
+     "n": 7
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 780,
+     "y": 1400,
+     "brazo": "saluda",
+     "cara": "sonrie"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿TÚ LO TIENES?",
+      "en": "DO YOU HAVE IT?"
+     },
+     "y": 1540,
+     "tam": 60,
+     "fija": true,
+     "en": 0.25
+    }
+   ],
+   "texto": {
+    "es": "Mucha gente no lo tiene, más o menos uno de cada siete. Y no pasa nada.",
+    "en": "Many people don't have it, roughly one in seven. And nothing happens."
+   },
+   "destacar": {
+    "es": [
+     "Mucha",
+     "nada."
+    ],
+    "en": [
+     "roughly",
+     "happens."
+    ]
+   },
+   "dibujo": "Siete personas y una con la mano sin tendón, sonriendo igual."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "sonrie",
+     "lleva": "🏋️"
+    }
+   ],
+   "texto": {
+    "es": "Tu fuerza al agarrar es casi la misma con él o sin él.",
+    "en": "Your grip strength is almost the same with it or without it."
+   },
+   "destacar": {
+    "es": [
+     "agarrar",
+     "él."
+    ],
+    "en": [
+     "strength",
+     "it."
+    ]
+   },
+   "dibujo": "El prota agarra una pesa sin esfuerzo."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "dia"
+    },
+    {
+     "t": "arbol",
+     "x": 760,
+     "y": 1300
+    },
+    {
+     "t": "objeto",
+     "e": "🐒",
+     "x": 760,
+     "y": 850,
+     "tam": 160,
+     "anim": "bote"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 300,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sorpresa"
+    }
+   ],
+   "texto": {
+    "es": "Era más útil en animales que trepan. En nosotros va desapareciendo.",
+    "en": "It was more useful in climbing animals. In us, it's fading away."
+   },
+   "destacar": {
+    "es": [
+     "animales",
+     "desapareciendo."
+    ],
+    "en": [
+     "climbing",
+     "away."
+    ]
+   },
+   "dibujo": "Un mono trepando a un árbol al lado del prota."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "persona",
+     "x": 760,
+     "y": 1400,
+     "color": "blanco"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 380,
+     "y": 1400,
+     "brazo": "mira_mano",
+     "cara": "sonrie",
+     "herida": "mano"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "PIEZA DE REPUESTO",
+      "en": "SPARE PART"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "turquesa",
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Pero a los cirujanos les encanta: lo usan de repuesto para arreglar otros tendones.",
+    "en": "But surgeons love it: they use it as a spare part to fix other tendons."
+   },
+   "destacar": {
+    "es": [
+     "cirujanos",
+     "tendones."
+    ],
+    "en": [
+     "surgeons",
+     "tendons."
+    ]
+   },
+   "dibujo": "Un cirujano en el hospital con un hilo de tendón, junto a la mano del prota vendada."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "mira_mano",
+     "cara": "seria"
+    }
+   ],
+   "texto": {
+    "es": "Así que mírate la muñeca. Puede que te falte un músculo y nunca lo hayas notado.",
+    "en": "So check your wrist. You might be missing a muscle and never knew."
+   },
+   "destacar": {
+    "es": [
+     "músculo",
+     "notado."
+    ],
+    "en": [
+     "missing",
+     "knew."
+    ]
+   },
+   "dibujo": "El prota mirándose la muñeca otra vez, como al principio."
+  }
+ ]
+}

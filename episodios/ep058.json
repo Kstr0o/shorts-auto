@@ -1,0 +1,336 @@
+{
+ "n": 58,
+ "formato": "toni",
+ "tono_voz": "humor",
+ "titulo_fijo": {
+  "es": "DÍA 43: ALQUILER DE MUÑECOS DE NIEVE",
+  "en": "DAY 43: A SNOWMAN RENTAL SERVICE"
+ },
+ "titulo": {
+  "es": "Día 43 de 100 para ser millonario: ALQUILER de muñecos de nieve ⛄",
+  "en": "Day 43 of 100 to become a millionaire: a SNOWMAN rental service ⛄"
+ },
+ "descripcion": {
+  "es": "Toni debe 46€. Día 43: alquila muñecos de nieve por horas. Entonces sale el sol.\n\nSerie de humor y ficción. No es asesoramiento financiero.\n#humor #animacion",
+  "en": "Toni owes $46. Day 43: he rents out snowmen by the hour. Then the sun comes out.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "es": [
+   "humor",
+   "animacion",
+   "toni",
+   "dinero",
+   "muñeco de nieve"
+  ],
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "snowman"
+  ]
+ },
+ "originalidad": "Especial de diciembre: Toni alquila muñecos de nieve por horas y el sol los derrite en plena entrega: fracaso propio de la serie.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 49
+ },
+ "escenas": [
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "⛄ SE ALQUILA",
+      "en": "⛄ FOR RENT"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "es": "Día 43. Ha nevado. Toni alquila muñecos de nieve por horas.",
+    "en": "Day 43. It snowed. Toni rents out snowmen by the hour."
+   },
+   "destacar": {
+    "es": [
+     "43.",
+     "horas."
+    ],
+    "en": [
+     "43.",
+     "hour."
+    ]
+   }
+  },
+  {
+   "fondo": "rayos",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 540
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "5 €",
+      "en": "$5"
+     },
+     "etiqueta": {
+      "es": "POR HORA",
+      "en": "PER HOUR"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Cinco euros la hora. Zanahoria incluida. Bufanda, un euro más.",
+    "en": "Five dollars an hour. Carrot included. Scarf costs extra."
+   },
+   "destacar": {
+    "es": [
+     "Cinco",
+     "Zanahoria"
+    ],
+    "en": [
+     "Five",
+     "Carrot"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 300
+    },
+    {
+     "n": "colega",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "+15 €",
+      "en": "+$15"
+     },
+     "etiqueta": {
+      "es": "3 MUÑECOS",
+      "en": "3 SNOWMEN"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Tres familias alquilan uno. Quince euros. Toni ya planea una flota.",
+    "en": "Three families rent one. Fifteen dollars. Toni plans a whole fleet."
+   },
+   "destacar": {
+    "es": [
+     "Tres",
+     "flota."
+    ],
+    "en": [
+     "Three",
+     "fleet."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "arriba",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "☀️",
+      "en": "☀️"
+     },
+     "y": 650,
+     "tam": 150,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "¿QUÉ HACE TONI MAÑANA?",
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "es": "A las doce sale el sol. Los muñecos empiezan a sudar.",
+    "en": "At noon the sun comes out. The snowmen start sweating."
+   },
+   "destacar": {
+    "es": [
+     "sol.",
+     "sudar."
+    ],
+    "en": [
+     "sun",
+     "sweating."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 300
+    },
+    {
+     "n": "madre",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "💧💧💧",
+      "en": "💧💧💧"
+     },
+     "y": 650,
+     "tam": 120,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "es": "A la una son charcos. Las familias quieren su dinero.",
+    "en": "By one they're puddles. The families want their money back."
+   },
+   "destacar": {
+    "es": [
+     "charcos.",
+     "dinero."
+    ],
+    "en": [
+     "puddles.",
+     "money"
+    ]
+   }
+  },
+  {
+   "fondo": "rayos_rojo",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "-18 €",
+      "en": "-$18"
+     },
+     "etiqueta": {
+      "es": "DEVOLVER + ZANAHORIAS",
+      "en": "REFUNDS + CARROTS"
+     },
+     "color": "#e63946",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Devuelve quince y pierde tres en zanahorias que se comió un perro.",
+    "en": "He refunds fifteen and loses three on carrots a dog ate."
+   },
+   "destacar": {
+    "es": [
+     "quince",
+     "perro."
+    ],
+    "en": [
+     "fifteen",
+     "dog"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "-49 €",
+      "en": "-$49"
+     },
+     "etiqueta": {
+      "es": "BALANCE DÍA 43",
+      "en": "DAY 43 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Ahora debe 49. Mañana hiela. Esta vez venderá pistas de patinaje.",
+    "en": "He owes 49 now. Tomorrow it freezes. Time to sell ice rinks."
+   },
+   "destacar": {
+    "es": [
+     "49.",
+     "patinaje."
+    ],
+    "en": [
+     "49",
+     "rinks."
+    ]
+   }
+  }
+ ]
+}

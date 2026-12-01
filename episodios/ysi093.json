@@ -1,0 +1,477 @@
+{
+ "n": 93,
+ "serie": "ysi",
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "tension",
+ "titulo": {
+  "es": "¿Y si tu piloto saliera por la ventanilla en pleno vuelo? ✈️",
+  "en": "What if your captain was hanging out of the cockpit at 17,000 feet? ✈️"
+ },
+ "descripcion": {
+  "es": "Vuelo 5390, junio de 1990: a unos 5.000 metros se suelta el parabrisas y el comandante sale medio cuerpo fuera. Un auxiliar lo sujeta hasta aterrizar.\n\nVídeo divulgativo sobre un caso real.\n\n#curiosidades #aviones",
+  "en": "Flight 5390, June 1990: at about 17,000 feet the windscreen blows out and the captain is pulled halfway out. A steward holds on to him until they land.\n\nScience explainer about a real case.\n\n#science #aviation"
+ },
+ "tags": {
+  "es": [
+   "vuelo 5390",
+   "piloto succionado",
+   "aviones",
+   "caso real"
+  ],
+  "en": [
+   "british airways 5390",
+   "pilot sucked out",
+   "aviation",
+   "true story"
+  ]
+ },
+ "originalidad": "El vuelo 5390 contado desde la cabina, con el giro final de los tornillos medio milímetro más finos que lo causaron todo.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "A 5.000 metros, el parabrisas sale volando.",
+   "Veinte minutos sujetando al comandante por las piernas."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "avion",
+     "x": 540,
+     "y": 820,
+     "escala": 1.3
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 560,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "miedo"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "5.000 METROS",
+      "en": "17,000 FEET"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    },
+    {
+     "t": "hud",
+     "texto": {
+      "es": "VUELO 5390 · 1990",
+      "en": "FLIGHT 5390 · 1990"
+     },
+     "fija": true,
+     "y": 440
+    }
+   ],
+   "texto": {
+    "es": "¿Y si tu piloto saliera por la ventanilla en pleno vuelo? En 1990 pasó.",
+    "en": "What if your captain was hanging out of the cockpit at 17,000 feet? In 1990, he was."
+   },
+   "destacar": {
+    "es": [
+     "1990",
+     "pasó."
+    ],
+    "en": [
+     "17,000",
+     "was."
+    ]
+   },
+   "dibujo": "El avión en el cielo con el parabrisas roto y el piloto medio fuera.",
+   "cam": {
+    "z": [
+     1.0,
+     1.12
+    ]
+   }
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "oficina",
+     "hora": "dia"
+    },
+    {
+     "t": "viento",
+     "x": 540,
+     "y": 900
+    },
+    {
+     "t": "objeto",
+     "e": "🪟",
+     "x": 780,
+     "y": 800,
+     "tam": 150,
+     "anim": "gira"
+    },
+    {
+     "t": "golpe",
+     "x": 540,
+     "y": 800,
+     "r": 60
+    }
+   ],
+   "texto": {
+    "es": "Trece minutos después de despegar, el parabrisas sale volando.",
+    "en": "Thirteen minutes after takeoff, the windscreen blows out."
+   },
+   "destacar": {
+    "es": [
+     "parabrisas",
+     "volando."
+    ],
+    "en": [
+     "windscreen",
+     "out."
+    ]
+   },
+   "dibujo": "El cristal del avión sale disparado y entra viento en la cabina."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "viento",
+     "x": 540,
+     "y": 700
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "miedo"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "MEDIO CUERPO FUERA",
+      "en": "HALFWAY OUT"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "rojo",
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "El comandante sale disparado. Solo sus pies siguen dentro.",
+    "en": "The captain is sucked out. Only his feet stay inside."
+   },
+   "destacar": {
+    "es": [
+     "comandante",
+     "dentro."
+    ],
+    "en": [
+     "captain",
+     "inside."
+    ]
+   },
+   "dibujo": "El comandante con medio cuerpo fuera y los brazos arriba, el viento empujando."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "oficina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 380,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "seria"
+    },
+    {
+     "t": "persona",
+     "x": 740,
+     "y": 1400,
+     "color": "rojo",
+     "brazos": "arriba"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿TÚ LO SOLTARÍAS?",
+      "en": "WOULD YOU LET GO?"
+     },
+     "y": 1540,
+     "tam": 60,
+     "fija": true,
+     "en": 0.25
+    }
+   ],
+   "texto": {
+    "es": "Un auxiliar lo agarra por la cintura y no lo suelta.",
+    "en": "A steward grabs his waist and won't let go."
+   },
+   "destacar": {
+    "es": [
+     "auxiliar",
+     "suelta."
+    ],
+    "en": [
+     "steward",
+     "go."
+    ]
+   },
+   "dibujo": "Un auxiliar agarra con fuerza al comandante por la cintura en la cabina."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "viento",
+     "x": 540,
+     "y": 900
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "miedo",
+     "tiembla": true
+    },
+    {
+     "t": "objeto",
+     "e": "🥶",
+     "x": 800,
+     "y": 950,
+     "tam": 140,
+     "anim": "tiembla"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "-17 °C",
+      "en": "-17 °C"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "rojo",
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Fuera hay diecisiete bajo cero y un viento brutal.",
+    "en": "Outside, it's minus seventeen and the wind is brutal."
+   },
+   "destacar": {
+    "es": [
+     "diecisiete",
+     "brutal."
+    ],
+    "en": [
+     "seventeen",
+     "brutal."
+    ]
+   },
+   "dibujo": "El comandante fuera, temblando de frío con escarcha y el viento golpeando."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "oficina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "seria"
+    },
+    {
+     "t": "reloj",
+     "x": 820,
+     "y": 800
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 20,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 900,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true,
+     "suf": {
+      "es": " min",
+      "en": " min"
+     }
+    }
+   ],
+   "texto": {
+    "es": "Se turnan para sujetarlo. El copiloto aterriza veinte minutos después.",
+    "en": "They take turns holding him. The co-pilot lands twenty minutes later."
+   },
+   "destacar": {
+    "es": [
+     "sujetarlo.",
+     "después."
+    ],
+    "en": [
+     "co-pilot",
+     "later."
+    ]
+   },
+   "dibujo": "El copiloto con las manos al frente aterrizando; reloj de 20 minutos."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "saluda",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "🩹",
+     "x": 780,
+     "y": 950,
+     "tam": 140,
+     "anim": "quieto"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "VOLVIÓ A VOLAR",
+      "en": "HE FLEW AGAIN"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "turquesa",
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "El comandante sobrevive, con huesos rotos y congelaciones. Y vuelve a volar.",
+    "en": "The captain survives, with broken bones and frostbite. And flies again."
+   },
+   "destacar": {
+    "es": [
+     "congelaciones.",
+     "volar."
+    ],
+    "en": [
+     "frostbite.",
+     "again."
+    ]
+   },
+   "dibujo": "El comandante en la cama del hospital, vendado, saludando."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "🔩",
+     "x": 700,
+     "y": 950,
+     "tam": 220,
+     "anim": "gira"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 380,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "0,5 MM",
+      "en": "0.5 MM"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "rojo",
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "¿La causa? Tornillos medio milímetro más finos. Por eso tu piloto salió por la ventanilla.",
+    "en": "The cause? Bolts half a millimeter too thin. That's why your captain was hanging out of the cockpit."
+   },
+   "destacar": {
+    "es": [
+     "Tornillos",
+     "ventanilla."
+    ],
+    "en": [
+     "millimeter",
+     "cockpit."
+    ]
+   },
+   "dibujo": "Un tornillo gigante al lado del prota, que lo señala asombrado."
+  }
+ ]
+}

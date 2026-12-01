@@ -1,0 +1,325 @@
+{
+ "n": 48,
+ "formato": "toni",
+ "tono_voz": "humor",
+ "titulo_fijo": {
+  "es": "DÍA 34: UNA APP DE IA (ES ÉL ESCRIBIENDO)",
+  "en": "DAY 34: AN AI APP (IT'S JUST HIM TYPING)"
+ },
+ "titulo": {
+  "es": "Día 34 de 100 para ser millonario: una APP DE IA (es él escribiendo) 🤖",
+  "en": "Day 34 of 100 to become a millionaire: an AI APP (it's just him typing) 🤖"
+ },
+ "descripcion": {
+  "es": "Toni debe 58€. Día 34: lanza una app de inteligencia artificial. La inteligencia es él, escribiendo muy rápido.\n\nSerie de humor y ficción. No es asesoramiento financiero.\n#humor #animacion",
+  "en": "Toni owes $58. Day 34: he launches an AI chat app. The AI is him, typing really fast.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "es": [
+   "humor",
+   "animacion",
+   "toni",
+   "dinero",
+   "app ia"
+  ],
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "ai app"
+  ]
+ },
+ "originalidad": "La 'inteligencia artificial' es Toni tecleando a toda prisa en su cuarto y le pillan con una pregunta de su madre: parodia con fracaso, no un tutorial de apps.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 50
+ },
+ "escenas": [
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "🤖 TONI AI",
+      "en": "🤖 TONI AI"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "es": "Día 34. Toni lanza una app de inteligencia artificial. La inteligencia es él.",
+    "en": "Day 34. Toni launches an AI app. The AI is him."
+   },
+   "destacar": {
+    "es": [
+     "34.",
+     "él."
+    ],
+    "en": [
+     "34.",
+     "him."
+    ]
+   }
+  },
+  {
+   "fondo": "rayos",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 540
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "1 €",
+      "en": "$1"
+     },
+     "etiqueta": {
+      "es": "POR PREGUNTA",
+      "en": "PER QUESTION"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Un euro por pregunta. Responde en segundos. Teclea con diez dedos y mucho café.",
+    "en": "One dollar per question. Answers in seconds. Ten fingers and a lot of coffee."
+   },
+   "destacar": {
+    "es": [
+     "euro",
+     "café."
+    ],
+    "en": [
+     "dollar",
+     "coffee."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "movil",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "+9 €",
+      "en": "+$9"
+     },
+     "etiqueta": {
+      "es": "9 PREGUNTAS",
+      "en": "9 QUESTIONS"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Nueve preguntas fáciles. ¿Capital de Francia? París. Nueve euros.",
+    "en": "Nine easy questions. Capital of France? Paris. Nine dollars."
+   },
+   "destacar": {
+    "es": [
+     "Nueve",
+     "París."
+    ],
+    "en": [
+     "Nine",
+     "Paris."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "movil",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "¿DÓNDE ESTÁN MIS LLAVES?",
+      "en": "WHERE ARE MY KEYS?"
+     },
+     "y": 650,
+     "tam": 90,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "¿QUÉ HACE TONI MAÑANA?",
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "es": "Pregunta diez: ¿dónde están mis llaves? Toni no lo sabe. Suda.",
+    "en": "Question ten: where are my keys? Toni has no idea. He sweats."
+   },
+   "destacar": {
+    "es": [
+     "diez:",
+     "Suda."
+    ],
+    "en": [
+     "ten:",
+     "sweats."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "arriba",
+     "x": 300
+    },
+    {
+     "n": "madre",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    }
+   ],
+   "objetos": [],
+   "texto": {
+    "es": "La usuaria era su madre. Las llaves estaban en su bolsillo. El de Toni.",
+    "en": "The user was his mom. The keys were in his pocket. Toni's pocket."
+   },
+   "destacar": {
+    "es": [
+     "madre.",
+     "Toni."
+    ],
+    "en": [
+     "mom.",
+     "Toni's"
+    ]
+   }
+  },
+  {
+   "fondo": "rayos_rojo",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 300
+    },
+    {
+     "n": "madre",
+     "expr": "enfadado",
+     "pose": "cruzado",
+     "x": 790,
+     "girar": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "-2 €",
+      "en": "-$2"
+     },
+     "etiqueta": {
+      "es": "LLAVE NUEVA",
+      "en": "NEW KEY"
+     },
+     "color": "#e63946",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Mamá le hace pagar la copia de las llaves por si acaso. Dos euros.",
+    "en": "Mom makes him pay for a spare key, just in case. Two dollars."
+   },
+   "destacar": {
+    "es": [
+     "copia",
+     "Dos"
+    ],
+    "en": [
+     "spare",
+     "Two"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "-51 €",
+      "en": "-$51"
+     },
+     "etiqueta": {
+      "es": "BALANCE DÍA 34",
+      "en": "DAY 34 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Ahora debe 51. La app sigue abierta. Toni ya no contesta preguntas de su madre.",
+    "en": "He owes 51 now. The app stays open. Toni just doesn't answer Mom anymore."
+   },
+   "destacar": {
+    "es": [
+     "51.",
+     "madre."
+    ],
+    "en": [
+     "51",
+     "Mom"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "id": "his028_s2_en",
+ "formato": "vertical",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "titulo": "Every Body I Wake Up In Has the Same Group Chat 📱",
+ "descripcion": "Six strangers, one chat, and they're talking about you.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "new body every day",
+  "animated story",
+  "mystery story"
+ ],
+ "originalidad": "The shared group chat as the clue that the bodies are connected.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 0,
+  "descartados": [
+   "They're talking about me in a group chat.",
+   "Has she asked about the bridge yet?"
+  ]
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "TESS": {
+   "color": "#2a5a8a",
+   "halo": "#f4c233",
+   "pelo": "coleta",
+   "peloColor": "#c8a050"
+  },
+  "KAI": {
+   "color": "#e04a6a",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "peloColor": "#1a1a1a",
+   "k": 0.95
+  },
+  "OWEN": {
+   "color": "#8a8a7a",
+   "halo": "#ffd27a",
+   "pelo": "corto",
+   "peloColor": "#e8e8e8",
+   "k": 0.95
+  },
+  "DOC": {
+   "color": "#f0f0f4",
+   "halo": "#3de0ff",
+   "pelo": "coleta",
+   "peloColor": "#2a1a10",
+   "gabardina": true
+  },
+  "JUNE": {
+   "color": "#7a5ac8",
+   "halo": "#ff7a2e",
+   "pelo": "coleta"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "Every body you wake up in has the same group chat. Seven fourteen.",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "barra",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "Yesterday a bus driver. Today a nineteen-year-old barista. Same six people in the chat.",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "barra",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "pensar"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "They talk about you like a weather report. She's doing fine. Has she asked about the bridge yet?",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "camarero",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "You type: who are you people?",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "barra",
+     "pose": "teclear",
+     "objeto": "movil",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "Five people typing. Then nothing.",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "barra",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "And tomorrow, you'll wake up inside one of them.",
+   "quien": [
+    {
+     "id": "KAI",
+     "en": "cama",
+     "pose": "caido",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  }
+ ]
+}

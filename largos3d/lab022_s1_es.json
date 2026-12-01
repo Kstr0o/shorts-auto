@@ -1,0 +1,234 @@
+{
+ "id": "lab022_s1_es",
+ "formato": "vertical",
+ "idioma": "es",
+ "tono_voz": "misterio",
+ "hud": "HORAS DENTRO:",
+ "titulo": "La voz que casi destapa el caballo de Troya 🐴",
+ "descripcion": "En la Odisea, Helena rodea el caballo de Troya imitando las voces de las mujeres de los griegos escondidos. Uno casi contesta.\n\nVídeo completo, desde dentro del caballo: {enlace_largo}\n\n#historia #grecia",
+ "tags": [
+  "caballo de troya",
+  "helena de troya",
+  "odisea",
+  "ulises"
+ ],
+ "originalidad": "Una escena poco contada de la Odisea (Helena imitando voces) vivida desde dentro, no el resumen de la leyenda.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 0,
+  "descartados": [
+   "El momento más peligroso del caballo de Troya no fue la lanza.",
+   "¿Qué pasaba dentro del caballo de Troya?"
+  ]
+ },
+ "reparto": {
+  "TU": {
+   "color": "#3d61a8",
+   "halo": "#f4c233"
+  },
+  "ULI": {
+   "color": "#24407a",
+   "halo": "#ffd27a",
+   "pelo": "corto",
+   "k": 1.1
+  },
+  "ANT": {
+   "color": "#5a7ac8",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "k": 0.95
+  },
+  "SIN": {
+   "color": "#6a6a8a",
+   "halo": "#ff7a2e",
+   "pelo": "corto"
+  },
+  "LAO": {
+   "color": "#e8e0c8",
+   "halo": "#ff3d2e",
+   "pelo": "sombrero",
+   "gabardina": true
+  },
+  "HEL": {
+   "color": "#e86a9a",
+   "halo": "#f4c233",
+   "pelo": "coleta"
+  },
+  "CAS": {
+   "color": "#a03a6a",
+   "halo": "#3de0ff",
+   "pelo": "coleta"
+  },
+  "TRO": {
+   "color": "#c8221f",
+   "halo": "#ffd27a",
+   "pelo": "corto"
+  },
+  "EPE": {
+   "color": "#8a5a34",
+   "halo": "#f4c233",
+   "pelo": "corto"
+  },
+  "DOC": {
+   "color": "#e8e8f0",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "gabardina": true
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 16,
+   "texto": "Estás dentro del caballo de Troya y alguien te llama con la voz de tu mujer.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "fila1",
+     "pose": "sentado",
+     "e": "miedo",
+     "fx": "ondas"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "plaza",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 16,
+   "texto": "Es Helena. Lo cuenta la Odisea: da vueltas al caballo imitando las voces de las mujeres de los griegos.",
+   "quien": [
+    {
+     "id": "HEL",
+     "en": "centro",
+     "pose": "andar",
+     "e": "serio",
+     "vel": 0.4
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "aerea"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 16,
+   "texto": "Llevan diez años sin oírlas. Todos quieren contestar.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "fila1",
+     "pose": "sentado",
+     "e": "triste",
+     "fx": "ondas"
+    },
+    {
+     "id": "ANT",
+     "en": "fila2",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 16,
+   "texto": "Anticlo abre la boca. Ulises se lanza y se la tapa con las dos manos.",
+   "quien": [
+    {
+     "id": "ULI",
+     "en": "fila4",
+     "pose": "abrazo",
+     "e": "serio"
+    },
+    {
+     "id": "ANT",
+     "en": "fila2",
+     "pose": "caido",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "trampilla"
+    },
+    {
+     "cam": "cara:ULI"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 16,
+   "texto": "Una palabra y los troyanos sabrían que el caballo está lleno.",
+   "quien": [
+    {
+     "id": "ULI",
+     "en": "fila4",
+     "pose": "abrazo",
+     "e": "serio"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  },
+  {
+   "sitio": "vientre",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 16,
+   "texto": "Los pasos se alejan. Y la voz vuelve a llamarte. Dentro del caballo, con la voz de tu mujer.",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "fila1",
+     "pose": "sentado",
+     "e": "miedo",
+     "fx": "ondas"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "trampilla"
+    }
+   ]
+  }
+ ]
+}

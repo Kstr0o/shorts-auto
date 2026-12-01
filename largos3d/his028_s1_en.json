@@ -1,0 +1,201 @@
+{
+ "id": "his028_s1_en",
+ "formato": "vertical",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "titulo": "I Woke Up as a Bus Driver. The Old Man Knew It Wasn't Her 🚌",
+ "descripcion": "Every morning you wake up in a different body.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "new body every day",
+  "animated story",
+  "mystery story"
+ ],
+ "originalidad": "A passenger who knows you're not the driver.",
+ "gancho": {
+  "formula": "resultado-ajeno",
+  "nota": 0,
+  "descartados": [
+   "Every morning, a new body.",
+   "Good morning. First day?"
+  ]
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "TESS": {
+   "color": "#2a5a8a",
+   "halo": "#f4c233",
+   "pelo": "coleta",
+   "peloColor": "#c8a050"
+  },
+  "KAI": {
+   "color": "#e04a6a",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "peloColor": "#1a1a1a",
+   "k": 0.95
+  },
+  "OWEN": {
+   "color": "#8a8a7a",
+   "halo": "#ffd27a",
+   "pelo": "corto",
+   "peloColor": "#e8e8e8",
+   "k": 0.95
+  },
+  "DOC": {
+   "color": "#f0f0f4",
+   "halo": "#3de0ff",
+   "pelo": "coleta",
+   "peloColor": "#2a1a10",
+   "gabardina": true
+  },
+  "JUNE": {
+   "color": "#7a5ac8",
+   "halo": "#ff7a2e",
+   "pelo": "coleta"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Today you woke up as a bus driver. You've never driven a bus.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "cama",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Every morning you wake up in a different body. Her name is Tess.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "pie",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "A note on her uniform: don't trust the next one.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "pie",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 1,
+   "texto": "At the third stop, an old man gets on.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "acera"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "He looks straight at you and says: good morning. First day?",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "parada",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "TESS",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Not Tess's first day. Yours. And he knows. Tomorrow you'll wake up as someone else.",
+   "quien": [
+    {
+     "id": "TESS",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "acera"
+    },
+    {
+     "cam": "alta"
+    }
+   ]
+  }
+ ]
+}

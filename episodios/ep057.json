@@ -1,0 +1,329 @@
+{
+ "n": 57,
+ "formato": "toni",
+ "tono_voz": "humor",
+ "titulo_fijo": {
+  "es": "DÍA 42: INFLUENCER CON 3 SEGUIDORES",
+  "en": "DAY 42: AN INFLUENCER WITH 3 FOLLOWERS"
+ },
+ "titulo": {
+  "es": "Día 42 de 100 para ser millonario: INFLUENCER con 3 seguidores vendiendo anuncios 📸",
+  "en": "Day 42 of 100 to become a millionaire: an INFLUENCER with 3 followers selling ads 📸"
+ },
+ "descripcion": {
+  "es": "Toni debe 56€. Día 42: vende anuncios en una cuenta que siguen su madre, su abuela y un bot.\n\nSerie de humor y ficción. No es asesoramiento financiero.\n#humor #animacion",
+  "en": "Toni owes $56. Day 42: he sells ads on an account followed by his mom, his grandma and a bot.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "es": [
+   "humor",
+   "animacion",
+   "toni",
+   "dinero",
+   "influencer"
+  ],
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "influencer"
+  ]
+ },
+ "originalidad": "Toni vende publicidad a la panadería con tres seguidores (madre, abuela y un bot) y el anuncio funciona solo con su madre: giro propio.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 46
+ },
+ "escenas": [
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "movil",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "📸 3 SEGUIDORES",
+      "en": "📸 3 FOLLOWERS"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "es": "Día 42. Toni es influencer. Tres seguidores: su madre, su abuela y un bot.",
+    "en": "Day 42. Toni is an influencer. Three followers: his mom, his grandma and a bot."
+   },
+   "destacar": {
+    "es": [
+     "42.",
+     "bot."
+    ],
+    "en": [
+     "42.",
+     "bot."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 300
+    },
+    {
+     "n": "banquero",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "+10 €",
+      "en": "+$10"
+     },
+     "etiqueta": {
+      "es": "ANUNCIO",
+      "en": "AD DEAL"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Le vende un anuncio a la panadería. Diez euros por una foto.",
+    "en": "He sells an ad to the bakery. Ten dollars for one photo."
+   },
+   "destacar": {
+    "es": [
+     "panadería.",
+     "Diez"
+    ],
+    "en": [
+     "bakery.",
+     "Ten"
+    ]
+   }
+  },
+  {
+   "fondo": "rayos",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "movil",
+     "x": 540
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "🥐 #PUBLI",
+      "en": "🥐 #AD"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "es": "Sube la foto de un cruasán. Filtro dorado. Tres hashtags.",
+    "en": "He posts a croissant. Golden filter. Three hashtags."
+   },
+   "destacar": {
+    "es": [
+     "cruasán.",
+     "hashtags."
+    ],
+    "en": [
+     "croissant.",
+     "hashtags."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "movil",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "2 ❤️",
+      "en": "2 ❤️"
+     },
+     "etiqueta": {
+      "es": "ME GUSTA",
+      "en": "LIKES"
+     },
+     "color": "#e63946",
+     "y": 380
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "¿QUÉ HACE TONI MAÑANA?",
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "es": "Dos me gusta. Su madre y el bot. La abuela no tiene datos.",
+    "en": "Two likes. His mom and the bot. Grandma ran out of data."
+   },
+   "destacar": {
+    "es": [
+     "Dos",
+     "datos."
+    ],
+    "en": [
+     "Two",
+     "data."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 300
+    },
+    {
+     "n": "banquero",
+     "expr": "enfadado",
+     "pose": "cruzado",
+     "x": 790,
+     "girar": true
+    }
+   ],
+   "objetos": [],
+   "texto": {
+    "es": "El panadero quiere su dinero. Nadie ha comprado un cruasán.",
+    "en": "The baker wants a refund. Nobody bought a croissant."
+   },
+   "destacar": {
+    "es": [
+     "dinero.",
+     "cruasán."
+    ],
+    "en": [
+     "refund.",
+     "croissant."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "arriba",
+     "x": 300
+    },
+    {
+     "n": "madre",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "🥐 x10",
+      "en": "🥐 x10"
+     },
+     "y": 650,
+     "tam": 120,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "es": "Entonces entra su madre con diez cruasanes. Vio el anuncio.",
+    "en": "Then Mom walks in with ten croissants. She saw the ad."
+   },
+   "destacar": {
+    "es": [
+     "diez",
+     "anuncio."
+    ],
+    "en": [
+     "ten",
+     "ad."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "-46 €",
+      "en": "-$46"
+     },
+     "etiqueta": {
+      "es": "BALANCE DÍA 42",
+      "en": "DAY 42 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Ahora debe 46. El anuncio funcionó. En una persona.",
+    "en": "He owes 46 now. The ad worked. On one person."
+   },
+   "destacar": {
+    "es": [
+     "46.",
+     "persona."
+    ],
+    "en": [
+     "46",
+     "person."
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,332 @@
+{
+ "n": 51,
+ "formato": "toni",
+ "tono_voz": "humor",
+ "titulo_fijo": {
+  "es": "DÍA 37: UNA CAJA MISTERIOSA CON SUS TRASTOS",
+  "en": "DAY 37: A MYSTERY BOX OF HIS OWN JUNK"
+ },
+ "titulo": {
+  "es": "Día 37 de 100 para ser millonario: una CAJA MISTERIOSA con sus propios trastos 📦",
+  "en": "Day 37 of 100 to become a millionaire: a MYSTERY BOX of his own junk 📦"
+ },
+ "descripcion": {
+  "es": "Toni debe 62€. Día 37: vende cajas misteriosas llenas de cosas de su cajón. Una vecina reconoce lo que hay dentro.\n\nSerie de humor y ficción. No es asesoramiento financiero.\n#humor #animacion",
+  "en": "Toni owes $62. Day 37: he sells mystery boxes full of stuff from his drawer. A neighbor recognizes what's inside.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "es": [
+   "humor",
+   "animacion",
+   "toni",
+   "dinero",
+   "caja misteriosa"
+  ],
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "mystery box"
+  ]
+ },
+ "originalidad": "Cajas misteriosas hechas con el cajón de Toni y una vecina que encuentra dentro su propia taza perdida: giro propio, sin copiar formatos de unboxing.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 49
+ },
+ "escenas": [
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "📦 MISTERIO",
+      "en": "📦 MYSTERY"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "es": "Día 37. Toni vende cajas misteriosas. El misterio es su cajón.",
+    "en": "Day 37. Toni sells mystery boxes. The mystery is his drawer."
+   },
+   "destacar": {
+    "es": [
+     "37.",
+     "cajón."
+    ],
+    "en": [
+     "37.",
+     "drawer."
+    ]
+   }
+  },
+  {
+   "fondo": "rayos",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 540
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "5 €",
+      "en": "$5"
+     },
+     "etiqueta": {
+      "es": "POR CAJA",
+      "en": "PER BOX"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Cinco euros cada una. Dentro: pilas gastadas, un calcetín y mucha emoción.",
+    "en": "Five bucks each. Inside: dead batteries, one sock and a lot of hype."
+   },
+   "destacar": {
+    "es": [
+     "Cinco",
+     "emoción."
+    ],
+    "en": [
+     "Five",
+     "hype."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 300
+    },
+    {
+     "n": "colega",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "+15 €",
+      "en": "+$15"
+     },
+     "etiqueta": {
+      "es": "3 CAJAS",
+      "en": "3 BOXES"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Vende tres en una hora. Quince euros. El negocio del siglo.",
+    "en": "He sells three in an hour. Fifteen dollars. Business of the century."
+   },
+   "destacar": {
+    "es": [
+     "tres",
+     "siglo."
+    ],
+    "en": [
+     "three",
+     "century."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 300,
+     "sudor": true
+    },
+    {
+     "n": "madre",
+     "expr": "sorpresa",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "¡ES MI TAZA!",
+      "en": "THAT'S MY MUG!"
+     },
+     "y": 650,
+     "tam": 100,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "¿QUÉ HACE TONI MAÑANA?",
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "es": "Una vecina abre la suya y grita: ¡es mi taza! Se la dejó hace un año.",
+    "en": "A neighbor opens hers and yells: that's my mug! She lent it a year ago."
+   },
+   "destacar": {
+    "es": [
+     "taza!",
+     "año."
+    ],
+    "en": [
+     "mug!",
+     "year"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 300
+    },
+    {
+     "n": "colega",
+     "expr": "enfadado",
+     "pose": "cruzado",
+     "x": 790,
+     "girar": true
+    }
+   ],
+   "objetos": [],
+   "texto": {
+    "es": "El colega mira su caja. Dentro está su cargador. El que Toni le pidió prestado.",
+    "en": "His friend checks his box. His own charger is inside. The one Toni borrowed."
+   },
+   "destacar": {
+    "es": [
+     "cargador.",
+     "prestado."
+    ],
+    "en": [
+     "charger",
+     "borrowed."
+    ]
+   }
+  },
+  {
+   "fondo": "rayos_rojo",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "-20 €",
+      "en": "-$20"
+     },
+     "etiqueta": {
+      "es": "DEVOLUCIONES",
+      "en": "REFUNDS"
+     },
+     "color": "#e63946",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Devuelve las tres cajas y compra una taza nueva. Veinte euros.",
+    "en": "He refunds all three boxes and buys a new mug. Twenty dollars."
+   },
+   "destacar": {
+    "es": [
+     "Devuelve",
+     "Veinte"
+    ],
+    "en": [
+     "refunds",
+     "Twenty"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "-67 €",
+      "en": "-$67"
+     },
+     "etiqueta": {
+      "es": "BALANCE DÍA 37",
+      "en": "DAY 37 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Ahora debe 67. Su cajón está vacío. El misterio, resuelto.",
+    "en": "He owes 67 now. His drawer is empty. Mystery solved."
+   },
+   "destacar": {
+    "es": [
+     "67.",
+     "resuelto."
+    ],
+    "en": [
+     "67",
+     "solved."
+    ]
+   }
+  }
+ ]
+}

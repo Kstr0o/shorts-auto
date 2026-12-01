@@ -1,0 +1,322 @@
+{
+ "n": 56,
+ "formato": "toni",
+ "tono_voz": "humor",
+ "titulo_fijo": {
+  "es": "DÍA 41: UN MUSEO DE SUS FRACASOS",
+  "en": "DAY 41: A MUSEUM OF HIS OWN FAILURES"
+ },
+ "titulo": {
+  "es": "Día 41 de 100 para ser millonario: un MUSEO de sus propios fracasos 🏛️",
+  "en": "Day 41 of 100 to become a millionaire: a MUSEUM of his own failures 🏛️"
+ },
+ "descripcion": {
+  "es": "Toni debe 76€. Día 41: cobra entrada para ver los restos de sus 40 negocios fallidos.\n\nSerie de humor y ficción. No es asesoramiento financiero.\n#humor #animacion",
+  "en": "Toni owes $76. Day 41: he charges entry to see the leftovers of his 40 failed businesses.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "es": [
+   "humor",
+   "animacion",
+   "toni",
+   "dinero",
+   "museo"
+  ],
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "museum of failure"
+  ]
+ },
+ "originalidad": "Toni convierte los restos de sus 40 días fallidos en un museo de su cuarto: guiño a la propia serie, no copia de museos reales.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 49
+ },
+ "escenas": [
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "🏛️ MUSEO",
+      "en": "🏛️ MUSEUM"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "es": "Día 41. Toni abre un museo. La colección: sus propios fracasos.",
+    "en": "Day 41. Toni opens a museum. The collection: his own failures."
+   },
+   "destacar": {
+    "es": [
+     "41.",
+     "fracasos."
+    ],
+    "en": [
+     "41.",
+     "failures."
+    ]
+   }
+  },
+  {
+   "fondo": "rayos",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 540
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "2 €",
+      "en": "$2"
+     },
+     "etiqueta": {
+      "es": "ENTRADA",
+      "en": "TICKET"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Dos euros la entrada. Cuarenta días de negocios, cuarenta piezas.",
+    "en": "Two dollars a ticket. Forty days of businesses, forty exhibits."
+   },
+   "destacar": {
+    "es": [
+     "Dos",
+     "piezas."
+    ],
+    "en": [
+     "Two",
+     "exhibits."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 300
+    },
+    {
+     "n": "colega",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "🔺 SERVILLETA",
+      "en": "🔺 THE NAPKIN"
+     },
+     "y": 650,
+     "tam": 90,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "es": "La estrella: la servilleta de la pirámide. La gente se ríe muchísimo.",
+    "en": "The star piece: the pyramid napkin. People laugh a lot."
+   },
+   "destacar": {
+    "es": [
+     "servilleta",
+     "muchísimo."
+    ],
+    "en": [
+     "napkin.",
+     "laugh"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "+20 €",
+      "en": "+$20"
+     },
+     "etiqueta": {
+      "es": "10 VISITAS",
+      "en": "10 VISITORS"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "¿QUÉ HACE TONI MAÑANA?",
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "es": "Diez visitas. Veinte euros. Su primer negocio que funciona.",
+    "en": "Ten visitors. Twenty dollars. His first business that works."
+   },
+   "destacar": {
+    "es": [
+     "Diez",
+     "funciona."
+    ],
+    "en": [
+     "Ten",
+     "works."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 300,
+     "sudor": true
+    },
+    {
+     "n": "madre",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    }
+   ],
+   "objetos": [],
+   "texto": {
+    "es": "Pero su madre ve la sala tres: los aperitivos que desaparecieron el día 33.",
+    "en": "Then Mom sees room three: the snacks that went missing on Day 33."
+   },
+   "destacar": {
+    "es": [
+     "tres:",
+     "33."
+    ],
+    "en": [
+     "three:",
+     "33."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "es": "CERRADO",
+      "en": "CLOSED"
+     },
+     "y": 650,
+     "tam": 120,
+     "color": "#e63946"
+    }
+   ],
+   "texto": {
+    "es": "Cierra el museo. La sala tres pasa a ser la nevera.",
+    "en": "The museum closes. Room three goes back in the fridge."
+   },
+   "destacar": {
+    "es": [
+     "museo.",
+     "nevera."
+    ],
+    "en": [
+     "museum",
+     "fridge."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "es": "-56 €",
+      "en": "-$56"
+     },
+     "etiqueta": {
+      "es": "BALANCE DÍA 41",
+      "en": "DAY 41 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "es": "Ahora debe 56. Su mayor éxito fue enseñar sus fracasos.",
+    "en": "He owes 56 now. His biggest hit was showing off his flops."
+   },
+   "destacar": {
+    "es": [
+     "56.",
+     "fracasos."
+    ],
+    "en": [
+     "56",
+     "flops."
+    ]
+   }
+  }
+ ]
+}
