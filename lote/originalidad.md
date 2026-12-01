@@ -1,56 +1,53 @@
 # Originalidad 2026-12-01
 
-Busquedas en YouTube: 29 (unas 2929 unidades de cuota).
+Busquedas en YouTube: 30 (unas 3030 unidades de cuota).
 
 | id | veredicto | titulo | por que |
 |---|---|---|---|
-| ep048 | unico | Day 34 of 100 to become a millionaire: an AI APP (it's just him typing) 🤖 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep049 | unico | Day 35 of 100 to become a millionaire: a PET DETECTIVE (the only lost pet is his) 🐈 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep050 | unico | Day 36 of 100 to become a millionaire: paid to CLAP for strangers 👏 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep051 | unico | Day 37 of 100 to become a millionaire: a MYSTERY BOX of his own junk 📦 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep052 | cubierto | Day 38 of 100 to become a millionaire: a HUMAN ALARM CLOCK ⏰ | en: 6 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ep053 | unico | Day 39 of 100 to become a millionaire: a FORTUNE TELLER with one cookie 🥠 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep054 | unico | Day 40 of 100 to become a millionaire: a PLANT BABYSITTER 🪴 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep055 | unico | Day 41 of 100 to become a millionaire: selling a PARKING SPOT he doesn't own 🅿️ | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep056 | unico | Day 42 of 100 to become a millionaire: a MUSEUM of his own failures 🏛️ | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep057 | unico | Day 43 of 100 to become a millionaire: an INFLUENCER with 3 followers selling ads 📸 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep058 | unico | Day 44 of 100 to become a millionaire: a SNOWMAN rental service ⛄ | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep059 | unico | Day 45 of 100 to become a millionaire: GIFT WRAPPING with newspaper 🎁 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep060 | unico | Day 46 of 100 to become a millionaire: a CHRISTMAS LIGHTS show that kills the power 🎄 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep061 | unico | Day 47 of 100 to become a millionaire: a RADIO STATION from his window 📻 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep062 | unico | Day 48 of 100 to become a millionaire: a TALENT AGENT for a pigeon 🐦 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep063 | unico | Day 49 of 100 to become a millionaire: a HOTEL in a tent on his balcony ⛺ | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep064 | unico | Day 50 of 100 to become a millionaire: a PERSONAL SHOPPER with $0 🛍️ | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ysi089 | cubierto | ¿Y si tu sangre fuera verde como la de este lagarto? 🦎 / What if your blood was green like this lizard's? 🦎 | es: 9 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 19 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ysi090 | cubierto | ¿Y si nacieras sin huellas dactilares? 👆 / What if you were born without fingerprints? 👆 | es: 14 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano; en: 24 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ysi091 | cubierto | ¿Y si bebieras agua de hace 2.000 millones de años? 💧 / What if you drank 2 billion year old water? 💧 | es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ysi092 | unico | ¿Y si te congelaras entera y despertaras horas después? 🧊 / What if you froze solid and woke up hours later? 🧊 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ysi093 | cubierto | ¿Y si tu piloto saliera por la ventanilla en pleno vuelo? ✈️ / What if your pilot got sucked out of the window mid-flight? ✈️ | es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 4 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano |
-| ysi094 | cubierto | ¿Y si te quedaras 12 días en un atasco? 🚗 / What if you got stuck in a traffic jam for 12 days? 🚗 | es: 2 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi095 | unico | ¿Y si un lago soltara una nube que apaga un valle entero? 🌫️ / What if a lake breathed out a cloud that silenced a whole valley? 🌫️ | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi096 | unico | ¿Y si una ola de melaza inundara tu calle? 🍯 / What if a wave of molasses flooded your street? 🍯 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi097 | cubierto | ¿Y si nadaras hasta el lago que hay en el fondo del mar? 🌊 / What if you swam into the lake at the bottom of the sea? 🌊 | es: 9 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 2 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi098 | cubierto | ¿Y si pudieras oler una enfermedad años antes que los médicos? 👃 / What if you could smell a disease years before doctors? 👃 | es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 2 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano |
+| ysi099 | cubierto | ¿Y si una operación de ojos te dejara ver el ultravioleta? 🔮 / What if eye surgery let you see ultraviolet? 🔮 | es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi100 | cubierto | ¿Y si tus piernas tuvieran un segundo corazón? 🦵 / What if your legs had a second heart? 🦵 | es: 6 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 7 casi iguales en el top 25, 3 con mas de 100,000 vistas este ano |
+| ysi101 | cubierto | ¿Y si vivieras 1816, el año sin verano? ❄️ / What if you lived through 1816, the year with no summer? ❄️ | es: 20 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 17 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano |
+| ysi102 | unico | ¿Y si en tu ciudad no lloviera en 14 años? 🏜️ / What if it didn't rain in your city for 14 years? 🏜️ | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi103 | cubierto | ¿Y si vivieras en el sitio habitado más caliente del planeta? 🌡️ / What if you lived in the hottest inhabited place on Earth? 🌡️ | es: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 14 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi104 | unico | ¿Y si nadie supiera que sigues vivo a 700 metros bajo tierra? ⛏️ / What if nobody knew you were alive 700 meters underground? ⛏️ | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi105 | unico | ¿Y si te picara una medusa más pequeña que tu uña? 🪼 / What if a jellyfish smaller than your fingernail stung you? 🪼 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi106 | unico | ¿Y si te cayera hielo azul de un avión en el tejado? 🧊 / What if frozen blue ice from a plane crashed through your roof? 🧊 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi107 | cubierto | ¿Y si te despertaras hablando con acento de otro país? 🗣️ / What if you woke up speaking with a foreign accent? 🗣️ | es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 7 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi108 | unico | ¿Y si tus genes te dejaran dormir 4 horas y estar perfecto? 😴 / What if your genes let you sleep 4 hours and feel perfect? 😴 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi109 | cubierto | ¿Y si te tragaras un cepillo de dientes? 🪥 / What if you swallowed a toothbrush? 🪥 | es: 3 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano; en: 6 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
 
 ## Lo que YouTube autocompleta (lo que la gente busca de verdad)
 Usalo para el titulo: mejor si contiene una de estas frases tal cual (sin cambiar el nicho).
 
-- ep048 (en): tone changer | top ai voices
-- ep049 (en): pet detective cartoon | ace ventura pet detective cartoon intro | ace ventura pet detective cartoon | ace ventura pet detective cartoon full episodes | dog detective cartoon | animal detective cartoon | detective dog cartoon 80s | ace ventura pet detective cartoon theme song | ace ventura pet detective cartoon credits
-- ep050 (en): public applause sound effect | funny applause sound effect | audience clapping on wrong beat
-- ep051 (en): mystery box scam | mystery box exposed
-- ep052 (en): human alarm clock
-- ep053 (en): fortune teller cartoon | fortune teller animation
-- ep054 (en): plant care business | plant sitter | plant shop business | pet sitter business | plant selling business
-- ep056 (en): museum of failure | museum of idiots tmbg
-- ep058 (en): snowman tour | snowman canada
-- ep060 (en): christmas lights fail | christmas lights off | christmas lights 2004
-- ep061 (en): windows xp vine compilation | funny windows errors
-- ep062 (en): talent agent | talent agent meeting | talent agency | talent agent vs manager
-- ep063 (en): balcony tent | balcony camping | balcony tent ideas | balcony tent house
-- ep064 (en): personal shopper videos
-- ysi089 (es): sangre verde | sangre azul sangre roja
-- ysi089 (en): green blood lizard
-- ysi090 (en): people born without fingerprints | born without fingerprints | people born without body parts
-- ysi091 (en): oldest water on earth
-- ysi092 (es): mujer congelada
-- ysi093 (es): piloto succionado por ventana | piloto succionado fuera del avion
-- ysi093 (en): pilot sucked out of window
-- ysi094 (es): atasco mas grande del mundo
-- ysi094 (en): longest traffic jam ever | longest traffic jam in the world | longest traffic jam
+- ysi095 (en): lake nyos now | lake nyos disaster | lake nyos today | lake nyos | lake nyos disaster explained
+- ysi096 (es): inundacion de melaza | inundacion de melaza 1919
+- ysi096 (en): boston molasses flood | boston molasses flood simulation | boston molasses flood of 1919 | boston molasses flood animation | boston molasses flood sam o'nella | boston molasses flood footage | boston massachusetts molasses flood | boston great molasses flood | boston molasses disaster of 1919
+- ysi097 (es): lago en el fondo del mar | lago en el fondo del mar golfo de mexico | lago mortal en el fondo del mar | lago en el fondo marino | lago en el fondo del oceano
+- ysi097 (en): brine pool bottom of the sea | brine pool bottom of the sea lyrics | brine pool bottom of the sea wow
+- ysi098 (es): oler parkinson | se puede oler el parkinson | mujer que puede oler el parkinson | a que huele el parkinson
+- ysi098 (en): smell parkinson's disease | smelling parkinson's disease cbs | smell parkinson
+- ysi099 (es): ver luces como destellos | ver luces blancas
+- ysi099 (en): see ultraviolet after cataract surgery
+- ysi100 (es): pantorrilla segundo corazón | segundo corazon | dolor pantorrilla al correr | segundo vargas
+- ysi100 (en): calf muscle second heart | calf muscle second heart malayalam | calf muscle second heart tamil | barbara o'neill calf muscle second heart | why calf muscle is called second heart
+- ysi101 (es): año sin verano 1816 | año sin verano
+- ysi101 (en): year without a summer 1816 | 1816 the year without a summer rasputina | the year without a summer (1816 to 1824)
+- ysi102 (es): ciudad sin gente | ciudad sin nada | ciudad ruidosa
+- ysi102 (en): longest time on the run | longest time spent awake
+- ysi103 (en): hottest inhabited place on earth
+- ysi104 (es): mineros atrapados | mineros atrapados chile
+- ysi104 (en): chilean miners 17 days | chilean miners 17 days prince | chilean miners 17 days late
+- ysi105 (es): medusa irukandji | medusas medusa
+- ysi105 (en): irukandji jellyfish sting | irukandji jellyfish sting video | jamie seymour irukandji jellyfish sting | irukandji jellyfish | irukandji box jellyfish
+- ysi106 (es): hielo azul aviones
+- ysi106 (en): blue ice falling from airplane
+- ysi107 (es): sindrome del acento extranjero
+- ysi107 (en): foreign accent syndrome | foreign accent syndrome chinese | foreign accent syndrome funny | foreign accent syndrome tom segura | foreign accent syndrome british woman chinese accent | foreign accent syndrome interview | foreign accent syndrome 60 minutes | foreign accent syndrome uk | foreign accent syndrome italian | foreign accent syndrome asian
+- ysi108 (es): dormir poco | dormir poco es malo | dormir pocas horas
+- ysi108 (en): short sleep gene | short sleeper | short sleeper syndrome
+- ysi109 (es): tulli cepillo de dientes | cepillo de dientes interdimensional
+- ysi109 (en): swallowed toothbrush bristle | the man who swallowed a toothbrush in kenya | swallowed a toothpick | swallowed a tooth
