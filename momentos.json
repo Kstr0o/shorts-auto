@@ -1,126 +1,126 @@
 {
- "fecha": "2026-12-01",
- "creado": "2026-12-01T20:03:48Z",
+ "fecha": "2026-12-02",
+ "creado": "2026-12-02T20:03:44Z",
  "fuente": "claude",
  "clips": [
   {
-   "id": "kaicenat_2939504732_13191",
+   "id": "kaicenat_2939504732_7721",
    "key": "kaicenat",
-   "inicio": 13206.0,
-   "fin": 13236.0,
-   "titulo": "Kai Cenat Loses The Bag In GTA 6 Vs Speed! 💀",
-   "texto_arriba": "KAI VS SPEED AND HIS BAG VANISHES",
+   "inicio": 7738.2,
+   "fin": 7767.5,
+   "titulo": "Kai Cenat's Store Robbery Goes Wrong Fast! 😭",
+   "texto_arriba": "HE TRIES TO ROB A STORE IN GTA 6",
    "acciones": [
     {
-     "t": 24,
-     "texto": "BAG GONE"
+     "t": 15.5,
+     "texto": "COPS CALLED"
     }
    ],
-   "descripcion": "Kai Cenat thinks he is about to beat Speed in GTA 6, then realises the bag he was carrying is gone.",
+   "descripcion": "Kai Cenat walks into a store to rob it in GTA 6 and it falls apart in seconds.",
    "tags": [
     "GTA6",
     "KaiCenat",
-    "IShowSpeed"
+    "GTA 6",
+    "Twitch"
    ],
    "claves": [
-    "BAG",
-    "SPEED",
-    "GONE"
+    "ROB",
+    "COPS"
    ],
    "color": "#FFD400",
    "picante": false,
    "nota": 9,
-   "gancho": "Does it get impounded?",
-   "origen": "https://www.twitch.tv/kaicenat/clip/PowerfulQuaintPeafowlWutFace-o3KvjQ2j5QD34--P"
+   "gancho": "Chat, he knows",
+   "origen": "https://www.twitch.tv/kaicenat/clip/ExpensiveHealthyMomFeelsBadMan-DaPrIl10qqKoqpIf"
   },
   {
-   "id": "kaicenat_2932305259_31525",
+   "id": "kaicenat_2939504732_6995",
    "key": "kaicenat",
-   "inicio": 31540.0,
-   "fin": 31570.0,
-   "titulo": "Kai Cenat Kicks A Witness For Calling The Cops! 😭",
-   "texto_arriba": "A WITNESS TRIES TO CALL THE COPS",
+   "inicio": 7013.9,
+   "fin": 7040.9,
+   "titulo": "Kai Cenat Argues His Millions Won't Reset If He Dies! 😭",
+   "texto_arriba": "THEY ARGUE IF HIS MONEY RESETS",
+   "acciones": [],
+   "descripcion": "Kai Cenat and his rival fight over the rules of their million dollar GTA 6 race.",
+   "tags": [
+    "GTA6",
+    "KaiCenat",
+    "GTA 6",
+    "Twitch"
+   ],
+   "claves": [
+    "MONEY",
+    "RESTARTS"
+   ],
+   "color": "#FFD400",
+   "picante": false,
+   "nota": 8,
+   "gancho": "in my bank account bro what are you talking about",
+   "origen": "https://www.twitch.tv/kaicenat/clip/ObservantThirstyTroutRickroll-8R6LLGu_kZI5XpTK"
+  },
+  {
+   "id": "kaicenat_2939504732_11575",
+   "key": "kaicenat",
+   "inicio": 11591.7,
+   "fin": 11621.8,
+   "titulo": "Kai Cenat's Rival Dies And Loses All His Money! 😭",
+   "texto_arriba": "HIS RIVAL DIES AND HAS TO RESTART",
    "acciones": [
     {
-     "t": 17,
-     "texto": "FLYING KICK"
+     "t": 0.5,
+     "texto": "RIVAL DIES"
+    }
+   ],
+   "descripcion": "In the race to a million in GTA 6, Kai Cenat's rival dies and his whole run resets.",
+   "tags": [
+    "GTA6",
+    "KaiCenat",
+    "GTA 6",
+    "Twitch"
+   ],
+   "claves": [
+    "RESTART",
+    "MONEY"
+   ],
+   "color": "#00E5FF",
+   "picante": false,
+   "nota": 7,
+   "gancho": "He has to restart",
+   "origen": "https://www.twitch.tv/kaicenat/clip/ObedientClearHabaneroNomNom-8GPzfsHq2dvJ7Ntz"
+  },
+  {
+   "id": "boeshi_2942044564_6991",
+   "key": "boeshi",
+   "inicio": 7006.0,
+   "fin": 7048.3,
+   "titulo": "Boeshi's GTA 6 Shootout Goes Horribly Wrong! 💀",
+   "texto_arriba": "HE PULLS OUT A RIFLE MID MISSION",
+   "acciones": [
+    {
+     "t": 4,
+     "texto": "MISSES"
     },
     {
-     "t": 21,
-     "texto": "COPS ALERTED"
+     "t": 41.5,
+     "texto": "GOT HIM"
     }
    ],
-   "descripcion": "A witness tries to call the cops on Kai Cenat in GTA 6, so he handles it his own way and the police still get the report.",
+   "descripcion": "Boeshi grabs an assault rifle in a GTA 6 shootout and nothing goes to plan.",
    "tags": [
     "GTA6",
-    "KaiCenat"
+    "Boeshi",
+    "GTA 6",
+    "Twitch"
    ],
    "claves": [
-    "WITNESS",
-    "COPS",
-    "KICK"
-   ],
-   "color": "#FFD400",
-   "picante": false,
-   "nota": 9,
-   "gancho": "Nobody call the cops.",
-   "origen": "https://www.twitch.tv/kaicenat/clip/ResourcefulPleasantCasetteBIRB-o4dpCMlGWX1vzPry"
-  },
-  {
-   "id": "kaicenat_2939504732_11775",
-   "key": "kaicenat",
-   "inicio": 11790.0,
-   "fin": 11820.0,
-   "titulo": "Kai Cenat Promises A Win And Loses All His Money! 💀",
-   "texto_arriba": "HE TELLS CHAT TO BET ON HIM",
-   "acciones": [
-    {
-     "t": 10,
-     "texto": "LOSES IT ALL"
-    }
-   ],
-   "descripcion": "Kai Cenat was up 500k in GTA 6 and told chat to bet on him, seconds before losing everything.",
-   "tags": [
-    "GTA6",
-    "KaiCenat"
-   ],
-   "claves": [
-    "BET",
-    "ALL MY MONEY"
+    "RIFLE",
+    "DEAD"
    ],
    "color": "#FF3B30",
    "picante": false,
-   "nota": 8,
-   "gancho": "It's not over, though.",
-   "origen": "https://www.twitch.tv/kaicenat/clip/ImpartialDifferentSwordPJSalt-ABHS8ykaYRatR_VW"
-  },
-  {
-   "id": "asianjeff_2936885848_9155",
-   "key": "asianjeff",
-   "inicio": 9170.0,
-   "fin": 9193.0,
-   "titulo": "AsianJeff Gets Threatened By An Angry Homeowner! 😭",
-   "texto_arriba": "A HOMEOWNER THREATENS HIM",
-   "acciones": [
-    {
-     "t": 17,
-     "texto": "CALLED NAMES"
-    }
-   ],
-   "descripcion": "AsianJeff walks into a house in GTA 6 and the owner threatens him, so he decides to do something bad.",
-   "tags": [
-    "GTA6",
-    "AsianJeff"
-   ],
-   "claves": [
-    "HOUSE",
-    "THREATENS"
-   ],
-   "color": "#FFD400",
-   "picante": false,
-   "nota": 7,
-   "gancho": "Feed you to that dog.",
-   "origen": "https://www.twitch.tv/asianjeff/clip/AttractiveArbitraryPizzaBCWarrior-N6DYqXSuq4XqFDe4"
+   "nota": 6,
+   "gancho": "Let me get the assault rifle!",
+   "origen": "https://www.twitch.tv/darealboeshi/clip/PeppyAgitatedLapwingWoofer-cr_cbhziBa77aP3m"
   }
  ]
 }
