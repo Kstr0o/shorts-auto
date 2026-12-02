@@ -31,6 +31,7 @@ from zoneinfo import ZoneInfo
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
 sys.path.insert(0, os.path.join(AQUI, '..', 'motor'))
+import palabras_tiktok as pt  # noqa: E402
 MAD = ZoneInfo('Europe/Madrid')
 UTC = dt.timezone.utc
 CONFIG = json.load(open(os.path.join(AQUI, 'streamers_nube.json'), encoding='utf-8'))
@@ -284,6 +285,9 @@ def ventanas(clips, usados, cfg, maximo):
             grupos.append({'vod': c['vod'], 'vod_url': c['vod_url'], 'a': a, 'b': b, 'clips': [c]})
     out = []
     for g in grupos:
+        # 2/12: nada picante a ningun sitio; si algun titulo de la gente lo insinua, el momento ni se baja
+        if pt.prohibido(*(c['titulo'] for c in g['clips'])):
+            print('  descartado (picante):', g['clips'][0]['titulo'][:60], flush=True); continue
         g['clips'].sort(key=lambda c: -c['vistas'])
         top = g['clips'][0]
         a, b = g['a'] - 15, g['b'] + 10
@@ -399,6 +403,8 @@ def preparar(key, estado_dir, salida):
         v['energia'] = energia(mp4)
         os.remove(mp4)
         texto = ' '.join(p['w'] for p in pal)
+        if pt.prohibido(texto):  # 2/12: se dice algo picante en el tramo -> fuera
+            print('  descartado (picante en lo que se dice):', v['id'], flush=True); continue
         v['frases'] = frases(pal, base=v['a'])
         v['insultos'] = bool(INSULTOS.search(texto))
         print(f"  {v['vistas']:>7} vistas  {v['a']:.0f}-{v['b']:.0f}s  {len(v['frases'])} frases"
@@ -714,7 +720,6 @@ def descripcion(c, cfg):
 
 def editar(key, plan_json, salida):
     import editar as ed
-    import palabras_tiktok as pt
     cfg = dict(CONFIG[key], key=key)
     clips = [c for c in leer(plan_json, {}).get('clips', []) if c['key'] == key]
     cand = {v['id']: v for s in leer(os.environ.get('CANDIDATOS', ''), {}).get('streamers', []) for v in s.get('ventanas', [])}
@@ -733,11 +738,13 @@ def editar(key, plan_json, salida):
             print('  no se pudo bajar', c['id']); continue
         pal = transcribir(video)
         dur = fin - ini
-        # TikTok saca de "Para ti" por la palabra aunque no se vea nada (23/11, "SPICIEST SCENE"): la franja, las claves y
-        # los subtitulos salen con palabras neutras, y si se dice o se escribe algo sexual explicito el clip va solo a YouTube
+        # 2/12: YouTube modero un clip por picante (strip club). Nada picante sale a ningun sitio: si la seleccion lo marca
+        # o el titulo, la franja, la descripcion, las claves o lo que se dice lo insinua, el clip se descarta entero
         dicho = ' '.join(p['w'] for p in pal)
+        if c.get('picante') or pt.prohibido(c['titulo'], c.get('texto_arriba'), c.get('descripcion'), dicho, *(c.get('claves') or [])):
+            print('  DESCARTADO (picante):', c['id'], c['titulo'][:60], flush=True)
+            shutil.rmtree(carpeta, ignore_errors=True); continue
         texto = pt.limpiar(texto_corto(c['texto_arriba'] if 'texto_arriba' in c else c['titulo']))
-        es_picante = bool(c.get('picante')) or pt.picante(c['titulo'], c.get('texto_arriba'), c.get('descripcion'), dicho)
         pal = [dict(p, w=pt.palabra_sub(p['w'])) for p in pal]
         claves = [' '.join(pt.palabra_sub(w) for w in k.split()) for k in (c.get('claves') or [])]
         encuadre, camara = (c.get('encuadre'), c.get('camara')) if c.get('encuadre') else detectar_camara(video)
@@ -765,13 +772,13 @@ def editar(key, plan_json, salida):
         meta = leer(hecho[0][:-4] + '.json', {})
         meta.update(id=c['id'], key=key, streamer=cfg['streamer'], hashtag=cfg.get('hashtag'), campana=cfg.get('campana') or None,
                     fuente=vod_url, inicio=ini, fin=fin, origen=c.get('origen'), encuadre=encuadre, nota=c.get('nota'),
-                    sintetico=False, formato='clip', picante=es_picante, texto_arriba=texto, titulo_tiktok=pt.limpiar(c['titulo']))
+                    sintetico=False, formato='clip', texto_arriba=texto, titulo_tiktok=pt.limpiar(c['titulo']))
         guardar(nombre + '.json', meta)
         # fotograma de muestra (para revisar el encuadre)
         run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{min(3, dur / 2):.1f}', '-i', nombre + '.mp4', '-frames:v', '1',
              '-vf', 'scale=360:-1', nombre + '.jpg'])
         shutil.rmtree(carpeta, ignore_errors=True)
-        print(f"  {key}_{k:02d}  {dur:.0f}s  {encuadre}  {c['titulo']}" + ('  [solo YouTube: picante]' if es_picante else ''), flush=True)
+        print(f"  {key}_{k:02d}  {dur:.0f}s  {encuadre}  {c['titulo']}", flush=True)
 
 
 # ---------- 6. subir ya programado ----------
@@ -783,6 +790,11 @@ def subir(carpeta, estado_dir, simular=False):
     prio = {k: int(v.get('prioridad', 5)) for k, v in CONFIG.items()}
     metas = [(m, leer(m, {})) for m in glob.glob(os.path.join(carpeta, '**', '*.json'), recursive=True)]
     metas = [(m, j) for m, j in metas if j.get('formato') == 'clip' and os.path.exists(m[:-5] + '.mp4')]
+    # ultima red (2/12): nada picante se sube, ni siquiera lo editado antes de este filtro
+    for m, j in metas:
+        if j.get('picante') or pt.prohibido(j.get('titulo'), j.get('descripcion'), j.get('texto_arriba')):
+            print('NO se sube (picante):', j.get('titulo', '')[:60])
+    metas = [(m, j) for m, j in metas if not (j.get('picante') or pt.prohibido(j.get('titulo'), j.get('descripcion'), j.get('texto_arriba')))]
     orden = [x['id'] for x in leer('out/plan.json', {}).get('clips', [])]
     metas.sort(key=lambda mj: (orden.index(mj[1]['id']) if mj[1]['id'] in orden else 99, prio.get(mj[1].get('key'), 5)))
     ocupadas = programados_youtube() | {c['publishAt'] for c in reg['clips'] if c.get('publishAt')}

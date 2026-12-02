@@ -146,6 +146,14 @@ def main():
     hechos= {c['archivo'] for c in est['clips']}
     pendientes= [m for c in a.carpetas for m in sorted(glob.glob(os.path.join(c, '*.mp4')))
                  if os.path.abspath(m) not in hechos and os.path.exists(m[:-4] + '.json')]
+    # 2/12: nada picante se sube a ningun sitio
+    import palabras_tiktok as pt
+    def picante(mp4):
+        j= json.load(open(mp4[:-4] + '.json', encoding='utf-8'))
+        return j.get('picante') or pt.prohibido(j.get('titulo'), j.get('descripcion'), j.get('texto_arriba'))
+    for m in [m for m in pendientes if picante(m)]:
+        print('NO se sube (picante):', os.path.basename(m))
+    pendientes= [m for m in pendientes if not picante(m)]
     if not pendientes:
         print('no hay clips nuevos')
         if not a.simular:
