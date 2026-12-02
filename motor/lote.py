@@ -67,16 +67,30 @@ def ocupados(canal):
 
 
 def valido(ep_json):
-    """Un episodio solo entra si esta completo en los dos idiomas (no copia del espanol)."""
+    """Un episodio solo entra si esta completo en sus idiomas (por defecto es y en; "idiomas": ["es"] o ["en"] = un solo canal)."""
     d = json.load(open(ep_json, encoding='utf-8'))
-    if not (d.get('titulo', {}).get('en') and d.get('descripcion', {}).get('en') and d.get('tags', {}).get('en')):
-        return 'faltan titulo/descripcion/tags en ingles'
+    idiomas = d.get('idiomas') or ['es', 'en']
+    for idi in idiomas:
+        if not (d.get('titulo', {}).get(idi) and d.get('descripcion', {}).get(idi) and d.get('tags', {}).get(idi)):
+            return f'faltan titulo/descripcion/tags en {idi}'
     for i, e in enumerate(d['escenas']):
         t = e['texto']
-        if not t.get('en') or not t.get('es'):
+        if any(not t.get(idi) for idi in idiomas):
             return f'escena {i}: falta texto'
-        if t['en'] == t['es'] and len(t['en']) > 25:
+        if len(idiomas) == 2 and t['en'] == t['es'] and len(t['en']) > 25:
             return f'escena {i}: texto en ingles igual al espanol'
+    return None
+
+
+def idiomas_de(ep):
+    """Idiomas de un episodio: el campo "idiomas" de su json (None si no lo trae: episodio antiguo, es + en juntos)."""
+    for ruta in (os.path.join(D3, ep + '.json'), os.path.join(RAIZ, 'episodios', ep + '.json')):
+        if os.path.exists(ruta):
+            try:
+                v = json.load(open(ruta, encoding='utf-8')).get('idiomas')
+            except Exception:
+                return None
+            return [i.upper() for i in v] if v else None
     return None
 
 
@@ -196,6 +210,29 @@ def plan():
     total += len(largos)
     nuevos, tres = [], []
     for es, en, serie, canal in huecos:
+        if cfg['series'][serie].get('por_idioma'):
+            # 3/12 (decision del dueno): cada idioma es su propio hueco y lleva su propio tema (El Laboratorio solo es, Mad Maybe Lab solo en).
+            # Toma el siguiente episodio que declare ese idioma ("idiomas" en su json); los antiguos sin ese campo no entran aqui.
+            for idi, h in (('ES', es), ('EN', en)):
+                if total + 1 > tope or any(abs(o - h) < margen for o in ocup[f'{canal}_{idi}']):
+                    continue
+                ep = next((e for e in pendientes if e.startswith(serie) and idi in (idiomas_de(e) or [])), None)
+                if ep is None:
+                    continue
+                en3d = os.path.exists(os.path.join(D3, ep + '.json'))
+                ruta = os.path.join(D3, ep + '.json') if en3d else os.path.join(RAIZ, 'episodios', ep + '.json')
+                mal = valido(ruta) or (en3d and '; '.join(montar3d.validar_guion(ruta))) or originalidad.estado(ep, json.load(open(ruta, encoding='utf-8')).get('titulo'))
+                pendientes.remove(ep)
+                if mal:
+                    avisos.append(f'{ep}: {mal}'); continue
+                pl['videos'].append({'video': f'{ep}_{idi.lower()}', 'canal': f'{canal}_{idi}', 'publishAt': iso(h), 'estado': 'pendiente'})
+                ocup[f'{canal}_{idi}'].append(h)
+                total += 1
+                if en3d:
+                    tres.append(f'{ep}_{idi.lower()}')
+                elif ep not in nuevos:
+                    nuevos.append(ep)
+            continue
         if total + 2 > tope or not any(e.startswith(serie) for e in pendientes):
             continue
         # "idiomas" en config.json: en que canales publica la serie (por defecto ES y EN).
