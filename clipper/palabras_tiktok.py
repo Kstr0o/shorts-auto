@@ -6,7 +6,10 @@ subtitulos, asi que basta la palabra.
 
 - SUAVES: insinuaciones. Se cambian por algo neutro en la franja, el pie de TikTok, las palabras resaltadas y los
   subtitulos (el video es el mismo para YouTube y TikTok; el titulo de YouTube no se toca).
-- FUERTES: sexual explicito. Si sale en el titulo, la franja o lo que se dice, el clip va solo a YouTube.
+- FUERTES: sexual explicito.
+2/12: YouTube modero un clip del canal de clips por contenido picante (strip club). Desde entonces NADA picante sale
+a ningun sitio: si una palabra SUAVE o FUERTE sale en el titulo, la franja, la descripcion o lo que se dice, el clip se
+descarta entero (prohibido()). Ya no hay ruta "solo YouTube".
 Sin IA: solo listas y expresiones regulares.
 """
 import re
@@ -41,12 +44,12 @@ SUAVES = [
     (r"after ?dark", "at night"),
 ]
 
-# si sale cualquiera de estas, el clip es picante -> solo YouTube
+# sexual explicito (con prohibido(), tambien las SUAVES: el clip se descarta)
 FUERTES = [
     r"sex", r"sexual(ly)?", r"porn\w*", r"nudes?", r"naked", r"nudity", r"topless", r"boobs?", r"boobies", r"tits?",
     r"titties", r"nipples?", r"horny", r"orgasm\w*", r"cum(ming)?", r"blowjob\w*", r"hookers?", r"prostitut\w*",
     r"escorts?", r"thong", r"lingerie", r"pussy", r"genitals?", r"undress\w*", r"stripp(ing|ed)",
-    r"strips (down|naked)",
+    r"strips (down|naked)", r"striptease", r"brothel", r"bikini", r"kinky", r"fetish\w*",
 ]
 
 _SUAVES = [(re.compile(rf"\b{p}\b", re.I), r) for p, r in SUAVES]
@@ -85,6 +88,11 @@ def fuerte(texto):
 def picante(*textos):
     """True si algun texto lleva una palabra fuerte."""
     return any(fuerte(t) for t in textos if t)
+
+
+def prohibido(*textos):
+    """True si algun texto lleva algo picante, suave o fuerte (2/12: eso no se sube a ningun sitio)."""
+    return any(fuerte(t) or suave(t) for t in textos if t)
 
 
 def palabra_sub(w):
