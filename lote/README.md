@@ -4,11 +4,20 @@
 > Este README es la fuente de verdad del lote: cantidades, largos, originalidad y cuota. Si el prompt de la tarea dice otra cosa
 > (por ejemplo "maximo 7 ysi y 7 ep" o "los largos de HSB no van en este flujo"), vale lo de aqui.
 >
+> **TEMAS DISTINTOS EN CADA LABORATORIO (decision del dueno 2/12, desde el lote del martes 8/12).** Ya no se escribe un ysi en es + en: cada
+> episodio ysi lleva `"idiomas": ["es"]` (solo El Laboratorio) o `"idiomas": ["en"]` (solo The Mad Maybe Lab), con solo ese idioma en
+> `titulo`, `descripcion`, `tags` y `texto` de las escenas, y `config.json` reparte cada idioma en su propio hueco (`series.ysi.por_idioma`).
+> Ningun tema compartido entre los dos canales: Mad Maybe Lab prioriza sus "Why...?" de ingenieria/objetos cotidianos y espacio.
+> En `propuestas.json` de cada ysi pon `"idiomas"` y el `titulo` en LOS DOS idiomas (el del otro canal es la traduccion del tema): la
+> comprobacion de originalidad lo compara tambien con los videos del otro canal y, si falta, lo deja en "cubierto". Los ysi sin `idiomas` (antiguos, es + en)
+> ya no entran en el plan. Lo ya subido no se toca.
+>
 > **Objetivo: 2 Shorts al dia en cada uno de los 4 canales + 4 largos por semana.** Cada martes, de primeras, se escribe:
 >
 > | Que | Cuantos | Canal(es) | Donde |
 > |---|---|---|---|
-> | Y si (`ysiNNN`, es + en) | **14** | El Laboratorio del Y Si (es) y The Mad Maybe Lab (en): cada uno sale en los dos | `episodios/` + `lote/cola_auto.json` |
+> | Y si en espanol (`ysiNNN`, `"idiomas": ["es"]`) | **14** | El Laboratorio del Y Si (es) | `episodios/` + `lote/cola_auto.json` |
+> | Y si en ingles (`ysiNNN`, `"idiomas": ["en"]`) | **14** | The Mad Maybe Lab (en), con temas DISTINTOS a los del Laboratorio | `episodios/` + `lote/cola_auto.json` |
 > | Toni "Day N" (`epNNN`, solo en) | **14** | Broke Toons | `episodios/` + `lote/cola_auto.json` |
 > | Largos del Laboratorio (`labNNN_es`) | **2** (lunes y viernes 18:00) con **3 anzuelos** cada uno | Laboratorio | `largos/` + `lote/cola_largos.json` |
 > | Largos de Historias Sin Blanca (`hisNNN_en`) | **2** (lunes y viernes 17:00) con **7 anzuelos** cada uno | Historias Sin Blanca | `historias/` + `lote/cola_largos.json` |

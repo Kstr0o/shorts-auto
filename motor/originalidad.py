@@ -217,6 +217,14 @@ def comprobar(propuestas, datos_dir, con_api=True):
         else:
             r['veredicto'] = 'unico'
             r['motivos'].append('ninguno nuestro igual y pocos o ningun video casi igual fuera')
+        # 2/12 (decision del dueno): El Laboratorio (es) y The Mad Maybe Lab (en) llevan temas distintos. Una propuesta ysi con
+        # "idiomas" necesita el titulo en LOS DOS idiomas (el del otro canal es la traduccion del tema): asi el paso 1 lo compara
+        # tambien con los videos del otro canal y un tema que ya esta alli sale "repetido".
+        if p.get('serie') == 'ysi' and p.get('idiomas') and r['veredicto'] == 'unico':
+            faltan = [i for i in ('es', 'en') if i not in {x for x, _ in tits}]
+            if faltan:
+                r['veredicto'] = 'cubierto'
+                r['motivos'].append(f'falta el titulo en {"/".join(faltan)}: sin el no se comprueba el otro canal')
         r['firma'] = sorted(palabras(' '.join(t for _, t in tits)))
         reg[pid] = r
         salida.append(r)

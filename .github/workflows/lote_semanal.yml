@@ -83,7 +83,10 @@ jobs:
           MOTOR_VOZ: edge_tts
           VOZ_SUPERTONIC: M5
           VOZ_ES: qwen
-        run: python3 motor/render.py episodios/${{ matrix.ep }}.json salida es en
+        run: |
+          # solo los idiomas planificados de este episodio (ysi: un solo idioma por episodio; el resto es y en)
+          IDIS=$(python3 -c "import json;print(' '.join(v['video'].rsplit('_',1)[1] for v in json.load(open('lote/plan.json'))['videos'] if v['video'].rsplit('_',1)[0]=='${{ matrix.ep }}' and v['estado']=='pendiente'))")
+          python3 motor/render.py episodios/${{ matrix.ep }}.json salida ${IDIS:-es en}
       - uses: actions/upload-artifact@v4
         with:
           name: video-${{ matrix.ep }}
