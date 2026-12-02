@@ -88,7 +88,11 @@ def videos_del_canal(yt):
                               'programado': v['status'].get('publishAt'), 'duracion': v['contentDetails']['duration'],
                               'vistas_publicas': int(v['statistics'].get('viewCount', 0)),
                               'likes_publicos': int(v['statistics'].get('likeCount', 0)),
-                              'comentarios_publicos': int(v['statistics'].get('commentCount', 0))}
+                              'comentarios_publicos': int(v['statistics'].get('commentCount', 0)),
+                              # moderacion (2/12): restriccion de edad, subida rechazada o bloqueo por paises
+                              'restringido_edad': v['contentDetails'].get('contentRating', {}).get('ytRating') == 'ytAgeRestricted',
+                              'estado_subida': v['status'].get('uploadStatus'), 'rechazo': v['status'].get('rejectionReason'),
+                              'bloqueo_region': v['contentDetails'].get('regionRestriction')}
     return canal, videos
 
 
@@ -459,6 +463,12 @@ def informe_md(hoy, todo):
             l.append(f'No pude leer los comentarios de {len(errores)} videos: {errores[0]["error"]}')
         res= d.get('comentarios_resumen', {})
         prog= sorted(v['programado'] for v in d['videos'].values() if v.get('programado'))
+        mod= [v for v in d['videos'].values() if v.get('restringido_edad') or v.get('rechazo') or v.get('bloqueo_region')
+              or v.get('estado_subida') in ('rejected', 'deleted', 'failed')]
+        l+= ['', f'Moderacion: {len(mod)} videos con restriccion de edad, rechazo o bloqueo'] + \
+            [f'- {v["titulo"]}: ' + ', '.join(x for x in ['restriccion de edad' if v.get('restringido_edad') else '',
+             f'rechazo {v["rechazo"]}' if v.get('rechazo') else '', 'bloqueo por paises' if v.get('bloqueo_region') else '',
+             f'subida {v["estado_subida"]}' if v.get('estado_subida') in ('rejected', 'deleted', 'failed') else ''] if x) for v in mod]
         l+= ['', f'Programados: {len(prog)}' + (f' (del {prog[0][:16]} al {prog[-1][:16]} UTC)' if prog else ''),
              f'Comentarios de primer nivel: {res.get("total", "?")}, sin responder: {res.get("sin_responder", "?")}',
              '', f'Comentarios nuevos: {len(coms)}']
