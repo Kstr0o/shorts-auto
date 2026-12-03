@@ -2,9 +2,6 @@
 
 | Sale (Madrid) | Streamer | Campana | Titulo | Enlace |
 |---|---|---|---|---|
-| Wed 25/11 18:00 | Kai Cenat | Kai Cenat | Kai Cenat Watches A Girl Flex Her Job On Jason! 😭 | https://youtube.com/shorts/sejIOSS5N5A |
-| Thu 26/11 12:00 | N3on | - | N3on Gets Refused Entry For Looking Under 21! 😭 | https://youtube.com/shorts/ngoD5HUxHq8 |
-| Thu 26/11 13:30 | Kai Cenat | Kai Cenat | Kai Cenat Begs Speed To Just Buy A Car In GTA 6! 😭 | https://youtube.com/shorts/Lua8TxCzkPU |
 | Thu 26/11 15:00 | Lacy | Lacy | Lacy Thanks The Wrong Person On Stream! 💀 | https://youtube.com/shorts/cxIWXSnzxQ0 |
 | Thu 26/11 16:30 | Boeshi | Boeshi | Boeshi Takes On A Whole Crew Alone In GTA 6! 😱 | https://youtube.com/shorts/-DH_2KWgJIs |
 | Thu 26/11 18:00 | AsianJeff | AsianJeff | AsianJeff Falls For Lucia In GTA 6! 😳 | https://youtube.com/shorts/RefqrTg6yvg |
@@ -42,3 +39,6 @@
 | Thu 03/12 13:30 | Boeshi | Boeshi | Boeshi's GTA 6 Shootout Goes Horribly Wrong! 💀 | https://youtube.com/shorts/HLe97IfCJVg |
 | Thu 03/12 15:00 | Kai Cenat | Kai Cenat | Kai Cenat Argues His Millions Won't Reset If He Dies! 😭 | https://youtube.com/shorts/nKTr6kTw-cA |
 | Thu 03/12 16:30 | Kai Cenat | Kai Cenat | Kai Cenat's Rival Dies And Loses All His Money! 😭 | https://youtube.com/shorts/jTJnnQRJXNU |
+| Fri 04/12 12:00 | Kai Cenat | Kai Cenat | Kai Cenat Races IShowSpeed To 500K In GTA 6! 😭 | https://youtube.com/shorts/-uw1X5ir89I |
+| Fri 04/12 13:30 | Boeshi | Boeshi | Boeshi Listens To His Friend And It Backfires! 💀 | https://youtube.com/shorts/BIW7tab-x5E |
+| Fri 04/12 15:00 | Kai Cenat | Kai Cenat | Kai Cenat's Crew Robs An Armored Truck In GTA 6! 💀 | https://youtube.com/shorts/hqZDT5mOD5s |
