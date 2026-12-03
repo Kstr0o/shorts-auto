@@ -1,126 +1,98 @@
 {
- "fecha": "2026-12-02",
- "creado": "2026-12-02T20:03:44Z",
+ "fecha": "2026-12-03",
+ "creado": "2026-12-03T20:45:19Z",
  "fuente": "claude",
  "clips": [
   {
-   "id": "kaicenat_2939504732_7721",
-   "key": "kaicenat",
-   "inicio": 7738.2,
-   "fin": 7767.5,
-   "titulo": "Kai Cenat's Store Robbery Goes Wrong Fast! 😭",
-   "texto_arriba": "HE TRIES TO ROB A STORE IN GTA 6",
+   "id": "kaicenat_2939504732_16035",
+   "inicio": 16065.3,
+   "fin": 16098.0,
+   "titulo": "Kai Cenat Races IShowSpeed To 500K In GTA 6! 😭",
+   "texto_arriba": "KAI VS SPEED: FIRST TO 500K",
    "acciones": [
     {
-     "t": 15.5,
-     "texto": "COPS CALLED"
+     "t": 18,
+     "texto": "500K REACHED"
     }
    ],
-   "descripcion": "Kai Cenat walks into a store to rob it in GTA 6 and it falls apart in seconds.",
+   "descripcion": "Kai Cenat and IShowSpeed race to stack money in GTA 6 and Kai hits 500K first.",
+   "tags": [
+    "GTA6",
+    "KaiCenat",
+    "IShowSpeed",
+    "GTA 6"
+   ],
+   "claves": [
+    "500K",
+    "SPEED",
+    "WIN"
+   ],
+   "color": "#FF3B30",
+   "nota": 8,
+   "gancho": "this is it bro this is it",
+   "key": "kaicenat",
+   "picante": false,
+   "origen": "https://www.twitch.tv/kaicenat/clip/EnthusiasticDoubtfulLemurPastaThat-znsos4bhjlxfhPNi"
+  },
+  {
+   "id": "kaicenat_2932305259_88283",
+   "inicio": 88300.0,
+   "fin": 88337.5,
+   "titulo": "Kai Cenat's Crew Robs An Armored Truck In GTA 6! 💀",
+   "texto_arriba": "HIS CREW HITS AN ARMORED TRUCK",
+   "acciones": [
+    {
+     "t": 25,
+     "texto": "JACKPOT"
+    }
+   ],
+   "descripcion": "Kai Cenat and his crew pull off an armored truck heist in GTA 6 before the cops show up.",
    "tags": [
     "GTA6",
     "KaiCenat",
     "GTA 6",
-    "Twitch"
+    "Heist"
    ],
    "claves": [
-    "ROB",
+    "ARMORED TRUCK",
+    "JACKPOT",
     "COPS"
    ],
-   "color": "#FFD400",
-   "picante": false,
-   "nota": 9,
-   "gancho": "Chat, he knows",
-   "origen": "https://www.twitch.tv/kaicenat/clip/ExpensiveHealthyMomFeelsBadMan-DaPrIl10qqKoqpIf"
-  },
-  {
-   "id": "kaicenat_2939504732_6995",
-   "key": "kaicenat",
-   "inicio": 7013.9,
-   "fin": 7040.9,
-   "titulo": "Kai Cenat Argues His Millions Won't Reset If He Dies! 😭",
-   "texto_arriba": "THEY ARGUE IF HIS MONEY RESETS",
-   "acciones": [],
-   "descripcion": "Kai Cenat and his rival fight over the rules of their million dollar GTA 6 race.",
-   "tags": [
-    "GTA6",
-    "KaiCenat",
-    "GTA 6",
-    "Twitch"
-   ],
-   "claves": [
-    "MONEY",
-    "RESTARTS"
-   ],
-   "color": "#FFD400",
-   "picante": false,
-   "nota": 8,
-   "gancho": "in my bank account bro what are you talking about",
-   "origen": "https://www.twitch.tv/kaicenat/clip/ObservantThirstyTroutRickroll-8R6LLGu_kZI5XpTK"
-  },
-  {
-   "id": "kaicenat_2939504732_11575",
-   "key": "kaicenat",
-   "inicio": 11591.7,
-   "fin": 11621.8,
-   "titulo": "Kai Cenat's Rival Dies And Loses All His Money! 😭",
-   "texto_arriba": "HIS RIVAL DIES AND HAS TO RESTART",
-   "acciones": [
-    {
-     "t": 0.5,
-     "texto": "RIVAL DIES"
-    }
-   ],
-   "descripcion": "In the race to a million in GTA 6, Kai Cenat's rival dies and his whole run resets.",
-   "tags": [
-    "GTA6",
-    "KaiCenat",
-    "GTA 6",
-    "Twitch"
-   ],
-   "claves": [
-    "RESTART",
-    "MONEY"
-   ],
-   "color": "#00E5FF",
-   "picante": false,
+   "color": "#FF3B30",
    "nota": 7,
-   "gancho": "He has to restart",
-   "origen": "https://www.twitch.tv/kaicenat/clip/ObedientClearHabaneroNomNom-8GPzfsHq2dvJ7Ntz"
+   "gancho": "Hey, hey, hey.",
+   "key": "kaicenat",
+   "picante": false,
+   "origen": "https://www.twitch.tv/kaicenat/clip/UninterestedGracefulTroutBlargNaut-yiduC3LtXF0qxEmN"
   },
   {
-   "id": "boeshi_2942044564_6991",
-   "key": "boeshi",
-   "inicio": 7006.0,
-   "fin": 7048.3,
-   "titulo": "Boeshi's GTA 6 Shootout Goes Horribly Wrong! 💀",
-   "texto_arriba": "HE PULLS OUT A RIFLE MID MISSION",
+   "id": "boeshi_2942044564_6845",
+   "inicio": 6850.3,
+   "fin": 6892.2,
+   "titulo": "Boeshi Listens To His Friend And It Backfires! 💀",
+   "texto_arriba": "HIS FRIEND SAYS DON'T PULL THE GUN",
    "acciones": [
     {
-     "t": 4,
-     "texto": "MISSES"
-    },
-    {
-     "t": 41.5,
-     "texto": "GOT HIM"
+     "t": 30,
+     "texto": "BAD ADVICE"
     }
    ],
-   "descripcion": "Boeshi grabs an assault rifle in a GTA 6 shootout and nothing goes to plan.",
+   "descripcion": "Boeshi asks his friend if he should pull out his gun in GTA 6, listens, and instantly regrets it.",
    "tags": [
     "GTA6",
     "Boeshi",
-    "GTA 6",
-    "Twitch"
+    "GTA 6"
    ],
    "claves": [
-    "RIFLE",
-    "DEAD"
+    "GUN",
+    "HORRIBLE ADVICE"
    ],
-   "color": "#FF3B30",
+   "color": "#FFD400",
+   "nota": 8,
+   "gancho": "Do I take out my gun?",
+   "key": "boeshi",
    "picante": false,
-   "nota": 6,
-   "gancho": "Let me get the assault rifle!",
-   "origen": "https://www.twitch.tv/darealboeshi/clip/PeppyAgitatedLapwingWoofer-cr_cbhziBa77aP3m"
+   "origen": "https://www.twitch.tv/darealboeshi/clip/HeadstrongBoringRhinocerosAMPEnergyCherry-dSdre2Nh7y3KNnLK"
   }
  ]
 }
