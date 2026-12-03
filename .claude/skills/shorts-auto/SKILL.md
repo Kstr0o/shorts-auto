@@ -89,6 +89,14 @@ igual), asi que esto solo se decide a oido:
   Los capitulos de los largos del Laboratorio se validan solos (0:00, al menos 3, 10 s cada uno).
   Comentarios: el informe diario los separa en preguntas, correcciones, elogios y cebo, y dice cual fijar; el estilo
   de las respuestas sigue siendo el de siempre (minusculas, cortas, sin "jaja"/"lol") y nunca contestar al cebo.
+- **Prueba "lista que se completa" (04/12, solo Y si, 2 episodios por lote):** capa `lista` de `motor/lab.py`
+  (`items` de 3-5 textos cortos, `hecho` = cuantos van marcados en esa escena, `marca` = cuando se marca el ultimo,
+  `modo` "fila" si el dibujo necesita sitio, `tapar` para ensenar "???" en los que faltan, siempre `"fija": true`).
+  Desde la primera escena se ven todas las casillas vacias y en cada escena se marca una: bucle abierto visual contra
+  la caida del medio. Solo en guiones que de verdad son una escalera de 3-5 pasos (dia 1/dia 3/dia 7, fases, causas),
+  nunca rellenando. Ponla en `y` 1480 (columna) o 1660 (fila) para no pisar el subtitulo (arriba) ni el `cartel`.
+  Marca el episodio con `"prueba": "lista"` y en la revision semanal compara su % visto y su caida del medio con los
+  Y si sin lista de la misma semana (mismo canal, misma duracion). Si tras 2 semanas no mejora, se deja de usar.
 - En el portatil siguen las skills `yt-script`, `yt-package`, `yt-seo` y `yt-retention` (auditadas 24/11:
   solo texto y python sin red); en la nube se usan sus equivalentes de arriba. Nada se publica desde ellas.
 - Skills de este repo (`.claude/skills/`, solo texto, revisadas el 2026-11-14, sin scripts ni red):
