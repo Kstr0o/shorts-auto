@@ -547,6 +547,71 @@ PIEZAS.update({'cuerpo': cuerpo, 'corte': corte, 'mar': mar, 'burbujas': burbuja
 _NO_ANIMAR.update({'organos', 'alerta', 'cara'})
 
 
+def lista(c, p, t, idi):
+    """Lista que se va completando (prueba de formato 04/12): desde el principio se ve cuantos puntos hay y cuales
+    faltan, para que el espectador se quede hasta el ultimo (bucle abierto visual contra la caida del medio).
+
+    items: textos cortos (1-3 palabras); hecho: cuantos estan ya marcados en esta escena; marca: fraccion de la escena
+    en la que se marca el ultimo de 'hecho' (con saltito); si no se pone, ya sale marcado.
+    modo: 'columna' (filas numeradas, por defecto) o 'fila' (fichas en horizontal, para dejar sitio al dibujo).
+    tapar: los pendientes salen como '???' en vez de su texto (mas curiosidad, sin destripar).
+    Va con "fija": true para que la camara no la mueva. Solo SVG, sin assets nuevos."""
+    items= c['items']
+    n= len(items)
+    hecho= int(c.get('hecho', 0))
+    marca= c.get('marca', 0.0)
+    fila= c.get('modo', 'columna') == 'fila'
+    x, y= c.get('x', 540), c.get('y', 1470)
+    s= ''
+    if c.get('titulo'):
+        s+= _txt(x, y - 26, c['titulo'], 48, 'amarillo', borde='#0a1230')
+    for i, it in enumerate(items):
+        listo= i < hecho
+        nuevo= listo and i == hecho - 1 and marca > 0
+        q= 1.0
+        if nuevo:
+            q= max(0.0, min(1.0, (p - marca) * 6))
+            listo= q > 0
+        texto= it if (listo or not c.get('tapar') or i == hecho) else '???'
+        if fila:
+            an, al= min(300, (W - 80 - 14 * (n - 1)) / n), 120
+            bx, by= (W - (an * n + 14 * (n - 1))) / 2 + i * (an + 14), y
+        else:
+            an, al= c.get('ancho', 760), 74
+            bx, by= x - an / 2, y + i * (al + 12)
+        e= 1 + 0.12 * math.sin(q * math.pi) if nuevo else 1.0
+        cx, cy= bx + an / 2, by + al / 2
+        g= (f'<rect x="{bx + 6:.1f}" y="{by + 8:.1f}" width="{an:.1f}" height="{al}" rx="18" fill="#000" opacity="0.3"/>'
+            f'<rect x="{bx:.1f}" y="{by:.1f}" width="{an:.1f}" height="{al}" rx="18" fill="{C["hielo"] if listo else C["chip"]}" '
+            f'stroke="{C["amarillo"] if listo else C["borde"]}" stroke-width="5"/>')
+        tc= '#0a1230' if listo else C['gris']
+        if fila:
+            g+= _txt(cx, by + 46, str(i + 1), 40, '#0a1230' if listo else C['amarillo'])
+            tam= min(34, 34 * (an - 24) / max(_ancho(texto, 34), 1))
+            g+= _txt(cx, by + 96, texto, tam, tc)
+            if listo:
+                g+= _tic(bx + an - 30, by + 30, 20 * e)
+        else:
+            g+= (f'<rect x="{bx + 12:.1f}" y="{by + 12:.1f}" width="50" height="50" rx="12" fill="{C["mar2"] if listo else "#1b2a55"}"/>'
+                 + _txt(bx + 37, by + 50, str(i + 1), 36, 'blanco'))
+            g+= _txt(bx + 84, by + 52, texto, min(44, 44 * (an - 150) / max(_ancho(texto, 44), 1)), tc, 'start')
+            if listo:
+                g+= _tic(bx + an - 46, by + al / 2, 26 * e)
+        if e != 1.0:
+            g= f'<g transform="translate({cx:.1f} {cy:.1f}) scale({e:.3f}) translate({-cx:.1f} {-cy:.1f})">{g}</g>'
+        s+= g if i <= hecho else f'<g opacity="0.55">{g}</g>'
+    return s
+
+
+def _tic(x, y, r):
+    return (f'<path d="M{x - r * 0.8:.1f} {y:.1f} L{x - r * 0.2:.1f} {y + r * 0.6:.1f} L{x + r:.1f} {y - r * 0.7:.1f}" '
+            f'fill="none" stroke="{C["amarillo"]}" stroke-width="{r * 0.42:.1f}" stroke-linecap="round" stroke-linejoin="round"/>')
+
+
+PIEZAS['lista']= lista
+_NO_ANIMAR.update({'hecho', 'marca', 'tapar', 'titulo', 'modo'})
+
+
 # ---------- piezas del formato "historia" (plano negro con puntitos) ----------
 
 def gente(c, p, t, idi):
