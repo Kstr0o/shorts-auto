@@ -2,10 +2,6 @@
 
 | Sale (Madrid) | Streamer | Campana | Titulo | Enlace |
 |---|---|---|---|---|
-| Thu 26/11 15:00 | Lacy | Lacy | Lacy Thanks The Wrong Person On Stream! 💀 | https://youtube.com/shorts/cxIWXSnzxQ0 |
-| Thu 26/11 16:30 | Boeshi | Boeshi | Boeshi Takes On A Whole Crew Alone In GTA 6! 😱 | https://youtube.com/shorts/-DH_2KWgJIs |
-| Thu 26/11 18:00 | AsianJeff | AsianJeff | AsianJeff Falls For Lucia In GTA 6! 😳 | https://youtube.com/shorts/RefqrTg6yvg |
-| Fri 27/11 12:00 | N3on | - | N3on Says It Smells And His Girl Thinks It's Her! 😭 | https://youtube.com/shorts/Rp-mtf0ng1w |
 | Fri 27/11 13:30 | Lacy | Lacy | Lacy's GTA 6 Doesn't Save After 90 Hours! 💀 | https://youtube.com/shorts/94FbPvs-mVc |
 | Fri 27/11 15:00 | Boeshi | Boeshi | Boeshi Tries A Plane Trick And Fails The Mission! 💀 | https://youtube.com/shorts/-9euqaGULe8 |
 | Fri 27/11 16:30 | AsianJeff | AsianJeff | AsianJeff Loses All His Money In GTA 6! 💀 | https://youtube.com/shorts/046kin422E4 |
@@ -42,3 +38,7 @@
 | Fri 04/12 12:00 | Kai Cenat | Kai Cenat | Kai Cenat Races IShowSpeed To 500K In GTA 6! 😭 | https://youtube.com/shorts/-uw1X5ir89I |
 | Fri 04/12 13:30 | Boeshi | Boeshi | Boeshi Listens To His Friend And It Backfires! 💀 | https://youtube.com/shorts/BIW7tab-x5E |
 | Fri 04/12 15:00 | Kai Cenat | Kai Cenat | Kai Cenat's Crew Robs An Armored Truck In GTA 6! 💀 | https://youtube.com/shorts/hqZDT5mOD5s |
+| Sat 05/12 12:00 | Kai Cenat | Kai Cenat | Kai Cenat Jumps Out Of A Plane To Escape In GTA 6! 😱 | https://youtube.com/shorts/u6nvnCo_YJE |
+| Sat 05/12 13:30 | Lacy | Lacy | Lacy Asks Real Hairdressers To Rate His Haircut! 😭 | https://youtube.com/shorts/FxJ0k4QcfJQ |
+| Sat 05/12 15:00 | Boeshi | Boeshi | Boeshi Sends Lucia Flying Through The Windshield! 😭 | https://youtube.com/shorts/Jr001bPHK8g |
+| Sat 05/12 16:30 | Kai Cenat | Kai Cenat | Kai Cenat Jumps A Bridge And Loses All The Money! 💀 | https://youtube.com/shorts/R8r-c6s57fI |
