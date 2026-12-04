@@ -1,0 +1,227 @@
+# Informe de los canales 2026-12-04
+
+## Historias Sin Blanca
+Suscriptores: 21. Videos: 51.
+
+Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados):
+- Every screen on Earth shows a countdown. Except yours (Part 1) ⏳ [2026-11-19T12:00]: 1144 vistas, 80% visto, 12 likes, 0 compartidos, +1 subs
+- Apagón en el centro comercial con 2.000 personas (Parte 4) 🔑 #shorts [2026-11-17T18:00]: 1016 vistas, 37% visto, 11 likes, 1 compartidos, +1 subs
+- Día 7 de 100 para ser millonario: vende la TELE 📺 #shorts [2026-11-24T12:00]: 1014 vistas, 60% visto, 15 likes, 0 compartidos, +0 subs
+- Every screen on Earth shows a countdown. Except yours (Part 3) ⏳ [2026-11-21T12:00]: 1008 vistas, 85% visto, 7 likes, 0 compartidos, +1 subs
+- I Walked 3 Hours to My Mom's Party. I Was Already There 🎂 [2026-11-29T18:00]: 1004 vistas, 72% visto, 8 likes, 0 compartidos, +3 subs
+- The 3 rules of the 3:07 AM loop ⏰ [2026-11-20T19:00]: 1001 vistas, 60% visto, 17 likes, 0 compartidos, +4 subs
+- Día 5 de 100 para ser millonario: REPARTIDOR sin moto 🍕 #shorts [2026-11-22T12:00]: 1001 vistas, 66% visto, 13 likes, 0 compartidos, +3 subs
+- Everyone on Earth froze. Except you. (Part 2) 🧊 [2026-11-17T12:00]: 979 vistas, 59% visto, 16 likes, 0 compartidos, +0 subs
+- Every screen on Earth shows a countdown. Except yours (Part 2) ⏳ [2026-11-20T12:00]: 941 vistas, 70% visto, 7 likes, 0 compartidos, +2 subs
+- Apagón en el centro comercial con 2.000 personas (Parte 3) ⚡ #shorts [2026-11-16T18:00]: 916 vistas, 93% visto, 10 likes, 0 compartidos, +0 subs
+- Día 4 de 100 para ser millonario: alquila su CUARTO 🛏️ #shorts [2026-11-15T12:00]: 614 vistas, 53% visto, 7 likes, 0 compartidos, +1 subs
+- The Midnight Bus Has 4 Rules. I Broke the Last One 🎫 [2026-11-28T11:00]: 538 vistas, 65% visto, 6 likes, 0 compartidos, +1 subs
+- Apagón en el centro comercial con 2.000 personas (Parte 2) 🔦 #shorts [2026-11-15T18:00]: 474 vistas, 69% visto, 4 likes, 0 compartidos, +2 subs
+- Apagón en el centro comercial con 2.000 personas (Parte 5) 🚪 #shorts [2026-11-18T18:00]: 400 vistas, 31% visto, 4 likes, 0 compartidos, +0 subs
+- Día 6 de 100 para ser millonario: crea el TONICOIN 🪙 #shorts [2026-11-23T12:00]: 356 vistas, 62% visto, 5 likes, 0 compartidos, +0 subs
+- She remembers too ⏰ [2026-11-22T16:00]: 235 vistas, 78% visto, 8 likes, 0 compartidos, +1 subs
+- What you do with free money when the world resets ⏰ [2026-11-21T16:00]: 145 vistas, 60% visto, 5 likes, 0 compartidos, +0 subs
+- Everyone on Earth froze. Except you. (Part 3) 🧊 [2026-11-18T12:00]: 127 vistas, 49% visto, 3 likes, 0 compartidos, +1 subs
+- On My Birthday Nobody Called. But I Heard Everyone 📞 [2026-11-30T19:00]: 118 vistas, 58% visto, 3 likes, 0 compartidos, +1 subs
+- Día 8 de 100 para ser millonario: ATRACA UN BANCO 🏦 #shorts [2026-11-25T12:00]: 116 vistas, 55% visto, 0 likes, 0 compartidos, +0 subs
+- I Filmed the Day I Skipped. Someone Else Was Being Me 📱 [2026-11-28T18:00]: 71 vistas, 55% visto, 1 likes, 0 compartidos, +0 subs
+- Día 9 de 100 para ser millonario: su MARCA DE CAMISETAS 👕 [2026-11-26T12:00]: 68 vistas, 52% visto, 1 likes, 0 compartidos, +0 subs
+- The Last Bus Always Drops You Off Tomorrow [2026-11-27T16:00]: 33 vistas, 2% visto, 0 likes, 0 compartidos, +0 subs
+- My Bus Driver Never Speaks. Tonight He Told Me Why 🚏 [2026-11-29T11:00]: 29 vistas, 50% visto, 1 likes, 0 compartidos, +0 subs
+- You Can Hear Every Phone Call Where Someone Says Your Name [2026-11-30T16:00]: 21 vistas, 2% visto, 0 likes, 0 compartidos, +0 subs
+- My Friend Is Alone at the Bus Stop. I Know Which Bus Is Coming 🌙 [2026-11-30T18:00]: 21 vistas, 47% visto, 1 likes, 0 compartidos, +0 subs
+- He Has My Face and My Keys. But He Isn't Me 🔑 [2026-11-30T11:00]: 16 vistas, 48% visto, 0 likes, 0 compartidos, +0 subs
+- I Fell Asleep on the Last Bus and Woke Up Tomorrow 🚌 [2026-11-27T19:00]: 13 vistas, 51% visto, 0 likes, 0 compartidos, +0 subs
+- Every Night at 3:07 AM the World Resets. Only You Remember. [2026-11-20T16:00]: 11 vistas, 23% visto, 1 likes, 0 compartidos, +0 subs
+- Xl9aCWT0vWc []: 11 vistas, 28% visto, 2 likes, 0 compartidos, +0 subs
+- Día 1 de 100 para ser millonario: vende AIRE 💨 #shorts [2026-11-13T12:34]: 10 vistas, 52% visto, 2 likes, 0 compartidos, +0 subs
+- Cuando te quedan 4€ y dicen "pagamos a medias" 💀 #shorts [2026-11-12T11:40]: 9 vistas, 36% visto, 2 likes, 1 compartidos, +2 subs
+- Everyone on Earth froze. Except you. (Part 1) 🧊 [2026-11-16T12:00]: 8 vistas, 77% visto, 1 likes, 0 compartidos, +0 subs
+- Día 3 de 100 para ser millonario: CACAHUETES VEGANOS 🥜 #shorts [2026-11-14T12:00]: 5 vistas, 71% visto, 1 likes, 0 compartidos, +0 subs
+- You Found a Wallet That Refills Every Morning. Someone Else Is Paying. [2026-11-23T16:00]: 5 vistas, 23% visto, 1 likes, 0 compartidos, +0 subs
+- Apagón en el centro comercial con 2.000 personas (Parte 1) 🔦 #shorts [2026-11-14T18:00]: 3 vistas, 49% visto, 0 likes, 0 compartidos, +0 subs
+- My Roommate Said My Name on the Phone. I Heard Her Sister Too 🎧 [2026-12-01T11:00]: 2 vistas, 22% visto, 0 likes, 0 compartidos, +0 subs
+
+Comentarios nuevos: 7
+- (The Midnight Bus Has 4 Rules. I Broke the Last One 🎫) '😊' [0 likes]
+- (Día 7 de 100 para ser millonario: vende la TELE 📺 #shorts) 'Trabaja' [0 likes]
+- (She remembers too ⏰) 'the full story is up, the whole loop in one video' [0 likes]
+- (What you do with free money when the world resets ⏰) 'the full story is up, the whole loop in one video' [0 likes]
+- (The 3 rules of the 3:07 AM loop ⏰) 'the full story is up, the whole loop in one video' [0 likes]
+- (Día 1 de 100 para ser millonario: vende AIRE 💨 #shorts) 'que negocio deberia probar toni mañana' [0 likes]
+- (Cuando te quedan 4€ y dicen "pagamos a medias" 💀 #shorts) 'a quien le ha pasado esto con sus amigos' [0 likes]
+
+## Broke Toons
+Suscriptores: 14. Videos: 48.
+
+Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados):
+- Day 2 of 100 to become a millionaire: selling a COURSE 🤑 #shorts [2026-11-13T20:00]: 1271 vistas, 58% visto, 26 likes, 0 compartidos, +2 subs
+- Day 1 of 100 to become a millionaire: selling AIR 💨 #shorts [2026-11-13T14:00]: 1227 vistas, 68% visto, 30 likes, 0 compartidos, +2 subs
+- Day 28 of 100 to become a millionaire: a CLOWN who can't stop crying 🤡 [2026-11-30T23:00]: 1023 vistas, 44% visto, 6 likes, 0 compartidos, +4 subs
+- Blackout at the mall with 2,000 people (Part 1) 🔦 #shorts [2026-11-14T20:00]: 1003 vistas, 69% visto, 15 likes, 0 compartidos, +2 subs
+- Day 12 of 100 to become a millionaire: DOG WALKING 🐕 #shorts [2026-11-22T14:00]: 901 vistas, 60% visto, 9 likes, 0 compartidos, +3 subs
+- Day 7 of 100 to become a millionaire: selling the TV 📺 #shorts [2026-11-18T14:00]: 887 vistas, 61% visto, 9 likes, 0 compartidos, +1 subs
+- When you have $4 and they say "let's split it evenly" 💀 #shorts [2026-11-12T11:39]: 847 vistas, 77% visto, 21 likes, 1 compartidos, +3 subs
+- Day 20 of 100 to become a millionaire: his SNORES as ASMR 😴 [2026-11-26T23:00]: 759 vistas, 51% visto, 9 likes, 0 compartidos, +1 subs
+- Day 17 of 100 to become a millionaire: selling AUTOGRAPHS ✍️ #shorts [2026-11-24T23:00]: 314 vistas, 48% visto, 5 likes, 0 compartidos, +0 subs
+- Day 22 of 100 to become a millionaire: a CAR WASH with no water 🚗 [2026-11-27T23:00]: 278 vistas, 49% visto, 4 likes, 0 compartidos, +0 subs
+- Day 10 of 100 to become a millionaire: SKYDIVING lessons 🪂 [2026-11-21T14:00]: 231 vistas, 45% visto, 2 likes, 0 compartidos, +1 subs
+- Day 14 of 100 to become a millionaire: LEMONADE in winter 🍋 #shorts [2026-11-23T14:00]: 195 vistas, 78% visto, 2 likes, 0 compartidos, +0 subs
+- Day 15 of 100 to become a millionaire: BABYSITTING 👶 #shorts [2026-11-23T23:00]: 189 vistas, 50% visto, 4 likes, 0 compartidos, +0 subs
+- Day 29 of 100 to become a millionaire: a LEMONADE stand in the rain 🍋 [2026-12-01T14:00]: 179 vistas, 64% visto, 2 likes, 0 compartidos, +1 subs
+- Day 3 of 100 to become a millionaire: VEGAN PEANUTS 🥜 #shorts [2026-11-14T14:00]: 173 vistas, 69% visto, 8 likes, 0 compartidos, +0 subs
+- Day 4 of 100 to become a millionaire: renting out his ROOM 🛏️ #shorts [2026-11-15T14:00]: 158 vistas, 59% visto, 7 likes, 0 compartidos, +0 subs
+- Day 19 of 100 to become a millionaire: an ESCAPE ROOM in his bathroom 🚽 [2026-11-26T14:00]: 143 vistas, 52% visto, 2 likes, 0 compartidos, +0 subs
+- Blackout at the mall with 2,000 people (Part 3) ⚡ #shorts [2026-11-16T23:00]: 141 vistas, 44% visto, 0 likes, 0 compartidos, +0 subs
+- Day 5 of 100 to become a millionaire: DELIVERY guy with no bike 🍕 #shorts [2026-11-16T14:00]: 133 vistas, 67% visto, 0 likes, 0 compartidos, +0 subs
+- Day 30 of 100 to become a millionaire: renting his WIFI password 📶 [2026-12-01T23:00]: 98 vistas, 76% visto, 1 likes, 0 compartidos, +0 subs
+- Blackout at the mall with 2,000 people (Part 2) 🔦 #shorts [2026-11-15T23:00]: 84 vistas, 49% visto, 3 likes, 0 compartidos, +0 subs
+- Day 9 of 100 to become a millionaire: his own SHIRT BRAND 👕 [2026-11-20T14:00]: 81 vistas, 54% visto, 0 likes, 0 compartidos, +0 subs
+- Day 21 of 100 to become a millionaire: a GYM with no weights 🏋️ [2026-11-27T14:00]: 80 vistas, 51% visto, 1 likes, 0 compartidos, +0 subs
+- Day 23 of 100 to become a millionaire: paid to WAIT IN LINE 🧍 [2026-11-28T14:00]: 73 vistas, 102% visto, 2 likes, 0 compartidos, +0 subs
+- Day 24 of 100 to become a millionaire: a HAUNTED HOUSE (his own) 👻 [2026-11-28T23:00]: 56 vistas, 58% visto, 2 likes, 0 compartidos, +0 subs
+- Day 8 of 100 to become a millionaire: BANK ROBBERY 🏦 #shorts [2026-11-19T14:00]: 53 vistas, 61% visto, 3 likes, 0 compartidos, +0 subs
+- Day 18 of 100 to become a millionaire: DJ at a kids party 🎧 #shorts [2026-11-25T14:00]: 49 vistas, 76% visto, 1 likes, 0 compartidos, +0 subs
+- Day 25 of 100 to become a millionaire: MOVING company with a shopping cart 🛒 [2026-11-29T14:00]: 41 vistas, 81% visto, 2 likes, 0 compartidos, +1 subs
+- Day 27 of 100 to become a millionaire: TOUR GUIDE of his own street 🗺️ [2026-11-30T14:00]: 36 vistas, 75% visto, 0 likes, 0 compartidos, +1 subs
+- Day 16 of 100 to become a millionaire: a TOUR of his neighborhood 🗺️ #shorts [2026-11-24T14:00]: 34 vistas, 38% visto, 1 likes, 0 compartidos, +0 subs
+- Day 11 of 100 to become a millionaire: a RESTAURANT 🍝 #shorts [2026-11-21T23:00]: 30 vistas, 41% visto, 0 likes, 0 compartidos, +0 subs
+- Blackout at the mall with 2,000 people (Part 5) 🚪 #shorts [2026-11-18T23:00]: 28 vistas, 58% visto, 1 likes, 0 compartidos, +0 subs
+- Blackout at the mall with 2,000 people (Part 4) 🔑 #shorts [2026-11-17T23:00]: 18 vistas, 21% visto, 0 likes, 0 compartidos, +0 subs
+- Day 26 of 100 to become a millionaire: a FOOD TRUCK on a skateboard 🛹 [2026-11-29T23:00]: 17 vistas, 43% visto, 0 likes, 0 compartidos, +0 subs
+- Day 13 of 100 to become a millionaire: street MAGIC 🎩 #shorts [2026-11-22T23:00]: 16 vistas, 76% visto, 0 likes, 0 compartidos, +0 subs
+- Day 6 of 100 to become a millionaire: launching TONICOIN 🪙 #shorts [2026-11-17T14:00]: 3 vistas, 97% visto, 0 likes, 0 compartidos, +0 subs
+
+Comentarios nuevos: 13
+- (Day 33 of 100 to become a millionaire: a PYRAMID SCHEME (his mom is recruit #1) 🔺) 'Noooooooooo😢😢😫😫😭😭' [0 likes]
+- (Day 32 of 100 to become a millionaire: a SHADOW PUPPET theater 🎭) 'Day theee of asking for pyramid scheme' [0 likes]
+- (Day 27 of 100 to become a millionaire: TOUR GUIDE of his own street 🗺️) 'Day two of asking for pyramid scheme' [0 likes]
+- (Day 27 of 100 to become a millionaire: TOUR GUIDE of his own street 🗺️) 'Day one of asking for a pyramid scheme' [0 likes]
+- (Day 3 of 100 to become a millionaire: VEGAN PEANUTS 🥜 #shorts) 'Make skydiving lessons' [0 likes]
+- (Day 2 of 100 to become a millionaire: selling a COURSE 🤑 #shorts) 'would you buy tonis course or nah' [0 likes]
+- (Day 2 of 100 to become a millionaire: selling a COURSE 🤑 #shorts) 'Make own shirt selling thing' [0 likes]
+- (Day 2 of 100 to become a millionaire: selling a COURSE 🤑 #shorts) 'ai app' [1 likes]
+- (Day 1 of 100 to become a millionaire: selling AIR 💨 #shorts) 'Toni should try kidnapping dogs and returning them for the reward' [0 likes]
+- (Day 1 of 100 to become a millionaire: selling AIR 💨 #shorts) 'what should toni sell next' [0 likes]
+- (Day 1 of 100 to become a millionaire: selling AIR 💨 #shorts) 'Toni should try bank robbery' [1 likes]
+- (Day 1 of 100 to become a millionaire: selling AIR 💨 #shorts) 'Vegan peanuts.' [2 likes]
+- (When you have $4 and they say "let's split it evenly" 💀 #shorts) 'who in your friend group always does this' [0 likes]
+
+## El Laboratorio del Y Si
+Suscriptores: 64. Videos: 61.
+
+Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados):
+- ¿Y si toda la humanidad saltara a la vez? 🌍 #shorts [2026-11-16T19:30]: 2252 vistas, 75% visto, 24 likes, 0 compartidos, +4 subs
+- ¿Y si la Luna desapareciera esta noche? 🌙 #shorts [2026-11-14T19:30]: 2059 vistas, 80% visto, 31 likes, 0 compartidos, +3 subs
+- ¿Y si caes por un agujero que atraviesa la Tierra? 🕳️ #shorts [2026-11-14T12:00]: 1759 vistas, 85% visto, 21 likes, 0 compartidos, +4 subs
+- ¿Y si no parpadearas en todo un día? 👁️ [2026-11-28T12:00]: 1719 vistas, 89% visto, 13 likes, 0 compartidos, +1 subs
+- ¿Y si la Tierra tuviera dos lunas? 🌙 [2026-11-23T12:00]: 1497 vistas, 72% visto, 37 likes, 0 compartidos, +4 subs
+- ¿Y si no te duchas en un año? 🚿 [2026-11-17T19:30]: 1488 vistas, 64% visto, 22 likes, 0 compartidos, +2 subs
+- ¿Y si hoy cayera un meteorito como el de los dinosaurios? ☄️ [2026-11-21T19:30]: 1486 vistas, 54% visto, 13 likes, 0 compartidos, +1 subs
+- Este imperio era más grande que África entera 🌍 [2026-11-22T12:00]: 1481 vistas, 59% visto, 21 likes, 4 compartidos, +0 subs
+- ¿Y si desaparecieran todas las abejas? 🐝 [2026-11-20T19:30]: 1479 vistas, 64% visto, 6 likes, 0 compartidos, +1 subs
+- ¿Qué pasa si dejas de beber agua? 💧 #shorts [2026-11-13T12:17]: 1455 vistas, 73% visto, 41 likes, 1 compartidos, +5 subs
+- ¿Y si la gravedad desapareciera 5 segundos? 🎈 #shorts [2026-11-16T12:00]: 1420 vistas, 73% visto, 38 likes, 0 compartidos, +6 subs
+- El Imperio Mongol, a escala sobre el mapa de hoy 🌍 [2026-11-20T21:00]: 1325 vistas, 60% visto, 17 likes, 1 compartidos, +3 subs
+- ¿Qué pasa si dejas de dormir? 😵 #shorts [2026-11-12T11:34]: 1318 vistas, 45% visto, 29 likes, 2 compartidos, +9 subs
+- ¿Y si el Sol se apagara ahora mismo? ☀️ #shorts [2026-11-15T19:30]: 1314 vistas, 70% visto, 28 likes, 1 compartidos, +4 subs
+- ¿Cuánto puedes aguantar sin respirar? 😮‍💨 #shorts [2026-11-15T12:00]: 1302 vistas, 66% visto, 20 likes, 1 compartidos, +3 subs
+- ¿Y si nunca se hiciera de noche? ☀️ [2026-11-23T19:30]: 1290 vistas, 43% visto, 30 likes, 0 compartidos, +3 subs
+- ¿Y si la Tierra dejara de girar de golpe? 🌍 #shorts [2026-11-13T18:00]: 1288 vistas, 59% visto, 25 likes, 1 compartidos, +3 subs
+- ¿Cuánto aguantas en el espacio sin traje? 🧑‍🚀 #shorts [2026-11-17T12:00]: 1278 vistas, 66% visto, 34 likes, 1 compartidos, +2 subs
+- ¿Y si pasas 30 días a oscuras? 🌑 [2026-11-18T12:00]: 1256 vistas, 67% visto, 34 likes, 0 compartidos, +0 subs
+- ¿Y si todos los volcanes del mundo entraran en erupción a la vez? 🌋 [2026-11-20T12:00]: 1236 vistas, 65% visto, 30 likes, 0 compartidos, +3 subs
+- España llegó a ser 3 veces más grande que la UE 🗺️ [2026-11-21T12:00]: 1213 vistas, 45% visto, 19 likes, 1 compartidos, +3 subs
+- ¿Y si tu móvil pesara como el primero de 1983? 📱 [2026-12-01T12:00]: 1207 vistas, 53% visto, 24 likes, 0 compartidos, +0 subs
+- ¿Qué pasa si bebes agua del mar? 🌊 [2026-11-19T19:30]: 1182 vistas, 53% visto, 22 likes, 0 compartidos, +0 subs
+- ¿Y si no parpadearas durante 24 horas? 👁️ [2026-11-24T12:00]: 1169 vistas, 64% visto, 23 likes, 0 compartidos, +1 subs
+- ¿Y si comieras solo azúcar durante treinta días? 🍬 [2026-11-22T19:30]: 1167 vistas, 52% visto, 24 likes, 0 compartidos, +1 subs
+- ¿Y si se derritiera todo el hielo de la Tierra? 🧊 [2026-11-21T12:00]: 1165 vistas, 59% visto, 20 likes, 0 compartidos, +2 subs
+- España crecería hasta medir como Turquía (y Madrid como Cuba) 🇪🇸 [2026-11-29T15:30]: 1144 vistas, 40% visto, 6 likes, 0 compartidos, +1 subs
+- ¿Y si un día en la Tierra durara como en Venus? 🪐 [2026-11-27T12:00]: 1134 vistas, 66% visto, 24 likes, 0 compartidos, +2 subs
+- Bangladés crecería 19 veces con un reparto justo de la tierra 🌏 [2026-11-28T15:30]: 1130 vistas, 50% visto, 18 likes, 0 compartidos, +0 subs
+- Si la tierra se repartiera por personas, Rusia sería Argelia 🗺️ [2026-11-27T21:00]: 1119 vistas, 48% visto, 15 likes, 0 compartidos, +3 subs
+- ¿Y si mañana dejaras de sentir dolor? 🩹 [2026-11-26T12:00]: 1098 vistas, 91% visto, 19 likes, 0 compartidos, +2 subs
+- ¿Y si la Tierra tuviera anillos como Saturno? 🪐 [2026-11-25T12:00]: 1075 vistas, 82% visto, 23 likes, 0 compartidos, +2 subs
+- ¿Y si tu corazón dejara de latir 60 segundos? ❤️ [2026-11-27T19:30]: 1060 vistas, 65% visto, 9 likes, 0 compartidos, +2 subs
+- ¿Y si respiraras oxígeno puro? 🫁 [2026-11-24T19:30]: 1048 vistas, 54% visto, 12 likes, 0 compartidos, +1 subs
+- ¿Y si cayeras dentro de un agujero negro? 🕳️ [2026-11-19T12:00]: 925 vistas, 70% visto, 26 likes, 0 compartidos, +5 subs
+- ¿Y si pasaras un año en el espacio y tu gemelo no? 👯 [2026-11-26T19:30]: 816 vistas, 58% visto, 21 likes, 0 compartidos, +1 subs
+- ¿Y si tu cuerpo bajara a -3 grados como una ardilla? 🐿️ [2026-11-30T19:30]: 770 vistas, 39% visto, 5 likes, 0 compartidos, +0 subs
+- ¿Y si te dieran hipo para siempre? 😖 [2026-11-28T19:30]: 604 vistas, 63% visto, 11 likes, 0 compartidos, +0 subs
+- ¿Y si en la cima del Everest el tiempo fuera más rápido? ⏱️ [2026-11-29T19:30]: 563 vistas, 50% visto, 10 likes, 0 compartidos, +1 subs
+- Si todos viviéramos como en Barcelona, cabríamos en España 🏙️ [2026-12-01T15:30]: 173 vistas, 61% visto, 3 likes, 0 compartidos, +0 subs
+- Toda la humanidad cabe de pie en Tenerife 🏝️ [2026-11-30T21:00]: 162 vistas, 59% visto, 1 likes, 0 compartidos, +0 subs
+- ¿Y si tu cuerpo fabricara alcohol solo? 🍺 [2026-11-29T12:00]: 155 vistas, 45% visto, 5 likes, 0 compartidos, +0 subs
+- ¿Y si se parara la corriente que calienta Europa? 🌊 [2026-11-30T12:00]: 108 vistas, 53% visto, 5 likes, 0 compartidos, +0 subs
+- ¿Y si tu reloj interno durara 25 horas? 🌙 [2026-12-01T19:30]: 86 vistas, 38% visto, 1 likes, 0 compartidos, +0 subs
+- ¿Cuántos días puedes estar sin comer? 🍽️ [2026-11-18T19:30]: 54 vistas, 73% visto, 7 likes, 0 compartidos, +0 subs
+- ¿Y si los 5 imperios más grandes de la historia existieran hoy? [2026-11-20T17:00]: 3 vistas, 45% visto, 0 likes, 0 compartidos, +0 subs
+- ¿Y si todos los desiertos del mundo fueran un solo país? [2026-11-23T17:00]: 2 vistas, 2% visto, 0 likes, 0 compartidos, +0 subs
+- ¿Y si cada país midiera lo que su población? [2026-11-27T17:00]: 2 vistas, 52% visto, 1 likes, 0 compartidos, +1 subs
+
+Comentarios nuevos: 8
+- (¿Y si un día en la Tierra durara como en Venus? 🪐) 'gran video compa' [1 likes]
+- (¿Y si comieras solo azúcar durante treinta días? 🍬) 'Aaaaaaaaaaa' [0 likes]
+- (¿Y si no te duchas en un año? 🚿) '3maximao' [2 likes]
+- (¿Y si no te duchas en un año? 🚿) '😮 3 días max. 😂😂😂' [1 likes]
+- (¿Y si toda la humanidad saltara a la vez? 🌍 #shorts) 'Sin traje en el espacio.' [0 likes]
+- (¿Y si la Tierra dejara de girar de golpe? 🌍 #shorts) 'que y si quereis para el proximo' [0 likes]
+- (¿Qué pasa si dejas de beber agua? 💧 #shorts) 'cuanta agua bebes al dia sin mentir' [0 likes]
+- (¿Qué pasa si dejas de dormir? 😵 #shorts) 'cuantas horas duermes tu de verdad' [0 likes]
+
+## The Mad Maybe Lab
+Suscriptores: 18. Videos: 49.
+
+Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados):
+- Why do some truck wheels not touch the road? 🚛 [2026-11-18T23:00]: 1840 vistas, 102% visto, 21 likes, 1 compartidos, +2 subs
+- What if you never slept again? 😵 #shorts [2026-11-12T11:36]: 1367 vistas, 62% visto, 24 likes, 3 compartidos, +4 subs
+- What if you did not shower for a year? 🚿 [2026-11-17T23:00]: 1297 vistas, 68% visto, 9 likes, 0 compartidos, +0 subs
+- What if you fell through a hole in the Earth? 🕳️ #shorts [2026-11-14T14:00]: 1248 vistas, 68% visto, 15 likes, 0 compartidos, +2 subs
+- How long can you last in space with no suit? 🧑‍🚀 #shorts [2026-11-17T14:00]: 1243 vistas, 69% visto, 31 likes, 0 compartidos, +2 subs
+- Why is a 660 ton ball hanging inside this skyscraper? 🏙️ [2026-11-20T14:00]: 1233 vistas, 79% visto, 31 likes, 0 compartidos, +1 subs
+- Why do plane wings bend up at the tip? ✈️ [2026-11-17T14:00]: 1209 vistas, 92% visto, 17 likes, 0 compartidos, +1 subs
+- Why doesn't your car bounce forever after a bump? 🚗 [2026-11-19T14:00]: 1180 vistas, 60% visto, 13 likes, 0 compartidos, +0 subs
+- What if everyone on Earth jumped at once? 🌍 #shorts [2026-11-16T23:00]: 1179 vistas, 71% visto, 15 likes, 0 compartidos, +3 subs
+- What if a dinosaur-killer asteroid hit us today? ☄️ [2026-11-24T14:00]: 1133 vistas, 63% visto, 19 likes, 0 compartidos, +0 subs
+- What if a day on Earth lasted as long as on Venus? 🪐 [2026-11-27T14:00]: 1052 vistas, 109% visto, 15 likes, 0 compartidos, +3 subs
+- Why do bridges have metal teeth in the road? 🌉 [2026-11-21T14:00]: 1040 vistas, 49% visto, 7 likes, 0 compartidos, +0 subs
+- Why are manhole covers always round? 🕳️ [2026-11-21T23:00]: 1031 vistas, 61% visto, 17 likes, 0 compartidos, +0 subs
+- What if you spent 30 days in total darkness? 🌑 [2026-11-18T14:00]: 1018 vistas, 67% visto, 22 likes, 0 compartidos, +2 subs
+- Why do big ships have a giant bulb under the front? 🚢 [2026-11-20T23:00]: 1016 vistas, 69% visto, 8 likes, 0 compartidos, +0 subs
+- What if your heart stopped for 60 seconds? ❤️ [2026-11-27T23:00]: 1013 vistas, 58% visto, 13 likes, 1 compartidos, +1 subs
+- What if every volcano on Earth erupted at once? 🌋 [2026-11-22T14:00]: 1009 vistas, 97% visto, 27 likes, 0 compartidos, +0 subs
+- What if you spent a year in space and your twin didn't? 👯 [2026-11-26T23:00]: 977 vistas, 63% visto, 19 likes, 0 compartidos, +1 subs
+- What if all the ice on Earth melted? 🧊 [2026-11-23T14:00]: 974 vistas, 61% visto, 18 likes, 0 compartidos, +0 subs
+- Why is there gravel under every train track? 🚆 [2026-11-22T23:00]: 969 vistas, 63% visto, 17 likes, 0 compartidos, +0 subs
+- What if you didn't blink for a whole day? 👁️ [2026-11-28T14:00]: 966 vistas, 61% visto, 14 likes, 0 compartidos, +1 subs
+- What if you had hiccups forever? 😖 [2026-11-28T23:00]: 946 vistas, 59% visto, 18 likes, 0 compartidos, +0 subs
+- What if the whole world lost the internet for a day? 📵 #shorts [2026-11-19T23:00]: 943 vistas, 52% visto, 21 likes, 0 compartidos, +1 subs
+- Why does every airplane window have a tiny hole? ✈️ [2026-11-23T23:00]: 613 vistas, 66% visto, 6 likes, 1 compartidos, +0 subs
+- What if your phone weighed as much as the first one from 1983? 📱 [2026-12-01T14:00]: 583 vistas, 46% visto, 6 likes, 0 compartidos, +1 subs
+- What if you stopped feeling pain tomorrow? 🩹 [2026-11-26T14:00]: 426 vistas, 67% visto, 9 likes, 0 compartidos, +0 subs
+- Why do some power lines have giant colored balls? ⚡ [2026-11-24T23:00]: 382 vistas, 46% visto, 9 likes, 0 compartidos, +0 subs
+- What if time ran faster on top of Everest? ⏱️ [2026-11-29T23:00]: 298 vistas, 60% visto, 9 likes, 1 compartidos, +1 subs
+- What if your body dropped to -3 degrees like a squirrel? 🐿️ [2026-11-30T23:00]: 135 vistas, 48% visto, 0 likes, 0 compartidos, +0 subs
+- What if the current that warms Europe stopped? 🌊 [2026-11-30T14:00]: 111 vistas, 48% visto, 2 likes, 0 compartidos, +0 subs
+- What if your body brewed its own alcohol? 🍺 [2026-11-29T14:00]: 76 vistas, 57% visto, 1 likes, 0 compartidos, +0 subs
+- What if your body clock ran on 25 hours? 🌙 [2026-12-01T23:00]: 39 vistas, 50% visto, 1 likes, 0 compartidos, +0 subs
+- What if the Earth suddenly stopped spinning? 🌍 #shorts [2026-11-13T20:00]: 6 vistas, 19% visto, 1 likes, 0 compartidos, +0 subs
+- What if gravity vanished for 5 seconds? 🎈 #shorts [2026-11-16T13:59]: 5 vistas, 77% visto, 1 likes, 0 compartidos, +0 subs
+- What if you stopped drinking water? 💧 #shorts [2026-11-13T14:00]: 5 vistas, 95% visto, 1 likes, 0 compartidos, +0 subs
+- What if the Moon vanished tonight? 🌙 #shorts [2026-11-14T20:00]: 4 vistas, 57% visto, 0 likes, 0 compartidos, +0 subs
+- How long can you hold your breath? 😮‍💨 #shorts [2026-11-15T14:00]: 4 vistas, 45% visto, 1 likes, 0 compartidos, +0 subs
+- What if the Sun went out right now? ☀️ #shorts [2026-11-15T23:00]: 4 vistas, 85% visto, 1 likes, 0 compartidos, +0 subs
+
+Comentarios nuevos: 11
+- (What if you didn't blink for a whole day? 👁️) 'Now I’m manually blinking 😭' [1 likes]
+- (What if your heart stopped for 60 seconds? ❤️) 'would would die😂' [1 likes]
+- (Why do big ships have a giant bulb under the front? 🚢) 'Good but the engine room just took an Iranian missile... \n🚢💥' [0 likes]
+- (What if the whole world lost the internet for a day? 📵 #shorts) 'B for me :D Same as the First Comment' [0 likes]
+- (What if the whole world lost the internet for a day? 📵 #shorts) 'I choose B?' [0 likes]
+- (What if you did not shower for a year? 🚿) 'Mm double' [0 likes]
+- (What if everyone on Earth jumped at once? 🌍 #shorts) 'B' [0 likes]
+- (What if everyone on Earth jumped at once? 🌍 #shorts) 'Billion not million' [1 likes]
+- (What if the Earth suddenly stopped spinning? 🌍 #shorts) 'what if should we do next' [0 likes]
+- (What if you stopped drinking water? 💧 #shorts) 'be honest how much water do you drink a day' [0 likes]
+- (What if you never slept again? 😵 #shorts) 'how many hours do you actually sleep' [0 likes]
