@@ -2,10 +2,6 @@
 
 | Sale (Madrid) | Streamer | Campana | Titulo | Enlace |
 |---|---|---|---|---|
-| Fri 27/11 13:30 | Lacy | Lacy | Lacy's GTA 6 Doesn't Save After 90 Hours! 💀 | https://youtube.com/shorts/94FbPvs-mVc |
-| Fri 27/11 15:00 | Boeshi | Boeshi | Boeshi Tries A Plane Trick And Fails The Mission! 💀 | https://youtube.com/shorts/-9euqaGULe8 |
-| Fri 27/11 16:30 | AsianJeff | AsianJeff | AsianJeff Loses All His Money In GTA 6! 💀 | https://youtube.com/shorts/046kin422E4 |
-| Fri 27/11 18:00 | N3on | - | N3on Gets Caught By Lucia In GTA 6! 😭 | https://youtube.com/shorts/QKlutx7gV1o |
 | Fri 27/11 19:30 | Lacy | Lacy | Lacy Rescues A Stranger From The Cops In GTA 6! 😭 | https://youtube.com/shorts/yvc6wJJA5y0 |
 | Sat 28/11 12:00 | N3on | - | N3on Steals A Jet And Escapes The Cops In GTA 6! 😱 | https://youtube.com/shorts/uhc8bkg5_xs |
 | Sat 28/11 13:30 | Lacy | Lacy | Lacy Gets Caught By Lucia In A Nightclub! 😭 | https://youtube.com/shorts/MuEDPdLrZVg |
@@ -42,3 +38,7 @@
 | Sat 05/12 13:30 | Lacy | Lacy | Lacy Asks Real Hairdressers To Rate His Haircut! 😭 | https://youtube.com/shorts/FxJ0k4QcfJQ |
 | Sat 05/12 15:00 | Boeshi | Boeshi | Boeshi Sends Lucia Flying Through The Windshield! 😭 | https://youtube.com/shorts/Jr001bPHK8g |
 | Sat 05/12 16:30 | Kai Cenat | Kai Cenat | Kai Cenat Jumps A Bridge And Loses All The Money! 💀 | https://youtube.com/shorts/R8r-c6s57fI |
+| Sun 06/12 12:00 | Boeshi | Boeshi | Boeshi's Car Gets Swapped For A Tiny Beetle! 😭 | https://youtube.com/shorts/bXdiKkaxjiU |
+| Sun 06/12 13:30 | AsianJeff | AsianJeff | AsianJeff Watches Lucia's Mom Turn Her In! 😭 | https://youtube.com/shorts/Gnw-kR0RLF4 |
+| Sun 06/12 15:00 | Boeshi | Boeshi | Boeshi Gets Taken Out By A Dog And Loses His Car! 💀 | https://youtube.com/shorts/CqCnREa8RrU |
+| Sun 06/12 16:30 | AsianJeff | AsianJeff | AsianJeff's Heist Plan Falls Apart In Seconds! 💀 | https://youtube.com/shorts/sauq6xjKtHU |
