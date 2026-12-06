@@ -2,9 +2,6 @@
 
 | Sale (Madrid) | Streamer | Campana | Titulo | Enlace |
 |---|---|---|---|---|
-| Fri 27/11 19:30 | Lacy | Lacy | Lacy Rescues A Stranger From The Cops In GTA 6! 😭 | https://youtube.com/shorts/yvc6wJJA5y0 |
-| Sat 28/11 12:00 | N3on | - | N3on Steals A Jet And Escapes The Cops In GTA 6! 😱 | https://youtube.com/shorts/uhc8bkg5_xs |
-| Sat 28/11 13:30 | Lacy | Lacy | Lacy Gets Caught By Lucia In A Nightclub! 😭 | https://youtube.com/shorts/MuEDPdLrZVg |
 | Sat 28/11 15:00 | Kai Cenat | Kai Cenat | Kai Cenat Reacts To The Final Scene Of GTA 6! 😱 | https://youtube.com/shorts/UmUT7_uRl0I |
 | Sat 28/11 16:30 | AsianJeff | AsianJeff | AsianJeff Buys A Necklace And Plans To Cheat! 💀 | https://youtube.com/shorts/MXY4rxWagHA |
 | Sun 29/11 12:00 | N3on | - | N3on's Workout Turns Into A Wrestling Challenge! 😭 | https://youtube.com/shorts/pRRigwMs_zU |
@@ -42,3 +39,6 @@
 | Sun 06/12 13:30 | AsianJeff | AsianJeff | AsianJeff Watches Lucia's Mom Turn Her In! 😭 | https://youtube.com/shorts/Gnw-kR0RLF4 |
 | Sun 06/12 15:00 | Boeshi | Boeshi | Boeshi Gets Taken Out By A Dog And Loses His Car! 💀 | https://youtube.com/shorts/CqCnREa8RrU |
 | Sun 06/12 16:30 | AsianJeff | AsianJeff | AsianJeff's Heist Plan Falls Apart In Seconds! 💀 | https://youtube.com/shorts/sauq6xjKtHU |
+| Mon 07/12 12:00 | Lacy | Lacy | Lacy Mourns Marlon And Then Marlon Shows Up! 😱 | https://youtube.com/shorts/sAC-G4kPVWU |
+| Mon 07/12 13:30 | Kai Cenat | Kai Cenat | Kai Cenat Tries To Lose The Cops In GTA 6! 😭 | https://youtube.com/shorts/zKq1melRH58 |
+| Mon 07/12 15:00 | Boeshi | Boeshi | Boeshi Misses The Ladder And Finds A Phone Glitch! 😭 | https://youtube.com/shorts/tvtrEjh_BZE |
