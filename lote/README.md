@@ -58,10 +58,10 @@
 
 > **HISTORIAS SIN BLANCA: FORMATO DE SERIE POR PARTES Y MUCHA MAS VARIEDAD (OBLIGATORIO desde el lote del 8/12, decision del dueno 6/12).**
 > El dueno estudio una serie de TikTok que le engancho entera (formato, no historia: nunca copiar tramas ni personajes de nadie y todo
-> pasa por originalidad). Se aplica a los DOS largos de HSB de cada semana (3D, `largos3d/`), salvo lo de las partes:
-> 1. **Prueba de partes (2 semanas, comparar hacia el 21/12):** el PRIMER largo HSB de la cola de la semana lleva `"partes": true` y
->    NO lleva anzuelos `_sN_`; el lote corta el largo en Shorts verticales `hisNNN_pN_en` (titulo arriba, el video en una ventana,
->    "Part N" y la palabra dicha en grande debajo) y los programa en las horas de los anzuelos. El SEGUNDO largo sigue con sus 7 anzuelos.
+> pasa por originalidad). Se aplica a los DOS largos de HSB de cada semana (3D, `largos3d/`):
+> 1. **Partes en TODOS los largos HSB (decision del dueno 6/12 22:24):** los DOS largos HSB de la semana llevan `"partes": true` y
+>    NO llevan anzuelos `_sN_`; el lote corta cada largo en Shorts verticales `hisNNN_pN_en` (titulo arriba, el video en una ventana,
+>    "Part N" y la palabra dicha en grande debajo) y los programa en las horas de los anzuelos.
 >    Para que cada parte funcione sola: capitulos (`"capitulo"`) de **2:00-2:50 como mucho** (una parte nunca pasa de 2:55; si un
 >    capitulo es mas largo se corta por escenas), la **primera frase de cada capitulo repite el gancho** en una frase (quien, que le
 >    pasa, que esta en juego) y **cada capitulo acaba a medias** (pregunta o giro sin resolver). Esta excepcion anula, solo para estas
@@ -151,7 +151,7 @@
 >   en la segunda. Abrir con un dato ("There is a 660 ton ball...", "30 days in total darkness...") pierde el 17-20 % en el gancho;
 >   abrir con la pregunta, el 4-8 %. 30-35 s. Cierre en bucle.
 > - **Historias Sin Blanca:** historias CERRADAS en un solo Short de **20-25 s** (premisa, giro y final que enlaza con el inicio).
->   Prohibido "Part N", "Parte N" y series por partes en Shorts, salvo la prueba de partes de arriba (las Part 1 se quedaron en 3-8 vistas y las ultimas partes en 31-37 % visto).
+>   Prohibido "Part N", "Parte N" y series por partes en Shorts, salvo las partes de los largos HSB de arriba (las Part 1 se quedaron en 3-8 vistas y las ultimas partes en 31-37 % visto).
 >   Bucles temporales, cuentas atras y poderes funcionan (938-1.143 vistas, 80-87 % visto los de 22-33 s).
 >   Los anzuelos de los largos tambien son autoconclusivos (20-30 s) y mantienen su plano `outro` FULL STORY, que dura poco.
 >   Los de HSB se cuentan por escenas como el largo (1-3 sitios con `rotulo`, `marcador` que cambia, un `inserto` o `cartel`); los del
