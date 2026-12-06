@@ -20,10 +20,11 @@
 > | Y si en ingles (`ysiNNN`, `"idiomas": ["en"]`) | **14** | The Mad Maybe Lab (en), con temas DISTINTOS a los del Laboratorio | `episodios/` + `lote/cola_auto.json` |
 > | Toni "Day N" (`epNNN`, solo en) | **14** | Broke Toons | `episodios/` + `lote/cola_auto.json` |
 > | Largos del Laboratorio (`labNNN_es`) | **2** (lunes y viernes 18:00) con **3 anzuelos** cada uno | Laboratorio | `largos/` + `lote/cola_largos.json` |
-> | Largos de Historias Sin Blanca (`hisNNN_en`) | **2** (lunes y viernes 17:00) con **7 anzuelos** cada uno | Historias Sin Blanca | `historias/` + `lote/cola_largos.json` |
+> | Largos de Historias Sin Blanca (`hisNNN_en`) | **2** (lunes y viernes 17:00) en **7 partes** cada uno + 3 anzuelos de reserva | Historias Sin Blanca | `historias/` + `lote/cola_largos.json` |
 >
-> - Los Shorts de Historias Sin Blanca son SOLO sus anzuelos (historias cerradas de 20-30 s que se entienden sin el largo, ver mas abajo):
->   7 por largo = 14 por semana = 2 al dia. `lote/config.json` (`largos.his.anzuelos`) tiene ya las 7 horas; un anzuelo que no exista se salta.
+> - Los Shorts de Historias Sin Blanca son SOLO las partes de sus largos: 7 por largo = 14 por semana = 2 al dia, en las 7 horas de
+>   `lote/config.json` (`largos.his.anzuelos`). Si un largo sale con menos partes, ese hueco lo ocupa uno de sus anzuelos de reserva
+>   (historias cerradas de 20-30 s, ver mas abajo) para no perder el ritmo diario.
 > - El Laboratorio recibe 14 Y si + 6 anzuelos de sus largos (algun dia sale un tercero: esta bien).
 > - Antes de elegir ids, mira la rama `listos` (`gh api repos/Kstr0o/shorts-auto/git/trees/listos`): ahi hay ids que no estan en `episodios/`.
 >   La deuda y el dia de Toni siguen al ultimo `epNNN_en.json` de `listos`.
@@ -60,9 +61,11 @@
 > El dueno estudio una serie de TikTok que le engancho entera (formato, no historia: nunca copiar tramas ni personajes de nadie y todo
 > pasa por originalidad). Se aplica a los DOS largos de HSB de cada semana (3D, `largos3d/`):
 > 1. **Partes en TODOS los largos HSB (decision del dueno 6/12 22:24):** los DOS largos HSB de la semana llevan `"partes": true` y
->    NO llevan anzuelos `_sN_`; el lote corta cada largo en Shorts verticales `hisNNN_pN_en` (titulo arriba, el video en una ventana,
->    "Part N" y la palabra dicha en grande debajo) y los programa en las horas de los anzuelos.
->    Para que cada parte funcione sola: capitulos (`"capitulo"`) de **2:00-2:50 como mucho** (una parte nunca pasa de 2:55; si un
+>    el lote corta cada largo en Shorts verticales `hisNNN_pN_en` (titulo arriba, el video en una ventana, "Part N" y la palabra dicha
+>    en grande debajo) y los programa en las 7 horas de los anzuelos (2 Shorts al dia). Por eso cada largo tiene **exactamente 7 capitulos**
+>    de ~2:00-2:20 (14-16 min en total). Ademas lleva **3 anzuelos de reserva** (`_s1_` a `_s3_`, autoconclusivos como siempre): solo se
+>    suben si el largo sale con menos de 7 partes, en el hueco de la parte que falte.
+>    Para que cada parte funcione sola: capitulos (`"capitulo"`) de **2:50 como mucho** (una parte nunca pasa de 2:55; si un
 >    capitulo es mas largo se corta por escenas), la **primera frase de cada capitulo repite el gancho** en una frase (quien, que le
 >    pasa, que esta en juego) y **cada capitulo acaba a medias** (pregunta o giro sin resolver). Esta excepcion anula, solo para estas
 >    partes, el "Prohibido Part N" de mas abajo.
@@ -206,7 +209,7 @@
 > (`largos/labNNN_es.json`, 1.850-2.100 palabras, 14-16 min) cada uno con sus **3 Shorts anzuelo** (`largos/labNNN_s1_es.json`, `_s2_`, `_s3_`)
 > siguiendo `largos/LEEME.md`, valida con `python3 motor/largo_mapas.py --validar largos/labNNN_*.json` si puedes ejecutar python,
 > y anade los dos ids (`"labNNN"`) a `lote/cola_largos.json`. Es parte de la tarea, no opcional.
-> Igual con **dos largos de Historias Sin Blanca** (ingles, 2.200-2.500 palabras, 14-16 min) con sus **7 anzuelos** (`_s1_` a `_s7_`) y, si hace falta, planos nuevos:
+> Igual con **dos largos de Historias Sin Blanca** (ingles, 2.200-2.500 palabras, 14-16 min) en **7 capitulos** con `"partes": true` y **3 anzuelos de reserva** (`_s1_` a `_s3_`) (ver el bloque de partes de arriba) y, si hace falta, planos nuevos:
 > `historias/hisNNN_en.json`, `historias/hisNNN_s1_en.json`... y `historias/hisNNN.js`, siguiendo `historias/LEEME.md`;
 > valida con `python3 motor/historia.py historias/hisNNN_*.json` y anade los dos ids a `lote/cola_largos.json`.
 
