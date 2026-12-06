@@ -106,7 +106,7 @@ Los 19 últimos (desde `bano`) están en `decorados2.js` (6/12).
 - `"luz"` en la escena (se mueve alrededor del primer personaje): `parpadeo` (bombilla que falla), `tele`, `fuego`, `sirena`
   (rojo y azul), `fiesta` (tres focos de colores que giran), `foco` (un cenital solo para él, el resto a oscuras), `relampago`,
   `neon`, `velas`.
-- `"clima"`: `lluvia`, `tormenta` (lluvia + relámpagos), `nieve`, `niebla`, `polvo`, `hojas`, `estrellas` (destellos mágicos).
+- `"clima"`: `lluvia`, `tormenta` (lluvia + relámpagos), `nieve`, `niebla`, `polvo`, `hojas`. En los interiores no llueve, ni nieva ni caen hojas (avisa `validar`); `tormenta` dentro solo trae los relámpagos por la ventana.
 - Animaciones encima de la imagen:
   - `"panel": {"titulo": "Night", "de": 1, "a": 99, "extra": "Years ahead", "extra_de": 0, "extra_a": 990000, "extra_sufijo": "YRS",
     "insignia": "Tonight"}`: panel que salta en el centro y cuenta del `de` al `a` (con barra de progreso). Suena un pop.

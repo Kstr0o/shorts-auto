@@ -35,7 +35,7 @@ const dec = n => { if (!FAB[n]) throw new Error('decorado desconocido: ' + n); r
 // ---- del guion a la linea de tiempo: cada escena dura lo que su frase (o su `dur`, o lo que diga la voz) y se trocea en planos de 2-3 s
 const VEL = 0.34;   // segundos por palabra mientras no haya voz
 const LUCES = ['parpadeo', 'tele', 'fuego', 'sirena', 'fiesta', 'foco', 'relampago', 'neon', 'velas'];
-const CLIMAS = ['lluvia', 'tormenta', 'nieve', 'niebla', 'polvo', 'hojas', 'estrellas'];
+const CLIMAS = ['lluvia', 'tormenta', 'nieve', 'niebla', 'polvo', 'hojas'], DE_FUERA = ['lluvia', 'nieve', 'hojas'];   // en un interior no llueve: la tormenta solo se ve en los relampagos
 const SIMBOLOS = ['?', '!', 'zzz', 'corazon', 'x', 'estrella', 'idea', 'sudor', 'enfado', 'musica'];
 const TRANSICIONES = ['barrido', 'flash', 'negro', 'zoom', 'rebobinar', 'avance'];
 let acum = 0, ultima = '';
@@ -74,6 +74,7 @@ guion.escenas.forEach((e, i) => {
   if (!P.HORAS[e.hora || 'noche']) window.avisos.push(`escena ${i + 1}: hora desconocida "${e.hora}"`);
   if (!P.ANIMOS[e.animo || 'neutro']) window.avisos.push(`escena ${i + 1}: animo desconocido "${e.animo}"`);
   if (e.luz && !LUCES.includes(e.luz)) window.avisos.push(`escena ${i + 1}: luz desconocida "${e.luz}" (hay: ${LUCES.join(', ')})`);
+  if (DE_FUERA.includes(e.clima) && s.userData.interior) window.avisos.push(`escena ${i + 1}: "${e.clima}" en ${e.sitio}, que es un interior (dentro no llueve ni nieva; usa "tormenta" para ver solo los relampagos)`);
   if (e.clima && !CLIMAS.includes(e.clima)) window.avisos.push(`escena ${i + 1}: clima desconocido "${e.clima}" (hay: ${CLIMAS.join(', ')})`);
   if (e.simbolo && !SIMBOLOS.includes(e.simbolo)) window.avisos.push(`escena ${i + 1}: simbolo desconocido "${e.simbolo}" (hay: ${SIMBOLOS.join(', ')})`);
   if (e.transicion && !TRANSICIONES.includes(e.transicion)) window.avisos.push(`escena ${i + 1}: transicion desconocida "${e.transicion}" (hay: ${TRANSICIONES.join(', ')})`);
@@ -183,9 +184,10 @@ function luces(s, e, t) {
   }
   return 0;
 }
-function clima(t, tipo, destello) {
+function clima(t, tipo, destello, interior) {
   // lluvia, nieve, niebla... pintados encima de la imagen, en pantalla
   const g = g2; g.save();
+  if ((tipo === 'lluvia' || tipo === 'tormenta' || tipo === 'nieve' || tipo === 'hojas') && interior) tipo = '';   // dentro de un edificio: nada cae del techo
   if (tipo === 'lluvia' || tipo === 'tormenta') {
     g.fillStyle = 'rgba(16,24,44,.18)'; g.fillRect(0, 0, W, H); g.strokeStyle = 'rgba(205,225,255,.5)'; g.lineWidth = 2.2; g.beginPath();
     for (let i = 0; i < 170; i++) { const v = 1500 + azar(i) * 900, yy = (azar(i + 500) * H + t * v) % (H + 80) - 40, xx = (azar(i + 900) * W * 1.2 - yy * 0.18 + W * 0.1) % W; g.moveTo(xx, yy); g.lineTo(xx - 9, yy + 44); }
@@ -195,7 +197,7 @@ function clima(t, tipo, destello) {
     for (let i = 0; i < 150; i++) { const r = 2 + azar(i) * 5, yy = (azar(i + 300) * H + t * (60 + r * 22)) % (H + 20) - 10, xx = (azar(i + 700) * W + Math.sin(t * 1.3 + i) * 24 + W) % W; g.globalAlpha = 0.5 + r / 14; g.beginPath(); g.arc(xx, yy, r, 0, 7); g.fill(); }
   } else if (tipo === 'niebla') {
     for (let k = 0; k < 3; k++) { const yy = H * (0.45 + k * 0.2), dx = ((t * (18 + k * 9)) % W), gr = g.createLinearGradient(0, yy - 160, 0, yy + 160); gr.addColorStop(0, 'rgba(230,236,245,0)'); gr.addColorStop(0.5, `rgba(230,236,245,${0.22 + k * 0.06})`); gr.addColorStop(1, 'rgba(230,236,245,0)'); g.fillStyle = gr; g.fillRect(-W + dx, yy - 160, W * 3, 320); }
-  } else if (tipo === 'polvo' || tipo === 'estrellas') {
+  } else if (tipo === 'polvo') {
     g.globalCompositeOperation = 'lighter';
     for (let i = 0; i < 70; i++) { const xx = (azar(i) * W + Math.sin(t * 0.4 + i) * 40 + W) % W, yy = (azar(i + 40) * H - t * (8 + azar(i + 80) * 14) + H * 4) % H, a = 0.25 + 0.6 * Math.abs(Math.sin(t * 2 + i)), r = tipo === 'polvo' ? 2 + azar(i + 9) * 3 : 4 + azar(i + 9) * 7;
       g.fillStyle = tipo === 'polvo' ? `rgba(255,220,160,${a * 0.6})` : `rgba(220,240,255,${a})`;
@@ -304,7 +306,7 @@ window.pintar = (t, limpio = false) => {
   const tt = t - p.e._ini, zoom = p.e.transicion === 'zoom' && tt < 0.4 ? 1 + 0.18 * (1 - suave(tt / 0.4)) : 1, tiembla = (p.e.transicion === 'rebobinar' || p.e.transicion === 'avance') ? (azar(Math.floor(t * 20)) - 0.5) * 14 : 0;
   g2.filter = `saturate(${s.userData.grado.sat * (tiembla ? 0.6 : 1)})`; g2.drawImage(renderer.domElement, W * (1 - zoom) / 2 + tiembla, H * (1 - zoom) / 2, W * zoom, H * zoom); g2.filter = 'none';
   if (zoom !== 1 && cab) cab = [W / 2 + (cab[0] - W / 2) * zoom, H / 2 + (cab[1] - H / 2) * zoom];
-  if (p.e.clima) clima(t, p.e.clima, destello);
+  if (p.e.clima) clima(t, p.e.clima, destello, s.userData.interior);
   else if (destello) clima(t, '', destello);
   acabado(s.userData.grado); if (!limpio) { encima(t, p.e, cab); rotulos(t, p.e); }
   return lienzo.toDataURL('image/jpeg', 0.93);
