@@ -13,7 +13,7 @@ import re
 import sys
 
 PPM = {'lab': 132, 'his': 157}          # palabras por minuto medidas (Jorge y voz de HSB)
-MIN_OBJ = {'lab': (14, 16), 'his': (14, 16)}   # minutos objetivo de los largos
+MIN_OBJ = {'lab': (14, 16), 'his': (9, 11)}    # minutos objetivo de los largos (HSB: 4 partes de 2:15-2:45)
 MAX_SEG_ESCENA = {'lab': 9, 'his': 6}     # segundos como mucho en la misma escena/plano
 MIN_DISTINTOS = {'lab': 7, 'his': 16}     # tipos de escena/plano distintos en el video
 MAX_CUOTA = {'lab': 0.28, 'his': 0.25}    # ningun tipo puede pasar de esta parte de las escenas
