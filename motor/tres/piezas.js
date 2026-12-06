@@ -36,7 +36,9 @@ export function escenario(o = {}) {
   u.hemi = new THREE.HemisphereLight('#ffffff', '#333333', 1); s.add(u.hemi);
   const d = new THREE.DirectionalLight('#ffffff', 1); d.castShadow = true; d.shadow.mapSize.set(2048, 2048);
   const k = o.sombra || 14; Object.assign(d.shadow.camera, {left: -k, right: k, top: k, bottom: -k, near: 0.5, far: 120}); d.shadow.bias = -0.0015;
-  s.add(d); u.sol = d; u.interior = !!o.interior; u.f = 1; u.ventanas = []; u.cristales = []; u.emis = []; u.bancos = [];
+  s.add(d); u.sol = d;
+  const c = new THREE.DirectionalLight('#ffffff', 0.6); c.position.set(0, 18, -40); s.add(c); u.contra = c;   // contraluz: recorta a los personajes del fondo
+  u.interior = !!o.interior; u.f = 1; u.ventanas = []; u.cristales = []; u.emis = []; u.bancos = [];
   return s;
 }
 
@@ -45,7 +47,11 @@ export const HORAS = {
   dia:   {cielo: ['#4f9fe0', '#a9d8ff', '#e6f5ff'], hemi: ['#ffffff', '#c8d2dc', 1.75], sol: ['#fff3d8', 1.5, [0.45, 1, 0.6]], niebla: '#d4e9f8', f: 0.12, cristal: '#cfeaff'},
   tarde: {cielo: ['#5a4a94', '#f0865a', '#ffd9a0'], hemi: ['#ffd2b0', '#7a5a60', 1.35], sol: ['#ffac64', 1.7, [-0.9, 0.42, 0.5]], niebla: '#f2b890', f: 0.55, cristal: '#ffb46a'},
   noche: {cielo: ['#070a20', '#1a1c4a', '#3a2a5a'], hemi: ['#8f9ee0', '#221c34', 0.85], sol: ['#a9b8ff', 0.5, [-0.5, 1, -0.4]], niebla: '#171a3c', f: 1, cristal: '#161a3a'},
+  amanecer:  {cielo: ['#7a8ad8', '#f6a8b8', '#ffe0a8'], hemi: ['#ffe0e8', '#6a5a78', 1.4], sol: ['#ffc8a0', 1.6, [0.95, 0.3, 0.4]], niebla: '#f4c8c8', f: 0.4, cristal: '#ffd0c0', contra: ['#ff9a8a', 1.1]},
+  madrugada: {cielo: ['#0a1a3a', '#1f4a7a', '#4a8ab0'], hemi: ['#9ac8f0', '#1a2a40', 1.0], sol: ['#bfe0ff', 0.7, [0.3, 0.8, -0.6]], niebla: '#28507a', f: 0.8, cristal: '#30608a', contra: ['#7ad0ff', 0.9]},
 };
+// el contraluz de cada hora (color e intensidad) si no lo dice la hora
+const CONTRA = {dia: ['#fff4e0', 0.45], tarde: ['#ff9a5a', 1.0], noche: ['#7a8aff', 0.75]};
 // k: cuanta luz; tinte: color que se mezcla encima; sat: saturacion; vin: fuerza de la vineta; cerca: la niebla se acerca
 export const ANIMOS = {
   neutro:   {k: 1, tinte: null, sat: 1, vin: 0.4},
@@ -54,6 +60,13 @@ export const ANIMOS = {
   tension:  {k: 0.8, tinte: ['#ff2a14', 0.2], sat: 1.1, vin: 0.75, cerca: 0.8},
   misterio: {k: 0.82, tinte: ['#3048e0', 0.2], sat: 0.9, vin: 0.65, cerca: 0.7},
   triste:   {k: 0.85, tinte: ['#5a7a9a', 0.2], sat: 0.55, vin: 0.55},
+  asombro:  {k: 1.08, tinte: ['#7a5aff', 0.16], sat: 1.25, vin: 0.3, contra: ['#9af2ff', 1.4]},
+  fiesta:   {k: 1.0, tinte: ['#ff3ab0', 0.14], sat: 1.35, vin: 0.35, contra: ['#ff5ad0', 1.4]},
+  frio:     {k: 0.95, tinte: ['#9ad4ff', 0.2], sat: 0.7, vin: 0.4, contra: ['#cfeaff', 1.0], cerca: 0.85},
+  terror:   {k: 0.6, tinte: ['#1a6a3a', 0.24], sat: 0.6, vin: 0.9, contra: ['#4af08a', 0.9], cerca: 0.55},
+  epico:    {k: 1.12, tinte: ['#ffb030', 0.18], sat: 1.2, vin: 0.5, contra: ['#ffd27a', 1.8]},
+  sueno:    {k: 1.05, tinte: ['#ffb0d8', 0.18], sat: 0.95, vin: 0.25, contra: ['#ffd0f0', 1.0], cerca: 0.75},
+  alerta:   {k: 0.85, tinte: ['#ff1a1a', 0.26], sat: 1.15, vin: 0.7, contra: ['#ff3a2a', 1.2]},
 };
 export const _cielos = {};
 export function ambientar(s, hora = 'noche', animo = 'neutro') {
@@ -62,14 +75,16 @@ export function ambientar(s, hora = 'noche', animo = 'neutro') {
   u.n0 ??= s.fog.near; u.n1 ??= s.fog.far; s.fog.color.set(h.niebla); s.fog.near = u.n0 * (a.cerca || 1); s.fog.far = u.n1 * (a.cerca || 1);
   u.hemi.color.set(h.hemi[0]); u.hemi.groundColor.set(h.hemi[1]); u.hemi.intensity = h.hemi[2] * a.k * (u.interior && hora === 'noche' ? 0.8 : 1);
   u.sol.color.set(h.sol[0]); u.sol.intensity = h.sol[1] * a.k * (u.interior ? 0.7 : 1); u.sol.position.set(h.sol[2][0] * 40, h.sol[2][1] * 40, h.sol[2][2] * 40);
+  const ct = a.contra || h.contra || CONTRA[hora]; u.contra.color.set(ct[0]); u.contra.intensity = ct[1];
   u.f = h.f;
   s.traverse(o => {
     if (o.isPointLight) { o.userData.k ??= o.intensity; o.intensity = o.userData.k * h.f; }
     else if ((o.isSprite || o.userData.haz) && !o.userData.fijo) { o.userData.op ??= o.material.opacity; o.material.opacity = o.userData.op * (0.25 + 0.75 * h.f); }
   });
-  u.ventanas.forEach(v => { v.material.map = v.userData.tex[hora]; });
+  const hb = {amanecer: 'tarde', madrugada: 'noche'}[hora] || hora;   // ventanas y luces encendidas: la hora base mas parecida
+  u.ventanas.forEach(v => { v.material.map = v.userData.tex[hb]; });
   u.cristales.forEach(m => m.color.set(h.cristal));
-  u.emis.forEach(m => { m.emissiveIntensity = 0.6 * (hora === 'noche' ? 1 : hora === 'tarde' ? 0.45 : 0); });
+  u.emis.forEach(m => { m.emissiveIntensity = 0.6 * (hb === 'noche' ? 1 : hb === 'tarde' ? 0.45 : 0); });
   u.bancos.forEach(b => b.material.color.set(h.niebla));
   u.grado = a;
 }

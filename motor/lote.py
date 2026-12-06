@@ -9,6 +9,8 @@ largos/<id>_s1_es.json, _s2_, _s3_. Van en el dia y la hora de config.json "larg
 y solo se suben cuando el largo ya esta subido (su descripcion puede llevar {enlace_largo}). Listas para la matriz: lote/render_largos.json (motor de mapas) y lote/render_historias.json (estudio privado, Historias Sin Blanca).
 Motor 3D (motor/tres): si existe largos3d/<video>.json (largo o anzuelo) o largos3d/<episodio>.json (Short diario en dos idiomas),
 ese video se hace en 3D y va a lote/render_3d.json; lo demas sigue igual.
+Serie por partes (prueba HSB): un largo 3D con "partes": true no lleva anzuelos; su render deja <id>_pN_<idioma> (motor/tres/partes.py)
+y aqui se reservan sus horas con tipo 'parte'.
 
 Variables: CUOTA_SUBIDAS_DIA (20: 4 canales x 2 Shorts + largos; el limite real de la API es 100 al dia, 1 unidad por subida), YT_* (claves), DIR_LISTOS (rama listos, por defecto ./listos).
 Originalidad: un episodio o largo solo entra si lote/originalidad.json lo da por "unico" (motor/originalidad.py).
@@ -144,6 +146,23 @@ def plan_largos(cfg, pl, ocup, margen, avisos):
                 pl['videos'].append({'video': vid, 'canal': canal, 'publishAt': iso(cuando), 'estado': 'pendiente', 'tipo': 'largo'})
                 ocup[canal].append(cuando)
                 nuevos.append((motor, vid))
+                if en3d and json.load(open(ruta, encoding='utf-8')).get('partes'):
+                    # serie por partes (prueba HSB desde el 8/12): el render del largo deja <id>_pN_<idioma>; van en las horas de
+                    # los anzuelos (y una mas al dia siguiente) en lugar de los anzuelos. Las que no salgan se dan por 'sin_parte'.
+                    horas = c.get('anzuelos', [])
+                    horas = horas + ([{'dias': horas[-1]['dias'] + 1, 'hora': horas[1]['hora']}] if len(horas) > 1 else [])
+                    for n, a in enumerate(horas, 1):
+                        hh, mm = map(int, a['hora'].split(':'))
+                        h = dt.datetime.combine(fecha + dt.timedelta(days=a['dias']), dt.time(hh, mm), MAD)
+                        if h <= cuando:
+                            h = cuando + dt.timedelta(hours=3 * n)
+                        while any(abs(o - h) < margen for o in ocup[canal]):
+                            h += margen
+                        pl['videos'].append({'video': f'{lid}_p{n}_{c["idioma"]}', 'canal': canal, 'publishAt': iso(h),
+                                             'estado': 'pendiente', 'tipo': 'parte', 'largo': vid})
+                        ocup[canal].append(h)
+                    hechos += 1
+                    break
                 for n, a in enumerate(c.get('anzuelos', []), 1):
                     sid = f'{lid}_s{n}_{c["idioma"]}'
                     rs = os.path.join(carpeta, sid + '.json')
@@ -310,6 +329,10 @@ def subir():
             with open(mp4, 'wb') as f:
                 for parte in sorted(glob.glob(mp4 + '.part*')):
                     f.write(open(parte, 'rb').read())
+        if not os.path.exists(mp4) and v.get('tipo') == 'parte':
+            v['estado'] = 'sin_parte'   # el largo salio con menos partes que huecos reservados
+            print('no hay esa parte (el largo salio con menos):', v['video'])
+            continue
         if not os.path.exists(mp4):
             print('falta el mp4 en listos:', v['video'])
             continue

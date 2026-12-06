@@ -75,6 +75,47 @@ Coste medido (4 núcleos, 1080p): unos 0,46 s por fotograma, es decir, unos 14 s
 | `clase` | general, pizarra, pupitres | pizarra, profe, pupitre, pupitre2, fondo, puerta | |
 | `laboratorio` | general, mesa, pantalla | mesa, delante, pantalla, pizarra, taburete | `pantalla: "#color"` |
 | `parque` | general, camino, alta | banco, banco2, camino, arbol, fuente | |
+| `bano` | general, espejo, ducha | lavabo, espejo, ducha, puerta, centro | |
+| `metro` | general, anden, vias | borde, banco, banco2, columna, lejos | `tren: false \| "parado"` |
+| `azotea` | general, borde, alta | borde, sofa, puerta, centro, deposito | |
+| `bosque` | general, camino, bajo | camino, tronco, tocon, lejos, claro | (luciérnagas solas) |
+| `costa` | general, mar, palmera | toalla, sombrilla, orilla, arena, palmera | (olas solas) |
+| `coche` | general, conductor, carretera | conductor, copiloto | `parado: true`, `vel` |
+| `ascensor` | general, techo, botones | centro, fondo, botones, esquina | `planta`, `sube` (plantas/s) |
+| `gimnasio` | general, cinta, pesas | cinta, cinta2, banco, espejo, centro | |
+| `aeropuerto` | general, pista, panel | asiento, asiento2, cristal, panel, maleta | `avion: "quieto"` |
+| `biblioteca` | general, mesa, pasillo | mesa, mesa2, frente, estante, pasillo | |
+| `fiesta` | general, dj, pista | pista, pista2, pista3, dj, barra | (pista y focos se mueven solos) |
+| `desierto` | general, horizonte, bajo | centro, cactus, lejos, roca | |
+| `nieve` | general, cabana, montana | centro, cabana, muneco, lejos | |
+| `espacio` | general, planeta, lado | borde, centro, pared, flota | |
+| `callejon` | general, alta, fondo | centro, contenedor, cajas, fondo, pared | |
+| `pasillo` | general, taquilla, fondo | centro, taquilla, taquilla2, fondo, lejos | |
+| `sotano` | general, escalera, cajas | centro, cajas, caldera, escalera | `apagon: true` |
+| `interrogatorio` | general, espejo, mesa | silla, frente, espejo, puerta | |
+| `campamento` | general, fuego, tienda | tronco, tronco2, tienda, lejos | (fuego se mueve solo) |
+
+Los 19 últimos (desde `bano`) están en `decorados2.js` (6/12).
+
+## Luz, clima y animaciones encima (6/12, formato de series de HSB)
+
+- `hora`: además de `dia`, `tarde` y `noche`, **`amanecer`** (rosa y dorado, sol bajo) y **`madrugada`** (hora azul).
+- `animo`: además de los seis de siempre, **`asombro`** (violeta y cian), **`fiesta`** (magenta), **`frio`**, **`terror`** (verde
+  oscuro, viñeta fuerte), **`epico`** (dorado), **`sueno`** (rosa suave) y **`alerta`** (rojo). Cada hora y ánimo trae su
+  **contraluz** (recorta a los personajes del fondo). La música sigue al ánimo (asombro → asombro, fiesta → animado, épico → épico...).
+- `"luz"` en la escena (se mueve alrededor del primer personaje): `parpadeo` (bombilla que falla), `tele`, `fuego`, `sirena`
+  (rojo y azul), `fiesta` (tres focos de colores que giran), `foco` (un cenital solo para él, el resto a oscuras), `relampago`,
+  `neon`, `velas`.
+- `"clima"`: `lluvia`, `tormenta` (lluvia + relámpagos), `nieve`, `niebla`, `polvo`, `hojas`. En los interiores no llueve, ni nieva ni caen hojas (avisa `validar`); `tormenta` dentro solo trae los relámpagos por la ventana.
+- Animaciones encima de la imagen:
+  - `"panel": {"titulo": "Night", "de": 1, "a": 99, "extra": "Years ahead", "extra_de": 0, "extra_a": 990000, "extra_sufijo": "YRS",
+    "insignia": "Tonight"}`: panel que salta en el centro y cuenta del `de` al `a` (con barra de progreso). Suena un pop.
+  - `"etiquetas": ["Larger eyes", "Tall"]`: pastillas que entran una a una (lo que cambia, lo que se ve).
+  - `"simbolo"` encima de la cabeza del primer personaje: `?`, `!`, `zzz`, `corazon`, `x`, `estrella`, `idea`, `sudor`,
+    `enfado`, `musica`. `"burbuja": "texto corto"`: bocadillo de pensamiento. `"anillo": true`: aro que se va llenando alrededor de la cabeza.
+  - `"transicion"` al entrar en la escena: `barrido`, `flash`, `negro`, `zoom` (golpe de cámara), `rebobinar` y `avance`
+    (rayas de cinta + insignia REWIND / FAST FORWARD durante toda la escena: para saltos atrás y adelante en el tiempo).
+- `"partes": true` en un largo: además del largo salen sus partes verticales `<id>_pN_<idioma>` (ver `partes.py`).
 | `llanura` | aerea, lado, frente, cenital | centro, colina, filaA, filaB | `suelo`: barro, arena, nieve |
 | `muralla` | general, puerta, almena, aerea | puerta, almena, almena2, campo, dentro | `puerta: "abierta"`, `caballo: z`, `caballoVel` |
 | `desfiladero` | general, aerea, paso, mar | muro, roca, paso, orilla | |
