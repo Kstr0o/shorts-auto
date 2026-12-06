@@ -111,7 +111,7 @@ jobs:
         id: ${{ fromJSON(needs.lista.outputs.ids) }}
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q numpy pillow
       - uses: actions/download-artifact@v4
         with:
           name: voz-${{ matrix.id }}

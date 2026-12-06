@@ -56,6 +56,31 @@
 > - Sonido (dueno 29/11): efectos repetidos pocos y espaciados; muchas flechas o golpes seguidos cansan.
 > - Cuando se acaben las listas, se vuelve a proponer temas como siempre, en el mismo estilo (batallas reales en el Laboratorio).
 
+> **HISTORIAS SIN BLANCA: FORMATO DE SERIE POR PARTES Y MUCHA MAS VARIEDAD (OBLIGATORIO desde el lote del 8/12, decision del dueno 6/12).**
+> El dueno estudio una serie de TikTok que le engancho entera (formato, no historia: nunca copiar tramas ni personajes de nadie y todo
+> pasa por originalidad). Se aplica a los DOS largos de HSB de cada semana (3D, `largos3d/`), salvo lo de las partes:
+> 1. **Prueba de partes (2 semanas, comparar hacia el 21/12):** el PRIMER largo HSB de la cola de la semana lleva `"partes": true` y
+>    NO lleva anzuelos `_sN_`; el lote corta el largo en Shorts verticales `hisNNN_pN_en` (titulo arriba, el video en una ventana,
+>    "Part N" y la palabra dicha en grande debajo) y los programa en las horas de los anzuelos. El SEGUNDO largo sigue con sus 7 anzuelos.
+>    Para que cada parte funcione sola: capitulos (`"capitulo"`) de **2:00-2:50 como mucho** (una parte nunca pasa de 2:55; si un
+>    capitulo es mas largo se corta por escenas), la **primera frase de cada capitulo repite el gancho** en una frase (quien, que le
+>    pasa, que esta en juego) y **cada capitulo acaba a medias** (pregunta o giro sin resolver). Esta excepcion anula, solo para estas
+>    partes, el "Prohibido Part N" de mas abajo.
+> 2. **Arranque por el final:** los primeros 15-25 s cuentan el momento mas fuerte de la historia (cerca del climax) y luego
+>    "let's rewind to..." con `"transicion": "rebobinar"` y un `panel` que cuenta hacia atras hasta el dia/noche 1.
+> 3. **Contador que salta:** cada salto de tiempo lleva `panel` (cuenta del valor anterior al nuevo) y, si pasan varios de golpe,
+>    `"transicion": "avance"`. El chip del `hud` sigue arriba.
+> 4. **Datos reales dentro de la ficcion:** 1-2 por capitulo ("and here's the crazy part: this is real..."), comprobados y explicados
+>    con una escena literal (`etiquetas` con lo que cambia). Hacen creible la premisa imposible.
+> 5. **Muchisimos sitios y ambientes:** hay 32 sitios de historia (los 13 de siempre + 19 nuevos: bano, metro, azotea, bosque, costa,
+>    coche, ascensor, gimnasio, aeropuerto, biblioteca, fiesta, desierto, nieve, espacio, callejon, pasillo, sotano, interrogatorio,
+>    campamento). Por largo: **al menos 14 sitios distintos**, **las 5 horas** si la historia lo permite (dia, tarde, noche, amanecer,
+>    madrugada) y al menos 4, **6+ animos** de los 13, **4+ tipos de `luz`** y **3+ `clima`**. Cada parte/capitulo con sitios y
+>    personajes secundarios nuevos; 1-2 personajes (el prota y un amigo fijo que reacciona) se repiten en todos.
+> 6. **Animaciones del formato:** cada 20-40 s algo que salta encima: `simbolo` (?, !, zzz, corazon, idea...), `etiquetas`, `burbuja`,
+>    `anillo`, `panel`, y `transicion` (barrido, flash, zoom) al cambiar de sitio. Formato completo en `motor/tres/LEEME.md`.
+> 7. El monigote de siempre se queda (le gusta al dueno). Cierre igual que hasta ahora (ultimo giro o pregunta abierta, sin despedida).
+
 > **LARGOS MAS LARGOS Y MUCHO MAS ENTRETENIDOS (OBLIGATORIO desde el lote del 24/11, decision del dueno).**
 > Los largos pasan de ~11 a **14-16 min** (mas horas de visualizacion por vista y mas anuncios), pero SOLO si son mucho mas
 > entretenidos: mejores escenas, mas variadas, personajes con vida y cambios de ritmo constantes. Datos nuestros: el largo de HSB
@@ -126,7 +151,7 @@
 >   en la segunda. Abrir con un dato ("There is a 660 ton ball...", "30 days in total darkness...") pierde el 17-20 % en el gancho;
 >   abrir con la pregunta, el 4-8 %. 30-35 s. Cierre en bucle.
 > - **Historias Sin Blanca:** historias CERRADAS en un solo Short de **20-25 s** (premisa, giro y final que enlaza con el inicio).
->   Prohibido "Part N", "Parte N" y series por partes en Shorts (las Part 1 se quedaron en 3-8 vistas y las ultimas partes en 31-37 % visto).
+>   Prohibido "Part N", "Parte N" y series por partes en Shorts, salvo la prueba de partes de arriba (las Part 1 se quedaron en 3-8 vistas y las ultimas partes en 31-37 % visto).
 >   Bucles temporales, cuentas atras y poderes funcionan (938-1.143 vistas, 80-87 % visto los de 22-33 s).
 >   Los anzuelos de los largos tambien son autoconclusivos (20-30 s) y mantienen su plano `outro` FULL STORY, que dura poco.
 >   Los de HSB se cuentan por escenas como el largo (1-3 sitios con `rotulo`, `marcador` que cambia, un `inserto` o `cartel`); los del
@@ -311,9 +336,11 @@ pasa por originalidad igual y todas las reglas de guion de este documento (ganch
 - **Formato:** `motor/tres/LEEME.md` (tabla de sitios, camaras y marcas). Largo: `largos3d/hisNNN_en.json` o `largos3d/labNNN_es.json`;
   anzuelos `largos3d/hisNNN_s1_en.json`... con `"formato": "vertical"`; Short diario `largos3d/epNNN.json` con los dos idiomas.
 - **Sitios por canal:** Historias Sin Blanca y Broke Toons: dormitorio, salon, cocina, oficina, calle, cafeteria, tienda, hospital, clase,
-  parque, puente, ciudad. Laboratorio y Mad Maybe: llanura, muralla, desfiladero, playa, plaza (con `tropas` y `flechas`), laboratorio, clase
+  parque, puente, ciudad y los 19 nuevos (bano, metro, azotea, bosque, costa, coche, ascensor, gimnasio, aeropuerto, biblioteca, fiesta,
+  desierto, nieve, espacio, callejon, pasillo, sotano, interrogatorio, campamento). Laboratorio y Mad Maybe: llanura, muralla, desfiladero, playa, plaza (con `tropas` y `flechas`), laboratorio, clase
   y ciudad. Si el largo pide un sitio que no hay, se escribe en `largos3d/<id>.js` (**3-5 sitios propios por largo como mucho**).
-- **Cada escena:** `sitio`, `hora` (dia, tarde, noche) y `animo` (neutro, alegre, calido, tension, misterio, triste) **segun lo que pasa**:
+- **Cada escena:** `sitio`, `hora` (dia, tarde, noche, amanecer, madrugada) y `animo` (neutro, alegre, calido, tension, misterio, triste,
+  asombro, fiesta, frio, terror, epico, sueno, alerta) **segun lo que pasa**; ademas `luz`, `clima` y animaciones (ver `motor/tres/LEEME.md`):
   oscuro solo en tension o misterio, y que cambien a lo largo del video (pedido del dueno). `quien` con pose, objeto y cara
   **literales a la frase**. Una frase por escena (6-9 s como mucho); 8-12 sitios distintos por largo.
 - **Comprobar antes de dar el guion por bueno:** `cd motor/tres && npm i && VOZ3D=sin python3 montar3d.py voz <id> && python3 montar3d.py validar`

@@ -16,8 +16,9 @@ import numpy as np
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 import sonido  # noqa: E402
 
-DE_ANIMO = {'neutro': 'curioso', 'alegre': 'jugueton', 'calido': 'calido', 'tension': 'tension', 'misterio': 'misterio', 'triste': 'triste'}
-OSCUROS = ('tension', 'misterio')
+DE_ANIMO = {'neutro': 'curioso', 'alegre': 'jugueton', 'calido': 'calido', 'tension': 'tension', 'misterio': 'misterio', 'triste': 'triste',
+            'asombro': 'asombro', 'fiesta': 'animado', 'frio': 'calma', 'terror': 'tension', 'epico': 'epico', 'sueno': 'calma', 'alerta': 'tension'}
+OSCUROS = ('tension', 'misterio', 'terror', 'alerta')
 HUECO = 4.0
 
 
@@ -35,7 +36,7 @@ def plan(escenas):
         entra = ant is not None and e.get('animo') in OSCUROS and ant.get('animo') not in OSCUROS
         if e.get('silencio'):
             silencios.append(t)
-        if e.get('sfx') == 'pop':
+        if e.get('sfx') == 'pop' or (not e.get('sfx') and (e.get('panel') or e.get('simbolo'))):   # el panel y los simbolos saltan con un pop
             pops.append(round(t, 2))
         elif e.get('sfx') == 'golpe' or (entra and t - ultimo >= HUECO):
             golpes.append(round(t, 2))
