@@ -20,10 +20,11 @@
 > | Y si en ingles (`ysiNNN`, `"idiomas": ["en"]`) | **14** | The Mad Maybe Lab (en), con temas DISTINTOS a los del Laboratorio | `episodios/` + `lote/cola_auto.json` |
 > | Toni "Day N" (`epNNN`, solo en) | **14** | Broke Toons | `episodios/` + `lote/cola_auto.json` |
 > | Largos del Laboratorio (`labNNN_es`) | **2** (lunes y viernes 18:00) con **3 anzuelos** cada uno | Laboratorio | `largos/` + `lote/cola_largos.json` |
-> | Largos de Historias Sin Blanca (`hisNNN_en`) | **2** (lunes y viernes 17:00) con **7 anzuelos** cada uno | Historias Sin Blanca | `historias/` + `lote/cola_largos.json` |
+> | Largos de Historias Sin Blanca (`hisNNN_en`) | **4** (lunes, miercoles, viernes y domingo 17:00) en **4 partes** cada uno + 2 anzuelos de reserva | Historias Sin Blanca | `historias/` + `lote/cola_largos.json` |
 >
-> - Los Shorts de Historias Sin Blanca son SOLO sus anzuelos (historias cerradas de 20-30 s que se entienden sin el largo, ver mas abajo):
->   7 por largo = 14 por semana = 2 al dia. `lote/config.json` (`largos.his.anzuelos`) tiene ya las 7 horas; un anzuelo que no exista se salta.
+> - Los Shorts de Historias Sin Blanca son SOLO las partes de sus largos: 4 por largo = 16 por semana = 2-3 al dia, en las 4 horas de
+>   `lote/config.json` (`largos.his.anzuelos`). Si un largo sale con menos partes, ese hueco lo ocupa uno de sus anzuelos de reserva
+>   (historias cerradas de 20-30 s, ver mas abajo) para no perder el ritmo diario.
 > - El Laboratorio recibe 14 Y si + 6 anzuelos de sus largos (algun dia sale un tercero: esta bien).
 > - Antes de elegir ids, mira la rama `listos` (`gh api repos/Kstr0o/shorts-auto/git/trees/listos`): ahi hay ids que no estan en `episodios/`.
 >   La deuda y el dia de Toni siguen al ultimo `epNNN_en.json` de `listos`.
@@ -58,11 +59,13 @@
 
 > **HISTORIAS SIN BLANCA: FORMATO DE SERIE POR PARTES Y MUCHA MAS VARIEDAD (OBLIGATORIO desde el lote del 8/12, decision del dueno 6/12).**
 > El dueno estudio una serie de TikTok que le engancho entera (formato, no historia: nunca copiar tramas ni personajes de nadie y todo
-> pasa por originalidad). Se aplica a los DOS largos de HSB de cada semana (3D, `largos3d/`), salvo lo de las partes:
-> 1. **Prueba de partes (2 semanas, comparar hacia el 21/12):** el PRIMER largo HSB de la cola de la semana lleva `"partes": true` y
->    NO lleva anzuelos `_sN_`; el lote corta el largo en Shorts verticales `hisNNN_pN_en` (titulo arriba, el video en una ventana,
->    "Part N" y la palabra dicha en grande debajo) y los programa en las horas de los anzuelos. El SEGUNDO largo sigue con sus 7 anzuelos.
->    Para que cada parte funcione sola: capitulos (`"capitulo"`) de **2:00-2:50 como mucho** (una parte nunca pasa de 2:55; si un
+> pasa por originalidad). Se aplica a los CUATRO largos de HSB de cada semana (3D, `largos3d/`):
+> 1. **Partes en TODOS los largos HSB (decision del dueno 6/12 22:24; 4 largos por semana desde las 22:26):** los CUATRO largos HSB llevan `"partes": true` y
+>    el lote corta cada largo en Shorts verticales `hisNNN_pN_en` (titulo arriba, el video en una ventana, "Part N" y la palabra dicha
+>    en grande debajo) y los programa en las 4 horas de los anzuelos. Por eso cada largo tiene **exactamente 4 capitulos**
+>    de ~2:15-2:45 (9-11 min en total, ~1.450-1.700 palabras). Ademas lleva **2 anzuelos de reserva** (`_s1_` y `_s2_`, autoconclusivos como siempre): solo se
+>    suben si el largo sale con menos de 4 partes, en el hueco de la parte que falte.
+>    Para que cada parte funcione sola: capitulos (`"capitulo"`) de **2:50 como mucho** (una parte nunca pasa de 2:55; si un
 >    capitulo es mas largo se corta por escenas), la **primera frase de cada capitulo repite el gancho** en una frase (quien, que le
 >    pasa, que esta en juego) y **cada capitulo acaba a medias** (pregunta o giro sin resolver). Esta excepcion anula, solo para estas
 >    partes, el "Prohibido Part N" de mas abajo.
@@ -82,7 +85,7 @@
 > 7. El monigote de siempre se queda (le gusta al dueno). Cierre igual que hasta ahora (ultimo giro o pregunta abierta, sin despedida).
 
 > **LARGOS MAS LARGOS Y MUCHO MAS ENTRETENIDOS (OBLIGATORIO desde el lote del 24/11, decision del dueno).**
-> Los largos pasan de ~11 a **14-16 min** (mas horas de visualizacion por vista y mas anuncios), pero SOLO si son mucho mas
+> Los largos pasan de ~11 a **14-16 min** (salvo HSB: 9-11 min en 4 partes, ver arriba) (mas horas de visualizacion por vista y mas anuncios), pero SOLO si son mucho mas
 > entretenidos: mejores escenas, mas variadas, personajes con vida y cambios de ritmo constantes. Datos nuestros: el largo de HSB
 > se vio al 26 % y el del Laboratorio al 45 %; lab002 cambiaba de escena cada 13 s de media (30 % tarjetas de texto) y his008
 > tenia un 36 % de primeros planos de cara. Eso es lo que hay que romper. Mismo nicho siempre.
@@ -151,7 +154,7 @@
 >   en la segunda. Abrir con un dato ("There is a 660 ton ball...", "30 days in total darkness...") pierde el 17-20 % en el gancho;
 >   abrir con la pregunta, el 4-8 %. 30-35 s. Cierre en bucle.
 > - **Historias Sin Blanca:** historias CERRADAS en un solo Short de **20-25 s** (premisa, giro y final que enlaza con el inicio).
->   Prohibido "Part N", "Parte N" y series por partes en Shorts, salvo la prueba de partes de arriba (las Part 1 se quedaron en 3-8 vistas y las ultimas partes en 31-37 % visto).
+>   Prohibido "Part N", "Parte N" y series por partes en Shorts, salvo las partes de los largos HSB de arriba (las Part 1 se quedaron en 3-8 vistas y las ultimas partes en 31-37 % visto).
 >   Bucles temporales, cuentas atras y poderes funcionan (938-1.143 vistas, 80-87 % visto los de 22-33 s).
 >   Los anzuelos de los largos tambien son autoconclusivos (20-30 s) y mantienen su plano `outro` FULL STORY, que dura poco.
 >   Los de HSB se cuentan por escenas como el largo (1-3 sitios con `rotulo`, `marcador` que cambia, un `inserto` o `cartel`); los del
@@ -206,9 +209,9 @@
 > (`largos/labNNN_es.json`, 1.850-2.100 palabras, 14-16 min) cada uno con sus **3 Shorts anzuelo** (`largos/labNNN_s1_es.json`, `_s2_`, `_s3_`)
 > siguiendo `largos/LEEME.md`, valida con `python3 motor/largo_mapas.py --validar largos/labNNN_*.json` si puedes ejecutar python,
 > y anade los dos ids (`"labNNN"`) a `lote/cola_largos.json`. Es parte de la tarea, no opcional.
-> Igual con **dos largos de Historias Sin Blanca** (ingles, 2.200-2.500 palabras, 14-16 min) con sus **7 anzuelos** (`_s1_` a `_s7_`) y, si hace falta, planos nuevos:
+> Igual con **CUATRO largos de Historias Sin Blanca** (ingles, ~1.450-1.700 palabras, 9-11 min) en **4 capitulos** con `"partes": true` y **2 anzuelos de reserva** (`_s1_` y `_s2_`) (ver el bloque de partes de arriba) y, si hace falta, planos nuevos:
 > `historias/hisNNN_en.json`, `historias/hisNNN_s1_en.json`... y `historias/hisNNN.js`, siguiendo `historias/LEEME.md`;
-> valida con `python3 motor/historia.py historias/hisNNN_*.json` y anade los dos ids a `lote/cola_largos.json`.
+> valida con `python3 motor/historia.py historias/hisNNN_*.json` y anade los cuatro ids a `lote/cola_largos.json`.
 
 ## Senales de los canales (antes de elegir temas, idea del dueno 23/11)
 
@@ -316,7 +319,7 @@ Flujo (sin portatil, sin tokens salvo la sesion de guiones):
    deja los mp4 en la rama `listos` y sube con `publishAt` hasta el tope de cuota.
 3. **`subir_plan.yml` (diario 09:30 Madrid):** sube lo que falte, tope `CUOTA_SUBIDAS_DIA` (variable del repo; 20 por defecto: 4 canales x 2 Shorts + largos. Limite real de la API: 100 al dia, 1 unidad por subida).
 
-Largos: `lote.py plan` los coloca primero (config `largos`: lunes y viernes, 17:00 HSB y 18:00 Laboratorio) y los anzuelos despues
+Largos: `lote.py plan` los coloca primero (config `largos`: HSB lunes, miercoles, viernes y domingo 17:00; Laboratorio lunes y viernes 18:00) y los anzuelos despues
 (el mismo dia por la noche y los dos dias siguientes); `lote.py subir` no sube un anzuelo hasta que su largo esta subido y le pone el enlace.
 Los mp4 de mas de 100 MB van a `listos` en trozos `.partNN` y se unen al subir.
 
