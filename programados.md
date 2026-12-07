@@ -2,9 +2,6 @@
 
 | Sale (Madrid) | Streamer | Campana | Titulo | Enlace |
 |---|---|---|---|---|
-| Sat 28/11 15:00 | Kai Cenat | Kai Cenat | Kai Cenat Reacts To The Final Scene Of GTA 6! 😱 | https://youtube.com/shorts/UmUT7_uRl0I |
-| Sat 28/11 16:30 | AsianJeff | AsianJeff | AsianJeff Buys A Necklace And Plans To Cheat! 💀 | https://youtube.com/shorts/MXY4rxWagHA |
-| Sun 29/11 12:00 | N3on | - | N3on's Workout Turns Into A Wrestling Challenge! 😭 | https://youtube.com/shorts/pRRigwMs_zU |
 | Sun 29/11 13:30 | Kai Cenat | Kai Cenat | Kai Cenat Can't Believe That Was A Wall In GTA 6! 😭 | https://youtube.com/shorts/m_c6Abbe4uc |
 | Sun 29/11 15:00 | Lacy | Lacy | Lacy Offers To Restart His 90 Hour Game For One Fan! 💀 | https://youtube.com/shorts/X_eabHYMvUA |
 | Sun 29/11 16:30 | AsianJeff | AsianJeff | AsianJeff Goes From Fortnite To Fixing Sinks! 😭 | https://youtube.com/shorts/YJpqcs7FoqI |
@@ -42,3 +39,6 @@
 | Mon 07/12 12:00 | Lacy | Lacy | Lacy Mourns Marlon And Then Marlon Shows Up! 😱 | https://youtube.com/shorts/sAC-G4kPVWU |
 | Mon 07/12 13:30 | Kai Cenat | Kai Cenat | Kai Cenat Tries To Lose The Cops In GTA 6! 😭 | https://youtube.com/shorts/zKq1melRH58 |
 | Mon 07/12 15:00 | Boeshi | Boeshi | Boeshi Misses The Ladder And Finds A Phone Glitch! 😭 | https://youtube.com/shorts/tvtrEjh_BZE |
+| Tue 08/12 12:00 | Lacy | Lacy | Lacy Pays A Random Viewer's Rent For A Whole Year! 😱 | https://youtube.com/shorts/t1yHa6M1l5w |
+| Tue 08/12 13:30 | Boeshi | Boeshi | Boeshi Crashes Mid Chase But Still Loses The Cops! 😭 | https://youtube.com/shorts/u2IERUIeS6A |
+| Tue 08/12 15:00 | Boeshi | Boeshi | Boeshi Thought He Won The Shootout In GTA 6! 💀 | https://youtube.com/shorts/4PP37AzKLS0 |
