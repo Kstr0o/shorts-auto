@@ -60,7 +60,7 @@ Comentarios nuevos: 8
 - (Cuando te quedan 4€ y dicen "pagamos a medias" 💀 #shorts) 'a quien le ha pasado esto con sus amigos' [0 likes]
 
 ## Broke Toons
-Suscriptores: 15. Videos: 52.
+Suscriptores: 16. Videos: 52.
 
 Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados):
 - Day 2 of 100 to become a millionaire: selling a COURSE 🤑 #shorts [2026-11-13T20:00]: 1271 vistas, 58% visto, 26 likes, 0 compartidos, +2 subs
