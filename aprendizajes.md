@@ -89,3 +89,38 @@ Suscriptores: 107 (Laboratorio 64, Historias Sin Blanca 18, Mad Maybe 16, Broke 
 ### Monetizacion
 
 107 de 1.000 subs y unas 97.100 de 10 M vistas (20 M desde el 1/2/2027). Al ritmo actual (+27 subs a la semana) faltan unas 33 semanas para los subs. Las vistas siguen muy lejos.
+
+## Semana 30/11-6/12/2026 (datos por API del 7/12)
+
+Suscriptores: 129 (Laboratorio 72 +8, Historias Sin Blanca 24 +6, Mad Maybe 18 +2, Broke Toons 15 +6), +22 en la semana. Vistas de los videos de la semana: unas 24.500 (la anterior unas 30.000). Acumuladas: unas 122.100.
+
+| Tipo | Videos | Mediana 24 h | Media 48 h | % visto | Likes/100 | Subs | Comentarios |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Lab Y si | 13 | 883 | 709 | 52 | 1,2 | 3 | 2 |
+| Lab mapas/reparto | 3 | 160 | 205 | 47 | 1,0 | 0 | 0 |
+| MM what if (30/11-3/12) | 7 | 255 | 505 | 45 | 1,2 | 1 | 0 |
+| MM what if (4-6/12) | 6 | 46 | 176 | 77 | 0,8 | 0 | 0 |
+| BT Dia N EN (30/11-3/12) | 8 | 80 | 209 | 58 | 1,1 | 6 | 9 |
+| BT Dia N EN (4-6/12) | 6 | 718 | 536 | 75 | 1,0 | 1 | 0 |
+| HSB historias EN (23-25 s) | 14 | 60 | 278 | 54 | 2,0 | 7 | 0 |
+| Largos (HSB 2, Lab 1) | 3 | 0-24 | | 2-8 | | 0 | 0 |
+
+### Conclusiones
+
+- Laboratorio sigue estable (mediana 883). Los mapas de reparto caen a ~160 en 3 videos (la semana pasada 1.025).
+- Mad Maybe se hunde desde el 4/12 (mediana 46). Las parejas ES/EN vuelven a separarse: desde el 3/12 la version ES arranca (~1.000) y la EN no (17-289). Los temas separados ES/EN (PR #93) aun no se notan porque la cola ya estaba hecha.
+- Broke Toons se recupera al final de la semana: Dia 35-39 entre 463 y 946, con 75 % visto. No hace falta cambiar de tipo.
+- HSB: siguen saliendo historias de 23-25 s (no se aplico la vuelta a ~30 s). Mediana 60, con 3 aciertos (1.057, 1.008, 710) de premisa familiar o de identidad.
+- Franjas: en ingles la mejor franja depende del canal: Mad Maybe 15:00 (515) frente a 00:00 (98); Broke Toons 00:00 (340) frente a 15:00 (172). HSB 12:00 (209) y 20:00 (536) frente a 19:00 (16). Lab 20:30 (883) y 13:00 (658) frente a 16:30 (156).
+- Pruebas aun sin hacer: "When you" en BT, "Why your" en MM, historias de ~30 s en HSB.
+
+### Cambios propuestos
+
+1. Broke Toons: seguir con Dia N (decision del 7/12); "When you" solo como prueba de 2 videos, sin sustituir.
+2. Mad Maybe: temas propios en ingles (PR #93) y publicar en 15:00; vigilar si la EN sigue sin arrancar la proxima semana.
+3. HSB: aplicar ya las historias de ~30 s con premisa familiar o de identidad; quitar la franja de 19:00 en favor de 12:00/20:00.
+4. Laboratorio: mapas de reparto a 1 por semana hasta tener otra semana de datos; quitar la franja de 16:30.
+
+### Monetizacion
+
+129 de 1.000 subs y unas 122.100 de 10 M vistas (20 M desde el 1/2/2027). Al ritmo actual (+22 subs a la semana) faltan unas 40 semanas para los subs.
