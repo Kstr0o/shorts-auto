@@ -1,26 +1,97 @@
-{"fecha": "2026-12-06", "creado": "2026-12-06T20:23:05Z", "fuente": "claude", "clips": [
- {"id": "lacy_2950170688_17535", "key": "lacy", "inicio": 17557.7, "fin": 17593.0,
-  "titulo": "Lacy Mourns Marlon And Then Marlon Shows Up! 😱",
-  "texto_arriba": "THEY THINK THEIR FRIEND IS GONE",
-  "acciones": [{"t": 20.5, "texto": "WHO'S THAT?"}, {"t": 28.5, "texto": "NOT MARLON"}],
-  "descripcion": "Lacy and the crew say goodbye to Marlon in GTA 6, until someone walks in claiming to be him.",
-  "tags": ["GTA6", "Lacy", "Marlon", "GTA 6 RP", "Streamer"], "claves": ["MARLON", "GONE", "NOT MARLON"],
-  "color": "#00E5FF", "picante": false, "nota": 8, "gancho": "Always be remembered, Marlon.",
-  "origen": "https://www.twitch.tv/videos/2950170688?t=4h52m37s"},
- {"id": "kaicenat_2936683310_20455", "key": "kaicenat", "inicio": 20479.3, "fin": 20500.0,
-  "titulo": "Kai Cenat Tries To Lose The Cops In GTA 6! 😭",
-  "texto_arriba": "HE'S ON THE RUN FROM THE COPS",
-  "acciones": [{"t": 1.5, "texto": "NO WAY"}],
-  "descripcion": "Kai Cenat is running from the police in GTA 6 and can't believe what happens next.",
-  "tags": ["GTA6", "Kai Cenat", "Police Chase", "Streamer"], "claves": ["COPS", "NO WAY", "CAR"],
-  "color": "#FF3B30", "picante": false, "nota": 7, "gancho": "No bro.",
-  "origen": "https://www.twitch.tv/kaicenat/clip/IgnorantKnottyWitchBleedPurple-1v1wY-MlLEkhOEHT"},
- {"id": "boeshi_2947773233_9073", "key": "boeshi", "inicio": 9089.6, "fin": 9117.0,
-  "titulo": "Boeshi Misses The Ladder And Finds A Phone Glitch! 😭",
-  "texto_arriba": "HE JUST HAD TO GO DOWN A LADDER",
-  "acciones": [{"t": 9.0, "texto": "MISSES LADDER"}, {"t": 23.0, "texto": "PHONE GLITCH"}],
-  "descripcion": "Boeshi tries to climb down a ladder in GTA 6, misses it completely and finds an infinite phone glitch.",
-  "tags": ["GTA6", "Boeshi", "Glitch", "Streamer"], "claves": ["LADDER", "PHONE", "GLITCH"],
-  "color": "#FFD400", "picante": false, "nota": 6, "gancho": "Boeshi, I have to go whenever you got time.",
-  "origen": "https://www.twitch.tv/darealboeshi/clip/SlipperyRefinedBaconKeyboardCat-f0F--6u_p7DI_xeK"}
-]}
+{
+ "fecha": "2026-12-07",
+ "creado": "2026-12-07T20:16:41Z",
+ "fuente": "claude",
+ "clips": [
+  {
+   "id": "lacy_2951415949_855",
+   "key": "lacy",
+   "inicio": 873.0,
+   "fin": 913.9,
+   "titulo": "Lacy Pays A Random Viewer's Rent For A Whole Year! 😱",
+   "texto_arriba": "HE PAYS A VIEWER'S RENT FOR A YEAR",
+   "acciones": [
+    {
+     "t": 22.0,
+     "texto": "PICKS WINNER"
+    }
+   ],
+   "descripcion": "Inspired by Clix paying a dad's rent, Lacy picks one random viewer from chat and covers their rent for the entire year.",
+   "tags": [
+    "GTA6",
+    "Lacy",
+    "Twitch",
+    "Streamer"
+   ],
+   "claves": [
+    "RENT",
+    "WHOLE YEAR",
+    "VIEWER"
+   ],
+   "color": "#00E5FF",
+   "picante": false,
+   "nota": 8,
+   "gancho": "wait actually w clicks, you know what, right now i'll pick one person in the chat",
+   "origen": "https://www.twitch.tv/videos/2951415949?t=0h14m33s"
+  },
+  {
+   "id": "boeshi_2945981026_7825",
+   "key": "boeshi",
+   "inicio": 7839.2,
+   "fin": 7876.5,
+   "titulo": "Boeshi Crashes Mid Chase But Still Loses The Cops! 😭",
+   "texto_arriba": "HE CRASHES IN THE MIDDLE OF A CHASE",
+   "acciones": [
+    {
+     "t": 0.5,
+     "texto": "CRASH"
+    },
+    {
+     "t": 22.5,
+     "texto": "COPS LOST"
+    }
+   ],
+   "descripcion": "Boeshi crashes with Lucia during a police chase and is sure it's over, then somehow the cops lose them on foot.",
+   "tags": [
+    "GTA6",
+    "Boeshi",
+    "Lucia",
+    "GTA 6"
+   ],
+   "claves": [
+    "CRASHES",
+    "IT'S OVER",
+    "LOSES THE COPS"
+   ],
+   "color": "#FFD400",
+   "picante": false,
+   "nota": 7,
+   "gancho": "I should not have hit the freaking...",
+   "origen": "https://www.twitch.tv/darealboeshi/clip/PlayfulOilyCaribouCoolStoryBob-5o4zSP2FqMcMbS67"
+  },
+  {
+   "id": "boeshi_2945080971_4495",
+   "key": "boeshi",
+   "inicio": 4538.7,
+   "fin": 4567.0,
+   "titulo": "Boeshi Thought He Won The Shootout In GTA 6! 💀",
+   "texto_arriba": "HE HAS NO HEALS LEFT",
+   "acciones": [],
+   "descripcion": "Boeshi thinks the fight is over with no heals left, then more enemies show up.",
+   "tags": [
+    "GTA6",
+    "Boeshi",
+    "GTA 6"
+   ],
+   "claves": [
+    "NO HEALS",
+    "SHOOTOUT"
+   ],
+   "color": "#FF3B30",
+   "picante": false,
+   "nota": 6,
+   "gancho": "If I had yours I would have died, come on, where are they",
+   "origen": "https://www.twitch.tv/darealboeshi/clip/FreezingSmellyStinkbugTheTarFu-UkajCYR7dVs9AHII"
+  }
+ ]
+}
