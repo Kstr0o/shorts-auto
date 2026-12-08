@@ -12,6 +12,13 @@
 > comprobacion de originalidad lo compara tambien con los videos del otro canal y, si falta, lo deja en "cubierto". Los ysi sin `idiomas` (antiguos, es + en)
 > ya no entran en el plan. Lo ya subido no se toca.
 >
+> **4NQ1N GAMES ENTRA EN EL LOTE (decision del dueno 8/12).** El mismo martes, despues de los guiones de aqui, se escriben
+> las historias del canal 4NQ1n Games (Shorts de muñecos de bloques en ingles) en el repo **Kstr0o/roblox-videos**:
+> **7 por semana** (1 al dia; pasa a 14 cuando el dueno lo diga). El procedimiento completo esta en `LOTE.md` de ese repo
+> (skill de historias en `skill/`, lecciones en `lab/lessons.md`, cola en `cola.json`). Su render y su subida los hace
+> el workflow `lote.yml` de roblox-videos el miercoles a las 06:00, a la misma hora que este lote. Nada de Roblox se
+> promociona en los otros canales.
+>
 > **Objetivo: 2 Shorts al dia en cada uno de los 4 canales + 4 largos por semana.** Cada martes, de primeras, se escribe:
 >
 > | Que | Cuantos | Canal(es) | Donde |
