@@ -192,6 +192,21 @@
 >   (`contador`, `barra`) y, si se puede, con el prota viviendolo al lado.
 > - Comprobar: `python3 motor/literal.py episodios/ysiNNN.json` (sin IA) hasta **0 avisos**, igual que `ritmo.py`.
 >
+> **Y SI EN 3D CON BLENDER (decision del dueno 8/12, desde el lote del 8/12):** una parte de los Y si de los dos Laboratorios sale en 3D de verdad
+> (metal, cristal, luz) pintado con Blender en GitHub. Como se escribe, todo en `motor/blender/LEEME.md`; lo minimo:
+> - **Cuantos:** esta semana **6 en total** (3 de The Mad Maybe Lab, sus "Why...?" de objetos, y 3 del Laboratorio). Nunca mas de **12 por lote**
+>   (cada uno ocupa 20 maquinas unos 40 min y el lote no se publica hasta que acaban). El resto de Y si, como siempre en 2D. Las cantidades del lote no cambian.
+> - **Solo temas que cuente un mecanismo de la biblioteca** (`python3 motor/blender/validar.py` los lista con sus acciones): `cerradura`
+>   (como abre una llave, por que no abre otra, cuantas combinaciones), `engranajes` (fuerza contra velocidad, relojes, bicis, cajas de cambios),
+>   `bombilla` (por que da luz, por que se funde, calor del filamento), `planeta` (la Tierra, la Luna, el dia y la noche, alejarse en el espacio).
+>   El tema sigue pasando por la originalidad y la cuota como cualquier otro; si un tema no encaja en un mecanismo, va en 2D.
+> - **Formato:** el episodio es un Y si normal (un solo idioma en `idiomas`, gancho, cierre en bucle, mismas reglas) mas
+>   `"blender": {"mecanismo": "cerradura"}` en la raiz y, en CADA escena, `"b3d": "<accion>"` (o `{"accion": "...", ...opciones}`), que es lo que
+>   se ve en 3D en esa frase. Las `capas` se escriben igual que siempre: son el **plan B en 2D** si Blender falla, y de ellas solo salen encima
+>   del 3D los rotulos (`cartel`, `chip`, `contador`, `texto`), asi que la pregunta para comentar y los datos siguen en `cartel`/`contador`.
+> - **Comprobar:** `python3 motor/blender/validar.py episodios/ysiNNN.json` sin errores, ademas de `literal.py` y `ritmo.py`.
+>   `motor/lote.py plan` los manda solos a `blender3d.yml`; si alguno falla, sale en 2D con sus capas y el lote sigue.
+>
 > **Broke Toons (Toni):** cada escena con la pose, el sitio y el objeto de lo que pasa en la frase (Toni comiendo, pagando, mirando el movil
 > con la factura...), no Toni de pie hablando delante de un fondo.
 > **Historias Sin Blanca (largos y anzuelos):** la `escena` y sus personajes hacen lo que dice la linea; los `inserto` ensenan el objeto exacto
