@@ -1,0 +1,419 @@
+{
+ "n": 900,
+ "serie": "ysi",
+ "idiomas": [
+  "en"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "curioso",
+ "musica": "curioso",
+ "titulo": {
+  "es": "¿Por qué tu llave solo abre tu puerta? 🔑",
+  "en": "Why does your key only open your own door? 🔑"
+ },
+ "descripcion": {
+  "en": "Inside a pin tumbler lock, split pins block the cylinder until the right key lifts every split to the same line.\n\nScience explainer.\n\n#howitworks #engineering"
+ },
+ "tags": {
+  "en": [
+   "how a lock works",
+   "pin tumbler lock",
+   "how keys work",
+   "engineering"
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 420,
+     "y": 1400,
+     "brazo": "agarra",
+     "lleva": "🔑",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🚪",
+     "x": 800,
+     "y": 1000,
+     "tam": 300,
+     "anim": "quieto"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "ONLY YOURS?"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "Why does your key only open your own door?"
+   },
+   "destacar": {
+    "en": [
+     "only",
+     "door?"
+    ]
+   },
+   "dibujo": "El prota delante de su puerta con la llave en la mano.",
+   "cam": {
+    "z": [
+     1.0,
+     1.12
+    ]
+   },
+   "b3d": {
+    "accion": "puerta"
+   }
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "🔒",
+     "x": 540,
+     "y": 850,
+     "tam": 320,
+     "anim": "quieto"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "en": "5 SPLIT PINS"
+     },
+     "y": 1180,
+     "tam": 52,
+     "fija": true,
+     "color": "amarillo",
+     "en": 0.3
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 250,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    }
+   ],
+   "texto": {
+    "en": "Inside the lock, five tiny pins are split in two and pushed down by springs."
+   },
+   "destacar": {
+    "en": [
+     "split",
+     "springs."
+    ]
+   },
+   "dibujo": "El prota señala un candado grande: dentro hay cinco pernos partidos.",
+   "b3d": {
+    "accion": "por_dentro"
+   }
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "🔒",
+     "x": 540,
+     "y": 850,
+     "tam": 320,
+     "anim": "tiembla"
+    },
+    {
+     "t": "golpe",
+     "x": 540,
+     "y": 850,
+     "r": 60
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "en": "BLOCKED"
+     },
+     "y": 1180,
+     "tam": 52,
+     "fija": true,
+     "color": "rojo",
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "en": "While they block the gap, the cylinder can't turn."
+   },
+   "destacar": {
+    "en": [
+     "block",
+     "turn."
+    ]
+   },
+   "dibujo": "El cilindro del candado intenta girar y se queda bloqueado.",
+   "b3d": {
+    "accion": "bloqueado"
+   }
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "🔑",
+     "x": 540,
+     "y": 850,
+     "tam": 300,
+     "anim": "flota"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 250,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sonrie"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "COULD YOU PICK ONE?"
+     },
+     "y": 1540,
+     "tam": 60,
+     "fija": true,
+     "en": 0.25
+    }
+   ],
+   "texto": {
+    "en": "The bumps on your key lift each pin to a different height."
+   },
+   "destacar": {
+    "en": [
+     "bumps",
+     "height."
+    ]
+   },
+   "dibujo": "Una llave grande flotando: sus dientes suben cada perno a una altura.",
+   "b3d": {
+    "accion": "entra_llave"
+   }
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 420,
+     "y": 1400,
+     "brazo": "agarra",
+     "lleva": "🔑",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "🔓",
+     "x": 800,
+     "y": 950,
+     "tam": 260,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "en": "The right key lines up every split exactly on that gap, and it turns."
+   },
+   "destacar": {
+    "en": [
+     "right",
+     "turns."
+    ]
+   },
+   "dibujo": "El prota gira su llave y el candado se abre.",
+   "b3d": {
+    "accion": "gira"
+   }
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "rojo",
+     "pelo": "#222222",
+     "x": 420,
+     "y": 1400,
+     "brazo": "agarra",
+     "lleva": "🗝️",
+     "cara": "triste"
+    },
+    {
+     "t": "objeto",
+     "e": "🔒",
+     "x": 800,
+     "y": 950,
+     "tam": 260,
+     "anim": "tiembla"
+    },
+    {
+     "t": "golpe",
+     "x": 800,
+     "y": 950,
+     "r": 50
+    }
+   ],
+   "texto": {
+    "en": "A stranger's key leaves one pin too high or too low. Jammed."
+   },
+   "destacar": {
+    "en": [
+     "stranger's",
+     "Jammed."
+    ]
+   },
+   "dibujo": "Un desconocido mete otra llave y el candado tiembla sin abrirse.",
+   "b3d": {
+    "accion": "llave_mala"
+   }
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "contador",
+     "v": [
+      0,
+      10000
+     ],
+     "suf": "+",
+     "pie": {
+      "en": "POSSIBLE KEYS"
+     },
+     "x": 540,
+     "y": 720,
+     "tam": 170
+    },
+    {
+     "t": "objeto",
+     "e": "🔑",
+     "x": 800,
+     "y": 1150,
+     "tam": 160,
+     "anim": "gira"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 300,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "sorpresa"
+    }
+   ],
+   "texto": {
+    "en": "With a few heights per pin, that's thousands of different keys."
+   },
+   "destacar": {
+    "en": [
+     "thousands",
+     "keys."
+    ]
+   },
+   "dibujo": "Un contador sube a miles de llaves distintas.",
+   "b3d": {
+    "accion": "muchas_llaves"
+   }
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 420,
+     "y": 1400,
+     "brazo": "mira_mano",
+     "lleva": "🔑",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "🚪",
+     "x": 800,
+     "y": 1000,
+     "tam": 300,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "en": "And only one of those patterns is cut into yours."
+   },
+   "destacar": {
+    "en": [
+     "one",
+     "yours."
+    ]
+   },
+   "dibujo": "El prota mira su llave delante de su puerta.",
+   "b3d": {
+    "accion": "puerta_cerca"
+   }
+  }
+ ],
+ "blender": {
+  "mecanismo": "cerradura"
+ }
+}
