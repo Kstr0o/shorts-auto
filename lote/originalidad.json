@@ -8470,73 +8470,133 @@
  },
  "ep062": {
   "id": "ep062",
-  "fecha": "2026-12-01",
-  "titulo": "Day 48 of 100 to become a millionaire: a TALENT AGENT for a pigeon 🐦",
-  "angulo": "Toni manages a street pigeon's career; it gets one gig and quits",
+  "fecha": "2026-12-08",
+  "titulo": "Day 47 of 100 to become a millionaire: selling his LAUGH as ringtones 😂",
+  "angulo": "he records his own laugh and sells it as a ringtone",
   "propios": [
    {
-    "video": "TONI_EN/X4n34LvNE_k",
-    "titulo": "Day 31 of 100 to become a millionaire: a PIGEON delivery service 🐦",
+    "video": "TONI_EN/sMYZ_Rq4nLk",
+    "titulo": "Day 7 of 100 to become a millionaire: selling the TV 📺 #shorts",
+    "parecido": 0.62
+   },
+   {
+    "video": "ep015",
+    "titulo": "Day 7 of 100 to become a millionaire: selling the TV 📺 #shorts",
+    "parecido": 0.62
+   },
+   {
+    "video": "TONI_EN/-rNu8aEykOQ",
+    "titulo": "Day 17 of 100 to become a millionaire: selling AUTOGRAPHS ✍️ #shorts",
     "parecido": 0.57
    },
    {
-    "video": "ep044",
-    "titulo": "Day 31 of 100 to become a millionaire: a PIGEON delivery service 🐦",
+    "video": "TONI_EN/c_VXIcg4L9Y",
+    "titulo": "Day 2 of 100 to become a millionaire: selling a COURSE 🤑 #shorts",
     "parecido": 0.57
    },
    {
-    "video": "TONI_EN/m6JbAo-FT-4",
-    "titulo": "Day 21 of 100 to become a millionaire: a GYM with no weights 🏋️",
-    "parecido": 0.46
-   },
-   {
-    "video": "TONI_EN/9cMlFFTpmhA",
-    "titulo": "Day 20 of 100 to become a millionaire: his SNORES as ASMR 😴",
-    "parecido": 0.46
-   },
-   {
-    "video": "TONI_EN/3w_P336AlDI",
-    "titulo": "Day 15 of 100 to become a millionaire: BABYSITTING 👶 #shorts",
-    "parecido": 0.46
+    "video": "TONI_EN/Iwne3VF2yrA",
+    "titulo": "Day 1 of 100 to become a millionaire: selling AIR 💨 #shorts",
+    "parecido": 0.57
    }
   ],
-  "fuera": {
-   "en": {
-    "q": "talent agent cartoon",
-    "resultados": 25,
-    "casi_iguales": 0,
-    "grandes_ultimo_ano": 0,
-    "ejemplos": []
-   }
-  },
+  "fuera": {},
   "motivos": [
-   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+   "casi igual a nuestro TONI_EN/sMYZ_Rq4nLk (0.62)"
   ],
-  "autocompletar": {
-   "en": [
-    "talent agent",
-    "talent agent meeting",
-    "talent agency",
-    "talent agent vs manager"
-   ]
-  },
-  "veredicto": "unico",
+  "veredicto": "repetido",
   "firma": [
    "100",
-   "48",
-   "agent",
+   "47",
    "become",
+   "laugh",
    "millionaire",
-   "pigeon",
-   "talent"
+   "rington",
+   "selling"
   ]
  },
  "ep063": {
   "id": "ep063",
-  "fecha": "2026-12-01",
-  "titulo": "Day 49 of 100 to become a millionaire: a HOTEL in a tent on his balcony ⛺",
-  "angulo": "Toni rents his balcony tent on a booking app with fake 5-star photos",
+  "fecha": "2026-12-08",
+  "titulo": "Day 48 of 100 to become a millionaire: paid to STOP TALKING (a silence subscription) 🤐",
+  "angulo": "people pay him monthly so he doesn't talk to them",
   "propios": [
+   {
+    "video": "TONI_EN/y6Jkz7hwnjk",
+    "titulo": "Day 36 of 100 to become a millionaire: paid to CLAP for strangers 👏",
+    "parecido": 0.5
+   },
+   {
+    "video": "TONI_EN/ciemLaEbah8",
+    "titulo": "Day 28 of 100 to become a millionaire: a CLOWN who can't stop crying 🤡",
+    "parecido": 0.5
+   },
+   {
+    "video": "TONI_EN/NP6aJjPdZXM",
+    "titulo": "Day 23 of 100 to become a millionaire: paid to WAIT IN LINE 🧍",
+    "parecido": 0.5
+   },
+   {
+    "video": "ep033",
+    "titulo": "Day 23 of 100 to become a millionaire: paid to WAIT IN LINE 🧍",
+    "parecido": 0.5
+   },
+   {
+    "video": "ep050",
+    "titulo": "Day 36 of 100 to become a millionaire: paid to CLAP for strangers 👏",
+    "parecido": 0.5
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "paid to stop talking",
+    "resultados": 25,
+    "casi_iguales": 1,
+    "grandes_ultimo_ano": 1,
+    "ejemplos": [
+     {
+      "titulo": "Dad Paid Her $100 Just to Stop Talking 😂💵 | K.C. Undercover",
+      "vistas": 710340,
+      "fecha": "2026-07-01",
+      "canal": "Cinema Archives"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "en: 1 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "en": [
+    "paid to stop talking",
+    "paid to stop talking so much",
+    "paid to stop talking to someone"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "100",
+   "48",
+   "become",
+   "millionaire",
+   "paid",
+   "silence",
+   "stop",
+   "subscription",
+   "talking"
+  ]
+ },
+ "ep064": {
+  "id": "ep064",
+  "fecha": "2026-12-08",
+  "titulo": "Day 49 of 100 to become a millionaire: a professional EXCUSE writer 📝",
+  "angulo": "he writes custom excuses for people and they all get caught",
+  "propios": [
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.46
+   },
    {
     "video": "TONI_EN/m6JbAo-FT-4",
     "titulo": "Day 21 of 100 to become a millionaire: a GYM with no weights 🏋️",
@@ -8556,16 +8616,11 @@
     "video": "TONI_EN/xhfG5Jn8xo0",
     "titulo": "Day 11 of 100 to become a millionaire: a RESTAURANT 🍝 #shorts",
     "parecido": 0.46
-   },
-   {
-    "video": "TONI_EN/ToCKxlAvaeo",
-    "titulo": "Day 10 of 100 to become a millionaire: SKYDIVING lessons 🪂",
-    "parecido": 0.46
    }
   ],
   "fuera": {
    "en": {
-    "q": "balcony tent hotel",
+    "q": "professional excuse writer",
     "resultados": 25,
     "casi_iguales": 0,
     "grandes_ultimo_ano": 0,
@@ -8577,81 +8632,20 @@
   ],
   "autocompletar": {
    "en": [
-    "balcony tent",
-    "balcony camping",
-    "balcony tent ideas",
-    "balcony tent house"
+    "professional writer",
+    "professional lip reading",
+    "professional lip reader"
    ]
   },
   "veredicto": "unico",
   "firma": [
    "100",
    "49",
-   "balcony",
    "become",
-   "hotel",
+   "excuse",
    "millionaire",
-   "tent"
-  ]
- },
- "ep064": {
-  "id": "ep064",
-  "fecha": "2026-12-01",
-  "titulo": "Day 50 of 100 to become a millionaire: a PERSONAL SHOPPER with $0 🛍️",
-  "angulo": "Toni sells shopping advice to rich clients without ever having bought anything",
-  "propios": [
-   {
-    "video": "TONI_EN/m6JbAo-FT-4",
-    "titulo": "Day 21 of 100 to become a millionaire: a GYM with no weights 🏋️",
-    "parecido": 0.46
-   },
-   {
-    "video": "TONI_EN/9cMlFFTpmhA",
-    "titulo": "Day 20 of 100 to become a millionaire: his SNORES as ASMR 😴",
-    "parecido": 0.46
-   },
-   {
-    "video": "TONI_EN/3w_P336AlDI",
-    "titulo": "Day 15 of 100 to become a millionaire: BABYSITTING 👶 #shorts",
-    "parecido": 0.46
-   },
-   {
-    "video": "TONI_EN/xhfG5Jn8xo0",
-    "titulo": "Day 11 of 100 to become a millionaire: a RESTAURANT 🍝 #shorts",
-    "parecido": 0.46
-   },
-   {
-    "video": "TONI_EN/ToCKxlAvaeo",
-    "titulo": "Day 10 of 100 to become a millionaire: SKYDIVING lessons 🪂",
-    "parecido": 0.46
-   }
-  ],
-  "fuera": {
-   "en": {
-    "q": "personal shopper funny",
-    "resultados": 25,
-    "casi_iguales": 0,
-    "grandes_ultimo_ano": 0,
-    "ejemplos": []
-   }
-  },
-  "motivos": [
-   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
-  ],
-  "autocompletar": {
-   "en": [
-    "personal shopper videos"
-   ]
-  },
-  "veredicto": "unico",
-  "firma": [
-   "0",
-   "100",
-   "50",
-   "become",
-   "millionaire",
-   "personal",
-   "shopper"
+   "professional",
+   "writer"
   ]
  },
  "ysi089": {
@@ -10919,6 +10913,1401 @@
    "own",
    "sola",
    "started"
+  ]
+ },
+ "ep065": {
+  "id": "ep065",
+  "fecha": "2026-12-08",
+  "titulo": "Day 50 of 100 to become a millionaire: a human ALARM CLOCK who oversleeps ⏰",
+  "angulo": "he sells wake-up calls and sleeps through his own alarm",
+  "propios": [
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/m6JbAo-FT-4",
+    "titulo": "Day 21 of 100 to become a millionaire: a GYM with no weights 🏋️",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/9cMlFFTpmhA",
+    "titulo": "Day 20 of 100 to become a millionaire: his SNORES as ASMR 😴",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/3w_P336AlDI",
+    "titulo": "Day 15 of 100 to become a millionaire: BABYSITTING 👶 #shorts",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/xhfG5Jn8xo0",
+    "titulo": "Day 11 of 100 to become a millionaire: a RESTAURANT 🍝 #shorts",
+    "parecido": 0.43
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "human alarm clock service",
+    "resultados": 25,
+    "casi_iguales": 3,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Human alarm clock",
+      "vistas": 2501,
+      "fecha": "2023-05-31",
+      "canal": "IdeaVerge History"
+     },
+     {
+      "titulo": "A day in the life of a human alarm clock",
+      "vistas": 436,
+      "fecha": "2026-10-25",
+      "canal": "LifeBeforeOurs"
+     },
+     {
+      "titulo": "The Human Alarm Clock ⏰",
+      "vistas": 9,
+      "fecha": "2026-10-16",
+      "canal": "Histories of the past"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "en: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "en": [
+    "human alarm clock"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "100",
+   "50",
+   "alarm",
+   "become",
+   "clock",
+   "human",
+   "millionaire",
+   "oversleep"
+  ]
+ },
+ "ep066": {
+  "id": "ep066",
+  "fecha": "2026-12-08",
+  "titulo": "Day 51 of 100 to become a millionaire: shoveling SNOW with a spoon 🥄",
+  "angulo": "snow-shoveling business but he only owns a soup spoon",
+  "propios": [
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.46
+   },
+   {
+    "video": "TONI_EN/m6JbAo-FT-4",
+    "titulo": "Day 21 of 100 to become a millionaire: a GYM with no weights 🏋️",
+    "parecido": 0.46
+   },
+   {
+    "video": "TONI_EN/9cMlFFTpmhA",
+    "titulo": "Day 20 of 100 to become a millionaire: his SNORES as ASMR 😴",
+    "parecido": 0.46
+   },
+   {
+    "video": "TONI_EN/3w_P336AlDI",
+    "titulo": "Day 15 of 100 to become a millionaire: BABYSITTING 👶 #shorts",
+    "parecido": 0.46
+   },
+   {
+    "video": "TONI_EN/xhfG5Jn8xo0",
+    "titulo": "Day 11 of 100 to become a millionaire: a RESTAURANT 🍝 #shorts",
+    "parecido": 0.46
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "shoveling snow for money",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "shoveling snow for money",
+    "people shoveling snow for money",
+    "shoveling snow"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "51",
+   "become",
+   "millionaire",
+   "shoveling",
+   "snow",
+   "spoon"
+  ]
+ },
+ "ep067": {
+  "id": "ep067",
+  "fecha": "2026-12-08",
+  "titulo": "Day 52 of 100 to become a millionaire: RENT-A-GRANDSON for Christmas dinner 🦃",
+  "angulo": "lonely grandmas rent him as a grandson for dinner",
+  "propios": [
+   {
+    "video": "TONI_EN/lYgDB_T3i7Y",
+    "titulo": "Day 45 of 100 to become a millionaire: a CHRISTMAS LIGHTS show that kills the power 🎄",
+    "parecido": 0.47
+   },
+   {
+    "video": "ep060",
+    "titulo": "Day 45 of 100 to become a millionaire: a CHRISTMAS LIGHTS show that kills the power 🎄",
+    "parecido": 0.47
+   },
+   {
+    "video": "TONI_EN/VfBJuxgLi_4",
+    "titulo": "Day 34 of 100 to become a millionaire: an AI APP (it's just him typing) 🤖",
+    "parecido": 0.44
+   },
+   {
+    "video": "ep048",
+    "titulo": "Day 34 of 100 to become a millionaire: an AI APP (it's just him typing) 🤖",
+    "parecido": 0.44
+   },
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.43
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "rent a grandson christmas",
+    "resultados": 25,
+    "casi_iguales": 1,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Rent To Own Grandson at Christmas dinner 2011 by Carter Rent to Own",
+      "vistas": 57,
+      "fecha": "2011-12-27",
+      "canal": "Henry Carter (Carter Realty Advisors)"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": []
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "52",
+   "become",
+   "christma",
+   "dinner",
+   "grandson",
+   "millionaire",
+   "rent"
+  ]
+ },
+ "ep068": {
+  "id": "ep068",
+  "fecha": "2026-12-08",
+  "titulo": "Day 53 of 100 to become a millionaire: a SECRET SANTA where he is every Santa 🎅",
+  "angulo": "he runs the office secret santa and secretly is everybody's santa",
+  "propios": [
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/m6JbAo-FT-4",
+    "titulo": "Day 21 of 100 to become a millionaire: a GYM with no weights 🏋️",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/9cMlFFTpmhA",
+    "titulo": "Day 20 of 100 to become a millionaire: his SNORES as ASMR 😴",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/3w_P336AlDI",
+    "titulo": "Day 15 of 100 to become a millionaire: BABYSITTING 👶 #shorts",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/xhfG5Jn8xo0",
+    "titulo": "Day 11 of 100 to become a millionaire: a RESTAURANT 🍝 #shorts",
+    "parecido": 0.43
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "secret santa business",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "secret santa surprise",
+    "secret santa ideas",
+    "secret santa makers",
+    "secret santa update"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "53",
+   "become",
+   "every",
+   "millionaire",
+   "santa",
+   "secret",
+   "where"
+  ]
+ },
+ "ep069": {
+  "id": "ep069",
+  "fecha": "2026-12-08",
+  "titulo": "Day 54 of 100 to become a millionaire: selling pre-written NEW YEAR'S RESOLUTIONS 📜",
+  "angulo": "he sells resolutions in envelopes and breaks his own the same day",
+  "propios": [
+   {
+    "video": "TONI_EN/sMYZ_Rq4nLk",
+    "titulo": "Day 7 of 100 to become a millionaire: selling the TV 📺 #shorts",
+    "parecido": 0.5
+   },
+   {
+    "video": "ep015",
+    "titulo": "Day 7 of 100 to become a millionaire: selling the TV 📺 #shorts",
+    "parecido": 0.5
+   },
+   {
+    "video": "TONI_EN/-rNu8aEykOQ",
+    "titulo": "Day 17 of 100 to become a millionaire: selling AUTOGRAPHS ✍️ #shorts",
+    "parecido": 0.47
+   },
+   {
+    "video": "TONI_EN/c_VXIcg4L9Y",
+    "titulo": "Day 2 of 100 to become a millionaire: selling a COURSE 🤑 #shorts",
+    "parecido": 0.47
+   },
+   {
+    "video": "TONI_EN/Iwne3VF2yrA",
+    "titulo": "Day 1 of 100 to become a millionaire: selling AIR 💨 #shorts",
+    "parecido": 0.47
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "selling new year resolutions",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": []
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "54",
+   "become",
+   "millionaire",
+   "new",
+   "pre",
+   "resolution",
+   "selling",
+   "written",
+   "year"
+  ]
+ },
+ "ep070": {
+  "id": "ep070",
+  "fecha": "2026-12-08",
+  "titulo": "Day 55 of 100 to become a millionaire: a PHONE CHARGER rental with one cable 🔌",
+  "angulo": "charging station for the whole street with one cable",
+  "propios": [
+   {
+    "video": "TONI_EN/B1Hm5_t5Lmk",
+    "titulo": "Day 43 of 100 to become a millionaire: a SNOWMAN rental service ⛄",
+    "parecido": 0.5
+   },
+   {
+    "video": "ep058",
+    "titulo": "Day 43 of 100 to become a millionaire: a SNOWMAN rental service ⛄",
+    "parecido": 0.5
+   },
+   {
+    "video": "TONI_EN/HYmX_zCeN7M",
+    "titulo": "Day 38 of 100 to become a millionaire: a FORTUNE TELLER with one cookie 🥠",
+    "parecido": 0.47
+   },
+   {
+    "video": "ep053",
+    "titulo": "Day 38 of 100 to become a millionaire: a FORTUNE TELLER with one cookie 🥠",
+    "parecido": 0.47
+   },
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.4
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "phone charging business",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "phone charging business in nigeria",
+    "phone charging business",
+    "phone charging business with solar",
+    "phone charging station business",
+    "phone charging kiosk business",
+    "mobile charging business",
+    "mobile phone charging business"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "55",
+   "become",
+   "cable",
+   "charger",
+   "millionaire",
+   "one",
+   "phone",
+   "rental"
+  ]
+ },
+ "ep071": {
+  "id": "ep071",
+  "fecha": "2026-12-08",
+  "titulo": "Day 56 of 100 to become a millionaire: a HOT CHOCOLATE stand with one mug ☕",
+  "angulo": "cocoa stand with only one mug he has to wash between customers",
+  "propios": [
+   {
+    "video": "TONI_EN/8KwMIQbFTsI",
+    "titulo": "Day 29 of 100 to become a millionaire: a LEMONADE stand in the rain 🍋",
+    "parecido": 0.5
+   },
+   {
+    "video": "ep042",
+    "titulo": "Day 29 of 100 to become a millionaire: a LEMONADE stand in the rain 🍋",
+    "parecido": 0.5
+   },
+   {
+    "video": "TONI_EN/HYmX_zCeN7M",
+    "titulo": "Day 38 of 100 to become a millionaire: a FORTUNE TELLER with one cookie 🥠",
+    "parecido": 0.47
+   },
+   {
+    "video": "ep053",
+    "titulo": "Day 38 of 100 to become a millionaire: a FORTUNE TELLER with one cookie 🥠",
+    "parecido": 0.47
+   },
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.4
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "hot chocolate stand",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "hot chocolate stand",
+    "hot chocolate stand ideas",
+    "hot chocolate stand minecraft",
+    "hot chocolate holder",
+    "lego hot chocolate stand",
+    "unspeakable hot chocolate stand",
+    "hot cocoa stand outside",
+    "hot cocoa stand minecraft",
+    "hot cocoa stand adopt me",
+    "gorilla tag hot chocolate stand"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "56",
+   "become",
+   "chocolate",
+   "hot",
+   "millionaire",
+   "mug",
+   "one",
+   "stand"
+  ]
+ },
+ "ep072": {
+  "id": "ep072",
+  "fecha": "2026-12-08",
+  "titulo": "Day 57 of 100 to become a millionaire: a LOST & FOUND that sells things back to their owners 🧤",
+  "angulo": "he finds gloves and sells them back to the people who lost them",
+  "propios": [
+   {
+    "video": "TONI_EN/wEV3XdN6Dl0",
+    "titulo": "Day 35 of 100 to become a millionaire: a PET DETECTIVE (the only lost pet is his) 🐈",
+    "parecido": 0.44
+   },
+   {
+    "video": "ep049",
+    "titulo": "Day 35 of 100 to become a millionaire: a PET DETECTIVE (the only lost pet is his) 🐈",
+    "parecido": 0.44
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "selling lost items back",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "selling lost items back from uber",
+    "selling lost items back",
+    "selling lost items back from uber eats"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "57",
+   "back",
+   "become",
+   "found",
+   "lost",
+   "millionaire",
+   "owner",
+   "sell",
+   "thing"
+  ]
+ },
+ "ep073": {
+  "id": "ep073",
+  "fecha": "2026-12-08",
+  "titulo": "Day 58 of 100 to become a millionaire: paid to BREAK UP with people by text 💔",
+  "angulo": "breakup-by-text service where the replies go to his phone",
+  "propios": [
+   {
+    "video": "TONI_EN/y6Jkz7hwnjk",
+    "titulo": "Day 36 of 100 to become a millionaire: paid to CLAP for strangers 👏",
+    "parecido": 0.53
+   },
+   {
+    "video": "TONI_EN/NP6aJjPdZXM",
+    "titulo": "Day 23 of 100 to become a millionaire: paid to WAIT IN LINE 🧍",
+    "parecido": 0.53
+   },
+   {
+    "video": "ep033",
+    "titulo": "Day 23 of 100 to become a millionaire: paid to WAIT IN LINE 🧍",
+    "parecido": 0.53
+   },
+   {
+    "video": "ep050",
+    "titulo": "Day 36 of 100 to become a millionaire: paid to CLAP for strangers 👏",
+    "parecido": 0.53
+   },
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.43
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "breakup service for money",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "breakup for money prank"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "58",
+   "become",
+   "break",
+   "millionaire",
+   "paid",
+   "people",
+   "text"
+  ]
+ },
+ "ep074": {
+  "id": "ep074",
+  "fecha": "2026-12-08",
+  "titulo": "Day 59 of 100 to become a millionaire: BUBBLE WRAP popping sessions 🫧",
+  "angulo": "stress relief by popping bubble wrap at a dollar a sheet",
+  "propios": [
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/m6JbAo-FT-4",
+    "titulo": "Day 21 of 100 to become a millionaire: a GYM with no weights 🏋️",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/9cMlFFTpmhA",
+    "titulo": "Day 20 of 100 to become a millionaire: his SNORES as ASMR 😴",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/3w_P336AlDI",
+    "titulo": "Day 15 of 100 to become a millionaire: BABYSITTING 👶 #shorts",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/xhfG5Jn8xo0",
+    "titulo": "Day 11 of 100 to become a millionaire: a RESTAURANT 🍝 #shorts",
+    "parecido": 0.43
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "bubble wrap popping business",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "bubble wrap popping",
+    "bubble wrap popping machine",
+    "bubble wrap factory",
+    "bubble wrap video"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "59",
+   "become",
+   "bubble",
+   "millionaire",
+   "popping",
+   "session",
+   "wrap"
+  ]
+ },
+ "ep075": {
+  "id": "ep075",
+  "fecha": "2026-12-08",
+  "titulo": "Day 60 of 100 to become a millionaire: a professional COMPLAINT writer 😤",
+  "angulo": "he writes complaint letters for neighbors and gets a complaint himself",
+  "propios": [
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.46
+   },
+   {
+    "video": "TONI_EN/m6JbAo-FT-4",
+    "titulo": "Day 21 of 100 to become a millionaire: a GYM with no weights 🏋️",
+    "parecido": 0.46
+   },
+   {
+    "video": "TONI_EN/9cMlFFTpmhA",
+    "titulo": "Day 20 of 100 to become a millionaire: his SNORES as ASMR 😴",
+    "parecido": 0.46
+   },
+   {
+    "video": "TONI_EN/3w_P336AlDI",
+    "titulo": "Day 15 of 100 to become a millionaire: BABYSITTING 👶 #shorts",
+    "parecido": 0.46
+   },
+   {
+    "video": "TONI_EN/xhfG5Jn8xo0",
+    "titulo": "Day 11 of 100 to become a millionaire: a RESTAURANT 🍝 #shorts",
+    "parecido": 0.46
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "complaint letter writer",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "complaint letter writing",
+    "complaint letter writing in english class 10",
+    "complaint letter writing bba 1st year",
+    "complaint letter writing format",
+    "complaint letter writing class 12",
+    "complaint letter writing in hindi",
+    "complaint letter writing bbs 1st year",
+    "complaint letters",
+    "complaint letter to hr"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "60",
+   "become",
+   "complaint",
+   "millionaire",
+   "professional",
+   "writer"
+  ]
+ },
+ "ep076": {
+  "id": "ep076",
+  "fecha": "2026-12-08",
+  "titulo": "Day 61 of 100 to become a millionaire: a CHRISTMAS CAROL singer who knows one line 🎶",
+  "angulo": "door to door carols but he only knows the first line",
+  "propios": [
+   {
+    "video": "TONI_EN/NP6aJjPdZXM",
+    "titulo": "Day 23 of 100 to become a millionaire: paid to WAIT IN LINE 🧍",
+    "parecido": 0.47
+   },
+   {
+    "video": "ep033",
+    "titulo": "Day 23 of 100 to become a millionaire: paid to WAIT IN LINE 🧍",
+    "parecido": 0.47
+   },
+   {
+    "video": "TONI_EN/HYmX_zCeN7M",
+    "titulo": "Day 38 of 100 to become a millionaire: a FORTUNE TELLER with one cookie 🥠",
+    "parecido": 0.44
+   },
+   {
+    "video": "ep053",
+    "titulo": "Day 38 of 100 to become a millionaire: a FORTUNE TELLER with one cookie 🥠",
+    "parecido": 0.44
+   },
+   {
+    "video": "TONI_EN/lYgDB_T3i7Y",
+    "titulo": "Day 45 of 100 to become a millionaire: a CHRISTMAS LIGHTS show that kills the power 🎄",
+    "parecido": 0.42
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "christmas caroling for money",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "christmas caroling at walmart",
+    "christmas caroling vlog"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "61",
+   "become",
+   "carol",
+   "christma",
+   "know",
+   "line",
+   "millionaire",
+   "one",
+   "singer"
+  ]
+ },
+ "ep077": {
+  "id": "ep077",
+  "fecha": "2026-12-08",
+  "titulo": "Day 62 of 100 to become a millionaire: TASTE TESTER for the bakery 🥐",
+  "angulo": "the bakery from his radio days hires him to taste and he eats the stock",
+  "propios": [
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.46
+   },
+   {
+    "video": "TONI_EN/m6JbAo-FT-4",
+    "titulo": "Day 21 of 100 to become a millionaire: a GYM with no weights 🏋️",
+    "parecido": 0.46
+   },
+   {
+    "video": "TONI_EN/9cMlFFTpmhA",
+    "titulo": "Day 20 of 100 to become a millionaire: his SNORES as ASMR 😴",
+    "parecido": 0.46
+   },
+   {
+    "video": "TONI_EN/3w_P336AlDI",
+    "titulo": "Day 15 of 100 to become a millionaire: BABYSITTING 👶 #shorts",
+    "parecido": 0.46
+   },
+   {
+    "video": "TONI_EN/xhfG5Jn8xo0",
+    "titulo": "Day 11 of 100 to become a millionaire: a RESTAURANT 🍝 #shorts",
+    "parecido": 0.46
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "paid taste tester",
+    "resultados": 25,
+    "casi_iguales": 1,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "How To Become A Professional Food Taste Tester",
+      "vistas": 27836,
+      "fecha": "2023-04-10",
+      "canal": "Sporked"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "paid product tester",
+    "paid in full chips"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "62",
+   "bakery",
+   "become",
+   "millionaire",
+   "taste",
+   "tester"
+  ]
+ },
+ "ysi120": {
+  "id": "ysi120",
+  "fecha": "2026-12-08",
+  "titulo": {
+   "en": "Why do old light bulbs die the moment you flip the switch? 💡",
+   "es": "¿Por qué las bombillas se funden justo al encenderlas? 💡"
+  },
+  "angulo": "el filamento frio tiene poca resistencia y el pico de corriente rompe su punto mas fino",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "why light bulbs blow when switched on",
+    "resultados": 25,
+    "casi_iguales": 5,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Why Light Bulbs Die The Second You Flip Them On 💡🤔",
+      "vistas": 1334,
+      "fecha": "2026-11-18",
+      "canal": "What IFF"
+     },
+     {
+      "titulo": "Why light bulbs die the second you flip the switch",
+      "vistas": 1300,
+      "fecha": "2026-11-22",
+      "canal": "StickTronics"
+     },
+     {
+      "titulo": "Why Do Light Bulbs Die When You Switch Them On? #science",
+      "vistas": 410,
+      "fecha": "2026-11-17",
+      "canal": "For later"
+     }
+    ]
+   },
+   "es": {
+    "q": "por qué se funden las bombillas al encender",
+    "resultados": 25,
+    "casi_iguales": 2,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "¿Por qué tu bombilla se funde justo al encenderla?",
+      "vistas": 2995,
+      "fecha": "2026-11-19",
+      "canal": "GearHow"
+     },
+     {
+      "titulo": "Por qué las bombillas se funden al encender",
+      "vistas": 1247,
+      "fecha": "2026-11-25",
+      "canal": "Qué Prefieres 3D"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "en: 5 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "es: 2 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "en": [
+    "why light bulbs blow when switched on"
+   ],
+   "es": [
+    "porque se funde un foco muy seguido",
+    "porque se funden los focos de mi carro"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "bombilla",
+   "bulb",
+   "die",
+   "encenderla",
+   "flip",
+   "funden",
+   "justo",
+   "light",
+   "moment",
+   "old",
+   "switch"
+  ]
+ },
+ "ysi121": {
+  "id": "ysi121",
+  "fecha": "2026-12-08",
+  "titulo": {
+   "en": "Why does your house key have exactly 5 bumps? 🔑",
+   "es": "¿Por qué tu llave tiene justo 5 dientes? 🔑"
+  },
+  "angulo": "cinco pernos a cinco alturas, unas 100.000 combinaciones posibles",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "why keys have bumps",
+    "resultados": 25,
+    "casi_iguales": 17,
+    "grandes_ultimo_ano": 1,
+    "ejemplos": [
+     {
+      "titulo": "Why F &amp; J keys have bumps #shorts #interestingfacts",
+      "vistas": 3950368,
+      "fecha": "2025-03-29",
+      "canal": "Think Witus"
+     },
+     {
+      "titulo": "Why F And J Keys Have Bumps",
+      "vistas": 103683,
+      "fecha": "2026-09-04",
+      "canal": "RealReelRipley"
+     },
+     {
+      "titulo": "Why F &amp; J keys have bumps in them?",
+      "vistas": 48747,
+      "fecha": "2025-09-02",
+      "canal": "Adhiraj Pal"
+     }
+    ]
+   },
+   "es": {
+    "q": "por qué las llaves tienen dientes",
+    "resultados": 20,
+    "casi_iguales": 2,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "¿Por qué cada llave tiene dientes diferentes? 🔑 #Shorts",
+      "vistas": 1401,
+      "fecha": "2026-12-05",
+      "canal": "SabiPugIA"
+     },
+     {
+      "titulo": "¿Por qué tu llave tiene dientes? 🔑",
+      "vistas": 1246,
+      "fecha": "2026-12-07",
+      "canal": "RecienDesmontado"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "en: 17 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano",
+   "es: 2 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "en": [
+    "why f and j keys have bumps"
+   ],
+   "es": [
+    "que no tienen dientes",
+    "porque se apiñan los dientes"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "5",
+   "bump",
+   "dient",
+   "exactly",
+   "have",
+   "house",
+   "justo",
+   "key",
+   "llave",
+   "tiene"
+  ]
+ },
+ "ysi122": {
+  "id": "ysi122",
+  "fecha": "2026-12-08",
+  "titulo": {
+   "en": "Why can a bike climb any hill in first gear? ⚙️",
+   "es": "¿Por qué en primera la bici sube cualquier cuesta? ⚙️"
+  },
+  "angulo": "plato pequeno y pinon grande: cambias velocidad por fuerza",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "why bike gears make hills easier",
+    "resultados": 25,
+    "casi_iguales": 4,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "How I Made My Bike Faster For Hill Climbs",
+      "vistas": 115413,
+      "fecha": "2025-10-21",
+      "canal": "GCN Tech"
+     },
+     {
+      "titulo": "Why Bike Gears Make Hills Easier",
+      "vistas": 1268,
+      "fecha": "2026-12-06",
+      "canal": "How Everyday Works"
+     },
+     {
+      "titulo": "Why bike gears make hills easier",
+      "vistas": 915,
+      "fecha": "2026-12-06",
+      "canal": "FactFuel"
+     }
+    ]
+   },
+   "es": {
+    "q": "cambios de la bici en cuesta",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "en: 4 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "en": [
+    "how to use bike gears on hills",
+    "how to shift gears on a mountain bike uphill",
+    "mountain bike changing gears by itself"
+   ],
+   "es": [
+    "cambios de bicicleta en subida",
+    "cambios en la bici"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "any",
+   "bici",
+   "bike",
+   "climb",
+   "cualquier",
+   "cuesta",
+   "first",
+   "gear",
+   "hill",
+   "primera",
+   "sube"
+  ]
+ },
+ "ysi123": {
+  "id": "ysi123",
+  "fecha": "2026-12-08",
+  "titulo": {
+   "en": "Why is every day a tiny bit longer than it used to be? 🌍",
+   "es": "¿Por qué cada día dura un poco más que antes? 🌍"
+  },
+  "angulo": "las mareas de la Luna frenan la Tierra; los dinosaurios tenian dias de 23 horas",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "why days are getting longer",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   },
+   "es": {
+    "q": "por qué los días son más largos",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "days are getting longer song",
+    "days are getting longer",
+    "days are getting longer master got me working"
+   ],
+   "es": [
+    "porque los días son más cortos"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "ant",
+   "bit",
+   "dura",
+   "every",
+   "longer",
+   "poco",
+   "tiny",
+   "used"
+  ]
+ },
+ "ysi124": {
+  "id": "ysi124",
+  "fecha": "2026-12-08",
+  "titulo": {
+   "es": "¿Y si una bombilla llevara encendida 120 años? 💡",
+   "en": "What if a light bulb had been on for 120 years? 💡"
+  },
+  "angulo": "la bombilla de Livermore, encendida desde 1901 en un cuartel de bomberos, y por que aguanta",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "bombilla encendida 120 años",
+    "resultados": 25,
+    "casi_iguales": 23,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "La bombilla de 120 años y la obsolescencia programada",
+      "vistas": 2374726,
+      "fecha": "2023-01-06",
+      "canal": "Monitor fantasma"
+     },
+     {
+      "titulo": "La bombilla que lleva 110 Años encendida-Obsolescencia Programada",
+      "vistas": 258851,
+      "fecha": "2015-04-21",
+      "canal": "HypnosMorfeo"
+     },
+     {
+      "titulo": "C: La bombilla que lleva 110 Años encendida",
+      "vistas": 86564,
+      "fecha": "2011-06-16",
+      "canal": "artuzgenio"
+     }
+    ]
+   },
+   "en": {
+    "q": "light bulb on for 120 years",
+    "resultados": 25,
+    "casi_iguales": 3,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "BULB shinning for 120 years - Oldest Working Things",
+      "vistas": 324163,
+      "fecha": "2021-05-24",
+      "canal": "Reality Tv"
+     },
+     {
+      "titulo": "This 120 Year Old Light Bulb Still Works!",
+      "vistas": 228791,
+      "fecha": "2023-06-19",
+      "canal": "Inside Edition"
+     },
+     {
+      "titulo": "Longest Lasting Light Bulbs - The Last Light Bulb is Still Burning after 120 Years!",
+      "vistas": 1216,
+      "fecha": "2021-03-22",
+      "canal": "Truly Epic"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "es: 23 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "en: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [],
+   "en": [
+    "light bulb on for 100 years",
+    "120 year old light bulb"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "120",
+   "ano",
+   "bombilla",
+   "bulb",
+   "encendida",
+   "had",
+   "light",
+   "llevara",
+   "year"
+  ]
+ },
+ "ysi125": {
+  "id": "ysi125",
+  "fecha": "2026-12-08",
+  "titulo": {
+   "es": "¿Y si alguien copiara tu llave con una foto? 🔑",
+   "en": "What if someone copied your key from a photo? 🔑"
+  },
+  "angulo": "los dientes de la llave se leen en una foto y con eso se puede hacer una copia",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "copiar llave con una foto",
+    "resultados": 20,
+    "casi_iguales": 1,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Cómo hacer una llave con una foto",
+      "vistas": 15712,
+      "fecha": "2022-09-21",
+      "canal": "Abalos"
+     }
+    ]
+   },
+   "en": {
+    "q": "copy a key from a photo",
+    "resultados": 25,
+    "casi_iguales": 6,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Can You Duplicate a Car Key from a Photo?",
+      "vistas": 2529027,
+      "fecha": "2023-05-29",
+      "canal": "Donut"
+     },
+     {
+      "titulo": "Copying the key from the photo 🔑 #shorts",
+      "vistas": 90797,
+      "fecha": "2026-08-03",
+      "canal": "Is it Real?"
+     },
+     {
+      "titulo": "Can Criminals Copy a Key from a Photo?",
+      "vistas": 52908,
+      "fecha": "2020-04-28",
+      "canal": "ITS Tactical / Imminent Threat Solutions"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "es: 1 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "en: 6 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [
+    "como copiar una llave con una foto"
+   ],
+   "en": [
+    "copy a key from a picture",
+    "copy key from photo"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "alguien",
+   "copiara",
+   "copied",
+   "foto",
+   "key",
+   "llave",
+   "photo",
+   "someone"
+  ]
+ },
+ "ysi126": {
+  "id": "ysi126",
+  "fecha": "2026-12-08",
+  "titulo": {
+   "es": "¿Y si un reloj tuviera que funcionar 10.000 años? ⚙️",
+   "en": "What if a clock had to run for 10,000 years? ⚙️"
+  },
+  "angulo": "el reloj del Long Now dentro de una montana de Texas: engranajes que casi no se mueven",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "reloj de 10000 años",
+    "resultados": 25,
+    "casi_iguales": 15,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "El reloj que medirá la hora de los próximos 10.000 años",
+      "vistas": 84354,
+      "fecha": "2016-08-08",
+      "canal": "El Futuro Es Apasionante de Vodafone"
+     },
+     {
+      "titulo": "El reloj que funcionará 10,000 años",
+      "vistas": 2599,
+      "fecha": "2025-12-07",
+      "canal": "InfoFlashK"
+     },
+     {
+      "titulo": "El Reloj de los 10,000 Años",
+      "vistas": 2406,
+      "fecha": "2025-07-25",
+      "canal": "Divulgacion Total"
+     }
+    ]
+   },
+   "en": {
+    "q": "10000 year clock",
+    "resultados": 25,
+    "casi_iguales": 19,
+    "grandes_ultimo_ano": 1,
+    "ejemplos": [
+     {
+      "titulo": "Jeff Bezos Reveals His 10,000 Year Clock",
+      "vistas": 11609104,
+      "fecha": "2023-12-21",
+      "canal": "Money Celebs"
+     },
+     {
+      "titulo": "A Clock Built To Run 10,000 Years 🤯",
+      "vistas": 6306000,
+      "fecha": "2026-06-02",
+      "canal": "Zack D. Films"
+     },
+     {
+      "titulo": "The 10,000 Year Clock",
+      "vistas": 832309,
+      "fecha": "2025-10-11",
+      "canal": "Infinitiez"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "es: 15 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "en: 19 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [],
+   "en": [
+    "10000 year clock",
+    "10000 year clock jeff bezos",
+    "10000 year clock design",
+    "10000 year old clock",
+    "1000 year clock",
+    "10 thousand year clock"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "000",
+   "10",
+   "ano",
+   "clock",
+   "funcionar",
+   "had",
+   "reloj",
+   "run",
+   "tuviera",
+   "year"
   ]
  }
 }
