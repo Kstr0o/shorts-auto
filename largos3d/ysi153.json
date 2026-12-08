@@ -1,0 +1,255 @@
+{
+ "id": "ysi153",
+ "formato": "vertical",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "misterio",
+ "titulo": {
+  "en": "Why do old CDs slowly rot? 💿"
+ },
+ "descripcion": {
+  "en": "CD rot is real: the aluminum layer that holds the data can oxidize, and it sits right under the label, not under the shiny side.\n\nScience explainer.\n\n#science #tech"
+ },
+ "tags": {
+  "en": [
+   "cd rot",
+   "disc rot",
+   "why cds stop working",
+   "old cds"
+  ]
+ },
+ "originalidad": "Explains why the label side is the fragile one and shows the rot as holes in the light.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Your old CDs are rotting on the shelf.",
+   "Hold your CD to the light."
+  ]
+ },
+ "reparto": {
+  "DOC": {
+   "color": "#f2f2f2",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "peloColor": "#cfcfcf"
+  },
+  "TU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "centro",
+     "pose": "movil",
+     "e": "preocupado",
+     "objeto": "cd"
+    }
+   ],
+   "etiquetas": [
+    "CD rot"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:TU"
+    }
+   ],
+   "texto": {
+    "en": "Why do old CDs slowly rot?"
+   }
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "luz": "foco",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "centro",
+     "pose": "movil",
+     "e": "miedo",
+     "objeto": "linterna"
+    }
+   ],
+   "etiquetas": [
+    "Tiny holes",
+    "Brown spots"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "Hold one up to the light. Tiny holes. Brown spots. That's the music disappearing."
+   }
+  },
+  {
+   "sitio": "laboratorio_cd",
+   "hora": "dia",
+   "animo": "asombro",
+   "cd": "gira",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pantalla",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "panel": {
+    "titulo": "Aluminum layer",
+    "de": 0,
+    "a": 300,
+    "insignia": "Atoms thick"
+   },
+   "planos": [
+    {
+     "cam": "mesa"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": {
+    "en": "Inside every CD there's a layer of aluminum just a few hundred atoms thick. That's where the data lives."
+   }
+  },
+  {
+   "sitio": "laboratorio_cd",
+   "hora": "dia",
+   "animo": "tension",
+   "cd": "oxido",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pantalla",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Air",
+    "Moisture",
+    "Rust"
+   ],
+   "planos": [
+    {
+     "cam": "mesa"
+    },
+    {
+     "cam": "cara:DOC"
+    }
+   ],
+   "texto": {
+    "en": "Only a coat of lacquer protects it. If air and moisture get in, the aluminum oxidizes, like rust."
+   }
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "centro",
+     "pose": "movil",
+     "e": "miedo",
+     "objeto": "cd"
+    }
+   ],
+   "simbolo": "!",
+   "etiquetas": [
+    "Label side = fragile"
+   ],
+   "planos": [
+    {
+     "cam": "medio:TU"
+    },
+    {
+     "cam": "cara:TU"
+    }
+   ],
+   "texto": {
+    "en": "And the label side is the fragile one. Scratch the label and you scratch the data."
+   }
+  },
+  {
+   "sitio": "laboratorio_cd",
+   "hora": "dia",
+   "animo": "asombro",
+   "cd": "corte",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pantalla",
+     "pose": "senalar",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Label",
+    "Lacquer",
+    "Data",
+    "Plastic shield"
+   ],
+   "planos": [
+    {
+     "cam": "mesa"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": {
+    "en": "The shiny side is a thick plastic shield. The music sits right under the sticker."
+   }
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "centro",
+     "pose": "movil",
+     "e": "serio",
+     "objeto": "cd"
+    }
+   ],
+   "panel": {
+    "titulo": "Some still play after",
+    "de": 0,
+    "a": 40,
+    "insignia": "Years"
+   },
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:TU"
+    }
+   ],
+   "texto": {
+    "en": "That's why some CDs still play after forty years, and others slowly rot."
+   }
+  }
+ ]
+}

@@ -1,0 +1,354 @@
+{
+ "id": "ysi133",
+ "formato": "vertical",
+ "idiomas": [
+  "es"
+ ],
+ "tono_voz": "misterio",
+ "titulo": {
+  "es": "¿Y si en tu colegio nadie pudiera parar de reír? 😂"
+ },
+ "descripcion": {
+  "es": "En 1962, en un internado de Tanzania, una risa que no paraba se contagió a cientos de personas y cerró colegios.\n\nVídeo divulgativo.\n\n#curiosidades #historia"
+ },
+ "tags": {
+  "es": [
+   "epidemia de risa",
+   "epidemia de risa tanganica",
+   "risa contagiosa",
+   "curiosidades"
+  ]
+ },
+ "originalidad": "Lo cuenta desde dentro del aula y explica la enfermedad psicógena masiva, no la risa como chiste.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Tres alumnas empezaron a reír. No pararon.",
+   "En 1962 un colegio cerró por risa."
+  ]
+ },
+ "reparto": {
+  "A": {
+   "color": "#5a5a7a",
+   "halo": "#3de0ff",
+   "pelo": "corto"
+  },
+  "B": {
+   "color": "#c8221f",
+   "halo": "#f4c233"
+  },
+  "C": {
+   "color": "#3d61a8",
+   "halo": "#ff7a2e",
+   "pelo": "coleta"
+  },
+  "D": {
+   "color": "#8ab84a",
+   "halo": "#e86a9a",
+   "pelo": "sombrero"
+  },
+  "DOC": {
+   "color": "#f2f2f2",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "peloColor": "#cfcfcf"
+  },
+  "E": {
+   "color": "#e86a9a",
+   "halo": "#f4c233",
+   "pelo": "coleta",
+   "peloColor": "#5a3020"
+  },
+  "F": {
+   "color": "#f4c233",
+   "halo": "#e86a9a",
+   "pelo": "coleta",
+   "peloColor": "#7a4020",
+   "k": 0.85
+  },
+  "G": {
+   "color": "#ff7a2e",
+   "halo": "#37c8b4",
+   "pelo": "corto",
+   "k": 0.85
+  },
+  "TU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "clase",
+   "hora": "dia",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "pupitre",
+     "pose": "susto",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "No paran de reír"
+   ],
+   "simbolo": "musica",
+   "planos": [
+    {
+     "cam": "medio:TU"
+    },
+    {
+     "cam": "cara:TU"
+    }
+   ],
+   "texto": {
+    "es": "¿Y si en tu colegio nadie pudiera parar de reír?"
+   }
+  },
+  {
+   "sitio": "clase",
+   "hora": "dia",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "E",
+     "en": "pupitre",
+     "pose": "saludar",
+     "e": "feliz"
+    },
+    {
+     "id": "F",
+     "en": "pupitre2",
+     "pose": "arriba",
+     "e": "feliz"
+    },
+    {
+     "id": "C",
+     "en": "fondo",
+     "pose": "susto",
+     "e": "feliz"
+    },
+    {
+     "id": "D",
+     "en": "profe",
+     "pose": "cruzado",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Tanzania",
+    "1962"
+   ],
+   "planos": [
+    {
+     "cam": "pupitres"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": {
+    "es": "Pasó en 1962, en un internado de Tanzania. Empezó con tres alumnas."
+   }
+  },
+  {
+   "sitio": "clase",
+   "hora": "tarde",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "E",
+     "en": "pupitre",
+     "pose": "susto",
+     "e": "feliz"
+    },
+    {
+     "id": "F",
+     "en": "pupitre2",
+     "pose": "arriba",
+     "e": "feliz"
+    },
+    {
+     "id": "C",
+     "en": "fondo",
+     "pose": "susto",
+     "e": "feliz"
+    },
+    {
+     "id": "G",
+     "en": "puerta",
+     "pose": "arriba",
+     "e": "feliz"
+    },
+    {
+     "id": "B",
+     "en": "pizarra",
+     "pose": "susto",
+     "e": "feliz"
+    }
+   ],
+   "panel": {
+    "titulo": "Alumnas riendo",
+    "de": 3,
+    "a": 95,
+    "insignia": "De 159"
+   },
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "pupitres"
+    }
+   ],
+   "texto": {
+    "es": "En unos días eran noventa y cinco de ciento cincuenta y nueve. Horas riendo y llorando."
+   }
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "tension",
+   "trafico": false,
+   "quien": [
+    {
+     "id": "TU",
+     "en": "acera",
+     "pose": "pensar",
+     "e": "preocupado"
+    },
+    {
+     "id": "E",
+     "en": "escaparate",
+     "pose": "andar",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Colegio cerrado"
+   ],
+   "simbolo": "x",
+   "planos": [
+    {
+     "cam": "medio:TU"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": {
+    "es": "Cerraron el colegio. Las chicas volvieron a casa. Y en sus pueblos empezó también."
+   }
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "A",
+     "en": "acera",
+     "pose": "susto",
+     "e": "feliz"
+    },
+    {
+     "id": "B",
+     "en": "parada",
+     "pose": "arriba",
+     "e": "feliz"
+    },
+    {
+     "id": "C",
+     "en": "paso",
+     "pose": "susto",
+     "e": "feliz"
+    },
+    {
+     "id": "D",
+     "en": "lejos",
+     "pose": "andar",
+     "e": "feliz"
+    }
+   ],
+   "panel": {
+    "titulo": "Personas riendo",
+    "de": 95,
+    "a": 1000,
+    "insignia": "Meses"
+   },
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "alta"
+    }
+   ],
+   "texto": {
+    "es": "Cerca de mil personas, y más colegios cerrados durante meses."
+   }
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pie",
+     "pose": "senalar",
+     "e": "serio"
+    },
+    {
+     "id": "TU",
+     "en": "cama",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Sin virus",
+    "Sin veneno",
+    "Enfermedad psicógena masiva"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:DOC"
+    }
+   ],
+   "texto": {
+    "es": "No había virus ni veneno. Era estrés que se contagia: enfermedad psicógena masiva."
+   }
+  },
+  {
+   "sitio": "clase",
+   "hora": "dia",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "pupitre",
+     "pose": "pensar",
+     "e": "feliz"
+    }
+   ],
+   "simbolo": "?",
+   "planos": [
+    {
+     "cam": "medio:TU"
+    },
+    {
+     "cam": "cara:TU"
+    }
+   ],
+   "texto": {
+    "es": "Y nadie sabe qué hizo reír a la primera alumna, la que empezó a reír sin poder parar."
+   }
+  }
+ ]
+}

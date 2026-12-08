@@ -1,0 +1,291 @@
+{
+ "id": "ysi111",
+ "formato": "vertical",
+ "idiomas": [
+  "es"
+ ],
+ "tono_voz": "misterio",
+ "titulo": {
+  "es": "¿Y si cayera lluvia roja en tu pueblo durante dos meses? 🩸"
+ },
+ "descripcion": {
+  "es": "En 2001, en Kerala (India), llovió rojo durante casi dos meses. No era sangre: eran esporas de un alga.\n\nVídeo divulgativo.\n\n#curiosidades #ciencia"
+ },
+ "tags": {
+  "es": [
+   "lluvia roja",
+   "lluvia roja kerala",
+   "lluvia de sangre",
+   "curiosidades"
+  ]
+ },
+ "originalidad": "Lo cuenta como si pasara en tu calle, con la camisa manchada y la explicación del alga al final.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Llueve rojo y tu camisa sale manchada.",
+   "Dos meses de lluvia del color de la sangre."
+  ]
+ },
+ "reparto": {
+  "A": {
+   "color": "#5a5a7a",
+   "halo": "#3de0ff",
+   "pelo": "corto"
+  },
+  "B": {
+   "color": "#c8221f",
+   "halo": "#f4c233"
+  },
+  "DOC": {
+   "color": "#f2f2f2",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "peloColor": "#cfcfcf"
+  },
+  "E": {
+   "color": "#e86a9a",
+   "halo": "#f4c233",
+   "pelo": "coleta",
+   "peloColor": "#5a3020"
+  },
+  "TU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "calle_roja",
+   "hora": "tarde",
+   "animo": "misterio",
+   "lluvia_roja": true,
+   "quien": [
+    {
+     "id": "TU",
+     "en": "acera",
+     "pose": "susto",
+     "e": "miedo",
+     "cabeza": [
+      0,
+      0.35
+     ]
+    }
+   ],
+   "etiquetas": [
+    "Llueve rojo"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:TU"
+    }
+   ],
+   "texto": {
+    "es": "¿Y si un día empezara a llover rojo en tu pueblo?"
+   }
+  },
+  {
+   "sitio": "calle_roja",
+   "hora": "tarde",
+   "animo": "tension",
+   "lluvia_roja": true,
+   "quien": [
+    {
+     "id": "TU",
+     "en": "acera",
+     "pose": "pensar",
+     "e": "miedo",
+     "cabeza": [
+      0,
+      -0.3
+     ]
+    }
+   ],
+   "simbolo": "!",
+   "planos": [
+    {
+     "cam": "medio:TU"
+    },
+    {
+     "cam": "cara:TU"
+    }
+   ],
+   "texto": {
+    "es": "Sales a la calle y tu camisa blanca queda manchada, como de sangre."
+   }
+  },
+  {
+   "sitio": "calle_roja",
+   "hora": "noche",
+   "animo": "misterio",
+   "lluvia_roja": true,
+   "quien": [
+    {
+     "id": "TU",
+     "en": "parada",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "panel": {
+    "titulo": "Días lloviendo rojo",
+    "de": 0,
+    "a": 60,
+    "insignia": "Kerala · India · 2001"
+   },
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "acera"
+    }
+   ],
+   "texto": {
+    "es": "Pasó de verdad. En Kerala, en la India, en 2001. Casi dos meses seguidos."
+   }
+  },
+  {
+   "sitio": "parque_rojo",
+   "hora": "dia",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "A",
+     "en": "banco",
+     "pose": "sentado",
+     "e": "preocupado",
+     "objeto": "taza"
+    },
+    {
+     "id": "E",
+     "en": "camino",
+     "pose": "llevar",
+     "e": "serio",
+     "objeto": "caja"
+    },
+    {
+     "id": "B",
+     "en": "arbol",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "¿Sangre?",
+    "¿Un meteorito?"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:A"
+    }
+   ],
+   "texto": {
+    "es": "La gente guardaba el agua en botes. Unos decían que era sangre. Otros, un meteorito."
+   }
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "asombro",
+   "pantalla": "#e8402e",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pantalla",
+     "pose": "senalar",
+     "e": "serio"
+    },
+    {
+     "id": "TU",
+     "en": "delante",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "No era sangre",
+    "Esporas"
+   ],
+   "simbolo": "idea",
+   "planos": [
+    {
+     "cam": "pantalla"
+    },
+    {
+     "cam": "cara:DOC"
+    }
+   ],
+   "texto": {
+    "es": "Los científicos la miraron al microscopio. No era sangre. Eran esporas."
+   }
+  },
+  {
+   "sitio": "parque_rojo",
+   "hora": "dia",
+   "animo": "asombro",
+   "esporas": true,
+   "quien": [
+    {
+     "id": "TU",
+     "en": "banco",
+     "pose": "senalar",
+     "e": "feliz",
+     "gira": -0.6
+    }
+   ],
+   "etiquetas": [
+    "Alga roja",
+    "Millones de esporas"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Esporas de un alga roja que crece en los árboles de la zona. Millones de ellas."
+   }
+  },
+  {
+   "sitio": "calle_roja",
+   "hora": "tarde",
+   "animo": "misterio",
+   "lluvia_roja": true,
+   "quien": [
+    {
+     "id": "TU",
+     "en": "acera",
+     "pose": "pensar",
+     "e": "preocupado",
+     "cabeza": [
+      0,
+      0.3
+     ]
+    }
+   ],
+   "simbolo": "?",
+   "planos": [
+    {
+     "cam": "acera"
+    },
+    {
+     "cam": "cara:TU"
+    }
+   ],
+   "texto": {
+    "es": "Lo que nadie ha explicado del todo es cómo subieron tantas a las nubes para volver a caer rojas."
+   }
+  }
+ ]
+}

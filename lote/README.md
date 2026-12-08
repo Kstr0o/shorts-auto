@@ -192,10 +192,31 @@
 >   (`contador`, `barra`) y, si se puede, con el prota viviendolo al lado.
 > - Comprobar: `python3 motor/literal.py episodios/ysiNNN.json` (sin IA) hasta **0 avisos**, igual que `ritmo.py`.
 >
+> **Y SI CON EL MOTOR 3D DE LOS LARGOS (decision del dueno 8/12, al ver la prueba: "me gusta mucho, hagamoslos asi"; desde el lote del 9/12):**
+> TODOS los Y si de los dos Laboratorios que no vayan en Blender se escriben ademas en `largos3d/ysiNNN.json` (`motor/tres`, el motor de los
+> largos HSB: monigotes con volumen, sitios 3D, luz segun el animo y camara que se mueve). Si ese archivo existe, el lote hace el video en 3D
+> (`lote/render_3d.json`); el `episodios/ysiNNN.json` se sigue escribiendo igual (gancho, `literal.py`, `ritmo.py`, originalidad), pero el
+> que se publica es el 3D. Muestras: `largos3d/ysi129.json` (con `ysi129.js`) y `largos3d/ysi153.json` (con `ysi153.js`).
+> - **Formato:** el de `motor/tres/LEEME.md` con `"formato": "vertical"`, `"idiomas": ["es"]` o `["en"]`, el `titulo`, `descripcion`, `tags`,
+>   `originalidad` y `gancho` del 2D, y cada `texto` como `{"es": "..."}` con LA MISMA frase que el 2D. Sin `hud`.
+> - **Reparto:** `TU` (`{"color": "#37c8b4", "halo": "#ff7a2e"}`) es el prota ("tu"); `DOC` (bata blanca, `pelo: corto`) explica en el
+>   `laboratorio` o el `hospital`; el resto, gente con otros colores.
+> - **Cada escena:** cualquier sitio de la tabla del LEEME, `hora` y `animo` segun lo que pasa, y `quien` con pose, cara y objeto
+>   LITERALES a la frase (igual que el `dibujo` del 2D). Los datos van con `panel` (contador grande: `titulo`, `de`, `a`, `insignia`; un numero
+>   de 6-7 cifras va en `extra`/`extra_a` porque en el principal no cabe), `etiquetas` (2-4 pastillas cortas) y `simbolo` (`?`, `!`, `zzz`,
+>   `idea`...). La pregunta para comentar va en `etiquetas` o en el `panel`.
+> - **Lo que el motor no tiene** (animales, lluvia de colores, un objeto gigante, el Sol en vertical...) va en `largos3d/ysiNNN.js`: un sitio
+>   propio que envuelve uno de la biblioteca (`import {parque} from '../decorados.js'`), anade las piezas y las mueve en `mueve(t, o)` segun
+>   opciones de la escena (`"abejas": "rama"`, `"cd": "oxido"`...); un objeto nuevo para la mano se anade con `OBJETOS.nombre = ...`
+>   importando `OBJETOS` de `'../piezas.js'`. Ejemplos: `ysi111.js` (lluvia roja y esporas), `ysi129.js` (enjambre), `ysi140.js` (Sol
+>   en vertical y Tierra), `ysi153.js` (CD gigante, oxido, capas y CD en la mano).
+> - **Planos:** `cara:TU`, `medio:TU` y las camaras del sitio; ninguno en el que no se vea a nadie ni lo que dice la frase.
+> - **Comprobar:** `validar` del motor sin avisos (bloque Motor 3D, abajo) y MIRAR los fotogramas de `motor/tres/_trabajo/val/`.
+>
 > **Y SI EN 3D CON BLENDER (decision del dueno 8/12, desde el lote del 8/12):** una parte de los Y si de los dos Laboratorios sale en 3D de verdad
 > (metal, cristal, luz) pintado con Blender en GitHub. Como se escribe, todo en `motor/blender/LEEME.md`; lo minimo:
 > - **Cuantos:** **hasta 12 por lote** (decision del dueno 8/12), repartidos entre LOS DOS canales (El Laboratorio y The Mad Maybe Lab, cada
->   uno con sus temas): todos los que encajen DE VERDAD en un mecanismo; ninguno forzado. El resto de Y si, como siempre en 2D. Las cantidades del lote no cambian.
+>   uno con sus temas): todos los que encajen DE VERDAD en un mecanismo; ninguno forzado. El resto de Y si, con el motor 3D de los largos (bloque de arriba). Las cantidades del lote no cambian.
 > - **Al FINAL de `lote/cola_auto.json`** (detras de los 2D de su idioma): asi cogen los ultimos dias de la semana y les da tiempo a pintarse
 >   (cada uno ocupa 20 maquinas unos 40 min; se publican solos al acabar, sin retrasar el resto del lote).
 > - **Solo temas que cuente un mecanismo de la biblioteca** (`python3 motor/blender/validar.py` los lista con sus acciones): `cerradura`
@@ -350,15 +371,15 @@ pasa por originalidad igual y todas las reglas de guion de este documento (ganch
 
 - **Que escribir en 3D (pedido del dueno 29/11: "todo lo posible y asequible en 3D"):** por defecto **todo**: los largos de Historias Sin
   Blanca y del Laboratorio con sus anzuelos, y los Shorts diarios cuya historia pase en los sitios de la tabla. Se deja en el motor de
-  siempre solo lo que no encaje: un video que necesite mas de 3-5 sitios propios, graficos que el 3D no tiene (mapas, cifras, contadores,
-  planos tecnicos de "como funciona") o un guion que no consiga pasar `validar` sin avisos. Orden si falta tiempo: primero los largos,
+  siempre solo lo que no encaje: un video que necesite mas de 3-5 sitios propios, graficos que el 3D no tiene (mapas,
+  planos tecnicos de "como funciona"; las cifras y contadores van con `panel` y `etiquetas`) o un guion que no consiga pasar `validar` sin avisos. Orden si falta tiempo: primero los largos,
   luego sus anzuelos, luego los Shorts diarios. En el resumen final di que videos van en 3D y cuales no y por que.
 - **Formato:** `motor/tres/LEEME.md` (tabla de sitios, camaras y marcas). Largo: `largos3d/hisNNN_en.json` o `largos3d/labNNN_es.json`;
   anzuelos `largos3d/hisNNN_s1_en.json`... con `"formato": "vertical"`; Short diario `largos3d/epNNN.json` con los dos idiomas.
 - **Sitios por canal:** Historias Sin Blanca y Broke Toons: dormitorio, salon, cocina, oficina, calle, cafeteria, tienda, hospital, clase,
   parque, puente, ciudad y los 19 nuevos (bano, metro, azotea, bosque, costa, coche, ascensor, gimnasio, aeropuerto, biblioteca, fiesta,
-  desierto, nieve, espacio, callejon, pasillo, sotano, interrogatorio, campamento). Laboratorio y Mad Maybe: llanura, muralla, desfiladero, playa, plaza (con `tropas` y `flechas`), laboratorio, clase
-  y ciudad. Si el largo pide un sitio que no hay, se escribe en `largos3d/<id>.js` (**3-5 sitios propios por largo como mucho**).
+  desierto, nieve, espacio, callejon, pasillo, sotano, interrogatorio, campamento). Laboratorio y Mad Maybe: todos los de la tabla
+  (los Y si, desde el 9/12; ver el bloque de los Y si) mas llanura, muralla, desfiladero, playa, plaza (con `tropas` y `flechas`). Si el largo pide un sitio que no hay, se escribe en `largos3d/<id>.js` (**3-5 sitios propios por largo como mucho**).
 - **Cada escena:** `sitio`, `hora` (dia, tarde, noche, amanecer, madrugada) y `animo` (neutro, alegre, calido, tension, misterio, triste,
   asombro, fiesta, frio, terror, epico, sueno, alerta) **segun lo que pasa**; ademas `luz`, `clima` y animaciones (ver `motor/tres/LEEME.md`):
   oscuro solo en tension o misterio, y que cambien a lo largo del video (pedido del dueno). `quien` con pose, objeto y cara

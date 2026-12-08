@@ -1,0 +1,302 @@
+{
+ "id": "ysi129",
+ "formato": "vertical",
+ "idiomas": [
+  "es"
+ ],
+ "tono_voz": "energia",
+ "titulo": {
+  "es": "¿Y si las abejas votaran dónde vivir? 🐝"
+ },
+ "descripcion": {
+  "es": "Cuando una colmena se divide, miles de abejas eligen su casa nueva por votación: bailando.\n\nVídeo divulgativo.\n\n#abejas #curiosidades"
+ },
+ "tags": {
+  "es": [
+   "abejas",
+   "enjambre",
+   "abejas votan",
+   "danza de las abejas",
+   "curiosidades"
+  ]
+ },
+ "originalidad": "Cuenta la mudanza del enjambre como unas elecciones con bailes y quórum, no la miel ni las picaduras.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Diez mil abejas y una sola casa nueva.",
+   "Las abejas eligen casa bailando."
+  ]
+ },
+ "reparto": {
+  "TU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "parque_abejas",
+   "hora": "dia",
+   "animo": "alegre",
+   "abejas": "muchas",
+   "abejas_en": [
+    1.6,
+    1.8,
+    0.6
+   ],
+   "quien": [
+    {
+     "id": "TU",
+     "en": "banco",
+     "pose": "senalar",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Votan bailando"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "¿Y si las abejas votaran dónde vivir? Spoiler: ya lo hacen."
+   }
+  },
+  {
+   "sitio": "parque_abejas",
+   "hora": "tarde",
+   "animo": "asombro",
+   "abejas": "rama",
+   "quien": [],
+   "panel": {
+    "titulo": "Abejas en la rama",
+    "de": 0,
+    "a": 10000,
+    "insignia": "Media colmena"
+   },
+   "planos": [
+    {
+     "cam": {
+      "de": [
+       6.4,
+       2.6,
+       5.6
+      ],
+      "a": [
+       5.6,
+       2.5,
+       4.8
+      ],
+      "mira": [
+       3.2,
+       2.2,
+       1.2
+      ],
+      "fov": 36
+     }
+    },
+    {
+     "cam": {
+      "de": [
+       5.4,
+       1.6,
+       4.6
+      ],
+      "a": [
+       5.0,
+       1.8,
+       4.0
+      ],
+      "mira": [
+       3.2,
+       2.2,
+       1.2
+      ],
+      "fov": 34
+     }
+    }
+   ],
+   "texto": {
+    "es": "En primavera, media colmena se va con la reina. Unas diez mil abejas colgadas de una rama."
+   }
+  },
+  {
+   "sitio": "calle_abejas",
+   "hora": "dia",
+   "animo": "neutro",
+   "abejas": "vuelan",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "acera",
+     "pose": "pensar",
+     "e": "feliz",
+     "cabeza": [
+      0,
+      0.3
+     ]
+    }
+   ],
+   "etiquetas": [
+    "Huecos en árboles",
+    "Tejados",
+    "Chimeneas"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "acera"
+    }
+   ],
+   "texto": {
+    "es": "Unos cientos salen a buscar casa: huecos en árboles, tejados, chimeneas."
+   }
+  },
+  {
+   "sitio": "parque_abejas",
+   "hora": "dia",
+   "animo": "alegre",
+   "abejas": "baile",
+   "abejas_en": [
+    1.6,
+    1.8,
+    0.6
+   ],
+   "quien": [
+    {
+     "id": "TU",
+     "en": "banco2",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Baile = voto"
+   ],
+   "planos": [
+    {
+     "cam": {
+      "de": [
+       1.6,
+       1.9,
+       3.4
+      ],
+      "a": [
+       1.6,
+       1.9,
+       2.8
+      ],
+      "mira": [
+       1.6,
+       1.8,
+       0.6
+      ],
+      "fov": 34
+     }
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": {
+    "es": "Al volver, cada exploradora baila. Cuanto mejor es el sitio, más veces repite el baile."
+   }
+  },
+  {
+   "sitio": "parque_abejas",
+   "hora": "dia",
+   "animo": "alegre",
+   "abejas": "muchas",
+   "abejas_en": [
+    1.6,
+    1.8,
+    0.6
+   ],
+   "quien": [
+    {
+     "id": "TU",
+     "en": "banco",
+     "pose": "senalar",
+     "e": "feliz"
+    }
+   ],
+   "simbolo": "musica",
+   "planos": [
+    {
+     "cam": "medio:TU"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": {
+    "es": "Las demás van a ver el sitio y, si les gusta, bailan también. Los malos se quedan sin bailarinas."
+   }
+  },
+  {
+   "sitio": "parque_abejas",
+   "hora": "tarde",
+   "animo": "asombro",
+   "abejas": "rama",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "banco",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "panel": {
+    "titulo": "Exploradoras de acuerdo",
+    "de": 0,
+    "a": 30,
+    "insignia": "Quórum"
+   },
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:TU"
+    }
+   ],
+   "texto": {
+    "es": "Cuando unas treinta coinciden en el mismo hueco, se acabó la votación."
+   }
+  },
+  {
+   "sitio": "parque_abejas",
+   "hora": "tarde",
+   "animo": "epico",
+   "abejas": "despegan",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "banco",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Diez mil abejas despegan a la vez hacia su casa nueva. Así votan las abejas dónde vivir."
+   }
+  }
+ ]
+}

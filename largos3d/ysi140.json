@@ -1,0 +1,239 @@
+{
+ "id": "ysi140",
+ "formato": "vertical",
+ "idiomas": [
+  "es"
+ ],
+ "tono_voz": "energia",
+ "titulo": {
+  "es": "¿Y si tu ciudad se quedara sin sombra dos días al año? ☀️"
+ },
+ "descripcion": {
+  "es": "Entre los dos trópicos hay dos días al año en que, a mediodía, el Sol está justo encima y las sombras desaparecen.\n\nVídeo divulgativo.\n\n#curiosidades #sol"
+ },
+ "tags": {
+  "es": [
+   "día sin sombra",
+   "sol en el cenit",
+   "sombras",
+   "curiosidades"
+  ]
+ },
+ "originalidad": "Lo cuenta como un mediodía en tu calle sin sombras y da fechas reales de ciudades.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "A mediodía tu sombra desaparece.",
+   "Dos días al año sin sombra."
+  ]
+ },
+ "reparto": {
+  "TU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "calle_cenit",
+   "hora": "dia",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "acera",
+     "pose": "arriba",
+     "e": "feliz",
+     "cabeza": [
+      0,
+      0.4
+     ]
+    }
+   ],
+   "etiquetas": [
+    "Sin sombra"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "¿Y si tu ciudad se quedara sin sombra dos días al año?"
+   }
+  },
+  {
+   "sitio": "calle_cenit",
+   "hora": "dia",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "acera",
+     "pose": "pensar",
+     "e": "miedo",
+     "cabeza": [
+      0,
+      -0.45
+     ]
+    }
+   ],
+   "simbolo": "?",
+   "planos": [
+    {
+     "cam": "acera"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Sales a mediodía, miras al suelo y tu sombra no está."
+   }
+  },
+  {
+   "sitio": "calle_cenit",
+   "hora": "dia",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "parada",
+     "pose": "senalar",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Farolas",
+    "Coches",
+    "Tú"
+   ],
+   "planos": [
+    {
+     "cam": "alta"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": {
+    "es": "Ni la tuya, ni la de las farolas, ni la de los coches. Como si todo flotara."
+   }
+  },
+  {
+   "sitio": "parque_cenit",
+   "hora": "dia",
+   "animo": "neutro",
+   "tierra": true,
+   "quien": [
+    {
+     "id": "TU",
+     "en": "banco",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Entre los trópicos",
+    "Dos veces al año"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Pasa de verdad, dos veces al año, en las ciudades que están entre los dos trópicos."
+   }
+  },
+  {
+   "sitio": "calle_cenit",
+   "hora": "dia",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "acera",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Sol justo encima"
+   ],
+   "planos": [
+    {
+     "cam": "alta"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Ese día, a mediodía, el Sol está justo encima. Tu sombra cae debajo de tus pies."
+   }
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "entrada",
+     "pose": "senalar",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "CDMX: mayo y julio",
+    "Bangalore: abril y agosto"
+   ],
+   "planos": [
+    {
+     "cam": "medio:TU"
+    },
+    {
+     "cam": "cara:TU"
+    }
+   ],
+   "texto": {
+    "es": "En Ciudad de México pasa en mayo y julio. En Bangalore, en abril y agosto."
+   }
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "España: siempre con sombra"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:TU"
+    }
+   ],
+   "texto": {
+    "es": "En España nunca pasa: estamos demasiado al norte. Aquí, tu ciudad nunca se queda sin sombra."
+   }
+  }
+ ]
+}
