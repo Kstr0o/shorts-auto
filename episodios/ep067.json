@@ -1,0 +1,248 @@
+{
+ "n": 67,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "calido",
+ "titulo_fijo": {
+  "en": "DAY 50: RENT-A-GRANDSON FOR CHRISTMAS DINNER"
+ },
+ "titulo": {
+  "en": "Day 50 of 100 to become a millionaire: RENT-A-GRANDSON for Christmas dinner 🦃"
+ },
+ "descripcion": {
+  "en": "Toni owes $32. Day 50: lonely grandmas can rent him as a grandson for Christmas dinner. Two grandmas book the same night.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "rent a grandson"
+  ]
+ },
+ "originalidad": "A rent-a-grandson service where two clients book the same dinner and he runs between two houses.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 50
+ },
+ "escenas": [
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "👵 RENT A GRANDSON"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 50. Toni rents himself out as a grandson. Christmas dinner. Twenty dollars."
+   },
+   "destacar": {
+    "en": [
+     "grandson.",
+     "Twenty"
+    ]
+   }
+  },
+  {
+   "fondo": "cocina",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$20"
+     },
+     "etiqueta": {
+      "en": "GRANDMA ONE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Grandma one books him. Turkey at seven. She knits him a sweater."
+   },
+   "destacar": {
+    "en": [
+     "seven.",
+     "sweater."
+    ]
+   }
+  },
+  {
+   "fondo": "cocina",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$20"
+     },
+     "etiqueta": {
+      "en": "GRANDMA TWO"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Grandma two books him too. Also turkey. Also at seven. Across the street."
+   },
+   "destacar": {
+    "en": [
+     "too.",
+     "street."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "So Toni runs between two houses all night. Two turkeys. Two sweaters."
+   },
+   "destacar": {
+    "en": [
+     "runs",
+     "sweaters."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "👵👵"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "At dessert, the grandmas meet in the street. They're sisters."
+   },
+   "destacar": {
+    "en": [
+     "dessert",
+     "sisters."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$12"
+     },
+     "etiqueta": {
+      "en": "DAY 50 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "He owes 12. The sisters split one fee. And booked him for New Year's."
+   },
+   "destacar": {
+    "en": [
+     "12.",
+     "Unpaid."
+    ]
+   }
+  }
+ ]
+}

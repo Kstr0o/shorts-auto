@@ -1,0 +1,350 @@
+{
+ "n": 134,
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "energia",
+ "musica": "curioso",
+ "titulo": {
+  "es": "¿Y si estornudaras sin parar durante dos años y medio? 🤧"
+ },
+ "descripcion": {
+  "es": "Una niña inglesa estornudó durante 976 días seguidos, desde 1981 hasta 1983. Sigue siendo el récord.\n\nVídeo divulgativo.\n\n#curiosidades #récord"
+ },
+ "tags": {
+  "es": [
+   "estornudar sin parar",
+   "récord de estornudos",
+   "estornudos",
+   "curiosidades"
+  ]
+ },
+ "originalidad": "Lo cuenta como un día tuyo estornudando en todas partes y con el dato de que dormir era el único descanso.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "976 días seguidos estornudando.",
+   "Un millón de estornudos en un año."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "boca",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🤧",
+     "x": 800,
+     "y": 860,
+     "tam": 170,
+     "anim": "tiembla"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "976 DÍAS"
+     },
+     "y": 590,
+     "tam": 90,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si estornudaras sin parar durante dos años y medio?"
+   },
+   "destacar": {
+    "es": [
+     "estornudaras",
+     "medio?"
+    ]
+   },
+   "dibujo": "El prota en su cuarto estornudando con la mano en la boca."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "boca",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "INGLATERRA · 1981"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "rojo"
+    },
+    {
+     "t": "objeto",
+     "e": "🧒",
+     "x": 800,
+     "y": 950,
+     "tam": 150,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "A una niña inglesa de doce años le pasó en 1981."
+   },
+   "destacar": {
+    "es": [
+     "inglesa",
+     "1981."
+    ]
+   },
+   "dibujo": "El prota en la calle estornudando junto a una niña."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "boca",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🥣",
+     "x": 780,
+     "y": 1050,
+     "tam": 130,
+     "anim": "tiembla"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 1000000,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Al despertar, al comer, en clase. Un millón de estornudos solo el primer año."
+   },
+   "destacar": {
+    "es": [
+     "despertar",
+     "millón"
+    ]
+   },
+   "dibujo": "El prota estornuda sobre un bol de cereales mientras un contador sube a un millón."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "💤",
+     "x": 780,
+     "y": 800,
+     "tam": 140,
+     "anim": "flota"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿AGUANTARÍAS UNA SEMANA?"
+     },
+     "y": 1540,
+     "tam": 60,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Su único descanso era dormir. Mientras duermes, el cuerpo no estornuda."
+   },
+   "destacar": {
+    "es": [
+     "descanso",
+     "duermes"
+    ]
+   },
+   "dibujo": "El prota dormido en la cama, tranquilo, sin estornudar."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 330,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "triste"
+    },
+    {
+     "t": "objeto",
+     "e": "💊",
+     "x": 760,
+     "y": 950,
+     "tam": 150,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "🩺",
+     "x": 760,
+     "y": 760,
+     "tam": 130,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "Probó de todo. Ningún médico supo pararlo."
+   },
+   "destacar": {
+    "es": [
+     "todo.",
+     "pararlo."
+    ]
+   },
+   "dibujo": "El prota en el hospital rodeado de pastillas y un estetoscopio."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "sonrie"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 976,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 800,
+     "tam": 150,
+     "color": "verde",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Hasta que un día de 1983, sin más, paró. Novecientos setenta y seis días después."
+   },
+   "destacar": {
+    "es": [
+     "paró.",
+     "Novecientos"
+    ]
+   },
+   "dibujo": "El prota en la calle respira hondo con los brazos arriba y el contador marca 976."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "boca",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "❓",
+     "x": 800,
+     "y": 800,
+     "tam": 150,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "es": "Nadie sabe qué lo empezó, ni qué lo paró. Imagina estornudar sin parar durante dos años y medio."
+   },
+   "destacar": {
+    "es": [
+     "empezó",
+     "medio."
+    ]
+   },
+   "dibujo": "El prota vuelve a su cuarto y se tapa la boca, a punto de estornudar."
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "n": 76,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "epico",
+ "titulo_fijo": {
+  "en": "DAY 59: A CHRISTMAS CAROL SINGER WHO KNOWS ONE LINE"
+ },
+ "titulo": {
+  "en": "Day 59 of 100 to become a millionaire: a CHRISTMAS CAROL singer who knows one line 🎶"
+ },
+ "descripcion": {
+  "en": "Toni owes $49. Day 59: door to door carols. He only knows the first line of one song.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "christmas caroling"
+  ]
+ },
+ "originalidad": "Caroling for money with only one line of one song, until a house pays him to sing it forever.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 59
+ },
+ "escenas": [
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🎶 CAROLS $2"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 59. Toni goes caroling door to door. Two dollars a song."
+   },
+   "destacar": {
+    "en": [
+     "caroling",
+     "Two"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🎶 JINGLE BELLS..."
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "He knows one line. Jingle bells. Then he hums."
+   },
+   "destacar": {
+    "en": [
+     "one",
+     "hums."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "enfadado",
+     "pose": "cruzado",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🚪"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Ten doors close in his face. Halfway through the hum."
+   },
+   "destacar": {
+    "en": [
+     "Ten",
+     "hum."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "Then a little girl opens the door. She asks for the line again."
+   },
+   "destacar": {
+    "en": [
+     "girl",
+     "again."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$12"
+     },
+     "etiqueta": {
+      "en": "ENCORES"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "And again. Twelve times. Her dad pays a dollar per jingle."
+   },
+   "destacar": {
+    "en": [
+     "Twelve",
+     "dollar"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$37"
+     },
+     "etiqueta": {
+      "en": "DAY 59 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "He owes 37. Tomorrow he learns line two. She hates line two."
+   },
+   "destacar": {
+    "en": [
+     "37.",
+     "two."
+    ]
+   }
+  }
+ ]
+}

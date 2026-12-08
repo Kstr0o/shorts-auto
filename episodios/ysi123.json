@@ -1,0 +1,271 @@
+{
+ "n": 123,
+ "serie": "ysi",
+ "idiomas": [
+  "en"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "energia",
+ "musica": "asombro",
+ "titulo": {
+  "en": "Why is every day a tiny bit longer than it used to be? 🌍"
+ },
+ "descripcion": {
+  "en": "The Moon brakes the Earth: every century the day gets about two thousandths of a second longer, and the Moon drifts away about 4 cm a year.\n\nScience explainer.\n\n#science #space"
+ },
+ "tags": {
+  "en": [
+   "why days are getting longer",
+   "earth rotation slowing",
+   "moon tides",
+   "earth day length"
+  ]
+ },
+ "originalidad": "Shows the brake with the Earth and Moon in 3D and uses the 70 million year old shell with 372 days a year.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Your day is longer than your grandma's.",
+   "The Moon is stealing your time."
+  ]
+ },
+ "blender": {
+  "mecanismo": "planeta"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "planeta",
+     "x": 540,
+     "y": 960,
+     "r": 300
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "LONGER DAYS"
+     },
+     "y": 590,
+     "tam": 90,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "Why is every day a tiny bit longer than it used to be?"
+   },
+   "destacar": {
+    "en": [
+     "longer",
+     "used"
+    ]
+   },
+   "dibujo": "The Earth spinning slowly in space.",
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "planeta",
+     "x": 540,
+     "y": 960,
+     "r": 300
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 2,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 820,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "Every century, your day gets about two thousandths of a second longer."
+   },
+   "destacar": {
+    "en": [
+     "century",
+     "longer."
+    ]
+   },
+   "dibujo": "Close to the Earth's edge while a counter ticks up two milliseconds.",
+   "b3d": "de_cerca"
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "planeta",
+     "x": 420,
+     "y": 960,
+     "r": 220
+    },
+    {
+     "t": "luna",
+     "x": 840,
+     "y": 700
+    }
+   ],
+   "texto": {
+    "en": "The culprit is the Moon. Its pull drags the oceans into a bulge."
+   },
+   "destacar": {
+    "en": [
+     "Moon.",
+     "bulge."
+    ]
+   },
+   "dibujo": "The Earth and the Moon going around each other.",
+   "b3d": "luna"
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "planeta",
+     "x": 420,
+     "y": 960,
+     "r": 220
+    },
+    {
+     "t": "luna",
+     "x": 840,
+     "y": 700
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "WOULD YOU WANT 25 HOURS?"
+     },
+     "y": 1540,
+     "tam": 56,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "en": "Earth spins faster, so the bulge runs ahead, and the Moon tugs it back. Like a brake."
+   },
+   "destacar": {
+    "en": [
+     "bulge",
+     "brake."
+    ]
+   },
+   "dibujo": "Close-up of the Moon with the Earth behind it.",
+   "b3d": "luna_cerca"
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "planeta",
+     "x": 540,
+     "y": 960,
+     "r": 300
+    },
+    {
+     "t": "objeto",
+     "e": "🐚",
+     "x": 800,
+     "y": 1250,
+     "tam": 140,
+     "anim": "bote"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 365,
+      "a": 372,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 700,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "Seventy million years ago, a fossil shell shows a year had about three hundred seventy two days."
+   },
+   "destacar": {
+    "en": [
+     "Seventy",
+     "shell"
+    ]
+   },
+   "dibujo": "The night side of the Earth and a fossil shell next to a counter going to 372.",
+   "b3d": "noche"
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "planeta",
+     "x": 420,
+     "y": 960,
+     "r": 220
+    },
+    {
+     "t": "luna",
+     "x": 900,
+     "y": 620
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "en": "4 CM A YEAR"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "amarillo"
+    }
+   ],
+   "texto": {
+    "en": "And the Moon gets paid back: it drifts away about four centimeters every year."
+   },
+   "destacar": {
+    "en": [
+     "paid",
+     "away"
+    ]
+   },
+   "dibujo": "The camera pulls back as the Moon drifts farther from the Earth.",
+   "b3d": "alejarse"
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "planeta",
+     "x": 540,
+     "y": 960,
+     "r": 300
+    }
+   ],
+   "texto": {
+    "en": "So every day is a tiny bit longer than the last. And the Moon, a tiny bit farther."
+   },
+   "destacar": {
+    "en": [
+     "longer",
+     "farther"
+    ]
+   },
+   "dibujo": "The Earth spinning slowly again, like at the start.",
+   "b3d": "general"
+  }
+ ]
+}

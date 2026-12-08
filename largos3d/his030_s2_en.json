@@ -1,0 +1,154 @@
+{
+ "id": "his030_s2_en",
+ "formato": "vertical",
+ "idioma": "en",
+ "tono_voz": "humor",
+ "hud": "HOUR",
+ "titulo": "Your Boss Typed Differently and His Assistant Noticed ⌨️",
+ "descripcion": "One morning as your boss, and his assistant spots it in ten minutes.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "body swap story",
+  "animated story",
+  "office body swap"
+ ],
+ "originalidad": "The swap exposed by keystroke rhythm, a real way people can be identified.",
+ "gancho": {
+  "formula": "revelacion",
+  "nota": 0
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "GRAHAM": {
+   "color": "#2a3550",
+   "halo": "#f4c233",
+   "pelo": "corto",
+   "corbata": "#c8221f",
+   "k": 1.1
+  },
+  "KIM": {
+   "color": "#e0a030",
+   "halo": "#3de0ff",
+   "pelo": "coleta",
+   "peloColor": "#1a1018"
+  },
+  "DANA": {
+   "color": "#1a1a1e",
+   "halo": "#ff3d2e",
+   "pelo": "coleta",
+   "peloColor": "#c8a060",
+   "gabardina": true,
+   "k": 1.05
+  },
+  "RUTH": {
+   "color": "#6aa86a",
+   "halo": "#ffffff",
+   "pelo": "coleta",
+   "peloColor": "#7a7a7a"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 9,
+   "texto": "You're in your boss's body. You answer one email. Three lines.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "despacho",
+     "pose": "teclear",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 9,
+   "texto": "Ten minutes later his assistant walks in. Are you okay? You type differently today.",
+   "quien": [
+    {
+     "id": "KIM",
+     "en": "taquilla",
+     "pose": "pensar",
+     "objeto": "papel",
+     "e": "serio"
+    }
+   ],
+   "simbolo": "?"
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 9,
+   "texto": "That's real. The rhythm of how you type can identify you.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "despacho",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Real",
+    "Keystroke rhythm"
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 9,
+   "texto": "Some banks use it. The pause between two keys is almost a fingerprint.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "mesa",
+     "pose": "teclear",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 9,
+   "texto": "So you stop typing and read his emails instead.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "despacho",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "preocupado"
+    }
+   ],
+   "sfx": "pop"
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "terror",
+   "dia": 9,
+   "texto": "And the first one says: fire him before he sees the numbers. Him is you.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "despacho",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true
+  }
+ ]
+}

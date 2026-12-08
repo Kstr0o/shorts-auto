@@ -1,0 +1,239 @@
+{
+ "n": 68,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "jugueton",
+ "titulo_fijo": {
+  "en": "DAY 51: A SECRET SANTA WHERE HE IS EVERY SANTA"
+ },
+ "titulo": {
+  "en": "Day 51 of 100 to become a millionaire: a SECRET SANTA where he is every Santa 🎅"
+ },
+ "descripcion": {
+  "en": "Toni owes $12. Day 51: he runs the street's Secret Santa and secretly signs up as everyone's Santa.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "secret santa business"
+  ]
+ },
+ "originalidad": "He organizes a Secret Santa and draws his own name for every single person.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 51
+ },
+ "escenas": [
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🎅 SECRET SANTA"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 51. Toni organizes the street's Secret Santa. Ten dollar limit. He keeps the hat."
+   },
+   "destacar": {
+    "en": [
+     "Santa.",
+     "hat."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "movil",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🎩 TONI x10"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "He writes the names on little papers. Every single paper says Toni."
+   },
+   "destacar": {
+    "en": [
+     "papers.",
+     "Toni."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🎁 x10"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "So ten neighbors buy ten gifts. All of them for Toni."
+   },
+   "destacar": {
+    "en": [
+     "ten",
+     "Toni."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "At the party he opens ten boxes. Ten pairs of socks."
+   },
+   "destacar": {
+    "en": [
+     "ten",
+     "socks."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$30"
+     },
+     "etiqueta": {
+      "en": "GIFTS BACK"
+     },
+     "color": "#e63946",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Nobody else got anything. So he buys ten gifts back. Three dollars each."
+   },
+   "destacar": {
+    "en": [
+     "Nobody",
+     "three"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$42"
+     },
+     "etiqueta": {
+      "en": "DAY 51 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "He owes 42. And he has twenty socks. Next year he's still the organizer."
+   },
+   "destacar": {
+    "en": [
+     "42.",
+     "socks."
+    ]
+   }
+  }
+ ]
+}

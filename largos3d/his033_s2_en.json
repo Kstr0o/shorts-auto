@@ -1,0 +1,151 @@
+{
+ "id": "his033_s2_en",
+ "formato": "vertical",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAYS LEFT",
+ "titulo": "The Woman Replacing You Already Quit Your Job For You 📧",
+ "descripcion": "Every other morning she's you. And she isn't wasting her days.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "replaced story",
+  "animated story",
+  "body swap story"
+ ],
+ "originalidad": "The replacement told through a resignation email sent while she was in the hero's body.",
+ "gancho": {
+  "formula": "revelacion",
+  "nota": 0
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "JESS": {
+   "color": "#b83a5a",
+   "halo": "#f4c233",
+   "pelo": "coleta",
+   "peloColor": "#c87a3a"
+  },
+  "SAM": {
+   "color": "#e0a030",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "k": 1.05
+  },
+  "PAUL": {
+   "color": "#2a3550",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "corbata": "#3d61a8",
+   "k": 1.1
+  },
+  "LANDLORD": {
+   "color": "#6a5a4a",
+   "halo": "#ff3d2e",
+   "pelo": "sombrero",
+   "k": 1.12
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "dormitorio",
+   "hora": "amanecer",
+   "animo": "alegre",
+   "dia": 6,
+   "texto": "You wake up in your own body again. Your diary closed on the desk.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "terror",
+   "dia": 6,
+   "texto": "Your roommate asks when you're leaving. You told him yesterday. Except yesterday, you were her.",
+   "quien": [
+    {
+     "id": "SAM",
+     "en": "encimera",
+     "pose": "pensar",
+     "objeto": "taza",
+     "e": "serio"
+    }
+   ],
+   "simbolo": "!"
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 6,
+   "texto": "Your boss shakes your hand. Sorry to lose you. Great idea, bringing in Jess.",
+   "quien": [
+    {
+     "id": "PAUL",
+     "en": "despacho",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "terror",
+   "dia": 6,
+   "texto": "In your sent folder: a resignation. Monday, 9:14.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "teclear",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Sent: Monday 9:14",
+    "Resignation"
+   ]
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 6,
+   "texto": "You try to take it back. The job is already filled.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "pensar",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 6,
+   "texto": "So you write yourself a note: don't quit anything. And she texts back: cute note.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true
+  }
+ ]
+}

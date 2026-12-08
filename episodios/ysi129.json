@@ -1,0 +1,381 @@
+{
+ "n": 129,
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "energia",
+ "musica": "curioso",
+ "titulo": {
+  "es": "¿Y si las abejas votaran dónde vivir? 🐝"
+ },
+ "descripcion": {
+  "es": "Cuando una colmena se divide, miles de abejas eligen su casa nueva por votación: bailando.\n\nVídeo divulgativo.\n\n#abejas #curiosidades"
+ },
+ "tags": {
+  "es": [
+   "abejas",
+   "enjambre",
+   "abejas votan",
+   "danza de las abejas",
+   "curiosidades"
+  ]
+ },
+ "originalidad": "Cuenta la mudanza del enjambre como unas elecciones con bailes y quórum, no la miel ni las picaduras.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Diez mil abejas y una sola casa nueva.",
+   "Las abejas eligen casa bailando."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "🐝",
+     "x": 620,
+     "y": 820,
+     "tam": 120,
+     "anim": "gira"
+    },
+    {
+     "t": "objeto",
+     "e": "🐝",
+     "x": 820,
+     "y": 760,
+     "tam": 100,
+     "anim": "gira"
+    },
+    {
+     "t": "objeto",
+     "e": "🐝",
+     "x": 720,
+     "y": 1000,
+     "tam": 110,
+     "anim": "gira"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 300,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "VOTAN BAILANDO"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si las abejas votaran dónde vivir? Spoiler: ya lo hacen."
+   },
+   "destacar": {
+    "es": [
+     "votaran",
+     "hacen."
+    ]
+   },
+   "dibujo": "El prota señala tres abejas que bailan en el aire en el parque."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "tarde"
+    },
+    {
+     "t": "objeto",
+     "e": "🌳",
+     "x": 760,
+     "y": 900,
+     "tam": 260,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🐝",
+     "x": 760,
+     "y": 1050,
+     "tam": 150,
+     "anim": "tiembla"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 10000,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 620,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "En primavera, media colmena se va con la reina. Unas diez mil abejas colgadas de una rama."
+   },
+   "destacar": {
+    "es": [
+     "reina.",
+     "diez"
+    ]
+   },
+   "dibujo": "Una bola enorme de abejas colgando de la rama de un árbol, con un contador que sube."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "🐝",
+     "x": 540,
+     "y": 700,
+     "tam": 90,
+     "anim": "flota"
+    },
+    {
+     "t": "objeto",
+     "e": "🏠",
+     "x": 330,
+     "y": 1050,
+     "tam": 170,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🌳",
+     "x": 760,
+     "y": 1050,
+     "tam": 180,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "Unos cientos salen a buscar casa: huecos en árboles, tejados, chimeneas."
+   },
+   "destacar": {
+    "es": [
+     "casa",
+     "chimeneas."
+    ]
+   },
+   "dibujo": "Abejas exploradoras volando entre un tejado y un árbol hueco."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "🐝",
+     "x": 540,
+     "y": 880,
+     "tam": 170,
+     "anim": "gira"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "BAILE = VOTO"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "verde"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿A QUÉ CASA VOTARÍAS?"
+     },
+     "y": 1540,
+     "tam": 60,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Al volver, cada exploradora baila. Cuanto mejor es el sitio, más veces repite el baile."
+   },
+   "destacar": {
+    "es": [
+     "baila.",
+     "repite"
+    ]
+   },
+   "dibujo": "Una abeja dando vueltas en ocho delante de las demás."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "🐝",
+     "x": 430,
+     "y": 880,
+     "tam": 120,
+     "anim": "gira"
+    },
+    {
+     "t": "objeto",
+     "e": "🐝",
+     "x": 650,
+     "y": 880,
+     "tam": 120,
+     "anim": "gira"
+    },
+    {
+     "t": "objeto",
+     "e": "🐝",
+     "x": 540,
+     "y": 1080,
+     "tam": 120,
+     "anim": "gira"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 880,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sonrie"
+    }
+   ],
+   "texto": {
+    "es": "Las demás van a ver el sitio y, si les gusta, bailan también. Los malos se quedan sin bailarinas."
+   },
+   "destacar": {
+    "es": [
+     "bailan",
+     "bailarinas."
+    ]
+   },
+   "dibujo": "Varias abejas bailando a la vez y el prota contándolas."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "tarde"
+    },
+    {
+     "t": "objeto",
+     "e": "🌳",
+     "x": 760,
+     "y": 950,
+     "tam": 240,
+     "anim": "quieto"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 30,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 700,
+     "tam": 150,
+     "color": "verde",
+     "fija": true
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "QUÓRUM"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "amarillo"
+    }
+   ],
+   "texto": {
+    "es": "Cuando unas treinta coinciden en el mismo hueco, se acabó la votación."
+   },
+   "destacar": {
+    "es": [
+     "treinta",
+     "votación."
+    ]
+   },
+   "dibujo": "Un árbol hueco con un contador que llega a treinta abejas en la puerta."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "tarde"
+    },
+    {
+     "t": "objeto",
+     "e": "🐝",
+     "x": 540,
+     "y": 800,
+     "tam": 200,
+     "anim": "bote"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "sonrie"
+    }
+   ],
+   "texto": {
+    "es": "Diez mil abejas despegan a la vez hacia su casa nueva. Así votan las abejas dónde vivir."
+   },
+   "destacar": {
+    "es": [
+     "despegan",
+     "votan"
+    ]
+   },
+   "dibujo": "El enjambre entero sale volando y el prota levanta los brazos."
+  }
+ ]
+}

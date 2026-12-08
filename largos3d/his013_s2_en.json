@@ -1,0 +1,156 @@
+{
+ "id": "his013_s2_en",
+ "formato": "vertical",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "titulo": "Rule 4: Never Turn On the Fan in the Basement 🌀",
+ "descripcion": "Rule four sounded silly. Then you turned the fan on.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "apartment rules story",
+  "animated story",
+  "infrasound"
+ ],
+ "originalidad": "The rule explained by real infrasound: a fan that made an engineer see a grey figure.",
+ "gancho": {
+  "formula": "revelacion",
+  "nota": 0
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "NIA": {
+   "color": "#8a4fd8",
+   "halo": "#ffd27a",
+   "pelo": "coleta",
+   "peloColor": "#1a1018"
+  },
+  "ROSA": {
+   "color": "#9a6a8a",
+   "halo": "#ffffff",
+   "pelo": "coleta",
+   "peloColor": "#bcbcbc",
+   "k": 0.95
+  },
+  "ELI": {
+   "color": "#3a4a3a",
+   "halo": "#ff3d2e",
+   "pelo": "corto",
+   "gabardina": true,
+   "k": 1.1
+  },
+  "DOC": {
+   "color": "#e8e8f0",
+   "halo": "#3de0ff",
+   "pelo": "corto"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 14,
+   "texto": "Rule four of your new apartment: never turn on the old fan in the basement.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "pensar",
+     "objeto": "papel",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "4. Never turn on the basement fan"
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 14,
+   "texto": "You flip the switch. It groans and starts to spin.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "caldera",
+     "pose": "quieto",
+     "objeto": "linterna",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "luz": "parpadeo"
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 14,
+   "texto": "A minute later your eyes water and something grey moves at the edge of your sight.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cajas",
+     "pose": "susto",
+     "objeto": "linterna",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "!"
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 14,
+   "texto": "That's real. In 1998 an engineer saw a grey figure in his lab. It was a fan.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Real",
+    "19 hertz"
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 14,
+   "texto": "It made a sound too low to hear that shook his eyes.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "escalera",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 14,
+   "texto": "You switch it off. The grey thing is gone. So who knew about the fan before you did?",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "caldera",
+     "pose": "arriba",
+     "e": "serio"
+    }
+   ],
+   "silencio": true
+  }
+ ]
+}

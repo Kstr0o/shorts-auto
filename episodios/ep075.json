@@ -1,0 +1,241 @@
+{
+ "n": 75,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "tension",
+ "titulo_fijo": {
+  "en": "DAY 58: A PROFESSIONAL COMPLAINT WRITER"
+ },
+ "titulo": {
+  "en": "Day 58 of 100 to become a millionaire: a professional COMPLAINT writer 😤"
+ },
+ "descripcion": {
+  "en": "Toni owes $35. Day 58: he writes complaint letters for the whole street. Then a complaint arrives about him.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "complaint letter writing"
+  ]
+ },
+ "originalidad": "A complaint writing service that ends with the writer receiving the best-written complaint of all.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 58
+ },
+ "escenas": [
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "😤 COMPLAINTS $3"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 58. Toni writes complaint letters for people. Three dollars. Very angry."
+   },
+   "destacar": {
+    "en": [
+     "complaint",
+     "angry."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$9"
+     },
+     "etiqueta": {
+      "en": "3 LETTERS"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "The pizza place. The bus company. The guy with the loud trumpet."
+   },
+   "destacar": {
+    "en": [
+     "pizza",
+     "trumpet."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🎺 THAT'S ME"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Wait. The guy with the trumpet is him."
+   },
+   "destacar": {
+    "en": [
+     "trumpet",
+     "him."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "movil",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "Two days later a letter arrives. A complaint. About Toni. Beautifully written."
+   },
+   "destacar": {
+    "en": [
+     "letter",
+     "Toni."
+    ]
+   }
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$23"
+     },
+     "etiqueta": {
+      "en": "FINE"
+     },
+     "color": "#e63946",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "The city fines him twenty three dollars. The letter used his favorite words."
+   },
+   "destacar": {
+    "en": [
+     "twenty",
+     "favorite"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$49"
+     },
+     "etiqueta": {
+      "en": "DAY 58 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "He owes 49. Toni wrote the complaint himself. For three dollars."
+   },
+   "destacar": {
+    "en": [
+     "49.",
+     "himself."
+    ]
+   }
+  }
+ ]
+}

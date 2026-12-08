@@ -1,0 +1,150 @@
+{
+ "id": "his033_s1_en",
+ "formato": "vertical",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAYS LEFT",
+ "titulo": "Nobody Noticed When They Swapped Her For Someone Else 🚪",
+ "descripcion": "Half the people in a real experiment didn't notice the swap.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "replaced story",
+  "animated story",
+  "change blindness"
+ ],
+ "originalidad": "The replacement story told through the real 1998 door experiment.",
+ "gancho": {
+  "formula": "revelacion",
+  "nota": 0
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "JESS": {
+   "color": "#b83a5a",
+   "halo": "#f4c233",
+   "pelo": "coleta",
+   "peloColor": "#c87a3a"
+  },
+  "SAM": {
+   "color": "#e0a030",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "k": 1.05
+  },
+  "PAUL": {
+   "color": "#2a3550",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "corbata": "#3d61a8",
+   "k": 1.1
+  },
+  "LANDLORD": {
+   "color": "#6a5a4a",
+   "halo": "#ff3d2e",
+   "pelo": "sombrero",
+   "k": 1.12
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "dormitorio",
+   "hora": "amanecer",
+   "animo": "misterio",
+   "dia": 7,
+   "texto": "You wake up as a stranger called Jess. Your key still fits your own door.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "pie",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "?"
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 7,
+   "texto": "Your roommate smiles at her. At you. Oh hey Jess, here to measure the room again?",
+   "quien": [
+    {
+     "id": "SAM",
+     "en": "sofa",
+     "pose": "sentado",
+     "objeto": "taza",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "asombro",
+   "dia": 7,
+   "texto": "People rarely notice a swap. In 1998 a stranger asked people for directions.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "paso",
+     "pose": "pensar",
+     "e": "normal"
+    }
+   ],
+   "etiquetas": [
+    "Real",
+    "1998 study"
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "asombro",
+   "dia": 7,
+   "texto": "Two men carried a door between them. Behind it, the stranger was swapped.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "lejos",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "asombro",
+   "dia": 7,
+   "texto": "Half the people kept talking to the new man.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "escaparate",
+     "pose": "senalar",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 7,
+   "texto": "So when Jess wakes up as you tomorrow, who's going to notice?",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "cama",
+     "pose": "sentado",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true
+  }
+ ]
+}

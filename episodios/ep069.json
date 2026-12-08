@@ -1,0 +1,240 @@
+{
+ "n": 69,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "curioso",
+ "titulo_fijo": {
+  "en": "DAY 52: SELLING PRE-WRITTEN NEW YEAR'S RESOLUTIONS"
+ },
+ "titulo": {
+  "en": "Day 52 of 100 to become a millionaire: selling pre-written NEW YEAR'S RESOLUTIONS 📜"
+ },
+ "descripcion": {
+  "en": "Toni owes $42. Day 52: resolutions in sealed envelopes. Five dollars. He breaks his own before lunch.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "selling new year resolutions"
+  ]
+ },
+ "originalidad": "Pre-written resolutions sold in envelopes, and the seller breaks his by noon.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 52
+ },
+ "escenas": [
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "📜 RESOLUTIONS $5"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 52. Toni sells New Year's resolutions. Pre-written. Sealed. Five dollars."
+   },
+   "destacar": {
+    "en": [
+     "resolutions.",
+     "Five"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$15"
+     },
+     "etiqueta": {
+      "en": "3 SOLD"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Three people buy one. Run every morning. Read a book. Save money."
+   },
+   "destacar": {
+    "en": [
+     "Three",
+     "money."
+    ]
+   }
+  },
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$7"
+     },
+     "etiqueta": {
+      "en": "PIZZA"
+     },
+     "color": "#e63946",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "His own envelope says: save money. At noon he buys a seven dollar pizza."
+   },
+   "destacar": {
+    "en": [
+     "save",
+     "seven"
+    ]
+   }
+  },
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "Then a customer walks in. Also eating pizza. Also holding an envelope."
+   },
+   "destacar": {
+    "en": [
+     "customer",
+     "envelope."
+    ]
+   }
+  },
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "📜 SAVE MONEY"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "They're the same resolution. He sold his own resolution twice."
+   },
+   "destacar": {
+    "en": [
+     "same",
+     "twice."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$34"
+     },
+     "etiqueta": {
+      "en": "DAY 52 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "He owes 34. Next year's resolution: write different resolutions."
+   },
+   "destacar": {
+    "en": [
+     "34.",
+     "different"
+    ]
+   }
+  }
+ ]
+}

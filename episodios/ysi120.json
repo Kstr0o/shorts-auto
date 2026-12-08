@@ -1,0 +1,305 @@
+{
+ "n": 120,
+ "serie": "ysi",
+ "idiomas": [
+  "en"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "energia",
+ "musica": "curioso",
+ "titulo": {
+  "en": "Why is there 2 meters of wire hiding in a light bulb? 💡"
+ },
+ "descripcion": {
+  "en": "In an old 60 W bulb the tungsten filament is about 2 meters long, coiled and then coiled again.\n\nScience explainer.\n\n#science #engineering"
+ },
+ "tags": {
+  "en": [
+   "light bulb filament length",
+   "how a light bulb works",
+   "tungsten filament",
+   "incandescent bulb"
+  ]
+ },
+ "originalidad": "Shows the double coil of the filament in 3D and explains why a long thin wire is what makes the light.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Two meters of wire in your lamp.",
+   "The filament is longer than you."
+  ]
+ },
+ "blender": {
+  "mecanismo": "bombilla"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "noche"
+    },
+    {
+     "t": "objeto",
+     "e": "💡",
+     "x": 540,
+     "y": 900,
+     "tam": 240,
+     "anim": "flota"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "2 METERS INSIDE"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "Why is there two meters of wire hiding in a light bulb?"
+   },
+   "destacar": {
+    "en": [
+     "meters",
+     "bulb?"
+    ]
+   },
+   "dibujo": "An old light bulb, switched off, turning slowly.",
+   "b3d": "apagada"
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "noche"
+    },
+    {
+     "t": "objeto",
+     "e": "💡",
+     "x": 540,
+     "y": 900,
+     "tam": 220,
+     "anim": "quieto"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 2,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 700,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "In an old sixty watt bulb, the filament is about two meters long if you stretch it out."
+   },
+   "destacar": {
+    "en": [
+     "sixty",
+     "stretch"
+    ]
+   },
+   "dibujo": "Close-up of the filament inside the glass.",
+   "b3d": "filamento"
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "noche"
+    },
+    {
+     "t": "objeto",
+     "e": "🌀",
+     "x": 540,
+     "y": 900,
+     "tam": 200,
+     "anim": "gira"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "en": "COIL INSIDE A COIL"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "amarillo"
+    }
+   ],
+   "texto": {
+    "en": "It's a tungsten wire, wound into a coil, and that coil wound into another coil."
+   },
+   "destacar": {
+    "en": [
+     "tungsten",
+     "coil."
+    ]
+   },
+   "dibujo": "The coiled filament glowing inside the glass.",
+   "b3d": "filamento"
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "noche"
+    },
+    {
+     "t": "objeto",
+     "e": "🔥",
+     "x": 540,
+     "y": 900,
+     "tam": 200,
+     "anim": "late"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "WOULD YOU HAVE GUESSED?"
+     },
+     "y": 1540,
+     "tam": 58,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "en": "The longer and thinner the wire, the more it fights the current, and the hotter it gets."
+   },
+   "destacar": {
+    "en": [
+     "thinner",
+     "hotter"
+    ]
+   },
+   "dibujo": "The filament glowing red and pulsing with heat.",
+   "b3d": "calor"
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "noche"
+    },
+    {
+     "t": "objeto",
+     "e": "💡",
+     "x": 540,
+     "y": 900,
+     "tam": 240,
+     "anim": "late"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 2500,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 700,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "It reaches around two thousand five hundred degrees. Hot enough to glow white."
+   },
+   "destacar": {
+    "en": [
+     "thousand",
+     "white."
+    ]
+   },
+   "dibujo": "The filament goes from red to white and the bulb lights everything.",
+   "b3d": "enciende"
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "noche"
+    },
+    {
+     "t": "objeto",
+     "e": "🌀",
+     "x": 540,
+     "y": 900,
+     "tam": 160,
+     "anim": "gira"
+    },
+    {
+     "t": "objeto",
+     "e": "💅",
+     "x": 780,
+     "y": 1150,
+     "tam": 110,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "en": "Coiling it twice packs two meters into a space smaller than your fingernail."
+   },
+   "destacar": {
+    "en": [
+     "twice",
+     "fingernail."
+    ]
+   },
+   "dibujo": "The tiny double coil next to a fingernail for scale.",
+   "b3d": "filamento"
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "noche"
+    },
+    {
+     "t": "objeto",
+     "e": "💡",
+     "x": 540,
+     "y": 900,
+     "tam": 240,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "en": "That's why there's two meters of wire hiding in every old light bulb."
+   },
+   "destacar": {
+    "en": [
+     "two",
+     "bulb."
+    ]
+   },
+   "dibujo": "The bulb switched off again, turning slowly, like at the start.",
+   "b3d": "apagada"
+  }
+ ]
+}

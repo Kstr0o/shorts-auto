@@ -1,0 +1,1655 @@
+{
+ "id": "his013_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "partes": true,
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "NIA": {
+   "color": "#8a4fd8",
+   "halo": "#ffd27a",
+   "pelo": "coleta",
+   "peloColor": "#1a1018"
+  },
+  "ROSA": {
+   "color": "#9a6a8a",
+   "halo": "#ffffff",
+   "pelo": "coleta",
+   "peloColor": "#bcbcbc",
+   "k": 0.95
+  },
+  "ELI": {
+   "color": "#3a4a3a",
+   "halo": "#ff3d2e",
+   "pelo": "corto",
+   "gabardina": true,
+   "k": 1.1
+  },
+  "DOC": {
+   "color": "#e8e8f0",
+   "halo": "#3de0ff",
+   "pelo": "corto"
+  }
+ },
+ "titulo": "Your New Apartment Came With 9 Rules. Rule 9 Is About You",
+ "descripcion": "The rent is 300 dollars. The apartment is perfect. Inside the closet door, someone taped nine rules. Eight of them make sense once you find out why. The ninth is in a sealed envelope: open on day 30.\n\nAn original animated story in 4 parts. Fiction.\n\n#story #animation",
+ "tags": [
+  "apartment rules story",
+  "animated story",
+  "rules horror story",
+  "story time",
+  "creepy apartment"
+ ],
+ "paquete": {
+  "titulo": "Your New Apartment Came With 9 Rules. Rule 9 Is About You",
+  "miniatura": "a list of rules taped inside a closet door, a sealed envelope with 9 on it in a flashlight beam; text: DON'T OPEN YET"
+ },
+ "promesa": "By the end of this, you'll know who wrote the rules, and what rule nine says.",
+ "originalidad": "Every rule has a real explanation (carbon monoxide, the Hum, infrasound) and the sealed ninth rule reveals the hero wrote them all before losing their memory.",
+ "gancho": {
+  "formula": "lista",
+  "nota": 0,
+  "descartados": [
+   "The rent was 300 dollars. The rules were free.",
+   "Rule 9 was in a sealed envelope. It had your name on it."
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 30,
+   "texto": "Your new apartment came with nine rules. And tonight, day thirty, you're finally allowed to open rule nine.",
+   "capitulo": "Rules one to three",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "objeto": "carta",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "flash",
+   "luz": "parpadeo"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 30,
+   "texto": "It's been in a sealed envelope since you moved in. Taped inside the closet door, under the other eight.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "objeto": "linterna",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Rule 9",
+    "Open on day 30"
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 30,
+   "texto": "You tear it open. The first word is your name.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "ventana",
+     "pose": "susto",
+     "objeto": "carta",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "!",
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 30,
+   "texto": "By the end, you'll know who wrote these rules. And what rule nine says.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "objeto": "carta",
+     "e": "serio"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 1,
+   "texto": "So let's rewind to day one, when the rent was three hundred dollars and nobody asked why.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "andar",
+     "objeto": "caja",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "rebobinar",
+   "panel": {
+    "titulo": "Day",
+    "de": 30,
+    "a": 1,
+    "insignia": "Rewind"
+   },
+   "clima": "hojas"
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 1,
+   "texto": "Rosa, the landlady, hands you the key and doesn't come inside. She just says, read the door.",
+   "quien": [
+    {
+     "id": "ROSA",
+     "en": "centro",
+     "pose": "quieto",
+     "objeto": "llave",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "fondo",
+     "pose": "llevar",
+     "objeto": "caja",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Rosa",
+    "Landlady"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 1,
+   "texto": "The place is perfect. Big windows. A real kitchen. Way too nice for three hundred dollars.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "And inside the closet door, a sheet of paper. Nine rules, written by hand.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "preocupado"
+    }
+   ],
+   "luz": "foco"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Rule one. Never sleep with the heater on.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "pensar",
+     "objeto": "papel",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "1. Never sleep with the heater on"
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Rule two. If you hear a hum at three in the morning, don't follow it.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "ventana",
+     "pose": "pensar",
+     "objeto": "papel",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "2. The hum at 3 AM",
+    "Don't follow it"
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Rule three. Don't open the door to the man who knows your name.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "3. The man who knows your name"
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "Five more after that. And rule nine, sealed. Open on day thirty.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "objeto": "carta",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "4 to 8",
+    "9. Sealed"
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "tarde",
+   "animo": "alegre",
+   "dia": 2,
+   "texto": "Your best friend Nia laughs so hard she spills her coffee. It's a prank, she says. Or a very weird old lady.",
+   "quien": [
+    {
+     "id": "NIA",
+     "en": "mesa1",
+     "pose": "sentado",
+     "objeto": "taza",
+     "e": "mueca"
+    },
+    {
+     "id": "YOU",
+     "en": "mesa2",
+     "pose": "sentado",
+     "objeto": "taza",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Nia",
+    "Your best friend"
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 2,
+   "texto": "Then she says what you were thinking. Three hundred dollars. Just follow the rules.",
+   "quien": [
+    {
+     "id": "NIA",
+     "en": "mesa1",
+     "pose": "senalar",
+     "objeto": "taza",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "frio",
+   "dia": 4,
+   "texto": "It's cold on night four. So cold you can see your breath.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "luz": "velas",
+   "transicion": "barrido"
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "frio",
+   "dia": 4,
+   "texto": "The old gas heater in the corner is right there. One night won't matter.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "madrugada",
+   "animo": "sueno",
+   "dia": 4,
+   "texto": "You fall asleep on the couch with it on.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "luz": "fuego"
+  },
+  {
+   "sitio": "salon",
+   "hora": "madrugada",
+   "animo": "terror",
+   "dia": 5,
+   "texto": "You wake up at five with a headache like a hammer. And there's a woman standing in the kitchen doorway.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "caido",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "?",
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "salon",
+   "hora": "madrugada",
+   "animo": "terror",
+   "dia": 5,
+   "texto": "You blink, and she's gone. Your head is spinning. You crawl to the window and open it.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 5,
+   "texto": "Nia goes pale reading her phone. And here's the crazy part. This happened to a real family in 1921.",
+   "quien": [
+    {
+     "id": "NIA",
+     "en": "mesa1",
+     "pose": "pensar",
+     "objeto": "movil",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Real",
+    "1921"
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 5,
+   "texto": "They heard footsteps and saw figures in their house. A doctor found the cause. A broken furnace. Carbon monoxide.",
+   "quien": [
+    {
+     "id": "NIA",
+     "en": "mesa2",
+     "pose": "senalar",
+     "objeto": "movil",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 5,
+   "texto": "Carbon monoxide has no smell and no color. It can make you see people who aren't there.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa1",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "No smell",
+    "No color"
+   ]
+  },
+  {
+   "sitio": "tienda",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 5,
+   "texto": "So you buy a carbon monoxide alarm. Rule one isn't a ghost story. It's a warning.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "caja",
+     "pose": "quieto",
+     "objeto": "caja",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 9,
+   "texto": "And on night nine, at three in the morning, you hear it. A hum.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "transicion": "negro"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 9,
+   "texto": "Low. Steady. Like a truck idling somewhere far away. Except there's no truck.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "pensar",
+     "e": "miedo"
+    }
+   ],
+   "burbuja": "Don't follow it"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 9,
+   "texto": "Rule two says don't follow it. But it's coming from inside your own wall.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "andar",
+     "objeto": "linterna",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 9,
+   "texto": "Your new apartment came with nine rules, and rule two says don't follow the hum. So of course you follow it.",
+   "capitulo": "Rules four to six",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "taquilla",
+     "pose": "andar",
+     "objeto": "linterna",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "barrido",
+   "luz": "parpadeo"
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 9,
+   "texto": "And here's the crazy part. Some people really hear a low hum at night that others can't. It even has a name. The Hum.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "objeto": "linterna",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Real",
+    "The Hum"
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "madrugada",
+   "animo": "asombro",
+   "dia": 9,
+   "texto": "Towns in New Mexico and England have reports going back decades. Nobody's fully explained it.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "fondo",
+     "pose": "pensar",
+     "objeto": "linterna",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 9,
+   "texto": "But your hum isn't a mystery town noise. It stops right at the big mirror in the hallway.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "lejos",
+     "pose": "quieto",
+     "objeto": "linterna",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "madrugada",
+   "animo": "terror",
+   "dia": 9,
+   "texto": "And rule six is: never move the mirror.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "susto",
+     "objeto": "linterna",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "6. Never move the mirror"
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 10,
+   "texto": "For four days, you don't move it. You read the other rules instead.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "serio"
+    }
+   ],
+   "transicion": "avance",
+   "panel": {
+    "titulo": "Day",
+    "de": 10,
+    "a": 14,
+    "insignia": "Fast forward"
+   }
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 14,
+   "texto": "Rule four. Never turn on the old fan in the basement.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "pensar",
+     "objeto": "papel",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "4. Never turn on the basement fan"
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 14,
+   "texto": "Rule five. Water the plant on the windowsill every single day.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "ventana",
+     "pose": "pensar",
+     "objeto": "papel",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "5. Water the plant",
+    "Every day"
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 14,
+   "texto": "The basement smells like dust and rust. The fan is huge and old, bolted to the wall.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "escalera",
+     "pose": "andar",
+     "objeto": "linterna",
+     "e": "miedo"
+    }
+   ],
+   "luz": "parpadeo",
+   "transicion": "barrido"
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 14,
+   "texto": "You flip the switch. It groans. And slowly, it starts to spin.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "caldera",
+     "pose": "quieto",
+     "objeto": "linterna",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 14,
+   "texto": "After a minute you feel sick. Your eyes water. And something grey moves in the corner of your eye.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cajas",
+     "pose": "susto",
+     "objeto": "linterna",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "!"
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 14,
+   "texto": "And here's the crazy part. In 1998, an engineer saw a grey figure in his lab. It was a fan.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Real",
+    "19 hertz"
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 14,
+   "texto": "The fan made a sound too low to hear, about nineteen beats a second. It made his eyes vibrate.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "escalera",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "alegre",
+   "dia": 14,
+   "texto": "You switch it off. The grey thing disappears. Another rule that's not a ghost. Just physics.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "caldera",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "parque",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 15,
+   "texto": "You tell Nia about the fan in the park. She says the rules are starting to sound like a guardian angel.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "banco",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "NIA",
+     "en": "banco2",
+     "pose": "sentado",
+     "objeto": "taza",
+     "e": "feliz"
+    }
+   ],
+   "clima": "hojas"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 16,
+   "texto": "So you water the plant every day. You leave the fan off. You sleep with the heater off and the alarm on.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "ventana",
+     "pose": "quieto",
+     "objeto": "taza",
+     "e": "feliz"
+    }
+   ],
+   "luz": "foco"
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 18,
+   "texto": "Nia comes over and admits it. Whoever wrote these was looking out for you.",
+   "quien": [
+    {
+     "id": "NIA",
+     "en": "sofa2",
+     "pose": "sentado",
+     "objeto": "taza",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 18,
+   "texto": "Then she looks at the paper for a long time and asks: why does this handwriting look familiar?",
+   "quien": [
+    {
+     "id": "NIA",
+     "en": "sofa2",
+     "pose": "pensar",
+     "objeto": "papel",
+     "e": "serio"
+    }
+   ],
+   "simbolo": "?"
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 20,
+   "texto": "Day twenty. Someone knocks on your door. A man's voice says your name. Your full name.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 20,
+   "texto": "Rule three. You don't open it. Through the peephole there's a tall man in a dark coat.",
+   "quien": [
+    {
+     "id": "ELI",
+     "en": "fondo",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "luz": "parpadeo",
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 20,
+   "texto": "He says: it's me. Eli. Four B. You really don't remember me again?",
+   "quien": [
+    {
+     "id": "ELI",
+     "en": "fondo",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 20,
+   "texto": "Your new apartment came with nine rules, and the man who knows your name just said the word: again.",
+   "capitulo": "The mirror",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "taquilla",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "barrido"
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 20,
+   "texto": "You don't open the door. He leaves a note under it. Ask Rosa about the hospital.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "pensar",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 21,
+   "texto": "You find Rosa in the hallway. When you say the word hospital, she starts to cry.",
+   "quien": [
+    {
+     "id": "ROSA",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "fondo",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 21,
+   "texto": "She says: you lived here last winter too. The heater broke. Eli found you on the floor.",
+   "quien": [
+    {
+     "id": "ROSA",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "Last winter"
+   ]
+  },
+  {
+   "sitio": "metro",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 21,
+   "texto": "You take the metro to the hospital. Nobody there should know your name. The nurse at the desk does.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "banco",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "transicion": "barrido"
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 21,
+   "texto": "You were in the hospital for weeks. When you came out, you didn't remember the apartment.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "DOC",
+     "en": "pie",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "serio"
+    }
+   ],
+   "transicion": "rebobinar",
+   "musica": "triste"
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 21,
+   "texto": "And here's the crazy part. That's real. Carbon monoxide can damage the part of the brain that stores new memories.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "silla",
+     "pose": "senalar",
+     "objeto": "papel",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Real",
+    "Memory loss"
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 21,
+   "texto": "Some survivors lose weeks or months. Some never get them back.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pie",
+     "pose": "pensar",
+     "objeto": "papel",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 21,
+   "texto": "Rosa says you asked to come back. Cheap rent, you said. And you wanted to find something.",
+   "quien": [
+    {
+     "id": "ROSA",
+     "en": "centro",
+     "pose": "quieto",
+     "objeto": "llave",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 21,
+   "texto": "Find what?",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "fondo",
+     "pose": "pensar",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "?"
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 22,
+   "texto": "That night, you move the mirror.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "llevar",
+     "e": "serio"
+    }
+   ],
+   "anillo": true,
+   "luz": "parpadeo"
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 22,
+   "texto": "Behind it there's a small door. Behind the door, the hum gets louder.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "lejos",
+     "pose": "susto",
+     "objeto": "linterna",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "simbolo": "!"
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 22,
+   "texto": "A tiny room. An old pump humming in the wall. And a desk covered in paper.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cajas",
+     "pose": "quieto",
+     "objeto": "linterna",
+     "e": "miedo"
+    }
+   ],
+   "luz": "velas"
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 22,
+   "texto": "Drafts of the rules. Crossed out. Rewritten. Dozens of them.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Draft 1",
+    "Draft 2",
+    "Draft 3"
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 22,
+   "texto": "And at the bottom, the same signature as on your lease. Yours.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "caldera",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 22,
+   "texto": "You and Nia compare the drafts with your old letters. The same loops. The same crossed sevens.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "teclear",
+     "e": "serio"
+    },
+    {
+     "id": "NIA",
+     "en": "mesa2",
+     "pose": "teclear",
+     "e": "serio"
+    }
+   ],
+   "luz": "velas"
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 22,
+   "texto": "You wrote the rules. Last winter. Before the heater. For a version of you who wouldn't remember.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 23,
+   "texto": "Nia stays over. She keeps saying it's fine. Her hands are shaking.",
+   "quien": [
+    {
+     "id": "NIA",
+     "en": "sofa2",
+     "pose": "abrazo",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "abrazo",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 23,
+   "texto": "Then she reads the one rule you skipped. Rule seven.",
+   "quien": [
+    {
+     "id": "NIA",
+     "en": "sofa2",
+     "pose": "pensar",
+     "objeto": "papel",
+     "e": "serio"
+    }
+   ],
+   "burbuja": "Rule 7?"
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 23,
+   "texto": "If the man in four B asks for sugar, say you have none.",
+   "quien": [
+    {
+     "id": "NIA",
+     "en": "sofa2",
+     "pose": "senalar",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "7. If 4B asks for sugar",
+    "You have none"
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "madrugada",
+   "animo": "terror",
+   "dia": 25,
+   "texto": "Your new apartment came with nine rules, and the man in four B is at your door with an empty cup.",
+   "capitulo": "Rule nine",
+   "quien": [
+    {
+     "id": "ELI",
+     "en": "fondo",
+     "pose": "quieto",
+     "objeto": "taza",
+     "e": "serio"
+    }
+   ],
+   "transicion": "flash",
+   "luz": "parpadeo"
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 25,
+   "texto": "It's three in the morning. He smiles. Sorry, neighbor. Do you have any sugar?",
+   "quien": [
+    {
+     "id": "ELI",
+     "en": "fondo",
+     "pose": "senalar",
+     "objeto": "taza",
+     "e": "mueca"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 25,
+   "texto": "You say it. You have none. He stops smiling. He says: you always say that. Then he goes.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 26,
+   "texto": "Rule eight. Leave the kitchen light on. You never knew why. Now you watch.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "encimera",
+     "pose": "quieto",
+     "objeto": "linterna",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "8. Leave the kitchen light on"
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "madrugada",
+   "animo": "terror",
+   "dia": 26,
+   "texto": "At four, the light flickers. Somebody is turning the gas valve in the basement. Somebody with a key.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "luz": "parpadeo"
+  },
+  {
+   "sitio": "sotano",
+   "hora": "madrugada",
+   "animo": "alerta",
+   "dia": 26,
+   "texto": "You run down. There's nobody there. Just a key ring, dropped near the valve. A tag on it. Four B.",
+   "quien": [
+    {
+     "id": "ELI",
+     "en": "caldera",
+     "pose": "quieto",
+     "objeto": "llave",
+     "e": "serio"
+    }
+   ],
+   "luz": "sirena",
+   "transicion": "barrido"
+  },
+  {
+   "sitio": "calle",
+   "hora": "amanecer",
+   "animo": "alerta",
+   "dia": 26,
+   "texto": "You call the police. They come at sunrise and walk through the basement.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "miedo"
+    }
+   ],
+   "clima": "lluvia"
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 26,
+   "texto": "At the station they ask Eli about the key. He says he lost it weeks ago. They believe him.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "preocupado"
+    },
+    {
+     "id": "ELI",
+     "en": "frente",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "luz": "foco"
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 26,
+   "texto": "On the way out, he passes your chair and whispers: you won't remember this either.",
+   "quien": [
+    {
+     "id": "ELI",
+     "en": "frente",
+     "pose": "quieto",
+     "e": "mueca"
+    }
+   ],
+   "simbolo": "?"
+  },
+  {
+   "sitio": "callejon",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 27,
+   "texto": "Behind the building, in Eli's trash, Nia finds a box. Inside, a gas valve. Newer than yours.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "contenedor",
+     "pose": "quieto",
+     "objeto": "caja",
+     "e": "serio"
+    },
+    {
+     "id": "NIA",
+     "en": "pared",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "clima": "niebla"
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 27,
+   "texto": "He's been replacing things. Testing them. On your floor.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "pensar",
+     "objeto": "caja",
+     "e": "miedo"
+    }
+   ],
+   "panel": {
+    "titulo": "Floor",
+    "de": 1,
+    "a": 4
+   }
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 28,
+   "texto": "Nia begs you to move out. But there are two days left until rule nine.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "NIA",
+     "en": "sofa2",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 28,
+   "texto": "And the person who wrote it was you. Before you forgot. You have to know what you knew.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "pensar",
+     "objeto": "carta",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "noche",
+   "animo": "frio",
+   "dia": 29,
+   "texto": "Night twenty nine, you sit on the roof in the snow, holding the envelope, counting the minutes.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "quieto",
+     "objeto": "carta",
+     "e": "serio"
+    }
+   ],
+   "clima": "nieve",
+   "transicion": "barrido"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 30,
+   "texto": "And that brings us back. Day thirty. You tear it open. The first word is your name.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "objeto": "carta",
+     "e": "miedo"
+    }
+   ],
+   "panel": {
+    "titulo": "Day",
+    "de": 29,
+    "a": 30
+   },
+   "transicion": "avance"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 30,
+   "texto": "Rule nine. You wrote these because you'll forget again. You always forget.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "objeto": "carta",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Rule 9"
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 30,
+   "texto": "The heater wasn't an accident. Eli has a key to the basement. He wants this apartment. He wants you gone.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "ventana",
+     "pose": "quieto",
+     "objeto": "carta",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 30,
+   "texto": "And then, in your own handwriting, the last line. If you're reading this, it's already happened twice.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "susto",
+     "objeto": "carta",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "simbolo": "!"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 30,
+   "texto": "You look up. Your alarm on the ceiling is blinking. The battery's gone. You didn't take it out.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "objeto": "carta",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 30,
+   "texto": "And somebody knocks on your door. Three times. A man's voice says your full name. Do you open it?",
+   "quien": [
+    {
+     "id": "ELI",
+     "en": "fondo",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "silencio": true,
+   "luz": "parpadeo"
+  }
+ ]
+}

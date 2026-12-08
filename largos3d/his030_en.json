@@ -1,0 +1,1710 @@
+{
+ "id": "his030_en",
+ "idioma": "en",
+ "tono_voz": "humor",
+ "hud": "HOUR",
+ "partes": true,
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "GRAHAM": {
+   "color": "#2a3550",
+   "halo": "#f4c233",
+   "pelo": "corto",
+   "corbata": "#c8221f",
+   "k": 1.1
+  },
+  "KIM": {
+   "color": "#e0a030",
+   "halo": "#3de0ff",
+   "pelo": "coleta",
+   "peloColor": "#1a1018"
+  },
+  "DANA": {
+   "color": "#1a1a1e",
+   "halo": "#ff3d2e",
+   "pelo": "coleta",
+   "peloColor": "#c8a060",
+   "gabardina": true,
+   "k": 1.05
+  },
+  "RUTH": {
+   "color": "#6aa86a",
+   "halo": "#ffffff",
+   "pelo": "coleta",
+   "peloColor": "#7a7a7a"
+  }
+ },
+ "titulo": "You Swapped Bodies With Your Boss the Day He Planned to Fire You",
+ "descripcion": "You wake up in your boss's body. His calendar says: 5 PM, fire you. You have one day in his suit to save your job, and to find out why he wanted you gone.\n\nAn original animated story in 4 parts. Fiction.\n\n#story #animation",
+ "tags": [
+  "body swap story",
+  "animated story",
+  "boss body swap",
+  "story time",
+  "office story"
+ ],
+ "paquete": {
+  "titulo": "You Swapped Bodies With Your Boss the Day He Planned to Fire You",
+  "miniatura": "you in your boss's suit holding a termination letter with your own name, a clock at 4:59 behind; text: FIRE MYSELF?"
+ },
+ "promesa": "By the end of this, you'll know why your boss really wanted you gone, and what you do at 5 PM.",
+ "originalidad": "The swap is with the boss on the day of the firing, so the hero has to investigate their own dismissal from the inside, and the boss turns out to be firing them to protect them.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 0,
+  "descartados": [
+   "In two minutes, you have to fire yourself.",
+   "Your boss's calendar says: 5 PM, fire you."
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "interrogatorio",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 16,
+   "texto": "It's 4:58 PM, and in two minutes you have to fire yourself.",
+   "capitulo": "Fire yourself",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "silla",
+     "pose": "sentado",
+     "objeto": "papel",
+     "e": "miedo"
+    },
+    {
+     "id": "RUTH",
+     "en": "frente",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "transicion": "flash",
+   "luz": "foco"
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 16,
+   "texto": "Because this morning you woke up in your boss's body. And the letter in your hand has your name on it.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "silla",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Termination letter",
+    "Your name"
+   ]
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "tarde",
+   "animo": "terror",
+   "dia": 16,
+   "texto": "Ruth from HR taps her watch. And through the glass, you walk in. Your face. With your boss inside.",
+   "quien": [
+    {
+     "id": "RUTH",
+     "en": "frente",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "simbolo": "!",
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 16,
+   "texto": "By the end, you'll know why your boss really wanted you gone. And what you do at five.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "espejo",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "amanecer",
+   "animo": "sueno",
+   "dia": 6,
+   "texto": "So let's rewind to six in the morning, when the bed felt way too soft.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "cama",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "transicion": "rebobinar",
+   "panel": {
+    "titulo": "Hour",
+    "de": 16,
+    "a": 6,
+    "insignia": "Rewind"
+   }
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "amanecer",
+   "animo": "misterio",
+   "dia": 6,
+   "texto": "The sheets are silk. The window shows a lake. And your feet are hairy.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "pie",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "?"
+  },
+  {
+   "sitio": "bano",
+   "hora": "amanecer",
+   "animo": "terror",
+   "dia": 6,
+   "texto": "In the mirror, Graham Price. Your boss. The man who calls you buddy and never learned your name.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "espejo",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "amanecer",
+   "animo": "tension",
+   "dia": 6,
+   "texto": "His phone rings. Caller: you. Your own voice whispers: do not touch anything.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "pie",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "amanecer",
+   "animo": "tension",
+   "dia": 6,
+   "texto": "Graham is in your studio apartment. He says your shower only does cold. You know.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 7,
+   "texto": "Then you open his calendar. Nine AM, budget meeting. Noon, lunch with Dana.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "pie",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Today",
+    "5 PM"
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "terror",
+   "dia": 7,
+   "texto": "Five PM. Fire the guy from accounts. Your name. Spelled wrong.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "ventana",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 7,
+   "texto": "You call him back. He sighs. It's not personal, buddy. Just come to work and act like me.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "encimera",
+     "pose": "telefono",
+     "objeto": "taza",
+     "e": "mueca"
+    }
+   ],
+   "etiquetas": [
+    "Graham",
+    "Your boss"
+   ]
+  },
+  {
+   "sitio": "gimnasio",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 7,
+   "texto": "Acting like him means first, a run on a treadmill. You last forty seconds.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "cinta",
+     "pose": "correr",
+     "e": "mueca"
+    }
+   ],
+   "luz": "neon"
+  },
+  {
+   "sitio": "coche",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 8,
+   "texto": "Then you drive a car that costs more than your parents' house, at fifteen miles an hour.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "conductor",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "clima": "lluvia",
+   "transicion": "barrido"
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 8,
+   "texto": "At the office, Kim from the desk next to yours says good morning, Mr. Price. She has never said that to you.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "entrada",
+     "pose": "andar",
+     "e": "preocupado"
+    },
+    {
+     "id": "KIM",
+     "en": "mesa",
+     "pose": "teclear",
+     "e": "normal"
+    }
+   ],
+   "etiquetas": [
+    "Kim",
+    "Desk next to yours"
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 8,
+   "texto": "And at your desk, Graham, in your body, is trying to find the on button.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "teclear",
+     "e": "mueca"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 9,
+   "texto": "You sit in his office and type a reply to an email. Three lines.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "despacho",
+     "pose": "teclear",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 9,
+   "texto": "Ten minutes later, his assistant walks in. Are you okay? You type differently today.",
+   "quien": [
+    {
+     "id": "KIM",
+     "en": "taquilla",
+     "pose": "pensar",
+     "objeto": "papel",
+     "e": "serio"
+    }
+   ],
+   "simbolo": "?"
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 9,
+   "texto": "And here's the crazy part. That's real. The rhythm of how you type can identify you.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "despacho",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Real",
+    "Keystroke rhythm"
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 9,
+   "texto": "Some banks use it. The pause between two keys is almost as personal as a fingerprint.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "mesa",
+     "pose": "teclear",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 9,
+   "texto": "So you stop typing. And while you hide, you read his emails. All of them.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "despacho",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "preocupado"
+    }
+   ],
+   "sfx": "pop"
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "terror",
+   "dia": 9,
+   "texto": "One is from Dana, the CEO. Subject: him. One line. Fire him before he sees the numbers.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "despacho",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "etiquetas": [
+    "From: Dana"
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 10,
+   "texto": "You woke up as the boss who's going to fire you at five. And now you need to know what numbers.",
+   "capitulo": "The numbers",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "mesa",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "transicion": "barrido"
+  },
+  {
+   "sitio": "clase",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 10,
+   "texto": "But first, the nine o'clock budget meeting. Twelve managers. All looking at you.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "pizarra",
+     "pose": "senalar",
+     "e": "miedo"
+    }
+   ],
+   "luz": "foco"
+  },
+  {
+   "sitio": "clase",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 10,
+   "texto": "You hold his phone under the table. Graham whispers answers from your desk.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "profe",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "mueca"
+    }
+   ],
+   "etiquetas": [
+    "Graham on the phone"
+   ]
+  },
+  {
+   "sitio": "clase",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 10,
+   "texto": "Someone asks about margins. Graham says, say synergy. You say synergy. They nod.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pupitre",
+     "pose": "quieto",
+     "e": "mueca"
+    }
+   ]
+  },
+  {
+   "sitio": "clase",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 10,
+   "texto": "You approve a coffee machine for the whole floor. Graham groans. The room applauds.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "pizarra",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "simbolo": "estrella"
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 10,
+   "texto": "After the meeting, in the company archive, you find the report you made last month. The one nobody read.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "estante",
+     "pose": "pensar",
+     "objeto": "papel",
+     "e": "serio"
+    }
+   ],
+   "luz": "parpadeo"
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 10,
+   "texto": "Forty thousand dollars a month going to a supplier that doesn't exist.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "mesa",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "$40k",
+    "Every month"
+   ]
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 10,
+   "texto": "You found it in October. You sent it to Graham. He said, I'll handle it, buddy.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "mesa2",
+     "pose": "senalar",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "!"
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 10,
+   "texto": "He never handled it. The supplier got paid in November. And again in December.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "mesa",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Handled?",
+    "Never"
+   ]
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 11,
+   "texto": "So either your boss is the thief, or he's covering for one.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "pasillo",
+     "pose": "andar",
+     "objeto": "papel",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 11,
+   "texto": "Meanwhile, Graham is doing your job. He sends a spreadsheet to the whole company. By accident.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "teclear",
+     "e": "mueca"
+    },
+    {
+     "id": "KIM",
+     "en": "pasillo",
+     "pose": "cruzado",
+     "e": "mueca"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 11,
+   "texto": "Kim fixes it in thirty seconds. She tells him you're acting weird. He says, I'm fine, buddy.",
+   "quien": [
+    {
+     "id": "KIM",
+     "en": "pasillo",
+     "pose": "senalar",
+     "e": "mueca"
+    }
+   ]
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 12,
+   "texto": "Noon. The elevator opens. Dana. She steps in and presses the top floor.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "preocupado"
+    },
+    {
+     "id": "DANA",
+     "en": "fondo",
+     "pose": "cruzado",
+     "e": "serio"
+    }
+   ],
+   "transicion": "zoom",
+   "etiquetas": [
+    "Dana",
+    "CEO"
+   ]
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 12,
+   "texto": "She doesn't look at you. She says, five o'clock is still on, right Graham?",
+   "quien": [
+    {
+     "id": "DANA",
+     "en": "fondo",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "panel": {
+    "titulo": "Floor",
+    "de": 1,
+    "a": 30
+   }
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 12,
+   "texto": "You say yes. Your voice comes out deep and calm. Your knees are shaking.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 12,
+   "texto": "Lunch at the fancy place. Dana orders for both of you. You hate fish. Graham loves it.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "mesa1",
+     "pose": "sentado",
+     "objeto": "taza",
+     "e": "preocupado"
+    },
+    {
+     "id": "DANA",
+     "en": "mesa2",
+     "pose": "sentado",
+     "objeto": "taza",
+     "e": "serio"
+    }
+   ],
+   "luz": "fuego"
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 12,
+   "texto": "She squints at you. You're walking strange today. And here's the crazy part: that's real too.",
+   "quien": [
+    {
+     "id": "DANA",
+     "en": "mesa2",
+     "pose": "pensar",
+     "objeto": "taza",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Real",
+    "You walk like you"
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 12,
+   "texto": "People can recognize someone they know just from how they walk, even from far away.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "acera",
+     "pose": "andar",
+     "e": "normal"
+    }
+   ],
+   "clima": "hojas"
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 12,
+   "texto": "So you blame a pulled muscle from your morning run. That part, at least, is true.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "mesa1",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 12,
+   "texto": "Dana talks about golf for twenty minutes. You've never played golf. You agree with everything.",
+   "quien": [
+    {
+     "id": "DANA",
+     "en": "mesa2",
+     "pose": "quieto",
+     "objeto": "taza",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Dana",
+    "Never smiles"
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 13,
+   "texto": "Then she leans in. After you fire him, delete his folder. All of it.",
+   "quien": [
+    {
+     "id": "DANA",
+     "en": "mesa2",
+     "pose": "senalar",
+     "e": "mueca"
+    }
+   ],
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "tarde",
+   "animo": "terror",
+   "dia": 13,
+   "texto": "Or I'll make sure the missing money has your name on it, Graham. Not his.",
+   "quien": [
+    {
+     "id": "DANA",
+     "en": "mesa2",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "azotea",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 13,
+   "texto": "You're in your boss's body, he's firing you at five, and the CEO just threatened him.",
+   "capitulo": "The real reason",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "barrido",
+   "clima": "niebla"
+  },
+  {
+   "sitio": "azotea",
+   "hora": "tarde",
+   "animo": "neutro",
+   "dia": 13,
+   "texto": "You call him. Your own voice picks up, chewing your sandwich. Okay, buddy. Roof. Now.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "centro",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 13,
+   "texto": "It's strange, arguing with your own face. Even stranger when your face says sorry.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "serio"
+    },
+    {
+     "id": "GRAHAM",
+     "en": "borde",
+     "pose": "cruzado",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 13,
+   "texto": "Graham tells you the truth. He knows Dana stole the money. He's known since your report.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "objeto": "papel",
+     "e": "triste"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "azotea",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 13,
+   "texto": "And firing you was his plan to save you. Six months of pay. A clean record. Out before she blames you.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "deposito",
+     "pose": "senalar",
+     "objeto": "papel",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "6 months pay",
+    "Clean record"
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 13,
+   "texto": "Why not just report her? Because she would say he signed the payments. And he did. Without reading them.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "tarde",
+   "animo": "asombro",
+   "dia": 14,
+   "texto": "You read the letter again. At the bottom, small: get out before she makes you the thief.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "mueca"
+    }
+   ],
+   "simbolo": "?"
+  },
+  {
+   "sitio": "azotea",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 14,
+   "texto": "He calls you buddy because he forgets names. Yours he wrote down. Wrong, but he wrote it.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 14,
+   "texto": "He tells you he's been here twenty two years. He has a daughter in college. He can't fight Dana alone.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "Graham",
+    "22 years here"
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 14,
+   "texto": "You hug your own body. It's the weirdest hug of your life.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "centro",
+     "pose": "abrazo",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "abrazo",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 14,
+   "texto": "So you make a new plan. He has your report. You have his password. Together, you have proof.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "borde",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "simbolo": "idea"
+  },
+  {
+   "sitio": "sotano",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 14,
+   "texto": "The proof is in your folder. On your computer. You go down to IT to copy it.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "escalera",
+     "pose": "andar",
+     "objeto": "linterna",
+     "e": "serio"
+    }
+   ],
+   "luz": "parpadeo",
+   "transicion": "barrido"
+  },
+  {
+   "sitio": "sotano",
+   "hora": "tarde",
+   "animo": "terror",
+   "dia": 15,
+   "texto": "The folder is gone. Deleted at 3:52, from your own desk.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "cajas",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "etiquetas": [
+    "Folder: deleted",
+    "3:52 PM"
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "tarde",
+   "animo": "terror",
+   "dia": 15,
+   "texto": "Kim saw who did it. Dana. She walked to your desk while you were both on the roof.",
+   "quien": [
+    {
+     "id": "KIM",
+     "en": "mesa",
+     "pose": "senalar",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "oficina",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 15,
+   "texto": "And here's the crazy part. Deleting a file usually doesn't erase it right away.",
+   "quien": [
+    {
+     "id": "KIM",
+     "en": "mesa",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "tarde",
+   "animo": "asombro",
+   "dia": 15,
+   "texto": "The computer just marks that space as free. Until something new is written over it, the file is still there.",
+   "quien": [
+    {
+     "id": "KIM",
+     "en": "caldera",
+     "pose": "teclear",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Real",
+    "Space marked free"
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 15,
+   "texto": "You can't tell Kim the truth. So, as Mr. Price, you just say: I need that folder back. Please.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "escalera",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "tarde",
+   "animo": "alegre",
+   "dia": 15,
+   "texto": "Kim stares. You've never said please in your life, Mr. Price. Then she sits down.",
+   "quien": [
+    {
+     "id": "KIM",
+     "en": "caldera",
+     "pose": "pensar",
+     "e": "mueca"
+    }
+   ],
+   "simbolo": "?"
+  },
+  {
+   "sitio": "sotano",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 15,
+   "texto": "Kim runs a recovery tool. The bar crawls. Twelve percent. Thirty.",
+   "quien": [
+    {
+     "id": "KIM",
+     "en": "cajas",
+     "pose": "teclear",
+     "e": "serio"
+    }
+   ],
+   "panel": {
+    "titulo": "Recovered",
+    "de": 0,
+    "a": 100
+   }
+  },
+  {
+   "sitio": "sotano",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 16,
+   "texto": "Forty one percent. It's twenty to five.",
+   "quien": [
+    {
+     "id": "KIM",
+     "en": "cajas",
+     "pose": "teclear",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Recovered: 41%",
+    "Time: 4:40"
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "tarde",
+   "animo": "terror",
+   "dia": 16,
+   "texto": "Then your boss's phone buzzes. Dana. Four forty five. I'm coming down to watch.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "despacho",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 16,
+   "texto": "It's almost five, you're in your boss's body, and you're about to fire yourself in front of the CEO.",
+   "capitulo": "Five o'clock",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "centro",
+     "pose": "andar",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "barrido"
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 16,
+   "texto": "So we're back where we started. 4:58. Ruth taps her watch.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "silla",
+     "pose": "sentado",
+     "objeto": "papel",
+     "e": "miedo"
+    },
+    {
+     "id": "RUTH",
+     "en": "frente",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "panel": {
+    "titulo": "Clock",
+    "de": 45,
+    "a": 58
+   }
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "tarde",
+   "animo": "terror",
+   "dia": 16,
+   "texto": "Dana stands by the glass with her arms crossed.",
+   "quien": [
+    {
+     "id": "DANA",
+     "en": "espejo",
+     "pose": "cruzado",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Dana",
+    "Watching"
+   ]
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 16,
+   "texto": "You check your phone under the table. Nothing from Kim.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "silla",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Kim",
+    "No reply"
+   ]
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 16,
+   "texto": "You walk in. Graham, in your body, sits down across from you and winks.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "andar",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 16,
+   "texto": "Ruth slides the letter toward you. Mr. Price, whenever you're ready. Dana smiles.",
+   "quien": [
+    {
+     "id": "RUTH",
+     "en": "frente",
+     "pose": "senalar",
+     "objeto": "papel",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "tarde",
+   "animo": "terror",
+   "dia": 16,
+   "texto": "You start reading it out loud. Your own name. Slowly. Very slowly.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "silla",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 17,
+   "texto": "Five o'clock. Your phone buzzes. Kim. One word. Done.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "silla",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "preocupado"
+    }
+   ],
+   "panel": {
+    "titulo": "Clock",
+    "de": 59,
+    "a": 0
+   }
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "tarde",
+   "animo": "epico",
+   "dia": 17,
+   "texto": "So you stand up. Not to fire anyone. You turn on the screen.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "silla",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "luz": "foco",
+   "musica": "epico",
+   "transicion": "zoom"
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "tarde",
+   "animo": "epico",
+   "dia": 17,
+   "texto": "Your report. Eleven months. Four hundred and eighty thousand dollars. One signature.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "espejo",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "$480k",
+    "Fake supplier",
+    "Dana"
+   ]
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "tarde",
+   "animo": "alerta",
+   "dia": 17,
+   "texto": "Dana's. Ruth from HR drops her pen. Dana tries to leave. Security is already at the door.",
+   "quien": [
+    {
+     "id": "DANA",
+     "en": "espejo",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "luz": "sirena",
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 17,
+   "texto": "Dana points at you. He knew! Graham knew for months! And she's right. He did.",
+   "quien": [
+    {
+     "id": "DANA",
+     "en": "puerta",
+     "pose": "senalar",
+     "e": "mueca"
+    }
+   ]
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 17,
+   "texto": "So you do the one thing Graham never did. In his voice, you say: yes. And I should have said it in October.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "silla",
+     "pose": "pensar",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 17,
+   "texto": "Across the table, Graham, in your body, nods. Like he's been waiting years for someone to say it for him.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "oficina",
+   "hora": "noche",
+   "animo": "alegre",
+   "dia": 17,
+   "texto": "The whole floor saw it through the glass. Somebody starts clapping. It's Kim.",
+   "quien": [
+    {
+     "id": "KIM",
+     "en": "mesa",
+     "pose": "arriba",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "luz": "fiesta",
+   "musica": "animado"
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 17,
+   "texto": "Ruth tears the letter in half. Graham, in your body, finally learns your name. He says it right.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "GRAHAM",
+     "en": "espejo",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 18,
+   "texto": "That night Graham drives your body home. He calls it the best day he's had in years.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "andar",
+     "e": "feliz"
+    }
+   ],
+   "clima": "lluvia"
+  },
+  {
+   "sitio": "coche",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 18,
+   "texto": "He tells you your apartment is tiny, your fridge is sad, and your neighbors are loud.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "conductor",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "GRAHAM",
+     "en": "copiloto",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "luz": "neon"
+  },
+  {
+   "sitio": "coche",
+   "hora": "noche",
+   "animo": "alegre",
+   "dia": 18,
+   "texto": "Then he says he slept twenty minutes on your couch at lunch, and it was the best nap of his life.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "conductor",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 20,
+   "texto": "Back in his giant house, you eat cereal in front of a giant TV. Alone. Very alone.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "sofa",
+     "pose": "sentado",
+     "objeto": "taza",
+     "e": "feliz"
+    }
+   ],
+   "luz": "tele"
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 21,
+   "texto": "His daughter texts: proud of you, dad. You don't know what to answer. So you send a heart.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "ventana",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "Daughter",
+    "1 message"
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 23,
+   "texto": "You lie in his silk bed, waiting for midnight, hoping it all switches back.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "cama",
+     "pose": "sentado",
+     "objeto": "movil",
+     "e": "feliz"
+    }
+   ],
+   "panel": {
+    "titulo": "Clock",
+    "de": 50,
+    "a": 59
+   }
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "sueno",
+   "dia": 24,
+   "texto": "And it does. You wake up in your bed. Cold shower never felt this good.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "negro"
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 25,
+   "texto": "At work, Kim gives you a coffee. Your badge opens one more door now. A promotion.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "feliz"
+    },
+    {
+     "id": "KIM",
+     "en": "pasillo",
+     "pose": "saludar",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 25,
+   "texto": "Then a calendar invite from Graham. For next Friday, at midnight.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "From: Graham"
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 25,
+   "texto": "Title: same time next week, buddy? So how did he know when it would happen?",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "quieto",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "simbolo": "?"
+  }
+ ]
+}

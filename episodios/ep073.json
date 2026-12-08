@@ -1,0 +1,234 @@
+{
+ "n": 73,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "tension",
+ "titulo_fijo": {
+  "en": "DAY 56: PAID TO BREAK UP WITH PEOPLE BY TEXT"
+ },
+ "titulo": {
+  "en": "Day 56 of 100 to become a millionaire: paid to BREAK UP with people by text 💔"
+ },
+ "descripcion": {
+  "en": "Toni owes $31. Day 56: a breakup-by-text service. He forgot the replies come to his phone.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "breakup service"
+  ]
+ },
+ "originalidad": "A breakup service where all the angry replies land on the seller's phone.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 56
+ },
+ "escenas": [
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "movil",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "💔 BREAKUP $5"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 56. Toni sells breakups by text. Five dollars. You don't even have to type."
+   },
+   "destacar": {
+    "en": [
+     "breakups",
+     "type."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "movil",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$10"
+     },
+     "etiqueta": {
+      "en": "2 BREAKUPS"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Two customers. Two messages. Sent from his phone. It's over. Sorry."
+   },
+   "destacar": {
+    "en": [
+     "Two",
+     "over."
+    ]
+   }
+  },
+  {
+   "fondo": "rayos_rojo",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "movil",
+     "x": 540
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "📱 99+"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "One minute later his phone explodes. Ninety nine messages. All for him."
+   },
+   "destacar": {
+    "en": [
+     "explodes.",
+     "Ninety"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "movil",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "Two angry exes now think they dated Toni. One is outside."
+   },
+   "destacar": {
+    "en": [
+     "exes",
+     "outside."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$20"
+     },
+     "etiqueta": {
+      "en": "REFUNDS"
+     },
+     "color": "#e63946",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "The customers want refunds. The exes want answers. His mom wants to know who Brenda is."
+   },
+   "destacar": {
+    "en": [
+     "refunds.",
+     "Brenda"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$41"
+     },
+     "etiqueta": {
+      "en": "DAY 56 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "He owes 41. He's still getting texts. He's started answering."
+   },
+   "destacar": {
+    "en": [
+     "41.",
+     "answering."
+    ]
+   }
+  }
+ ]
+}

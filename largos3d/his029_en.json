@@ -1,0 +1,1873 @@
+{
+ "id": "his029_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "partes": true,
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "MIA": {
+   "color": "#8a4fd8",
+   "halo": "#ffd27a",
+   "pelo": "coleta",
+   "peloColor": "#2a1a12"
+  },
+  "LOU": {
+   "color": "#c8763a",
+   "halo": "#3de0ff",
+   "pelo": "corto"
+  },
+  "OWEN": {
+   "color": "#22283a",
+   "halo": "#f4c233",
+   "pelo": "corto",
+   "corbata": "#c8221f",
+   "k": 1.08
+  },
+  "VICTOR": {
+   "color": "#6a6a70",
+   "halo": "#ff3d2e",
+   "pelo": "sombrero",
+   "gabardina": true,
+   "k": 1.12
+  },
+  "MOM": {
+   "color": "#d86a7a",
+   "halo": "#ffd27a",
+   "pelo": "coleta",
+   "peloColor": "#9a8a7a"
+  }
+ },
+ "titulo": "You Swap Bodies With Whoever Touches You Last Before Midnight",
+ "descripcion": "Every night at midnight you wake up in the body of the last person who touched you. A barista. A marathon runner. A millionaire. So you start choosing who touches you. Then a man in a grey coat starts touching you on purpose.\n\nAn original animated story in 4 parts. Fiction.\n\n#story #animation",
+ "tags": [
+  "body swap story",
+  "animated story",
+  "midnight body swap",
+  "story time",
+  "swap bodies"
+ ],
+ "paquete": {
+  "titulo": "You Swap Bodies With Whoever Touches You Last Before Midnight",
+  "miniatura": "an old hand in a grey sleeve grabbing your wrist on a metro platform under a clock at 11:59; text: NOT AN ACCIDENT"
+ },
+ "promesa": "By the end of this, you'll know who touched you on day one, and why it was never an accident.",
+ "originalidad": "The swap depends on a touch, so the hero starts choosing who touches them; the villain has been using the same rule for forty years and the last twist is about the friend who asked the first question.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 0,
+  "descartados": [
+   "Someone grabbed your wrist at 11:59. On purpose.",
+   "Every touch before midnight decides who you'll be tomorrow."
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 30,
+   "texto": "It's 11:59 on an empty metro platform, and a man in a grey coat just grabbed your wrist.",
+   "capitulo": "The last touch",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "VICTOR",
+     "en": "columna",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "transicion": "flash",
+   "luz": "parpadeo"
+  },
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 30,
+   "texto": "Not by accident. He held on, and he smiled, and he said: see you tomorrow.",
+   "quien": [
+    {
+     "id": "VICTOR",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "mueca"
+    }
+   ],
+   "simbolo": "!",
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 30,
+   "texto": "Because whoever touches you last before midnight, you wake up as them.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 30,
+   "texto": "And by the end, you'll know who touched you on day one, and why it was never an accident.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "banco",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 1,
+   "texto": "So let's rewind to day one, when you had twenty three dollars and a cold coffee.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sola",
+     "pose": "sentado",
+     "objeto": "taza",
+     "e": "normal"
+    }
+   ],
+   "transicion": "rebobinar",
+   "panel": {
+    "titulo": "Day",
+    "de": 30,
+    "a": 1,
+    "insignia": "Rewind"
+   }
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 1,
+   "texto": "It's 11:57. The café is closing. Rent is due on Friday.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sola",
+     "pose": "sentado",
+     "objeto": "billetes",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "$23 left",
+    "Rent due Friday"
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "noche",
+   "animo": "neutro",
+   "dia": 1,
+   "texto": "The barista, a guy called Lou, brings your change and his fingers brush your palm.",
+   "quien": [
+    {
+     "id": "LOU",
+     "en": "barra",
+     "pose": "llevar",
+     "objeto": "taza",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "noche",
+   "animo": "neutro",
+   "dia": 1,
+   "texto": "He says, have a good one. You don't even look up.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sola",
+     "pose": "quieto",
+     "objeto": "billetes",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "You walk home in the rain. The clock on the bank says 11:59.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "andar",
+     "e": "normal"
+    }
+   ],
+   "clima": "lluvia"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "sueno",
+   "dia": 2,
+   "texto": "You fall asleep. And you wake up in a bed that smells like coffee.",
+   "quien": [
+    {
+     "id": "LOU",
+     "en": "cama",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "transicion": "negro"
+  },
+  {
+   "sitio": "bano",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "In the mirror there's a face. It isn't yours. It's Lou's.",
+   "quien": [
+    {
+     "id": "LOU",
+     "en": "espejo",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "?",
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "You call your own number. It rings once.",
+   "quien": [
+    {
+     "id": "LOU",
+     "en": "pie",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "Someone answers in your voice, screaming: who is in my apartment?",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "amanecer",
+   "animo": "alegre",
+   "dia": 2,
+   "texto": "Your best friend Mia doesn't believe you. Until you tell her what she said at your birthday.",
+   "quien": [
+    {
+     "id": "MIA",
+     "en": "silla1",
+     "pose": "sentado",
+     "objeto": "taza",
+     "e": "mueca"
+    },
+    {
+     "id": "LOU",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Mia",
+    "Your best friend"
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "amanecer",
+   "animo": "alegre",
+   "dia": 2,
+   "texto": "She thinks for a second, then she asks: what did you touch last before midnight?",
+   "quien": [
+    {
+     "id": "MIA",
+     "en": "silla1",
+     "pose": "pensar",
+     "objeto": "taza",
+     "e": "serio"
+    }
+   ],
+   "simbolo": "idea"
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 2,
+   "texto": "Not what. Who. Lou, handing you the change at 11:57.",
+   "quien": [
+    {
+     "id": "LOU",
+     "en": "barra",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "tarde",
+   "animo": "neutro",
+   "dia": 2,
+   "texto": "So you spend the day as Lou. You burn the milk four times.",
+   "quien": [
+    {
+     "id": "LOU",
+     "en": "barra",
+     "pose": "teclear",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "At 11:58, Lou, in your body, walks in. He looks terrified of his own face.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "LOU",
+     "en": "barra",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "panel": {
+    "titulo": "Clock",
+    "de": 50,
+    "a": 59
+   }
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "You shake hands. You hold it until the clock hits midnight.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa1",
+     "pose": "saludar",
+     "e": "serio"
+    },
+    {
+     "id": "LOU",
+     "en": "mesa2",
+     "pose": "saludar",
+     "e": "serio"
+    }
+   ],
+   "anillo": true
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "alegre",
+   "dia": 3,
+   "texto": "And you wake up in your own bed, in your own body. It worked.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "zoom",
+   "simbolo": "estrella"
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 3,
+   "texto": "So now you know the rule. The last touch before midnight decides who you'll be tomorrow.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "MIA",
+     "en": "sofa2",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 3,
+   "texto": "And here's the crazy part. Your brain really can be tricked into owning someone else's body part.",
+   "quien": [
+    {
+     "id": "MIA",
+     "en": "sofa2",
+     "pose": "senalar",
+     "objeto": "movil",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Real study",
+    "1998"
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 3,
+   "texto": "In 1998, scientists stroked a rubber hand and a real hidden hand at the same time.",
+   "quien": [
+    {
+     "id": "MIA",
+     "en": "mesa",
+     "pose": "pensar",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 3,
+   "texto": "After a few minutes, people felt the rubber hand was theirs. Touch tells your brain where you are.",
+   "quien": [
+    {
+     "id": "MIA",
+     "en": "delante",
+     "pose": "senalar",
+     "e": "feliz"
+    }
+   ],
+   "simbolo": "!"
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "neutro",
+   "dia": 3,
+   "texto": "You spend three days hiding at home, touching nobody. You wake up as you every time.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 5,
+   "texto": "But on night five, Mia sits next to you on the couch and asks the question that ruins everything.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "ventana",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "luz": "tele"
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 5,
+   "texto": "What if you got to choose who touches you?",
+   "quien": [
+    {
+     "id": "MIA",
+     "en": "sofa2",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "silencio": true,
+   "burbuja": "Choose?"
+  },
+  {
+   "sitio": "parque",
+   "hora": "amanecer",
+   "animo": "alegre",
+   "dia": 6,
+   "texto": "When the last touch before midnight decides who you'll be, you start choosing. And you start small.",
+   "capitulo": "The touch you choose",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "camino",
+     "pose": "correr",
+     "e": "feliz"
+    }
+   ],
+   "clima": "hojas",
+   "transicion": "barrido"
+  },
+  {
+   "sitio": "parque",
+   "hora": "tarde",
+   "animo": "alegre",
+   "dia": 6,
+   "texto": "A marathon runner trains in your park every night. At 11:56 you jog into her shoulder. Sorry!",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "camino",
+     "pose": "correr",
+     "e": "mueca"
+    }
+   ],
+   "etiquetas": [
+    "Marathon runner"
+   ]
+  },
+  {
+   "sitio": "gimnasio",
+   "hora": "amanecer",
+   "animo": "fiesta",
+   "dia": 7,
+   "texto": "The next morning you run ten miles without breathing hard. Her legs feel like springs.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cinta",
+     "pose": "correr",
+     "e": "feliz"
+    }
+   ],
+   "luz": "neon"
+  },
+  {
+   "sitio": "gimnasio",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 7,
+   "texto": "You win twenty dollars betting a gym guy you can beat him on the treadmill.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "espejo",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "simbolo": "estrella"
+  },
+  {
+   "sitio": "parque",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 7,
+   "texto": "At 11:59 you find her on the bench, in your body, gasping. You high five. You swap back.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "banco",
+     "pose": "saludar",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "neutro",
+   "dia": 8,
+   "texto": "Day eight. Nine. Ten. A chef. A pilot on a layover. Every night someone new.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "objeto": "movil",
+     "e": "serio"
+    }
+   ],
+   "panel": {
+    "titulo": "Day",
+    "de": 8,
+    "a": 12,
+    "insignia": "Fast forward"
+   },
+   "transicion": "avance"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 12,
+   "texto": "And every night you swap back with a handshake before midnight. Easy.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "pensar"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 12,
+   "texto": "Then Mia asks you how much you owe. Six hundred and forty dollars. Due in three days.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "escaparate",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Rent: $640"
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 12,
+   "texto": "So you pick Owen Hale. He owns half the buildings on your street, including yours.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "lejos",
+     "pose": "andar",
+     "objeto": "movil",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Owen Hale",
+    "Owns half the street"
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 12,
+   "texto": "Every night at 11:57 he walks from his car to his lobby. Alone. Staring at his phone.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "paso",
+     "pose": "andar",
+     "e": "serio"
+    },
+    {
+     "id": "OWEN",
+     "en": "acera",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "serio"
+    }
+   ],
+   "panel": {
+    "titulo": "Clock",
+    "de": 50,
+    "a": 57
+   },
+   "clima": "niebla"
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 12,
+   "texto": "You trip into him. He catches your arm. He says, watch it.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "susto",
+     "e": "mueca"
+    }
+   ],
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "azotea",
+   "hora": "amanecer",
+   "animo": "asombro",
+   "dia": 13,
+   "texto": "And you wake up in a penthouse with a pool on the roof.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "zoom",
+   "musica": "asombro"
+  },
+  {
+   "sitio": "azotea",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 13,
+   "texto": "His fridge is full. His shoes cost more than your car. His phone has zero messages.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "sofa",
+     "pose": "sentado",
+     "objeto": "taza",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 13,
+   "texto": "Not one. No mom, no friend, nobody asking where he is.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "sofa",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "0 messages",
+    "0 calls"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 13,
+   "texto": "And here's the crazy part. You try to tickle yourself in his body, and you can't.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "centro",
+     "pose": "arriba",
+     "e": "mueca"
+    }
+   ],
+   "simbolo": "?"
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 13,
+   "texto": "That's real. Your brain predicts your own touch, so it cancels it. In any body.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "sofa",
+     "pose": "pensar",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 13,
+   "texto": "In his office, there's a letter on his desk with your name on it.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "despacho",
+     "pose": "teclear",
+     "e": "serio"
+    }
+   ],
+   "luz": "foco"
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 13,
+   "texto": "An eviction notice. Your whole building. He's tearing it down on Friday.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "despacho",
+     "pose": "quieto",
+     "objeto": "carta",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Eviction",
+    "Friday"
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 13,
+   "texto": "So you do it. With his hands, you sign one paper. The building stays.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "mesa",
+     "pose": "teclear",
+     "e": "serio"
+    }
+   ],
+   "sfx": "pop"
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 13,
+   "texto": "Meanwhile Owen, in your body, is at your mom's kitchen eating soup. She hugs him at the door.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "MOM",
+     "en": "encimera",
+     "pose": "llevar",
+     "objeto": "taza",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 13,
+   "texto": "He calls you and says one thing: I'd forgotten what that felt like.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 13,
+   "texto": "At 11:58 you go to swap back. And across the street, under a streetlight, there's a man in a grey coat.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "clima": "lluvia"
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 13,
+   "texto": "He's holding a piece of paper. On it, in big letters, is your real name.",
+   "quien": [
+    {
+     "id": "VICTOR",
+     "en": "lejos",
+     "pose": "senalar",
+     "objeto": "papel",
+     "e": "serio"
+    }
+   ],
+   "sfx": "golpe",
+   "simbolo": "!"
+  },
+  {
+   "sitio": "calle",
+   "hora": "madrugada",
+   "animo": "terror",
+   "dia": 14,
+   "texto": "Whoever touches you last before midnight, you become them. And the man in the grey coat knows it.",
+   "capitulo": "The man in the grey coat",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "parada",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "flash"
+  },
+  {
+   "sitio": "callejon",
+   "hora": "madrugada",
+   "animo": "terror",
+   "dia": 14,
+   "texto": "You swapped back with Owen just in time. But the man was gone. Just the paper on the ground.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "correr",
+     "e": "miedo"
+    }
+   ],
+   "luz": "parpadeo",
+   "clima": "niebla"
+  },
+  {
+   "sitio": "callejon",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 14,
+   "texto": "Your name. And under it: day one, the café, 11:57.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "contenedor",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Your name",
+    "Day 1"
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 15,
+   "texto": "So you go back to the café and ask for Lou.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "barra",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 15,
+   "texto": "The manager frowns. Lou? We don't have a Lou. Nobody named Lou has ever worked here.",
+   "quien": [
+    {
+     "id": "MIA",
+     "en": "mesa1",
+     "pose": "sentado",
+     "objeto": "taza",
+     "e": "preocupado"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 15,
+   "texto": "You and Mia search for a week. Old papers. Missing people. Strange news.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "teclear",
+     "e": "serio"
+    },
+    {
+     "id": "MIA",
+     "en": "mesa2",
+     "pose": "teclear",
+     "e": "serio"
+    }
+   ],
+   "luz": "velas"
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 18,
+   "texto": "And you find him. The same grey coat in three photos. Thirty years apart.",
+   "quien": [
+    {
+     "id": "MIA",
+     "en": "frente",
+     "pose": "senalar",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "1984",
+    "1996",
+    "2011"
+   ]
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 18,
+   "texto": "Different faces. Same coat. Same smile.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "pensar",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 18,
+   "texto": "And here's the crazy part. In 2008, scientists in Sweden made people feel they'd swapped bodies.",
+   "quien": [
+    {
+     "id": "MIA",
+     "en": "mesa2",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Real study",
+    "2008"
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 18,
+   "texto": "Two cameras, two people, one handshake. Some people felt they were shaking their own hand.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 18,
+   "texto": "A handshake. Exactly how you've been swapping back every night.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pantalla",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 20,
+   "texto": "On day twenty he finds you. Metro platform. He sits at the other end of the bench.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "banco",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "VICTOR",
+     "en": "lejos",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "luz": "parpadeo",
+   "transicion": "barrido"
+  },
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 20,
+   "texto": "His name is Victor. He says he's been doing this for forty years. He's on his twenty second body.",
+   "quien": [
+    {
+     "id": "VICTOR",
+     "en": "banco2",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Victor",
+    "Body number 22"
+   ]
+  },
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 20,
+   "texto": "His own body died in 1986, while someone else was living in it. Since then he never stays.",
+   "quien": [
+    {
+     "id": "VICTOR",
+     "en": "banco2",
+     "pose": "senalar",
+     "e": "mueca"
+    }
+   ]
+  },
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 20,
+   "texto": "And he was Lou. He gave you the rule on purpose. To see if you were careful.",
+   "quien": [
+    {
+     "id": "VICTOR",
+     "en": "banco2",
+     "pose": "quieto",
+     "e": "mueca"
+    }
+   ],
+   "simbolo": "!",
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 20,
+   "texto": "Because his current body is seventy one. And he wants a young one. Yours.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "banco",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 20,
+   "texto": "You run before he can touch you. He doesn't even stand up.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "correr",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 20,
+   "texto": "He just calls after you: you can't stay awake forever. Nobody can.",
+   "quien": [
+    {
+     "id": "VICTOR",
+     "en": "banco2",
+     "pose": "sentado",
+     "e": "mueca"
+    }
+   ],
+   "burbuja": "Patience"
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 20,
+   "texto": "You don't stop running until your own door. You check the lock three times.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "paso",
+     "pose": "correr",
+     "e": "miedo"
+    }
+   ],
+   "clima": "lluvia"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 20,
+   "texto": "Every night now, you lock the door at eleven and sit on your bed until midnight.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "panel": {
+    "titulo": "Clock",
+    "de": 30,
+    "a": 59
+   }
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 21,
+   "texto": "Day twenty one. Twenty two. Twenty three. Nothing happens.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 25,
+   "texto": "Mia comes by every evening with food. She always hugs you before she leaves.",
+   "quien": [
+    {
+     "id": "MIA",
+     "en": "sofa2",
+     "pose": "abrazo",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "abrazo",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "alegre",
+   "dia": 29,
+   "texto": "By day twenty nine you start to breathe again.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "ventana",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "luz": "tele"
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "neutro",
+   "dia": 30,
+   "texto": "And on day thirty, your mom asks you to bring her a box from the station. Just one train.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "andar",
+     "objeto": "caja",
+     "e": "normal"
+    }
+   ],
+   "clima": "niebla"
+  },
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 30,
+   "texto": "The train is late. The clock says 11:58.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "quieto",
+     "objeto": "caja",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 30,
+   "texto": "And a hand in a grey sleeve grabs your wrist.",
+   "quien": [
+    {
+     "id": "VICTOR",
+     "en": "columna",
+     "pose": "senalar",
+     "e": "mueca"
+    }
+   ],
+   "sfx": "golpe",
+   "transicion": "zoom"
+  },
+  {
+   "sitio": "campamento",
+   "hora": "madrugada",
+   "animo": "terror",
+   "dia": 31,
+   "texto": "Whoever touches you last before midnight, you become them. And you just woke up as Victor.",
+   "capitulo": "Seventy one years old",
+   "quien": [
+    {
+     "id": "VICTOR",
+     "en": "tronco",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "flash",
+   "luz": "fuego"
+  },
+  {
+   "sitio": "campamento",
+   "hora": "madrugada",
+   "animo": "triste",
+   "dia": 31,
+   "texto": "In a tent by the river. Your knees hurt. Your hands shake. Your heart skips.",
+   "quien": [
+    {
+     "id": "VICTOR",
+     "en": "tienda",
+     "pose": "caido",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "campamento",
+   "hora": "amanecer",
+   "animo": "triste",
+   "dia": 31,
+   "texto": "You try his phone. It doesn't open with your face. It doesn't open with his fingers either.",
+   "quien": [
+    {
+     "id": "VICTOR",
+     "en": "tronco",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Face ID: no",
+    "Fingerprint: no"
+   ]
+  },
+  {
+   "sitio": "campamento",
+   "hora": "amanecer",
+   "animo": "asombro",
+   "dia": 31,
+   "texto": "And here's the crazy part. That's real. Fingerprints fade with age, and scanners stop reading some older fingers.",
+   "quien": [
+    {
+     "id": "VICTOR",
+     "en": "tronco2",
+     "pose": "pensar",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 31,
+   "texto": "You call Mia from a payphone. She doesn't believe it's you. Until you say her birthday line.",
+   "quien": [
+    {
+     "id": "VICTOR",
+     "en": "parada",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "miedo"
+    }
+   ],
+   "clima": "lluvia"
+  },
+  {
+   "sitio": "coche",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 31,
+   "texto": "She drives you across town to your apartment. Empty. Your bank app? Empty too.",
+   "quien": [
+    {
+     "id": "MIA",
+     "en": "conductor",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "VICTOR",
+     "en": "copiloto",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "coche",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 31,
+   "texto": "And a booking in your email. A flight tonight at 11:40 with your passport.",
+   "quien": [
+    {
+     "id": "VICTOR",
+     "en": "copiloto",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Flight 11:40 PM",
+    "One way"
+   ]
+  },
+  {
+   "sitio": "coche",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 31,
+   "texto": "If you can't touch your own body before midnight, you're seventy one forever.",
+   "quien": [
+    {
+     "id": "MIA",
+     "en": "conductor",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "panel": {
+    "titulo": "Clock",
+    "de": 0,
+    "a": 59
+   }
+  },
+  {
+   "sitio": "aeropuerto",
+   "hora": "noche",
+   "animo": "alerta",
+   "dia": 31,
+   "texto": "11:31. The airport. Your old legs can't run. Mia pushes you in a wheelchair.",
+   "quien": [
+    {
+     "id": "VICTOR",
+     "en": "cristal",
+     "pose": "correr",
+     "e": "miedo"
+    }
+   ],
+   "luz": "sirena",
+   "transicion": "barrido",
+   "musica": "epico"
+  },
+  {
+   "sitio": "aeropuerto",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 31,
+   "texto": "Gate twelve is boarding. And there you are. Your face. Your jacket. His smile.",
+   "quien": [
+    {
+     "id": "VICTOR",
+     "en": "panel",
+     "pose": "senalar",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Gate 12",
+    "Boarding"
+   ]
+  },
+  {
+   "sitio": "aeropuerto",
+   "hora": "noche",
+   "animo": "alerta",
+   "dia": 31,
+   "texto": "He sees you. He waves with your hand. Security stops you at the line.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "asiento",
+     "pose": "saludar",
+     "objeto": "maleta",
+     "e": "mueca"
+    }
+   ],
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "aeropuerto",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 31,
+   "texto": "Then Mia does something you never saw coming. She runs past security alone.",
+   "quien": [
+    {
+     "id": "MIA",
+     "en": "asiento2",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "simbolo": "idea"
+  },
+  {
+   "sitio": "aeropuerto",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 31,
+   "texto": "She doesn't go for him. She goes for the old man. For you. She grabs your arm and drags you.",
+   "quien": [
+    {
+     "id": "MIA",
+     "en": "cristal",
+     "pose": "correr",
+     "e": "serio"
+    }
+   ],
+   "anillo": true
+  },
+  {
+   "sitio": "aeropuerto",
+   "hora": "noche",
+   "animo": "epico",
+   "dia": 31,
+   "texto": "And at 11:59 she shoves you into him. Your old hand hits your own young hand.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "maleta",
+     "pose": "susto",
+     "e": "miedo"
+    },
+    {
+     "id": "VICTOR",
+     "en": "cristal",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "panel": {
+    "titulo": "Clock",
+    "de": 57,
+    "a": 59
+   }
+  },
+  {
+   "sitio": "aeropuerto",
+   "hora": "noche",
+   "animo": "epico",
+   "dia": 31,
+   "texto": "Midnight.",
+   "quien": [
+    {
+     "id": "VICTOR",
+     "en": "cristal",
+     "pose": "caido",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "transicion": "flash"
+  },
+  {
+   "sitio": "aeropuerto",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 31,
+   "texto": "Back in his seventy one year old body, Victor sits on the floor of gate twelve and laughs. Then he coughs.",
+   "quien": [
+    {
+     "id": "VICTOR",
+     "en": "cristal",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "aeropuerto",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 31,
+   "texto": "As security takes him, he looks at Mia, not at you. And he winks.",
+   "quien": [
+    {
+     "id": "VICTOR",
+     "en": "cristal",
+     "pose": "senalar",
+     "e": "mueca"
+    }
+   ],
+   "simbolo": "?"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "amanecer",
+   "animo": "alegre",
+   "dia": 32,
+   "texto": "You wake up at home. In your body. Somebody parked your car outside. Your passport's on the table.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "musica": "calma"
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 32,
+   "texto": "The news says an old man fainted at gate twelve, carrying three passports that weren't his.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Airport security",
+    "Old man arrested"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 32,
+   "texto": "Mia brings soup. You laugh about the wheelchair. You promise to buy her a car.",
+   "quien": [
+    {
+     "id": "MIA",
+     "en": "sofa2",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "abrazo",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 32,
+   "texto": "At 11:59, before she leaves, she hugs you. Like every night.",
+   "quien": [
+    {
+     "id": "MIA",
+     "en": "sofa2",
+     "pose": "abrazo",
+     "e": "normal"
+    }
+   ],
+   "panel": {
+    "titulo": "Clock",
+    "de": 55,
+    "a": 59
+   }
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "terror",
+   "dia": 33,
+   "texto": "And you wake up in Mia's bed.",
+   "quien": [
+    {
+     "id": "MIA",
+     "en": "cama",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "transicion": "negro",
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "terror",
+   "dia": 33,
+   "texto": "On her wall there's an old photo of the café. A barista in an apron. And her handwriting under it.",
+   "quien": [
+    {
+     "id": "MIA",
+     "en": "pie",
+     "pose": "senalar",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "luz": "velas"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "terror",
+   "dia": 33,
+   "texto": "Day one, him. Day thirty one, my turn.",
+   "quien": [
+    {
+     "id": "MIA",
+     "en": "ventana",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Day 1",
+    "Day 31: my turn"
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 33,
+   "texto": "So the question was never who touched you on day one. It was who's been touching you every night since.",
+   "quien": [
+    {
+     "id": "MIA",
+     "en": "pie",
+     "pose": "pensar",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true
+  }
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "n": 72,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "misterio",
+ "titulo_fijo": {
+  "en": "DAY 55: A LOST & FOUND THAT SELLS THINGS BACK TO THEIR OWNERS"
+ },
+ "titulo": {
+  "en": "Day 55 of 100 to become a millionaire: a LOST & FOUND that sells things back to their owners 🧤"
+ },
+ "descripcion": {
+  "en": "Toni owes $23. Day 55: he finds lost gloves on the street and sells them back to the people who dropped them.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "selling lost items back"
+  ]
+ },
+ "originalidad": "A lost and found that charges owners for their own things, until he loses something of his.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 55
+ },
+ "escenas": [
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🧤 LOST & FOUND"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 55. The street is full of lost gloves. Toni opens a lost and found."
+   },
+   "destacar": {
+    "en": [
+     "gloves.",
+     "found."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$12"
+     },
+     "etiqueta": {
+      "en": "6 GLOVES"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Six gloves. Two dollars each. To the people who dropped them."
+   },
+   "destacar": {
+    "en": [
+     "Six",
+     "dropped"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "enfadado",
+     "pose": "cruzado",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "💸 MY GLOVE"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "One man says he's paying for his own glove. Toni says: finder's fee."
+   },
+   "destacar": {
+    "en": [
+     "own",
+     "fee."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "movil",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "That night Toni can't find his house keys. Anywhere."
+   },
+   "destacar": {
+    "en": [
+     "keys.",
+     "Anywhere."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🔑 $20"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "The man found them. His price is twenty dollars. Finder's fee."
+   },
+   "destacar": {
+    "en": [
+     "twenty",
+     "fee."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$31"
+     },
+     "etiqueta": {
+      "en": "DAY 55 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Toni pays. He owes 31 now. He keeps one glove, just in case."
+   },
+   "destacar": {
+    "en": [
+     "31",
+     "glove",
+     ""
+    ]
+   }
+  }
+ ]
+}

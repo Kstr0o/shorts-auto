@@ -1,0 +1,155 @@
+{
+ "id": "his030_s1_en",
+ "formato": "vertical",
+ "idioma": "en",
+ "tono_voz": "humor",
+ "hud": "HOUR",
+ "titulo": "You Woke Up as Your Boss. His Calendar Says: Fire You 📅",
+ "descripcion": "You wake up as your boss on the day he planned to fire you.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "body swap story",
+  "animated story",
+  "boss body swap"
+ ],
+ "originalidad": "The firing seen from the boss's calendar, with the hero living as the boss for one morning.",
+ "gancho": {
+  "formula": "revelacion",
+  "nota": 0
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "GRAHAM": {
+   "color": "#2a3550",
+   "halo": "#f4c233",
+   "pelo": "corto",
+   "corbata": "#c8221f",
+   "k": 1.1
+  },
+  "KIM": {
+   "color": "#e0a030",
+   "halo": "#3de0ff",
+   "pelo": "coleta",
+   "peloColor": "#1a1018"
+  },
+  "DANA": {
+   "color": "#1a1a1e",
+   "halo": "#ff3d2e",
+   "pelo": "coleta",
+   "peloColor": "#c8a060",
+   "gabardina": true,
+   "k": 1.05
+  },
+  "RUTH": {
+   "color": "#6aa86a",
+   "halo": "#ffffff",
+   "pelo": "coleta",
+   "peloColor": "#7a7a7a"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "dormitorio",
+   "hora": "amanecer",
+   "animo": "misterio",
+   "dia": 6,
+   "texto": "You wake up in silk sheets. Hairy feet. Your boss's body.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "pie",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "?"
+  },
+  {
+   "sitio": "bano",
+   "hora": "amanecer",
+   "animo": "terror",
+   "dia": 6,
+   "texto": "In the mirror, Graham. The man who calls you buddy.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "espejo",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 7,
+   "texto": "You open his calendar. Nine AM, budget meeting.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "pie",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Today",
+    "5 PM"
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "terror",
+   "dia": 7,
+   "texto": "Five PM: fire the guy from accounts. Your name. Spelled wrong.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "ventana",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 7,
+   "texto": "Your own voice calls you and says: just act like me, buddy.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 8,
+   "texto": "So at nine, you walk into your office as the boss. And open his email first.",
+   "quien": [
+    {
+     "id": "GRAHAM",
+     "en": "despacho",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "serio"
+    }
+   ]
+  }
+ ]
+}

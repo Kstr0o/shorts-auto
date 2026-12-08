@@ -1,0 +1,160 @@
+{
+ "id": "his013_s1_en",
+ "formato": "vertical",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "titulo": "Rule 1 of My New Apartment Saved My Life 🔥",
+ "descripcion": "The rent was 300 dollars. Rule one: never sleep with the heater on.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "apartment rules story",
+  "animated story",
+  "carbon monoxide"
+ ],
+ "originalidad": "The first rule explained by a real 1921 carbon monoxide case that looked like a haunting.",
+ "gancho": {
+  "formula": "revelacion",
+  "nota": 0
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "NIA": {
+   "color": "#8a4fd8",
+   "halo": "#ffd27a",
+   "pelo": "coleta",
+   "peloColor": "#1a1018"
+  },
+  "ROSA": {
+   "color": "#9a6a8a",
+   "halo": "#ffffff",
+   "pelo": "coleta",
+   "peloColor": "#bcbcbc",
+   "k": 0.95
+  },
+  "ELI": {
+   "color": "#3a4a3a",
+   "halo": "#ff3d2e",
+   "pelo": "corto",
+   "gabardina": true,
+   "k": 1.1
+  },
+  "DOC": {
+   "color": "#e8e8f0",
+   "halo": "#3de0ff",
+   "pelo": "corto"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Your new apartment came with rules. Rule one: never sleep with the heater on.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "pensar",
+     "objeto": "papel",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "1. Never sleep with the heater on"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "madrugada",
+   "animo": "sueno",
+   "dia": 4,
+   "texto": "Night four is freezing. You fall asleep with it on.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "luz": "fuego"
+  },
+  {
+   "sitio": "salon",
+   "hora": "madrugada",
+   "animo": "terror",
+   "dia": 5,
+   "texto": "You wake up with a pounding head. A woman is standing in the kitchen doorway. Then she's gone.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "caido",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "simbolo": "?"
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 5,
+   "texto": "That's real. In 1921 a family saw figures in their house. The cause was a broken furnace.",
+   "quien": [
+    {
+     "id": "NIA",
+     "en": "mesa1",
+     "pose": "pensar",
+     "objeto": "movil",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Real",
+    "1921"
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 5,
+   "texto": "Carbon monoxide has no smell and no color, and it can make you see people.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa1",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "No smell",
+    "No color"
+   ]
+  },
+  {
+   "sitio": "tienda",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 5,
+   "texto": "So you buy an alarm. And you start wondering who wrote rule one, and how they knew.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "caja",
+     "pose": "quieto",
+     "objeto": "caja",
+     "e": "serio"
+    }
+   ],
+   "silencio": true
+  }
+ ]
+}

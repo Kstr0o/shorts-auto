@@ -1,0 +1,378 @@
+{
+ "n": 139,
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "misterio",
+ "titulo": {
+  "es": "¿Y si el café te oliera a basura? ☕"
+ },
+ "descripcion": {
+  "es": "Se llama parosmia: tras algunos virus, como el covid, el olfato vuelve mal conectado y lo de siempre huele a podrido.\n\nVídeo divulgativo.\n\n#curiosidades #olfato"
+ },
+ "tags": {
+  "es": [
+   "parosmia",
+   "olores cambiados",
+   "el café huele mal",
+   "curiosidades"
+  ]
+ },
+ "originalidad": "Lo cuenta con tu café de cada mañana y explica por qué el olfato se recablea mal y cómo se entrena.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Tu café huele a podrido.",
+   "Lo de siempre te huele a basura."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "taza",
+     "cara": "miedo"
+    },
+    {
+     "t": "olor",
+     "x": 760,
+     "y": 900,
+     "tachado": false
+    },
+    {
+     "t": "objeto",
+     "e": "🗑️",
+     "x": 800,
+     "y": 1100,
+     "tam": 130,
+     "anim": "tiembla"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "HUELE A PODRIDO"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si tu café de cada mañana te oliera a basura?"
+   },
+   "destacar": {
+    "es": [
+     "café",
+     "basura?"
+    ]
+   },
+   "dibujo": "El prota acerca la taza de café a la nariz y pone cara de asco."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "taza",
+     "cara": "triste"
+    },
+    {
+     "t": "olor",
+     "x": 700,
+     "y": 820
+    },
+    {
+     "t": "objeto",
+     "e": "🔥",
+     "x": 780,
+     "y": 900,
+     "tam": 130,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "🗑️",
+     "x": 780,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "Huele a quemado, a basura, a algo podrido. Y es el mismo café de siempre."
+   },
+   "destacar": {
+    "es": [
+     "quemado",
+     "siempre."
+    ]
+   },
+   "dibujo": "El prota huele la taza y salen de ella llamas y un cubo de basura."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 330,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "👃",
+     "x": 760,
+     "y": 900,
+     "tam": 180,
+     "anim": "late"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "PAROSMIA"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "rojo"
+    }
+   ],
+   "texto": {
+    "es": "Su nombre es parosmia. Mucha gente la tuvo después del covid."
+   },
+   "destacar": {
+    "es": [
+     "parosmia.",
+     "covid."
+    ]
+   },
+   "dibujo": "El prota en el hospital señala una nariz grande."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "👃",
+     "x": 540,
+     "y": 820,
+     "tam": 180,
+     "anim": "quieto"
+    },
+    {
+     "t": "senal",
+     "x1": 380,
+     "y1": 1050,
+     "x2": 700,
+     "y2": 1050,
+     "corta": true
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿QUÉ OLOR TE DOLERÍA PERDER?"
+     },
+     "y": 1540,
+     "tam": 56,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "La nariz renueva sus neuronas. Tras un virus vuelven a crecer, pero mal conectadas."
+   },
+   "destacar": {
+    "es": [
+     "neuronas.",
+     "conectadas."
+    ]
+   },
+   "dibujo": "Una nariz con un cable de señal que se corta y se reconecta torcido."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "dia"
+    },
+    {
+     "t": "olor",
+     "x": 540,
+     "y": 760
+    },
+    {
+     "t": "objeto",
+     "e": "☕",
+     "x": 330,
+     "y": 950,
+     "tam": 130,
+     "anim": "tiembla"
+    },
+    {
+     "t": "objeto",
+     "e": "🧅",
+     "x": 540,
+     "y": 950,
+     "tam": 130,
+     "anim": "tiembla"
+    },
+    {
+     "t": "objeto",
+     "e": "🧄",
+     "x": 750,
+     "y": 950,
+     "tam": 130,
+     "anim": "tiembla"
+    },
+    {
+     "t": "objeto",
+     "e": "🪥",
+     "x": 540,
+     "y": 1150,
+     "tam": 120,
+     "anim": "tiembla"
+    }
+   ],
+   "texto": {
+    "es": "Y los olores que peor llevan suelen ser los de siempre: café, cebolla, ajo, pasta de dientes."
+   },
+   "destacar": {
+    "es": [
+     "siempre:",
+     "dientes."
+    ]
+   },
+   "dibujo": "Una fila de café, cebolla, ajo y cepillo de dientes temblando en la encimera."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🌹",
+     "x": 780,
+     "y": 820,
+     "tam": 110,
+     "anim": "flota"
+    },
+    {
+     "t": "objeto",
+     "e": "🍋",
+     "x": 880,
+     "y": 960,
+     "tam": 110,
+     "anim": "flota"
+    },
+    {
+     "t": "objeto",
+     "e": "🌿",
+     "x": 680,
+     "y": 960,
+     "tam": 110,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "es": "Hay quien entrena la nariz oliendo cuatro aromas cada día, durante meses."
+   },
+   "destacar": {
+    "es": [
+     "entrena",
+     "meses."
+    ]
+   },
+   "dibujo": "El prota en el salón huele una rosa, un limón y unas hojas, una a una."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "taza",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "☕",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "es": "Y poco a poco, a muchos, el café de cada mañana les vuelve a oler a café."
+   },
+   "destacar": {
+    "es": [
+     "vuelve",
+     "café."
+    ]
+   },
+   "dibujo": "El prota vuelve a la cocina, huele la taza y sonríe."
+  }
+ ]
+}

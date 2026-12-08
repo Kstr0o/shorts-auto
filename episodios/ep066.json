@@ -1,0 +1,241 @@
+{
+ "n": 66,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "calma",
+ "titulo_fijo": {
+  "en": "DAY 49: SHOVELING SNOW WITH A SPOON"
+ },
+ "titulo": {
+  "en": "Day 49 of 100 to become a millionaire: shoveling SNOW with a spoon 🥄"
+ },
+ "descripcion": {
+  "en": "Toni owes $38. Day 49: a snow-shoveling business, but all he owns is a soup spoon.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "shoveling snow for money"
+  ]
+ },
+ "originalidad": "Shoveling snow for money with a soup spoon, one spoonful at a time.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 49
+ },
+ "escenas": [
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "❄️ SNOW CLEARED $6"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 49. It snowed all night. Toni starts shoveling driveways. Six dollars each."
+   },
+   "destacar": {
+    "en": [
+     "snowed",
+     "Six"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🥄"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "One problem. He doesn't own a shovel. He owns a soup spoon."
+   },
+   "destacar": {
+    "en": [
+     "shovel.",
+     "spoon."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "arriba",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "3 HRS"
+     },
+     "etiqueta": {
+      "en": "ONE DRIVEWAY"
+     },
+     "color": "#e63946",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "First driveway. Three hours. Spoonful by spoonful."
+   },
+   "destacar": {
+    "en": [
+     "Three",
+     "Spoonful"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "sorpresa",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "When he finishes, the sun comes out. The rest melts on its own."
+   },
+   "destacar": {
+    "en": [
+     "sun",
+     "melts"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$6"
+     },
+     "etiqueta": {
+      "en": "PAID"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "The man pays anyway. He filmed the whole thing. It's his new favorite video."
+   },
+   "destacar": {
+    "en": [
+     "pays",
+     "favorite"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$32"
+     },
+     "etiqueta": {
+      "en": "DAY 49 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "He owes 32. And tonight it snows again. He's sharpening the spoon."
+   },
+   "destacar": {
+    "en": [
+     "32.",
+     "spoon."
+    ]
+   }
+  }
+ ]
+}

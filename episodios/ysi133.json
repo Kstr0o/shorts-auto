@@ -1,0 +1,345 @@
+{
+ "n": 133,
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "misterio",
+ "titulo": {
+  "es": "¿Y si en tu colegio nadie pudiera parar de reír? 😂"
+ },
+ "descripcion": {
+  "es": "En 1962, en un internado de Tanzania, una risa que no paraba se contagió a cientos de personas y cerró colegios.\n\nVídeo divulgativo.\n\n#curiosidades #historia"
+ },
+ "tags": {
+  "es": [
+   "epidemia de risa",
+   "epidemia de risa tanganica",
+   "risa contagiosa",
+   "curiosidades"
+  ]
+ },
+ "originalidad": "Lo cuenta desde dentro del aula y explica la enfermedad psicógena masiva, no la risa como chiste.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Tres alumnas empezaron a reír. No pararon.",
+   "En 1962 un colegio cerró por risa."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "clase",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "tripa",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "😂",
+     "x": 800,
+     "y": 860,
+     "tam": 170,
+     "anim": "bote"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "NO PARAN"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si en tu colegio nadie pudiera parar de reír?"
+   },
+   "destacar": {
+    "es": [
+     "colegio",
+     "reír?"
+    ]
+   },
+   "dibujo": "El prota en clase doblado de risa, agarrándose la tripa."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "clase",
+     "hora": "dia"
+    },
+    {
+     "t": "persona",
+     "x": 380,
+     "y": 1400,
+     "color": "blanco"
+    },
+    {
+     "t": "persona",
+     "x": 540,
+     "y": 1400,
+     "color": "amarillo"
+    },
+    {
+     "t": "persona",
+     "x": 700,
+     "y": 1400,
+     "color": "rojo"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "TANZANIA · 1962"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "rojo"
+    }
+   ],
+   "texto": {
+    "es": "Pasó en 1962, en un internado de Tanzania. Empezó con tres alumnas."
+   },
+   "destacar": {
+    "es": [
+     "1962",
+     "tres"
+    ]
+   },
+   "dibujo": "Tres alumnas en la clase riendo mientras las demás miran."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "clase",
+     "hora": "tarde"
+    },
+    {
+     "t": "gente",
+     "x": 540,
+     "y": 1350
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 3,
+      "a": 95,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 800,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "En unos días eran noventa y cinco de ciento cincuenta y nueve. Horas riendo y llorando."
+   },
+   "destacar": {
+    "es": [
+     "noventa",
+     "llorando."
+    ]
+   },
+   "dibujo": "La clase llena de alumnas riendo y un contador que sube de 3 a 95."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "boca",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🏫",
+     "x": 780,
+     "y": 950,
+     "tam": 180,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🔒",
+     "x": 780,
+     "y": 760,
+     "tam": 100,
+     "anim": "late"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿TE REIRÍAS TÚ?"
+     },
+     "y": 1540,
+     "tam": 60,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Cerraron el colegio. Las chicas volvieron a casa. Y en sus pueblos empezó también."
+   },
+   "destacar": {
+    "es": [
+     "Cerraron",
+     "también."
+    ]
+   },
+   "dibujo": "El colegio con un candado y el prota tapándose la boca para no reír."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "tarde"
+    },
+    {
+     "t": "gente",
+     "x": 540,
+     "y": 1350
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 95,
+      "a": 1000,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 800,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Cerca de mil personas, y más colegios cerrados durante meses."
+   },
+   "destacar": {
+    "es": [
+     "mil",
+     "meses."
+    ]
+   },
+   "dibujo": "Gente riendo por la calle con un contador que llega a mil."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 330,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🧠",
+     "x": 760,
+     "y": 900,
+     "tam": 180,
+     "anim": "late"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "ENFERMEDAD PSICÓGENA MASIVA"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "verde"
+    }
+   ],
+   "texto": {
+    "es": "No había virus ni veneno. Era estrés que se contagia: enfermedad psicógena masiva."
+   },
+   "destacar": {
+    "es": [
+     "virus",
+     "contagia:"
+    ]
+   },
+   "dibujo": "El prota en el hospital con la mano en la cabeza junto a un cerebro que late."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "clase",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "tripa",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "❓",
+     "x": 800,
+     "y": 800,
+     "tam": 150,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "es": "Y nadie sabe qué hizo reír a la primera alumna, la que empezó a reír sin poder parar."
+   },
+   "destacar": {
+    "es": [
+     "nadie",
+     "parar."
+    ]
+   },
+   "dibujo": "El prota vuelve a la clase y se ríe solo, como al principio."
+  }
+ ]
+}

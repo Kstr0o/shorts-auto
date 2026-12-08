@@ -1,0 +1,328 @@
+{
+ "n": 140,
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "energia",
+ "musica": "asombro",
+ "titulo": {
+  "es": "¿Y si tu ciudad se quedara sin sombra dos días al año? ☀️"
+ },
+ "descripcion": {
+  "es": "Entre los dos trópicos hay dos días al año en que, a mediodía, el Sol está justo encima y las sombras desaparecen.\n\nVídeo divulgativo.\n\n#curiosidades #sol"
+ },
+ "tags": {
+  "es": [
+   "día sin sombra",
+   "sol en el cenit",
+   "sombras",
+   "curiosidades"
+  ]
+ },
+ "originalidad": "Lo cuenta como un mediodía en tu calle sin sombras y da fechas reales de ciudades.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "A mediodía tu sombra desaparece.",
+   "Dos días al año sin sombra."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "sol",
+     "x": 540,
+     "y": 420
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "SIN SOMBRA"
+     },
+     "y": 590,
+     "tam": 90,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si tu ciudad se quedara sin sombra dos días al año?"
+   },
+   "destacar": {
+    "es": [
+     "ciudad",
+     "sombra"
+    ]
+   },
+   "dibujo": "El prota en la calle a mediodía con el sol justo encima de su cabeza."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "mira_mano",
+     "cara": "miedo"
+    },
+    {
+     "t": "sol",
+     "x": 540,
+     "y": 420
+    },
+    {
+     "t": "objeto",
+     "e": "👣",
+     "x": 540,
+     "y": 1450,
+     "tam": 120,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "es": "Sales a mediodía, miras al suelo y tu sombra no está."
+   },
+   "destacar": {
+    "es": [
+     "mediodía",
+     "sombra"
+    ]
+   },
+   "dibujo": "El prota mira al suelo, a sus pies, buscando su sombra."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "coche",
+     "x": 700,
+     "y": 1250
+    },
+    {
+     "t": "objeto",
+     "e": "💡",
+     "x": 330,
+     "y": 950,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 300,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sorpresa"
+    }
+   ],
+   "texto": {
+    "es": "Ni la tuya, ni la de las farolas, ni la de los coches. Como si todo flotara."
+   },
+   "destacar": {
+    "es": [
+     "farolas",
+     "flotara."
+    ]
+   },
+   "dibujo": "Un coche y una farola en la calle sin ninguna sombra debajo."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "🌍",
+     "x": 760,
+     "y": 880,
+     "tam": 190,
+     "anim": "gira"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 330,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿LO HAS VISTO?"
+     },
+     "y": 1540,
+     "tam": 60,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Pasa de verdad, dos veces al año, en las ciudades que están entre los dos trópicos."
+   },
+   "destacar": {
+    "es": [
+     "dos",
+     "trópicos."
+    ]
+   },
+   "dibujo": "El prota señala una Tierra que gira con una franja en el centro."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "sol",
+     "x": 540,
+     "y": 380
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "sonrie"
+    }
+   ],
+   "texto": {
+    "es": "Ese día, a mediodía, el Sol está justo encima. Tu sombra cae debajo de tus pies."
+   },
+   "destacar": {
+    "es": [
+     "encima.",
+     "pies."
+    ]
+   },
+   "dibujo": "El prota con los brazos arriba y el sol vertical sobre él."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "oficina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 330,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sonrie"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "CDMX · MAYO Y JULIO"
+     },
+     "y": 1300,
+     "tam": 48,
+     "fija": true,
+     "color": "verde"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "BANGALORE · ABRIL Y AGOSTO"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "amarillo"
+    }
+   ],
+   "texto": {
+    "es": "En Ciudad de México pasa en mayo y julio. En Bangalore, en abril y agosto."
+   },
+   "destacar": {
+    "es": [
+     "México",
+     "Bangalore",
+     ""
+    ]
+   },
+   "dibujo": "El prota en la oficina señala un calendario con fechas marcadas."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "seria"
+    },
+    {
+     "t": "sol",
+     "x": 900,
+     "y": 520
+    }
+   ],
+   "texto": {
+    "es": "En España nunca pasa: estamos demasiado al norte. Aquí, tu ciudad nunca se queda sin sombra."
+   },
+   "destacar": {
+    "es": [
+     "España",
+     "sombra."
+    ]
+   },
+   "dibujo": "El prota en una calle por la tarde con el sol de lado y una sombra larga."
+  }
+ ]
+}

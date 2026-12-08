@@ -1,0 +1,241 @@
+{
+ "n": 77,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "calido",
+ "titulo_fijo": {
+  "en": "DAY 60: TASTE TESTER FOR THE BAKERY"
+ },
+ "titulo": {
+  "en": "Day 60 of 100 to become a millionaire: TASTE TESTER for the bakery 🥐"
+ },
+ "descripcion": {
+  "en": "Toni owes $37. Day 60: the bakery from his radio days hires him to taste the bread. He's very thorough.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "paid taste tester"
+  ]
+ },
+ "originalidad": "The taste tester job at the bakery he once advertised for, where he tastes the whole stock.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 60
+ },
+ "escenas": [
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🥐 TASTE TESTER"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 60. The bakery remembers his radio. They hire him. Taste tester. Ten dollars."
+   },
+   "destacar": {
+    "en": [
+     "bakery",
+     "Ten"
+    ]
+   }
+  },
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$10"
+     },
+     "etiqueta": {
+      "en": "WAGE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "His job is to taste one of each thing. To check the quality."
+   },
+   "destacar": {
+    "en": [
+     "one",
+     "quality."
+    ]
+   }
+  },
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🥐🥐🥐🥐"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "One croissant. Good. Another croissant. To be sure. A third. Science."
+   },
+   "destacar": {
+    "en": [
+     "croissant.",
+     "Science."
+    ]
+   }
+  },
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "By noon the shelves are empty. The baker walks in."
+   },
+   "destacar": {
+    "en": [
+     "empty.",
+     "baker"
+    ]
+   }
+  },
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$28"
+     },
+     "etiqueta": {
+      "en": "THE STOCK"
+     },
+     "color": "#e63946",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Twenty eight dollars of bread. Out of his ten dollar wage."
+   },
+   "destacar": {
+    "en": [
+     "Twenty",
+     "wage."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$55"
+     },
+     "etiqueta": {
+      "en": "DAY 60 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "He owes 55. Best job he ever had. They said no radio this time either."
+   },
+   "destacar": {
+    "en": [
+     "55.",
+     "either."
+    ]
+   }
+  }
+ ]
+}

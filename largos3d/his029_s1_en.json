@@ -1,0 +1,160 @@
+{
+ "id": "his029_s1_en",
+ "formato": "vertical",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "titulo": "You Wake Up as Whoever Touched You Last Before Midnight ☕",
+ "descripcion": "Every midnight you wake up as the last person who touched you.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "body swap story",
+  "animated story",
+  "midnight body swap"
+ ],
+ "originalidad": "The rule shown through a barista's fingers brushing your palm and a phone call to your own number.",
+ "gancho": {
+  "formula": "revelacion",
+  "nota": 0
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "MIA": {
+   "color": "#8a4fd8",
+   "halo": "#ffd27a",
+   "pelo": "coleta",
+   "peloColor": "#2a1a12"
+  },
+  "LOU": {
+   "color": "#c8763a",
+   "halo": "#3de0ff",
+   "pelo": "corto"
+  },
+  "OWEN": {
+   "color": "#22283a",
+   "halo": "#f4c233",
+   "pelo": "corto",
+   "corbata": "#c8221f",
+   "k": 1.08
+  },
+  "VICTOR": {
+   "color": "#6a6a70",
+   "halo": "#ff3d2e",
+   "pelo": "sombrero",
+   "gabardina": true,
+   "k": 1.12
+  },
+  "MOM": {
+   "color": "#d86a7a",
+   "halo": "#ffd27a",
+   "pelo": "coleta",
+   "peloColor": "#9a8a7a"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "cafeteria",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 1,
+   "texto": "At 11:57, a barista's fingers brush your palm when he hands you the change.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sola",
+     "pose": "sentado",
+     "objeto": "billetes",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "You walk home in the rain. The bank clock says 11:59.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "andar",
+     "e": "normal"
+    }
+   ],
+   "clima": "lluvia"
+  },
+  {
+   "sitio": "bano",
+   "hora": "madrugada",
+   "animo": "terror",
+   "dia": 2,
+   "texto": "You wake up, and the face in the mirror is the barista's.",
+   "quien": [
+    {
+     "id": "LOU",
+     "en": "espejo",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "simbolo": "?"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "You call your own number. Someone screams with your voice.",
+   "quien": [
+    {
+     "id": "LOU",
+     "en": "pie",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "The next night you shake hands with your own body at 11:59.",
+   "quien": [
+    {
+     "id": "LOU",
+     "en": "mesa1",
+     "pose": "saludar",
+     "e": "serio"
+    }
+   ],
+   "anillo": true,
+   "panel": {
+    "titulo": "Clock",
+    "de": 58,
+    "a": 59
+   }
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 3,
+   "texto": "You wake up as you. And you never look at a barista's fingers the same way again.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true
+  }
+ ]
+}

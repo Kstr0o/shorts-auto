@@ -1,0 +1,165 @@
+{
+ "id": "his029_s2_en",
+ "formato": "vertical",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "titulo": "You Chose a Millionaire to Touch You Before Midnight 🏙️",
+ "descripcion": "You wake up as the last person who touched you. So you pick one.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "body swap story",
+  "animated story",
+  "millionaire body swap"
+ ],
+ "originalidad": "The hero bumps into a landlord on purpose to wake up in his body and save their own building.",
+ "gancho": {
+  "formula": "revelacion",
+  "nota": 0
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "MIA": {
+   "color": "#8a4fd8",
+   "halo": "#ffd27a",
+   "pelo": "coleta",
+   "peloColor": "#2a1a12"
+  },
+  "LOU": {
+   "color": "#c8763a",
+   "halo": "#3de0ff",
+   "pelo": "corto"
+  },
+  "OWEN": {
+   "color": "#22283a",
+   "halo": "#f4c233",
+   "pelo": "corto",
+   "corbata": "#c8221f",
+   "k": 1.08
+  },
+  "VICTOR": {
+   "color": "#6a6a70",
+   "halo": "#ff3d2e",
+   "pelo": "sombrero",
+   "gabardina": true,
+   "k": 1.12
+  },
+  "MOM": {
+   "color": "#d86a7a",
+   "halo": "#ffd27a",
+   "pelo": "coleta",
+   "peloColor": "#9a8a7a"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 12,
+   "texto": "Whoever touches you last before midnight, you become. So at 11:57 you trip into a millionaire.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "susto",
+     "e": "mueca"
+    }
+   ],
+   "sfx": "golpe",
+   "clima": "niebla"
+  },
+  {
+   "sitio": "azotea",
+   "hora": "amanecer",
+   "animo": "asombro",
+   "dia": 13,
+   "texto": "You wake up in his penthouse. Pool on the roof. Zero messages on his phone.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "musica": "asombro"
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 13,
+   "texto": "On his desk, an eviction notice. For your whole building.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "despacho",
+     "pose": "quieto",
+     "objeto": "carta",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Eviction",
+    "Your building"
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 13,
+   "texto": "With his hands, you cancel it. One signature.",
+   "quien": [
+    {
+     "id": "OWEN",
+     "en": "mesa",
+     "pose": "teclear",
+     "e": "serio"
+    }
+   ],
+   "sfx": "pop"
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 13,
+   "texto": "Meanwhile he's in your body, at your mom's table, eating soup.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "encimera",
+     "pose": "llevar",
+     "objeto": "taza",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 13,
+   "texto": "He calls you and says: I forgot what a mom's hug felt like. So who got the better deal?",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla1",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "silencio": true
+  }
+ ]
+}

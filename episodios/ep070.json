@@ -1,0 +1,246 @@
+{
+ "n": 70,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "animado",
+ "titulo_fijo": {
+  "en": "DAY 53: A PHONE CHARGER RENTAL WITH ONE CABLE"
+ },
+ "titulo": {
+  "en": "Day 53 of 100 to become a millionaire: a PHONE CHARGER rental with one cable 🔌"
+ },
+ "descripcion": {
+  "en": "Toni owes $34. Day 53: a phone charging station for the whole street. One outlet. One cable.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "phone charging business"
+  ]
+ },
+ "originalidad": "A charging business with a single cable, so the queue becomes the product.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 53
+ },
+ "escenas": [
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🔌 CHARGE $1"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 53. Toni opens a phone charging station. One dollar for ten minutes."
+   },
+   "destacar": {
+    "en": [
+     "charging",
+     "ten"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🔌 x1"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "In his window. With an extension cord. And one cable."
+   },
+   "destacar": {
+    "en": [
+     "window.",
+     "cable."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "feliz",
+     "pose": "movil",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "banquero",
+     "expr": "preocupado",
+     "pose": "movil",
+     "x": 540
+    },
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$12"
+     },
+     "etiqueta": {
+      "en": "QUEUE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Twelve people line up. Everyone's at one percent. Nobody leaves the line."
+   },
+   "destacar": {
+    "en": [
+     "Twelve",
+     "percent."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "Then the queue gets bored. So they start talking. Then they start a band."
+   },
+   "destacar": {
+    "en": [
+     "bored.",
+     "band."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$8"
+     },
+     "etiqueta": {
+      "en": "POWER BILL"
+     },
+     "color": "#e63946",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "The band rehearses on his outlet. Toni pays the electric bill. Eight dollars."
+   },
+   "destacar": {
+    "en": [
+     "outlet.",
+     "Eight"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$30"
+     },
+     "etiqueta": {
+      "en": "DAY 53 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "He owes 30. His own phone? Dead all day. One cable."
+   },
+   "destacar": {
+    "en": [
+     "30.",
+     "cable."
+    ]
+   }
+  }
+ ]
+}

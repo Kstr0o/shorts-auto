@@ -1,0 +1,1602 @@
+{
+ "id": "his033_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAYS LEFT",
+ "partes": true,
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "JESS": {
+   "color": "#b83a5a",
+   "halo": "#f4c233",
+   "pelo": "coleta",
+   "peloColor": "#c87a3a"
+  },
+  "SAM": {
+   "color": "#e0a030",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "k": 1.05
+  },
+  "PAUL": {
+   "color": "#2a3550",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "corbata": "#3d61a8",
+   "k": 1.1
+  },
+  "LANDLORD": {
+   "color": "#6a5a4a",
+   "halo": "#ff3d2e",
+   "pelo": "sombrero",
+   "k": 1.12
+  }
+ },
+ "titulo": "You Woke Up in the Body of the Person Who Will Replace You",
+ "descripcion": "Seven mornings before New Year, you wake up as Jess. In her phone: a lease for your apartment, an offer for your job and a group chat with your friends. Every other morning she wakes up as you. And she isn't wasting her days.\n\nAn original animated story in 4 parts. Fiction.\n\n#story #animation",
+ "tags": [
+  "body swap story",
+  "animated story",
+  "replaced story",
+  "story time",
+  "doppelganger story"
+ ],
+ "paquete": {
+  "titulo": "You Woke Up in the Body of the Person Who Will Replace You",
+  "miniatura": "a goodbye party where everyone toasts a woman while you stand in the corner in her body; text: SHE TOOK MY LIFE"
+ },
+ "promesa": "By the end of this, you'll know why Jess wanted your life, and who wants hers.",
+ "originalidad": "The swap is with the person who is taking over your job, flat and friends, she uses her days in your body to hand your life to herself, and it turns out to be a chain of stolen lives.",
+ "gancho": {
+  "formula": "revelacion",
+  "nota": 0,
+  "descartados": [
+   "Everyone at your goodbye party is toasting someone else.",
+   "You have seven days before someone becomes you."
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "fiesta",
+   "hora": "noche",
+   "animo": "fiesta",
+   "dia": 0,
+   "texto": "It's your goodbye party. Everyone you love is here. And you're standing in the corner, inside the woman who's replacing you.",
+   "capitulo": "Seven days left",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "pista",
+     "pose": "quieto",
+     "objeto": "taza",
+     "e": "miedo"
+    },
+    {
+     "id": "SAM",
+     "en": "pista2",
+     "pose": "arriba",
+     "objeto": "taza",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "flash",
+   "luz": "fiesta"
+  },
+  {
+   "sitio": "fiesta",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 0,
+   "texto": "On the little stage, your own body raises a glass. Your voice says: I'll miss you all. Take care of Jess.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "dj",
+     "pose": "senalar",
+     "objeto": "taza",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Your face",
+    "Not you"
+   ]
+  },
+  {
+   "sitio": "fiesta",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 0,
+   "texto": "And your best friend Sam hugs her. Hugs you. Hugs the wrong one.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "barra",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "!",
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "fiesta",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 0,
+   "texto": "By the end, you'll know why Jess wanted your life. And who wants hers.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "pista3",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "amanecer",
+   "animo": "sueno",
+   "dia": 7,
+   "texto": "So let's rewind seven days, to the first morning you woke up as her.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "cama",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "transicion": "rebobinar",
+   "panel": {
+    "titulo": "Days left",
+    "de": 0,
+    "a": 7,
+    "insignia": "Rewind"
+   }
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "amanecer",
+   "animo": "misterio",
+   "dia": 7,
+   "texto": "A small room. A suitcase that was never unpacked. Red hair on the pillow.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "pie",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "?"
+  },
+  {
+   "sitio": "bano",
+   "hora": "amanecer",
+   "animo": "terror",
+   "dia": 7,
+   "texto": "The mirror shows a woman you've never seen. Her badge says Jess. She's about your age.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "espejo",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "amanecer",
+   "animo": "tension",
+   "dia": 7,
+   "texto": "Her phone is open on a lease. The address is your apartment. Starting January first.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "pie",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Lease: your address",
+    "Starts Jan 1"
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 7,
+   "texto": "Next tab. A job offer. Your job. Your desk. Same start date.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "ventana",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Offer letter",
+    "Your job"
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "terror",
+   "dia": 7,
+   "texto": "And a group chat with your friends. It's called: welcome Jess.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "pie",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "metro",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 7,
+   "texto": "You take the metro to your own apartment. Your key is on her ring. It fits.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "luz": "parpadeo",
+   "transicion": "barrido"
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 7,
+   "texto": "Sam, your roommate, smiles at her. At you. Oh hey Jess, here to measure the room again?",
+   "quien": [
+    {
+     "id": "SAM",
+     "en": "sofa",
+     "pose": "sentado",
+     "objeto": "taza",
+     "e": "feliz"
+    },
+    {
+     "id": "JESS",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Sam",
+    "Your roommate"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 7,
+   "texto": "Again. She's been here before. While you were at work. Sam thought you'd invited her.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "centro",
+     "pose": "pensar",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "terror",
+   "dia": 7,
+   "texto": "And in your bedroom, on your bed, is your body. Awake. Calm. Reading your diary.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 7,
+   "texto": "It looks up and says with your voice: you weren't supposed to notice until Friday.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "senalar",
+     "objeto": "papel",
+     "e": "serio"
+    }
+   ],
+   "burbuja": "Every other day"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 7,
+   "texto": "She explains like it's a rental. Every other morning, we switch. Today you're me. Tomorrow I'm you.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "cruzado",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 7,
+   "texto": "You walk out without answering. Nobody on the street looks twice at her face.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "acera",
+     "pose": "andar",
+     "e": "preocupado"
+    }
+   ],
+   "clima": "hojas"
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "asombro",
+   "dia": 7,
+   "texto": "And here's the crazy part. People almost never notice when someone is swapped. That's been tested.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "paso",
+     "pose": "pensar",
+     "e": "normal"
+    }
+   ],
+   "etiquetas": [
+    "Real",
+    "1998 study"
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "asombro",
+   "dia": 7,
+   "texto": "In 1998, a stranger asked people for directions. Two men carrying a door walked between them.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "lejos",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "asombro",
+   "dia": 7,
+   "texto": "Behind the door, the stranger was swapped for a different man. Half the people didn't notice.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "escaparate",
+     "pose": "senalar",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 7,
+   "texto": "That night you fall asleep in her bed. If she's right, tomorrow she'll be you.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "cama",
+     "pose": "sentado",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "luz": "tele"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "amanecer",
+   "animo": "alegre",
+   "dia": 6,
+   "texto": "And you wake up in your own body. Your room. Your diary closed on the desk.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "zoom"
+  },
+  {
+   "sitio": "cocina",
+   "hora": "amanecer",
+   "animo": "calido",
+   "dia": 6,
+   "texto": "Sam makes pancakes. You almost laugh. Until he asks: so when do you leave?",
+   "quien": [
+    {
+     "id": "SAM",
+     "en": "silla1",
+     "pose": "sentado",
+     "objeto": "taza",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "terror",
+   "dia": 6,
+   "texto": "You told us yesterday. You're moving abroad. Jess is taking your room.",
+   "quien": [
+    {
+     "id": "SAM",
+     "en": "encimera",
+     "pose": "pensar",
+     "objeto": "taza",
+     "e": "serio"
+    }
+   ],
+   "silencio": true,
+   "simbolo": "!"
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 6,
+   "texto": "You woke up as the person who will replace you, and on the days she's you, she's packing up your life.",
+   "capitulo": "The days she was you",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "entrada",
+     "pose": "andar",
+     "e": "preocupado"
+    },
+    {
+     "id": "PAUL",
+     "en": "despacho",
+     "pose": "cruzado",
+     "e": "serio"
+    }
+   ],
+   "transicion": "barrido"
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 6,
+   "texto": "At work, your boss Paul shakes your hand. Sorry to lose you. Great idea, bringing in Jess.",
+   "quien": [
+    {
+     "id": "PAUL",
+     "en": "despacho",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Paul",
+    "Your boss"
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "terror",
+   "dia": 6,
+   "texto": "In your sent folder, a resignation email. Monday, 9:14. The day she was you.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "teclear",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Sent: Monday 9:14",
+    "Resignation"
+   ]
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 6,
+   "texto": "You try to take it back. Paul says the position's already filled. By Jess.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "pensar",
+     "e": "miedo"
+    }
+   ],
+   "panel": {
+    "titulo": "Floor",
+    "de": 12,
+    "a": 1
+   }
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 6,
+   "texto": "Your landlord says the same thing. You signed it over. He has the paper. Your signature.",
+   "quien": [
+    {
+     "id": "LANDLORD",
+     "en": "lejos",
+     "pose": "cruzado",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "clima": "niebla"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 6,
+   "texto": "So that night you write yourself a note in big letters. Do not sign anything. Do not quit anything.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "luz": "parpadeo"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "amanecer",
+   "animo": "misterio",
+   "dia": 5,
+   "texto": "You wake up as Jess again. In her phone there's a new message from your number.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "cama",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "negro"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "amanecer",
+   "animo": "misterio",
+   "dia": 5,
+   "texto": "Cute note. I already know your password.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "pie",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "From: you"
+   ]
+  },
+  {
+   "sitio": "tienda",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 5,
+   "texto": "Her phone says she has a shift at a corner store. So you go. Nobody there knows anything about her.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "caja",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "luz": "neon"
+  },
+  {
+   "sitio": "tienda",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 5,
+   "texto": "Three weeks working there, and the owner still calls her the new girl. She never told anyone a thing.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "estante",
+     "pose": "pensar",
+     "objeto": "caja",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 5,
+   "texto": "So on her day, you investigate her. Her name. Her old addresses. Her old jobs.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "mesa",
+     "pose": "teclear",
+     "e": "serio"
+    }
+   ],
+   "luz": "velas"
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 5,
+   "texto": "She's lived in four cities in four years. Every time, she took over someone's flat. Someone's job.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "estante",
+     "pose": "pensar",
+     "objeto": "papel",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "4 cities",
+    "4 years"
+   ]
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 5,
+   "texto": "And every time, that someone moved abroad. Suddenly. Without saying goodbye.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "mesa2",
+     "pose": "senalar",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "!"
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 5,
+   "texto": "You find one of them. A man called Theo. His last post is from a year ago. It just says: I'm not me.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "frente",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 5,
+   "texto": "That night, in her bed, you text your own number: I know about Theo. No answer. Just: seen.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "cama",
+     "pose": "sentado",
+     "objeto": "movil",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 4,
+   "texto": "Day four, you're you again. You try to tell Sam. He laughs. Then he stops laughing.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "serio"
+    },
+    {
+     "id": "SAM",
+     "en": "sofa2",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "luz": "tele"
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 4,
+   "texto": "And here's the crazy part. Doctors have a name for believing someone close was swapped for a copy.",
+   "quien": [
+    {
+     "id": "SAM",
+     "en": "sofa2",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Real",
+    "Capgras"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 4,
+   "texto": "Capgras delusion. Sam reads it on his phone and looks at you like you need help.",
+   "quien": [
+    {
+     "id": "SAM",
+     "en": "sofa2",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 4,
+   "texto": "So you stop explaining. And you realise you have four days left to keep your own life.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "puente",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 4,
+   "texto": "At 2 AM you call Theo's old number. Somebody picks up.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "farola",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "serio"
+    }
+   ],
+   "clima": "niebla",
+   "luz": "parpadeo"
+  },
+  {
+   "sitio": "puente",
+   "hora": "madrugada",
+   "animo": "terror",
+   "dia": 4,
+   "texto": "It's a woman's voice. And she says: tell Jess I said hi. Tell her I'm getting closer.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "objeto": "telefono",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "simbolo": "!"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "amanecer",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "You're living every other day as the woman who's taking your life. And now someone is hunting her.",
+   "capitulo": "Jess",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "cama",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "transicion": "barrido"
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "On her day, you call your own number. For the first time, she sounds scared.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "encimera",
+     "pose": "telefono",
+     "objeto": "telefono",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "Meet me. Not at your place. The bridge. Noon.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla1",
+     "pose": "sentado",
+     "objeto": "telefono",
+     "e": "triste"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "puente",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "It's strange to meet your own face on a bridge. It looks tired. Like it hasn't slept as you.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "farola",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "JESS",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "clima": "lluvia",
+   "musica": "triste"
+  },
+  {
+   "sitio": "puente",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "Your body talks. Her real name isn't Jess. It's Mara. And four years ago, someone took hers.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "farola",
+     "pose": "senalar",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "Jess",
+    "Real name: Mara"
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "Same rule. Every other morning. A stranger moved into her life. Her job. Her friends.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "pensar",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "By the time she understood, she had nothing left. Just a suitcase and the body of a stranger.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 3,
+   "texto": "So she learned. The only way to stop being nobody is to become somebody. Somebody like you.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "farola",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "simbolo": "idea"
+  },
+  {
+   "sitio": "puente",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 3,
+   "texto": "And here's the crazy part. Strangers who look alike often share real genes.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "centro",
+     "pose": "pensar",
+     "e": "normal"
+    }
+   ],
+   "etiquetas": [
+    "Real",
+    "2022 study"
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 3,
+   "texto": "In 2022, scientists tested pairs of unrelated lookalikes. Many shared big chunks of the same DNA.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "acera",
+     "pose": "senalar",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 3,
+   "texto": "Mara says that's how it chooses. Somebody close enough. And you were close enough.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "farola",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "tarde",
+   "animo": "terror",
+   "dia": 3,
+   "texto": "Then she says the worst part. If the swap is still on when January starts, it becomes forever.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "silencio": true
+  },
+  {
+   "sitio": "parque",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "You sit in her body on a cold bench. You should hate her. Instead you ask the only question left.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "banco",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "clima": "hojas",
+   "transicion": "barrido"
+  },
+  {
+   "sitio": "parque",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 3,
+   "texto": "If someone took her life, and she's taking yours, then who's taking it after you?",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "banco2",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "burbuja": "Who's next?"
+  },
+  {
+   "sitio": "parque",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "Mara never had an answer. She only knew she was tired. Tired of running into other people's lives.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "banco",
+     "pose": "pensar",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "parque",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 3,
+   "texto": "Her phone buzzes. Theo's number again. One photo. Your building. Tonight.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "camino",
+     "pose": "quieto",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "From: Theo's number"
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "alerta",
+   "dia": 2,
+   "texto": "Two days before you become the woman replacing you, and the person replacing her is outside your building.",
+   "capitulo": "January first",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "correr",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "flash",
+   "luz": "sirena",
+   "clima": "lluvia"
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "There's a figure under the streetlight. Hood up. Just watching your window.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "parada",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "callejon",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 2,
+   "texto": "You go down. Behind the building, the hood turns. Under it, a face you've seen in old photos.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pared",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "luz": "parpadeo",
+   "clima": "niebla"
+  },
+  {
+   "sitio": "callejon",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 2,
+   "texto": "Theo. Or what's left of him. He smiles and says: you look just like her when she was you.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "simbolo": "!"
+  },
+  {
+   "sitio": "callejon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "He doesn't chase you. He just says: see you on the thirty first. And walks into the fog.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "contenedor",
+     "pose": "correr",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "You tell Sam everything. All of it. This time, he doesn't laugh.",
+   "quien": [
+    {
+     "id": "SAM",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "preocupado"
+    },
+    {
+     "id": "YOU",
+     "en": "ventana",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "luz": "tele"
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 2,
+   "texto": "He says: then we don't fight the swap. We fight the paper.",
+   "quien": [
+    {
+     "id": "SAM",
+     "en": "sofa",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "simbolo": "idea"
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 1,
+   "texto": "On your last day as you, you go to Paul. You withdraw your resignation. In person. On camera.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "despacho",
+     "pose": "senalar",
+     "e": "serio"
+    },
+    {
+     "id": "PAUL",
+     "en": "mesa",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "transicion": "barrido",
+   "luz": "foco"
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 1,
+   "texto": "Your landlord. Same thing. New lease. Your name. Your signature, signed in front of him.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "escaparate",
+     "pose": "quieto",
+     "objeto": "papel",
+     "e": "feliz"
+    },
+    {
+     "id": "LANDLORD",
+     "en": "lejos",
+     "pose": "pensar",
+     "e": "mueca"
+    }
+   ],
+   "clima": "niebla"
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 1,
+   "texto": "And Sam deletes the group chat. Welcome Jess becomes nothing.",
+   "quien": [
+    {
+     "id": "SAM",
+     "en": "sofa2",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Group chat",
+    "Jess removed"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 1,
+   "texto": "It should feel like winning. But somewhere across town, a woman with your friends' numbers just lost everything again.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "pensar",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 1,
+   "texto": "That night you text Mara with your thumbs: I'm sorry. I can't give you my life.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "objeto": "movil",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 1,
+   "texto": "She answers with her real name for the first time. I know. I wouldn't either. Then: be careful.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "quieto",
+     "objeto": "movil",
+     "e": "triste"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "fiesta",
+   "hora": "noche",
+   "animo": "fiesta",
+   "dia": 0,
+   "texto": "And that brings us back to the party. December thirty first. Day zero. You're in her body.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "pista",
+     "pose": "quieto",
+     "objeto": "taza",
+     "e": "serio"
+    }
+   ],
+   "transicion": "avance",
+   "luz": "fiesta"
+  },
+  {
+   "sitio": "fiesta",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 0,
+   "texto": "Your body gives the goodbye speech the old plan wrote. But Sam knows the new plan.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "dj",
+     "pose": "arriba",
+     "objeto": "taza",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "fiesta",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 0,
+   "texto": "At 11:59, Sam pulls the woman in your body and the woman in hers onto the balcony.",
+   "quien": [
+    {
+     "id": "SAM",
+     "en": "pista2",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "panel": {
+    "titulo": "Clock",
+    "de": 50,
+    "a": 59
+   }
+  },
+  {
+   "sitio": "azotea",
+   "hora": "noche",
+   "animo": "alerta",
+   "dia": 0,
+   "texto": "On the balcony door, a hood. Theo came to the party. He's walking straight toward her body. Toward you.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "puerta",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "luz": "sirena"
+  },
+  {
+   "sitio": "azotea",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 0,
+   "texto": "Sam steps in front of him. Sam, who laughed at you four days ago, doesn't move an inch.",
+   "quien": [
+    {
+     "id": "SAM",
+     "en": "centro",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "azotea",
+   "hora": "noche",
+   "animo": "epico",
+   "dia": 0,
+   "texto": "Snow. Fireworks. Mara looks at you with your eyes and takes your hands.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "musica": "epico",
+   "clima": "nieve"
+  },
+  {
+   "sitio": "azotea",
+   "hora": "noche",
+   "animo": "epico",
+   "dia": 0,
+   "texto": "Ten. Nine. She whispers: say your own name at midnight. That's how I lost mine. I forgot to.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "silencio": true,
+   "anillo": true
+  },
+  {
+   "sitio": "azotea",
+   "hora": "madrugada",
+   "animo": "epico",
+   "dia": 0,
+   "texto": "Midnight. You scream your name into the fireworks.",
+   "quien": [
+    {
+     "id": "JESS",
+     "en": "borde",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "flash",
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "alegre",
+   "dia": 0,
+   "texto": "And you wake up in your bed. In your body. On January first. It stays.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "musica": "calma"
+  },
+  {
+   "sitio": "cocina",
+   "hora": "amanecer",
+   "animo": "calido",
+   "dia": 0,
+   "texto": "Sam makes pancakes again. Nobody leaves. Nobody's replaced. Your job's still yours.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla1",
+     "pose": "sentado",
+     "objeto": "taza",
+     "e": "feliz"
+    },
+    {
+     "id": "SAM",
+     "en": "encimera",
+     "pose": "llevar",
+     "objeto": "taza",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 0,
+   "texto": "Then a message from an unknown number. A photo of a small room. A suitcase never unpacked.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla1",
+     "pose": "movil",
+     "objeto": "movil",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "From: unknown"
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "terror",
+   "dia": 0,
+   "texto": "Under it: Mara's gone. Her body's empty. Want to meet the new Jess?",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla2",
+     "pose": "quieto",
+     "objeto": "movil",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "simbolo": "?"
+  }
+ ]
+}

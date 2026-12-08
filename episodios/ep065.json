@@ -1,0 +1,233 @@
+{
+ "n": 65,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "animado",
+ "titulo_fijo": {
+  "en": "DAY 48: WAKING PEOPLE UP WITH A TRUMPET HE CAN'T PLAY"
+ },
+ "titulo": {
+  "en": "Day 48 of 100 to become a millionaire: waking people up with a TRUMPET he can't play 🎺"
+ },
+ "descripcion": {
+  "en": "Toni owes $41. Day 48: a wake-up service with a trumpet he can't play. The neighbors pay. To make him stop.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "wake up service"
+  ]
+ },
+ "originalidad": "The business only makes money when he stops: people pay him to not play.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 48
+ },
+ "escenas": [
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🎺 WAKE-UP $2"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 48. Toni starts a wake-up service. With a trumpet. He can't play the trumpet."
+   },
+   "destacar": {
+    "en": [
+     "trumpet.",
+     "can't"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$15"
+     },
+     "etiqueta": {
+      "en": "TRUMPET"
+     },
+     "color": "#e63946",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Fifteen dollars for a used trumpet. Six in the morning. First customer."
+   },
+   "destacar": {
+    "en": [
+     "Fifteen",
+     "Six"
+    ]
+   }
+  },
+  {
+   "fondo": "rayos",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 540
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🎺 PRRRRT"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "It sounds like a goose falling down the stairs."
+   },
+   "destacar": {
+    "en": [
+     "goose",
+     "stairs."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "Five neighbors knock on his door. With money. Please. Stop."
+   },
+   "destacar": {
+    "en": [
+     "money.",
+     "Stop."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$18"
+     },
+     "etiqueta": {
+      "en": "SILENCE FEES"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Eighteen dollars to never play again. Best day of the whole business."
+   },
+   "destacar": {
+    "en": [
+     "Eighteen",
+     "never"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$38"
+     },
+     "etiqueta": {
+      "en": "DAY 48 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "He owes 38. Tomorrow he's buying drums."
+   },
+   "destacar": {
+    "en": [
+     "38.",
+     "drums."
+    ]
+   }
+  }
+ ]
+}

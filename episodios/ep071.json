@@ -1,0 +1,239 @@
+{
+ "n": 71,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "calido",
+ "titulo_fijo": {
+  "en": "DAY 54: A HOT CHOCOLATE STAND WITH ONE MUG"
+ },
+ "titulo": {
+  "en": "Day 54 of 100 to become a millionaire: a HOT CHOCOLATE stand with one mug ☕"
+ },
+ "descripcion": {
+  "en": "Toni owes $30. Day 54: a hot chocolate stand. He owns exactly one mug.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "hot chocolate stand"
+  ]
+ },
+ "originalidad": "A hot chocolate stand with only one mug that he washes between every customer.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 54
+ },
+ "escenas": [
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "☕ HOT COCOA $1"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 54. It's freezing. Toni opens a hot chocolate stand. One dollar a cup."
+   },
+   "destacar": {
+    "en": [
+     "freezing.",
+     "dollar"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "☕ x1"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "He owns one mug. So every customer drinks, gives it back, and waits."
+   },
+   "destacar": {
+    "en": [
+     "one",
+     "waits."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "arriba",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$7"
+     },
+     "etiqueta": {
+      "en": "7 CUPS"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "He washes it with snow between customers. Seven cups. Seven washes."
+   },
+   "destacar": {
+    "en": [
+     "snow",
+     "Seven"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "The eighth customer asks why the cocoa tastes like snow."
+   },
+   "destacar": {
+    "en": [
+     "eighth",
+     "snow."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "☕☕☕"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "His mom walks by with a box of twelve mugs. A gift. Too late. He's out of cocoa."
+   },
+   "destacar": {
+    "en": [
+     "twelve",
+     "cocoa."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$23"
+     },
+     "etiqueta": {
+      "en": "DAY 54 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "He owes 23. Tomorrow, twelve mugs. Zero cocoa. One stand."
+   },
+   "destacar": {
+    "en": [
+     "23.",
+     "Zero"
+    ]
+   }
+  }
+ ]
+}

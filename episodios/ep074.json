@@ -1,0 +1,245 @@
+{
+ "n": 74,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "jugueton",
+ "titulo_fijo": {
+  "en": "DAY 57: BUBBLE WRAP POPPING SESSIONS"
+ },
+ "titulo": {
+  "en": "Day 57 of 100 to become a millionaire: BUBBLE WRAP popping sessions 🫧"
+ },
+ "descripcion": {
+  "en": "Toni owes $41. Day 57: stress relief sessions. One sheet of bubble wrap, one dollar.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "bubble wrap popping"
+  ]
+ },
+ "originalidad": "Bubble wrap popping sold as therapy, until the downstairs neighbor joins the session.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 57
+ },
+ "escenas": [
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🫧 POP $1"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 57. Toni sells stress relief. One sheet of bubble wrap. One dollar."
+   },
+   "destacar": {
+    "en": [
+     "stress",
+     "dollar."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$6"
+     },
+     "etiqueta": {
+      "en": "6 SHEETS"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Six people pop in his room. Pop pop pop. It's working."
+   },
+   "destacar": {
+    "en": [
+     "Six",
+     "working."
+    ]
+   }
+  },
+  {
+   "fondo": "rayos",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 540
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "💥 POP POP POP"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "For an hour his room sounds like popcorn. Or fireworks. Or a war."
+   },
+   "destacar": {
+    "en": [
+     "popcorn.",
+     "war."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "The neighbor downstairs bangs on the door. Very stressed."
+   },
+   "destacar": {
+    "en": [
+     "neighbor",
+     "stressed."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🫧😌"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Toni hands him a sheet. Free. The neighbor pops it. He smiles for the first time in years."
+   },
+   "destacar": {
+    "en": [
+     "Free.",
+     "smiles"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$35"
+     },
+     "etiqueta": {
+      "en": "DAY 57 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "He owes 35. The neighbor's back tomorrow. With friends."
+   },
+   "destacar": {
+    "en": [
+     "35.",
+     "friends."
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,347 @@
+{
+ "n": 153,
+ "serie": "ysi",
+ "idiomas": [
+  "en"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "misterio",
+ "titulo": {
+  "en": "Why do old CDs slowly rot? 💿"
+ },
+ "descripcion": {
+  "en": "CD rot is real: the aluminum layer that holds the data can oxidize, and it sits right under the label, not under the shiny side.\n\nScience explainer.\n\n#science #tech"
+ },
+ "tags": {
+  "en": [
+   "cd rot",
+   "disc rot",
+   "why cds stop working",
+   "old cds"
+  ]
+ },
+ "originalidad": "Explains why the label side is the fragile one and shows the rot as holes in the light.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Your old CDs are rotting on the shelf.",
+   "Hold your CD to the light."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "sorpresa",
+     "lleva": "💿"
+    },
+    {
+     "t": "objeto",
+     "e": "💿",
+     "x": 800,
+     "y": 900,
+     "tam": 170,
+     "anim": "gira"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "CD ROT"
+     },
+     "y": 590,
+     "tam": 90,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "Why do old CDs slowly rot?"
+   },
+   "destacar": {
+    "en": [
+     "CDs",
+     "rot?"
+    ]
+   },
+   "dibujo": "The prota holds an old CD in the living room."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "miedo",
+     "lleva": "💿"
+    },
+    {
+     "t": "objeto",
+     "e": "🔦",
+     "x": 820,
+     "y": 820,
+     "tam": 130,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🟤",
+     "x": 780,
+     "y": 1050,
+     "tam": 80,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "en": "Hold one up to the light. Tiny holes. Brown spots. That's the music disappearing."
+   },
+   "destacar": {
+    "en": [
+     "holes.",
+     "disappearing."
+    ]
+   },
+   "dibujo": "The prota holds a CD up to a flashlight and sees little holes and brown spots."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "💿",
+     "x": 540,
+     "y": 880,
+     "tam": 240,
+     "anim": "gira"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "en": "A FEW HUNDRED ATOMS"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "amarillo"
+    }
+   ],
+   "texto": {
+    "en": "Inside every CD there's a layer of aluminum just a few hundred atoms thick. That's where the data lives."
+   },
+   "destacar": {
+    "en": [
+     "aluminum",
+     "data"
+    ]
+   },
+   "dibujo": "A giant CD cut open showing its thin shiny layer."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "💿",
+     "x": 540,
+     "y": 880,
+     "tam": 200,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "💧",
+     "x": 330,
+     "y": 700,
+     "tam": 110,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "🟤",
+     "x": 700,
+     "y": 1000,
+     "tam": 90,
+     "anim": "late"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "STILL HAVE YOUR CDS?"
+     },
+     "y": 1540,
+     "tam": 58,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "en": "Only a coat of lacquer protects it. If air and moisture get in, the aluminum oxidizes, like rust."
+   },
+   "destacar": {
+    "en": [
+     "lacquer",
+     "rust."
+    ]
+   },
+   "dibujo": "A drop of water reaching the CD and brown rust spots spreading."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "miedo",
+     "lleva": "💿"
+    },
+    {
+     "t": "golpe",
+     "x": 780,
+     "y": 900,
+     "r": 50
+    },
+    {
+     "t": "objeto",
+     "e": "🏷️",
+     "x": 780,
+     "y": 1100,
+     "tam": 110,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "en": "And the label side is the fragile one. Scratch the label and you scratch the data."
+   },
+   "destacar": {
+    "en": [
+     "label",
+     "data."
+    ]
+   },
+   "dibujo": "The prota scratches the label of a CD and a pain mark appears."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "💿",
+     "x": 540,
+     "y": 900,
+     "tam": 220,
+     "anim": "gira"
+    },
+    {
+     "t": "objeto",
+     "e": "🛡️",
+     "x": 330,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🏷️",
+     "x": 760,
+     "y": 1100,
+     "tam": 110,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "en": "The shiny side is a thick plastic shield. The music sits right under the sticker."
+   },
+   "destacar": {
+    "en": [
+     "shiny",
+     "sticker."
+    ]
+   },
+   "dibujo": "A CD with a shield on the shiny side and the label on top of the thin layer."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "seria",
+     "lleva": "💿"
+    },
+    {
+     "t": "objeto",
+     "e": "💿",
+     "x": 800,
+     "y": 900,
+     "tam": 160,
+     "anim": "gira"
+    }
+   ],
+   "texto": {
+    "en": "That's why some CDs still play after forty years, and others slowly rot."
+   },
+   "destacar": {
+    "en": [
+     "forty",
+     "rot."
+    ]
+   },
+   "dibujo": "The prota puts the CD back on the shelf, like at the start."
+  }
+ ]
+}
