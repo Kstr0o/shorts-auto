@@ -18,7 +18,7 @@ Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados):
 - Apagón en el centro comercial con 2.000 personas (Parte 3) ⚡ #shorts [2026-11-16T18:00]: 916 vistas, 93% visto, 10 likes, 0 compartidos, +0 subs
 - The Stranger Living My Life Paid My Rent. Then She Called My Mom 💸 [2026-12-05T11:00]: 698 vistas, 74% visto, 11 likes, 0 compartidos, +0 subs
 - 9eMFszxIrm8 []: 614 vistas, 53% visto, 7 likes, 0 compartidos, +1 subs
-- The Midnight Bus Has 4 Rules. I Broke the Last One 🎫 [2026-11-28T11:00]: 548 vistas, 64% visto, 6 likes, 0 compartidos, +1 subs
+- The Midnight Bus Has 4 Rules. I Broke the Last One 🎫 [2026-11-28T11:00]: 548 vistas, 65% visto, 6 likes, 0 compartidos, +1 subs
 - Apagón en el centro comercial con 2.000 personas (Parte 2) 🔦 #shorts [2026-11-15T18:00]: 474 vistas, 69% visto, 4 likes, 0 compartidos, +2 subs
 - Apagón en el centro comercial con 2.000 personas (Parte 5) 🚪 #shorts [2026-11-18T18:00]: 400 vistas, 31% visto, 3 likes, 0 compartidos, +0 subs
 - Día 6 de 100 para ser millonario: crea el TONICOIN 🪙 #shorts [2026-11-23T12:00]: 356 vistas, 62% visto, 5 likes, 0 compartidos, +0 subs
@@ -75,7 +75,7 @@ Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados):
 - When you have $4 and they say "let's split it evenly" 💀 #shorts [2026-11-12T11:39]: 847 vistas, 77% visto, 21 likes, 1 compartidos, +3 subs
 - Day 20 of 100 to become a millionaire: his SNORES as ASMR 😴 [2026-11-26T23:00]: 759 vistas, 51% visto, 9 likes, 0 compartidos, +1 subs
 - Day 36 of 100 to become a millionaire: paid to CLAP for strangers 👏 [2026-12-04T23:00]: 580 vistas, 68% visto, 4 likes, 0 compartidos, +1 subs
-- Day 35 of 100 to become a millionaire: a PET DETECTIVE (the only lost pet is his) 🐈 [2026-12-04T14:00]: 461 vistas, 78% visto, 7 likes, 0 compartidos, +0 subs
+- Day 35 of 100 to become a millionaire: a PET DETECTIVE (the only lost pet is his) 🐈 [2026-12-04T14:00]: 461 vistas, 79% visto, 7 likes, 0 compartidos, +0 subs
 - Day 17 of 100 to become a millionaire: selling AUTOGRAPHS ✍️ #shorts [2026-11-24T23:00]: 314 vistas, 48% visto, 5 likes, 0 compartidos, +0 subs
 - Day 22 of 100 to become a millionaire: a CAR WASH with no water 🚗 [2026-11-27T23:00]: 279 vistas, 49% visto, 4 likes, 0 compartidos, +0 subs
 - Day 10 of 100 to become a millionaire: SKYDIVING lessons 🪂 [2026-11-21T14:00]: 231 vistas, 45% visto, 2 likes, 0 compartidos, +1 subs
@@ -125,7 +125,7 @@ Comentarios nuevos: 13
 - (When you have $4 and they say "let's split it evenly" 💀 #shorts) 'who in your friend group always does this' [0 likes]
 
 ## El Laboratorio del Y Si
-Suscriptores: 74. Videos: 65.
+Suscriptores: 75. Videos: 65.
 
 Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados):
 - ¿Y si toda la humanidad saltara a la vez? 🌍 #shorts [2026-11-16T19:30]: 2252 vistas, 75% visto, 24 likes, 0 compartidos, +4 subs
@@ -197,7 +197,7 @@ Comentarios nuevos: 9
 - (¿Qué pasa si dejas de dormir? 😵 #shorts) 'cuantas horas duermes tu de verdad' [0 likes]
 
 ## The Mad Maybe Lab
-Suscriptores: 18. Videos: 53.
+Suscriptores: 19. Videos: 53.
 
 Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados):
 - Why do some truck wheels not touch the road? 🚛 [2026-11-18T23:00]: 1847 vistas, 102% visto, 21 likes, 2 compartidos, +2 subs
