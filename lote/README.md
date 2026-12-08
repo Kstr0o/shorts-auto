@@ -204,8 +204,9 @@
 > - **Cada escena:** cualquier sitio de la tabla del LEEME, `hora` y `animo` segun lo que pasa, y `quien` con pose, cara y objeto
 >   LITERALES a la frase (igual que el `dibujo` del 2D). Los datos van sobre todo en `etiquetas` (2-4 pastillas cortas). El `panel`
 >   (el recuadro con contador: `titulo`, `de`, `a`, `insignia`; un numero de 6-7 cifras va en `extra`/`extra_a` porque en el principal no
->   cabe) y los `simbolo` (`?`, `!`, `idea`...) NO en todos los Shorts (pedido del dueno 8/12): el recuadro como mucho una vez y solo si el
->   numero es lo que cuenta el video (y no en todos los de la semana), y los simbolos solo si son literales (`zzz` durmiendo).
+>   cabe) y los `simbolo` (`?`, `!`, `idea`...) NO en todos los Shorts (pedido del dueno 8/12): el recuadro solo en los que lo necesiten
+>   (el numero es lo que cuenta el video). Los complementos visuales que ayuden a la retencion (simbolos, `burbuja`, `transicion`, `luz`,
+>   `clima`, piezas propias en `ysiNNN.js`) se usan en cada video si ayudan de verdad, sin obligacion ("si quieres, pero no es obligatorio").
 > - **Lo que el motor no tiene** (animales, lluvia de colores, un objeto gigante, el Sol en vertical...) va en `largos3d/ysiNNN.js`: un sitio
 >   propio que envuelve uno de la biblioteca (`import {parque} from '../decorados.js'`), anade las piezas y las mueve en `mueve(t, o)` segun
 >   opciones de la escena (`"abejas": "rama"`, `"cd": "oxido"`...); un objeto nuevo para la mano se anade con `OBJETOS.nombre = ...`
