@@ -2,9 +2,6 @@
 
 | Sale (Madrid) | Streamer | Campana | Titulo | Enlace |
 |---|---|---|---|---|
-| Sun 29/11 13:30 | Kai Cenat | Kai Cenat | Kai Cenat Can't Believe That Was A Wall In GTA 6! 😭 | https://youtube.com/shorts/m_c6Abbe4uc |
-| Sun 29/11 15:00 | Lacy | Lacy | Lacy Offers To Restart His 90 Hour Game For One Fan! 💀 | https://youtube.com/shorts/X_eabHYMvUA |
-| Sun 29/11 16:30 | AsianJeff | AsianJeff | AsianJeff Goes From Fortnite To Fixing Sinks! 😭 | https://youtube.com/shorts/YJpqcs7FoqI |
 | Sun 29/11 18:00 | N3on | - | N3on Begs Chat For A Whole New Team! 💀 | https://youtube.com/shorts/1ypLI1g3PF4 |
 | Sun 29/11 19:30 | Lacy | Lacy | Lacy Claims He's Smarter Than The Whole World! 💀 | https://youtube.com/shorts/gMtOAydVgfI |
 | Mon 30/11 12:00 | N3on | - | N3on Tries To Rob A Grandma In GTA 6! 💀 | https://youtube.com/shorts/K18Mk5BbR0k |
@@ -42,3 +39,6 @@
 | Tue 08/12 12:00 | Lacy | Lacy | Lacy Pays A Random Viewer's Rent For A Whole Year! 😱 | https://youtube.com/shorts/t1yHa6M1l5w |
 | Tue 08/12 13:30 | Boeshi | Boeshi | Boeshi Crashes Mid Chase But Still Loses The Cops! 😭 | https://youtube.com/shorts/u2IERUIeS6A |
 | Tue 08/12 15:00 | Boeshi | Boeshi | Boeshi Thought He Won The Shootout In GTA 6! 💀 | https://youtube.com/shorts/4PP37AzKLS0 |
+| Wed 09/12 12:00 | Kai Cenat | Kai Cenat | Kai Cenat Races Jet Skis With Lucia In GTA 6! 😭 | https://youtube.com/shorts/Yvo9HxkvDXI |
+| Wed 09/12 13:30 | Boeshi | Boeshi | Boeshi's Character Goes Limp Mid Boat Chase! 😭 | https://youtube.com/shorts/13ZXGaArg80 |
+| Wed 09/12 15:00 | Boeshi | Boeshi | Boeshi Drives The Van Straight Off The Bridge! 💀 | https://youtube.com/shorts/RAl4BkbSK1U |
