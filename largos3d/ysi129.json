@@ -229,7 +229,6 @@
      "e": "feliz"
     }
    ],
-   "simbolo": "musica",
    "planos": [
     {
      "cam": "medio:TU"
@@ -255,12 +254,10 @@
      "e": "feliz"
     }
    ],
-   "panel": {
-    "titulo": "Exploradoras de acuerdo",
-    "de": 0,
-    "a": 30,
-    "insignia": "Quórum"
-   },
+   "etiquetas": [
+    "30 exploradoras",
+    "Quórum"
+   ],
    "planos": [
     {
      "cam": "general"

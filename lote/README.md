@@ -202,9 +202,10 @@
 > - **Reparto:** `TU` (`{"color": "#37c8b4", "halo": "#ff7a2e"}`) es el prota ("tu"); `DOC` (bata blanca, `pelo: corto`) explica en el
 >   `laboratorio` o el `hospital`; el resto, gente con otros colores.
 > - **Cada escena:** cualquier sitio de la tabla del LEEME, `hora` y `animo` segun lo que pasa, y `quien` con pose, cara y objeto
->   LITERALES a la frase (igual que el `dibujo` del 2D). Los datos van con `panel` (contador grande: `titulo`, `de`, `a`, `insignia`; un numero
->   de 6-7 cifras va en `extra`/`extra_a` porque en el principal no cabe), `etiquetas` (2-4 pastillas cortas) y `simbolo` (`?`, `!`, `zzz`,
->   `idea`...). La pregunta para comentar va en `etiquetas` o en el `panel`.
+>   LITERALES a la frase (igual que el `dibujo` del 2D). Los datos van sobre todo en `etiquetas` (2-4 pastillas cortas). El `panel`
+>   (el recuadro con contador: `titulo`, `de`, `a`, `insignia`; un numero de 6-7 cifras va en `extra`/`extra_a` porque en el principal no
+>   cabe) y los `simbolo` (`?`, `!`, `idea`...) NO en todos los Shorts (pedido del dueno 8/12): el recuadro como mucho una vez y solo si el
+>   numero es lo que cuenta el video (y no en todos los de la semana), y los simbolos solo si son literales (`zzz` durmiendo).
 > - **Lo que el motor no tiene** (animales, lluvia de colores, un objeto gigante, el Sol en vertical...) va en `largos3d/ysiNNN.js`: un sitio
 >   propio que envuelve uno de la biblioteca (`import {parque} from '../decorados.js'`), anade las piezas y las mueve en `mueve(t, o)` segun
 >   opciones de la escena (`"abejas": "rama"`, `"cd": "oxido"`...); un objeto nuevo para la mano se anade con `OBJETOS.nombre = ...`

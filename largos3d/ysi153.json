@@ -112,12 +112,10 @@
      "e": "serio"
     }
    ],
-   "panel": {
-    "titulo": "Aluminum layer",
-    "de": 0,
-    "a": 300,
-    "insignia": "Atoms thick"
-   },
+   "etiquetas": [
+    "Aluminum layer",
+    "A few hundred atoms"
+   ],
    "planos": [
     {
      "cam": "mesa"
@@ -173,7 +171,6 @@
      "objeto": "cd"
     }
    ],
-   "simbolo": "!",
    "etiquetas": [
     "Label side = fragile"
    ],
@@ -233,12 +230,9 @@
      "objeto": "cd"
     }
    ],
-   "panel": {
-    "titulo": "Some still play after",
-    "de": 0,
-    "a": 40,
-    "insignia": "Years"
-   },
+   "etiquetas": [
+    "Still playing after 40 years"
+   ],
    "planos": [
     {
      "cam": "general"

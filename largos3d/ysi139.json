@@ -58,7 +58,6 @@
    "etiquetas": [
     "Huele a podrido"
    ],
-   "simbolo": "x",
    "planos": [
     {
      "cam": "general"
@@ -153,7 +152,6 @@
     "Neuronas nuevas",
     "Mal conectadas"
    ],
-   "simbolo": "idea",
    "planos": [
     {
      "cam": "pantalla"
@@ -210,12 +208,10 @@
      "objeto": "papel"
     }
    ],
-   "panel": {
-    "titulo": "Aromas cada día",
-    "de": 0,
-    "a": 4,
-    "insignia": "Durante meses"
-   },
+   "etiquetas": [
+    "4 aromas al día",
+    "Durante meses"
+   ],
    "planos": [
     {
      "cam": "sofa"
@@ -242,7 +238,6 @@
      "sentado": true
     }
    ],
-   "simbolo": "corazon",
    "planos": [
     {
      "cam": "general"

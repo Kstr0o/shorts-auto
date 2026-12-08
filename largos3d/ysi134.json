@@ -60,12 +60,9 @@
      "e": "mueca"
     }
    ],
-   "panel": {
-    "titulo": "Días estornudando",
-    "de": 0,
-    "a": 976,
-    "insignia": "Dos años y medio"
-   },
+   "etiquetas": [
+    "976 días"
+   ],
    "planos": [
     {
      "cam": "general"
@@ -101,7 +98,6 @@
     "1981",
     "12 años"
    ],
-   "simbolo": "sudor",
    "planos": [
     {
      "cam": "medio:F"
@@ -191,7 +187,6 @@
      "e": "preocupado"
     }
    ],
-   "simbolo": "?",
    "etiquetas": [
     "Ningún médico lo paró"
    ],
@@ -219,12 +214,10 @@
      "e": "feliz"
     }
    ],
-   "panel": {
-    "titulo": "Por fin paró",
-    "de": 0,
-    "a": 976,
-    "insignia": "1983"
-   },
+   "etiquetas": [
+    "1983",
+    "Por fin paró"
+   ],
    "planos": [
     {
      "cam": "general"
@@ -249,7 +242,6 @@
      "e": "preocupado"
     }
    ],
-   "simbolo": "?",
    "planos": [
     {
      "cam": "general"

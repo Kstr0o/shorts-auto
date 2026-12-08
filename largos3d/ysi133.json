@@ -94,7 +94,6 @@
    "etiquetas": [
     "No paran de reír"
    ],
-   "simbolo": "musica",
    "planos": [
     {
      "cam": "medio:TU"
@@ -189,12 +188,10 @@
      "e": "feliz"
     }
    ],
-   "panel": {
-    "titulo": "Alumnas riendo",
-    "de": 3,
-    "a": 95,
-    "insignia": "De 159"
-   },
+   "etiquetas": [
+    "95 de 159 alumnas",
+    "Horas riendo"
+   ],
    "planos": [
     {
      "cam": "general"
@@ -229,7 +226,6 @@
    "etiquetas": [
     "Colegio cerrado"
    ],
-   "simbolo": "x",
    "planos": [
     {
      "cam": "medio:TU"
@@ -272,12 +268,10 @@
      "e": "feliz"
     }
    ],
-   "panel": {
-    "titulo": "Personas riendo",
-    "de": 95,
-    "a": 1000,
-    "insignia": "Meses"
-   },
+   "etiquetas": [
+    "Cerca de mil personas",
+    "Colegios cerrados"
+   ],
    "planos": [
     {
      "cam": "general"
@@ -337,7 +331,6 @@
      "e": "feliz"
     }
    ],
-   "simbolo": "?",
    "planos": [
     {
      "cam": "medio:TU"
