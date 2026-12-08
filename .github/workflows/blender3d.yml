@@ -29,7 +29,11 @@ permissions:
   contents: write
 
 env:
-  BLENDER_URL: https://download.blender.org/release/Blender5.3/blender-5.3.1-linux-x64.tar.xz
+  # la web de Blender y dos espejos oficiales, por si una corta (con muchas maquinas a la vez lo hace)
+  BLENDER_URLS: >-
+    https://download.blender.org/release/Blender5.3/blender-5.3.1-linux-x64.tar.xz
+    https://mirrors.ocf.berkeley.edu/blender/release/Blender5.3/blender-5.3.1-linux-x64.tar.xz
+    https://ftp.nluug.nl/pub/graphics/blender/release/Blender5.3/blender-5.3.1-linux-x64.tar.xz
   TROZOS: '20'
 
 jobs:
@@ -86,8 +90,32 @@ jobs:
           path: voz/
           retention-days: 3
 
+  blender:
+    # Blender se baja UNA vez por ejecucion y se guarda en la cache; las maquinas de pintar lo cogen de ahi
+    # (si veinte lo bajan a la vez de la web de Blender, corta las descargas y esos trozos fallan).
+    needs: lista
+    if: ${{ needs.lista.outputs.ids != '[]' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/cache@v4
+        id: cache
+        with:
+          path: blender
+          key: blender-5.3.1-linux
+      - name: Bajar Blender
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          for i in 1 2 3 4 5 6; do
+            for u in $BLENDER_URLS; do
+              curl -fsL --retry 3 -o b.tar.xz "$u" && xz -t b.tar.xz && break 2
+              echo "descarga mala de $u"
+            done
+            sleep $((i * 30))
+          done
+          tar -xJf b.tar.xz && rm b.tar.xz && mv blender-*-linux-x64 blender
+
   pintar:
-    needs: [lista, voz]
+    needs: [lista, voz, blender]
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
@@ -100,17 +128,21 @@ jobs:
         with:
           name: b3dvoz-${{ matrix.tr.id }}
           path: voz
-      - uses: actions/cache@v4
+      - uses: actions/cache/restore@v4
         id: cache
         with:
           path: blender
           key: blender-5.3.1-linux
-      - name: Blender
+      - name: Blender (solo si no estaba en la cache)
         if: steps.cache.outputs.cache-hit != 'true'
         run: |
-          for i in 1 2 3 4 5; do
-            curl -fsL --retry 3 -o b.tar.xz "$BLENDER_URL" && xz -t b.tar.xz && break
-            echo "descarga mala, reintento $i"; sleep $((i * 10))
+          sleep $(( (${{ matrix.tr.t }} % 8) * 20 ))   # escalonado para no bajarlo todas a la vez
+          for i in 1 2 3 4 5 6; do
+            for u in $BLENDER_URLS; do
+              curl -fsL --retry 3 -o b.tar.xz "$u" && xz -t b.tar.xz && break 2
+              echo "descarga mala de $u"
+            done
+            sleep $((i * 30))
           done
           tar -xJf b.tar.xz && rm b.tar.xz && mv blender-*-linux-x64 blender
       - name: Pintar trozo ${{ matrix.tr.t }}
