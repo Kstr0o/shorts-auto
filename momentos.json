@@ -1,97 +1,87 @@
 {
- "fecha": "2026-12-07",
- "creado": "2026-12-07T20:16:41Z",
+ "fecha": "2026-12-08",
+ "creado": "2026-12-08T20:18:04Z",
  "fuente": "claude",
  "clips": [
   {
-   "id": "lacy_2951415949_855",
-   "key": "lacy",
-   "inicio": 873.0,
-   "fin": 913.9,
-   "titulo": "Lacy Pays A Random Viewer's Rent For A Whole Year! 😱",
-   "texto_arriba": "HE PAYS A VIEWER'S RENT FOR A YEAR",
-   "acciones": [
-    {
-     "t": 22.0,
-     "texto": "PICKS WINNER"
-    }
-   ],
-   "descripcion": "Inspired by Clix paying a dad's rent, Lacy picks one random viewer from chat and covers their rent for the entire year.",
-   "tags": [
-    "GTA6",
-    "Lacy",
-    "Twitch",
-    "Streamer"
-   ],
-   "claves": [
-    "RENT",
-    "WHOLE YEAR",
-    "VIEWER"
-   ],
-   "color": "#00E5FF",
-   "picante": false,
-   "nota": 8,
-   "gancho": "wait actually w clicks, you know what, right now i'll pick one person in the chat",
-   "origen": "https://www.twitch.tv/videos/2951415949?t=0h14m33s"
-  },
-  {
-   "id": "boeshi_2945981026_7825",
+   "id": "boeshi_2945981026_4065",
    "key": "boeshi",
-   "inicio": 7839.2,
-   "fin": 7876.5,
-   "titulo": "Boeshi Crashes Mid Chase But Still Loses The Cops! 😭",
-   "texto_arriba": "HE CRASHES IN THE MIDDLE OF A CHASE",
+   "inicio": 4100.0,
+   "fin": 4127.0,
+   "titulo": "Boeshi's Character Goes Limp Mid Boat Chase! 😭",
+   "texto_arriba": "HIS CHARACTER GOES LIMP ON THE BOAT",
    "acciones": [
     {
-     "t": 0.5,
-     "texto": "CRASH"
-    },
-    {
-     "t": 22.5,
-     "texto": "COPS LOST"
+     "t": 7,
+     "texto": "GOES LIMP"
     }
    ],
-   "descripcion": "Boeshi crashes with Lucia during a police chase and is sure it's over, then somehow the cops lose them on foot.",
+   "descripcion": "Boeshi tries to drive the boat in GTA 6 and his character suddenly goes completely limp.",
    "tags": [
     "GTA6",
     "Boeshi",
-    "Lucia",
-    "GTA 6"
+    "GTA 6 funny"
    ],
    "claves": [
-    "CRASHES",
-    "IT'S OVER",
-    "LOSES THE COPS"
+    "limp",
+    "boat",
+    "paralyzed"
    ],
    "color": "#FFD400",
    "picante": false,
    "nota": 7,
-   "gancho": "I should not have hit the freaking...",
-   "origen": "https://www.twitch.tv/darealboeshi/clip/PlayfulOilyCaribouCoolStoryBob-5o4zSP2FqMcMbS67"
+   "gancho": "drive the boat come on drive the boat",
+   "origen": "https://www.twitch.tv/darealboeshi/clip/LittleAttractiveZebraMau5-selVswGI2_3yY_zM"
   },
   {
-   "id": "boeshi_2945080971_4495",
+   "id": "boeshi_2945981026_8525",
    "key": "boeshi",
-   "inicio": 4538.7,
-   "fin": 4567.0,
-   "titulo": "Boeshi Thought He Won The Shootout In GTA 6! 💀",
-   "texto_arriba": "HE HAS NO HEALS LEFT",
+   "inicio": 8546.6,
+   "fin": 8568.0,
+   "titulo": "Boeshi Drives The Van Straight Off The Bridge! 💀",
+   "texto_arriba": "HE DRIVES THE VAN OFF A BRIDGE",
    "acciones": [],
-   "descripcion": "Boeshi thinks the fight is over with no heals left, then more enemies show up.",
+   "descripcion": "Boeshi sends the van off the bridge into the bay in GTA 6 and the whole plan is over.",
    "tags": [
     "GTA6",
     "Boeshi",
-    "GTA 6"
+    "GTA 6 fail"
    ],
    "claves": [
-    "NO HEALS",
-    "SHOOTOUT"
+    "van",
+    "bridge",
+    "it's over"
    ],
-   "color": "#FF3B30",
+   "color": "#FFD400",
+   "picante": false,
+   "nota": 7,
+   "gancho": "where we going let's take",
+   "origen": "https://www.twitch.tv/darealboeshi/clip/MoistAbstemiousSkunkDeIlluminati-30Boo7z2XESEVfjT"
+  },
+  {
+   "id": "kaicenat_2932305259_29965",
+   "key": "kaicenat",
+   "inicio": 29977.2,
+   "fin": 30010.0,
+   "titulo": "Kai Cenat Races Jet Skis With Lucia In GTA 6! 😭",
+   "texto_arriba": "JET SKI RACE WITH LUCIA",
+   "acciones": [],
+   "descripcion": "Kai Cenat takes Lucia and the squad out for a jet ski race in GTA 6.",
+   "tags": [
+    "GTA6",
+    "KaiCenat",
+    "Lucia"
+   ],
+   "claves": [
+    "jet ski",
+    "Lucia",
+    "race"
+   ],
+   "color": "#00E5FF",
    "picante": false,
    "nota": 6,
-   "gancho": "If I had yours I would have died, come on, where are they",
-   "origen": "https://www.twitch.tv/darealboeshi/clip/FreezingSmellyStinkbugTheTarFu-UkajCYR7dVs9AHII"
+   "gancho": "He's weighing you down, huh?",
+   "origen": "https://www.twitch.tv/kaicenat/clip/DepressedCrowdedPenguinKlappa-q0qrYMi0vNtaGltr"
   }
  ]
 }
