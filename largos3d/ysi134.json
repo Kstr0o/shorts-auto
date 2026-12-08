@@ -1,0 +1,258 @@
+{
+ "id": "ysi134",
+ "formato": "vertical",
+ "idiomas": [
+  "es"
+ ],
+ "tono_voz": "energia",
+ "titulo": {
+  "es": "¿Y si estornudaras sin parar durante dos años y medio? 🤧"
+ },
+ "descripcion": {
+  "es": "Una niña inglesa estornudó durante 976 días seguidos, desde 1981 hasta 1983. Sigue siendo el récord.\n\nVídeo divulgativo.\n\n#curiosidades #récord"
+ },
+ "tags": {
+  "es": [
+   "estornudar sin parar",
+   "récord de estornudos",
+   "estornudos",
+   "curiosidades"
+  ]
+ },
+ "originalidad": "Lo cuenta como un día tuyo estornudando en todas partes y con el dato de que dormir era el único descanso.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "976 días seguidos estornudando.",
+   "Un millón de estornudos en un año."
+  ]
+ },
+ "reparto": {
+  "DOC": {
+   "color": "#f2f2f2",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "peloColor": "#cfcfcf"
+  },
+  "F": {
+   "color": "#f4c233",
+   "halo": "#e86a9a",
+   "pelo": "coleta",
+   "peloColor": "#7a4020",
+   "k": 0.85
+  },
+  "TU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "pie",
+     "pose": "susto",
+     "e": "mueca"
+    }
+   ],
+   "etiquetas": [
+    "976 días"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:TU"
+    }
+   ],
+   "texto": {
+    "es": "¿Y si estornudaras sin parar durante dos años y medio?"
+   }
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "F",
+     "en": "acera",
+     "pose": "susto",
+     "e": "mueca"
+    },
+    {
+     "id": "TU",
+     "en": "parada",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Inglaterra",
+    "1981",
+    "12 años"
+   ],
+   "planos": [
+    {
+     "cam": "medio:F"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": {
+    "es": "A una niña inglesa de doce años le pasó en 1981."
+   }
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "mueca",
+     "objeto": "taza"
+    }
+   ],
+   "panel": {
+    "titulo": "Año",
+    "de": 1,
+    "a": 1,
+    "extra": "Estornudos",
+    "extra_de": 0,
+    "extra_a": 1000000,
+    "extra_prefijo": ""
+   },
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:TU"
+    }
+   ],
+   "texto": {
+    "es": "Al despertar, al comer, en clase. Un millón de estornudos solo el primer año."
+   }
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "sueno",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "simbolo": "zzz",
+   "etiquetas": [
+    "Dormida no estornuda"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": {
+    "es": "Su único descanso era dormir. Mientras duermes, el cuerpo no estornuda."
+   }
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "DOC",
+     "en": "pie",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Ningún médico lo paró"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:DOC"
+    }
+   ],
+   "texto": {
+    "es": "Probó de todo. Ningún médico supo pararlo."
+   }
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "acera",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "1983",
+    "Por fin paró"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:TU"
+    }
+   ],
+   "texto": {
+    "es": "Hasta que un día de 1983, sin más, paró. Novecientos setenta y seis días después."
+   }
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "pie",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:TU"
+    }
+   ],
+   "texto": {
+    "es": "Nadie sabe qué lo empezó, ni qué lo paró. Imagina estornudar sin parar durante dos años y medio."
+   }
+  }
+ ]
+}

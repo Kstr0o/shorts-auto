@@ -1,0 +1,254 @@
+{
+ "id": "ysi139",
+ "formato": "vertical",
+ "idiomas": [
+  "es"
+ ],
+ "tono_voz": "misterio",
+ "titulo": {
+  "es": "¿Y si el café te oliera a basura? ☕"
+ },
+ "descripcion": {
+  "es": "Se llama parosmia: tras algunos virus, como el covid, el olfato vuelve mal conectado y lo de siempre huele a podrido.\n\nVídeo divulgativo.\n\n#curiosidades #olfato"
+ },
+ "tags": {
+  "es": [
+   "parosmia",
+   "olores cambiados",
+   "el café huele mal",
+   "curiosidades"
+  ]
+ },
+ "originalidad": "Lo cuenta con tu café de cada mañana y explica por qué el olfato se recablea mal y cómo se entrena.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Tu café huele a podrido.",
+   "Lo de siempre te huele a basura."
+  ]
+ },
+ "reparto": {
+  "DOC": {
+   "color": "#f2f2f2",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "peloColor": "#cfcfcf"
+  },
+  "TU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "cocina",
+   "hora": "amanecer",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "silla1",
+     "pose": "pensar",
+     "e": "mueca",
+     "objeto": "taza",
+     "sentado": true
+    }
+   ],
+   "etiquetas": [
+    "Huele a podrido"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:TU"
+    }
+   ],
+   "texto": {
+    "es": "¿Y si tu café de cada mañana te oliera a basura?"
+   }
+  },
+  {
+   "sitio": "cocina",
+   "hora": "amanecer",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "silla1",
+     "pose": "pensar",
+     "e": "mueca",
+     "objeto": "taza",
+     "sentado": true
+    }
+   ],
+   "etiquetas": [
+    "Quemado",
+    "Basura",
+    "Podrido"
+   ],
+   "planos": [
+    {
+     "cam": "medio:TU"
+    },
+    {
+     "cam": "cara:TU"
+    }
+   ],
+   "texto": {
+    "es": "Huele a quemado, a basura, a algo podrido. Y es el mismo café de siempre."
+   }
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pie",
+     "pose": "senalar",
+     "e": "serio"
+    },
+    {
+     "id": "TU",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Parosmia",
+    "Tras el covid"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:DOC"
+    }
+   ],
+   "texto": {
+    "es": "Su nombre es parosmia. Mucha gente la tuvo después del covid."
+   }
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "asombro",
+   "pantalla": "#e86a9a",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pantalla",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Neuronas nuevas",
+    "Mal conectadas"
+   ],
+   "planos": [
+    {
+     "cam": "pantalla"
+    },
+    {
+     "cam": "cara:DOC"
+    }
+   ],
+   "texto": {
+    "es": "La nariz renueva sus neuronas. Tras un virus vuelven a crecer, pero mal conectadas."
+   }
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "mueca",
+     "objeto": "taza"
+    }
+   ],
+   "etiquetas": [
+    "Café",
+    "Cebolla",
+    "Ajo",
+    "Pasta de dientes"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:TU"
+    }
+   ],
+   "texto": {
+    "es": "Y los olores que peor llevan suelen ser los de siempre: café, cebolla, ajo, pasta de dientes."
+   }
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "sofa",
+     "pose": "movil",
+     "e": "serio",
+     "objeto": "papel"
+    }
+   ],
+   "etiquetas": [
+    "4 aromas al día",
+    "Durante meses"
+   ],
+   "planos": [
+    {
+     "cam": "sofa"
+    },
+    {
+     "cam": "cara:TU"
+    }
+   ],
+   "texto": {
+    "es": "Hay quien entrena la nariz oliendo cuatro aromas cada día, durante meses."
+   }
+  },
+  {
+   "sitio": "cocina",
+   "hora": "amanecer",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "silla1",
+     "pose": "pensar",
+     "e": "feliz",
+     "objeto": "taza",
+     "sentado": true
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:TU"
+    }
+   ],
+   "texto": {
+    "es": "Y poco a poco, a muchos, el café de cada mañana les vuelve a oler a café."
+   }
+  }
+ ]
+}
