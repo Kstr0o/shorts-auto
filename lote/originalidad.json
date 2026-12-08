@@ -11750,85 +11750,53 @@
   "id": "ysi120",
   "fecha": "2026-12-08",
   "titulo": {
-   "en": "Why do old light bulbs die the moment you flip the switch? 💡",
-   "es": "¿Por qué las bombillas se funden justo al encenderlas? 💡"
+   "en": "Why is there 2 meters of wire hiding in a light bulb? 💡",
+   "es": "¿Por qué hay 2 metros de cable escondidos en una bombilla? 💡"
   },
-  "angulo": "el filamento frio tiene poca resistencia y el pico de corriente rompe su punto mas fino",
+  "angulo": "el filamento de una bombilla de 60 W mide unos 2 metros: va enrollado y vuelto a enrollar",
   "propios": [],
   "fuera": {
    "en": {
-    "q": "why light bulbs blow when switched on",
+    "q": "light bulb filament length",
     "resultados": 25,
-    "casi_iguales": 5,
+    "casi_iguales": 0,
     "grandes_ultimo_ano": 0,
-    "ejemplos": [
-     {
-      "titulo": "Why Light Bulbs Die The Second You Flip Them On 💡🤔",
-      "vistas": 1334,
-      "fecha": "2026-11-18",
-      "canal": "What IFF"
-     },
-     {
-      "titulo": "Why light bulbs die the second you flip the switch",
-      "vistas": 1300,
-      "fecha": "2026-11-22",
-      "canal": "StickTronics"
-     },
-     {
-      "titulo": "Why Do Light Bulbs Die When You Switch Them On? #science",
-      "vistas": 410,
-      "fecha": "2026-11-17",
-      "canal": "For later"
-     }
-    ]
+    "ejemplos": []
    },
    "es": {
-    "q": "por qué se funden las bombillas al encender",
+    "q": "filamento de bombilla largo",
     "resultados": 25,
-    "casi_iguales": 2,
+    "casi_iguales": 0,
     "grandes_ultimo_ano": 0,
-    "ejemplos": [
-     {
-      "titulo": "¿Por qué tu bombilla se funde justo al encenderla?",
-      "vistas": 2995,
-      "fecha": "2026-11-19",
-      "canal": "GearHow"
-     },
-     {
-      "titulo": "Por qué las bombillas se funden al encender",
-      "vistas": 1247,
-      "fecha": "2026-11-25",
-      "canal": "Qué Prefieres 3D"
-     }
-    ]
+    "ejemplos": []
    }
   },
   "motivos": [
-   "en: 5 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
-   "es: 2 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
   ],
   "autocompletar": {
    "en": [
-    "why light bulbs blow when switched on"
+    "light bulb filament length",
+    "light bulb filament length calculator",
+    "light bulb filament length counter"
    ],
    "es": [
-    "porque se funde un foco muy seguido",
-    "porque se funden los focos de mi carro"
+    "filamento de botella",
+    "focos de filamento"
    ]
   },
-  "veredicto": "cubierto",
+  "veredicto": "unico",
   "firma": [
+   "2",
    "bombilla",
    "bulb",
-   "die",
-   "encenderla",
-   "flip",
-   "funden",
-   "justo",
+   "cable",
+   "escondido",
+   "hiding",
    "light",
-   "moment",
-   "old",
-   "switch"
+   "meter",
+   "metro",
+   "wire"
   ]
  },
  "ysi121": {
@@ -11915,40 +11883,40 @@
   "id": "ysi122",
   "fecha": "2026-12-08",
   "titulo": {
-   "en": "Why can a bike climb any hill in first gear? ⚙️",
-   "es": "¿Por qué en primera la bici sube cualquier cuesta? ⚙️"
+   "en": "Why does an electric car only have one gear? ⚙️",
+   "es": "¿Por qué un coche eléctrico solo tiene una marcha? ⚙️"
   },
-  "angulo": "plato pequeno y pinon grande: cambias velocidad por fuerza",
+  "angulo": "el motor electrico da fuerza desde cero y gira muy rapido: basta un solo engranaje reductor",
   "propios": [],
   "fuera": {
    "en": {
-    "q": "why bike gears make hills easier",
+    "q": "why electric cars have one gear",
     "resultados": 25,
-    "casi_iguales": 4,
+    "casi_iguales": 23,
     "grandes_ultimo_ano": 0,
     "ejemplos": [
      {
-      "titulo": "How I Made My Bike Faster For Hill Climbs",
-      "vistas": 115413,
-      "fecha": "2025-10-21",
-      "canal": "GCN Tech"
+      "titulo": "Why Do Electric Cars Only Have 1 Gear?",
+      "vistas": 1497261,
+      "fecha": "2017-08-16",
+      "canal": "Engineering Explained"
      },
      {
-      "titulo": "Why Bike Gears Make Hills Easier",
-      "vistas": 1268,
-      "fecha": "2026-12-06",
-      "canal": "How Everyday Works"
+      "titulo": "Why Don&#39;t Electric Cars Have Gears?",
+      "vistas": 404593,
+      "fecha": "2024-07-19",
+      "canal": "Engineering Explained"
      },
      {
-      "titulo": "Why bike gears make hills easier",
-      "vistas": 915,
-      "fecha": "2026-12-06",
-      "canal": "FactFuel"
+      "titulo": "Why Do Electric Cars Only Have One Gear?",
+      "vistas": 99428,
+      "fecha": "2020-03-30",
+      "canal": "Concerning Reality"
      }
     ]
    },
    "es": {
-    "q": "cambios de la bici en cuesta",
+    "q": "coche eléctrico una marcha",
     "resultados": 25,
     "casi_iguales": 0,
     "grandes_ultimo_ano": 0,
@@ -11956,33 +11924,32 @@
    }
   },
   "motivos": [
-   "en: 4 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "en: 23 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
    "es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
   ],
   "autocompletar": {
    "en": [
-    "how to use bike gears on hills",
-    "how to shift gears on a mountain bike uphill",
-    "mountain bike changing gears by itself"
+    "why electric cars have one gear",
+    "why electric cars have one gear go"
    ],
    "es": [
-    "cambios de bicicleta en subida",
-    "cambios en la bici"
+    "coche eléctrico de autonomía extendida",
+    "coche eléctrico ardiendo"
    ]
   },
   "veredicto": "cubierto",
   "firma": [
-   "any",
-   "bici",
-   "bike",
-   "climb",
-   "cualquier",
-   "cuesta",
-   "first",
+   "car",
+   "coche",
+   "electric",
+   "electrico",
    "gear",
-   "hill",
-   "primera",
-   "sube"
+   "have",
+   "marcha",
+   "one",
+   "only",
+   "solo",
+   "tiene"
   ]
  },
  "ysi123": {
@@ -13299,6 +13266,969 @@
    "sombra",
    "two",
    "year"
+  ]
+ },
+ "ysi142": {
+  "id": "ysi142",
+  "fecha": "2026-12-08",
+  "titulo": {
+   "en": "Why did a town fight a volcano with seawater? 🌋",
+   "es": "¿Por qué un pueblo luchó contra un volcán con agua del mar? 🌋"
+  },
+  "angulo": "Heimaey 1973: bombas echaron agua de mar a la lava para salvar el puerto",
+  "propios": [
+   {
+    "video": "YSI_ES/O_tIH359Ypc",
+    "titulo": "¿Qué pasa si bebes agua del mar? 🌊",
+    "parecido": 0.4
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "fighting lava with seawater",
+    "resultados": 25,
+    "casi_iguales": 5,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Why did this town spray the ocean on a volcano?",
+      "vistas": 10427,
+      "fecha": "2026-12-01",
+      "canal": "whywedothat"
+     },
+     {
+      "titulo": "They Tried to Fight Lava With Seawater",
+      "vistas": 3413,
+      "fecha": "2026-11-23",
+      "canal": "Unlikely Frames"
+     },
+     {
+      "titulo": "This Town Stopped a Volcano… With WATER 🌋",
+      "vistas": 996,
+      "fecha": "2026-11-26",
+      "canal": "Drip Explains"
+     }
+    ]
+   },
+   "es": {
+    "q": "apagar lava con agua del mar",
+    "resultados": 23,
+    "casi_iguales": 1,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "¿Por qué el agua de mar no puede apagar un volcán?",
+      "vistas": 977,
+      "fecha": "2026-01-30",
+      "canal": "Dato Curioso Increíble"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "en: 5 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "es: 1 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "en": [
+    "lava falls in water",
+    "fire oil and water",
+    "lava in sea water"
+   ],
+   "es": [
+    "lava bajo el agua",
+    "lava llega al mar"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "agua",
+   "contra",
+   "fight",
+   "lucho",
+   "mar",
+   "pueblo",
+   "seawater",
+   "town",
+   "volcan",
+   "volcano"
+  ]
+ },
+ "ysi143": {
+  "id": "ysi143",
+  "fecha": "2026-12-08",
+  "titulo": {
+   "en": "Why did a brand-new bridge start wobbling on opening day? 🌉",
+   "es": "¿Por qué un puente nuevo se puso a bailar el día que lo abrieron? 🌉"
+  },
+  "angulo": "Millennium Bridge 2000: la gente acabo andando al paso del puente",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "bridge wobbled on opening day",
+    "resultados": 25,
+    "casi_iguales": 3,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "The Bridge 🇬🇧 That Started WOBBLING on Opening Day! 😳🌉",
+      "vistas": 12711,
+      "fecha": "2026-11-27",
+      "canal": "Fact Usa Beyond "
+     },
+     {
+      "titulo": "Why London&#39;s New Bridge Wobbled on Opening Day 🌉",
+      "vistas": 277,
+      "fecha": "2026-11-27",
+      "canal": "Scenario Zero"
+     },
+     {
+      "titulo": "Why London&#39;s New Bridge Wobbled on Opening Day",
+      "vistas": 40,
+      "fecha": "2026-12-08",
+      "canal": "Wrench & Whys"
+     }
+    ]
+   },
+   "es": {
+    "q": "puente que se movía al abrir",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "en: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "en": [
+    "bridge wobble on opening day"
+   ],
+   "es": [
+    "puente que se mueve",
+    "puente que se abre",
+    "puente con marcha",
+    "puente que se levanta"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "abrieron",
+   "bailar",
+   "brand",
+   "bridge",
+   "new",
+   "nuevo",
+   "opening",
+   "puente",
+   "puso",
+   "start",
+   "wobbling"
+  ]
+ },
+ "ysi144": {
+  "id": "ysi144",
+  "fecha": "2026-12-08",
+  "titulo": {
+   "en": "Why did a whole lake drain into a hole in 3 hours? 🌀",
+   "es": "¿Por qué un lago entero se fue por un agujero en 3 horas? 🌀"
+  },
+  "angulo": "Lake Peigneur 1980: una perforadora rompio una mina de sal y el lago se colo dentro",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "lake drained into salt mine",
+    "resultados": 25,
+    "casi_iguales": 1,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Lake Peigneur Drained Into a Salt Mine in 3 Hours — The Hole Was Never Found",
+      "vistas": 3779,
+      "fecha": "2026-11-01",
+      "canal": "Depthmark"
+     }
+    ]
+   },
+   "es": {
+    "q": "lago que se tragó una mina",
+    "resultados": 25,
+    "casi_iguales": 4,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Un taladro hizo un agujero… y se tragó un lago entero 🌀😱",
+      "vistas": 2421,
+      "fecha": "2026-11-11",
+      "canal": "Mind_Motion"
+     },
+     {
+      "titulo": "¿Un LAGO se fue por un AGUJERO? 🌀",
+      "vistas": 1927,
+      "fecha": "2026-12-04",
+      "canal": "Curiosidad Mortal"
+     },
+     {
+      "titulo": "El lago que se tragó una mina: se vació en horas por un agujero de 36 cm",
+      "vistas": 1258,
+      "fecha": "2026-11-28",
+      "canal": "Misterioso mundo "
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "en: 1 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "es: 4 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "en": [
+    "lake drained into salt mine",
+    "lake in louisiana drains into salt mine"
+   ],
+   "es": [
+    "lago se traga arboles"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "3",
+   "agujero",
+   "drain",
+   "entero",
+   "hole",
+   "hora",
+   "hour",
+   "lago",
+   "lake",
+   "whole"
+  ]
+ },
+ "ysi145": {
+  "id": "ysi145",
+  "fecha": "2026-12-08",
+  "titulo": {
+   "en": "Why does the Golden Gate Bridge sing in the wind? 🎵",
+   "es": "¿Por qué el Golden Gate canta con el viento? 🎵"
+  },
+  "angulo": "las lamas nuevas de la barandilla de 2020 silban como una flauta",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "golden gate bridge humming",
+    "resultados": 25,
+    "casi_iguales": 14,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Why the Golden Gate Bridge is Mysteriously Humming",
+      "vistas": 701946,
+      "fecha": "2020-06-08",
+      "canal": "Inside Edition"
+     },
+     {
+      "titulo": "New Guardrail Causes Golden Gate Bridge to &#39;Sing&#39; in High Wind",
+      "vistas": 370535,
+      "fecha": "2020-06-07",
+      "canal": "KPIX | CBS NEWS BAY AREA"
+     },
+     {
+      "titulo": "Golden Gate Bridge &#39;sings&#39; after redesign",
+      "vistas": 336678,
+      "fecha": "2020-06-06",
+      "canal": "Guardian News"
+     }
+    ]
+   },
+   "es": {
+    "q": "golden gate zumbido",
+    "resultados": 25,
+    "casi_iguales": 1,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "NatGeo  El Golden Gate",
+      "vistas": 4263121,
+      "fecha": "2011-04-06",
+      "canal": "Geovanny Samper"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "en: 14 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "es: 1 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "en": [
+    "golden gate bridge humming",
+    "golden gate bridge humming sound"
+   ],
+   "es": []
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "bridge",
+   "canta",
+   "gate",
+   "golden",
+   "sing",
+   "viento",
+   "wind"
+  ]
+ },
+ "ysi146": {
+  "id": "ysi146",
+  "fecha": "2026-12-08",
+  "titulo": {
+   "en": "Why do giant ships have a bulb under the front? 🚢",
+   "es": "¿Por qué los barcos gigantes llevan una bola delante? 🚢"
+  },
+  "angulo": "el bulbo de proa hace su propia ola que anula la del barco",
+  "propios": [
+   {
+    "video": "YSI_EN/zp0BjL3vdfc",
+    "titulo": "Why do big ships have a giant bulb under the front? 🚢",
+    "parecido": 0.92
+   }
+  ],
+  "fuera": {},
+  "motivos": [
+   "casi igual a nuestro YSI_EN/zp0BjL3vdfc (0.92)"
+  ],
+  "veredicto": "repetido",
+  "firma": [
+   "barco",
+   "bola",
+   "bulb",
+   "delante",
+   "front",
+   "giant",
+   "gigant",
+   "have",
+   "llevan",
+   "ship",
+   "under"
+  ]
+ },
+ "ysi148": {
+  "id": "ysi148",
+  "fecha": "2026-12-08",
+  "titulo": {
+   "en": "Why does the anglerfish borrow its light from bacteria? 🎣",
+   "es": "¿Por qué el rape abisal toma prestada su luz de bacterias? 🎣"
+  },
+  "angulo": "la luz no es suya: son bacterias que viven en su cana y que el pez no fabrica",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "angler fish light bacteria",
+    "resultados": 25,
+    "casi_iguales": 10,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Anglerfish Don&#39;t Make Their Lure&#39;s Light. Bacteria Do It for Them",
+      "vistas": 1125,
+      "fecha": "2026-12-04",
+      "canal": "PureInspiration"
+     },
+     {
+      "titulo": "This Fish Uses Living Bacteria as a Light Bulb! 😱 | Anglerfish",
+      "vistas": 433,
+      "fecha": "2026-11-28",
+      "canal": "Kiki Science "
+     },
+     {
+      "titulo": "How Anglerfish Make Light With Bacteria",
+      "vistas": 352,
+      "fecha": "2026-10-04",
+      "canal": "Bio Beast"
+     }
+    ]
+   },
+   "es": {
+    "q": "pez abisal luz bacterias",
+    "resultados": 24,
+    "casi_iguales": 2,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "El rape abisal caza con luz prestada y su macho se fusiona para siempre",
+      "vistas": 81,
+      "fecha": "2026-11-19",
+      "canal": "Dato en 30 Segundos TV"
+     },
+     {
+      "titulo": "La luz del rape abisal viene de bacterias",
+      "vistas": 17,
+      "fecha": "2026-11-13",
+      "canal": "Laboratorio Visual"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "en: 10 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "es: 2 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "en": [
+    "angler fish using light",
+    "angler fish with light",
+    "angler fish light on head"
+   ],
+   "es": [
+    "pez abisal para niños"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "abisal",
+   "anglerfish",
+   "bacteria",
+   "borrow",
+   "light",
+   "luz",
+   "prestada",
+   "rape",
+   "toma"
+  ]
+ },
+ "ysi150": {
+  "id": "ysi150",
+  "fecha": "2026-12-08",
+  "titulo": {
+   "en": "Why do escalator steps have those grooves? 🛗",
+   "es": "¿Por qué los escalones de la escalera mecánica tienen ranuras? 🛗"
+  },
+  "angulo": "las ranuras encajan en el peine del final para que nada se cuele",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "escalator step grooves",
+    "resultados": 25,
+    "casi_iguales": 25,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Why Escalator Steps Have Grooves 😯 (important)",
+      "vistas": 49355585,
+      "fecha": "2023-06-23",
+      "canal": "Zack D. Films"
+     },
+     {
+      "titulo": "Why Do Escalator Steps Have Teeth?",
+      "vistas": 17144008,
+      "fecha": "2025-09-11",
+      "canal": "Veritasium"
+     },
+     {
+      "titulo": "Why do escalator steps have grooves?",
+      "vistas": 16891,
+      "fecha": "2026-11-29",
+      "canal": "What If with Shiru"
+     }
+    ]
+   },
+   "es": {
+    "q": "ranuras escalera mecánica",
+    "resultados": 25,
+    "casi_iguales": 12,
+    "grandes_ultimo_ano": 3,
+    "ejemplos": [
+     {
+      "titulo": "¿Por qué las escaleras mecánicas tienen ranuras? 😱 El secreto que nadie nota",
+      "vistas": 2655715,
+      "fecha": "2026-03-14",
+      "canal": "Lo que no sabías hasta hoy😊"
+     },
+     {
+      "titulo": "Por qué los escalones de las escaleras mecánicas tienen ranuras 😱",
+      "vistas": 2597642,
+      "fecha": "2026-02-23",
+      "canal": "Fact Rush"
+     },
+     {
+      "titulo": "Es por esto que las escaleras mecánicas tienen ranuras",
+      "vistas": 2180854,
+      "fecha": "2020-03-17",
+      "canal": "GENIAL"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "en: 25 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "es: 12 casi iguales en el top 25, 3 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "en": [
+    "escalator step",
+    "escalator grooves",
+    "escalator step counting",
+    "escalator guide"
+   ],
+   "es": [
+    "escalera rampa revit",
+    "rampas para escaleras"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "escalator",
+   "escalera",
+   "escalon",
+   "groov",
+   "have",
+   "mecanica",
+   "ranura",
+   "step",
+   "tienen"
+  ]
+ },
+ "ysi151": {
+  "id": "ysi151",
+  "fecha": "2026-12-08",
+  "titulo": {
+   "en": "Why do plane wings bend upward in flight? ✈️",
+   "es": "¿Por qué las alas de los aviones se doblan hacia arriba? ✈️"
+  },
+  "angulo": "en la prueba de carga un ala de 787 sube mas de 7 metros sin romperse",
+  "propios": [
+   {
+    "video": "YSI_EN/3cBA4CU1Wfc",
+    "titulo": "Why do plane wings bend up at the tip? ✈️",
+    "parecido": 0.67
+   },
+   {
+    "video": "how002",
+    "titulo": "Why do plane wings bend up at the tip? ✈️",
+    "parecido": 0.67
+   },
+   {
+    "video": "how002",
+    "titulo": "Why do plane wings bend up at the tip? ✈️",
+    "parecido": 0.67
+   }
+  ],
+  "fuera": {},
+  "motivos": [
+   "casi igual a nuestro YSI_EN/3cBA4CU1Wfc (0.67)"
+  ],
+  "veredicto": "repetido",
+  "firma": [
+   "ala",
+   "arriba",
+   "avion",
+   "bend",
+   "doblan",
+   "flight",
+   "hacia",
+   "plane",
+   "upward",
+   "wing"
+  ]
+ },
+ "ysi152": {
+  "id": "ysi152",
+  "fecha": "2026-12-08",
+  "titulo": {
+   "en": "Why do giant ships lose thousands of containers at sea? 📦",
+   "es": "¿Por qué los barcos pierden miles de contenedores en el mar? 📦"
+  },
+  "angulo": "el balanceo parametrico: olas al ritmo justo hacen bascular el barco",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "ships losing containers",
+    "resultados": 25,
+    "casi_iguales": 2,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "What happens if a container falls into the sea? #lose",
+      "vistas": 9070172,
+      "fecha": "2024-07-26",
+      "canal": "MEKRA"
+     },
+     {
+      "titulo": "Why Ships Lose Thousands of Containers Every Year 🌊  #amazingfacts",
+      "vistas": 84295,
+      "fecha": "2025-06-08",
+      "canal": "FIRST 10"
+     }
+    ]
+   },
+   "es": {
+    "q": "barcos pierden contenedores",
+    "resultados": 25,
+    "casi_iguales": 4,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Contenedores marítimos que se pierden en el mar",
+      "vistas": 329256,
+      "fecha": "2024-06-15",
+      "canal": "Adrián Díaz  李安"
+     },
+     {
+      "titulo": "¿Por qué los Contenedores de los Barcos No se Caen al Mar?",
+      "vistas": 95039,
+      "fecha": "2025-11-11",
+      "canal": "La causa"
+     },
+     {
+      "titulo": "Caida de contenedores al mar⚓️🚢🌏📦",
+      "vistas": 3187,
+      "fecha": "2024-12-20",
+      "canal": "Legistrade"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "en: 2 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "es: 4 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "en": [
+    "ships losing containers at sea",
+    "lost shipping containers in ocean",
+    "ship lost containers",
+    "lost shipping containers found at sea",
+    "missing shipping containers",
+    "ship container loss",
+    "ship losing containers"
+   ],
+   "es": [
+    "barco pierde contenedores",
+    "barco contenedores"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "barco",
+   "container",
+   "contenedor",
+   "giant",
+   "lose",
+   "mar",
+   "mil",
+   "pierden",
+   "sea",
+   "ship",
+   "thousand"
+  ]
+ },
+ "ysi153": {
+  "id": "ysi153",
+  "fecha": "2026-12-08",
+  "titulo": {
+   "en": "Why do old CDs slowly rot? 💿",
+   "es": "¿Por qué los CD viejos se pudren? 💿"
+  },
+  "angulo": "el aluminio de dentro se oxida si la laca falla: los datos desaparecen por puntos",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "cd rot",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   },
+   "es": {
+    "q": "cd que se pudren",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "cd rotating animation",
+    "cd rot",
+    "cd rotating",
+    "cd rot sound",
+    "cd rot music",
+    "cd rotating green screen",
+    "cd rotation after effects",
+    "cd rotating video",
+    "cd rota",
+    "cd roto"
+   ],
+   "es": [
+    "cd que es",
+    "cd recordable"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "cds",
+   "old",
+   "pudren",
+   "rot",
+   "slowly",
+   "viejo"
+  ]
+ },
+ "ysi154": {
+  "id": "ysi154",
+  "fecha": "2026-12-08",
+  "titulo": {
+   "en": "Why do runways have tiny grooves cut into them? 🛬",
+   "es": "¿Por qué las pistas de aterrizaje tienen surcos? 🛬"
+  },
+  "angulo": "los surcos sacan el agua de debajo de las ruedas para que el avion no patine",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "runway grooves",
+    "resultados": 25,
+    "casi_iguales": 18,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Why Do Runways Have Tiny Grooves? 🛬 | The Boss Wanted a Smooth Runway. The Worker Sawed It Anyway 🌧️",
+      "vistas": 23766,
+      "fecha": "2026-12-02",
+      "canal": "Ranked Life"
+     },
+     {
+      "titulo": "Why Do Airports Cut Grooves Into Runways?",
+      "vistas": 20030,
+      "fecha": "2026-11-27",
+      "canal": "AviFax"
+     },
+     {
+      "titulo": "Why Airport Runways Have Tiny Grooves  #stickman #runway #viralshort",
+      "vistas": 6817,
+      "fecha": "2026-12-06",
+      "canal": "True Lore"
+     }
+    ]
+   },
+   "es": {
+    "q": "surcos en la pista",
+    "resultados": 25,
+    "casi_iguales": 3,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "PISTA ABRIENDO SURCOS",
+      "vistas": 24910,
+      "fecha": "2016-03-10",
+      "canal": "Adan Hernandez"
+     },
+     {
+      "titulo": "¿Por qué las LLANTAS tienen surcos? 🛞",
+      "vistas": 1446,
+      "fecha": "2026-11-02",
+      "canal": "Ingeniería al Desnudo"
+     },
+     {
+      "titulo": "Por qué las pistas de aeropuerto tienen surcos",
+      "vistas": 8,
+      "fecha": "2026-11-15",
+      "canal": "Un Poco De Todo y De Nada"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "en: 18 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "es: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "en": [
+    "runway grooving",
+    "runway upbeat",
+    "runway jazz",
+    "runway track"
+   ],
+   "es": [
+    "surcos nasoyugales",
+    "secuoyas cabezon de la sal ruta",
+    "surcos en el aire"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "aterrizaje",
+   "cut",
+   "groov",
+   "have",
+   "pista",
+   "runway",
+   "surco",
+   "them",
+   "tienen",
+   "tiny"
+  ]
+ },
+ "ysi155": {
+  "id": "ysi155",
+  "fecha": "2026-12-08",
+  "titulo": {
+   "en": "Why does it snow sunscreen on one planet? 🪐",
+   "es": "¿Por qué en un planeta nieva crema solar? 🪐"
+  },
+  "angulo": "Kepler-13Ab: el oxido de titanio se condensa en el lado de noche y cae como nieve",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "planet that snows sunscreen",
+    "resultados": 25,
+    "casi_iguales": 13,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "It Snows Sunscreen on This Bizarre Distant Planet 🌌❄️",
+      "vistas": 4934,
+      "fecha": "2025-08-11",
+      "canal": "The History Page"
+     },
+     {
+      "titulo": "This Planet Literally Snows Sunscreen #shorts #space #facts #weird #planets",
+      "vistas": 4254,
+      "fecha": "2026-04-13",
+      "canal": "Cosmollogical"
+     },
+     {
+      "titulo": "It SNOWS Sunscreen on This Planet ❄️ | Planets That Shouldn&#39;t Exist Pt 25",
+      "vistas": 1278,
+      "fecha": "2026-11-15",
+      "canal": "Orbitweird"
+     }
+    ]
+   },
+   "es": {
+    "q": "planeta nieva crema solar",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "en: 13 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "en": [],
+   "es": [
+    "protectores solares de nivea",
+    "nivea crema corporal proteccion solar"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "crema",
+   "nieva",
+   "one",
+   "planet",
+   "planeta",
+   "snow",
+   "solar",
+   "sunscreen"
+  ]
+ },
+ "ysi156": {
+  "id": "ysi156",
+  "fecha": "2026-12-08",
+  "titulo": {
+   "en": "Why does one moon have 400 active volcanoes? 🌋",
+   "es": "¿Por qué una luna tiene 400 volcanes activos? 🌋"
+  },
+  "angulo": "Io: Jupiter la estira y la encoge y el roce la funde por dentro",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "moon with 400 volcanoes",
+    "resultados": 25,
+    "casi_iguales": 20,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Io: The Moon With 400+ Active Volcanoes.. (Jupiter&#39;s Deadliest Moon)",
+      "vistas": 30835,
+      "fecha": "2026-04-26",
+      "canal": "Cosmic Lens"
+     },
+     {
+      "titulo": "The Fiery Moon With 400 Active VOLCANOES Orbiting Jupiter! #sciencefacts #universe #nanoknowledge",
+      "vistas": 1206,
+      "fecha": "2026-08-22",
+      "canal": "NanoKnowledge"
+     },
+     {
+      "titulo": "The Moon With 400 Active Volcanoes",
+      "vistas": 1196,
+      "fecha": "2026-12-04",
+      "canal": "Planet Paradoxes"
+     }
+    ]
+   },
+   "es": {
+    "q": "luna con 400 volcanes",
+    "resultados": 25,
+    "casi_iguales": 23,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Descubren 400 volcanes en la luna IO (Júpiter)",
+      "vistas": 5154,
+      "fecha": "2020-10-23",
+      "canal": "tiempo y cosas tv"
+     },
+     {
+      "titulo": "Una luna con más de 400 volcanes, y no los calienta su centro 🌋#io #jupiter #volcanes #astronomia",
+      "vistas": 3006,
+      "fecha": "2026-11-06",
+      "canal": "Mike en el Cosmos 🪐"
+     },
+     {
+      "titulo": "Ío: la luna con 400 volcanes en erupción",
+      "vistas": 1506,
+      "fecha": "2026-12-05",
+      "canal": "A LA DERIVA"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "en: 20 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "es: 23 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "en": [
+    "moon vs asteroid"
+   ],
+   "es": [
+    "luna crateres",
+    "luna crater",
+    "luna gigante"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "400",
+   "active",
+   "activo",
+   "have",
+   "luna",
+   "moon",
+   "one",
+   "tiene",
+   "volcan",
+   "volcano"
   ]
  }
 }
