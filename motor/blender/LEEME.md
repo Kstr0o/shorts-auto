@@ -28,7 +28,7 @@ con dos cosas más:
   Si el tema necesita un mecanismo que no existe, se escribe uno nuevo en `mecanismos/` (y se prueba, ver abajo) o el
   episodio va en 2D.
 - Comprobar: `python3 motor/blender/validar.py episodios/ysiNNN.json` (sin Blender) hasta `OK`.
-- Como mucho 12 episodios en Blender por lote (20 trozos x 12 = 240 de los 256 trabajos que deja GitHub); la primera semana, 6.
+- Como mucho 12 episodios en Blender por lote (20 trozos x 12 = 240 de los 256 trabajos que deja GitHub), al final de la cola de su idioma.
 
 ## Mecanismos
 

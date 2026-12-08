@@ -194,8 +194,10 @@
 >
 > **Y SI EN 3D CON BLENDER (decision del dueno 8/12, desde el lote del 8/12):** una parte de los Y si de los dos Laboratorios sale en 3D de verdad
 > (metal, cristal, luz) pintado con Blender en GitHub. Como se escribe, todo en `motor/blender/LEEME.md`; lo minimo:
-> - **Cuantos:** esta semana **6 en total** (3 de The Mad Maybe Lab, sus "Why...?" de objetos, y 3 del Laboratorio). Nunca mas de **12 por lote**
->   (cada uno ocupa 20 maquinas unos 40 min y el lote no se publica hasta que acaban). El resto de Y si, como siempre en 2D. Las cantidades del lote no cambian.
+> - **Cuantos:** **hasta 12 por lote** (decision del dueno 8/12), repartidos entre LOS DOS canales (El Laboratorio y The Mad Maybe Lab, cada
+>   uno con sus temas): todos los que encajen DE VERDAD en un mecanismo; ninguno forzado. El resto de Y si, como siempre en 2D. Las cantidades del lote no cambian.
+> - **Al FINAL de `lote/cola_auto.json`** (detras de los 2D de su idioma): asi cogen los ultimos dias de la semana y les da tiempo a pintarse
+>   (cada uno ocupa 20 maquinas unos 40 min; se publican solos al acabar, sin retrasar el resto del lote).
 > - **Solo temas que cuente un mecanismo de la biblioteca** (`python3 motor/blender/validar.py` los lista con sus acciones): `cerradura`
 >   (como abre una llave, por que no abre otra, cuantas combinaciones), `engranajes` (fuerza contra velocidad, relojes, bicis, cajas de cambios),
 >   `bombilla` (por que da luz, por que se funde, calor del filamento), `planeta` (la Tierra, la Luna, el dia y la noche, alejarse en el espacio).

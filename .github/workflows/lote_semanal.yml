@@ -239,12 +239,14 @@ jobs:
     needs: plan
     if: ${{ needs.plan.outputs.blender != '' && github.event.inputs.solo_plan != '1' }}
     uses: ./.github/workflows/blender3d.yml
+    secrets: inherit   # para subir a YouTube desde su propio job publicar
     with:
       ids: ${{ needs.plan.outputs.blender }}
+      publicar: true     # se publican solos al acabar: el resto del lote no los espera
 
   publicar:
-    needs: [plan, render, render_largos, render_historias, render_3d, render_blender]
-    if: ${{ always() && (needs.render.result != 'skipped' || needs.render_largos.result != 'skipped' || needs.render_historias.result != 'skipped' || needs.render_3d.result != 'skipped' || needs.render_blender.result != 'skipped') && github.event.inputs.solo_plan != '1' }}
+    needs: [plan, render, render_largos, render_historias, render_3d]
+    if: ${{ always() && (needs.render.result != 'skipped' || needs.render_largos.result != 'skipped' || needs.render_historias.result != 'skipped' || needs.render_3d.result != 'skipped') && github.event.inputs.solo_plan != '1' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
