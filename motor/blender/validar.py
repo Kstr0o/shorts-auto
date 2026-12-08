@@ -1,4 +1,5 @@
-"""Comprueba los episodios de Blender sin abrir Blender: mecanismo que existe y una accion valida en cada escena.
+"""Comprueba los episodios de Blender sin abrir Blender: mecanismo que existe y una accion valida en cada escena
+(con "auto" no hace falta: cada escena sale de sus capas).
 
     python3 motor/blender/validar.py episodios/ysiNNN.json ...      (sin argumentos: lista mecanismos y acciones)
 """
@@ -39,6 +40,8 @@ if __name__ == '__main__':
         for i, e in enumerate(ep['escenas']):
             b = e.get('b3d')
             a = b if isinstance(b, str) else (b or {}).get('accion')
+            if mec == 'auto' and a is None:
+                continue      # "auto" saca cada escena de sus capas
             if a not in acc[mec]:
                 print(f'{ruta}: escena {i + 1} sin accion valida ("{a}"); las de {mec}: {", ".join(acc[mec])}')
                 mal += 1

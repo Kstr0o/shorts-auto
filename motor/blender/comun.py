@@ -23,6 +23,7 @@ def escena_vacia():
     sc = bpy.context.scene
     sc.render.fps = FPS
     sc.render.resolution_x, sc.render.resolution_y = 1080, 1920
+    sc.render.resolution_percentage = int(os.environ.get('PORCIENTO', '100'))   # montar.py lo vuelve a subir a 1080x1920
     if os.environ.get('MOTOR3D') == 'cycles':
         # sin tarjeta grafica (GitHub): Cycles en CPU con pocas muestras y quitarruido
         sc.render.engine = 'CYCLES'

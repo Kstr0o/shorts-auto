@@ -116,6 +116,7 @@ jobs:
       - name: Pintar trozo ${{ matrix.tr.t }}
         env:
           MOTOR3D: cycles
+          PORCIENTO: '67'    # 720x1280; montar.py lo sube a 1080x1920 (prueba de velocidad)
           TROZO: ${{ matrix.tr.t }}/${{ env.TROZOS }}
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxkbcommon0 libsm6 libgl1 libxrender1 libxxf86vm1 libegl1 > /dev/null

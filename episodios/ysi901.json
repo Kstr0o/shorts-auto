@@ -1,0 +1,473 @@
+{
+ "n": 108,
+ "serie": "ysi",
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "energia",
+ "musica": "curioso",
+ "titulo": {
+  "es": "¿Y si tus genes te dejaran dormir 6 horas y estar perfecto? 😴"
+ },
+ "descripcion": {
+  "es": "En 2009, unos científicos encontraron en una madre y su hija una mutación del gen DEC2: dormían unas seis horas y se levantaban perfectas. Después aparecieron más genes así.\n\nVídeo divulgativo.\n\n#curiosidades #sueño"
+ },
+ "tags": {
+  "es": [
+   "gen del sueño corto",
+   "dec2",
+   "dormir poco",
+   "sueño"
+  ]
+ },
+ "originalidad": "El gen real de los durmientes cortos contado como si lo tuvieras tú, con el giro de que la mayoría que cree tenerlo en realidad está cansada.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Seis horas de sueño y te levantas perfecto.",
+   "Una madre y su hija dormían menos que nadie."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "sonrie"
+    },
+    {
+     "t": "reloj",
+     "x": 820,
+     "y": 800
+    },
+    {
+     "t": "objeto",
+     "e": "💤",
+     "x": 300,
+     "y": 800,
+     "tam": 120,
+     "anim": "flota"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "6 HORAS",
+      "en": "6 HOURS"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si tus genes te dejaran dormir seis horas y estar perfecto?"
+   },
+   "destacar": {
+    "es": [
+     "dejaran",
+     "perfecto?"
+    ],
+    "en": [
+     "6",
+     "perfect?"
+    ]
+   },
+   "dibujo": "El prota se levanta de la cama de golpe, feliz, con un reloj que marca muy temprano.",
+   "cam": {
+    "z": [
+     1.0,
+     1.12
+    ]
+   }
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "persona",
+     "x": 330,
+     "y": 1400,
+     "color": "rojo"
+    },
+    {
+     "t": "persona",
+     "x": 520,
+     "y": 1400,
+     "color": "amarillo"
+    },
+    {
+     "t": "objeto",
+     "e": "🧬",
+     "x": 800,
+     "y": 900,
+     "tam": 170,
+     "anim": "gira"
+    },
+    {
+     "t": "hud",
+     "texto": {
+      "es": "2009",
+      "en": "2009"
+     },
+     "fija": true,
+     "y": 440
+    }
+   ],
+   "texto": {
+    "es": "Existe. En 2009 lo encontraron en una madre y su hija."
+   },
+   "destacar": {
+    "es": [
+     "2009",
+     "hija."
+    ],
+    "en": [
+     "2009,",
+     "daughter."
+    ]
+   },
+   "dibujo": "Dos personas, madre e hija, en un laboratorio con un científico mirando una pantalla."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "🧬",
+     "x": 540,
+     "y": 900,
+     "tam": 260,
+     "anim": "gira"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "GEN DEC2",
+      "en": "DEC2 GENE"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "turquesa",
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Una mutación en el gen DEC2."
+   },
+   "destacar": {
+    "es": [
+     "DEC2."
+    ],
+    "en": [
+     "DEC2."
+    ]
+   },
+   "dibujo": "Una cadena de ADN girando con un trozo marcado."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 400,
+     "y": 1400,
+     "brazo": "boca",
+     "cara": "sonrie",
+     "lleva": "🥐"
+    },
+    {
+     "t": "objeto",
+     "e": "☕",
+     "x": 780,
+     "y": 1000,
+     "tam": 130,
+     "anim": "quieto"
+    },
+    {
+     "t": "cruz",
+     "x": 780,
+     "y": 1000
+    },
+    {
+     "t": "objeto",
+     "e": "💤",
+     "x": 300,
+     "y": 800,
+     "tam": 110,
+     "anim": "flota"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 6,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 900,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true,
+     "suf": {
+      "es": " h",
+      "en": " h"
+     }
+    }
+   ],
+   "texto": {
+    "es": "Dormían unas seis horas y se levantaban descansadas, sin café."
+   },
+   "destacar": {
+    "es": [
+     "descansadas,",
+     "café."
+    ],
+    "en": [
+     "rested,",
+     "coffee."
+    ]
+   },
+   "dibujo": "El prota desayuna tranquilo sin café, con una taza tachada."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "📅",
+     "x": 760,
+     "y": 900,
+     "tam": 170,
+     "anim": "quieto"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 330,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "sonrie"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 730,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 900,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true,
+     "suf": {
+      "es": " h",
+      "en": " h"
+     }
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿QUÉ HARÍAS CON ELLAS?",
+      "en": "WHAT WOULD YOU DO WITH THEM?"
+     },
+     "y": 1540,
+     "tam": 60,
+     "fija": true,
+     "en": 0.25
+    }
+   ],
+   "texto": {
+    "es": "Imagina: dos horas más al día. Setecientas horas más al año."
+   },
+   "destacar": {
+    "es": [
+     "Setecientas",
+     "año."
+    ],
+    "en": [
+     "Imagine:",
+     "year."
+    ]
+   },
+   "dibujo": "El prota con un calendario que suma horas y sonríe."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "gente",
+     "x": 540,
+     "y": 1350
+    },
+    {
+     "t": "objeto",
+     "e": "✨",
+     "x": 540,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "MUY RARO",
+      "en": "VERY RARE"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "rojo",
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Pero hay trampa: es rarísimo. Casi nadie lo tiene."
+   },
+   "destacar": {
+    "es": [
+     "rarísimo.",
+     "tiene."
+    ],
+    "en": [
+     "extremely",
+     "it."
+    ]
+   },
+   "dibujo": "Mucha gente y solo una persona brilla entre ellas."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "oficina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "boca",
+     "cara": "triste"
+    },
+    {
+     "t": "objeto",
+     "e": "💤",
+     "x": 780,
+     "y": 800,
+     "tam": 140,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "es": "Si tú duermes seis horas y bostezas a mediodía, no tienes el gen. Tienes sueño."
+   },
+   "destacar": {
+    "es": [
+     "bostezas",
+     "sueño."
+    ],
+    "en": [
+     "You're",
+     "tired."
+    ]
+   },
+   "dibujo": "El prota en la oficina bostezando con la cabeza apoyada en la mesa."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "🛏️",
+     "x": 820,
+     "y": 1150,
+     "tam": 140,
+     "anim": "quieto"
+    },
+    {
+     "t": "reloj",
+     "x": 820,
+     "y": 800
+    }
+   ],
+   "texto": {
+    "es": "Así que esta noche, mejor ocho. A no ser que tus genes te dejen dormir seis."
+   },
+   "destacar": {
+    "es": [
+     "dormir",
+     "seis."
+    ],
+    "en": [
+     "tonight,",
+     "six."
+    ]
+   },
+   "dibujo": "El prota se mete en la cama de noche con un reloj marcando la hora."
+  }
+ ],
+ "idiomas": [
+  "es"
+ ],
+ "blender": {
+  "mecanismo": "auto"
+ }
+}

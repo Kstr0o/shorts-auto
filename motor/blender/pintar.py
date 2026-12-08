@@ -6,7 +6,8 @@
     HOJA=1.5,6,12   solo esos segundos sueltos (para revisar)
 
 El episodio lleva "blender": {"mecanismo": "cerradura"} y cada escena "b3d": {"accion": "...", ...opciones}.
-voz.json lo deja montar.py voz: el inicio y el fin de cada escena (los de la voz de verdad).
+Con "mecanismo": "auto" no hace falta "b3d": cada escena sale de sus capas (mecanismos/auto.py).
+voz.json lo deja montar.py voz: el inicio y el fin de cada escena (los de la voz de verdad); al lado, emojis/ con las pegatinas.
 """
 import bpy, sys, os, json, importlib
 
@@ -25,16 +26,16 @@ sc = comun.escena_vacia()
 sc.frame_start, sc.frame_end = 0, TOTAL - 1
 mec = importlib.import_module('mecanismos.' + ep['blender']['mecanismo'])
 cam = comun.Camara()
-m = mec.Mecanismo(ep['blender'])
+m = mec.Mecanismo(dict(ep['blender'], _ep=ep, _emojis=os.path.join(os.path.dirname(VOZ), 'emojis')))
 
 for f in range(TOTAL):
     t = f / comun.FPS
     k = max([i for i, e in enumerate(escenas) if t >= e['ini']] or [0])
     e = escenas[k]
     p = (t - e['ini']) / (e['fin'] - e['ini'])
-    b3d = ep['escenas'][k]['b3d']
+    b3d = ep['escenas'][k].get('b3d') or 'auto'
     b3d = {'accion': b3d} if isinstance(b3d, str) else b3d
-    c, mira, lens = m.fotograma(b3d, p, t, f)
+    c, mira, lens = m.fotograma(dict(b3d, _k=k, _dur=e['fin'] - e['ini']), p, t, f)
     cam.poner(f, c, mira, lens)
 comun.todo_lineal()
 

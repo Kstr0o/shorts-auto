@@ -4,8 +4,9 @@
     python3 motor/blender/montar.py video episodios/ysiNNN.json en voz/ fr/ salida/  -> salida/ysiNNN_en.mp4 (+ .json)
 
 "voz" narra como siempre y guarda la locucion y el inicio y fin de cada escena (pintar.py los usa para la imagen).
-"video" vuelve a usar esa misma locucion, pone de fondo los fotogramas de Blender (fr/f_0000.jpg...) y encima solo los
-rotulos del guion (cartel, chip, contador, texto) y los subtitulos.
+"video" vuelve a usar esa misma locucion, pone de fondo los fotogramas de Blender (fr/f_0000.jpg...) y encima los
+rotulos del guion (cartel, chip, contador, texto) y los subtitulos. Con el mecanismo "auto" va encima todo lo que no se
+pinta en 3D (todas las capas menos EN_3D), con la misma camara que en el 2D.
 """
 import io, json, os, shutil, sys
 
@@ -13,9 +14,11 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 sys.path.insert(0, os.path.join(RAIZ, 'motor'))
 import cairosvg
 import lab, render, voz
+import pegatinas
 from PIL import Image
 
 ROTULOS = ('cartel', 'chip', 'contador', 'texto')
+EN_3D = ('escenario', 'prota', 'objeto', 'persona', 'gente')     # las que pinta mecanismos/auto.py
 SINTES = ('sintetizar_continuo', 'sintetizar_qwen', 'sintetizar_supertonic', 'sintetizar_chatter')
 
 
@@ -56,6 +59,7 @@ def modo_voz(ep, idi, d):
     cortes = [0.0] + [(a[-1]['fin'] + b[0]['ini']) / 2 for a, b in zip(pe, pe[1:])] + [guardado['dur'] + render.COLA]
     guardado['escenas'] = [{'ini': a, 'fin': b} for a, b in zip(cortes, cortes[1:])]
     json.dump(guardado, open(os.path.join(d, 'voz.json'), 'w'), indent=1)
+    pegatinas.hacer(json.load(open(ep, encoding='utf-8')), os.path.join(d, 'emojis'))
     print('voz', guardado['sinte'], round(cortes[-1], 1), 's')
 
 
@@ -71,19 +75,21 @@ def modo_video(ep, idi, d, fr, salida):
              'sintetizar_chatter': 'chatter'}[g['sinte']]
     voz.opciones = lambda idioma: [(motor, (g['extra'] or [None])[0] if motor == 'edge' else None)]
 
-    # la escena que pinta render.py se sustituye por el fotograma de Blender + los rotulos del guion
+    # la escena que pinta render.py se sustituye por el fotograma de Blender + lo que va encima, dibujado como en el 2D
     inis = [e['ini'] for e in g['escenas']]
     orden = {}
+    auto = json.load(open(ep, encoding='utf-8')).get('blender', {}).get('mecanismo') == 'auto'
+    dibujar = lab.fotograma
+    lab.cielo = lambda tipo, t: ''     # sin fondo: debajo va la imagen de Blender
 
     def fotograma(esc, tl, dur, idioma='es'):
         k = orden.setdefault(id(esc), len(orden))
         n = int(round((inis[k] + tl) * render.FPS))
-        p = tl / max(dur, 1e-6)
-        s = ''
-        for c in esc['capas']:
-            if c['t'] in ROTULOS and p >= c.get('en', 0) and p < c.get('sale', 2):
-                s += lab.PIEZAS[c['t']]({kk: lab.valor(v, p) for kk, v in c.items()}, p, tl, idioma)
-        return f'B3D:{n}|<svg xmlns="http://www.w3.org/2000/svg" width="{lab.W}" height="{lab.H}">{s}</svg>'
+        if auto:
+            encima = dict(esc, capas=[c for c in esc['capas'] if c['t'] not in EN_3D])
+        else:
+            encima = {'capas': [c for c in esc['capas'] if c['t'] in ROTULOS]}
+        return f'B3D:{n}|' + dibujar(encima, tl, dur, idioma)
     lab.fotograma = fotograma
 
     class Pintor:
@@ -95,6 +101,8 @@ def modo_video(ep, idi, d, fr, salida):
             n, svg = txt[4:].split('|', 1)
             ruta = os.path.join(fr, f'f_{min(int(n), _ultimo):04d}.jpg')
             img = Image.open(ruta).convert('RGBA')
+            if img.size != (lab.W, lab.H):     # pintado a menos resolucion (PORCIENTO en pintar.py) para ir mas rapido
+                img = img.resize((lab.W, lab.H), Image.LANCZOS)
             encima = Image.open(io.BytesIO(cairosvg.svg2png(bytestring=svg.encode(), **k))).convert('RGBA')
             img.alpha_composite(encima)
             b = io.BytesIO()
