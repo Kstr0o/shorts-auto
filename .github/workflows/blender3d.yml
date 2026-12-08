@@ -1,0 +1,232 @@
+name: Shorts en Blender
+
+# Shorts con imagen de Blender (motor/blender, ver su LEEME.md): los episodios con campo "blender".
+# 1) voz: narra el episodio como siempre y guarda la locucion y los tiempos de cada escena.
+# 2) pintar: cada maquina pinta un trozo de los fotogramas con Cycles en CPU (TROZOS trozos por video).
+# 3) montar: fotogramas + rotulos + subtitulos + voz y musica = video-<id> (mp4 + json), como los del render normal.
+#    Si algo falla, ese episodio sale con el render 2D de siempre: el lote nunca se queda sin video.
+# 4) publicar (solo desde el lote): deja los videos en listos y los sube, sin hacer esperar al resto del lote.
+# El lote semanal lo llama con los ids; a mano: workflow_dispatch con ids, o push a una rama claude/** tocando motor/blender/render.txt.
+on:
+  workflow_call:
+    inputs:
+      ids:
+        type: string
+        required: true
+      publicar:
+        type: boolean
+        default: false
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: 'Ids de episodios/ separados por espacios (vacio = motor/blender/render.txt)'
+        default: ''
+  push:
+    branches: ['claude/**']
+    paths: ['motor/blender/render.txt']
+
+permissions:
+  contents: write
+
+env:
+  BLENDER_URL: https://download.blender.org/release/Blender5.3/blender-5.3.1-linux-x64.tar.xz
+  TROZOS: '20'
+
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    outputs:
+      ids: ${{ steps.l.outputs.ids }}
+      trozos: ${{ steps.l.outputs.trozos }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        env:
+          IDS: ${{ inputs.ids || github.event.inputs.ids }}
+        run: |
+          [ -n "$IDS" ] || IDS="$(grep -v '^#' motor/blender/render.txt | xargs)"
+          python3 - $IDS <<'EOF' >> "$GITHUB_OUTPUT"
+          import json, os, sys
+          ids = [i for i in sys.argv[1:] if 'blender' in json.load(open(f'episodios/{i}.json', encoding='utf-8'))]
+          n = int(os.environ['TROZOS'])
+          print('ids=' + json.dumps(ids))
+          print('trozos=' + json.dumps([{'id': i, 't': t} for i in ids for t in range(1, n + 1)]))
+          EOF
+
+  voz:
+    needs: lista
+    if: ${{ needs.lista.outputs.ids != '[]' }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        id: ${{ fromJSON(needs.lista.outputs.ids) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: Dependencias
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2 fonts-noto-color-emoji
+          pip install -q -r requirements.txt supertonic==1.3.1 soundfile
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu qwen-tts faster-whisper || echo "qwen no disponible: voz de reserva"
+          mkdir -p ~/.fonts && cp assets/fuentes/*.ttf ~/.fonts/ && fc-cache -f
+      - name: Voz
+        env:
+          MOTOR_VOZ: edge_tts
+          VOZ_SUPERTONIC: M5
+          VOZ_ES: qwen
+        run: |
+          IDI=$(python3 -c "import json;print(json.load(open('episodios/${{ matrix.id }}.json',encoding='utf-8')).get('idiomas',['en'])[0])")
+          python3 motor/blender/montar.py voz episodios/${{ matrix.id }}.json $IDI voz
+          rm -rf voz/tmp
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b3dvoz-${{ matrix.id }}
+          path: voz/
+          retention-days: 3
+
+  pintar:
+    needs: [lista, voz]
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 16   # deja maquinas libres para el resto de workflows
+      matrix:
+        tr: ${{ fromJSON(needs.lista.outputs.trozos) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: b3dvoz-${{ matrix.tr.id }}
+          path: voz
+      - uses: actions/cache@v4
+        id: cache
+        with:
+          path: blender
+          key: blender-5.3.1-linux
+      - name: Blender
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          for i in 1 2 3 4 5; do
+            curl -fsL --retry 3 -o b.tar.xz "$BLENDER_URL" && xz -t b.tar.xz && break
+            echo "descarga mala, reintento $i"; sleep $((i * 10))
+          done
+          tar -xJf b.tar.xz && rm b.tar.xz && mv blender-*-linux-x64 blender
+      - name: Pintar trozo ${{ matrix.tr.t }}
+        env:
+          MOTOR3D: cycles
+          TROZO: ${{ matrix.tr.t }}/${{ env.TROZOS }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxkbcommon0 libsm6 libgl1 libxrender1 libxxf86vm1 libegl1 > /dev/null
+          ini=$(date +%s)
+          ./blender/blender -b -P motor/blender/pintar.py -- episodios/${{ matrix.tr.id }}.json voz/voz.json fr > log.txt 2>&1 || { tail -40 log.txt; exit 1; }
+          echo "${{ matrix.tr.id }} trozo ${{ matrix.tr.t }}: $(ls fr/f_*.jpg | wc -l) fotogramas en $(( $(date +%s) - ini )) s" | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b3dfr-${{ matrix.tr.id }}-${{ matrix.tr.t }}
+          path: fr/*.jpg
+          retention-days: 2
+
+  montar:
+    needs: [lista, voz, pintar]
+    if: ${{ always() && needs.lista.outputs.ids != '[]' }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        id: ${{ fromJSON(needs.lista.outputs.ids) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: Dependencias
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2 fonts-noto-color-emoji
+          pip install -q -r requirements.txt supertonic==1.3.1 soundfile
+          mkdir -p ~/.fonts && cp assets/fuentes/*.ttf ~/.fonts/ && fc-cache -f
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: b3dvoz-${{ matrix.id }}
+          path: voz
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: b3dfr-${{ matrix.id }}-*
+          path: fr
+          merge-multiple: true
+      - name: Montar (si falla, render 2D de siempre)
+        env:
+          MOTOR_VOZ: edge_tts
+          VOZ_SUPERTONIC: M5
+          VOZ_ES: qwen
+        run: |
+          IDI=$(python3 -c "import json;print(json.load(open('episodios/${{ matrix.id }}.json',encoding='utf-8')).get('idiomas',['en'])[0])")
+          esperados=$(python3 -c "import json;print(int(json.load(open('voz/voz.json'))['escenas'][-1]['fin']*30))" 2>/dev/null || echo 99999)
+          hay=$(ls fr/f_*.jpg 2>/dev/null | wc -l)
+          echo "fotogramas: $hay de $esperados"
+          if [ "$hay" -ge "$esperados" ] && python3 motor/blender/montar.py video episodios/${{ matrix.id }}.json $IDI voz fr salida; then
+            echo "${{ matrix.id }}: video en Blender" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "::warning::${{ matrix.id }}: Blender no ha salido, va con el render 2D"
+            rm -rf salida
+            pip install -q --extra-index-url https://download.pytorch.org/whl/cpu qwen-tts faster-whisper || true
+            python3 motor/render.py episodios/${{ matrix.id }}.json salida $IDI
+          fi
+          rm -rf salida/_tmp_*
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ matrix.id }}
+          path: |
+            salida/*.mp4
+            salida/*.json
+          retention-days: 3
+
+  publicar:
+    # Solo cuando lo llama el lote: los Y si en 3D cogen los ultimos huecos de la semana, asi que les da tiempo a pintarse
+    # mientras el resto del lote ya se ha publicado. Mismos pasos que el job publicar de lote_semanal.yml.
+    needs: [lista, montar]
+    if: ${{ always() && inputs.publicar && needs.lista.outputs.ids != '[]' }}
+    runs-on: ubuntu-latest
+    env:
+      CUOTA_SUBIDAS_DIA: ${{ vars.CUOTA_SUBIDAS_DIA || '20' }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_TOKEN_TONI_ES: ${{ secrets.YT_TOKEN_TONI_ES }}
+      YT_TOKEN_TONI_EN: ${{ secrets.YT_TOKEN_TONI_EN }}
+      YT_TOKEN_YSI_ES: ${{ secrets.YT_TOKEN_YSI_ES }}
+      YT_TOKEN_YSI_EN: ${{ secrets.YT_TOKEN_YSI_EN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}  # el plan.json mas reciente (el lote ya ha guardado sus subidas)
+      - uses: actions/checkout@v4
+        with:
+          ref: listos
+          path: listos
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: video-*
+          path: nuevos
+          merge-multiple: true
+      - name: Dejar en listos
+        env:
+          IDS: ${{ join(fromJSON(needs.lista.outputs.ids), ' ') }}
+        run: |
+          # solo los de Blender: los demas videos del lote ya los dejo alli lote_semanal.yml (algunos partidos en trozos)
+          for id in $IDS; do cp nuevos/${id}_*.mp4 nuevos/${id}_*.json listos/ || true; done
+          cd listos && git config user.name "shorts-bot" && git config user.email "shorts-bot@users.noreply.github.com"
+          git add -A && git commit -qm "Lote semanal: videos en Blender" || true
+          git pull --rebase -q && git push
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install -q google-api-python-client google-auth
+      - name: Subir hasta el tope de cuota
+        run: python3 motor/lote.py subir
+      - name: Guardar estado
+        if: always()
+        run: |
+          git config user.name "shorts-bot" && git config user.email "shorts-bot@users.noreply.github.com"
+          git add lote/plan.json estado.json && git commit -m "Lote: subidas de los videos en Blender" || true
+          git pull --rebase -q && git push
