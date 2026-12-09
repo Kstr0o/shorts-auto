@@ -4,49 +4,47 @@ Busquedas en YouTube: 30 (unas 3030 unidades de cuota).
 
 | id | veredicto | titulo | por que |
 |---|---|---|---|
-| ysi157 | unico | ¿Y si te desmayaras cada vez que te ríes? 😂 / What if you collapsed every time you laughed? 😂 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ysi158 | unico | ¿Y si se te pudiera romper el corazón de verdad? 💔 / What if your heart could literally break? 💔 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ysi159 | unico | ¿Y si siguieras mareado meses después de bajar de un barco? 🚢 / What if you stayed seasick for months after getting off a boat? 🚢 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ysi160 | cubierto | ¿Y si cada palabra te supiera a algo? 👅 / What if every word had a taste? 👅 | es: 2 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 6 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano |
-| ysi161 | cubierto | ¿Y si el cielo de tu ciudad se volviera naranja por el polvo del Sáhara? 🟠 / What if Saharan dust turned your sky orange? 🟠 | es: 2 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 10 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ysi162 | unico | ¿Y si te quedaras ciego de un ojo por mirar el móvil en la cama? 📱 / What if your phone in bed made you blind in one eye? 📱 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ysi163 | cubierto | ¿Y si te diera alergia el agua? 💧 / What if you were allergic to water? 💧 | es: 6 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 11 casi iguales en el top 25, 2 con mas de 100,000 vistas este ano |
-| ysi164 | unico | ¿Y si tu pelo se volviera blanco en pocas semanas? 🤍 / What if your hair turned white in a few weeks? 🤍 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ysi171 | cubierto | Why did a tick make people allergic to steak? 🥩 / ¿Por qué una garrapata hace que la gente tenga alergia a la carne? 🥩 | en: 1 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; es: 6 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ysi172 | cubierto | Why do stray dogs in Moscow ride the subway? 🐕 / ¿Por qué los perros callejeros de Moscú viajan en metro? 🐕 | en: 11 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; es: 7 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ysi173 | cubierto | Why did birds build nests out of anti-bird spikes? 🐦 / ¿Por qué unos pájaros hicieron nidos con pinchos antipájaros? 🐦 | en: 11 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ysi174 | cubierto | Why did a beaver cut a whole town's internet? 🦫 / ¿Por qué un castor dejó sin internet a un pueblo entero? 🦫 | en: 4 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; es: 1 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ysi175 | cubierto | Why did squirrels shut down the stock market? 🐿️ / ¿Por qué unas ardillas pararon la bolsa? 🐿️ | en: 11 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; es: 1 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ysi176 | cubierto | Why did jellyfish shut down a nuclear power plant? 🪼 / ¿Por qué unas medusas apagaron una central nuclear? 🪼 | en: 21 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; es: 8 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ysi177 | cubierto | Why did an octopus escape its aquarium through a drain? 🐙 / ¿Por qué un pulpo escapó de su acuario por un desagüe? 🐙 | en: 13 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; es: 13 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano |
+| ysi165 | cubierto | ¿Y si durmieras 20 horas al día durante semanas? 😴 / What if you slept 20 hours a day for weeks? 😴 | es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi166 | cubierto | ¿Y si pudieras escribir pero no leer lo que escribes? ✍️ / What if you could write but not read what you wrote? ✍️ | es: 1 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 8 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi167 | unico | ¿Y si oyeras tu corazón dentro del oído todo el día? 👂 / What if you heard your heartbeat in your ear all day? 👂 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi168 | cubierto | ¿Y si no pudieras sentir miedo? 😐 / What if you couldn't feel fear? 😐 | es: 2 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 11 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi169 | unico | ¿Y si dejaras de sudar para siempre? 🥵 / What if you stopped sweating forever? 🥵 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi170 | unico | ¿Y si repitieras la misma pregunta cada pocos minutos? 🔁 / What if you asked the same question every few minutes? 🔁 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi178 | unico | What if an otter stole your surfboard mid-wave? 🦦 / ¿Y si una nutria te robara la tabla en plena ola? 🦦 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi179 | cubierto | What if an orangutan knew which plant heals a wound? 🦧 / ¿Y si un orangután supiera qué planta cura una herida? 🦧 | en: 13 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano; es: 8 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi180 | cubierto | What if a fish could pick your face out of 44 strangers? 🐟 / ¿Y si un pez distinguiera tu cara entre 44 desconocidos? 🐟 | en: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi181 | unico | What if the birds on your street learned to open your trash can? 🦜 / ¿Y si los pájaros de tu calle aprendieran a abrir tu cubo de basura? 🦜 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi182 | cubierto | What if you cut off a whole country's internet with a shovel? ⛏️ / ¿Y si dejaras sin internet a un país entero con una pala? ⛏️ | en: 6 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; es: 2 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi183 | cubierto | What if your oven clock lost 6 minutes because of two countries arguing? ⏰ / ¿Y si el reloj de tu horno perdiera 6 minutos por una pelea entre dos países? ⏰ | en: 5 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi184 | cubierto | What if crows used your car to crack their nuts? 🐦‍⬛ / ¿Y si los cuervos usaran tu coche para partir nueces? 🐦‍⬛ | en: 20 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi185 | cubierto | What if a fence of beehives could stop an elephant? 🐝 / ¿Y si una valla de colmenas pudiera parar a un elefante? 🐝 | en: 5 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; es: 1 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi186 | cubierto | What if a single penny changed the time on Big Ben? 🪙 / ¿Y si una sola moneda cambiara la hora del Big Ben? 🪙 | en: 9 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano; es: 17 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
 
 ## Lo que YouTube autocompleta (lo que la gente busca de verdad)
 Usalo para el titulo: mejor si contiene una de estas frases tal cual (sin cambiar el nicho).
 
-- ysi157 (es): desmayo gracioso
-- ysi157 (en): collapse funny
-- ysi158 (en): broken heart syndrome | broken heart syndrome explained | broken heart syndrome symptoms | broken heart syndrome treatment | broken heart syndrome green day | broken heart syndrome death | broken heart syndrome facts | broken heart syndrome song | broken heart syndrome ted ed | broken heart syndrome echo
-- ysi159 (es): como evitar mareos en un barco | mareo en barco
-- ysi160 (es): respiro palabras que saben solamente a musica | palabras que suenan igual | palabras que no conocias
-- ysi160 (en): words that are hard to spell | words that end with th
-- ysi161 (es): cielo naranja | cielo noche azul
-- ysi161 (en): saharan dust | saharan dust explained | saharan dust texas
-- ysi162 (en): phone blindness one eye | phone blindness one eye only | phone blindness one eye icd 10
-- ysi163 (es): alergia al agua | alergia al aguacate | alergia al agua fria | alergia al agua de mar | personas con alergia al agua | existe la alergia al agua | alergia por el calor
-- ysi163 (en): allergic to water animated | allergic to water (remastered after 20+ million views) | allergic to water animated story | allergic to water sml | allergic to water school | allergic to water | allergic to water my story animated | allergic to water share my story | allergic to water msa | allergic to water ani difranco
-- ysi164 (es): pelo blanco | pelo blanco en casa | pelo blanco hombre
-- ysi164 (en): hair turned white overnight
-- ysi171 (en): tick meat allergy symptoms | tick meat allergy | tick bite meat allergy | tick bite red meat allergy | lone star tick meat allergy | new tick meat allergy | tick disease meat allergy | lone star tick meat allergy treatment | tick bite causes meat allergy
-- ysi171 (es): garrapata alergia a la carne | garrapata que da alergia a la carne | alergia a la carne | alergia a la carne roja
-- ysi172 (en): moscow subway dogs | moscow metro dogs | moscow dogs ride subway | moscow subway tour | moscow stray dogs subway
-- ysi172 (es): el metro de san petersburgo | el metro de moscú
-- ysi173 (en): birds nest anti bird spikes | birds nest anti bird spikes home depot
-- ysi173 (es): nido para golondrinas
-- ysi174 (en): beaver damming | beaver problem | beaver inside | beavers news
-- ysi174 (es): castoro folagor | casa de castor ark fjordur
-- ysi175 (en): squirrel scam
-- ysi175 (es): ardilla cafe | ardilla tiradera
-- ysi176 (en): jellyfish nuclear power plant | nuclear power plant shutdown
-- ysi176 (es): medusa atmosferica
-- ysi177 (en): octopus escapes aquarium tank | octopus escaping from aquarium
-- ysi177 (es): pulpo escapando de un acuario | pulpo en un acuario
+- ysi165 (es): dormir 5 horas al dia | dormir 4 horas al dia | dormir 3 horas al dia | dormir 24 horas seguidas
+- ysi165 (en): sleeping 20 hours a day | sleeping 15 hours a day
+- ysi166 (es): escribir leer
+- ysi166 (en): i can't read i can't write but that doesn't really matter | can't read or write
+- ysi167 (en): hear heartbeat in ear | hearing heartbeat in ear when lying down | can hear heartbeat in ear
+- ysi168 (es): no sentir miedo | como no sentir miedo a nada | oracion para no sentir miedo | musica para no sentir miedo | meditacion para no sentir miedo | salmo para no sentir miedo | alabanzas para no sentir miedo | canciones para no sentir miedo | frecuencia para no sentir miedo | como hacer para no sentir miedo
+- ysi168 (en): the girl who can't feel fear part 2 | woman who can't feel pain
+- ysi169 (es): no puedes pararme | no tengo energia | no poder respirar | no poder no es por fuerza
+- ysi169 (en): can't sweat | can sweating help you lose weight | can sweating make your skin fair | can sweat cause acne | can sweat cause hair fall | can sweating make your skin clear | can sweatcoin be converted to cash | can sweating make you live longer | can you sweat out alcohol | keith sweat can it be
+- ysi170 (en): transient global amnesia | transient global amnesia video | transient global amnesia causes | transient global amnesia episode | transient global amnesia (tga) | transient global amnesia patient | transient global amnesia stephenvlog | transient global amnesia malayalam | transient global amnesia in hindi | transient global amnesia tamil
+- ysi178 (en): otter stealing surfboard
+- ysi179 (en): overgrown orangutan | orangutan medicine
+- ysi179 (es): orangutan y humano | orangután caminando
+- ysi180 (en): fishes with human faces | fish interacting with humans
+- ysi180 (es): pez frenton | pez boqueando | pez cara azul
+- ysi181 (en): cockatoos opening trash bins | cockatoos opening wheelie bins | cockatoo bin
+- ysi181 (es): cacatua tirando cosas | cacatua papillera | cacatua poniendo huevos | cubos de basura | cacatua mascota
+- ysi182 (en): woman cut in two
+- ysi183 (en): europe in 2 minutes
+- ysi183 (es): reloj europa | relojes españa
+- ysi184 (en): crows used cars to crack nuts
+- ysi184 (es): cuanto cuesta un cuervo
+- ysi185 (en): bee fences for elephants | beehive electric fence | beehive fence
+- ysi185 (es): platicero oreja de elefante | planta trompa de elefante | orquidea oreja de elefante
+- ysi186 (es): big ben curiosidades
