@@ -1,0 +1,342 @@
+{
+ "n": 159,
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "titulo": {
+  "es": "¿Y si siguieras mareado meses después de bajar de un barco? 🚢"
+ },
+ "descripcion": {
+  "es": "El mal de desembarco es real: tras un viaje en barco, algunas personas siguen sintiendo el vaivén durante meses.\n\nVídeo divulgativo.\n\n#curiosidades #cerebro"
+ },
+ "tags": {
+  "es": [
+   "mal de desembarco",
+   "mareo después de un crucero",
+   "mareo",
+   "curiosidades"
+  ]
+ },
+ "originalidad": "Lo cuenta pisando tierra firme que se mueve y con el detalle de que en coche se encuentran mejor.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Bajas del barco y el suelo sigue moviéndose.",
+   "El crucero acabó. El mareo no."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🚢",
+     "x": 800,
+     "y": 950,
+     "tam": 180,
+     "anim": "tiembla"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "SIGUE MOVIÉNDOSE"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si siguieras mareado meses después de bajar de un barco?"
+   },
+   "destacar": {
+    "es": [
+     "mareado",
+     "barco?"
+    ]
+   },
+   "dibujo": "El prota en el puerto mirando el barco del que acaba de bajar."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🌊",
+     "x": 780,
+     "y": 1250,
+     "tam": 150,
+     "anim": "tiembla"
+    }
+   ],
+   "texto": {
+    "es": "Bajas de un crucero. Pisas tierra firme. Y el suelo sigue meciéndose."
+   },
+   "destacar": {
+    "es": [
+     "tierra",
+     "meciéndose."
+    ]
+   },
+   "dibujo": "El prota en la calle con los brazos abiertos, como si el suelo fuera una ola."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "triste"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 1,
+      "a": 365,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 800,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Lo normal es que se pase en un día. Pero a algunas personas les dura meses. O años."
+   },
+   "destacar": {
+    "es": [
+     "día.",
+     "años."
+    ]
+   },
+   "dibujo": "El prota en el sofá mareado mientras un contador de días sube."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 330,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🧠",
+     "x": 760,
+     "y": 880,
+     "tam": 180,
+     "anim": "late"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "MAL DE DESEMBARCO"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "rojo"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿TE HA PASADO?"
+     },
+     "y": 1540,
+     "tam": 60,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Su nombre: mal de desembarco. Tu cerebro se acostumbró al vaivén y no sabe dejarlo."
+   },
+   "destacar": {
+    "es": [
+     "desembarco.",
+     "vaivén"
+    ]
+   },
+   "dibujo": "El prota señala un cerebro que se balancea."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "coche",
+     "x": 700,
+     "y": 1250
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 330,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "sonrie"
+    }
+   ],
+   "texto": {
+    "es": "Lo más raro: en el coche, en marcha, se encuentran mejor. Al pararse, vuelve el mareo."
+   },
+   "destacar": {
+    "es": [
+     "coche",
+     "mareo."
+    ]
+   },
+   "dibujo": "El prota tranquilo junto a un coche en marcha."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🧠",
+     "x": 330,
+     "y": 800,
+     "tam": 110,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "💡",
+     "x": 800,
+     "y": 800,
+     "tam": 130,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "👁️",
+     "x": 800,
+     "y": 1000,
+     "tam": 110,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "Hay terapias que reeducan al cerebro moviendo la cabeza mientras miras luces."
+   },
+   "destacar": {
+    "es": [
+     "terapias",
+     "luces."
+    ]
+   },
+   "dibujo": "El prota mueve la cabeza delante de luces en el hospital."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "🚢",
+     "x": 800,
+     "y": 950,
+     "tam": 170,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "Hasta que un día el suelo deja de moverse, y bajar de un barco vuelve a ser solo bajar de un barco."
+   },
+   "destacar": {
+    "es": [
+     "suelo",
+     "barco."
+    ]
+   },
+   "dibujo": "El prota en el puerto, quieto y feliz, con el barco detrás."
+  }
+ ]
+}

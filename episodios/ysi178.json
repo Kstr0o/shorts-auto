@@ -1,0 +1,334 @@
+{
+ "n": 178,
+ "serie": "ysi",
+ "idiomas": [
+  "en"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "humor",
+ "musica": "jugueton",
+ "titulo": {
+  "en": "What if an otter stole your surfboard mid-wave? 🦦"
+ },
+ "descripcion": {
+  "en": "In 2023 a sea otter known as 841 kept climbing onto surfers' boards in Santa Cruz, California. Wildlife officials chased her for weeks.\n\nScience explainer.\n\n#science #animals"
+ },
+ "tags": {
+  "en": [
+   "otter stealing surfboards",
+   "otter 841",
+   "santa cruz otter",
+   "sea otter"
+  ]
+ },
+ "originalidad": "Told from the surfer's board, with the real otter 841 story and why she may have done it.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "You paddle out. An otter climbs on.",
+   "A 20 kilo otter wants your board."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🦦",
+     "x": 780,
+     "y": 1050,
+     "tam": 170,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "🏄",
+     "x": 780,
+     "y": 1250,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "SHE WANTS IT"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "What if an otter stole your surfboard mid-wave?"
+   },
+   "destacar": {
+    "en": [
+     "otter",
+     "surfboard"
+    ]
+   },
+   "dibujo": "The prota on the beach as an otter climbs onto a surfboard."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "🦦",
+     "x": 540,
+     "y": 950,
+     "tam": 200,
+     "anim": "bote"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "en": "SANTA CRUZ · 2023"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "rojo"
+    }
+   ],
+   "texto": {
+    "en": "In 2023, in Santa Cruz, California, a sea otter kept doing exactly that."
+   },
+   "destacar": {
+    "en": [
+     "2023",
+     "otter"
+    ]
+   },
+   "dibujo": "An otter riding a surfboard on the waves."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🦦",
+     "x": 800,
+     "y": 1000,
+     "tam": 160,
+     "anim": "tiembla"
+    },
+    {
+     "t": "golpe",
+     "x": 800,
+     "y": 900,
+     "r": 50
+    }
+   ],
+   "texto": {
+    "en": "She swam up, climbed on, and bit the board until the surfer gave up and swam away."
+   },
+   "destacar": {
+    "en": [
+     "climbed",
+     "bit"
+    ]
+   },
+   "dibujo": "The prota holding the board while the otter bites it."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "tarde"
+    },
+    {
+     "t": "persona",
+     "x": 700,
+     "y": 1400,
+     "color": "blanco"
+    },
+    {
+     "t": "objeto",
+     "e": "🦦",
+     "x": 420,
+     "y": 1050,
+     "tam": 150,
+     "anim": "bote"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "WOULD YOU GIVE IT UP?"
+     },
+     "y": 1540,
+     "tam": 58,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "en": "Wildlife officers spent weeks trying to catch her. She kept escaping."
+   },
+   "destacar": {
+    "en": [
+     "weeks",
+     "escaping."
+    ]
+   },
+   "dibujo": "A wildlife officer with a net chasing the otter along the shore."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "tarde"
+    },
+    {
+     "t": "objeto",
+     "e": "🦦",
+     "x": 540,
+     "y": 950,
+     "tam": 180,
+     "anim": "quieto"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "en": "OTTER 841"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "amarillo"
+    }
+   ],
+   "texto": {
+    "en": "She was known only by her number: eight four one."
+   },
+   "destacar": {
+    "en": [
+     "number",
+     "one."
+    ]
+   },
+   "dibujo": "The otter with a tag that says 841."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "🧪",
+     "x": 420,
+     "y": 900,
+     "tam": 150,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "🍼",
+     "x": 760,
+     "y": 900,
+     "tam": 140,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "en": "Scientists think hormones from her pregnancy made her aggressive. That summer, she had a pup."
+   },
+   "destacar": {
+    "en": [
+     "hormones",
+     "pup."
+    ]
+   },
+   "dibujo": "A hormone tube next to a baby bottle."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "🦦",
+     "x": 780,
+     "y": 1050,
+     "tam": 160,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "🏄",
+     "x": 780,
+     "y": 1250,
+     "tam": 140,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "en": "So if you surf in Santa Cruz, check your board twice. An otter might steal it mid-wave."
+   },
+   "destacar": {
+    "en": [
+     "twice.",
+     "mid-wave."
+    ]
+   },
+   "dibujo": "The prota on the beach looks at the otter climbing on the board again."
+  }
+ ]
+}

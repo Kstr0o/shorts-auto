@@ -1,0 +1,331 @@
+{
+ "n": 164,
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "misterio",
+ "titulo": {
+  "es": "¿Y si tu pelo se volviera blanco en pocas semanas? 🤍"
+ },
+ "descripcion": {
+  "es": "El estrés puede agotar las células que dan color al pelo: lo probaron en ratones en 2020, y en personas algunas canas volvieron a oscurecerse.\n\nVídeo divulgativo.\n\n#curiosidades #ciencia"
+ },
+ "tags": {
+  "es": [
+   "pelo blanco de golpe",
+   "canas por estrés",
+   "síndrome de María Antonieta",
+   "curiosidades"
+  ]
+ },
+ "originalidad": "Junta la leyenda de María Antonieta con los experimentos de 2020 y 2021 sobre estrés y color del pelo.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Te miras al espejo y estás canoso.",
+   "El estrés te deja el pelo blanco."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "bano",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🤍",
+     "x": 800,
+     "y": 820,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "BLANCO DE GOLPE"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si tu pelo se volviera blanco en pocas semanas?"
+   },
+   "destacar": {
+    "es": [
+     "blanco",
+     "semanas?"
+    ]
+   },
+   "dibujo": "El prota frente al espejo del baño tocándose el pelo."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "bano",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#e8e8e8",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🪞",
+     "x": 800,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "Te miras al espejo y, donde había pelo oscuro, ahora hay canas. Muchas."
+   },
+   "destacar": {
+    "es": [
+     "espejo",
+     "canas."
+    ]
+   },
+   "dibujo": "El prota con el pelo blanco mirándose al espejo."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "tarde"
+    },
+    {
+     "t": "objeto",
+     "e": "👑",
+     "x": 760,
+     "y": 850,
+     "tam": 160,
+     "anim": "flota"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "LEYENDA"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "amarillo"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#e8e8e8",
+     "x": 330,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    }
+   ],
+   "texto": {
+    "es": "La leyenda dice que a María Antonieta le pasó la noche antes de morir."
+   },
+   "destacar": {
+    "es": [
+     "leyenda",
+     "María"
+    ]
+   },
+   "dibujo": "El prota señala una corona que flota."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "🐭",
+     "x": 540,
+     "y": 900,
+     "tam": 170,
+     "anim": "bote"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "2020"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "rojo"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿YA TIENES ALGUNA CANA?"
+     },
+     "y": 1540,
+     "tam": 58,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "En 2020 lo probaron en ratones: el estrés agota las células que dan color al pelo."
+   },
+   "destacar": {
+    "es": [
+     "ratones:",
+     "color"
+    ]
+   },
+   "dibujo": "Un ratón en el laboratorio cuyo pelo pasa de negro a blanco."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "🧠",
+     "x": 420,
+     "y": 850,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "senal",
+     "x1": 480,
+     "y1": 900,
+     "x2": 760,
+     "y2": 1100
+    },
+    {
+     "t": "objeto",
+     "e": "🤍",
+     "x": 780,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "es": "Los nervios del estrés vacían en días la reserva de color de cada pelo."
+   },
+   "destacar": {
+    "es": [
+     "nervios",
+     "color"
+    ]
+   },
+   "dibujo": "Una señal que va del cerebro a un pelo que se vuelve blanco."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "🎨",
+     "x": 800,
+     "y": 850,
+     "tam": 150,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "es": "Y en 2021 vieron algo más: en personas, algunas canas recuperaron el color al bajar el estrés."
+   },
+   "destacar": {
+    "es": [
+     "2021",
+     "color"
+    ]
+   },
+   "dibujo": "El prota tranquilo en el salón mientras su pelo recupera el color."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "bano",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🤍",
+     "x": 800,
+     "y": 820,
+     "tam": 140,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "es": "Así que tu pelo lleva la cuenta de tu estrés. Y a veces, se vuelve blanco en pocas semanas."
+   },
+   "destacar": {
+    "es": [
+     "estrés.",
+     "blanco"
+    ]
+   },
+   "dibujo": "El prota vuelve al espejo del baño, como al principio."
+  }
+ ]
+}

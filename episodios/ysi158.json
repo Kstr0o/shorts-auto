@@ -1,0 +1,350 @@
+{
+ "n": 158,
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "drama",
+ "musica": "triste",
+ "titulo": {
+  "es": "¿Y si se te pudiera romper el corazón de verdad? 💔"
+ },
+ "descripcion": {
+  "es": "El síndrome de takotsubo es real: una pena o un susto enorme deforma el corazón durante semanas.\n\nVídeo divulgativo.\n\n#curiosidades #corazón"
+ },
+ "tags": {
+  "es": [
+   "síndrome del corazón roto",
+   "takotsubo",
+   "corazón roto",
+   "curiosidades"
+  ]
+ },
+ "originalidad": "Explica la forma de vasija para pulpos que toma el corazón y que casi siempre se recompone.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Una mala noticia y te duele el pecho.",
+   "El corazón roto no es una metáfora."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "tripa",
+     "cara": "triste"
+    },
+    {
+     "t": "objeto",
+     "e": "❤️",
+     "x": 800,
+     "y": 860,
+     "tam": 170,
+     "anim": "late"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "CORAZÓN ROTO"
+     },
+     "y": 590,
+     "tam": 90,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si se te pudiera romper el corazón de verdad?"
+   },
+   "destacar": {
+    "es": [
+     "romper",
+     "verdad?"
+    ]
+   },
+   "dibujo": "El prota en su cuarto con la mano en el pecho y un corazón partido."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "📱",
+     "x": 800,
+     "y": 900,
+     "tam": 130,
+     "anim": "tiembla"
+    },
+    {
+     "t": "golpe",
+     "x": 540,
+     "y": 1050,
+     "r": 60
+    }
+   ],
+   "texto": {
+    "es": "Recibes la peor noticia de tu vida. Y te duele el pecho como en un infarto."
+   },
+   "destacar": {
+    "es": [
+     "noticia",
+     "infarto."
+    ]
+   },
+   "dibujo": "El prota lee el móvil y le duele el pecho."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 330,
+     "y": 1400,
+     "brazo": "tripa",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "❤️",
+     "x": 760,
+     "y": 880,
+     "tam": 180,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "es": "En el hospital, tus arterias están sanas. Pero tu corazón ha cambiado de forma."
+   },
+   "destacar": {
+    "es": [
+     "sanas.",
+     "forma."
+    ]
+   },
+   "dibujo": "El prota en el hospital junto a un corazón que late deformado."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "🏺",
+     "x": 420,
+     "y": 900,
+     "tam": 180,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🐙",
+     "x": 720,
+     "y": 900,
+     "tam": 150,
+     "anim": "flota"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿CREÍAS QUE ERA UNA METÁFORA?"
+     },
+     "y": 1540,
+     "tam": 54,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Se hincha por abajo como una vasija japonesa para cazar pulpos. Un takotsubo."
+   },
+   "destacar": {
+    "es": [
+     "vasija",
+     "takotsubo."
+    ]
+   },
+   "dibujo": "Una vasija de barro y un pulpo al lado, con la misma forma del corazón."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "❤️",
+     "x": 540,
+     "y": 1100,
+     "tam": 110,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "🧪",
+     "x": 760,
+     "y": 900,
+     "tam": 160,
+     "anim": "bote"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "JAPÓN · 1990"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "rojo"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 330,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    }
+   ],
+   "texto": {
+    "es": "Lo describieron en Japón en 1990. Una pena enorme inunda el corazón de hormonas del estrés."
+   },
+   "destacar": {
+    "es": [
+     "Japón",
+     "hormonas"
+    ]
+   },
+   "dibujo": "El prota señala un tubo de hormonas que cae sobre un corazón."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "❤️",
+     "x": 800,
+     "y": 880,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 4,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 1150,
+     "tam": 150,
+     "color": "verde",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Casi siempre se cura en unas semanas, y el corazón recupera su forma."
+   },
+   "destacar": {
+    "es": [
+     "semanas",
+     "forma."
+    ]
+   },
+   "dibujo": "El prota sonríe en el hospital y el corazón vuelve a su forma."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "tripa",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "❤️",
+     "x": 800,
+     "y": 860,
+     "tam": 160,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "es": "Así que sí: un disgusto puede romperte el corazón de verdad. Y casi siempre se recompone."
+   },
+   "destacar": {
+    "es": [
+     "romperte",
+     "recompone."
+    ]
+   },
+   "dibujo": "El prota vuelve a su cuarto con la mano en el pecho y un corazón con una tirita."
+  }
+ ]
+}

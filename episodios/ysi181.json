@@ -1,0 +1,349 @@
+{
+ "n": 181,
+ "serie": "ysi",
+ "idiomas": [
+  "en"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "energia",
+ "musica": "curioso",
+ "titulo": {
+  "en": "What if the birds on your street learned to open your trash can? 🦜"
+ },
+ "descripcion": {
+  "en": "In Sydney, cockatoos learned to flip open wheelie bins, and scientists watched the trick spread from 3 suburbs to 44.\n\nScience explainer.\n\n#science #animals"
+ },
+ "tags": {
+  "en": [
+   "cockatoos open bins",
+   "cockatoo bin lid",
+   "sydney cockatoos",
+   "bird culture"
+  ]
+ },
+ "originalidad": "Shows the trick spreading street by street like a fashion, and the arms race with the neighbors.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "A bird lifts your bin lid.",
+   "Your trash day is their buffet."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "🦜",
+     "x": 780,
+     "y": 900,
+     "tam": 170,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "🗑️",
+     "x": 780,
+     "y": 1150,
+     "tam": 160,
+     "anim": "tiembla"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 330,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "THEY LEARNED"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "What if the birds on your street learned to open your trash can?"
+   },
+   "destacar": {
+    "en": [
+     "birds",
+     "trash"
+    ]
+   },
+   "dibujo": "A cockatoo on a trash bin while the prota watches."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "🦜",
+     "x": 540,
+     "y": 900,
+     "tam": 180,
+     "anim": "gira"
+    },
+    {
+     "t": "objeto",
+     "e": "🗑️",
+     "x": 540,
+     "y": 1150,
+     "tam": 160,
+     "anim": "tiembla"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "en": "SYDNEY"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "rojo"
+    }
+   ],
+   "texto": {
+    "en": "In Sydney, cockatoos did. They lift the lid with their beak, walk it back, and flip it open."
+   },
+   "destacar": {
+    "en": [
+     "cockatoos",
+     "flip"
+    ]
+   },
+   "dibujo": "A cockatoo pushing a bin lid open with its beak."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "🦜",
+     "x": 420,
+     "y": 900,
+     "tam": 130,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "🦜",
+     "x": 660,
+     "y": 900,
+     "tam": 130,
+     "anim": "bote"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 3,
+      "a": 44,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 700,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "Scientists tracked the trick. In 2018 it was in three suburbs. A year later, forty four."
+   },
+   "destacar": {
+    "en": [
+     "three",
+     "forty"
+    ]
+   },
+   "dibujo": "Two cockatoos on bins and a counter going from 3 to 44."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "tarde"
+    },
+    {
+     "t": "objeto",
+     "e": "🦜",
+     "x": 540,
+     "y": 900,
+     "tam": 160,
+     "anim": "bote"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "WOULD YOU WIN THIS WAR?"
+     },
+     "y": 1540,
+     "tam": 58,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "en": "It spread like a fashion, bird to bird. And each neighborhood had its own style of opening."
+   },
+   "destacar": {
+    "en": [
+     "fashion",
+     "style"
+    ]
+   },
+   "dibujo": "Cockatoos in different streets opening bins in different ways."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🧱",
+     "x": 780,
+     "y": 1100,
+     "tam": 140,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🗑️",
+     "x": 780,
+     "y": 1250,
+     "tam": 140,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "en": "So people fought back: bricks on lids, shoes, rubber snakes."
+   },
+   "destacar": {
+    "en": [
+     "bricks",
+     "snakes."
+    ]
+   },
+   "dibujo": "The prota putting a brick on top of a bin lid."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "tarde"
+    },
+    {
+     "t": "objeto",
+     "e": "🦜",
+     "x": 780,
+     "y": 900,
+     "tam": 170,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "🧱",
+     "x": 780,
+     "y": 1150,
+     "tam": 120,
+     "anim": "tiembla"
+    }
+   ],
+   "texto": {
+    "en": "And the cockatoos learned to push the bricks off. Scientists call it an arms race."
+   },
+   "destacar": {
+    "en": [
+     "bricks",
+     "race."
+    ]
+   },
+   "dibujo": "A cockatoo pushing the brick off the lid."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "🦜",
+     "x": 780,
+     "y": 900,
+     "tam": 160,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "🗑️",
+     "x": 780,
+     "y": 1150,
+     "tam": 150,
+     "anim": "tiembla"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 330,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "sorpresa"
+    }
+   ],
+   "texto": {
+    "en": "So check your street. The birds might have learned to open your trash can."
+   },
+   "destacar": {
+    "en": [
+     "street.",
+     "trash"
+    ]
+   },
+   "dibujo": "The prota looks at a cockatoo on his bin again, like at the start."
+  }
+ ]
+}

@@ -1,0 +1,352 @@
+{
+ "n": 169,
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "energia",
+ "musica": "tension",
+ "titulo": {
+  "es": "¿Y si dejaras de sudar para siempre? 🥵"
+ },
+ "descripcion": {
+  "es": "La anhidrosis es real: sin sudor, el cuerpo no puede enfriarse y un día de calor se vuelve peligroso.\n\nVídeo divulgativo.\n\n#curiosidades #cuerpo"
+ },
+ "tags": {
+  "es": [
+   "no poder sudar",
+   "anhidrosis",
+   "golpe de calor",
+   "curiosidades"
+  ]
+ },
+ "originalidad": "Lo cuenta como un día de verano sin poder sudar y explica cómo se enfrían quienes lo tienen.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Hace calor y no sudas ni una gota.",
+   "Tu cuerpo olvida cómo enfriarse."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "sol",
+     "x": 820,
+     "y": 420
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "NI UNA GOTA"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si dejaras de sudar para siempre?"
+   },
+   "destacar": {
+    "es": [
+     "sudar",
+     "siempre?"
+    ]
+   },
+   "dibujo": "El prota en la calle a pleno sol sin una gota de sudor."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "sonrie"
+    },
+    {
+     "t": "sol",
+     "x": 820,
+     "y": 420
+    },
+    {
+     "t": "objeto",
+     "e": "💧",
+     "x": 800,
+     "y": 900,
+     "tam": 90,
+     "anim": "quieto"
+    },
+    {
+     "t": "olor",
+     "x": 700,
+     "y": 800,
+     "tachado": true
+    }
+   ],
+   "texto": {
+    "es": "Parece un chollo. Nada de manchas en la camiseta. Nada de olor."
+   },
+   "destacar": {
+    "es": [
+     "chollo.",
+     "olor."
+    ]
+   },
+   "dibujo": "El prota feliz en el parque con la camiseta seca."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "cuerpo",
+     "x": 540,
+     "y": 1000
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 3000000,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 700,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Pero tienes entre dos y cuatro millones de glándulas del sudor, y son tu aire acondicionado."
+   },
+   "destacar": {
+    "es": [
+     "millones",
+     "acondicionado."
+    ]
+   },
+   "dibujo": "Un cuerpo lleno de puntitos que son glándulas, con un contador enorme."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "miedo",
+     "suda": "si"
+    },
+    {
+     "t": "sol",
+     "x": 820,
+     "y": 420
+    },
+    {
+     "t": "objeto",
+     "e": "🌡️",
+     "x": 800,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿AGUANTARÍAS UN VERANO?"
+     },
+     "y": 1540,
+     "tam": 58,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Sin sudor, tu temperatura sube y sube. Un día de calor normal te puede dar un golpe de calor."
+   },
+   "destacar": {
+    "es": [
+     "temperatura",
+     "calor."
+    ]
+   },
+   "dibujo": "El prota mareado en la calle junto a un termómetro que sube."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 330,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "ANHIDROSIS"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "rojo"
+    },
+    {
+     "t": "objeto",
+     "e": "🧬",
+     "x": 760,
+     "y": 900,
+     "tam": 150,
+     "anim": "gira"
+    }
+   ],
+   "texto": {
+    "es": "Su nombre: anhidrosis. Algunos niños nacen así por un gen."
+   },
+   "destacar": {
+    "es": [
+     "anhidrosis.",
+     "gen."
+    ]
+   },
+   "dibujo": "El prota en el hospital junto a una hebra de ADN."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "💧",
+     "x": 620,
+     "y": 820,
+     "tam": 90,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "🧊",
+     "x": 800,
+     "y": 900,
+     "tam": 150,
+     "anim": "flota"
+    },
+    {
+     "t": "objeto",
+     "e": "🦺",
+     "x": 800,
+     "y": 1120,
+     "tam": 130,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "Por eso llevan chalecos con hielo y se mojan la ropa para que el agua haga de sudor."
+   },
+   "destacar": {
+    "es": [
+     "hielo",
+     "sudor."
+    ]
+   },
+   "dibujo": "El prota con un chaleco y hielo, mojándose la camiseta."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "seria"
+    },
+    {
+     "t": "sol",
+     "x": 820,
+     "y": 420
+    }
+   ],
+   "texto": {
+    "es": "Así que la próxima vez que sudes, dale las gracias. Imagina dejar de sudar para siempre."
+   },
+   "destacar": {
+    "es": [
+     "sudes",
+     "siempre."
+    ]
+   },
+   "dibujo": "El prota vuelve a la calle al sol, como al principio."
+  }
+ ]
+}

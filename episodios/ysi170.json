@@ -1,0 +1,347 @@
+{
+ "n": 170,
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "misterio",
+ "titulo": {
+  "es": "¿Y si repitieras la misma pregunta cada pocos minutos? 🔁"
+ },
+ "descripcion": {
+  "es": "La amnesia global transitoria es real: durante unas horas el cerebro deja de grabar recuerdos nuevos y la persona repite las mismas preguntas.\n\nVídeo divulgativo.\n\n#curiosidades #cerebro"
+ },
+ "tags": {
+  "es": [
+   "amnesia global transitoria",
+   "repetir la misma pregunta",
+   "memoria",
+   "curiosidades"
+  ]
+ },
+ "originalidad": "Lo cuenta desde la familia que oye la misma pregunta una y otra vez y explica que casi nunca se repite.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "¿Qué día es hoy? ¿Qué día es hoy?",
+   "Haces la misma pregunta veinte veces."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "❓",
+     "x": 800,
+     "y": 820,
+     "tam": 150,
+     "anim": "bote"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿QUÉ DÍA ES HOY?"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si repitieras la misma pregunta cada pocos minutos?"
+   },
+   "destacar": {
+    "es": [
+     "misma",
+     "minutos?"
+    ]
+   },
+   "dibujo": "El prota en la cocina con una interrogación encima de la cabeza."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "persona",
+     "x": 800,
+     "y": 1400,
+     "color": "amarillo"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 1,
+      "a": 20,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 800,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Qué hago aquí? Te lo explican. Dos minutos después, lo vuelves a preguntar. Veinte veces."
+   },
+   "destacar": {
+    "es": [
+     "explican.",
+     "Veinte"
+    ]
+   },
+   "dibujo": "El prota pregunta a un familiar mientras un contador de preguntas sube."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🪪",
+     "x": 800,
+     "y": 900,
+     "tam": 140,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "Sabes tu nombre, tu dirección, a tu familia. Pero no te queda nada de lo que pasó hace un rato."
+   },
+   "destacar": {
+    "es": [
+     "nombre",
+     "rato."
+    ]
+   },
+   "dibujo": "El prota sostiene su carnet de identidad, tranquilo pero perdido."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 330,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🧠",
+     "x": 760,
+     "y": 880,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "AMNESIA GLOBAL TRANSITORIA"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "rojo"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿CUÁNTAS VECES PREGUNTARÍAS?"
+     },
+     "y": 1540,
+     "tam": 56,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Su nombre: amnesia global transitoria. Durante unas horas, el cerebro deja de grabar."
+   },
+   "destacar": {
+    "es": [
+     "amnesia",
+     "grabar."
+    ]
+   },
+   "dibujo": "El prota en el hospital junto al nombre del problema."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "🧠",
+     "x": 540,
+     "y": 880,
+     "tam": 210,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "⏺️",
+     "x": 780,
+     "y": 700,
+     "tam": 110,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "💧",
+     "x": 330,
+     "y": 1150,
+     "tam": 100,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "es": "La parte que guarda recuerdos nuevos se apaga un rato. A veces, tras un esfuerzo o un baño de agua fría."
+   },
+   "destacar": {
+    "es": [
+     "recuerdos",
+     "fría."
+    ]
+   },
+   "dibujo": "Un cerebro con un botón de grabar tachado."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "sonrie"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 6,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 850,
+     "tam": 150,
+     "color": "verde",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Suele durar unas seis horas. Después todo vuelve, y casi nunca se repite."
+   },
+   "destacar": {
+    "es": [
+     "seis",
+     "repite."
+    ]
+   },
+   "dibujo": "El prota sonríe en el hospital mientras un contador llega a seis horas."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "❓",
+     "x": 800,
+     "y": 820,
+     "tam": 140,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "es": "Lo único que nunca recuerdas es ese rato, en el que repetías la misma pregunta cada pocos minutos."
+   },
+   "destacar": {
+    "es": [
+     "rato",
+     "minutos."
+    ]
+   },
+   "dibujo": "El prota vuelve a la cocina sonriendo, con una interrogación pequeña."
+  }
+ ]
+}

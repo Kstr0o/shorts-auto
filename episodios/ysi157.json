@@ -1,0 +1,323 @@
+{
+ "n": 157,
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "energia",
+ "musica": "jugueton",
+ "titulo": {
+  "es": "¿Y si te desmayaras cada vez que te ríes? 😂"
+ },
+ "descripcion": {
+  "es": "La cataplejía es real: una emoción fuerte, sobre todo la risa, apaga los músculos de golpe y la persona cae despierta.\n\nVídeo divulgativo.\n\n#curiosidades #cerebro"
+ },
+ "tags": {
+  "es": [
+   "cataplejía",
+   "narcolepsia",
+   "desmayarse al reír",
+   "curiosidades"
+  ]
+ },
+ "originalidad": "Lo cuenta con un chiste que te tumba y explica que sigues despierto y por qué falta la orexina.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Un chiste y tus piernas se apagan.",
+   "Reírte te tira al suelo."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "tripa",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "😂",
+     "x": 800,
+     "y": 860,
+     "tam": 160,
+     "anim": "bote"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "LA RISA TE TUMBA"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si te desmayaras cada vez que te ríes?"
+   },
+   "destacar": {
+    "es": [
+     "desmayaras",
+     "ríes?"
+    ]
+   },
+   "dibujo": "El prota en el salón doblado de risa."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "tripa",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🦵",
+     "x": 800,
+     "y": 1150,
+     "tam": 140,
+     "anim": "tiembla"
+    },
+    {
+     "t": "persona",
+     "x": 300,
+     "y": 1400,
+     "color": "amarillo"
+    }
+   ],
+   "texto": {
+    "es": "Te cuentan un chiste. Te ríes. Y de golpe no te sostienes."
+   },
+   "destacar": {
+    "es": [
+     "chiste.",
+     "golpe"
+    ]
+   },
+   "dibujo": "Un amigo cuenta un chiste y al prota le tiemblan las piernas."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1500,
+     "brazo": "abajo",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "👂",
+     "x": 780,
+     "y": 900,
+     "tam": 140,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "es": "Caes al suelo, pero sigues despierto. Lo oyes todo. No puedes moverte."
+   },
+   "destacar": {
+    "es": [
+     "despierto.",
+     "moverte."
+    ]
+   },
+   "dibujo": "El prota tirado en el suelo con los ojos abiertos y una oreja grande que escucha."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 330,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "CATAPLEJÍA"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "rojo"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿QUÉ TE HARÍA CAER A TI?"
+     },
+     "y": 1540,
+     "tam": 58,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Su nombre: cataplejía. Va con la narcolepsia, y la tienen unas pocas personas de cada diez mil."
+   },
+   "destacar": {
+    "es": [
+     "cataplejía.",
+     "narcolepsia",
+     ""
+    ]
+   },
+   "dibujo": "El prota en el hospital señala el nombre de la enfermedad."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "objeto",
+     "e": "🧠",
+     "x": 540,
+     "y": 880,
+     "tam": 220,
+     "anim": "late"
+    },
+    {
+     "t": "senal",
+     "x1": 380,
+     "y1": 1150,
+     "x2": 700,
+     "y2": 1150,
+     "corta": true
+    }
+   ],
+   "texto": {
+    "es": "A su cerebro le faltan las neuronas de la orexina, la sustancia que mantiene los músculos despiertos."
+   },
+   "destacar": {
+    "es": [
+     "neuronas",
+     "orexina",
+     ""
+    ]
+   },
+   "dibujo": "Un cerebro que late y una señal hacia los músculos que se corta."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "💤",
+     "x": 800,
+     "y": 820,
+     "tam": 140,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "es": "Una emoción fuerte le dispara la parálisis del sueño. Pero con los ojos abiertos."
+   },
+   "destacar": {
+    "es": [
+     "parálisis",
+     "abiertos."
+    ]
+   },
+   "dibujo": "El prota quieto como dormido pero con los ojos abiertos."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "😂",
+     "x": 800,
+     "y": 860,
+     "tam": 150,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "es": "Al rato se levanta como si nada. Hasta el siguiente chiste, cuando vuelve a reírse."
+   },
+   "destacar": {
+    "es": [
+     "levanta",
+     "reírse."
+    ]
+   },
+   "dibujo": "El prota se levanta del suelo y vuelve a reír, como al principio."
+  }
+ ]
+}

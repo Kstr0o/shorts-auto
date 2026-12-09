@@ -1,0 +1,340 @@
+{
+ "n": 162,
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "misterio",
+ "titulo": {
+  "es": "¿Y si te quedaras ciego de un ojo por mirar el móvil en la cama? 📱"
+ },
+ "descripcion": {
+  "es": "En 2016 dos mujeres creyeron que se quedaban ciegas de un ojo. Era por mirar el móvil tumbadas de lado.\n\nVídeo divulgativo.\n\n#curiosidades #ojos"
+ },
+ "tags": {
+  "es": [
+   "ceguera del móvil",
+   "móvil a oscuras",
+   "ojos",
+   "curiosidades"
+  ]
+ },
+ "originalidad": "Explica que cada ojo se acostumbra a una luz distinta cuando miras el móvil tumbado de lado.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Apagas el móvil y un ojo no ve.",
+   "Tu almohada tapa un ojo y el móvil ciega el otro."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "seria",
+     "lleva": "📱"
+    },
+    {
+     "t": "objeto",
+     "e": "👁️",
+     "x": 800,
+     "y": 820,
+     "tam": 130,
+     "anim": "late"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "UN OJO A OSCURAS"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si te quedaras ciego de un ojo por mirar el móvil en la cama?"
+   },
+   "destacar": {
+    "es": [
+     "ciego",
+     "cama?"
+    ]
+   },
+   "dibujo": "El prota tumbado en la cama de noche mirando el móvil."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "normal",
+     "lleva": "📱"
+    },
+    {
+     "t": "objeto",
+     "e": "🛏️",
+     "x": 780,
+     "y": 1150,
+     "tam": 150,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "Estás tumbado de lado. Un ojo, contra la almohada. El otro, mirando la pantalla."
+   },
+   "destacar": {
+    "es": [
+     "almohada.",
+     "pantalla."
+    ]
+   },
+   "dibujo": "El prota de lado en la almohada con un ojo tapado."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "miedo",
+     "lleva": "📱"
+    },
+    {
+     "t": "objeto",
+     "e": "👁️",
+     "x": 800,
+     "y": 850,
+     "tam": 140,
+     "anim": "tiembla"
+    }
+   ],
+   "texto": {
+    "es": "Apagas el móvil y, de repente, por ese ojo no ves nada."
+   },
+   "destacar": {
+    "es": [
+     "Apagas",
+     "nada."
+    ]
+   },
+   "dibujo": "El prota se toca la cara asustado con el cuarto a oscuras."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 330,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "2016"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "rojo"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿DE QUÉ LADO TE TUMBAS?"
+     },
+     "y": 1540,
+     "tam": 58,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Pasó de verdad. En 2016, dos mujeres fueron al médico asustadas por lo mismo."
+   },
+   "destacar": {
+    "es": [
+     "verdad.",
+     "médico"
+    ]
+   },
+   "dibujo": "El prota en el hospital con un médico."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "noche"
+    },
+    {
+     "t": "objeto",
+     "e": "💡",
+     "x": 380,
+     "y": 880,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "🌑",
+     "x": 700,
+     "y": 880,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "👁️",
+     "x": 380,
+     "y": 1100,
+     "tam": 110,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "👁️",
+     "x": 700,
+     "y": 1100,
+     "tam": 110,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "El ojo de la pantalla se había acostumbrado a la luz. El de la almohada, a la oscuridad."
+   },
+   "destacar": {
+    "es": [
+     "luz.",
+     "oscuridad."
+    ]
+   },
+   "dibujo": "Dos ojos: uno bajo una bombilla y otro bajo una luna oscura."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "seria"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 15,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 820,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Al apagar, el ojo deslumbrado tarda hasta quince minutos en volver a ver."
+   },
+   "destacar": {
+    "es": [
+     "deslumbrado",
+     "quince"
+    ]
+   },
+   "dibujo": "El prota espera en la cama mientras un contador llega a 15 minutos."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "sonrie",
+     "lleva": "📱"
+    },
+    {
+     "t": "objeto",
+     "e": "👁️",
+     "x": 800,
+     "y": 820,
+     "tam": 120,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "es": "No es grave. Solo dos ojos acostumbrados a cosas distintas en la misma cama."
+   },
+   "destacar": {
+    "es": [
+     "grave.",
+     "cama."
+    ]
+   },
+   "dibujo": "El prota vuelve a mirar el móvil en la cama, como al principio."
+  }
+ ]
+}

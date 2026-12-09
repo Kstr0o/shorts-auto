@@ -1,0 +1,347 @@
+{
+ "n": 167,
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "misterio",
+ "titulo": {
+  "es": "¿Y si oyeras tu corazón dentro del oído todo el día? 👂"
+ },
+ "descripcion": {
+  "es": "El acúfeno pulsátil es real: un zumbido que va al ritmo de tu corazón porque el oído oye pasar la sangre.\n\nVídeo divulgativo.\n\n#curiosidades #cuerpo"
+ },
+ "tags": {
+  "es": [
+   "acúfeno pulsátil",
+   "oír el corazón en el oído",
+   "zumbido en el oído",
+   "curiosidades"
+  ]
+ },
+ "originalidad": "Lo cuenta como un día oyendo tu propio pulso y explica que a veces el médico también lo oye.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Tu oído late al ritmo de tu corazón.",
+   "Oyes tu propia sangre pasar."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "👂",
+     "x": 800,
+     "y": 850,
+     "tam": 160,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "❤️",
+     "x": 800,
+     "y": 1100,
+     "tam": 110,
+     "anim": "late"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "TU PULSO SUENA"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si oyeras tu corazón dentro del oído todo el día?"
+   },
+   "destacar": {
+    "es": [
+     "corazón",
+     "oído"
+    ]
+   },
+   "dibujo": "El prota en la cama tapándose una oreja que late."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "❤️",
+     "x": 780,
+     "y": 900,
+     "tam": 140,
+     "anim": "late"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 72,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 700,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Fuuu, fuuu, fuuu. Setenta y dos veces por minuto. Justo al ritmo de tu pulso."
+   },
+   "destacar": {
+    "es": [
+     "Setenta",
+     "pulso."
+    ]
+   },
+   "dibujo": "Un corazón que late y un contador de latidos junto a la oreja del prota."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "oficina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "triste"
+    },
+    {
+     "t": "objeto",
+     "e": "👂",
+     "x": 800,
+     "y": 850,
+     "tam": 140,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "es": "En silencio es peor: en la biblioteca, en la cama, en una reunión."
+   },
+   "destacar": {
+    "es": [
+     "silencio",
+     "reunión."
+    ]
+   },
+   "dibujo": "El prota en la oficina en silencio, con la oreja latiendo."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 330,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "ACÚFENO PULSÁTIL"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "rojo"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿LO HAS OÍDO ALGUNA VEZ?"
+     },
+     "y": 1540,
+     "tam": 58,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Su nombre: acúfeno pulsátil. Tu oído está oyendo la sangre pasar cerca de él."
+   },
+   "destacar": {
+    "es": [
+     "pulsátil.",
+     "sangre"
+    ]
+   },
+   "dibujo": "El prota en el hospital señala el nombre junto a una oreja."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "cuerpo",
+     "x": 540,
+     "y": 1000
+    },
+    {
+     "t": "objeto",
+     "e": "🩸",
+     "x": 700,
+     "y": 700,
+     "tam": 110,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "es": "Puede pasar si la sangre va más rápido o roza algo estrecho junto al oído."
+   },
+   "destacar": {
+    "es": [
+     "sangre",
+     "estrecho"
+    ]
+   },
+   "dibujo": "Un cuerpo con la sangre corriendo hacia la oreja."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "persona",
+     "x": 800,
+     "y": 1400,
+     "color": "blanco"
+    },
+    {
+     "t": "objeto",
+     "e": "🩺",
+     "x": 700,
+     "y": 900,
+     "tam": 130,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "Y a veces es tan fuerte que el médico también lo oye, con el fonendo pegado a tu cabeza."
+   },
+   "destacar": {
+    "es": [
+     "médico",
+     "fonendo"
+    ]
+   },
+   "dibujo": "Un médico escucha con el fonendo la cabeza del prota."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "👂",
+     "x": 800,
+     "y": 850,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "❤️",
+     "x": 800,
+     "y": 1080,
+     "tam": 100,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "es": "Muchas veces tiene arreglo. Pero hasta entonces, sigues oyendo tu corazón dentro del oído."
+   },
+   "destacar": {
+    "es": [
+     "arreglo.",
+     "oído."
+    ]
+   },
+   "dibujo": "El prota vuelve a la cama tapándose la oreja, como al principio."
+  }
+ ]
+}
