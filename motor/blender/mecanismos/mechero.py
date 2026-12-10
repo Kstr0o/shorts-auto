@@ -42,7 +42,7 @@ class Mecanismo(Maqueta):
         caja('butano', -0.55, 0.55, -0.25, 0.25, 0.05, 1.3, mat('butano_m', (0.75, 0.85, 1.0), 0, 0.1, alfa=0.45))
         caja('capuchon', -0.62, 0.62, -0.32, 0.32, ZT, ZT + 0.06, M['acero'])
         for s in (-1, 1):
-            caja(f'guarda{s}', -0.62, 0.62, s * 0.32 - 0.02, s * 0.32 + 0.02, ZT, ZT + 0.75, M['acero'])
+            self.carcasa(caja(f'guarda{s}', -0.62, 0.62, s * 0.32 - 0.02, s * 0.32 + 0.02, ZT, ZT + 0.75, M['acero']))
         self.rue = cil('ruedecilla', 0.2, 0.18, (0, 0, 0), (math.pi / 2, 0, 0), M['acero'])
         self.rue.location = RU
         for k in range(12):

@@ -52,6 +52,7 @@ class Mecanismo(Maqueta):
     }
     CENTRO = (0, 0, 0)
     TAM = 2.2
+    ALEJA = 1.2
 
     def construir(self, opc):
         M = self.M
@@ -108,11 +109,11 @@ class Mecanismo(Maqueta):
 
     def plano(self, a, p, q, t):
         if a == 'rotor':
-            return lerp(V(0.9, -3.0, 0.9), V(0.7, -2.6, 0.7), q), V(0, 0, 0), 45
+            return lerp(V(1.2, -5.0, 1.2), V(1.0, -4.4, 1.0), q), V(0, 0, 0), 45
         if a == 'de_cerca':
-            return lerp(V(2.2, -2.8, 1.4), V(1.9, -2.4, 1.2), q), V(1.2, 0, 0.3), 45
+            return lerp(V(3.2, -5.6, 2.5), V(2.8, -4.8, 2.1), q), V(1.2, 0, 0.3), 45
         if a in ('explosion', 'compresion'):
-            return lerp(V(2.4, -4.4, 0.6), V(2.0, -4.0, 0.5), q), V(0.8, 0, 0), 45
+            return lerp(V(3.2, -6.6, 0.9), V(2.8, -6.0, 0.8), q), V(0.8, 0, 0), 45
         if a in ('admision', 'escape'):
-            return lerp(V(-2.6, -4.4, 0.6), V(-2.2, -4.0, 0.5), q), V(-1.0, 0, 0), 45
+            return lerp(V(-3.4, -6.6, 0.9), V(-3.0, -6.0, 0.8), q), V(-1.0, 0, 0), 45
         return None

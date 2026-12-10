@@ -32,7 +32,7 @@ class Mecanismo(Maqueta):
     }
     CENTRO = (0, 0, 1.0)
     TAM = 2.2
-    ALEJA = 1.1
+    ALEJA = 1.35
 
     def construir(self, opc):
         M = self.M
@@ -98,7 +98,7 @@ class Mecanismo(Maqueta):
 
     def plano(self, a, p, q, t):
         if a == 'electroiman':
-            return lerp(V(3.0, -2.4, 1.0), V(2.6, -2.0, 0.8), q), V(1.2, -0.3, 0.2), 45
+            return lerp(V(3.0, -2.4, 1.0), V(2.6, -2.0, 0.8), q), V(1.2, -0.3, 0.2), 35
         if a in ('de_cerca', 'calienta'):
-            return lerp(V(-1.4, -3.2, 1.6), V(-1.1, -2.8, 1.4), q), V(-0.2, 0, 0.9), 45
+            return lerp(V(-1.4, -3.2, 1.6), V(-1.1, -2.8, 1.4), q), V(-0.2, 0, 0.9), 28
         return None

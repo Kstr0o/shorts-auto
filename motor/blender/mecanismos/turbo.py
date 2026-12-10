@@ -30,6 +30,7 @@ class Mecanismo(Maqueta):
     }
     CENTRO = (0, 0, 0)
     TAM = 1.9
+    ALEJA = 1.6
 
     def construir(self, opc):
         M = self.M
