@@ -1,87 +1,16 @@
-{
- "fecha": "2026-12-08",
- "creado": "2026-12-08T20:18:04Z",
- "fuente": "claude",
- "clips": [
-  {
-   "id": "boeshi_2945981026_4065",
-   "key": "boeshi",
-   "inicio": 4100.0,
-   "fin": 4127.0,
-   "titulo": "Boeshi's Character Goes Limp Mid Boat Chase! 😭",
-   "texto_arriba": "HIS CHARACTER GOES LIMP ON THE BOAT",
-   "acciones": [
-    {
-     "t": 7,
-     "texto": "GOES LIMP"
-    }
-   ],
-   "descripcion": "Boeshi tries to drive the boat in GTA 6 and his character suddenly goes completely limp.",
-   "tags": [
-    "GTA6",
-    "Boeshi",
-    "GTA 6 funny"
-   ],
-   "claves": [
-    "limp",
-    "boat",
-    "paralyzed"
-   ],
-   "color": "#FFD400",
-   "picante": false,
-   "nota": 7,
-   "gancho": "drive the boat come on drive the boat",
-   "origen": "https://www.twitch.tv/darealboeshi/clip/LittleAttractiveZebraMau5-selVswGI2_3yY_zM"
-  },
-  {
-   "id": "boeshi_2945981026_8525",
-   "key": "boeshi",
-   "inicio": 8546.6,
-   "fin": 8568.0,
-   "titulo": "Boeshi Drives The Van Straight Off The Bridge! 💀",
-   "texto_arriba": "HE DRIVES THE VAN OFF A BRIDGE",
-   "acciones": [],
-   "descripcion": "Boeshi sends the van off the bridge into the bay in GTA 6 and the whole plan is over.",
-   "tags": [
-    "GTA6",
-    "Boeshi",
-    "GTA 6 fail"
-   ],
-   "claves": [
-    "van",
-    "bridge",
-    "it's over"
-   ],
-   "color": "#FFD400",
-   "picante": false,
-   "nota": 7,
-   "gancho": "where we going let's take",
-   "origen": "https://www.twitch.tv/darealboeshi/clip/MoistAbstemiousSkunkDeIlluminati-30Boo7z2XESEVfjT"
-  },
-  {
-   "id": "kaicenat_2932305259_29965",
-   "key": "kaicenat",
-   "inicio": 29977.2,
-   "fin": 30010.0,
-   "titulo": "Kai Cenat Races Jet Skis With Lucia In GTA 6! 😭",
-   "texto_arriba": "JET SKI RACE WITH LUCIA",
-   "acciones": [],
-   "descripcion": "Kai Cenat takes Lucia and the squad out for a jet ski race in GTA 6.",
-   "tags": [
-    "GTA6",
-    "KaiCenat",
-    "Lucia"
-   ],
-   "claves": [
-    "jet ski",
-    "Lucia",
-    "race"
-   ],
-   "color": "#00E5FF",
-   "picante": false,
-   "nota": 6,
-   "gancho": "He's weighing you down, huh?",
-   "origen": "https://www.twitch.tv/kaicenat/clip/DepressedCrowdedPenguinKlappa-q0qrYMi0vNtaGltr"
-  }
- ]
-}
+{"fecha":"2026-12-10","creado":"2026-12-10T20:49:31Z","fuente":"claude","clips":[
+{"id":"boeshi_2948712868_3264","key":"boeshi","inicio":3295.0,"fin":3331.8,
+"titulo":"Boeshi Gets Told He Sounds Like A Duck And A Nerd! 😭",
+"texto_arriba":"HE MEETS HIS LAWYER IN GTA 6",
+"acciones":[{"t":19.8,"texto":"DUCK AND NERD?"}],
+"descripcion":"Boeshi heads to meet his lawyer in GTA 6 and gets the strangest roast of his life.",
+"tags":["GTA6","Boeshi","GTA 6","streamer","funny"],"claves":["lawyer","duck","nerd"],
+"color":"#FFD400","picante":false,"nota":7,"gancho":"Meet Abe Gonzalez.","origen":"https://www.twitch.tv/darealboeshi/clip/PunchyKitschyEelNerfRedBlaster-snwCngC4RkRLSSo3"},
+{"id":"boeshi_2947773233_4805","key":"boeshi","inicio":4820.0,"fin":4837.0,
+"titulo":"Boeshi's Plan To Block A Billboard Goes Wrong! 💀",
+"texto_arriba":"HE TRIES TO BLOCK A BILLBOARD",
+"acciones":[],
+"descripcion":"Boeshi tries to block a billboard in GTA 6 and it does not go the way he planned.",
+"tags":["GTA6","Boeshi","GTA 6","streamer"],"claves":["billboard","block"],
+"color":"#FFD400","picante":false,"nota":6,"gancho":"Go ahead.","origen":"https://www.twitch.tv/darealboeshi/clip/ObliviousEnticingSangOpieOP-42Q90605VALb8RJa"}
+]}
