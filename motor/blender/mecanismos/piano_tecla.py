@@ -53,7 +53,7 @@ class Mecanismo(Maqueta):
         self.cue.location = (1.8, 0, ZC)
         self.apa = caja('apagador', 0.9, 1.2, -0.12, 0.12, ZC + 0.02, ZC + 0.25, FIE)
         cil('clavija', 0.05, 0.4, (4.2, 0, ZC), m=M['acero'])
-        self.ondas = [anillo(f'onda{k}', 0.5, 0.015, (0, 0, 0), mat(f'onda_m{k}', (0.9, 0.9, 1.0), 0, 0.3, (0.6, 0.8, 1.0), 0.7), (math.pi / 2, 0, 0)) for k in range(3)]
+        self.ondas = [anillo(f'onda{k}', 0.5, 0.01, (0, 0, 0), mat(f'onda_m{k}', (0.9, 0.9, 1.0), 0, 0.3, (0.6, 0.8, 1.0), 0.7), (math.pi / 2, 0, 0)) for k in range(3)]
         for o, d in ((cj, (0, 1.6, 0)), (self.tec, (0, -1.2, -0.3)), (self.mar, (0, -0.8, 0.5)), (self.apa, (0, 0, 0.9)), (self.cue, (0, 0, 1.4))):
             self.separa(o, d)
 
@@ -82,7 +82,7 @@ class Mecanismo(Maqueta):
         clave(self.cue, 'scale', f)
         for j, o in enumerate(self.ondas):
             u = (t * 0.8 + j / 3) % 1.0
-            r = 0.3 + 2.0 * u
+            r = 0.3 + 1.1 * u
             o.location = (0.55, 0, ZC + 0.6) if vib > 0.05 else (0, 0, -60)
             o.scale = (r, r, r)
             clave(o, 'location', f)

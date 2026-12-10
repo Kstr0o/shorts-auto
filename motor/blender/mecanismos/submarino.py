@@ -61,7 +61,7 @@ class Mecanismo(Maqueta):
         objs = [cas, vela, self.hel] + self.niveles + self.tim + [bpy.data.objects[n] for n in ('tanque_lastre0', 'tanque_lastre1', 'botella_aire0', 'botella_aire1', 'motor_sub')]
         for o in objs:
             o.parent = self.sub
-        caja('mar', -14, 14, -8, 8, -3.0, SUP, mat('mar', (0.05, 0.3, 0.5), 0, 0.1, alfa=0.25))
+        caja('mar', -14, 14, -8, 8, -3.0, SUP, mat('mar', (0.05, 0.3, 0.5), 0, 0.1, alfa=0.1))
         caja('fondo_mar', -14, 14, -8, 8, -3.2, -3.0, mat('arena_sub', (0.6, 0.55, 0.4), 0, 0.9))
         self.burbujas = [Flujo(f'burbuja{k}_', [(x, 0.3, 0.6), (x, 0.3, 4.0)], 5, mat('burb', (0.85, 0.95, 1.0), 0, 0.1, alfa=0.6), 0.08) for k, x in enumerate(TANQUES)]
         for b in self.burbujas:
