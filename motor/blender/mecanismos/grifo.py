@@ -58,7 +58,8 @@ class Mecanismo(Maqueta):
             br = caja(f'maneta_brazo{k}' if k else 'maneta', 0, 0.55, -0.05, 0.05, -0.04, 0.04, CROMO)
             br.rotation_euler = (0, 0, k * math.pi / 2)
             br.parent = self.maneta
-        self.chorro = cil('chorro', 0.07, 1.4, (1.95, 0, -0.6), m=M['agua'])
+        self.chorro = cil('chorro', 0.07, 1.4, (0, 0, 0), m=M['agua'])     # en el origen: se escala en su sitio
+        self.chorro.location = (1.95, 0, -0.6)
         self.gota = esfera('gota', 0.07, (0, 0, -60), M['agua'], 16)
         self.agua = Flujo('agua_g', [(0, 0, -1.6), (0, 0, ZA + 0.05), (0, 0, ZA + 0.25), (0.5, 0, 0.45), (1.7, 0, 0.95), (1.95, 0, 0.6), (1.95, 0, 0.1)], 12, M['aire'], 0.05)
         for o, d in ((self.mov, (0, -1.4, 0.6)), (cu, (0, 1.2, 0))):

@@ -38,7 +38,8 @@ class Mecanismo(Maqueta):
 
     def construir(self, opc):
         M = self.M
-        self.carcasa(caja_hueca('caja_hdd', -1.9, 2.6, -1.9, 2.5, -0.35, 0.55, 0.08, M['aluminio']))
+        self.carcasa(caja_hueca('caja_hdd', -1.9, 2.6, -1.9, 2.5, -0.35, 0.55, 0.08, M['aluminio'], abierta_arriba=True))
+        self.tapa = caja('tapa_hdd', -1.9, 2.6, -1.9, 2.5, 0.47, 0.55, M['aluminio'])     # solo con el disco cerrado
         ESPEJO = mat('espejo', (0.9, 0.9, 0.95), 1, 0.05)
         self.disco = vacio('platos', (0, 0, 0))
         for k, z in enumerate((ZP, ZP - 0.28)):
@@ -69,6 +70,8 @@ class Mecanismo(Maqueta):
         self.ang, self.w = 0.0, 0.0
 
     def animar(self, a, p, t, f):
+        self.tapa.location = (0, 0, 0 if a in self.CERRADAS else -60)
+        clave(self.tapa, 'location', f)
         on = not (a == 'aparca' and p > 0.4) and a not in ('general', 'lejos')
         self.w += ((25.0 if on else 0.0) - self.w) * (0.1 if on else 0.05)
         self.ang += self.w / FPS
