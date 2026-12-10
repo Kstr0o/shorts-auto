@@ -14,6 +14,7 @@ import * as P from './piezas.js';
 import * as BIBLIO from './decorados.js';
 import * as BATALLAS from './batallas.js';
 import * as MAS from './decorados2.js';
+import * as MAS3 from './decorados3.js';
 const {THREE, W, H, VERTICAL, camara, ambientar} = P;
 
 const renderer = new THREE.WebGLRenderer({antialias: true});
@@ -28,7 +29,7 @@ const mez = (a, b, k) => a + (b - a) * k, mez3 = (a, b, k) => a.map((v, i) => me
 
 const q = new URLSearchParams(location.search);
 const guion = await (await fetch(q.get('guion') || 'muestra.json')).json();
-const FAB = {...BIBLIO, ...MAS, ...BATALLAS, ...(q.get('extra') ? await import('./' + q.get('extra')) : {})};
+const FAB = {...BIBLIO, ...MAS, ...MAS3, ...BATALLAS, ...(q.get('extra') ? await import('./' + q.get('extra')) : {})};
 const D = {};
 const dec = n => { if (!FAB[n]) throw new Error('decorado desconocido: ' + n); return D[n] ||= FAB[n](P); };
 

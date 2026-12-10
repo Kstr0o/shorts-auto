@@ -22,6 +22,7 @@ escenas = voz['escenas']                     # [{"ini": s, "fin": s}, ...] en el
 TOTAL = int(escenas[-1]['fin'] * comun.FPS)
 
 sc = comun.escena_vacia()
+comun.PALETA = ep['blender'].get('paleta', 'lab')
 sc.frame_start, sc.frame_end = 0, TOTAL - 1
 mec = importlib.import_module('mecanismos.' + ep['blender']['mecanismo'])
 cam = comun.Camara()
