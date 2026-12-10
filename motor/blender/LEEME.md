@@ -40,6 +40,44 @@ con dos cosas más:
 | `engranajes` | marchas de la bici, cajas de cambios, relojes, fuerza contra velocidad | general, grande, pequeno, dientes, parado, rapido (`vel`), lejos |
 | `bombilla` | luz, electricidad, resistencia, calor, por qué se funden | apagada, enciende, filamento, calor, se_funde, rota |
 | `planeta` | la Tierra, la Luna, el espacio (y si... sin océanos, Luna más cerca, planeta helado) | general, de_cerca, luna, luna_cerca, alejarse, noche, acercarse; opciones `oceanos`, `luna_dist`, `hielo` |
+| `adn` | genes, herencia, clones, mutaciones | general, de_cerca, gira, se_abre, mutacion, lejos |
+| `agujero_negro` | agujeros negros, gravedad, caer al espacio | general, de_cerca, gira, lejos, cae, horizonte, crece |
+| `asteroide` | meteoritos, dinosaurios, impactos, defensa planetaria | general, de_cerca, gira, lejos, viaja, entra, choque, desvia |
+| `atomo` | atomos, energia nuclear, de que esta hecho todo, el vacio | general, nucleo, electrones, excitado, se_parte, vacio |
+| `bateria` | pilas, cargar el movil, baterias que se hinchan, energia | general, de_cerca, gira, lejos, carga, descarga, vacia, chispa, hinchada |
+| `celula` | celulas, cuerpo humano por dentro, division, energia del cuerpo | general, de_cerca, gira, lejos, mitocondria, divide, nucleo |
+| `chip` | ordenadores, procesadores, datos, calor de los aparatos | general, de_cerca, gira, lejos, arriba, datos, calor, dentro |
+| `cohete` | viajes espaciales, despegues, fases del cohete | general, de_cerca, gira, lejos, bajo, motores, despega, sube, separa |
+| `corazon` | latidos, ejercicio, sustos, la sangre | late, rapido, parado, de_cerca, sangre, electro, lejos |
+| `dado` | azar, probabilidad, apuestas, suerte | general, de_cerca, gira, lejos, lanza, canto, muchos, lento |
+| `diamante` | diamantes, presion, brillo, valor | general, de_cerca, gira, lejos, arcoiris, carbon, cae |
+| `diente` | dientes, caries, dolor de muelas, esmalte | general, de_cerca, gira, lejos, corte, caries, dolor, brilla |
+| `hielo` | derretir y congelar, agua, temperatura | general, de_cerca, gira, lejos, derrite, congela, charco, gotea |
+| `hucha` | ahorrar, gastar, romper la hucha (canales de dinero) | general, de_cerca, gira, lejos, ahorra, agita, rompe, vacia |
+| `iceberg` | icebergs, Titanic, deshielo, lo que no se ve | general, de_cerca, gira, lejos, debajo, derrite, parte, barco |
+| `iman` | imanes, magnetismo, brujulas, atraer y repeler | general, de_cerca, gira, lejos, atrae, campo, repele |
+| `monedas` | dinero, interes compuesto, inflacion, perderlo todo | general, de_cerca, gira, lejos, crece, encoge, llueven, una, cero |
+| `movil` | moviles, notificaciones, bateria, pantallas rotas | general, de_cerca, gira, lejos, apagado, enciende, notificaciones, bateria, roto, vibra |
+| `neurona` | el cerebro, nervios, pensar, reflejos | general, de_cerca, gira, lejos, senal, sinapsis, apagada, red |
+| `ojo` | la vista, pupilas, parpadear, ceguera | general, de_cerca, gira, lejos, dilata, contrae, parpadea, mira, cerrado |
+| `pulmones` | respirar, aguantar la respiracion, humo, altura | general, de_cerca, gira, lejos, respira, jadeo, humo, alveolos, aguanta |
+| `reloj` | el tiempo, llegar tarde, parar el tiempo, medianoche | general, de_cerca, gira, lejos, deprisa, atras, parado, medianoche |
+| `reloj_arena` | tiempo que se acaba, cuentas atras, esperar | general, de_cerca, gira, lejos, cae, vuelta, acaba, parado |
+| `satelite` | satelites, GPS, senales, basura espacial | general, de_cerca, gira, lejos, paneles, senal, orbita, cae |
+| `sistema_solar` | planetas, orbitas, alineaciones, escala del espacio | general, de_cerca, gira, lejos, arriba, tierra, saturno, jupiter, alineados, rapido |
+| `sol` | el Sol, llamaradas, que pasaria si se apaga o crece | general, de_cerca, gira, lejos, llamarada, manchas, tierra, apaga, gigante |
+| `tormenta` | rayos, truenos, lluvia, electricidad del cielo | general, de_cerca, gira, lejos, lluvia, rayo, relampagos, calma |
+| `tornado` | tornados, viento, desastres | general, de_cerca, gira, lejos, bajo, se_forma, arrastra, escombros |
+| `virus` | virus, contagios, defensas del cuerpo, vacunas | general, de_cerca, gira, lejos, ataca, multiplica, anticuerpos, muere |
+| `volcan` | volcanes, erupciones, lava | general, de_cerca, gira, lejos, arriba, dormido, humea, erupcion, lava |
+
+Biblioteca ampliada el 10/12 (30 temas nuevos). Casi todos heredan de `mecanismos/_base.py`, que les da las cámaras de
+siempre: `general`, `de_cerca`, `gira`, `lejos`, `arriba`, `bajo` (y un ángulo propio para cada acción sin plano propio).
+Fotos de muestra de cada acción: `blender -b -P motor/blender/muestras.py -- salida/ [mecanismo ...]` (360 px, rápido).
+
+**Paleta del fondo** (`"blender": {"mecanismo": "...", "paleta": "lab"}`): `lab` azul de El Laboratorio (la de siempre),
+`arctic` azul hielo para The Mad Maybe Lab, `ember` marrón y naranja para Historias Sin Blanca. Solo cambia el fondo y las
+luces de estudio; los mecanismos con cielo propio (espacio, tormenta, tornado, iceberg...) no la usan.
 
 Una escena puede repetir acción. El cierre en bucle se hace con la misma acción del principio (o `puerta_cerca` en la
 cerradura, que termina en el plano del arranque).

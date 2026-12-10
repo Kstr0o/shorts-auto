@@ -103,7 +103,8 @@ export function foco(s, c, k, x, y, z, dist = 12) { const p = new THREE.PointLig
 export const pega = (o, ax, ay, r = 0.314) => { o.position.set(r * Math.sin(ax) * Math.cos(ay), r * Math.sin(ay), r * Math.cos(ax) * Math.cos(ay)); o.rotation.order = 'YXZ'; o.rotation.y = ax; o.rotation.x = -ay; };
 // Cabeza negra grande con halo de color, ojos crema pequenos, cuerpo de sudadera y brazos y piernas de palo.
 export function monigote(o = {}) {
-  const {color = '#37c8b4', halo = '#ff7a2e', pelo = null, peloColor = '#3a2014', gabardina = false, corbata = null, k = 1} = o;
+  const {color = '#37c8b4', halo = '#ff7a2e', pelo = null, peloColor = '#3a2014', gabardina = false, corbata = null, k = 1,
+         gafas = null, barba = null, mochila = null, delantal = null, casco = null} = o;
   const tinta = luz('#0d0a0c'), crema = luz('#fff0e0'); tinta.fog = crema.fog = false;
   const m = new THREE.Group(); const u = m.userData;
   u.cuerpo = new THREE.Group(); u.cuerpo.position.y = 0.95; m.add(u.cuerpo);
@@ -125,6 +126,19 @@ export function monigote(o = {}) {
   if (pelo === 'coleta') { u.cabeza.add(malla(new THREE.SphereGeometry(0.325, 24, 16, 0, Math.PI * 2, 0, Math.PI * 0.42), peloColor, 0, 0.02, -0.02, false)); u.cabeza.add(esf(0.13, peloColor, 0, 0.18, -0.36, 12)); }
   if (pelo === 'corto') u.cabeza.add(malla(new THREE.SphereGeometry(0.325, 24, 16, 0, Math.PI * 2, 0, Math.PI * 0.36), peloColor, 0, 0.02, -0.02, false));
   if (pelo === 'sombrero') { u.cabeza.add(cil(0.46, 0.46, 0.03, peloColor, 0, 0.2, 0, 20)); u.cabeza.add(cil(0.25, 0.28, 0.24, peloColor, 0, 0.32, 0, 20)); }
+  // 10/12: mas apariencias (pelo largo, rizos, mono, cresta, gorra, gorro) y complementos (gafas, barba, mochila, delantal, casco)
+  if (pelo === 'largo') { u.cabeza.add(malla(new THREE.SphereGeometry(0.33, 24, 16, 0, Math.PI * 2, 0, Math.PI * 0.45), peloColor, 0, 0.02, -0.02, false)); u.cabeza.add(caja(0.56, 0.62, 0.16, peloColor, 0, -0.2, -0.2, false)); }
+  if (pelo === 'rizos') for (let i = 0; i < 14; i++) { const a = i / 14 * Math.PI * 2; u.cabeza.add(esf(0.11, peloColor, Math.cos(a) * 0.26, 0.2 + (i % 2) * 0.06, Math.sin(a) * 0.26 - 0.04, 8)); }
+  if (pelo === 'rizos') u.cabeza.add(esf(0.24, peloColor, 0, 0.26, -0.04, 12));
+  if (pelo === 'mono') { u.cabeza.add(malla(new THREE.SphereGeometry(0.325, 24, 16, 0, Math.PI * 2, 0, Math.PI * 0.38), peloColor, 0, 0.02, -0.02, false)); u.cabeza.add(esf(0.12, peloColor, 0, 0.36, -0.1, 12)); }
+  if (pelo === 'cresta') for (let i = 0; i < 5; i++) u.cabeza.add(malla(new THREE.ConeGeometry(0.06, 0.22, 6), peloColor, 0, 0.36, 0.16 - i * 0.09, false));
+  if (pelo === 'gorra') { u.cabeza.add(malla(new THREE.SphereGeometry(0.33, 24, 12, 0, Math.PI * 2, 0, Math.PI * 0.42), peloColor, 0, 0.03, 0, false)); const v = cil(0.2, 0.2, 0.025, peloColor, 0, 0.12, 0.3, 16); v.scale.z = 1.3; u.cabeza.add(v); }
+  if (pelo === 'gorro') { u.cabeza.add(malla(new THREE.SphereGeometry(0.335, 24, 12, 0, Math.PI * 2, 0, Math.PI * 0.45), peloColor, 0, 0.04, 0, false)); u.cabeza.add(cil(0.33, 0.33, 0.08, new THREE.Color(peloColor).multiplyScalar(0.8).getStyle(), 0, 0.1, 0, 20)); u.cabeza.add(esf(0.07, '#f4f2ee', 0, 0.4, 0, 10)); }
+  if (casco) { u.cabeza.add(malla(new THREE.SphereGeometry(0.35, 24, 12, 0, Math.PI * 2, 0, Math.PI * 0.45), casco, 0, 0.04, 0, false)); u.cabeza.add(cil(0.42, 0.42, 0.03, casco, 0, 0.1, 0.03, 20)); }
+  if (gafas) for (const sx of [-1, 1]) { const g = malla(new THREE.TorusGeometry(0.075, 0.012, 6, 18), luz(gafas), 0, 0, 0, false); u.cabeza.add(g); pega(g, sx * 0.36, 0.1, 0.33); }
+  if (barba) { const b = malla(new THREE.SphereGeometry(0.325, 20, 12, 0, Math.PI * 2, Math.PI * 0.63, Math.PI * 0.37), barba, 0, -0.02, 0.03, false); u.cabeza.add(b); }
+  if (mochila) { u.cuerpo.add(caja(0.36, 0.44, 0.18, mochila, 0, 0.4, -0.3)); for (const sx of [-1, 1]) u.cuerpo.add(caja(0.04, 0.5, 0.04, mochila, sx * 0.13, 0.45, 0.2)); }
+  if (delantal) u.cuerpo.add(caja(0.42, 0.6, 0.02, delantal, 0, 0.3, 0.27));
   const palo = (l) => { const c = cil(0.036, 0.036, l, tinta, 0, -l / 2, 0, 8); return c; };
   u.brazos = []; u.codos = []; u.piernas = []; u.rodillas = [];
   for (const sx of [-1, 1]) {
@@ -194,4 +208,11 @@ export const OBJETOS = {
   maleta: () => { const g = new THREE.Group(); g.add(caja(0.5, 0.36, 0.14, '#8a5a34', 0, -0.26, 0)); g.add(caja(0.16, 0.04, 0.03, '#3a2420', 0, -0.06, 0)); return g; },
   caja: () => { const g = new THREE.Group(); g.add(caja(0.42, 0.3, 0.34, '#c79a5a', 0, 0.05, 0.2)); g.add(caja(0.43, 0.03, 0.08, '#e8d2a0', 0, 0.2, 0.2)); return g; },
   linterna: () => { const g = new THREE.Group(); const c = cil(0.035, 0.03, 0.2, '#3a3a44', 0, 0, 0.08, 10); c.rotation.x = Math.PI / 2; g.add(c); const l = new THREE.SpotLight('#fff0c0', 30, 14, 0.45, 0.5, 1.4); l.position.set(0, 0, 0.18); l.target.position.set(0, -0.2, 3); g.add(l, l.target); g.add(brillo('#fff0c0', 0.5, 0, 0, 0.2, 0.9)); return g; },
+  // 10/12: mas objetos para la mano (dinero, compras, comida, premios)
+  tarjeta: () => { const g = new THREE.Group(); const t = caja(0.17, 0.11, 0.006, luz('#2a5ab0'), 0, 0.02, 0.05, false); t.rotation.x = 0.9; t.add(caja(0.04, 0.03, 0.002, luz('#f4c233'), -0.05, 0.01, 0.004, false)); g.add(t); return g; },
+  bolsa: () => { const g = new THREE.Group(); g.add(caja(0.32, 0.36, 0.18, '#e8dcc0', 0, -0.24, 0.02)); g.add(malla(new THREE.TorusGeometry(0.08, 0.01, 6, 12, Math.PI), '#c8b890', 0, -0.06, 0.02)); g.add(cil(0.04, 0.04, 0.14, '#3f9a4a', 0.08, -0.02, 0.02, 8)); return g; },
+  hamburguesa: () => { const g = new THREE.Group(); g.add(cil(0.09, 0.1, 0.04, '#d89a4a', 0, 0.0, 0.06, 14)); g.add(cil(0.1, 0.1, 0.03, '#5a2e1c', 0, 0.035, 0.06, 14)); g.add(cil(0.105, 0.105, 0.01, '#4ab84a', 0, 0.055, 0.06, 14)); g.add(malla(new THREE.SphereGeometry(0.1, 14, 8, 0, Math.PI * 2, 0, Math.PI / 2), '#e0a050', 0, 0.06, 0.06)); return g; },
+  trofeo: () => { const g = new THREE.Group(); g.add(caja(0.12, 0.05, 0.12, '#3a2a20', 0, -0.02, 0.05)); g.add(cil(0.02, 0.02, 0.08, luz('#f4c233'), 0, 0.04, 0.05, 8)); g.add(cil(0.09, 0.04, 0.14, luz('#f4c233'), 0, 0.15, 0.05, 14)); return g; },
+  libro: () => { const g = new THREE.Group(); const l = caja(0.2, 0.26, 0.05, '#8a2a2a', 0, 0.03, 0.06); l.rotation.x = 0.7; l.add(caja(0.18, 0.24, 0.052, '#f4f0e4', 0.012, 0, 0, false)); g.add(l); return g; },
+  regalo: () => { const g = new THREE.Group(); g.add(caja(0.28, 0.24, 0.24, '#e8402e', 0, -0.06, 0.16)); g.add(caja(0.05, 0.25, 0.25, '#f4c233', 0, -0.06, 0.16)); g.add(caja(0.29, 0.25, 0.05, '#f4c233', 0, -0.06, 0.16)); return g; },
 };
