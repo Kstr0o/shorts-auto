@@ -15,7 +15,7 @@ class Mecanismo(Maqueta):
         'izquierda': 'Giro a la izquierda: el pinon empuja la cremallera y las ruedas apuntan a la izquierda.',
         'derecha': 'Giro a la derecha.',
         'pinon': 'Primer plano del pinon girando sobre los dientes de la cremallera.',
-        'ruedas': 'Desde arriba: las dos ruedas giran a la vez.',
+        'ruedas': 'Desde arriba y de frente: las dos ruedas giran a la vez.',
         'despiece': 'Volante, columna, pinon, cremallera y bieletas se separan.',
         'de_cerca': 'Primer plano de la caja de direccion.',
         'gira': 'La camara da media vuelta.',
@@ -108,7 +108,7 @@ class Mecanismo(Maqueta):
         if a == 'pinon':
             return lerp(V(-1.2, -1.9, 1.3), V(-0.9, -1.6, 1.0), q), V(0, 0, 0.3), 45
         if a == 'ruedas':
-            return lerp(V(0, -2.0, 13.0), V(0, -1.6, 12.0), q), V(0, 0.2, 0), 35
+            return lerp(V(0.5, -6.5, 8.5), V(0.4, -6.0, 8.0), q), V(0, 0.2, 0), 40
         if a == 'general':
             return lerp(V(-6.5, -10.0, 5.2), V(-6.0, -9.4, 4.8), q), V(0, -0.4, 0.7), 40
         if a in ('izquierda', 'derecha', 'funciona', 'por_dentro'):

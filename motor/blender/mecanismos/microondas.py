@@ -34,6 +34,12 @@ class Mecanismo(Maqueta):
     def construir(self, opc):
         M = self.M
         self.carcasa(caja_hueca('carcasa_mo', -1.6, 2.6, -1.1, 1.1, 0, 2.0, 0.06, M['blanco']))
+        # frente (solo se ve cerrado): puerta con ventana oscura y panel de botones
+        self.carcasa(caja('ventana_mo', -1.35, 1.15, -1.15, -1.09, 0.3, 1.7, mat('cristal_mo', (0.05, 0.06, 0.07), 0.2, 0.1)))
+        self.carcasa(caja('panel_mo', 1.5, 2.45, -1.15, -1.09, 0.2, 1.8, M['negro']))
+        for k in range(6):
+            self.carcasa(caja(f'boton_mo{k}', 1.62 + (k % 2) * 0.4, 1.92 + (k % 2) * 0.4, -1.18, -1.14, 0.35 + (k // 2) * 0.3, 0.55 + (k // 2) * 0.3, M['plastico']))
+        self.carcasa(caja('pantalla_mo', 1.62, 2.32, -1.18, -1.14, 1.35, 1.65, mat('pant_mo', (0.05, 0.2, 0.1), 0, 0.3, (0.2, 0.9, 0.4), 0.5)))
         self.carcasa(caja_hueca('cavidad', -1.45, 1.4, -1.0, 1.0, 0.15, 1.85, 0.04, M['aluminio']))
         self.LUZ = mat('luz_mo', (1, 0.85, 0.5), 0, 0.3, (1, 0.8, 0.45), 0.4)
         caja('bombillita', -1.0, -0.8, 0.5, 0.7, 1.80, 1.84, self.LUZ)

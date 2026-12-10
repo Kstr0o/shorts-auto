@@ -1,7 +1,7 @@
 """Lavadora de carga frontal en corte: tambor con agujeros, ropa que da vueltas, agua, motor con correa y bomba de desague."""
 import math, random
 from comun import *
-from mecanismos._maqueta import Maqueta, caja_hueca, tubo, Flujo, girar_alrededor, muelle
+from mecanismos._maqueta import Maqueta, caja_hueca, tubo, Flujo, girar_alrededor, muelle, anillo
 
 GY = math.pi / 2
 ZT = 1.9           # altura del eje del tambor
@@ -40,6 +40,13 @@ class Mecanismo(Maqueta):
     def construir(self, opc):
         M = self.M
         self.carcasa(caja_hueca('carcasa_lav', -1.5, 1.5, -1.4, 1.4, 0, 3.7, 0.06, M['blanco']))
+        # frente (solo se ve cerrada): ojo de buey y panel de mandos
+        self.carcasa(anillo('puerta_l', 0.95, 0.12, (0, -1.45, ZT), M['aluminio'], (math.pi / 2, 0, 0)))
+        ojo = self.carcasa(cil('ojo_buey', 0.85, 0.04, (0, 0, 0), (math.pi / 2, 0, 0), mat('cristal_l', (0.2, 0.25, 0.3), 0, 0.05, alfa=0.7)))
+        ojo.location = (0, -1.43, ZT)
+        self.carcasa(caja('panel_l', -1.5, 1.5, -1.46, -1.39, 3.15, 3.7, M['plastico']))
+        mando = self.carcasa(cil('mando_l', 0.18, 0.1, (0, 0, 0), (math.pi / 2, 0, 0), M['aluminio']))
+        mando.location = (0.9, -1.5, 3.42)
         self.carcasa(tubo('cuba', 1.25, 1.18, 2.0, (0, 0.1, ZT), M['plastico'], rot=(GY, 0, 0), tapa=True))
         self.tambor = vacio('tambor_piv', (0, 0.1, ZT))
         ta = tubo('tambor', 1.1, 1.05, 1.8, (0, 0, 0), M['acero'], rot=(GY, 0, 0), tapa=True)
