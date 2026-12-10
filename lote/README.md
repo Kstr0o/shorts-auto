@@ -235,6 +235,8 @@
 >   `neurona`, `celula`, `adn`, `virus`), naturaleza (`volcan`, `tornado`, `tormenta`, `hielo`, `iceberg`, `iman`, `atomo`), espacio
 >   (`sistema_solar`, `sol`, `agujero_negro`, `asteroide`, `cohete`, `satelite`), aparatos (`chip`, `bateria`, `movil`, `reloj`,
 >   `reloj_arena`) y azar y dinero (`dado`, `monedas`, `hucha`, `diamante`). Con mas mecanismos, mas temas encajan: sigue sin forzar ninguno.
+>   Las 61 maquetas de ingenieria (las que heredan de `_maqueta.py`: motor de coche, lavadora, grua...) son del canal de ingenieria y NO se
+>   usan en los Y si.
 >   El tema sigue pasando por la originalidad y la cuota como cualquier otro; si un tema no encaja en un mecanismo, va en 2D.
 > - **Formato:** el episodio es un Y si normal (un solo idioma en `idiomas`, gancho, cierre en bucle, mismas reglas) mas
 >   `"blender": {"mecanismo": "cerradura"}` en la raiz y, en CADA escena, `"b3d": "<accion>"` (o `{"accion": "...", ...opciones}`), que es lo que
