@@ -1,0 +1,275 @@
+{
+ "n": 1,
+ "serie": "cut",
+ "idiomas": [
+  "en"
+ ],
+ "subtitulos": "pop",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "titulo": {
+  "en": "How a lock knows it's YOUR key 🔑"
+ },
+ "descripcion": {
+  "en": "Plug, pin stacks, springs and the shear line: what happens inside a pin tumbler lock when you turn your key.\n\n#engineering #howitworks"
+ },
+ "tags": {
+  "en": [
+   "how a lock works",
+   "pin tumbler lock",
+   "shear line",
+   "how keys work"
+  ]
+ },
+ "originalidad": "Cutaway 3D pin tumbler lock: right key vs wrong key on the shear line, our own studio look.",
+ "blender": {
+  "mecanismo": "cerradura"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "HOW A LOCK READS YOUR KEY"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "Your key only opens one door. So how does the lock know it's yours? Let's look inside."
+   },
+   "destacar": {
+    "en": [
+     "yours?"
+    ]
+   },
+   "b3d": "puerta"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "en": "THE PLUG"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "tambor",
+     "texto": {
+      "en": "Plug"
+     },
+     "sub": {
+      "en": "turns to open"
+     },
+     "lado": "izq",
+     "y": 1250,
+     "en": 0.25
+    }
+   ],
+   "texto": {
+    "en": "Inside the lock there's a brass cylinder called the plug. If it turns, the door opens."
+   },
+   "destacar": {
+    "en": [
+     "plug."
+    ]
+   },
+   "b3d": "por_dentro"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "en": "PIN STACKS"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "kp2",
+     "texto": {
+      "en": "Key pin"
+     },
+     "sub": {
+      "en": "a different length each"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.1
+    },
+    {
+     "t": "llamada",
+     "pieza": "dp2",
+     "texto": {
+      "en": "Driver pin"
+     },
+     "sub": {
+      "en": "pushed by a spring"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.45
+    }
+   ],
+   "texto": {
+    "en": "Five little stacks of pins drop into it. Springs push them down, so the pins cross the gap and the plug is stuck."
+   },
+   "destacar": {
+    "en": [
+     "stuck."
+    ]
+   },
+   "b3d": "bloqueado"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "en": "THE KEY"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "buena",
+     "texto": {
+      "en": "Your key"
+     },
+     "sub": {
+      "en": "five cuts, five heights"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "en": "Now slide in the right key. Every cut lifts one stack to its own height."
+   },
+   "destacar": {
+    "en": [
+     "height."
+    ]
+   },
+   "b3d": "entra_llave"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "en": "SHEAR LINE"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "linea",
+     "texto": {
+      "en": "Shear line"
+     },
+     "sub": {
+      "en": "must be perfectly clear"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.1
+    }
+   ],
+   "texto": {
+    "en": "When every pin lines up exactly with the gap, the shear line is clear, and the plug turns."
+   },
+   "destacar": {
+    "en": [
+     "turns."
+    ]
+   },
+   "b3d": "gira"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "en": "WRONG KEY"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "mala",
+     "texto": {
+      "en": "Wrong key"
+     },
+     "sub": {
+      "en": "one cut is off"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "A wrong key leaves one pin too high or too low. Just one blocked pin, and nothing moves."
+   },
+   "destacar": {
+    "en": [
+     "nothing"
+    ]
+   },
+   "b3d": "llave_mala"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "Five pins with a few heights each make thousands of different keys."
+   },
+   "destacar": {
+    "en": [
+     "thousands"
+    ]
+   },
+   "b3d": "muchas_llaves"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "Five tiny pins, each at one exact height. That's how a lock knows your key."
+   },
+   "destacar": {
+    "en": [
+     "exact"
+    ]
+   },
+   "b3d": "puerta_cerca"
+  }
+ ]
+}

@@ -1,0 +1,256 @@
+{
+ "n": 3,
+ "serie": "cut",
+ "idiomas": [
+  "en"
+ ],
+ "subtitulos": "pop",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "titulo": {
+  "en": "How a zipper holds without glue or magnets 🤐"
+ },
+ "descripcion": {
+  "en": "Teeth, hooks, tape and the Y-shaped wedge inside the slider: how a zipper locks and unlocks.\n\n#engineering #howitworks"
+ },
+ "tags": {
+  "en": [
+   "how a zipper works",
+   "zipper teeth",
+   "zipper slider",
+   "everyday engineering"
+  ]
+ },
+ "originalidad": "Cutaway 3D zipper with the slider opened up to show the wedge, built from scratch in our studio.",
+ "blender": {
+  "mecanismo": "cremallera"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "HOW A ZIPPER LOCKS"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "A zipper holds your jacket shut all day. No glue, no magnets. Let's look inside."
+   },
+   "destacar": {
+    "en": [
+     "inside."
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "en": "THE TEETH"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "dI10",
+     "texto": {
+      "en": "Tooth"
+     },
+     "sub": {
+      "en": "bump on top, hollow below"
+     },
+     "lado": "izq",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Each side has a row of metal teeth. Every tooth has a bump on top and a hollow underneath."
+   },
+   "destacar": {
+    "en": [
+     "hollow"
+    ]
+   },
+   "b3d": "dientes"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "en": "INTERLOCK"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "dD10",
+     "texto": {
+      "en": "Opposite tooth"
+     },
+     "sub": {
+      "en": "its hollow takes the bump"
+     },
+     "lado": "der",
+     "y": 1320,
+     "en": 0.15
+    }
+   ],
+   "texto": {
+    "en": "When it's closed, each bump sits inside the hollow of the tooth across, like stacked cups."
+   },
+   "destacar": {
+    "en": [
+     "stacked"
+    ]
+   },
+   "b3d": "dientes"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "en": "PULL TEST"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "cI10",
+     "texto": {
+      "en": "Tape"
+     },
+     "sub": {
+      "en": "pulled sideways"
+     },
+     "lado": "izq",
+     "y": 1320,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Pull the sides apart and the teeth just hold, because every hook is caught inside the next one."
+   },
+   "destacar": {
+    "en": [
+     "hold,"
+    ]
+   },
+   "b3d": "tirar"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "en": "THE SLIDER"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "cuna",
+     "texto": {
+      "en": "Wedge"
+     },
+     "sub": {
+      "en": "splits the two rows"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "en": "So how does it open? Inside the slider, a Y-shaped wedge pries the teeth apart."
+   },
+   "destacar": {
+    "en": [
+     "wedge"
+    ]
+   },
+   "b3d": {
+    "accion": "por_dentro",
+    "desde": 0.4,
+    "hasta": -0.4
+   }
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "en": "CLOSING"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "tapa",
+     "texto": {
+      "en": "Slider"
+     },
+     "sub": {
+      "en": "squeezes them together"
+     },
+     "lado": "izq",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Going up, the narrow end squeezes both rows back together, one tooth at a time."
+   },
+   "destacar": {
+    "en": [
+     "together,"
+    ]
+   },
+   "b3d": {
+    "accion": "cierra",
+    "desde": -0.4,
+    "hasta": 2.2
+   }
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "No glue, no magnets. Just tiny hooks and a slider. That's a zipper."
+   },
+   "destacar": {
+    "en": [
+     "zipper."
+    ]
+   },
+   "b3d": "lejos"
+  }
+ ]
+}

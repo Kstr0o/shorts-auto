@@ -39,6 +39,22 @@ for f in range(TOTAL):
 comun.todo_lineal()
 
 os.makedirs(SALIDA, exist_ok=True)
+
+# rotulos "llamada": donde cae cada pieza en la pantalla en cada fotograma (montar.py dibuja la linea hasta ella).
+# Lo calcula solo el primer trozo (o una pasada sin trozos) y lo deja en pos.json junto a los fotogramas.
+piezas = sorted({c['pieza'] for e in ep['escenas'] for c in e.get('capas', []) if c.get('t') == 'llamada'})
+if piezas and os.environ.get('TROZO', '1/1').split('/')[0] == '1':
+    from bpy_extras.object_utils import world_to_camera_view
+    from mathutils import Vector
+    pos = {n: [] for n in piezas}
+    for f in range(TOTAL):
+        sc.frame_set(f)
+        for n in piezas:
+            o = bpy.data.objects[n]
+            centro = o.matrix_world @ (sum((Vector(v) for v in o.bound_box), Vector()) / 8)
+            x, y, z = world_to_camera_view(sc, cam.cam, centro)
+            pos[n].append([round(x * sc.render.resolution_x), round((1 - y) * sc.render.resolution_y)] if z > 0 else None)
+    json.dump(pos, open(os.path.join(SALIDA, 'pos.json'), 'w'))
 if os.environ.get('HOJA'):
     for s in os.environ['HOJA'].split(','):
         f = int(float(s) * comun.FPS)

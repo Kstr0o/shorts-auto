@@ -15,6 +15,15 @@ class Mecanismo:
         'rota': 'La bombilla fundida y apagada, con el filamento partido (despues de se_funde).',
     }
 
+    # piezas a las que puede apuntar un rotulo "llamada" (nombre del objeto en Blender: que es)
+    PIEZAS = {
+        'fil': 'el filamento de tungsteno (la espiral)',
+        'cristal': 'la ampolla de cristal (sin aire dentro)',
+        'varilla': 'las varillas que llevan la corriente al filamento',
+        'rosca': 'el casquillo de rosca',
+        'contacto': 'el contacto de abajo, por donde entra la corriente',
+    }
+
     def __init__(self, opc):
         mundo()
         VIDRIO = mat('vidrio', (0.95, 0.97, 1.0), 0, 0.03, vidrio=1.0, alfa=0.22)
