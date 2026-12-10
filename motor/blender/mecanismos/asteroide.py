@@ -68,7 +68,7 @@ class Mecanismo(Base):
         self.flash.scale = (k, k, k)
         clave(self.flash, 'scale', f)
         brillo(self.FLASH, (1, 0.9, 0.7), 60 * fl, f)
-        self.nave.location = (lerp(-4, -1.8, min(1, p * 3)), 0, 0) + pos if a == 'desvia' else V(0, 0, -60)
+        self.nave.location = V(lerp(-4, -1.8, min(1, p * 3)), 0, 0) + pos if a == 'desvia' else V(0, 0, -60)
         clave(self.nave, 'location', f)
 
     def plano(self, a, p, q, t):

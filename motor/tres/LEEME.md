@@ -38,8 +38,9 @@ Coste medido (4 núcleos, 1080p): unos 0,46 s por fotograma, es decir, unos 14 s
 ]}
 ```
 
-- `reparto`: los personajes del largo. `color` (ropa), `halo` (el aro de la cabeza), `pelo` (`corto`, `coleta`, `sombrero`),
-  `peloColor`, `gabardina`, `corbata` (color), `k` (tamaño).
+- `reparto`: los personajes del largo. `color` (ropa), `halo` (el aro de la cabeza), `pelo` (`corto`, `coleta`, `sombrero`,
+  y desde el 10/12 `largo`, `rizos`, `mono`, `cresta`, `gorra`, `gorro`), `peloColor`, `gabardina`, `corbata` (color), `k` (tamaño).
+  Complementos (10/12, cada uno con su color): `gafas`, `barba`, `mochila`, `delantal`, `casco` (de obra).
 - `sitio`: un decorado de la biblioteca o del archivo propio del largo. El decorado es solo el sitio.
 - `hora`: `dia`, `tarde`, `noche`. `animo`: `neutro`, `alegre`, `calido`, `tension`, `misterio`, `triste`. Lo decide la
   historia: oscuro solo en tensión o misterio. El mismo sitio puede salir con luces distintas.
@@ -47,7 +48,7 @@ Coste medido (4 núcleos, 1080p): unos 0,46 s por fotograma, es decir, unos 14 s
 - `quien`: quién sale y qué hace, **literal a la frase**. `en` es una marca del sitio (`cama`, `mesa`, `farola`...; la lista
   sale en el aviso si te equivocas) o `[x, z, giro]`. `pose`: quieto, sentado, telefono, movil, andar, correr, senalar,
   arriba, susto, pensar, cruzado, caido, abrazo, saludar, teclear, llevar. `objeto` en la mano: movil, telefono, taza, papel,
-  carta, llave, billetes, maleta, caja, linterna. `e`: normal, feliz, preocupado, miedo, triste, serio, mueca.
+  carta, llave, billetes, maleta, caja, linterna, y desde el 10/12 tarjeta, bolsa, hamburguesa, trofeo, libro, regalo. `e`: normal, feliz, preocupado, miedo, triste, serio, mueca.
   Además `mano: "izq"`, `cabeza: [giro, inclinación]`, `mira: [x, y]`, `vel` (m/s al andar) y `fx: "ondas"`.
 - `planos`: opcional. `cam` es un encuadre general del sitio (`general`, `aerea`...), uno automático que sigue al personaje
   (`cara:ID` primer plano, `medio:ID` cuerpo entero, `dos:A,B` los dos a la vez) o `{de, a, mira, fov}`. Si falta, el motor
@@ -94,8 +95,39 @@ Coste medido (4 núcleos, 1080p): unos 0,46 s por fotograma, es decir, unos 14 s
 | `sotano` | general, escalera, cajas | centro, cajas, caldera, escalera | `apagon: true` |
 | `interrogatorio` | general, espejo, mesa | silla, frente, espejo, puerta | |
 | `campamento` | general, fuego, tienda | tronco, tronco2, tienda, lejos | (fuego se mueve solo) |
+| `banco` | general, ventanilla, cola | ventanilla, cajero, cola, cola2, caja_fuerte, entrada |  |
+| `empeno` | general, mostrador, estantes | cliente, dueno, estante, puerta |  |
+| `lavanderia` | general, maquinas, banco | lavadora, banco, centro, puerta |  |
+| `supermercado` | general, pasillo, caja | pasillo, carro, caja, cajera, estante |  |
+| `autobus` | general, ventana, asiento | asiento, asiento2, pie, barra | `parado: true` |
+| `cocina_rest` | general, fogones, pase | fogon, fogon2, pase, camarero, puerta |  |
+| `restaurante` | general, mesa, sala | mesa, mesa2, camarero, sola, puerta |  |
+| `fabrica` | general, cinta, alta | cinta, cinta2, maquina, jefe, taquillas | `parada: true` |
+| `obra` | general, andamio, grua | centro, ladrillos, andamio, caseta, lejos |  |
+| `almacen` | general, pasillo, alta | pasillo, pasillo2, toro, cajas | `toro: false` |
+| `call_center` | general, puesto, fila | puesto, puesto2, jefe, pasillo |  |
+| `jefe` | general, mesa, jefe | jefe, silla, silla2, ventana, puerta |  |
+| `juzgado` | general, juez, acusado | juez, acusado, abogado, testigo, publico |  |
+| `cuartucho` | general, colchon, ventana | colchon, caja, centro, ventana | `parpadeo: true` |
+| `caravana` | general, mesa, cocina | cocina, mesa, sofa, centro |  |
+| `mansion` | general, sofa, lampara | sofa, sofa2, centro, ventana, puerta |  |
+| `piscina` | general, tumbona, casa | tumbona, tumbona2, borde, agua, sombrilla |  |
+| `gasolinera` | general, surtidor, tienda | surtidor, coche, tienda, centro |  |
+| `hamburgueseria` | general, mostrador, mesa | cliente, cajero, plancha, mesa, puerta |  |
+| `cajero` | general, pantalla, calle | cajero, espera, farola, acera |  |
+| `plato_tv` | general, atril, publico | atril, atril2, presentador, publico |  |
+| `consulta` | general, mesa, camilla | medico, paciente, camilla, radiografia |  |
+| `granja` | general, granero, campo | camino, granero, valla, tractor, lejos |  |
+| `puerto` | general, muelle, mar | muelle, bolardo, contenedor, borde |  |
+| `cementerio` | general, tumba, lejos | tumba, lado, camino, panteon |  |
+| `feria` | general, caseta, noria | centro, caseta, caseta2, noria, lejos | `noria: false` |
+| `graduacion` | general, atril, publico | atril, escenario, escenario2, publico, pasillo | `gorros: true` |
+| `carcel` | general, barrotes, cama | cama, barrotes, fuera, rincon |  |
+| `selva` | general, bajo, charca | camino, lejos, charca, tronco |  |
+| `fondo_mar` | general, arrecife, arriba | centro, flota, roca, lejos |  |
 
-Los 19 últimos (desde `bano`) están en `decorados2.js` (6/12).
+Los 19 de `bano` a `campamento` están en `decorados2.js` (6/12) y los 30 de `banco` a `fondo_mar` en `decorados3.js` (10/12:
+dinero y trabajo para HSB, sitios de historias y unos cuantos raros para los Y si).
 
 ## Luz, clima y animaciones encima (6/12, formato de series de HSB)
 

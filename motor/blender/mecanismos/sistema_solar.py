@@ -30,9 +30,9 @@ class Mecanismo(Base):
 
     def construir(self, opc):
         estrellas()
-        self.SOL = ruido('sol', (1, 0.4, 0.05), (1, 0.7, 0.2), 5, 0, 0.5, (1, 0.45, 0.08), 4)
-        esfera('sol', 1.6, (0, 0, 0), self.SOL, 64)
-        l = luz('luz_sol', 'POINT', (0, 0, 0), 60000, (1, 0.92, 0.8))
+        self.SOL = ruido('sol', (0.95, 0.22, 0.02), (1, 0.62, 0.12), 5, 0, 0.5, (1, 0.45, 0.08), 0.95, emis_ruido=True)
+        esfera('sol', 1.6, (0, 0, 0), self.SOL, 64).visible_shadow = False   # si no, tapa la luz que lleva dentro
+        l = luz('luz_sol', 'POINT', (0, 0, 0), 2000, (1, 0.92, 0.8))
         l.data.shadow_soft_size = 1.6
         ORB = mat('orbita', (0.5, 0.6, 0.8), 0, 0.5, (0.4, 0.5, 0.8), 0.5)
         self.pl = {}

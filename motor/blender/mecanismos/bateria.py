@@ -26,7 +26,7 @@ class Mecanismo(Base):
         NEGRO = mat('negro', (0.05, 0.05, 0.06), 0.2, 0.4)
         self.CARGA = mat('carga', (0.2, 1, 0.3), 0, 0.2, (0.2, 1, 0.3), 4)
         self.CHISPA = mat('chispa', (0.8, 0.9, 1), 0, 0.2, (0.7, 0.85, 1), 0)
-        self.cuerpo = vacio('pila')
+        self.cuerpo = vacio('pila', (0, 0, -self.CENTRO[2]))    # el pivote ya esta a la altura del centro: la pila queda de pie en el suelo
         self.cuerpo.parent = self.piv
         for o in (cil('cristal', 0.75, 3.0, (0, 0, 1.6), m=CRIST, v=64), cil('base', 0.76, 0.2, (0, 0, 0.1), m=METAL, v=64),
                   cil('tapa', 0.76, 0.2, (0, 0, 3.1), m=METAL, v=64), cil('polo', 0.22, 0.2, (0, 0, 3.3), m=METAL, v=48),

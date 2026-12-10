@@ -83,7 +83,7 @@ class Mecanismo(Base):
         for h, fase, ang in self.humo:
             if a in ('motores', 'despega'):
                 u = (t * 0.5 + fase) % 1.0
-                h.location = (math.cos(ang) * (0.8 + u * 6), math.sin(ang) * (0.8 + u * 6), 0.6 + u * 1.5)
+                h.location = (math.cos(ang) * (0.8 + u * 4.5), math.sin(ang) * (0.8 + u * 4.5), 0.6 + u * 1.5)
                 s = 0.5 + u * 1.8
             else:
                 h.location, s = (0, 0, -60), 0.1
@@ -94,7 +94,7 @@ class Mecanismo(Base):
     def plano(self, a, p, q, t):
         z = self.f2.location.z
         if a == 'motores':
-            return lerp(V(3.5, -6, 1.2), V(3, -5.2, 1.0), q), V(0, 0, 1.2), 40
+            return lerp(V(7, -13, 2.2), V(6, -11.5, 1.8), q), V(0, 0, 1.6), 35
         if a == 'despega':
             return V(-7, -16, 3), V(0, 0, 4 + z * 0.6), 35
         if a in ('sube', 'separa'):

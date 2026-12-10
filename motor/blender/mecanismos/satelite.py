@@ -2,6 +2,7 @@
 import bpy, math
 from comun import *
 from mecanismos._base import Base
+from mecanismos.planeta import Mecanismo as Planeta
 
 
 class Mecanismo(Base):
@@ -45,15 +46,20 @@ class Mecanismo(Base):
         plato.location = (0, -0.4, 0.75)
         plato.rotation_euler = (math.radians(-60), 0, 0)
         plato.parent = self.piv
-        self.tierra = esfera('tierra', 30, (0, 0, -33), ruido('tierra', (0.03, 0.12, 0.45), (0.2, 0.4, 0.15), 1.2, 0, 0.5), 128)
-        esfera('atm', 30.6, (0, 0, -33), mat('atm', (0.3, 0.6, 1), 0, 0.5, (0.3, 0.6, 1), 0.8, alfa=0.12), 96)
+        # la Tierra de abajo con los materiales del planeta de siempre (oceanos, continentes, nubes y atmosfera)
+        # (hechas al tamano del planeta, radio 2, y escaladas x15: sus texturas van en coordenadas del objeto)
+        self.tierra = esfera('tierra', 2.0, (0, 0, -40), Planeta._mat_tierra(None, {}), 128)
+        capas = [self.tierra, esfera('nubes', 2.0 * 1.012, (0, 0, -40), Planeta._mat_nubes(None), 128),
+                 esfera('atm', 2.0 * 1.045, (0, 0, -40), Planeta._mat_atmos(None), 96)]
+        for o in capas:
+            o.scale = (15, 15, 15)
         self.ondas = []
         for k in range(4):
             bpy.ops.mesh.primitive_torus_add(major_radius=0.5, minor_radius=0.02, location=(0, 0, -50))
             self.ondas.append(poner(bpy.context.object, self.ONDA))
-        self.FUEGO = mat('fuego', (1, 0.5, 0.1), 0, 0.5, (1, 0.45, 0.1), 0, alfa=0.7)
-        self.fuego = esfera('fuego', 1.2, (0, 0, 0), self.FUEGO, 24)
-        self.fuego.scale = (1, 1, 2)
+        self.FUEGO = mat('fuego', (0.5, 0.1, 0.01), 0, 0.5, (1, 0.45, 0.1), 0, alfa=0.45)
+        self.fuego = esfera('fuego', 1.2, (0, 0, 1.4), self.FUEGO, 24)   # estela encima: el satelite cae y se sigue viendo
+        self.fuego.scale = (0.6, 0.6, 1.8)
         self.fuego.parent = self.piv
         luz('sol', 'SUN', (0, 0, 0), 4.5, (1, 0.96, 0.9), mira=(0.6, 0.8, -0.4))
 
@@ -65,13 +71,13 @@ class Mecanismo(Base):
             clave(pv, 'scale', f)
         if a == 'orbita':
             ang = t * 0.5
-            self.piv.location = (36 * math.sin(ang), 0, -33 + 36 * math.cos(ang))
+            self.piv.location = (43 * math.sin(ang), 0, -40 + 43 * math.cos(ang))
         elif a == 'cae':
             self.piv.location = (0, 3 * q, -2.4 * q * q)
         else:
             self.piv.location = (0, 0, 0)
         clave(self.piv, 'location', f)
-        brillo(self.FUEGO, (1, 0.45, 0.1), 15 * q if a == 'cae' else 0, f)
+        brillo(self.FUEGO, (1, 0.3, 0.04), 0.9 * q if a == 'cae' else 0, f)
         self.fuego.hide_render = a != 'cae' or p < 0.3
         self.fuego.keyframe_insert('hide_render', frame=f)
         brillo(self.ONDA, (0.3, 0.9, 1), 8 if a == 'senal' else 0, f)
@@ -84,9 +90,9 @@ class Mecanismo(Base):
 
     def plano(self, a, p, q, t):
         if a == 'orbita':
-            return V(-20, -75, 10), V(0, 0, -33), 35
+            return V(-20, -90, 10), V(0, 0, -40), 35
         if a == 'lejos':
-            return lerp(V(-2, -7, 1.5), V(-10, -70, 8), q), V(0, 0, -10 * q), 35
+            return lerp(V(-2, -7, 1.5), V(-10, -80, 8), q), V(0, 0, -14 * q), 35
         if a == 'senal':
             return lerp(V(-3, -5, 0.2), V(-2.5, -4.5, -0.3), q), V(0, 0, -1.2), 40
         return None

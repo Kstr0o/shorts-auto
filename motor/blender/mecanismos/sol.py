@@ -23,10 +23,10 @@ class Mecanismo(Base):
     def construir(self, opc):
         random.seed(2)
         estrellas()
-        self.SOL = ruido('plasma', (1, 0.35, 0.02), (1, 0.85, 0.35), 6, 0, 0.6, (1, 0.5, 0.1), 15, bultos=0.6)
+        self.SOL = ruido('plasma', (0.85, 0.12, 0.0), (1, 0.5, 0.06), 6, 0, 0.6, (1, 0.5, 0.1), 0.7, bultos=0.6, emis_ruido=True)
         self.bola = esfera('sol', 2.5, (0, 0, 0), self.SOL, 96)
         self.bola.parent = self.piv
-        self.halo = esfera('corona', 2.75, (0, 0, 0), mat('corona', (1, 0.6, 0.2), 0, 0.5, (1, 0.55, 0.15), 1.5, alfa=0.15), 64)
+        self.halo = esfera('corona', 2.75, (0, 0, 0), mat('corona', (1, 0.45, 0.1), 0, 0.5, (1, 0.4, 0.08), 0.8, alfa=0.12), 64)
         self.halo.parent = self.piv
         MANCHA = mat('mancha', (0.05, 0.02, 0.0), 0, 0.8)
         self.manchas = []
@@ -42,14 +42,14 @@ class Mecanismo(Base):
         self.arco = curva('llamarada', pts, 0.12, self.LLAMA)
         self.arco.data.bevel_factor_mapping_end = 'SPLINE'
         self.tierra = esfera('tierra', 0.05, (0, 0, -60), ruido('tierra', (0.05, 0.2, 0.6), (0.2, 0.45, 0.2), 4, 0, 0.5), 32)
-        luz('relleno', 'POINT', (0, -6, 2), 3000, (1, 0.8, 0.6))
+        luz('relleno', 'POINT', (0, -6, 2), 300, (1, 0.8, 0.6))   # flojo: con mas, el plasma sale palido
 
     def animar(self, a, p, t, f):
         q = suave(p)
         col = (1, 0.5, 0.1)
-        fz = 15
+        fz = 0.7                                       # por debajo de 1: AgX lo deja naranja y no lo quema a blanco
         if a == 'apaga':
-            col, fz = (lerp(1, 0.6, q), lerp(0.5, 0.08, q), lerp(0.1, 0.02, q)), lerp(15, 2, q)
+            col, fz = (lerp(1, 0.6, q), lerp(0.5, 0.08, q), lerp(0.1, 0.02, q)), lerp(0.7, 0.12, q)
         brillo(self.SOL, col, fz, f)
         k = lerp(1, 3, q) if a == 'gigante' else 1.0
         self.piv.scale = (k, k, k)

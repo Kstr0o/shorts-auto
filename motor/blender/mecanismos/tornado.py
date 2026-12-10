@@ -91,6 +91,8 @@ class Mecanismo(Base):
             return lerp(V(2.5, -6, 0.8), V(1.8, -5, 0.6), q), V(0, 0, 0.8), 45
         if a == 'lejos':
             return lerp(V(-4, -16, 2.5), V(-8, -32, 3.5), q), V(0, 0, 3.5), 35
+        if a == 'bajo':                                   # a ras de suelo mirando hacia arriba (la de Base quedaria bajo tierra)
+            return lerp(V(3, -9, 0.4), V(2.4, -8, 0.35), q), V(0, 0, 5), 28
         if a == 'se_forma':
             return V(-4, -16, 2.5), V(0, 0, 3.5), 35
         return None

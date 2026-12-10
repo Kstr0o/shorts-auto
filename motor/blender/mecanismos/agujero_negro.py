@@ -23,7 +23,7 @@ class Mecanismo(Base):
         estrellas(400, 4)
         NEGRO = mat('negro', (0, 0, 0), 0, 1.0)
         NEGRO.node_tree.nodes['Principled BSDF'].inputs['Specular IOR Level'].default_value = 0.0   # negro de verdad, sin reflejos
-        self.DISCO = mat('disco', (1, 0.5, 0.1), 0, 0.5, (1, 0.45, 0.08), 1.6)
+        self.DISCO = mat('disco', (0.3, 0.08, 0.01), 0, 0.5, (1, 0.45, 0.08), 1.1)
         nt = self.DISCO.node_tree
         b = nt.nodes['Principled BSDF']
         grad = nt.nodes.new('ShaderNodeTexGradient')
@@ -32,17 +32,30 @@ class Mecanismo(Base):
         mapa.inputs['Scale'].default_value = (0.2, 0.2, 0.2)
         tc = nt.nodes.new('ShaderNodeTexCoord')
         ramp = nt.nodes.new('ShaderNodeValToRGB')
-        ramp.color_ramp.elements[0].color = (0.6, 0.1, 0.01, 1)
-        ramp.color_ramp.elements[1].position = 0.7
-        ramp.color_ramp.elements[1].color = (1, 0.7, 0.3, 1)
+        ramp.color_ramp.elements[0].color = (0.25, 0.02, 0.0, 1)         # borde de fuera rojo oscuro
+        ramp.color_ramp.elements[1].position = 0.72
+        ramp.color_ramp.elements[1].color = (1, 0.75, 0.35, 1)          # borde de dentro casi blanco
+        mid = ramp.color_ramp.elements.new(0.45)
+        mid.color = (1, 0.32, 0.03, 1)
         nt.links.new(tc.outputs['Object'], mapa.inputs['Vector'])
         nt.links.new(mapa.outputs['Vector'], grad.inputs['Vector'])
-        nt.links.new(grad.outputs['Fac'], ramp.inputs['Fac'])
+        ondas = nt.nodes.new('ShaderNodeTexWave')                      # vetas en espiral para que se note que gira
+        ondas.wave_type = 'RINGS'
+        ondas.inputs['Scale'].default_value = 0.15
+        ondas.inputs['Distortion'].default_value = 4
+        ondas.inputs['Detail'].default_value = 4
+        mezcla = nt.nodes.new('ShaderNodeMath')
+        mezcla.operation = 'MULTIPLY_ADD'
+        mezcla.inputs[1].default_value = 0.15
+        nt.links.new(tc.outputs['Object'], ondas.inputs['Vector'])
+        nt.links.new(ondas.outputs['Fac'], mezcla.inputs[0])
+        nt.links.new(grad.outputs['Fac'], mezcla.inputs[2])
+        nt.links.new(mezcla.outputs['Value'], ramp.inputs['Fac'])
         nt.links.new(ramp.outputs['Color'], b.inputs['Emission Color'])
         self.grupo = vacio('agujero')
         esfera('horizonte', 1.0, (0, 0, 0), NEGRO, 64).parent = self.grupo
         self.discos = []
-        for k, (r1, r2) in enumerate(((1.5, 4.8), (1.4, 3.0))):
+        for k, (r1, r2) in enumerate(((1.5, 4.8), (1.3, 1.9))):        # el disco y el anillo fino de luz
             bpy.ops.mesh.primitive_circle_add(vertices=128, radius=r2, fill_type='NGON')
             d = bpy.context.object
             d.modifiers.new('s', 'SOLIDIFY').thickness = 0.02
@@ -59,6 +72,7 @@ class Mecanismo(Base):
             self.discos.append(d)
         # el anillo de arriba (la luz que da la vuelta por detras): de canto hacia la camara
         self.discos[1].rotation_euler = (math.radians(80), 0, 0)
+        poner(self.discos[1], mat('anillo', (0.4, 0.12, 0.02), 0, 0.5, (1, 0.42, 0.07), 0.9))   # naranja liso: con el degradado del disco salia crema
         self.grupo.rotation_euler = (math.radians(12), 0, 0)
         self.roca = esfera('roca', 0.2, (0, 0, -60), ruido('roca', (0.3, 0.28, 0.25), (0.5, 0.45, 0.4), 6, 0, 0.8, bultos=0.5), 24)
         self.ang = 0.0

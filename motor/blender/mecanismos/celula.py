@@ -47,12 +47,14 @@ class Mecanismo(Base):
         VES = mat('vesicula', (0.4, 0.9, 0.5), 0, 0.3, (0.3, 1, 0.4), 0.5)
         self.c1, self.nuc, self.mitos = self._celula('cel', MEM, NUC, NUCL, self.MITO, VES)
         self.c1.parent = self.piv
+        self.mem = bpy.data.objects['cel_mem']
         self.c2, _, _ = self._celula('cel2', MEM, NUC, NUCL, self.MITO, VES)
         self.c2.parent = self.piv
         TEN = mat('tejido', (0.6, 0.8, 0.9), 0, 0.1, vidrio=0.8, alfa=0.3)
+        self.otras = []
         for k in range(12):
             a = k / 12 * 2 * math.pi
-            esfera('otra', 1.8, (8 * math.cos(a), 5 + 6 * math.sin(a), random.uniform(-3, 3)), TEN, 32)
+            self.otras.append(esfera('otra', 1.8, (8 * math.cos(a), 5 + 6 * math.sin(a), random.uniform(-3, 3)), TEN, 32))
 
     def animar(self, a, p, t, f):
         q = suave(p)
@@ -66,6 +68,11 @@ class Mecanismo(Base):
             clave(c, 'location', f)
             clave(c, 'scale', f)
         self.c2.keyframe_insert('hide_render', frame=f)
+        self.mem.hide_render = a in ('de_cerca', 'mitocondria', 'nucleo')   # de cerca la membrana lo blanquea todo
+        self.mem.keyframe_insert('hide_render', frame=f)
+        for o in self.otras:                              # el tejido solo en los planos abiertos: en los cercanos tapa la camara
+            o.hide_render = a not in ('general', 'gira', 'lejos')
+            o.keyframe_insert('hide_render', frame=f)
         brillo(self.MITO, (1, 0.5, 0.1), 6 * q if a == 'mitocondria' else 0.3, f)
         late = 1 + (0.06 * math.sin(t * 4) if a == 'nucleo' else 0)
         self.nuc.scale = (late,) * 3

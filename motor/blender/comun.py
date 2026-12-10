@@ -286,8 +286,9 @@ def curva(nombre, pts, grosor, m=None, liso_=True):
     return o
 
 
-def ruido(nombre, color1, color2, escala=4.0, metal=0.0, rug=0.5, emis=None, fuerza=0.0, bultos=0.0):
-    """Material con manchas de ruido entre dos colores (piel, roca, lava...) y relieve opcional."""
+def ruido(nombre, color1, color2, escala=4.0, metal=0.0, rug=0.5, emis=None, fuerza=0.0, bultos=0.0, emis_ruido=False):
+    """Material con manchas de ruido entre dos colores (piel, roca, lava...) y relieve opcional.
+    emis_ruido: la luz propia sigue las manchas (soles, plasma) en vez de ser de un color liso que se quema a blanco."""
     m = mat(nombre, color1, metal, rug, emis, fuerza)
     nt = m.node_tree
     N, L = nt.nodes, nt.links
@@ -300,6 +301,8 @@ def ruido(nombre, color1, color2, escala=4.0, metal=0.0, rug=0.5, emis=None, fue
     cr.color_ramp.elements[1].position, cr.color_ramp.elements[1].color = 0.65, (*color2, 1)
     L.new(ns.outputs['Fac'], cr.inputs['Fac'])
     L.new(cr.outputs['Color'], b.inputs['Base Color'])
+    if emis_ruido:
+        L.new(cr.outputs['Color'], b.inputs['Emission Color'])
     if bultos:
         bu = N.new('ShaderNodeBump')
         bu.inputs['Strength'].default_value = bultos
