@@ -25,6 +25,8 @@ class Mecanismo:
         'tirador': 'el tirador que se agarra con los dedos',
         'dI10': 'un diente de la izquierda en la parte cerrada (dI00..dI33 de abajo a arriba)',
         'dD10': 'un diente de la derecha en la parte cerrada (dD00..dD33)',
+        'dI07': 'el diente de la izquierda que queda en el centro del plano "dientes" (cursor en 0)',
+        'dD07': 'el diente de la derecha que queda en el centro del plano "dientes" (cursor en 0)',
         'dI30': 'un diente de la izquierda en la parte abierta',
         'cI10': 'la cinta de tela de la izquierda',
     }
