@@ -1,0 +1,248 @@
+{
+ "n": 6,
+ "serie": "cut",
+ "idiomas": [
+  "en"
+ ],
+ "subtitulos": "pop",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "titulo": {
+  "en": "How a click pen remembers in or out 🖊️"
+ },
+ "descripcion": {
+  "en": "Button, rotating cam, spring and ball tip: why one click hides the tip and the next one shows it.\n\n#engineering #howitworks"
+ },
+ "tags": {
+  "en": [
+   "how a click pen works",
+   "retractable pen mechanism",
+   "ballpoint pen",
+   "everyday engineering"
+  ]
+ },
+ "originalidad": "Cutaway 3D click pen built from scratch in our studio, explained step by step.",
+ "blender": {
+  "mecanismo": "boligrafo"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "HOW A CLICK PEN WORKS"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "Click, the tip comes out. Click again, it hides. So how does the pen remember? Let's look inside."
+   },
+   "destacar": {
+    "en": [
+     "remember?"
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "en": "INSIDE"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "recambio",
+     "texto": {
+      "en": "Ink refill"
+     },
+     "sub": {
+      "en": "pushed up by a spring"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Inside there's an ink refill, and a spring that always pushes it back up."
+   },
+   "destacar": {
+    "en": [
+     "spring"
+    ]
+   },
+   "b3d": "por_dentro"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "en": "FIRST CLICK"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "pulsador",
+     "texto": {
+      "en": "Button"
+     },
+     "sub": {
+      "en": "pushes the cam down"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "When you press the button, it pushes a little part called the cam down, and the tip comes out."
+   },
+   "destacar": {
+    "en": [
+     "cam"
+    ]
+   },
+   "b3d": "clic"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "en": "THE CAM"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "leva",
+     "texto": {
+      "en": "Cam"
+     },
+     "sub": {
+      "en": "turns a bit each click"
+     },
+     "lado": "izq",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Each press also twists the cam a little. Its teeth catch on a ledge, so the tip stays out."
+   },
+   "destacar": {
+    "en": [
+     "twists"
+    ]
+   },
+   "b3d": "leva"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "en": "SECOND CLICK"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "muelle_boli",
+     "texto": {
+      "en": "Spring"
+     },
+     "sub": {
+      "en": "pushes the tip back"
+     },
+     "lado": "der",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Click again. The cam twists once more, drops into a groove, and the spring pushes the tip back in."
+   },
+   "destacar": {
+    "en": [
+     "groove,"
+    ]
+   },
+   "b3d": "otro_clic"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "en": "THE TIP"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "punta_boli",
+     "texto": {
+      "en": "Ball tip"
+     },
+     "sub": {
+      "en": "rolls the ink out"
+     },
+     "lado": "izq",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "At the very end, a tiny ball rolls as you write and spreads the ink."
+   },
+   "destacar": {
+    "en": [
+     "ball"
+    ]
+   },
+   "b3d": "punta"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "One turning cam with two resting spots. That's a click pen."
+   },
+   "destacar": {
+    "en": [
+     "two"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

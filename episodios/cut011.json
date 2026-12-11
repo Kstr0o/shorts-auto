@@ -1,0 +1,248 @@
+{
+ "n": 11,
+ "serie": "cut",
+ "idiomas": [
+  "en"
+ ],
+ "subtitulos": "pop",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "titulo": {
+  "en": "How a jet engine pushes a plane ✈️"
+ },
+ "descripcion": {
+  "en": "Fan, compressor, combustor and turbine: how a turbofan keeps itself running and pushes a plane forward.\n\n#engineering #howitworks"
+ },
+ "tags": {
+  "en": [
+   "how a jet engine works",
+   "turbofan engine",
+   "aircraft engine",
+   "everyday engineering"
+  ]
+ },
+ "originalidad": "Cutaway 3D turbofan built from scratch in our studio, explained step by step.",
+ "blender": {
+  "mecanismo": "turbina_avion"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "HOW A JET ENGINE WORKS"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "A jet engine pushes a plane with nothing but air. Let's look inside."
+   },
+   "destacar": {
+    "en": [
+     "air."
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "en": "THE FAN"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "ventilador",
+     "texto": {
+      "en": "Fan"
+     },
+     "sub": {
+      "en": "moves most of the air"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Up front, a giant fan swallows air. Most of it actually flows around the engine core, not through it."
+   },
+   "destacar": {
+    "en": [
+     "around"
+    ]
+   },
+   "b3d": "ventilador"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "en": "COMPRESS"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "compresor",
+     "texto": {
+      "en": "Compressor"
+     },
+     "sub": {
+      "en": "squeezes the air"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "The rest enters the core, where rows of smaller and smaller blades squeeze it tight."
+   },
+   "destacar": {
+    "en": [
+     "squeeze"
+    ]
+   },
+   "b3d": "compresor"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "en": "BURN"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "camara_comb",
+     "texto": {
+      "en": "Combustor"
+     },
+     "sub": {
+      "en": "fuel burns here"
+     },
+     "lado": "der",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Fuel is sprayed into that squeezed air and burns nonstop, making it hot and fast."
+   },
+   "destacar": {
+    "en": [
+     "nonstop,"
+    ]
+   },
+   "b3d": "combustion"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "en": "TURBINE"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "turbina",
+     "texto": {
+      "en": "Turbine"
+     },
+     "sub": {
+      "en": "spun by hot gas"
+     },
+     "lado": "izq",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "On the way out, the hot gas spins a turbine. A shaft carries that spin back to the fan and compressor."
+   },
+   "destacar": {
+    "en": [
+     "shaft"
+    ]
+   },
+   "b3d": "turbina"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "en": "THRUST"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "tobera",
+     "texto": {
+      "en": "Nozzle"
+     },
+     "sub": {
+      "en": "air shoots out"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "So the engine keeps itself running, and all that air blasted backward pushes the plane forward."
+   },
+   "destacar": {
+    "en": [
+     "forward."
+    ]
+   },
+   "b3d": "funciona"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "Suck, squeeze, burn, blow. That's a jet engine."
+   },
+   "destacar": {
+    "en": [
+     "burn,"
+    ]
+   },
+   "b3d": "lejos"
+  }
+ ]
+}

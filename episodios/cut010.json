@@ -1,0 +1,248 @@
+{
+ "n": 10,
+ "serie": "cut",
+ "idiomas": [
+  "en"
+ ],
+ "subtitulos": "pop",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "titulo": {
+  "en": "What's inside a fire extinguisher 🧯"
+ },
+ "descripcion": {
+  "en": "Powder, pressurized gas, gauge, pin and siphon tube: what happens when you squeeze the handle.\n\n#engineering #howitworks"
+ },
+ "tags": {
+  "en": [
+   "how a fire extinguisher works",
+   "fire extinguisher inside",
+   "fire safety",
+   "everyday engineering"
+  ]
+ },
+ "originalidad": "Cutaway 3D fire extinguisher built from scratch in our studio, explained step by step.",
+ "blender": {
+  "mecanismo": "extintor"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "HOW AN EXTINGUISHER WORKS"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "A fire extinguisher sits quietly for years, ready to work in one second. Let's look inside."
+   },
+   "destacar": {
+    "en": [
+     "second."
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "en": "INSIDE"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "polvo_ex",
+     "texto": {
+      "en": "Powder"
+     },
+     "sub": {
+      "en": "puts out the fire"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "The tank is full of a dry powder, packed in with gas under high pressure."
+   },
+   "destacar": {
+    "en": [
+     "pressure."
+    ]
+   },
+   "b3d": "por_dentro"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "en": "THE GAUGE"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "manometro_ex",
+     "texto": {
+      "en": "Gauge"
+     },
+     "sub": {
+      "en": "green means ready"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "The gauge on top shows that pressure. If the needle is in the green, it's ready."
+   },
+   "destacar": {
+    "en": [
+     "green,"
+    ]
+   },
+   "b3d": "manometro"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "en": "THE PIN"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "pasador_ex",
+     "texto": {
+      "en": "Safety pin"
+     },
+     "sub": {
+      "en": "stops accidents"
+     },
+     "lado": "izq",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "First you pull the pin. It's only there so the handle can't be squeezed by accident."
+   },
+   "destacar": {
+    "en": [
+     "pin."
+    ]
+   },
+   "b3d": "pasador"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "en": "SQUEEZE"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "vastago_ex",
+     "texto": {
+      "en": "Valve stem"
+     },
+     "sub": {
+      "en": "opens the valve"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Squeezing the handle pushes a stem down and opens the valve."
+   },
+   "destacar": {
+    "en": [
+     "valve."
+    ]
+   },
+   "b3d": "aprieta"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "en": "BLAST"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "sifon",
+     "texto": {
+      "en": "Siphon tube"
+     },
+     "sub": {
+      "en": "powder goes up"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "The gas shoves the powder up a tube from the bottom and out of the hose, smothering the flames."
+   },
+   "destacar": {
+    "en": [
+     "smothering"
+    ]
+   },
+   "b3d": "sale"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "Pressure in, powder out. That's a fire extinguisher."
+   },
+   "destacar": {
+    "en": [
+     "powder"
+    ]
+   },
+   "b3d": "general"
+  }
+ ]
+}

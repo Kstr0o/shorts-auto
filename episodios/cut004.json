@@ -1,0 +1,284 @@
+{
+ "n": 4,
+ "serie": "cut",
+ "idiomas": [
+  "en"
+ ],
+ "subtitulos": "pop",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "titulo": {
+  "en": "What really happens inside a car engine 🚗"
+ },
+ "descripcion": {
+  "en": "Piston, valves, spark plug and crankshaft: the four strokes that turn fuel into motion.\n\n#engineering #howitworks"
+ },
+ "tags": {
+  "en": [
+   "how a car engine works",
+   "four stroke engine",
+   "piston and crankshaft",
+   "everyday engineering"
+  ]
+ },
+ "originalidad": "Cutaway 3D four-stroke engine built from scratch in our studio, explained step by step.",
+ "blender": {
+  "mecanismo": "motor_coche"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "HOW AN ENGINE MAKES POWER"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "A car engine turns tiny explosions into motion, thousands of times a minute. Let's look inside."
+   },
+   "destacar": {
+    "en": [
+     "explosions"
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 6,
+     "texto": {
+      "en": "THE PISTON"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "piston",
+     "texto": {
+      "en": "Piston"
+     },
+     "sub": {
+      "en": "slides up and down"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Inside each cylinder, a metal piston slides up and down. Everything else is built around it."
+   },
+   "destacar": {
+    "en": [
+     "piston"
+    ]
+   },
+   "b3d": "por_dentro"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 6,
+     "texto": {
+      "en": "INTAKE"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "valvula_adm",
+     "texto": {
+      "en": "Intake valve"
+     },
+     "sub": {
+      "en": "lets air and fuel in"
+     },
+     "lado": "izq",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "First, the intake valve opens and the piston drops, pulling in a mix of air and fuel."
+   },
+   "destacar": {
+    "en": [
+     "fuel."
+    ]
+   },
+   "b3d": "admision"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 6,
+     "texto": {
+      "en": "SQUEEZE"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "mezcla",
+     "texto": {
+      "en": "Air and fuel"
+     },
+     "sub": {
+      "en": "squeezed tight"
+     },
+     "lado": "der",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Both valves close and the piston rises, squeezing that mix into a tiny space."
+   },
+   "destacar": {
+    "en": [
+     "squeezing"
+    ]
+   },
+   "b3d": "compresion"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 6,
+     "texto": {
+      "en": "BANG"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "bujia",
+     "texto": {
+      "en": "Spark plug"
+     },
+     "sub": {
+      "en": "makes the spark"
+     },
+     "lado": "izq",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "The spark plug fires. The mix explodes and slams the piston back down. That push is the power."
+   },
+   "destacar": {
+    "en": [
+     "power."
+    ]
+   },
+   "b3d": "explosion"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 6,
+     "texto": {
+      "en": "EXHAUST"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "valvula_esc",
+     "texto": {
+      "en": "Exhaust valve"
+     },
+     "sub": {
+      "en": "lets burnt gas out"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Then the exhaust valve opens and the piston pushes the burnt gas out."
+   },
+   "destacar": {
+    "en": [
+     "exhaust"
+    ]
+   },
+   "b3d": "escape"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 6,
+     "de": 6,
+     "texto": {
+      "en": "THE CRANK"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "ciguenal",
+     "texto": {
+      "en": "Crankshaft"
+     },
+     "sub": {
+      "en": "turns push into spin"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "The crankshaft turns all that up and down into spinning, and that spin drives your wheels."
+   },
+   "destacar": {
+    "en": [
+     "spinning,"
+    ]
+   },
+   "b3d": "funciona"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "Suck, squeeze, bang, blow. That's a car engine."
+   },
+   "destacar": {
+    "en": [
+     "bang,"
+    ]
+   },
+   "b3d": "general"
+  }
+ ]
+}

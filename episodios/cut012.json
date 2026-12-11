@@ -1,0 +1,248 @@
+{
+ "n": 12,
+ "serie": "cut",
+ "idiomas": [
+  "en"
+ ],
+ "subtitulos": "pop",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "titulo": {
+  "en": "What a washing machine really does 🧺"
+ },
+ "descripcion": {
+  "en": "Drum, tub, paddles, belt, pump and springs: one full wash cycle in under a minute.\n\n#engineering #howitworks"
+ },
+ "tags": {
+  "en": [
+   "how a washing machine works",
+   "washing machine drum",
+   "spin cycle",
+   "everyday engineering"
+  ]
+ },
+ "originalidad": "Cutaway 3D washing machine built from scratch in our studio, explained step by step.",
+ "blender": {
+  "mecanismo": "lavadora"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "HOW A WASHER WORKS"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "A washing machine is basically a spinning drum with some clever timing. Let's look inside."
+   },
+   "destacar": {
+    "en": [
+     "timing."
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "en": "TWO TUBS"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "tambor",
+     "texto": {
+      "en": "Drum"
+     },
+     "sub": {
+      "en": "full of holes"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Inside are two tubs. The outer one holds the water. The inner drum has holes and spins."
+   },
+   "destacar": {
+    "en": [
+     "holes"
+    ]
+   },
+   "b3d": "por_dentro"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "en": "FILL"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "agua_lav",
+     "texto": {
+      "en": "Water"
+     },
+     "sub": {
+      "en": "fills the tub"
+     },
+     "lado": "der",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "First, water flows in and fills the bottom of the tub."
+   },
+   "destacar": {
+    "en": [
+     "fills"
+    ]
+   },
+   "b3d": "llena"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "en": "WASH"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "pala",
+     "texto": {
+      "en": "Paddle"
+     },
+     "sub": {
+      "en": "lifts the clothes"
+     },
+     "lado": "izq",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "The drum turns slowly. Paddles lift the clothes and drop them back into the water, again and again."
+   },
+   "destacar": {
+    "en": [
+     "drop"
+    ]
+   },
+   "b3d": "lava"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "en": "THE MOTOR"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "correa",
+     "texto": {
+      "en": "Belt"
+     },
+     "sub": {
+      "en": "turns the drum"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Underneath, a motor turns the drum with a belt and a big pulley."
+   },
+   "destacar": {
+    "en": [
+     "belt"
+    ]
+   },
+   "b3d": "motor"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "en": "SPIN"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "muelle_lav",
+     "texto": {
+      "en": "Spring"
+     },
+     "sub": {
+      "en": "holds the shaking tub"
+     },
+     "lado": "izq",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "After the pump drains the water, the drum spins really fast. Water flies out through the holes, while springs hold the shaking tub."
+   },
+   "destacar": {
+    "en": [
+     "flies"
+    ]
+   },
+   "b3d": "centrifuga"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "Fill, tumble, drain, spin. That's a washing machine."
+   },
+   "destacar": {
+    "en": [
+     "spin."
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

@@ -187,7 +187,7 @@ class Maqueta(Base):
             self.cortador.display_type = 'WIRE'
             self._alto_corte = 60 + 3 * R
             for o in self._carcasas:
-                if self.M['corte'].name not in [s.name for s in o.data.materials]:
+                if self.M['corte'].name not in [s.name for s in o.data.materials if s]:
                     o.data.materials.append(self.M['corte'])
                 md = o.modifiers.new('corte', 'BOOLEAN')
                 md.operation, md.object, md.solver = 'DIFFERENCE', self.cortador, 'EXACT'

@@ -1,0 +1,248 @@
+{
+ "n": 8,
+ "serie": "cut",
+ "idiomas": [
+  "en"
+ ],
+ "subtitulos": "pop",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "titulo": {
+  "en": "What stops the water inside a tap 🚰"
+ },
+ "descripcion": {
+  "en": "Handle, threaded spindle, rubber washer and seat: why a tap opens, closes, and one day starts to drip.\n\n#engineering #howitworks"
+ },
+ "tags": {
+  "en": [
+   "how a tap works",
+   "faucet washer",
+   "dripping tap",
+   "everyday engineering"
+  ]
+ },
+ "originalidad": "Cutaway 3D tap built from scratch in our studio, explained step by step.",
+ "blender": {
+  "mecanismo": "grifo"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "HOW A TAP WORKS"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "Turn a tap a little and the water flows. Turn it back and it stops. Let's look inside."
+   },
+   "destacar": {
+    "en": [
+     "stops."
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "en": "THE SEAT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "asiento",
+     "texto": {
+      "en": "Seat"
+     },
+     "sub": {
+      "en": "where water passes"
+     },
+     "lado": "der",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Inside, the water waits under a small round hole called the seat."
+   },
+   "destacar": {
+    "en": [
+     "seat."
+    ]
+   },
+   "b3d": "por_dentro"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "en": "THE WASHER"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "zapata",
+     "texto": {
+      "en": "Washer"
+     },
+     "sub": {
+      "en": "rubber plug"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "On top of it sits a rubber washer, pressed down hard. While it's there, nothing gets through."
+   },
+   "destacar": {
+    "en": [
+     "washer,"
+    ]
+   },
+   "b3d": "zapata"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "en": "OPEN"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "husillo",
+     "texto": {
+      "en": "Spindle"
+     },
+     "sub": {
+      "en": "screws up and down"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Turning the handle screws a threaded spindle upward. The washer lifts and water rushes through the gap."
+   },
+   "destacar": {
+    "en": [
+     "rushes"
+    ]
+   },
+   "b3d": "abre"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "en": "CLOSE"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "maneta",
+     "texto": {
+      "en": "Handle"
+     },
+     "sub": {
+      "en": "turns the spindle"
+     },
+     "lado": "izq",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Turn it back, the spindle screws down, and the washer seals the seat again."
+   },
+   "destacar": {
+    "en": [
+     "seals"
+    ]
+   },
+   "b3d": "cierra"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "en": "THE DRIP"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "zapata",
+     "texto": {
+      "en": "Worn washer"
+     },
+     "sub": {
+      "en": "can't fully seal"
+     },
+     "lado": "der",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "When the washer wears out, it can't seal perfectly, and that's your dripping tap."
+   },
+   "destacar": {
+    "en": [
+     "dripping"
+    ]
+   },
+   "b3d": "gotea"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "A screw, a rubber washer and a hole. That's a tap."
+   },
+   "destacar": {
+    "en": [
+     "screw,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}
