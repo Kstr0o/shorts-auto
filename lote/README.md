@@ -262,6 +262,12 @@
 >      palabras) con una cifra verificable (tamano, velocidad, cuantos hay en el mundo...).
 >   5. **Remate que reencuadra** (origen, record o uso sorprendente, sin capitulo) con la accion `general` del
 >      principio, para que el final enlace con el inicio y el Short haga bucle. Nada de "That's a <cosa>." como cierre.
+> - **Temas (decision del dueno 11/12): primero las GRANDES OBRAS** (lo que mas le gusta: esclusas, presas que dan luz, juntas de
+>   dilatacion de los puentes, puentes, tuneles, rascacielos, depositos de agua, gruas...). Cada semana **al menos 10 de los 14** salen de
+>   las maquetas de obras: `esclusa`, `presa`, `junta_dilatacion`, `puente_colgante`, `puente_levadizo`, `tuneladora`, `deposito_agua`,
+>   `amortiguador_masa`, `grua`, `aerogenerador`, `reactor_nuclear`, `ascensor`, `escalera_mecanica`, `molino_agua`, `tornillo_arquimedes`,
+>   `excavadora`, `panel_solar`, `transformador`, `submarino`. El resto, objetos de casa o maquinas. Si se acaban las de obras, avisar
+>   en el resumen para hacer maquetas nuevas (nunca repetir una ya usada).
 > - **Titulo con un dato o una pieza concreta**, no "How X works" (sale "cubierto": el formato tiene mucha competencia). Ejemplos que
 >   pasaron: ver `lote/originalidad.md`. El campo `originalidad` del json y el `angulo` de la propuesta dicen la pieza o el dato.
 > - **Comprobar:** `validar.py` sin errores y que cada `llamada` caiga en pantalla: `MOTOR3D=cycles HOJA=<segundos> pintar.py` en local

@@ -97,7 +97,7 @@ Los subtitulos van abajo (`"y_sub": 1560` en cada escena) para no pisar los capi
 
 ## Maquetas de ingeniería (canal A Deeper Look Into Engineering)
 
-61 maquetas "cómo funciona por dentro" hechas el 10/12 (para un mes a 2 Shorts al día, de sobra). Son del canal de
+61 maquetas "cómo funciona por dentro" hechas el 10/12 (+5 de grandes obras el 11/12) (para un mes a 2 Shorts al día, de sobra). Son del canal de
 ingeniería: **no se usan en los Y si** de los Laboratorios. Todas heredan de `mecanismos/_maqueta.py` (que hereda de
 `_base.py`) y comparten:
 
@@ -116,6 +116,7 @@ ingeniería: **no se usan en los Y si** de los Laboratorios. Todas heredan de `m
 | `aerogenerador` | Aerogenerador (molino de viento de luz) con la gondola en corte | general, por_dentro, funciona, multiplicadora, generador, palas, orienta, despiece, de_cerca, gira, bajo, lejos | palas_eolica, buje, eje_lento, multiplicadora, eje_rapido, generador, gondola, torre |
 | `airbag` | Airbag del volante | general, por_dentro, funciona, sensor, inflador, infla, desinfla, despiece, de_cerca, gira, lejos | volante_a, tapa_a, bolsa_aire, inflador, sensor_a, bola_sensor, cable_a |
 | `altavoz` | Altavoz en corte | general, por_dentro, funciona, bobina, grave, agudo, iman, despiece, de_cerca, gira, lejos | cono_alt, bobina_movil, iman_alt, polo, suspension, arana, chasis, ondas |
+| `amortiguador_masa` | Amortiguador de masa de un rascacielos (bola que frena el balanceo) | general, por_dentro, funciona, sin_bola, viento, bola, pistones, despiece, de_cerca, gira, lejos | torre_a, bola_a, cable_a, piston_a, planta_a, suelo_a |
 | `amortiguador` | Amortiguador con muelle (suspension de coche) en corte | general, por_dentro, funciona, bache, muelle, aceite, sin_aceite, despiece, de_cerca, gira, lejos | muelle_s, vastago, piston_amort, aceite, tubo_amort, copela |
 | `ascensor` | Ascensor en corte | general, por_dentro, sube, baja, funciona, polea, contrapeso, freno, puertas, despiece, de_cerca, gira, lejos | cabina, contrapeso, polea_asc, motor_asc, cables, guia, freno_seg, hueco |
 | `aspiradora` | Aspiradora ciclonica en corte | general, por_dentro, funciona, ciclon, motor, filtro, deposito, despiece, de_cerca, gira, lejos | ciclon_a, deposito_a, filtro_a, ventilador_a, motor_a, tubo_a, polvo0 |
@@ -130,6 +131,7 @@ ingeniería: **no se usan en los Y si** de los Laboratorios. Todas heredan de `m
 | `candado` | Candado de llave en corte | general, por_dentro, funciona, llave, pernos, gira_llave, abre, cierra, despiece, de_cerca, gira, lejos | cuerpo_c, arco, cilindro_c, perno_llave0, perno_cont0, leva_c, cerrojo_i, llave_c |
 | `cinturon` | Enrollador del cinturon de seguridad | general, por_dentro, funciona, tira, frenazo, recoge, trinquete, despiece, de_cerca, gira, lejos | carrete, cinta, muelle_espiral, rueda_bloqueo, trinquete_c, pendulo_c, caja_c |
 | `cisterna` | Cisterna del vater en corte | general, por_dentro, funciona, descarga, llena, flotador, tapon, rebosadero, despiece, de_cerca, gira, lejos | tapon_goma, cadena, palanca, flotador, valvula_llen, rebosadero, agua_cis, tanque, taza |
+| `deposito_agua` | Deposito elevado (torre de agua) con bomba, tuberia y casa | general, por_dentro, funciona, bombea, baja, presion, deposito, despiece, de_cerca, gira, lejos | deposito_d, agua_d, columna_d, bomba_d, tuberia_d, casa_d, grifo_d, manometro_d |
 | `diferencial` | Diferencial de coche en corte | general, por_dentro, funciona, curva, atascada, pinon_corona, satelites, despiece, de_cerca, gira, lejos | pinon_dif, corona, satelite, planetario_izq, palier_izq, rueda_dif_izq, rueda_dif_der, caja_dif |
 | `direccion` | Direccion de cremallera de un coche | general, por_dentro, funciona, izquierda, derecha, pinon, ruedas, despiece, de_cerca, gira, lejos | volante_dir, columna, pinon, cremallera_dir, bieleta_izq, rueda_izq, rueda_der, caja_dir |
 | `disco_duro` | Disco duro por dentro | general, por_dentro, funciona, busca, cabezal, lee, aparca, despiece, de_cerca, arriba, gira, lejos | plato, brazo_hdd, cabezal_hdd, bobina_hdd, iman_hdd, eje_hdd, caja_hdd, pista |
@@ -145,6 +147,7 @@ ingeniería: **no se usan en los Y si** de los Laboratorios. Todas heredan de `m
 | `grua` | Grua torre | general, por_dentro, sube, carro, gira_grua, funciona, contrapeso, tambor, gancho, despiece, de_cerca, gira, lejos | mastil_l0, pluma_l0, contrapeso, carro, gancho, tambor, caseta, cabina, corona, carga |
 | `helicoptero` | Cabeza del rotor de un helicoptero | general, por_dentro, funciona, colectivo, ciclico, plato, cola, despiece, de_cerca, gira, lejos | pala0, plato_fijo, plato_movil, servo0, mastil, caja_engranajes, rotor_cola, fuselaje_h |
 | `impresora_3d` | Impresora 3D de filamento | general, por_dentro, funciona, boquilla, capas, extrusor, bobina, despiece, de_cerca, gira, lejos | boquilla, cabezal_3d, cama, filamento, bobina_fil, extrusor, pieza, marco |
+| `junta_dilatacion` | Junta de dilatacion de peine entre dos tramos de puente | general, por_dentro, funciona, calor, frio, dientes, apoyo, coche, despiece, de_cerca, gira, lejos | tramo_a, tramo_b, peine_a, peine_b, pila_j, rodillo_j, coche_j |
 | `lavadora` | Lavadora de carga frontal en corte | general, por_dentro, lava, centrifuga, llena, desagua, motor, funciona, despiece, de_cerca, gira, lejos | tambor, cuba, pala, motor_lav, correa, polea, bomba, muelle_lav, agua_lav |
 | `maquina_vapor` | Maquina de vapor en corte | general, por_dentro, funciona, caldera, piston, valvula, volante, despiece, de_cerca, gira, lejos | caldera, fuego_v, cilindro_v, piston_v, corredera, biela_v, volante, cruceta |
 | `mechero` | Mechero de piedra en corte | general, por_dentro, funciona, ruedecilla, gas, llama, piedra, despiece, de_cerca, gira, lejos | cuerpo_m, butano, ruedecilla, piedra_m, muelle_m, pulsador, valvula_m, llama_m |
@@ -162,6 +165,7 @@ ingeniería: **no se usan en los Y si** de los Laboratorios. Todas heredan de `m
 | `polipasto` | Polipasto | general, por_dentro, tira, tramos, fuerza, funciona, poleas, despiece, de_cerca, gira, lejos | bloque_arriba, bloque_abajo, polea_a0, tramo1, tramo_tiro, carga_p, viga_p, mango_p |
 | `prensa_hidraulica` | Gato / prensa hidraulica en corte | general, por_dentro, empuja, pascal, bombea, funciona, valvula, baja, piston_grande, despiece, de_cerca, gira, lejos | piston_peq, piston_gra, aceite_peq, palanca, valvula1, tubo_union, deposito, coche_h |
 | `presa` | Central hidroelectrica en una presa | general, por_dentro, funciona, tuberia, turbina, generador, compuerta, despiece, de_cerca, gira, lejos | muro_presa, embalse, tuberia_forzada, turbina_p, generador_p, compuerta_p, central, torre_p |
+| `puente_colgante` | Puente colgante: torres, cables, pendolas y anclajes | general, por_dentro, funciona, cable, pendolas, torres, anclaje, despiece, de_cerca, gira, lejos | torre_c, cable_c, pendola_c, anclaje_c, tablero_c, camion_c |
 | `puente_levadizo` | Puente levadizo basculante | general, por_dentro, funciona, sube, contrapeso, motor, barco, despiece, de_cerca, gira, lejos | tablero_i, contrapeso_i, eje_i, pila_i, sector_i, pinon_i, barco_p |
 | `reactor_nuclear` | Central nuclear de agua a presion | general, por_dentro, funciona, nucleo, barras, vapor, turbina, despiece, de_cerca, gira, lejos | contencion, vasija, combustible0, barra_control0, gen_vapor, turbina_n, torre_n, bomba_n |
 | `reloj_mecanico` | Reloj de pendulo en corte | general, por_dentro, funciona, escape, pendulo, engranajes, agujas, despiece, de_cerca, gira, lejos | pendulo, ancla, rueda_escape, rueda_intermedia, rueda_centro, barrilete, esfera_reloj, caja_reloj |
@@ -172,6 +176,7 @@ ingeniería: **no se usan en los Y si** de los Laboratorios. Todas heredan de `m
 | `tornillo_arquimedes` | Tornillo de Arquimedes | general, por_dentro, funciona, bolsas, sale_arriba, abajo, despiece, de_cerca, gira, lejos | rosca_a, eje_a, tubo_t, bolsa0, motor_t, canal_t |
 | `tostadora` | Tostadora en corte | general, por_dentro, funciona, baja, calienta, salta, electroiman, despiece, de_cerca, gira, lejos | pan_a, resistencia_a, carro, palanca, muelle_t, electroiman, cuerpo_t |
 | `transformador` | Transformador en corte | general, por_dentro, funciona, campo, primario, secundario, bombilla, chapas, despiece, de_cerca, gira, lejos | nucleo, primario, secundario, campo_mag, caja_trafo, bombilla_t |
+| `tuneladora` | Tuneladora (TBM) en corte excavando y forrando el tunel | general, por_dentro, funciona, cabeza, tornillo, anillos, gatos, despiece, de_cerca, gira, lejos | terreno_t, cabeza_t, disco_t, escudo_t, tornillo_t, cinta_t, gato_t, anillo_t |
 | `turbina_avion` | Motor a reaccion de avion (turbofan) en corte | general, por_dentro, funciona, ventilador, compresor, combustion, turbina, arranca, despiece, de_cerca, gira, lejos | ventilador, compresor, camara_comb, turbina, eje_motor, tobera, gondola, nucleo |
 | `turbo` | Turbocompresor en corte | general, por_dentro, funciona, turbina, compresor, eje, soplado, despiece, de_cerca, gira, lejos | rueda_turbina, rueda_compresor, eje_turbo, caracol_cal, caracol_frio, cuerpo_central |
 
