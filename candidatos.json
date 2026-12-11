@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-10",
- "creado": "2026-12-10T20:49:31Z",
+ "fecha": "2026-12-11",
+ "creado": "2026-12-11T20:03:45Z",
  "streamers": [
   {
    "key": "asianjeff",
@@ -11,165 +11,7 @@
    "hashtag": "#asianjeff",
    "credito": "AsianJeff (twitch.tv/asianjeff)",
    "prioridad": 5,
-   "ventanas": [
-    {
-     "id": "asianjeff_2954208502_13975",
-     "vod": "2954208502",
-     "vod_url": "https://www.twitch.tv/videos/2954208502",
-     "a": 13975.0,
-     "b": 14035.0,
-     "vistas": 0,
-     "clip_top": null,
-     "origen": "chat",
-     "titulos_gente": [],
-     "chat": {
-      "pico": 5.6,
-      "gente_por_seg": 1.2,
-      "hype": 0.85,
-      "muestra": [
-       "Wwwwww",
-       "w AGENT JEFF",
-       "WWWWWWWWW"
-      ],
-      "msg_por_seg": 4.9,
-      "pide_clip": 0,
-      "tipo": "epico"
-     },
-     "fecha": "2026-12-10",
-     "juego": "",
-     "sugerido": false,
-     "energia": [
-      -18.4,
-      -23.4,
-      -20.1,
-      -22.0,
-      -22.9,
-      -21.1,
-      -23.9,
-      -25.2,
-      -22.7,
-      -30.6,
-      -32.6,
-      -33.8,
-      -31.6,
-      -19.3,
-      -17.8,
-      -33.7,
-      -23.9,
-      -25.4,
-      -27.1,
-      -34.7,
-      -31.9,
-      -9.1,
-      -9.8,
-      -31.8,
-      -34.0,
-      -11.9,
-      -7.3,
-      -9.3,
-      -32.3,
-      -8.1,
-      -19.2,
-      -18.3,
-      -12.9,
-      -16.3,
-      -15.5,
-      -6.5,
-      -8.5,
-      -12.9,
-      -8.1,
-      -9.4,
-      -8.6,
-      -32.8,
-      -22.8,
-      -10.8,
-      -15.2,
-      -6.4,
-      -10.9,
-      -40.5,
-      -20.7,
-      -5.8,
-      -12.0,
-      -10.6,
-      -7.3,
-      -24.2,
-      -18.9,
-      -9.9,
-      -8.9,
-      -15.8,
-      -8.6,
-      -11.7
-     ],
-     "frases": [
-      [
-       13975.0,
-       13979.5,
-       "GeneralNoodles underscore cheers X100 Jeff I'm still here."
-      ],
-      [
-       13979.7,
-       13981.1,
-       "I'll always be here for you."
-      ],
-      [
-       13981.2,
-       13982.3,
-       "Thank you bro."
-      ],
-      [
-       13982.8,
-       13984.3,
-       "Thank you for the 100 bids bro."
-      ],
-      [
-       13991.1,
-       13993.2,
-       "Bro thank you so much bro."
-      ],
-      [
-       13996.3,
-       13996.9,
-       "Let's go!"
-      ],
-      [
-       14017.7,
-       14018.8,
-       "I'm getting shivers."
-      ],
-      [
-       14019.1,
-       14019.6,
-       "I'm getting goosebumps."
-      ],
-      [
-       14020.2,
-       14021.0,
-       "Oh my god!"
-      ],
-      [
-       14023.6,
-       14025.1,
-       "Oh my god 5 gifted!"
-      ],
-      [
-       14026.2,
-       14027.5,
-       "Oh my god!"
-      ],
-      [
-       14029.6,
-       14031.4,
-       "Fake Comax with a 5!"
-      ],
-      [
-       14033.0,
-       14034.0,
-       "Oh my god!"
-      ]
-     ],
-     "insultos": false
-    }
-   ]
+   "ventanas": []
   },
   {
    "key": "bobbyvanriper",
@@ -198,7 +40,7 @@
      "vod_url": "https://www.twitch.tv/videos/2952633630",
      "a": 4044.0,
      "b": 4098.0,
-     "vistas": 58,
+     "vistas": 65,
      "clip_top": {
       "url": "https://www.twitch.tv/darealboeshi/clip/StormyPrettyBisonOSfrog-eg9Qkj8tIdsTkqH1",
       "titulo": "cone spawn outta no where",
@@ -270,28 +112,38 @@
      "frases": [
       [
        4044.0,
+       4045.3,
+       "Did you guys see that?"
+      ],
+      [
+       4045.5,
        4046.4,
-       "Did you guys see that code spawned out of nowhere?"
+       "That code spawned out of nowhere."
       ],
       [
        4046.5,
-       4049.7,
-       "The code of freaking mystery and despair, bro, what?"
+       4049.2,
+       "The code of freaking mystery and despair, bro."
       ],
       [
-       4052.4,
+       4049.4,
+       4049.6,
+       "What?"
+      ],
+      [
+       4052.6,
        4053.2,
-       "What the frick?"
+       "What's the frick?"
       ],
       [
        4054.1,
        4055.0,
-       "I'm kind of scared about you."
+       "I'm kind of scared, Boshi."
       ],
       [
-       4055.1,
+       4055.0,
        4056.4,
-       "Why are you scared Pablo?"
+       "Why are you scared, Pablo?"
       ],
       [
        4056.5,
@@ -299,29 +151,24 @@
        "What happened?"
       ],
       [
-       4074.8,
-       4074.8,
-       "Oh?"
-      ],
-      [
        4075.8,
        4077.4,
-       "Wait, what's on the VCR though?"
+       "Wait, wait, what's on the VCR, though?"
       ],
       [
        4080.3,
-       4081.2,
-       "Let's play symphony."
+       4081.1,
+       "Let's play Symphony."
       ],
       [
        4081.7,
-       4082.5,
-       "Symphony time."
+       4082.4,
+       "Symphony time!"
       ],
       [
-       4083.4,
+       4083.6,
        4085.2,
-       "Oh, wait, I didn't know your account just came back."
+       "Wait, I didn't know your account just came back."
       ],
       [
        4085.4,
@@ -330,229 +177,23 @@
       ],
       [
        4087.8,
-       4089.7,
-       "Oh Brick wine is golden."
+       4087.8,
+       "Oh,"
       ],
       [
-       4091.8,
-       4092.9,
-       "Hey Z"
-      ]
-     ],
-     "insultos": false
-    },
-    {
-     "id": "boeshi_2947773233_4805",
-     "vod": "2947773233",
-     "vod_url": "https://www.twitch.tv/videos/2947773233",
-     "a": 4805.0,
-     "b": 4870.0,
-     "vistas": 46,
-     "clip_top": {
-      "url": "https://www.twitch.tv/darealboeshi/clip/ObliviousEnticingSangOpieOP-42Q90605VALb8RJa",
-      "titulo": "Trying to block a Billboard goes wrong",
-      "offset": 4820.0,
-      "dur": 17
-     },
-     "titulos_gente": [
-      "Trying to block a Billboard goes wrong",
-      "Car went vertical off the truck"
-     ],
-     "fecha": "2026-12-03T20:51:49Z",
-     "juego": "Grand Theft Auto VI",
-     "sugerido": false,
-     "energia": [
-      -7.8,
-      -29.2,
-      -36.7,
-      -31.4,
-      -14.5,
-      -20.1,
-      -36.9,
-      -18.6,
-      -13.0,
-      -17.0,
-      -34.9,
-      -18.5,
-      -34.7,
-      -19.4,
-      -17.3,
-      -21.0,
-      -16.0,
-      -10.2,
-      -16.2,
-      -35.7,
-      -17.8,
-      -16.9,
-      -12.0,
-      -36.9,
-      -37.0,
-      -36.6,
-      -32.8,
-      -36.0,
-      -36.8,
-      -38.5,
-      -35.9,
-      -37.1,
-      -34.9,
-      -31.5,
-      -29.6,
-      -34.4,
-      -29.3,
-      -23.2,
-      -35.9,
-      -21.4,
-      -31.4,
-      -20.6,
-      -43.5,
-      -42.0,
-      -23.7,
-      -34.0,
-      -33.3,
-      -28.4,
-      -31.9,
-      -20.4,
-      -21.0,
-      -38.1,
-      -39.8,
-      -23.2,
-      -28.3,
-      -34.2,
-      -22.1,
-      -25.1,
-      -42.5,
-      -34.1,
-      -22.3,
-      -16.9,
-      -26.6,
-      -17.3,
-      -20.2
-     ],
-     "frases": [
-      [
-       4808.5,
-       4810.7,
-       "I was trying to block the Haram billboard."
+       4088.8,
+       4089.6,
+       "Rayquan is calling."
       ],
       [
-       4813.2,
-       4813.6,
-       "Nonchalant."
+       4093.4,
+       4093.8,
+       "I"
       ],
       [
-       4813.7,
-       4814.6,
-       "Let's see our cart."
-      ],
-      [
-       4816.0,
-       4816.8,
-       "W cart."
-      ],
-      [
-       4820.2,
-       4820.9,
-       "Go ahead."
-      ],
-      [
-       4821.1,
-       4821.4,
-       "What's good?"
-      ],
-      [
-       4821.6,
-       4823.1,
-       "I was trying to block the Haram billboard, alright?"
-      ],
-      [
-       4823.2,
-       4823.7,
-       "I'm sorry, guys."
-      ],
-      [
-       4825.3,
-       4826.2,
-       "What happened to my TikTok?"
-      ],
-      [
-       4826.4,
-       4827.0,
-       "Singaporean government."
-      ],
-      [
-       4827.2,
-       4827.5,
-       "Gosh!"
-      ],
-      [
-       4840.8,
-       4842.4,
-       "Okay, I can switch to Jason."
-      ],
-      [
-       4842.6,
-       4843.0,
-       "Let's go."
-      ],
-      [
-       4843.7,
-       4844.2,
-       "Let's go."
-      ],
-      [
-       4844.4,
-       4845.1,
-       "Let's switch to Jason."
-      ],
-      [
-       4845.7,
-       4846.7,
-       "Let's switch to Jason."
-      ],
-      [
-       4849.3,
-       4850.2,
-       "Where are we?"
-      ],
-      [
-       4851.7,
-       4852.7,
-       "What are you doing right now?"
-      ],
-      [
-       4854.0,
-       4856.2,
-       "I need a low -key workout with Jason."
-      ],
-      [
-       4857.9,
-       4859.3,
-       "Am I fit or not?"
-      ],
-      [
-       4859.5,
-       4860.1,
-       "That's Jason."
-      ],
-      [
-       4860.7,
-       4862.7,
-       "I feel like he's looking a bit chubby."
-      ],
-      [
-       4862.8,
-       4863.5,
-       "Yeah, sure."
-      ],
-      [
-       4865.6,
-       4867.0,
-       "I feel like Jason's looking a bit chubby."
-      ],
-      [
-       4867.7,
-       4869.9,
-       "He's got a special ability to turn every car into a beetle."
+       4096.6,
+       4097.8,
+       "don't know what that means."
       ]
      ],
      "insultos": false
@@ -563,7 +204,7 @@
      "vod_url": "https://www.twitch.tv/videos/2949717602",
      "a": 867.0,
      "b": 922.0,
-     "vistas": 42,
+     "vistas": 48,
      "clip_top": {
       "url": "https://www.twitch.tv/darealboeshi/clip/FitQuaintWaterBleedPurple-Fi-_DCFTYDMpm71S",
       "titulo": "Streaming GTA 6 (Going To Aldi 6)",
@@ -637,7 +278,7 @@
       [
        867.7,
        876.8,
-       "you stay stay the entire flippin live you're not allowed to leave d1 how"
+       "you stay stay the entire flipping live you're not allowed to leave d1 how"
       ],
       [
        879.2,
@@ -652,362 +293,791 @@
       [
        895.0,
        901.6,
-       "didn't they didn't they didn't they were kind of upset that i didn't have see me me me you got it all right you"
+       "didn't they didn't they didn't they were kind of upset that i didn't have shoot me me me you got it all right you"
       ],
       [
        903.4,
-       916.6,
-       "got freaking tigers drude drude drude drude i freaking love talkies bro i freaking love talkies all right who wants the first flipping who wants"
+       916.5,
+       "got freaking tag is rude dude dude dude i freaking love talkies bro i freaking love talkies all right who wants the first flipping who"
       ],
       [
-       916.6,
+       916.5,
        922.0,
-       "the first bite you know actually you know what we'll give you guys the first bite this time all right we'll give"
+       "wants the first bite you know actually you know what they will give you guys the first bite this time all right we'll give"
       ]
      ],
      "insultos": false
     },
     {
-     "id": "boeshi_2948712868_3264",
-     "vod": "2948712868",
-     "vod_url": "https://www.twitch.tv/videos/2948712868",
-     "a": 3264.0,
-     "b": 3342.0,
-     "vistas": 39,
+     "id": "boeshi_2951785124_2494",
+     "vod": "2951785124",
+     "vod_url": "https://www.twitch.tv/videos/2951785124",
+     "a": 2494.0,
+     "b": 2565.0,
+     "vistas": 42,
      "clip_top": {
-      "url": "https://www.twitch.tv/darealboeshi/clip/PunchyKitschyEelNerfRedBlaster-snwCngC4RkRLSSo3",
-      "titulo": "Bro's acting like a cop 🤣🤣",
-      "offset": 3279.0,
-      "dur": 53
+      "url": "https://www.twitch.tv/darealboeshi/clip/BadRelentlessMarrowSpicyBoy-uqlt8fEpC_JNW33h",
+      "titulo": "Streaming GTA 6 (I wanna stream earlier 😔)",
+      "offset": 2509.0,
+      "dur": 30
      },
      "titulos_gente": [
-      "Bro's acting like a cop 🤣🤣"
+      "Streaming GTA 6 (I wanna stream earlier 😔)",
+      "Streaming GTA 6 (I wanna stream earlier 😔)"
      ],
-     "fecha": "2026-12-04T09:52:48Z",
+     "fecha": "2026-12-07T07:05:18Z",
      "juego": "Grand Theft Auto VI",
      "sugerido": false,
      "energia": [
-      -20.0,
-      -33.1,
-      -23.6,
-      -25.2,
-      -19.1,
-      -33.5,
-      -39.2,
-      -35.2,
-      -42.7,
-      -19.6,
-      -35.0,
-      -40.3,
-      -25.4,
+      -15.3,
       -19.0,
-      -19.9,
-      -25.2,
-      -21.3,
-      -19.6,
-      -36.0,
-      -35.2,
-      -36.4,
-      -23.9,
-      -15.9,
-      -20.0,
-      -42.6,
-      -22.8,
-      -25.9,
-      -16.4,
-      -33.9,
-      -23.1,
-      -29.3,
-      -30.9,
-      -24.0,
-      -30.8,
-      -32.0,
-      -32.8,
-      -40.3,
-      -26.9,
-      -31.7,
-      -39.4,
-      -26.3,
-      -27.7,
-      -30.3,
-      -38.3,
-      -42.9,
-      -24.6,
-      -25.5,
-      -35.2,
-      -25.5,
-      -26.9,
-      -26.4,
-      -21.3,
-      -17.8,
-      -20.1,
-      -24.2,
-      -25.6,
-      -15.4,
-      -18.7,
-      -43.1,
-      -37.0,
-      -26.4,
-      -13.5,
-      -15.0,
-      -9.8,
-      -16.2,
-      -16.6,
-      -15.8,
-      -15.5,
-      -38.3,
-      -23.0,
-      -14.3,
-      -24.1,
+      -19.3,
+      -17.4,
       -18.9,
-      -16.1,
-      -13.5,
-      -15.1,
-      -12.0,
-      -37.4
+      -14.9,
+      -19.1,
+      -16.6,
+      -18.2,
+      -22.4,
+      -23.9,
+      -20.6,
+      -9.3,
+      -14.9,
+      -26.0,
+      -13.6,
+      -22.1,
+      -27.1,
+      -39.2,
+      -17.6,
+      -20.7,
+      -21.1,
+      -8.9,
+      -14.8,
+      -7.3,
+      -5.8,
+      -11.7,
+      -8.9,
+      -8.6,
+      -18.2,
+      -27.4,
+      -45.5,
+      -42.4,
+      -45.6,
+      -23.9,
+      -17.7,
+      -15.3,
+      -17.0,
+      -13.9,
+      -38.9,
+      -36.1,
+      -39.9,
+      -38.1,
+      -17.1,
+      -18.2,
+      -15.8,
+      -13.0,
+      -10.9,
+      -13.6,
+      -16.7,
+      -14.3,
+      -15.3,
+      -21.7,
+      -23.3,
+      -28.3,
+      -30.6,
+      -30.8,
+      -19.8,
+      -35.2,
+      -16.9,
+      -23.4,
+      -31.3,
+      -33.7,
+      -38.0,
+      -28.3,
+      -18.6,
+      -29.0,
+      -35.9,
+      -38.2,
+      -35.2,
+      -40.3
      ],
      "frases": [
       [
-       3265.3,
-       3266.6,
-       "It's about to blow up."
+       2494.0,
+       2501.2,
+       "nugget come out like almost right but i like i use the muscles to like take it back in because i knew you guys would"
       ],
       [
-       3266.9,
-       3268.1,
-       "I'm about to blow."
+       2501.2,
+       2507.5,
+       "miss me if i if i left too long so i got you you wash your hands with a sweat no tt riz i didn't"
       ],
       [
-       3269.2,
-       3269.6,
-       "God."
+       2507.5,
+       2511.8,
+       "i swear i i don't i don't wash my hands i'm joking i wash my hands bro"
       ],
       [
-       3271.4,
-       3271.9,
-       "Damn."
+       2514.9,
+       2525.1,
+       "dog i'm eating nuggets yo i'm hungry why are you guys saying that after i said that bro some guy said dope bruh bro"
       ],
       [
-       3273.0,
-       3273.8,
-       "That was quick."
+       2528.5,
+       2544.4,
+       "what he took the turd back inside facts cursed cursed habibi today is your lucky day because yesterday you proved yourself to being a w"
       ],
       [
-       3276.3,
-       3277.3,
-       "Found a lab."
+       2544.4,
+       2553.7,
+       "viewer so guess what cursed where's your freaking username three chocolate chunks this is this is this is your ice cream this is your uh"
       ],
       [
-       3277.8,
-       3278.8,
-       "It's an apartment in Little Cuba."
-      ],
-      [
-       3279.2,
-       3279.8,
-       "It's out of commission."
-      ],
-      [
-       3280.6,
-       3280.9,
-       "W."
-      ],
-      [
-       3284.8,
-       3285.5,
-       "All right."
-      ],
-      [
-       3285.9,
-       3286.6,
-       "Let's head out."
-      ],
-      [
-       3286.8,
-       3287.8,
-       "Let's go to our lawyer."
-      ],
-      [
-       3288.6,
-       3290.3,
-       "We got a few."
-      ],
-      [
-       3290.4,
-       3291.8,
-       "I think we got a few more thousand."
-      ],
-      [
-       3292.5,
-       3292.8,
-       "Okay."
-      ],
-      [
-       3293.0,
-       3293.6,
-       "Lawyer time."
-      ],
-      [
-       3293.8,
-       3294.1,
-       "Lawyer time."
-      ],
-      [
-       3295.4,
-       3296.5,
-       "Meet Abe Gonzalez."
-      ],
-      [
-       3297.2,
-       3298.0,
-       "Okay, Mr."
-      ],
-      [
-       3298.1,
-       3298.3,
-       "Abe."
-      ],
-      [
-       3298.4,
-       3299.3,
-       "I'm coming, Mr."
-      ],
-      [
-       3299.4,
-       3299.7,
-       "Abe."
-      ],
-      [
-       3300.8,
-       3301.8,
-       "I'm coming, Mr."
-      ],
-      [
-       3301.8,
-       3302.0,
-       "Abe."
-      ],
-      [
-       3302.2,
-       3302.2,
-       "Mr."
-      ],
-      [
-       3302.2,
-       3302.6,
-       "Abe."
-      ],
-      [
-       3303.6,
-       3304.4,
-       "Let's go."
-      ],
-      [
-       3304.8,
-       3305.4,
-       "Let's go, Mr."
-      ],
-      [
-       3305.6,
-       3305.8,
-       "Abe."
-      ],
-      [
-       3305.8,
-       3306.2,
-       "Let's go."
-      ],
-      [
-       3306.6,
-       3310.3,
-       "Abraham Lincoln."
-      ],
-      [
-       3311.6,
-       3312.2,
-       "Mr."
-      ],
-      [
-       3312.3,
-       3312.6,
-       "Lincoln."
-      ],
-      [
-       3313.5,
-       3314.0,
-       "Abraham."
-      ],
-      [
-       3314.6,
-       3319.8,
-       "You sound still a duck and nerd at the same time."
-      ],
-      [
-       3319.8,
-       3321.4,
-       "I sound like a duck and nerd?"
-      ],
-      [
-       3324.5,
-       3325.0,
-       "Why?"
-      ],
-      [
-       3325.5,
-       3328.2,
-       "What kind of freaking comparison is that?"
-      ],
-      [
-       3329.0,
-       3330.5,
-       "I sound like a duck and a nerd?"
-      ],
-      [
-       3331.3,
-       3331.6,
-       "What?"
-      ],
-      [
-       3334.2,
-       3337.8,
-       "That's like the most interesting insult I've ever..."
-      ],
-      [
-       3337.8,
-       3339.2,
-       "I don't even know if it's an insult."
-      ],
-      [
-       3339.4,
-       3340.0,
-       "Is it an insult?"
-      ],
-      [
-       3340.5,
-       3341.0,
-       "Is it an insult?"
-      ],
-      [
-       3341.3,
-       3341.3,
-       "No."
-      ],
-      [
-       3341.3,
-       3341.6,
-       "That's just a lie down."
-      ],
-      [
-       3341.6,
-       3341.7,
-       "Bob."
-      ],
-      [
-       3341.8,
-       3342.0,
-       "Boy."
+       2553.7,
+       2564.4,
+       "this is your birthday basically there you go habibi throw some chocolate in there too and you're out of strawberry right we are all out"
       ]
      ],
+     "insultos": false
+    },
+    {
+     "id": "boeshi_2953567384_3965",
+     "vod": "2953567384",
+     "vod_url": "https://www.twitch.tv/videos/2953567384",
+     "a": 3965.0,
+     "b": 4020.0,
+     "vistas": 36,
+     "clip_top": {
+      "url": "https://www.twitch.tv/darealboeshi/clip/SmallColdbloodedCucumberPartyTime-y-cKYkEfgK3CxSwl",
+      "titulo": "Streaming GTA 6 (will bro finish?)",
+      "offset": 3980.0,
+      "dur": 30
+     },
+     "titulos_gente": [
+      "Streaming GTA 6 (will bro finish?)"
+     ],
+     "fecha": "2026-12-09T06:03:02Z",
+     "juego": "Grand Theft Auto VI",
+     "sugerido": false,
+     "energia": [
+      -6.3,
+      -8.6,
+      -19.3,
+      -13.2,
+      -10.3,
+      -8.9,
+      -10.6,
+      -10.8,
+      -19.6,
+      -9.3,
+      -30.6,
+      -15.5,
+      -18.6,
+      -22.6,
+      -36.3,
+      -21.2,
+      -19.7,
+      -24.6,
+      -12.4,
+      -10.0,
+      -12.5,
+      -17.0,
+      -23.4,
+      -20.5,
+      -24.7,
+      -44.0,
+      -46.8,
+      -18.3,
+      -25.4,
+      -24.0,
+      -46.7,
+      -45.4,
+      -33.9,
+      -40.8,
+      -29.0,
+      -44.8,
+      -46.5,
+      -34.6,
+      -26.6,
+      -47.5,
+      -25.0,
+      -21.8,
+      -22.1,
+      -33.7,
+      -41.8,
+      -25.9,
+      -45.4,
+      -31.0,
+      -27.7,
+      -47.7,
+      -40.2,
+      -42.7,
+      -36.6,
+      -37.3,
+      -38.8
+     ],
+     "frases": [
+      [
+       3967.4,
+       3974.8,
+       "quick gym break two stone one stone two birds is ridiculous bro do"
+      ],
+      [
+       3976.2,
+       3980.6,
+       "you do you sell charger heads the frick what are you talking about yeah"
+      ],
+      [
+       3982.5,
+       3990.5,
+       "bro god forbid a mug uses the damn bathroom bro that's two liters of piss oh my god you"
+      ],
+      [
+       3992.1,
+       3995.4,
+       "guys are getting creative huh getting creative there"
+      ],
+      [
+       3997.7,
+       3999.3,
+       "you go ah"
+      ],
+      [
+       4001.5,
+       4010.9,
+       "let's let's fix the hair he's so happy of course why wouldn't I be happy don't burst all right all good"
+      ]
+     ],
+     "insultos": false
+    }
+   ]
+  },
+  {
+   "key": "kaicenat",
+   "streamer": "Kai Cenat",
+   "plataforma": "twitch",
+   "login": "kaicenat",
+   "campana": "Kai Cenat",
+   "hashtag": "#KaiCenat",
+   "credito": "Kai Cenat (twitch.tv/kaicenat)",
+   "prioridad": 2,
+   "ventanas": [
+    {
+     "id": "kaicenat_2932305259_45408",
+     "vod": "2932305259",
+     "vod_url": "https://www.twitch.tv/videos/2932305259",
+     "a": 45408.0,
+     "b": 45493.0,
+     "vistas": 232,
+     "clip_top": {
+      "url": "https://www.twitch.tv/kaicenat/clip/BoldRudeOwlWholeWheat-T41c_U75UhtpkkiX",
+      "titulo": "Kai Lucia Reaction",
+      "offset": 45423.0,
+      "dur": 60
+     },
+     "titulos_gente": [
+      "Kai Lucia Reaction"
+     ],
+     "fecha": "2026-12-07T18:56:45Z",
+     "juego": "Grand Theft Auto VI",
+     "sugerido": false,
+     "energia": [
+      -11.3,
+      -9.0,
+      -9.6,
+      -10.4,
+      -11.5,
+      -10.5,
+      -10.2,
+      -10.2,
+      -10.6,
+      -11.1,
+      -10.7,
+      -10.1,
+      -10.7,
+      -10.8,
+      -11.0,
+      -10.0,
+      -10.4,
+      -11.2,
+      -10.9,
+      -10.0,
+      -9.8,
+      -10.1,
+      -10.0,
+      -9.6,
+      -10.7,
+      -10.8,
+      -10.7,
+      -10.9,
+      -10.5,
+      -11.0,
+      -9.8,
+      -9.5,
+      -10.2,
+      -11.5,
+      -10.9,
+      -9.9,
+      -9.8,
+      -9.6,
+      -9.2,
+      -9.7,
+      -9.3,
+      -9.4,
+      -10.0,
+      -9.6,
+      -9.6,
+      -8.7,
+      -9.4,
+      -6.9,
+      -8.3,
+      -14.5,
+      -26.0,
+      -31.7,
+      -17.5,
+      -16.1,
+      -18.0,
+      -18.4,
+      -19.1,
+      -19.7,
+      -18.4,
+      -19.3,
+      -18.2,
+      -18.5,
+      -18.7,
+      -18.5,
+      -18.8,
+      -19.5,
+      -17.3,
+      -15.0,
+      -16.4,
+      -13.7,
+      -13.6,
+      -12.3,
+      -13.4,
+      -14.6,
+      -15.7,
+      -14.8,
+      -17.7,
+      -15.1,
+      -13.9,
+      -16.6,
+      -16.4,
+      -16.7,
+      -16.9,
+      -17.1,
+      -16.4
+     ],
+     "frases": [],
+     "insultos": false
+    },
+    {
+     "id": "kaicenat_2934866208_18805",
+     "vod": "2934866208",
+     "vod_url": "https://www.twitch.tv/videos/2934866208",
+     "a": 18805.0,
+     "b": 18860.0,
+     "vistas": 165,
+     "clip_top": {
+      "url": "https://www.twitch.tv/kaicenat/clip/FunSleepyTofuOMGScoots-tFVrKOBvVN9VWMGG",
+      "titulo": "lets go do some party",
+      "offset": 18820.0,
+      "dur": 30
+     },
+     "titulos_gente": [
+      "lets go do some party"
+     ],
+     "fecha": "2026-12-05T08:00:19Z",
+     "juego": "Grand Theft Auto VI",
+     "sugerido": false,
+     "energia": [
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3
+     ],
+     "frases": [],
+     "insultos": false
+    },
+    {
+     "id": "kaicenat_2954743322_42795",
+     "vod": "2954743322",
+     "vod_url": "https://www.twitch.tv/videos/2954743322",
+     "a": 42795.0,
+     "b": 42855.0,
+     "vistas": 0,
+     "clip_top": null,
+     "origen": "chat",
+     "titulos_gente": [],
+     "chat": {
+      "pico": 101.7,
+      "gente_por_seg": 16.3,
+      "hype": 0.12,
+      "muestra": [
+       "WE DEAD",
+       "NAHHH",
+       "RELIVING DEATH IS CRAZYYY"
+      ],
+      "msg_por_seg": 16.3,
+      "pide_clip": 0,
+      "tipo": "polemica"
+     },
+     "fecha": "2026-12-11",
+     "juego": "",
+     "sugerido": false,
+     "energia": [
+      -47.3,
+      -42.0,
+      -43.4,
+      -41.2,
+      -35.4,
+      -31.8,
+      -36.0,
+      -48.0,
+      -47.0,
+      -31.4,
+      -33.3,
+      -42.5,
+      -40.5,
+      -42.6,
+      -31.4,
+      -40.3,
+      -35.8,
+      -38.7,
+      -22.3,
+      -17.0,
+      -19.6,
+      -26.1,
+      -27.7,
+      -18.1,
+      -17.6,
+      -23.7,
+      -16.6,
+      -16.1,
+      -16.9,
+      -16.7,
+      -15.0,
+      -15.7,
+      -16.6,
+      -13.6,
+      -13.9,
+      -16.9,
+      -19.3,
+      -15.7,
+      -12.7,
+      -8.4,
+      -10.7,
+      -20.5,
+      -12.7,
+      -14.9,
+      -33.0,
+      -21.7,
+      -23.2,
+      -23.4,
+      -33.1,
+      -32.6,
+      -29.1,
+      -28.6,
+      -27.9,
+      -26.0,
+      -21.1,
+      -17.0,
+      -24.2,
+      -24.7,
+      -31.4,
+      -47.9
+     ],
+     "frases": [
+      [
+       42799.2,
+       42802.5,
+       "Today I lost more than you can know but"
+      ],
+      [
+       42804.4,
+       42806.5,
+       "now there's no time to mourn."
+      ],
+      [
+       42811.0,
+       42811.7,
+       "There's no time to"
+      ],
+      [
+       42822.6,
+       42823.0,
+       "mourn."
+      ],
+      [
+       42823.0,
+       42823.4,
+       "LIH!"
+      ],
+      [
+       42823.6,
+       42824.2,
+       "Yo!"
+      ],
+      [
+       42841.5,
+       42842.8,
+       "I want that boy back to life."
+      ],
+      [
+       42851.9,
+       42853.2,
+       "Then killed that boy."
+      ]
+     ],
+     "insultos": false
+    },
+    {
+     "id": "kaicenat_2954743322_44795",
+     "vod": "2954743322",
+     "vod_url": "https://www.twitch.tv/videos/2954743322",
+     "a": 44795.0,
+     "b": 44855.0,
+     "vistas": 0,
+     "clip_top": null,
+     "origen": "chat",
+     "titulos_gente": [],
+     "chat": {
+      "pico": 95.9,
+      "gente_por_seg": 13.5,
+      "hype": 0.21,
+      "muestra": [
+       "Www",
+       "WWWWWWWW",
+       "wwwwww"
+      ],
+      "msg_por_seg": 14.2,
+      "pide_clip": 0,
+      "tipo": "epico"
+     },
+     "fecha": "2026-12-11",
+     "juego": "",
+     "sugerido": false,
+     "energia": [
+      -12.1,
+      -20.1,
+      -19.1,
+      -27.3,
+      -20.9,
+      -22.9,
+      -28.0,
+      -19.2,
+      -32.9,
+      -26.3,
+      -27.3,
+      -26.3,
+      -23.9,
+      -18.7,
+      -16.5,
+      -13.1,
+      -8.3,
+      -8.8,
+      -11.7,
+      -10.6,
+      -8.8,
+      -9.3,
+      -9.2,
+      -12.2,
+      -8.1,
+      -11.4,
+      -5.9,
+      -5.1,
+      -6.2,
+      -7.3,
+      -8.1,
+      -7.3,
+      -10.8,
+      -11.2,
+      -8.5,
+      -9.9,
+      -10.2,
+      -8.3,
+      -13.8,
+      -20.8,
+      -25.5,
+      -27.6,
+      -26.1,
+      -23.4,
+      -17.7,
+      -21.9,
+      -16.3,
+      -16.8,
+      -13.1,
+      -7.7,
+      -3.5,
+      -4.3,
+      -4.9,
+      -5.1,
+      -5.0,
+      -6.4,
+      -4.7,
+      -5.6,
+      -4.5,
+      -7.6
+     ],
+     "frases": [
+      [
+       44801.7,
+       44802.7,
+       "I like this one."
+      ],
+      [
+       44808.5,
+       44810.2,
+       "Let's go get this son of a bitch."
+      ],
+      [
+       44841.1,
+       44844.3,
+       "Approaching jump in three, two, one."
+      ]
+     ],
+     "insultos": false
+    },
+    {
+     "id": "kaicenat_2954743322_795",
+     "vod": "2954743322",
+     "vod_url": "https://www.twitch.tv/videos/2954743322",
+     "a": 795.0,
+     "b": 855.0,
+     "vistas": 0,
+     "clip_top": null,
+     "origen": "chat",
+     "titulos_gente": [],
+     "chat": {
+      "pico": 30.2,
+      "gente_por_seg": 4.0,
+      "hype": 0.25,
+      "muestra": [
+       "Phil is ALWAYS calm cool collected W",
+       "wwww",
+       "ww"
+      ],
+      "msg_por_seg": 4.9,
+      "pide_clip": 0,
+      "tipo": "epico"
+     },
+     "fecha": "2026-12-11",
+     "juego": "",
+     "sugerido": false,
+     "energia": [
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3
+     ],
+     "frases": [],
      "insultos": false
     }
    ]
@@ -1023,572 +1093,275 @@
    "prioridad": 2,
    "ventanas": [
     {
-     "id": "lacy_2954406906_1515",
-     "vod": "2954406906",
-     "vod_url": "https://www.twitch.tv/videos/2954406906",
-     "a": 1515.0,
-     "b": 1575.0,
+     "id": "lacy_2955384860_1595",
+     "vod": "2955384860",
+     "vod_url": "https://www.twitch.tv/videos/2955384860",
+     "a": 1595.0,
+     "b": 1655.0,
      "vistas": 0,
      "clip_top": null,
      "origen": "chat",
      "titulos_gente": [],
      "chat": {
-      "pico": 3.9,
-      "gente_por_seg": 12.0,
-      "hype": 0.56,
+      "pico": 3.6,
+      "gente_por_seg": 17.7,
+      "hype": 0.09,
       "muestra": [
-       "WW renvy",
-       "W SPONSOR",
-       "W PROMOOO"
+       "BROTHERRRRR",
+       "bro sob",
+       "broooooo chilllllllllllll"
       ],
-      "msg_por_seg": 13.0,
+      "msg_por_seg": 18.0,
       "pide_clip": 0,
       "tipo": "epico"
      },
-     "fecha": "2026-12-10",
+     "fecha": "2026-12-11",
      "juego": "",
      "sugerido": false,
      "energia": [
-      -37.8,
-      -30.1,
-      -36.3,
-      -33.9,
-      -39.4,
-      -33.8,
-      -31.8,
-      -39.5,
-      -42.6,
-      -47.9,
-      -67.9,
-      -86.9,
-      -80.3,
-      -59.9,
-      -61.9,
-      -60.7,
-      -48.6,
-      -49.3,
-      -78.6,
-      -75.7,
-      -20.8,
-      -22.6,
-      -37.7,
-      -27.1,
-      -29.9,
-      -25.5,
-      -11.3,
-      -11.4,
-      -28.1,
-      -29.7,
-      -20.4,
-      -9.8,
-      -16.1,
-      -23.8,
-      -23.7,
-      -24.5,
-      -22.8,
-      -29.0,
+      -59.7,
+      -60.3,
+      -60.2,
+      -60.1,
+      -59.4,
+      -60.4,
+      -60.2,
+      -59.6,
+      -59.1,
+      -59.4,
+      -50.1,
+      -36.9,
+      -47.7,
+      -50.8,
+      -26.6,
+      -24.7,
+      -33.0,
       -20.6,
-      -23.1,
-      -18.8,
-      -13.4,
-      -18.3,
+      -24.7,
+      -30.0,
+      -30.6,
+      -34.3,
+      -29.6,
+      -26.2,
+      -29.1,
+      -30.5,
+      -50.0,
+      -59.2,
+      -39.7,
+      -27.5,
+      -26.6,
+      -27.8,
+      -59.6,
+      -59.8,
+      -59.8,
+      -59.4,
+      -27.1,
+      -24.4,
+      -29.7,
+      -52.8,
+      -52.4,
+      -28.9,
+      -25.2,
+      -44.3,
+      -53.4,
+      -53.1,
+      -52.1,
+      -28.9,
+      -31.9,
+      -29.9,
+      -46.7,
+      -45.3,
+      -52.5,
+      -28.1,
+      -28.4,
+      -27.1,
+      -25.6,
+      -25.9,
       -24.9,
-      -21.2,
-      -15.4,
-      -14.0,
-      -20.4,
-      -16.0,
-      -18.3,
-      -27.0,
-      -31.0,
-      -34.4,
-      -11.5,
-      -48.1,
-      -19.3,
-      -17.5,
-      -15.3,
-      -21.7,
-      -54.0
+      -28.7
      ],
      "frases": [
       [
-       1515.0,
-       1524.2,
-       "play madden so i got you something that can help you play madden when you're traveling all right a ps5 all right close your eyes"
+       1609.8,
+       1610.2,
+       "I'm sorry, sir."
       ],
       [
-       1524.2,
-       1524.8,
-       "all"
+       1610.3,
+       1611.7,
+       "No cookies at this person's time."
       ],
       [
-       1531.1,
-       1531.8,
-       "right it's in front of you"
+       1612.0,
+       1612.3,
+       "Okay."
       ],
       [
-       1534.4,
-       1542.4,
-       "what is this region go s you can fucking play any steam game on it it's like a bigger nintendo switch what you can play"
+       1612.6,
+       1617.2,
+       "I have a few more things I'm going to add to the order just as a little late night snack if I can continue."
       ],
       [
-       1542.4,
-       1547.8,
-       "whatever the fuck you want on it bring it on the plane bring it to bahamas or wherever oh god yeah wait so you're talking"
+       1617.4,
+       1618.2,
+       "Okay, go ahead."
       ],
       [
-       1547.8,
-       1552.8,
-       "i can like play like i can play madden in 2k without what about wi -fi do i need wi -fi well you can play"
+       1618.3,
+       1621.1,
+       "I'd like to do a plain cheeseburger with just cheese,"
       ],
       [
-       1552.8,
-       1560.4,
-       "offline i do play offline when i play now yeah oh my god wait oh my god thank you russell thank you russell oh my"
+       1625.4,
+       1626.2,
+       "french fries,"
       ],
       [
-       1560.4,
-       1567.1,
-       "god wait this is crazy those things are sick i can play madden on a plane yeah i'm pretty sure anything on steam chat would"
+       1632.1,
+       1633.2,
+       "a lava cake,"
       ],
       [
-       1567.1,
-       1573.9,
-       "know but i'm pretty sure literally wait wait this is a great gift i didn't even know this was a thing yeah"
+       1637.2,
+       1638.2,
+       "two diet Cokes,"
+      ],
+      [
+       1642.4,
+       1643.8,
+       "and a cheese pizza, please."
+      ],
+      [
+       1649.3,
+       1651.0,
+       "Yes, that's going to be the entire order."
+      ],
+      [
+       1651.1,
+       1654.5,
+       "And there's actually four people eating with me."
       ]
      ],
      "insultos": false
     },
     {
-     "id": "lacy_2954406906_1355",
-     "vod": "2954406906",
-     "vod_url": "https://www.twitch.tv/videos/2954406906",
-     "a": 1355.0,
-     "b": 1415.0,
+     "id": "lacy_2955384860_1395",
+     "vod": "2955384860",
+     "vod_url": "https://www.twitch.tv/videos/2955384860",
+     "a": 1395.0,
+     "b": 1455.0,
      "vistas": 0,
      "clip_top": null,
      "origen": "chat",
      "titulos_gente": [],
      "chat": {
       "pico": 3.5,
-      "gente_por_seg": 14.0,
-      "hype": 0.36,
+      "gente_por_seg": 13.7,
+      "hype": 0.24,
       "muestra": [
-       "lacy who is bigger marlon or drake ????",
-       "WHATTT ???",
-       "???"
+       "OMG",
+       "HAHAHAHAHAHAHAHA",
+       "KEKW"
       ],
-      "msg_por_seg": 17.7,
+      "msg_por_seg": 16.3,
       "pide_clip": 0,
-      "tipo": "polemica"
+      "tipo": "gracioso"
      },
-     "fecha": "2026-12-10",
+     "fecha": "2026-12-11",
      "juego": "",
      "sugerido": false,
      "energia": [
-      -20.5,
-      -17.5,
-      -53.7,
-      -22.0,
       -28.1,
-      -24.2,
+      -39.4,
+      -47.8,
+      -38.7,
       -27.9,
-      -25.1,
-      -29.5,
-      -26.5,
-      -26.3,
-      -30.0,
-      -26.9,
-      -25.6,
-      -82.9,
-      -30.8,
-      -21.9,
-      -24.3,
-      -30.8,
-      -20.9,
-      -28.0,
-      -19.4,
-      -30.0,
-      -23.2,
-      -24.4,
-      -24.7,
-      -73.8,
-      -28.8,
-      -22.0,
-      -20.6,
-      -28.9,
-      -20.7,
-      -14.7,
-      -21.0,
-      -86.6,
-      -33.5,
-      -16.9,
-      -20.7,
-      -28.3,
-      -24.7,
-      -34.2,
-      -22.0,
-      -28.9,
-      -27.3,
-      -75.8,
-      -68.4,
-      -31.2,
-      -31.8,
-      -23.1,
-      -27.7,
-      -25.0,
-      -29.8,
-      -22.7,
-      -25.9,
-      -27.3,
-      -22.0,
-      -20.8,
-      -26.0,
-      -22.7,
-      -19.3
-     ],
-     "frases": [
-      [
-       1355.0,
-       1363.5,
-       "oh my yo i had to i had to screenshot and zoom in to see if they put like a little like pat like maybe"
-      ],
-      [
-       1363.5,
-       1372.5,
-       "like a little like pat packing stuffing or something inside the pants but this is just his cock this is just his cock and keep"
-      ],
-      [
-       1372.5,
-       1381.7,
-       "in mind this is soft by the way this is soft by the way in in like a cupped cuffed kind of underwear like"
-      ],
-      [
-       1382.9,
-       1389.7,
-       "this is a big dick bro this guy's good he might he was not lying about the 13 inches he wasn't and"
-      ],
-      [
-       1391.0,
-       1395.0,
-       "i gotta say as someone who's seen marlin's penis"
-      ],
-      [
-       1395.9,
-       1398.6,
-       "without underwear without pants"
-      ],
-      [
-       1400.7,
-       1407.8,
-       "you're just seeing a hint and i've seen it hard too you're just seeing a small hint when it's soft right now i'm telling y"
-      ],
-      [
-       1407.8,
-       1414.4,
-       "'all dead ass this shit is impressive and i am about to turn into print inspector i am because if you really look at it"
-      ],
-      [
-       1414.4,
-       1415.0,
-       "if you turn into you"
-      ]
-     ],
-     "insultos": false
-    },
-    {
-     "id": "lacy_2954406906_1935",
-     "vod": "2954406906",
-     "vod_url": "https://www.twitch.tv/videos/2954406906",
-     "a": 1935.0,
-     "b": 1995.0,
-     "vistas": 0,
-     "clip_top": null,
-     "origen": "chat",
-     "titulos_gente": [],
-     "chat": {
-      "pico": 3.3,
-      "gente_por_seg": 8.8,
-      "hype": 0.61,
-      "muestra": [
-       "W RUSS",
-       "W RUSS",
-       "WW RUSSEL"
-      ],
-      "msg_por_seg": 9.8,
-      "pide_clip": 0,
-      "tipo": "epico"
-     },
-     "fecha": "2026-12-10",
-     "juego": "",
-     "sugerido": false,
-     "energia": [
-      -28.4,
-      -30.5,
-      -29.3,
-      -33.8,
-      -36.3,
-      -38.6,
-      -33.0,
-      -36.7,
-      -32.1,
-      -41.4,
-      -34.6,
-      -29.7,
-      -24.3,
-      -26.0,
-      -26.1,
-      -26.2,
-      -30.0,
-      -32.6,
       -27.6,
-      -27.2,
-      -25.1,
-      -27.7,
-      -30.1,
-      -24.4,
-      -25.7,
-      -31.3,
-      -36.7,
-      -31.5,
+      -29.0,
+      -39.0,
       -33.9,
+      -37.6,
+      -54.9,
+      -26.5,
+      -21.2,
+      -26.6,
+      -58.3,
+      -35.9,
       -22.3,
-      -23.8,
+      -27.7,
+      -51.3,
+      -52.9,
+      -27.3,
+      -33.4,
       -24.7,
-      -24.0,
-      -31.1,
-      -19.1,
-      -21.5,
-      -21.9,
-      -28.3,
+      -22.7,
+      -28.4,
+      -31.6,
+      -25.0,
+      -25.5,
+      -41.7,
+      -26.4,
+      -25.9,
+      -24.1,
+      -32.9,
       -24.3,
-      -27.2,
-      -35.8,
-      -30.1,
-      -21.7,
-      -15.8,
-      -33.9,
-      -47.2,
-      -68.9,
-      -48.9,
-      -39.1,
-      -33.5,
-      -27.9,
-      -25.2,
-      -31.3,
-      -28.6,
-      -29.4,
-      -31.9,
-      -27.0,
-      -37.7,
-      -40.2,
-      -38.5
+      -47.7,
+      -29.7,
+      -36.7,
+      -29.5,
+      -19.7,
+      -28.7,
+      -35.2,
+      -52.7,
+      -53.1,
+      -54.8,
+      -53.9,
+      -24.7,
+      -23.4,
+      -16.5,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -90.3,
+      -29.6,
+      -25.0,
+      -26.6,
+      -29.9,
+      -33.0
      ],
      "frases": [
       [
-       1935.0,
-       1935.8,
-       "No, I have a guy."
+       1395.0,
+       1401.5,
+       "you know let me just call let me just call okay um wake up call valet in -room dining"
       ],
       [
-       1935.9,
-       1936.3,
-       "I have a guy."
+       1416.9,
+       1422.7,
+       "hi um i was wondering if i could place an order for in -room dining one minute for me i should take that off of"
       ],
       [
-       1936.7,
-       1937.8,
-       "Now, I'm going to be honest."
+       1422.7,
+       1434.9,
+       "you do what one minute for me okay i'll wait one minute it says 1575 your room number sir um yeah yeah yeah it's me"
       ],
       [
-       1938.0,
-       1940.6,
-       "It was between, there was two things that I was choosing between."
+       1434.9,
+       1435.1,
+       "yeah"
       ],
       [
-       1940.9,
-       1944.3,
-       "It was between this and a Tom Brady signed helmet."
+       1440.5,
+       1442.9,
+       "oh yeah okay"
       ],
       [
-       1945.0,
-       1945.4,
-       "Dude."
-      ],
-      [
-       1945.7,
-       1952.0,
-       "But I was like, a helmet's cool, but like when you walk in somewhere, you're not going to notice a helmet."
-      ],
-      [
-       1952.2,
-       1952.4,
-       "Yeah."
-      ],
-      [
-       1952.5,
-       1955.0,
-       "But you'll see a Tom Brady signed jersey on the wall."
-      ],
-      [
-       1955.1,
-       1955.2,
-       "Yeah."
-      ],
-      [
-       1955.4,
-       1956.0,
-       "You know what I mean?"
-      ],
-      [
-       1956.1,
-       1957.9,
-       "And I have such big walls in my apartment."
-      ],
-      [
-       1958.2,
-       1959.7,
-       "See, I've never been there if I didn't even know that."
-      ],
-      [
-       1960.0,
-       1961.9,
-       "I have a loft, so I have huge ceilings."
-      ],
-      [
-       1962.1,
-       1962.3,
-       "Perfect."
-      ],
-      [
-       1962.3,
-       1963.1,
-       "So I can put this up."
-      ],
-      [
-       1963.3,
-       1964.4,
-       "Dude, that's so thoughtful."
-      ],
-      [
-       1964.4,
-       1964.7,
-       "Let's go."
-      ],
-      [
-       1964.9,
-       1965.4,
-       "He likes it."
-      ],
-      [
-       1965.7,
-       1966.5,
-       "Jersey's way better."
-      ],
-      [
-       1966.8,
-       1967.2,
-       "Thank you, bro."
-      ],
-      [
-       1967.7,
-       1968.3,
-       "Yo, I love it."
-      ],
-      [
-       1968.8,
-       1972.0,
-       "My dad has got a fucking PC on fucking to go."
-      ],
-      [
-       1972.7,
-       1973.8,
-       "This is tough."
-      ],
-      [
-       1974.4,
-       1975.0,
-       "Thank you, thugs."
-      ],
-      [
-       1975.2,
-       1975.6,
-       "Merry Christmas."
-      ],
-      [
-       1976.6,
-       1976.9,
-       "Love you, guys."
-      ],
-      [
-       1977.3,
-       1977.8,
-       "Love you, guys."
-      ],
-      [
-       1977.9,
-       1978.2,
-       "Oh, my God."
-      ],
-      [
-       1978.4,
-       1979.0,
-       "It's turning on."
-      ],
-      [
-       1979.2,
-       1979.8,
-       "Oh, my God."
-      ],
-      [
-       1982.7,
-       1983.6,
-       "It's turning on."
-      ],
-      [
-       1984.1,
-       1985.2,
-       "It's turning on."
-      ],
-      [
-       1985.6,
-       1987.1,
-       "Wait, are you a big Tom Brady fan?"
-      ],
-      [
-       1987.4,
-       1987.6,
-       "Yes."
-      ],
-      [
-       1988.0,
-       1988.4,
-       "Okay, I didn't know."
-      ],
-      [
-       1988.6,
-       1988.8,
-       "I didn't know."
-      ],
-      [
-       1988.8,
-       1990.0,
-       "Bro, I grew up like."
-      ],
-      [
-       1990.4,
-       1991.0,
-       "Watching Brady."
-      ],
-      [
-       1991.2,
-       1992.3,
-       "Heavily watching Brady."
-      ],
-      [
-       1993.4,
-       1993.8,
-       "Obviously."
+       1450.9,
+       1453.6,
+       "um i would love oh express"
       ]
      ],
      "insultos": false
