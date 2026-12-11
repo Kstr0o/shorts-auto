@@ -16854,55 +16854,34 @@
  "cut011": {
   "id": "cut011",
   "fecha": "2026-12-11",
-  "titulo": "Most of the air in a jet engine skips the fire ✈️",
+  "titulo": "Why airliners wear giant fans under their wings ✈️",
   "angulo": "Cutaway 3D turbofan: the bypass air from the fan, and the core that keeps itself running.",
   "propios": [],
   "fuera": {
    "en": {
-    "q": "Most of the air in a jet engine skips the fire",
+    "q": "Why airliners wear giant fans under their wings",
     "resultados": 25,
-    "casi_iguales": 18,
+    "casi_iguales": 0,
     "grandes_ultimo_ano": 0,
-    "ejemplos": [
-     {
-      "titulo": "How Does 90% of a Jet Engine&#39;s Air Skip the Fire? #shorts",
-      "vistas": 2145,
-      "fecha": "2026-11-09",
-      "canal": "How It's Built"
-     },
-     {
-      "titulo": "Most of the Air in a Jet Engine Skips the Fire",
-      "vistas": 1981,
-      "fecha": "2026-11-08",
-      "canal": "How It's Built"
-     },
-     {
-      "titulo": "Why most of a jet engine&#39;s air never touches the fuel",
-      "vistas": 1630,
-      "fecha": "2026-11-14",
-      "canal": "Clear Cut"
-     }
-    ]
+    "ejemplos": []
    }
   },
   "motivos": [
-   "en: 18 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
   ],
   "autocompletar": {
    "en": [
-    "planes on fire in the air",
-    "plane in the air not moving",
-    "aircraft runs out of fuel"
+    "why airliners wear giant fans under their wings"
    ]
   },
-  "veredicto": "cubierto",
+  "veredicto": "unico",
   "firma": [
-   "air",
-   "engine",
-   "fire",
-   "jet",
-   "most",
-   "skip"
+   "airliner",
+   "fan",
+   "giant",
+   "under",
+   "wear",
+   "wing"
   ]
  },
  "cut012": {
