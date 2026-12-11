@@ -251,11 +251,23 @@
 > - **Ids `cutNNN`** (sigue al ultimo de `episodios/`), `"serie": "cut"`, `"idiomas": ["en"]`, `"tono_voz": "misterio"`, `"musica": "calma"`,
 >   `"subtitulos": "pop"` y `"blender": {"mecanismo": "<maqueta>"}`. Solo las 61 maquetas de ingenieria (las de `_maqueta.py`, tabla en
 >   `motor/blender/LEEME.md`) mas `cerradura`, `bombilla` y `cremallera`. **Una maqueta solo una vez** (mira las ya usadas en `episodios/cut*.json`).
-> - **Forma (la de cut001-cut014, que el dueno aprobo):** ~100-115 palabras (40-48 s). Escena 0: `cartel` "HOW A ... WORKS" (y 330, tam 72,
->   fija) + gancho que acaba en "Let's look inside." (accion `general`). Luego 5 escenas, cada una con `capitulo` (n de 5, 1-2 palabras en
->   mayusculas) y UNA `llamada` a la pieza de la que habla la frase (`pieza` de sus `PIEZAS`, `lado` izq/der, `y` 470 o 1300 alternando,
->   `en` 0.2). Cierre corto "X, Y and Z. That's a <cosa>." que vuelve al plano del principio. Todas las escenas con `"y_sub": 1560`.
->   Frases cortas y concretas, ingles sencillo, datos ciertos (nada inventado).
+> - **Forma (desde el 15/12; cut001-cut014 llevan la antigua y no se tocan):** ~115-125 palabras (~45 s, frases cortas con
+>   "First", "Then", "Once..."; datos ciertos, nada inventado). Todas las escenas con `"y_sub": 1560` y `destacar` en la palabra clave.
+>   1. **Gancho (escena 0, accion `general`):** el objeto entero desde el fotograma 0 (sin intro) y una **paradoja o promesa** en la primera
+>      frase ("This tiny pot pushes boiling water uphill."). `cartel` (y 330, tam 72, fija) con una **metafora corta**, no "HOW A ... WORKS".
+>   2. **3 pasos** (`capitulo` n de 5, "STEP" o verbo de 1-2 palabras en mayusculas) con UNA `llamada` a la pieza de la frase (`pieza` de
+>      sus `PIEZAS`, `lado` izq/der, `y` 470 o 1300 alternando, `en` 0.2).
+>   3. **Un "por que"** (capitulo 4): el detalle que responde a la duda obvia, con la accion mas cercana de la maqueta.
+>   4. **Dato de escala real** (capitulo 5): `contador` grande que sube (`"v": {"de": 0, "a": N}`, `suf` con la unidad, `pie` de 3-5
+>      palabras) con una cifra verificable (tamano, velocidad, cuantos hay en el mundo...).
+>   5. **Remate que reencuadra** (origen, record o uso sorprendente, sin capitulo) con la accion `general` del
+>      principio, para que el final enlace con el inicio y el Short haga bucle. Nada de "That's a <cosa>." como cierre.
+> - **Temas (decision del dueno 11/12): primero las GRANDES OBRAS** (lo que mas le gusta: esclusas, presas que dan luz, juntas de
+>   dilatacion de los puentes, puentes, tuneles, rascacielos, depositos de agua, gruas...). Cada semana **al menos 10 de los 14** salen de
+>   las maquetas de obras: `esclusa`, `presa`, `junta_dilatacion`, `puente_colgante`, `puente_levadizo`, `tuneladora`, `deposito_agua`,
+>   `amortiguador_masa`, `grua`, `aerogenerador`, `reactor_nuclear`, `ascensor`, `escalera_mecanica`, `molino_agua`, `tornillo_arquimedes`,
+>   `excavadora`, `panel_solar`, `transformador`, `submarino`. El resto, objetos de casa o maquinas. Si se acaban las de obras, avisar
+>   en el resumen para hacer maquetas nuevas (nunca repetir una ya usada).
 > - **Titulo con un dato o una pieza concreta**, no "How X works" (sale "cubierto": el formato tiene mucha competencia). Ejemplos que
 >   pasaron: ver `lote/originalidad.md`. El campo `originalidad` del json y el `angulo` de la propuesta dicen la pieza o el dato.
 > - **Comprobar:** `validar.py` sin errores y que cada `llamada` caiga en pantalla: `MOTOR3D=cycles HOJA=<segundos> pintar.py` en local

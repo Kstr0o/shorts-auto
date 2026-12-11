@@ -1,7 +1,7 @@
 name: Shorts en Blender - montar uno ya pintado
 
 # Pruebas: monta un episodio cuyos fotogramas ya estan pintados en otra ejecucion de "Shorts en Blender" (sin esperar al resto)
-# y deja el mp4 en la rama pruebas-blender-uno. Se lanza con un push a una rama claude/** que toque motor/blender/montar_uno.txt
+# y deja el mp4 en la rama pruebas-blender-uno-<id>. Se lanza con un push a una rama claude/** que toque motor/blender/montar_uno.txt
 # ("<id de la ejecucion> <id del episodio>").
 on:
   push:
@@ -48,7 +48,7 @@ jobs:
           echo "fotogramas: $(ls fr/f_*.jpg | wc -l)"
           python3 motor/blender/montar.py video episodios/${{ steps.q.outputs.id }}.json en voz fr salida
           rm -rf salida/_tmp_*
-          cd salida && git init -q -b pruebas-blender-uno
+          cd salida && git init -q -b pruebas-blender-uno-${{ steps.q.outputs.id }}
           git config user.name "shorts-bot" && git config user.email "shorts-bot@users.noreply.github.com"
           git add -A && git commit -qm "Prueba Blender ${{ steps.q.outputs.id }}"
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" pruebas-blender-uno
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" pruebas-blender-uno-${{ steps.q.outputs.id }}
