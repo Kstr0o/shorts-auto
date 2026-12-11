@@ -2,7 +2,6 @@
 
 | Sale (Madrid) | Streamer | Campana | Titulo | Enlace |
 |---|---|---|---|---|
-| Mon 30/11 12:00 | N3on | - | N3on Tries To Rob A Grandma In GTA 6! 💀 | https://youtube.com/shorts/K18Mk5BbR0k |
 | Mon 30/11 13:30 | Kai Cenat | Kai Cenat | Kai Cenat Offers A Stranger Money And Gets Slapped! 😭 | https://youtube.com/shorts/hZeQnesy8TE |
 | Mon 30/11 15:00 | Lacy | Lacy | Lacy Gets The Ending Where Jason Goes To Jail! 😭 | https://youtube.com/shorts/Nu_0nsx8AYc |
 | Mon 30/11 16:30 | AsianJeff | AsianJeff | AsianJeff Tries To Steal A Car And None Of Them Work! 💀 | https://youtube.com/shorts/p1RRTAfyNcQ |
@@ -42,3 +41,4 @@
 | Wed 09/12 15:00 | Boeshi | Boeshi | Boeshi Drives The Van Straight Off The Bridge! 💀 | https://youtube.com/shorts/RAl4BkbSK1U |
 | Fri 11/12 12:00 | Boeshi | Boeshi | Boeshi Gets Told He Sounds Like A Duck And A Nerd! 😭 | https://youtube.com/shorts/pTu1jl09imA |
 | Fri 11/12 13:30 | Boeshi | Boeshi | Boeshi's Plan To Block A Billboard Goes Wrong! 💀 | https://youtube.com/shorts/Zmu9BVmSSeU |
+| Sat 12/12 12:00 | Lacy | Lacy | Lacy Orders A Late Night Feast From Room Service! 😭 | https://youtube.com/shorts/73iHDGDcI6E |
