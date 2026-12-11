@@ -16682,51 +16682,31 @@
  "cut006": {
   "id": "cut006",
   "fecha": "2026-12-11",
-  "titulo": "Click. Click. How does a pen remember? 🖊️",
+  "titulo": "Why your pen's tip hides on the second press 🖊️",
   "angulo": "Cutaway 3D pen: the rotating cam with two resting spots that remembers in or out.",
   "propios": [],
   "fuera": {
    "en": {
-    "q": "Click. Click. How does a pen remember?",
+    "q": "Why your pen's tip hides on the second press",
     "resultados": 25,
-    "casi_iguales": 25,
+    "casi_iguales": 0,
     "grandes_ultimo_ano": 0,
-    "ejemplos": [
-     {
-      "titulo": "How Does a Click Pen Remember? 🖊️I",
-      "vistas": 1449,
-      "fecha": "2026-11-30",
-      "canal": "PixelMechanics"
-     },
-     {
-      "titulo": "How Does a Click Pen Remember It&#39;s Open?",
-      "vistas": 1353,
-      "fecha": "2026-10-20",
-      "canal": "InnerWorks"
-     },
-     {
-      "titulo": "How a Click Pen Remembers Its Position #engineering #physics",
-      "vistas": 1312,
-      "fecha": "2026-10-02",
-      "canal": "engineering in seconds "
-     }
-    ]
+    "ejemplos": []
    }
   },
   "motivos": [
-   "en: 25 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
   ],
   "autocompletar": {
-   "en": [
-    "click. click. how does a pen remember the titans",
-    "click. click. how does a pen remember me"
-   ]
+   "en": []
   },
-  "veredicto": "cubierto",
+  "veredicto": "unico",
   "firma": [
-   "click",
+   "hid",
    "pen",
-   "remember"
+   "pres",
+   "second",
+   "tip"
   ]
  },
  "cut007": {
@@ -16874,53 +16854,55 @@
  "cut011": {
   "id": "cut011",
   "fecha": "2026-12-11",
-  "titulo": "A plane's engine is mostly a giant fan ✈️",
+  "titulo": "Most of the air in a jet engine skips the fire ✈️",
   "angulo": "Cutaway 3D turbofan: the bypass air from the fan, and the core that keeps itself running.",
   "propios": [],
   "fuera": {
    "en": {
-    "q": "A plane's engine is mostly a giant fan",
+    "q": "Most of the air in a jet engine skips the fire",
     "resultados": 25,
-    "casi_iguales": 4,
+    "casi_iguales": 18,
     "grandes_ultimo_ano": 0,
     "ejemplos": [
      {
-      "titulo": "How a Big Fan Becomes an Plane Engine",
-      "vistas": 5423,
-      "fecha": "2026-11-25",
-      "canal": "3DExposed"
+      "titulo": "How Does 90% of a Jet Engine&#39;s Air Skip the Fire? #shorts",
+      "vistas": 2145,
+      "fecha": "2026-11-09",
+      "canal": "How It's Built"
      },
      {
-      "titulo": "Why Is an Airliner Engine Mostly a Fan? | Jet Engine",
-      "vistas": 1108,
-      "fecha": "2026-12-09",
-      "canal": "MindBlown TechX"
+      "titulo": "Most of the Air in a Jet Engine Skips the Fire",
+      "vistas": 1981,
+      "fecha": "2026-11-08",
+      "canal": "How It's Built"
      },
      {
-      "titulo": "The Giant Fan That Pushes Your Plane",
-      "vistas": 887,
-      "fecha": "2026-09-25",
-      "canal": "Mechanism Atlas"
+      "titulo": "Why most of a jet engine&#39;s air never touches the fuel",
+      "vistas": 1630,
+      "fecha": "2026-11-14",
+      "canal": "Clear Cut"
      }
     ]
    }
   },
   "motivos": [
-   "en: 4 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+   "en: 18 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
   ],
   "autocompletar": {
    "en": [
-    "biggest propeller plane in the world",
-    "biggest plane vs biggest ship"
+    "planes on fire in the air",
+    "plane in the air not moving",
+    "aircraft runs out of fuel"
    ]
   },
   "veredicto": "cubierto",
   "firma": [
+   "air",
    "engine",
-   "fan",
-   "giant",
-   "mostly",
-   "plane"
+   "fire",
+   "jet",
+   "most",
+   "skip"
   ]
  },
  "cut012": {
