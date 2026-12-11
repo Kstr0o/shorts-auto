@@ -231,6 +231,12 @@
 > - **Solo temas que cuente un mecanismo de la biblioteca** (`python3 motor/blender/validar.py` los lista con sus acciones): `cerradura`
 >   (como abre una llave, por que no abre otra, cuantas combinaciones), `engranajes` (fuerza contra velocidad, relojes, bicis, cajas de cambios),
 >   `bombilla` (por que da luz, por que se funde, calor del filamento), `planeta` (la Tierra, la Luna, el dia y la noche, alejarse en el espacio).
+>   Desde el 10/12 hay 30 mas (tabla con temas y acciones en `motor/blender/LEEME.md`): cuerpo (`corazon`, `pulmones`, `ojo`, `diente`,
+>   `neurona`, `celula`, `adn`, `virus`), naturaleza (`volcan`, `tornado`, `tormenta`, `hielo`, `iceberg`, `iman`, `atomo`), espacio
+>   (`sistema_solar`, `sol`, `agujero_negro`, `asteroide`, `cohete`, `satelite`), aparatos (`chip`, `bateria`, `movil`, `reloj`,
+>   `reloj_arena`) y azar y dinero (`dado`, `monedas`, `hucha`, `diamante`). Con mas mecanismos, mas temas encajan: sigue sin forzar ninguno.
+>   Las 61 maquetas de ingenieria (las que heredan de `_maqueta.py`: motor de coche, lavadora, grua...) son del canal de ingenieria y NO se
+>   usan en los Y si.
 >   El tema sigue pasando por la originalidad y la cuota como cualquier otro; si un tema no encaja en un mecanismo, va en 2D.
 > - **Formato:** el episodio es un Y si normal (un solo idioma en `idiomas`, gancho, cierre en bucle, mismas reglas) mas
 >   `"blender": {"mecanismo": "cerradura"}` en la raiz y, en CADA escena, `"b3d": "<accion>"` (o `{"accion": "...", ...opciones}`), que es lo que
