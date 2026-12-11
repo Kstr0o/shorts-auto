@@ -8,7 +8,7 @@
  "tono_voz": "misterio",
  "musica": "calma",
  "titulo": {
-  "en": "How a jet engine pushes a plane ✈️"
+  "en": "Most of a jet engine's air never burns ✈️"
  },
  "descripcion": {
   "en": "Fan, compressor, combustor and turbine: how a turbofan keeps itself running and pushes a plane forward.\n\n#engineering #howitworks"
@@ -21,7 +21,7 @@
    "everyday engineering"
   ]
  },
- "originalidad": "Cutaway 3D turbofan built from scratch in our studio, explained step by step.",
+ "originalidad": "Cutaway 3D turbofan: the bypass air from the fan, and the core that keeps itself running.",
  "blender": {
   "mecanismo": "turbina_avion"
  },

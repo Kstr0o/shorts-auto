@@ -8,7 +8,7 @@
  "tono_voz": "misterio",
  "musica": "calma",
  "titulo": {
-  "en": "How a pendulum clock keeps time ⏰"
+  "en": "The tick-tock part that keeps a clock on time ⏰"
  },
  "descripcion": {
   "en": "Mainspring, pendulum, anchor, escape wheel and gears: where the tick-tock really comes from.\n\n#engineering #howitworks"
@@ -21,7 +21,7 @@
    "everyday engineering"
   ]
  },
- "originalidad": "Cutaway 3D pendulum clock built from scratch in our studio, explained step by step.",
+ "originalidad": "Cutaway 3D pendulum clock: the anchor and escape wheel that let one tooth go per swing.",
  "blender": {
   "mecanismo": "reloj_mecanico"
  },

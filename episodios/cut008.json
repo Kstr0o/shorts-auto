@@ -8,7 +8,7 @@
  "tono_voz": "misterio",
  "musica": "calma",
  "titulo": {
-  "en": "What stops the water inside a tap 🚰"
+  "en": "The rubber washer behind every dripping tap 🚰"
  },
  "descripcion": {
   "en": "Handle, threaded spindle, rubber washer and seat: why a tap opens, closes, and one day starts to drip.\n\n#engineering #howitworks"
@@ -21,7 +21,7 @@
    "everyday engineering"
   ]
  },
- "originalidad": "Cutaway 3D tap built from scratch in our studio, explained step by step.",
+ "originalidad": "Cutaway 3D tap: spindle screw, rubber washer and seat, and why a worn washer drips.",
  "blender": {
   "mecanismo": "grifo"
  },
@@ -205,19 +205,6 @@
      "texto": {
       "en": "THE DRIP"
      }
-    },
-    {
-     "t": "llamada",
-     "pieza": "zapata",
-     "texto": {
-      "en": "Worn washer"
-     },
-     "sub": {
-      "en": "can't fully seal"
-     },
-     "lado": "der",
-     "y": 1300,
-     "en": 0.2
     }
    ],
    "texto": {

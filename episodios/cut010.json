@@ -8,7 +8,7 @@
  "tono_voz": "misterio",
  "musica": "calma",
  "titulo": {
-  "en": "What's inside a fire extinguisher 🧯"
+  "en": "Why a fire extinguisher has a pin 🧯"
  },
  "descripcion": {
   "en": "Powder, pressurized gas, gauge, pin and siphon tube: what happens when you squeeze the handle.\n\n#engineering #howitworks"
@@ -21,7 +21,7 @@
    "everyday engineering"
   ]
  },
- "originalidad": "Cutaway 3D fire extinguisher built from scratch in our studio, explained step by step.",
+ "originalidad": "Cutaway 3D extinguisher: gauge, pin, valve stem and the siphon tube that lifts the powder.",
  "blender": {
   "mecanismo": "extintor"
  },
@@ -136,12 +136,12 @@
     },
     {
      "t": "llamada",
-     "pieza": "pasador_ex",
+     "pieza": "palanca_ex",
      "texto": {
-      "en": "Safety pin"
+      "en": "Handle"
      },
      "sub": {
-      "en": "stops accidents"
+      "en": "locked until the pin is out"
      },
      "lado": "izq",
      "y": 470,

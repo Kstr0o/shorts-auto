@@ -240,6 +240,7 @@ jobs:
     needs: [lista, montar]
     if: ${{ always() && inputs.publicar && needs.lista.outputs.ids != '[]' }}
     runs-on: ubuntu-latest
+    concurrency: lote-publicar-blender   # las dos tandas del lote (Y si y canal de ingenieria) no tocan plan.json a la vez
     env:
       CUOTA_SUBIDAS_DIA: ${{ vars.CUOTA_SUBIDAS_DIA || '20' }}
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
@@ -273,6 +274,12 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
       - run: pip install -q google-api-python-client google-auth
+      - uses: actions/checkout@v4
+        with:
+          ref: podcasts-nube
+          path: pn
+      - name: Token del canal de ingenieria (cifrado en la rama podcasts-nube)
+        run: ESTADO=pn python3 clipper/podcasts_config.py entorno
       - name: Subir hasta el tope de cuota
         run: python3 motor/lote.py subir
       - name: Guardar estado

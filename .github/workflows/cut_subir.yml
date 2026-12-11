@@ -54,5 +54,7 @@ jobs:
         if: always()
         run: |
           git config user.name "shorts-bot" && git config user.email "shorts-bot@users.noreply.github.com"
-          git add motor/blender/subidos_cut.txt && git commit -qm "Canal de ingenieria: subidos" || exit 0
+          git add motor/blender/subidos_cut.txt
+          git diff --cached --quiet && exit 0
+          git commit -m "Canal de ingenieria: subidos"
           for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

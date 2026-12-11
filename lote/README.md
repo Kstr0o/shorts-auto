@@ -28,6 +28,7 @@
 > | Toni "Day N" (`epNNN`, solo en) | **14** | Broke Toons | `episodios/` + `lote/cola_auto.json` |
 > | Largos del Laboratorio (`labNNN_es`) | **2** (lunes y viernes 18:00) con **3 anzuelos** cada uno | Laboratorio | `largos/` + `lote/cola_largos.json` |
 > | Largos de Historias Sin Blanca (`hisNNN_en`) | **4** (lunes, miercoles, viernes y domingo 17:00) en **4 partes** cada uno + 2 anzuelos de reserva | Historias Sin Blanca | `historias/` + `lote/cola_largos.json` |
+> | Shorts de ingenieria en Blender (`cutNNN`, solo en) | **14** (2 al dia, de sabado a viernes) | A Deeper Look Into Engineering | `episodios/` + `lote/cola_auto.json` |
 >
 > - Los Shorts de Historias Sin Blanca son SOLO las partes de sus largos: 4 por largo = 16 por semana = 2-3 al dia, en las 4 horas de
 >   `lote/config.json` (`largos.his.anzuelos`). Si un largo sale con menos partes, ese hueco lo ocupa uno de sus anzuelos de reserva
@@ -244,6 +245,23 @@
 >   del 3D los rotulos (`cartel`, `chip`, `contador`, `texto`), asi que la pregunta para comentar y los datos siguen en `cartel`/`contador`.
 > - **Comprobar:** `python3 motor/blender/validar.py episodios/ysiNNN.json` sin errores, ademas de `literal.py` y `ritmo.py`.
 >   `motor/lote.py plan` los manda solos a `blender3d.yml`; si alguno falla, sale en 2D con sus capas y el lote sigue.
+>
+> **CANAL DE INGENIERIA EN EL LOTE (decision del dueno 11/12):** A Deeper Look Into Engineering (@DeeperLookEngineering, el antiguo canal de
+> podcasts; token cifrado en la rama `podcasts-nube`) publica Shorts "como funciona X por dentro", pintados en Blender. Cada martes, **14**:
+> - **Ids `cutNNN`** (sigue al ultimo de `episodios/`), `"serie": "cut"`, `"idiomas": ["en"]`, `"tono_voz": "misterio"`, `"musica": "calma"`,
+>   `"subtitulos": "pop"` y `"blender": {"mecanismo": "<maqueta>"}`. Solo las 61 maquetas de ingenieria (las de `_maqueta.py`, tabla en
+>   `motor/blender/LEEME.md`) mas `cerradura`, `bombilla` y `cremallera`. **Una maqueta solo una vez** (mira las ya usadas en `episodios/cut*.json`).
+> - **Forma (la de cut001-cut014, que el dueno aprobo):** ~100-115 palabras (40-48 s). Escena 0: `cartel` "HOW A ... WORKS" (y 330, tam 72,
+>   fija) + gancho que acaba en "Let's look inside." (accion `general`). Luego 5 escenas, cada una con `capitulo` (n de 5, 1-2 palabras en
+>   mayusculas) y UNA `llamada` a la pieza de la que habla la frase (`pieza` de sus `PIEZAS`, `lado` izq/der, `y` 470 o 1300 alternando,
+>   `en` 0.2). Cierre corto "X, Y and Z. That's a <cosa>." que vuelve al plano del principio. Todas las escenas con `"y_sub": 1560`.
+>   Frases cortas y concretas, ingles sencillo, datos ciertos (nada inventado).
+> - **Titulo con un dato o una pieza concreta**, no "How X works" (sale "cubierto": el formato tiene mucha competencia). Ejemplos que
+>   pasaron: ver `lote/originalidad.md`. El campo `originalidad` del json y el `angulo` de la propuesta dicen la pieza o el dato.
+> - **Comprobar:** `validar.py` sin errores y que cada `llamada` caiga en pantalla: `MOTOR3D=cycles HOJA=<segundos> pintar.py` en local
+>   (con `pip install bpy==5.3.1`) deja `pos.json`; si una pieza sale de la pantalla en esa accion, cambia de pieza o quita la llamada.
+> - **Al FINAL de `lote/cola_auto.json`.** `config.json` (`series.cut`, `desde_dia` 3) los planifica de sabado a viernes y el lote los pinta
+>   en su propia tanda de `blender3d.yml` (cada uno ocupa 20 maquinas 1-4 h); se suben solos al acabar.
 >
 > **Broke Toons (Toni):** cada escena con la pose, el sitio y el objeto de lo que pasa en la frase (Toni comiendo, pagando, mirando el movil
 > con la factura...), no Toni de pie hablando delante de un fondo.
