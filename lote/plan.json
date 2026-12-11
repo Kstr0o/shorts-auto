@@ -1062,56 +1062,63 @@
    "video": "his033_p3_en",
    "canal": "TONI_ES",
    "publishAt": "2026-12-15T18:00:00Z",
-   "estado": "pendiente",
+   "estado": "subido",
    "tipo": "parte",
-   "largo": "his033_en"
+   "largo": "his033_en",
+   "id": "TE1_15mcnvA"
   },
   {
    "video": "his033_p4_en",
    "canal": "TONI_ES",
    "publishAt": "2026-12-16T11:00:00Z",
-   "estado": "pendiente",
+   "estado": "subido",
    "tipo": "parte",
-   "largo": "his033_en"
+   "largo": "his033_en",
+   "id": "LHYCvQkO7XI"
   },
   {
    "video": "his013_en",
    "canal": "TONI_ES",
    "publishAt": "2026-12-16T16:00:00Z",
-   "estado": "pendiente",
-   "tipo": "largo"
+   "estado": "subido",
+   "tipo": "largo",
+   "id": "X47bvx7trBo"
   },
   {
    "video": "his013_p1_en",
    "canal": "TONI_ES",
    "publishAt": "2026-12-16T19:00:00Z",
-   "estado": "pendiente",
+   "estado": "subido",
    "tipo": "parte",
-   "largo": "his013_en"
+   "largo": "his013_en",
+   "id": "r_bIpRERi1c"
   },
   {
    "video": "his013_p2_en",
    "canal": "TONI_ES",
    "publishAt": "2026-12-17T11:00:00Z",
-   "estado": "pendiente",
+   "estado": "subido",
    "tipo": "parte",
-   "largo": "his013_en"
+   "largo": "his013_en",
+   "id": "RKQLf_gRFsQ"
   },
   {
    "video": "his013_p3_en",
    "canal": "TONI_ES",
    "publishAt": "2026-12-17T18:00:00Z",
-   "estado": "pendiente",
+   "estado": "subido",
    "tipo": "parte",
-   "largo": "his013_en"
+   "largo": "his013_en",
+   "id": "VoKYwsSYAhE"
   },
   {
    "video": "his013_p4_en",
    "canal": "TONI_ES",
    "publishAt": "2026-12-18T11:00:00Z",
-   "estado": "pendiente",
+   "estado": "subido",
    "tipo": "parte",
-   "largo": "his013_en"
+   "largo": "his013_en",
+   "id": "1KjNYTBkDXI"
   },
   {
    "video": "ysi111_es",
@@ -1131,13 +1138,13 @@
    "video": "ep064_en",
    "canal": "TONI_EN",
    "publishAt": "2026-12-10T14:00:00Z",
-   "estado": "pendiente"
+   "estado": "perdido"
   },
   {
    "video": "ep065_en",
    "canal": "TONI_EN",
    "publishAt": "2026-12-10T23:00:00Z",
-   "estado": "pendiente"
+   "estado": "perdido"
   },
   {
    "video": "ysi129_es",
@@ -1150,7 +1157,7 @@
    "video": "ysi178_en",
    "canal": "YSI_EN",
    "publishAt": "2026-12-10T23:00:00Z",
-   "estado": "pendiente"
+   "estado": "perdido"
   },
   {
    "video": "ysi133_es",
@@ -1188,7 +1195,8 @@
    "video": "ysi123_en",
    "canal": "YSI_EN",
    "publishAt": "2026-12-11T23:00:00Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "id": "sV2VLboTvNo"
   },
   {
    "video": "ysi139_es",
@@ -1201,7 +1209,8 @@
    "video": "ysi120_en",
    "canal": "YSI_EN",
    "publishAt": "2026-12-12T14:00:00Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "id": "sii0CqYYFLk"
   },
   {
    "video": "ep068_en",
