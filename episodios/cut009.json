@@ -1,0 +1,248 @@
+{
+ "n": 9,
+ "serie": "cut",
+ "idiomas": [
+  "en"
+ ],
+ "subtitulos": "pop",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "titulo": {
+  "en": "Grandma's coffee pot is secretly a steam machine ☕"
+ },
+ "descripcion": {
+  "en": "Boiler, funnel, ground coffee and safety valve: how steam pressure brews coffee on the stove.\n\n#engineering #howitworks"
+ },
+ "tags": {
+  "en": [
+   "how a moka pot works",
+   "stovetop espresso",
+   "coffee pressure",
+   "everyday engineering"
+  ]
+ },
+ "originalidad": "Cutaway 3D moka pot: steam pressure with only one way out pushes water up through the coffee.",
+ "blender": {
+  "mecanismo": "cafetera"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "HOW A MOKA POT WORKS"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "This little pot makes coffee by pushing water uphill. Let's look inside."
+   },
+   "destacar": {
+    "en": [
+     "uphill."
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "en": "THREE PARTS"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "deposito",
+     "texto": {
+      "en": "Boiler"
+     },
+     "sub": {
+      "en": "water goes here"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "It has three parts: water at the bottom, ground coffee in the middle, and an empty top."
+   },
+   "destacar": {
+    "en": [
+     "three"
+    ]
+   },
+   "b3d": "por_dentro"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "en": "HEAT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "agua_dep",
+     "texto": {
+      "en": "Water"
+     },
+     "sub": {
+      "en": "heats up"
+     },
+     "lado": "der",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "On the stove, the water heats up and steam builds up in the space above it."
+   },
+   "destacar": {
+    "en": [
+     "steam"
+    ]
+   },
+   "b3d": "calienta"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "en": "PRESSURE"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "cafe_molido",
+     "texto": {
+      "en": "Ground coffee"
+     },
+     "sub": {
+      "en": "water pushes through"
+     },
+     "lado": "izq",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "That pressure has only one way out. It pushes hot water up the funnel and through the coffee."
+   },
+   "destacar": {
+    "en": [
+     "pressure"
+    ]
+   },
+   "b3d": "sube"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "en": "THE TOP"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "chimenea",
+     "texto": {
+      "en": "Column"
+     },
+     "sub": {
+      "en": "coffee comes out"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Fresh coffee rises up a central column and pours into the top chamber."
+   },
+   "destacar": {
+    "en": [
+     "pours"
+    ]
+   },
+   "b3d": "chimenea"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "en": "SAFETY"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "valvula",
+     "texto": {
+      "en": "Safety valve"
+     },
+     "sub": {
+      "en": "lets extra steam out"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "And if the pressure gets too high, a small safety valve lets the extra steam out."
+   },
+   "destacar": {
+    "en": [
+     "valve"
+    ]
+   },
+   "b3d": "valvula"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "Heat, pressure and one way out. That's a moka pot."
+   },
+   "destacar": {
+    "en": [
+     "pressure"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

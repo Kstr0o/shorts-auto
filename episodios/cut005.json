@@ -1,0 +1,248 @@
+{
+ "n": 5,
+ "serie": "cut",
+ "idiomas": [
+  "en"
+ ],
+ "subtitulos": "pop",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "titulo": {
+  "en": "The floating ball that stops your toilet flooding 🚽"
+ },
+ "descripcion": {
+  "en": "Flapper, fill valve, float and overflow tube: the simple mechanism inside every toilet tank.\n\n#engineering #howitworks"
+ },
+ "tags": {
+  "en": [
+   "how a toilet works",
+   "toilet tank",
+   "fill valve and float",
+   "everyday engineering"
+  ]
+ },
+ "originalidad": "Cutaway 3D tank: the float that shuts the fill valve, plus the overflow tube as backup.",
+ "blender": {
+  "mecanismo": "cisterna"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "HOW A TOILET FLUSH WORKS"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "Every time you flush, a toilet refills itself and stops at just the right level. No electronics. Let's look inside."
+   },
+   "destacar": {
+    "en": [
+     "refills"
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "en": "THE TANK"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "agua_cis",
+     "texto": {
+      "en": "Tank water"
+     },
+     "sub": {
+      "en": "waiting to drop"
+     },
+     "lado": "der",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "The tank on the back holds a few liters of water, sitting above the bowl."
+   },
+   "destacar": {
+    "en": [
+     "liters"
+    ]
+   },
+   "b3d": "por_dentro"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "en": "FLUSH"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "tapon_goma",
+     "texto": {
+      "en": "Flapper"
+     },
+     "sub": {
+      "en": "rubber seal"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Press the handle and a chain lifts a rubber flapper. The water rushes down into the bowl."
+   },
+   "destacar": {
+    "en": [
+     "flapper."
+    ]
+   },
+   "b3d": "descarga"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "en": "REFILL"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "valvula_llen",
+     "texto": {
+      "en": "Fill valve"
+     },
+     "sub": {
+      "en": "lets new water in"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "The flapper drops back and seals the hole. Then the fill valve starts letting fresh water in."
+   },
+   "destacar": {
+    "en": [
+     "fresh"
+    ]
+   },
+   "b3d": "llena"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "en": "THE FLOAT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "flotador",
+     "texto": {
+      "en": "Float"
+     },
+     "sub": {
+      "en": "rises with the water"
+     },
+     "lado": "izq",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "A float rides up with the water. When it gets high enough, it pushes the valve shut."
+   },
+   "destacar": {
+    "en": [
+     "shut."
+    ]
+   },
+   "b3d": "flotador"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "en": "OVERFLOW"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "rebosadero",
+     "texto": {
+      "en": "Overflow tube"
+     },
+     "sub": {
+      "en": "the backup plan"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "And if the valve ever fails, the overflow tube sends the extra water into the bowl, not your floor."
+   },
+   "destacar": {
+    "en": [
+     "floor."
+    ]
+   },
+   "b3d": "rebosadero"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "A plug, a float and one valve. That's a toilet."
+   },
+   "destacar": {
+    "en": [
+     "float"
+    ]
+   },
+   "b3d": "general"
+  }
+ ]
+}

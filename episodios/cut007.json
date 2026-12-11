@@ -1,0 +1,248 @@
+{
+ "n": 7,
+ "serie": "cut",
+ "idiomas": [
+  "en"
+ ],
+ "subtitulos": "pop",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "titulo": {
+  "en": "Why your hair dryer hides a red-hot wire 💨"
+ },
+ "descripcion": {
+  "en": "Fan, motor and a glowing heating coil: what turns cold air into hot air in a second.\n\n#engineering #howitworks"
+ },
+ "tags": {
+  "en": [
+   "how a hair dryer works",
+   "heating element",
+   "hair dryer inside",
+   "everyday engineering"
+  ]
+ },
+ "originalidad": "Cutaway 3D hair dryer: fan plus glowing coil, and the safety cutoff when the back is blocked.",
+ "blender": {
+  "mecanismo": "secador"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "HOW A HAIR DRYER WORKS"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "A hair dryer makes hot wind in about one second. Let's look inside."
+   },
+   "destacar": {
+    "en": [
+     "second."
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "en": "INSIDE"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "mango",
+     "texto": {
+      "en": "Switch"
+     },
+     "sub": {
+      "en": "in the handle"
+     },
+     "lado": "der",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Flip the switch in the handle and power flows to two parts: a fan and a heater."
+   },
+   "destacar": {
+    "en": [
+     "heater."
+    ]
+   },
+   "b3d": "por_dentro"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "en": "THE FAN"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "ventilador_s",
+     "texto": {
+      "en": "Fan"
+     },
+     "sub": {
+      "en": "pulls air in"
+     },
+     "lado": "izq",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "A small motor spins the fan very fast. It sucks air in through the back."
+   },
+   "destacar": {
+    "en": [
+     "sucks"
+    ]
+   },
+   "b3d": "ventilador"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "en": "THE HEATER"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "resistencia_s",
+     "texto": {
+      "en": "Heating coil"
+     },
+     "sub": {
+      "en": "glows red-hot"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "The air is pushed through a coil of thin wire. Current struggles through it, so the wire glows hot."
+   },
+   "destacar": {
+    "en": [
+     "glows"
+    ]
+   },
+   "b3d": "resistencia"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "en": "HOT AIR"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "boquilla",
+     "texto": {
+      "en": "Nozzle"
+     },
+     "sub": {
+      "en": "hot air out"
+     },
+     "lado": "izq",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Cold air brushes the hot coil and leaves the nozzle warm, in a fraction of a second."
+   },
+   "destacar": {
+    "en": [
+     "warm,"
+    ]
+   },
+   "b3d": "aire"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "en": "SAFETY"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "rejilla_s",
+     "texto": {
+      "en": "Back grille"
+     },
+     "sub": {
+      "en": "keep it clear"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "If the back gets blocked, the air stops and a safety switch cuts the heat before it overheats."
+   },
+   "destacar": {
+    "en": [
+     "blocked,"
+    ]
+   },
+   "b3d": "funciona"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "A fan and a hot wire. That's a hair dryer."
+   },
+   "destacar": {
+    "en": [
+     "hot"
+    ]
+   },
+   "b3d": "general"
+  }
+ ]
+}

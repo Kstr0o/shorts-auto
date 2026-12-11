@@ -6,6 +6,8 @@ es publico:
                                acepta; el navegador acaba en una pagina de error de 127.0.0.1: esa direccion lleva el codigo)
   youtube <direccion o codigo> cambia el codigo por el token de subida -> yt_token.enc
   fuente <clave> <enlace>      guarda el enlace de la carpeta de episodios de una campana -> fuentes.enc
+  entorno                      (Actions) deja el token en $GITHUB_ENV como YT_TOKEN_PODCASTS_EN, el nombre que usa el lote
+                               semanal para el canal de ingenieria (serie "cut", canal PODCASTS en lote/config.json)
 
 podcasts.py lee los dos archivos si no existen los secretos YT_TOKEN_PODCASTS / FUENTES_PODCASTS.
 """
@@ -130,3 +132,10 @@ if __name__ == '__main__':
         youtube(sys.argv[2], estado)
     elif sys.argv[1] == 'fuente':
         fuente(sys.argv[2], sys.argv[3], estado)
+    elif sys.argv[1] == 'entorno':
+        cargar(estado)
+        if os.environ.get('YT_TOKEN_PODCASTS'):
+            with open(os.environ['GITHUB_ENV'], 'a') as f:
+                f.write(f"YT_TOKEN_PODCASTS_EN={os.environ['YT_TOKEN_PODCASTS']}\n")
+        else:
+            print('sin token del canal de ingenieria: sus videos no se pueden planificar ni subir')

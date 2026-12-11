@@ -91,7 +91,8 @@ def rueda_dentada(nombre, r, dientes, ancho, m=None, eje='Z', alto_diente=None):
         d.location = ((r - h * 0.3) * math.cos(a), (r - h * 0.3) * math.sin(a), 0)
         d.rotation_euler = (0, 0, a)
         md = o.modifiers.new('u', 'BOOLEAN')
-        md.operation, md.object, md.solver = 'UNION', d, 'FAST'
+        md.operation, md.object = 'UNION', d
+        md.solver = 'FLOAT' if 'FLOAT' in md.bl_rna.properties['solver'].enum_items.keys() else 'FAST'   # Blender 5 lo llama FLOAT
         bpy.context.view_layer.objects.active = o
         bpy.ops.object.modifier_apply(modifier=md.name)
         bpy.data.objects.remove(d)
@@ -187,7 +188,7 @@ class Maqueta(Base):
             self.cortador.display_type = 'WIRE'
             self._alto_corte = 60 + 3 * R
             for o in self._carcasas:
-                if self.M['corte'].name not in [s.name for s in o.data.materials]:
+                if self.M['corte'].name not in [s.name for s in o.data.materials if s]:
                     o.data.materials.append(self.M['corte'])
                 md = o.modifiers.new('corte', 'BOOLEAN')
                 md.operation, md.object, md.solver = 'DIFFERENCE', self.cortador, 'EXACT'

@@ -1,0 +1,248 @@
+{
+ "n": 13,
+ "serie": "cut",
+ "idiomas": [
+  "en"
+ ],
+ "subtitulos": "pop",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "titulo": {
+  "en": "The anchor that gives every old clock its tick ⏰"
+ },
+ "descripcion": {
+  "en": "Mainspring, pendulum, anchor, escape wheel and gears: where the tick-tock really comes from.\n\n#engineering #howitworks"
+ },
+ "tags": {
+  "en": [
+   "how a pendulum clock works",
+   "clock escapement",
+   "mechanical clock",
+   "everyday engineering"
+  ]
+ },
+ "originalidad": "Cutaway 3D pendulum clock: the anchor and escape wheel that let one tooth go per swing.",
+ "blender": {
+  "mecanismo": "reloj_mecanico"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "HOW A PENDULUM CLOCK WORKS"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "This clock has no battery and no chip, but it keeps time for days. Let's look inside."
+   },
+   "destacar": {
+    "en": [
+     "battery"
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "en": "POWER"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "barrilete",
+     "texto": {
+      "en": "Mainspring"
+     },
+     "sub": {
+      "en": "stores the energy"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "The energy comes from a wound up spring. Left alone, it would spin all the gears at once."
+   },
+   "destacar": {
+    "en": [
+     "spring."
+    ]
+   },
+   "b3d": "por_dentro"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "en": "PENDULUM"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "pendulo",
+     "texto": {
+      "en": "Pendulum"
+     },
+     "sub": {
+      "en": "same swing every time"
+     },
+     "lado": "der",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "The pendulum stops that. Each swing takes almost exactly the same time."
+   },
+   "destacar": {
+    "en": [
+     "same"
+    ]
+   },
+   "b3d": "pendulo"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "en": "ESCAPEMENT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "ancla",
+     "texto": {
+      "en": "Anchor"
+     },
+     "sub": {
+      "en": "lets one tooth go"
+     },
+     "lado": "izq",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Up top, an anchor rocks with it. Every swing, it lets the escape wheel move just one tooth. That's the tick."
+   },
+   "destacar": {
+    "en": [
+     "tick."
+    ]
+   },
+   "b3d": "escape"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "en": "GEARS"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "rueda_centro",
+     "texto": {
+      "en": "Gear train"
+     },
+     "sub": {
+      "en": "slows it down"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Then a chain of gears turns those tiny steps into the slow turn of the hands."
+   },
+   "destacar": {
+    "en": [
+     "hands."
+    ]
+   },
+   "b3d": "engranajes"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "en": "THE PUSH"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "rueda_escape",
+     "texto": {
+      "en": "Escape wheel"
+     },
+     "sub": {
+      "en": "gives a tiny push"
+     },
+     "lado": "izq",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Each tooth also gives the pendulum a tiny push, so it never stops swinging."
+   },
+   "destacar": {
+    "en": [
+     "push,"
+    ]
+   },
+   "b3d": "funciona"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "A spring for power, a pendulum for rhythm. That's a clock."
+   },
+   "destacar": {
+    "en": [
+     "rhythm."
+    ]
+   },
+   "b3d": "agujas"
+  }
+ ]
+}

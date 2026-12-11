@@ -40,6 +40,7 @@ jobs:
       historias: ${{ steps.p.outputs.historias }}
       tres: ${{ steps.p.outputs.tres }}
       blender: ${{ steps.p.outputs.blender }}
+      blender_cut: ${{ steps.p.outputs.blender_cut }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -47,11 +48,17 @@ jobs:
       - run: |
           sudo apt-get install -y -qq libcairo2 >/dev/null 2>&1 || true
           pip install -q google-api-python-client google-auth numpy cairocffi shapely
+      - uses: actions/checkout@v4
+        with:
+          ref: podcasts-nube
+          path: pn
+      - name: Token del canal de ingenieria (cifrado en la rama podcasts-nube)
+        run: ESTADO=pn python3 clipper/podcasts_config.py entorno
       - id: p
         run: |
           python3 motor/lote.py plan | tee plan.log
           # los episodios con campo "blender" se pintan en Blender (blender3d.yml), el resto con el render de siempre
-          python3 -c "import json;eps=json.load(open('lote/render.json'));b=[e for e in eps if 'blender' in json.load(open(f'episodios/{e}.json',encoding='utf-8'))];json.dump([e for e in eps if e not in b],open('lote/render.json','w'));print('blender='+' '.join(b))" >> "$GITHUB_OUTPUT"
+          python3 -c "import json;eps=json.load(open('lote/render.json'));b=[e for e in eps if 'blender' in json.load(open(f'episodios/{e}.json',encoding='utf-8'))];json.dump([e for e in eps if e not in b],open('lote/render.json','w'));print('blender='+' '.join(e for e in b if not e.startswith('cut')));print('blender_cut='+' '.join(e for e in b if e.startswith('cut')))" >> "$GITHUB_OUTPUT"
           echo "episodios=$(python3 -c "import json;print(json.dumps(json.load(open('lote/render.json'))))")" >> "$GITHUB_OUTPUT"
           echo "largos=$(python3 -c "import json;print(json.dumps(json.load(open('lote/render_largos.json'))))")" >> "$GITHUB_OUTPUT"
           echo "historias=$(python3 -c "import json;print(json.dumps(json.load(open('lote/render_historias.json'))))")" >> "$GITHUB_OUTPUT"
@@ -244,6 +251,17 @@ jobs:
       ids: ${{ needs.plan.outputs.blender }}
       publicar: true     # se publican solos al acabar: el resto del lote no los espera
 
+  render_blender_cut:
+    # Canal de ingenieria (serie cut): su propia tanda de blender3d.yml, porque una matriz de Actions admite como mucho 256 trabajos
+    # (12 Y si + 14 cut a 20 trozos no caben en una). Sus huecos empiezan el sabado (desde_dia 3 en config.json).
+    needs: plan
+    if: ${{ needs.plan.outputs.blender_cut != '' && github.event.inputs.solo_plan != '1' }}
+    uses: ./.github/workflows/blender3d.yml
+    secrets: inherit
+    with:
+      ids: ${{ needs.plan.outputs.blender_cut }}
+      publicar: true
+
   publicar:
     needs: [plan, render, render_largos, render_historias, render_3d]
     if: ${{ always() && (needs.render.result != 'skipped' || needs.render_largos.result != 'skipped' || needs.render_historias.result != 'skipped' || needs.render_3d.result != 'skipped') && github.event.inputs.solo_plan != '1' }}
@@ -274,6 +292,12 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
       - run: pip install -q google-api-python-client google-auth
+      - uses: actions/checkout@v4
+        with:
+          ref: podcasts-nube
+          path: pn
+      - name: Token del canal de ingenieria (cifrado en la rama podcasts-nube)
+        run: ESTADO=pn python3 clipper/podcasts_config.py entorno
       - name: Subir hasta el tope de cuota
         run: python3 motor/lote.py subir
       - name: Guardar estado

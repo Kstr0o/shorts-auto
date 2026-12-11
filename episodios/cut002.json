@@ -1,0 +1,264 @@
+{
+ "n": 2,
+ "serie": "cut",
+ "idiomas": [
+  "en"
+ ],
+ "subtitulos": "pop",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "titulo": {
+  "en": "The hair-thin wire that glows at 2,000 degrees 💡"
+ },
+ "descripcion": {
+  "en": "Contact, lead wires, tungsten filament and an airless glass bulb: why a thin wire glows white hot.\n\n#physics #howitworks"
+ },
+ "tags": {
+  "en": [
+   "how a light bulb works",
+   "tungsten filament",
+   "incandescent bulb",
+   "electrical resistance"
+  ]
+ },
+ "originalidad": "Cutaway 3D bulb: why a coiled tungsten wire glows white and why the glass must keep the air out.",
+ "blender": {
+  "mecanismo": "bombilla"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "HOW A BULB MAKES LIGHT"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "A light bulb is just a wire inside some glass. So how does it make light? Let's look inside."
+   },
+   "destacar": {
+    "en": [
+     "light?"
+    ]
+   },
+   "b3d": "apagada"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "en": "THE PATH"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "contacto",
+     "texto": {
+      "en": "Contact"
+     },
+     "sub": {
+      "en": "power comes in here"
+     },
+     "lado": "izq",
+     "y": 1320,
+     "en": 0.05
+    },
+    {
+     "t": "llamada",
+     "pieza": "varilla",
+     "texto": {
+      "en": "Lead wires"
+     },
+     "sub": {
+      "en": "carry the current up"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.5
+    }
+   ],
+   "texto": {
+    "en": "Electricity comes in through the contact at the bottom and climbs up two thin wires."
+   },
+   "destacar": {
+    "en": [
+     "contact"
+    ]
+   },
+   "b3d": "apagada"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "en": "FILAMENT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "fil",
+     "texto": {
+      "en": "Filament"
+     },
+     "sub": {
+      "en": "coiled tungsten wire"
+     },
+     "lado": "izq",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Between them hangs the filament, a tungsten wire thinner than a hair, wound into a tight coil."
+   },
+   "destacar": {
+    "en": [
+     "tungsten"
+    ]
+   },
+   "b3d": "filamento"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "en": "RESISTANCE"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "fil",
+     "texto": {
+      "en": "Resistance"
+     },
+     "sub": {
+      "en": "current turns into heat"
+     },
+     "lado": "der",
+     "y": 1320,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "en": "Squeezing current through such a thin wire is hard. The electrons crash into the metal and it heats up."
+   },
+   "destacar": {
+    "en": [
+     "heats"
+    ]
+   },
+   "b3d": "calor"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "en": "GLOW"
+     }
+    }
+   ],
+   "texto": {
+    "en": "Past two thousand degrees, the metal starts to glow. First dull red, then bright white."
+   },
+   "destacar": {
+    "en": [
+     "glow."
+    ]
+   },
+   "b3d": "enciende"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "en": "NO AIR"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "cristal",
+     "texto": {
+      "en": "Glass bulb"
+     },
+     "sub": {
+      "en": "no oxygen inside"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.15,
+     "dx": 300,
+     "dy": -150
+    }
+   ],
+   "texto": {
+    "en": "The glass keeps the air out. With oxygen inside, the hot wire would burn up in a moment."
+   },
+   "destacar": {
+    "en": [
+     "oxygen"
+    ]
+   },
+   "b3d": "filamento"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "Even so, the metal slowly boils away, until one day the thinnest spot snaps."
+   },
+   "destacar": {
+    "en": [
+     "snaps."
+    ]
+   },
+   "b3d": "se_funde"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "A thin wire, a lot of heat, and no air. That's a light bulb."
+   },
+   "destacar": {
+    "en": [
+     "bulb."
+    ]
+   },
+   "b3d": "apagada"
+  }
+ ]
+}

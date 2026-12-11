@@ -34,6 +34,18 @@ class Mecanismo:
         'muchas_llaves': 'Muro de cientos de llaves distintas y la camara se aleja.',
     }
 
+    # piezas a las que puede apuntar un rotulo "llamada" (nombre del objeto en Blender: que es)
+    PIEZAS = {
+        'tambor': 'el bombin (el cilindro que gira con la llave)',
+        'cuerpo': 'la carcasa fija de la cerradura',
+        'kp2': 'perno de abajo del medio (cada uno de largo distinto); kp0..kp4 de izquierda a derecha',
+        'dp2': 'perno de arriba del medio (todos iguales); dp0..dp4',
+        'mu2': 'muelle del medio (empuja los pernos hacia abajo); mu0..mu4',
+        'linea': 'la linea de corte entre bombin y carcasa',
+        'buena': 'la llave buena',
+        'mala': 'la llave mala (cabeza roja)',
+    }
+
     def __init__(self, opc):
         mundo()
         self.LATON = mat('laton', (0.83, 0.58, 0.22), 1, 0.25)

@@ -36,6 +36,26 @@
      "en_dia_mas": 1
     }
    ]
+  },
+  "cut": {
+   "canal": "PODCASTS",
+   "idiomas": [
+    "en"
+   ],
+   "_nota": "Canal de ingenieria A Deeper Look Into Engineering (antes The Podcast Clipper, token cifrado en la rama podcasts-nube): Shorts 'como funciona por dentro' en Blender con las maquetas de _maqueta.py. 2 al dia (pedido 10/12). Solo ingles. desde_dia 3: el lote del miercoles lo planifica de sabado a viernes, asi le da tiempo a pintarse (cada uno ocupa 20 maquinas 1-4 h).",
+   "desde_dia": 3,
+   "huecos": [
+    {
+     "es": "17:30",
+     "en": "17:30",
+     "en_dia_mas": 0
+    },
+    {
+     "es": "23:30",
+     "en": "23:30",
+     "en_dia_mas": 0
+    }
+   ]
   }
  },
  "horizonte_dias": 7,

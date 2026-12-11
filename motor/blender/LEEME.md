@@ -39,6 +39,7 @@ con dos cosas más:
 | `cerradura` | llaves, cerraduras, seguridad, combinaciones | puerta, puerta_cerca, por_dentro, bloqueado, entra_llave, gira, llave_mala, muchas_llaves |
 | `engranajes` | marchas de la bici, cajas de cambios, relojes, fuerza contra velocidad | general, grande, pequeno, dientes, parado, rapido (`vel`), lejos |
 | `bombilla` | luz, electricidad, resistencia, calor, por qué se funden | apagada, enciende, filamento, calor, se_funde, rota |
+| `cremallera` | cremalleras, ganchos, cosas que encajan | general, cierra, abre (`desde`/`hasta`), dientes, por_dentro, tirar, lejos; opcion `cursor` |
 | `planeta` | la Tierra, la Luna, el espacio (y si... sin océanos, Luna más cerca, planeta helado) | general, de_cerca, luna, luna_cerca, alejarse, noche, acercarse; opciones `oceanos`, `luna_dist`, `hielo` |
 | `adn` | genes, herencia, clones, mutaciones | general, de_cerca, gira, se_abre, mutacion, lejos |
 | `agujero_negro` | agujeros negros, gravedad, caer al espacio | general, de_cerca, gira, lejos, cae, horizonte, crece |
@@ -81,6 +82,18 @@ luces de estudio; los mecanismos con cielo propio (espacio, tormenta, tornado, i
 
 Una escena puede repetir acción. El cierre en bucle se hace con la misma acción del principio (o `puerta_cerca` en la
 cerradura, que termina en el plano del arranque).
+
+## Rotulos de explicador (`llamada` y `capitulo`)
+
+Para los Shorts "como funciona por dentro" (serie `cut`, episodios `cutNNN`) hay dos rotulos mas en `capas`:
+
+- `{"t": "llamada", "pieza": "kp2", "texto": {"en": "Key pin"}, "sub": {"en": "a different length each"}, "lado": "izq", "y": 1300, "en": 0.1}`:
+  tarjeta a un lado (`izq`/`der`, a la altura `y`) con una linea hasta la pieza, que la sigue aunque se mueva la camara.
+  `pieza` es una de las `PIEZAS` del mecanismo (`validar.py` las lista); `dx`/`dy` corren el punto en pixeles.
+  `pintar.py` guarda donde cae cada pieza en pantalla en `pos.json` (solo el primer trozo) y `montar.py` la dibuja.
+- `{"t": "capitulo", "n": 2, "de": 5, "texto": {"en": "PIN STACKS"}}`: barras de progreso arriba y el nombre del paso.
+
+Los subtitulos van abajo (`"y_sub": 1560` en cada escena) para no pisar los capitulos.
 
 ## Maquetas de ingeniería (canal A Deeper Look Into Engineering)
 

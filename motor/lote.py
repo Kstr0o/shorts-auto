@@ -198,8 +198,15 @@ def plan():
     avisos = []
     listos_dir = os.environ.get('DIR_LISTOS', os.path.join(RAIZ, 'listos'))
     ocup = {}
+    sin_token = set()
     for serie, c in cfg['series'].items():
-        for idi in ('ES', 'EN'):
+        # solo los canales de los idiomas de la serie ("idiomas" en config.json; por defecto ES y EN)
+        idis = [i.upper() for i in c.get('idiomas', ['es', 'en'])]
+        if any(f'YT_TOKEN_{c["canal"]}_{i}' not in os.environ for i in idis):
+            sin_token.add(serie)
+            avisos.append(f'serie {serie}: sin token de YouTube de {c["canal"]}, no se planifica')
+            continue
+        for idi in idis:
             canal = f'{c["canal"]}_{idi}'
             ocup[canal] = ocupados(canal) + [dt.datetime.fromisoformat(v['publishAt'].replace('Z', '+00:00'))
                                               for v in pl['videos'] if v['canal'] == canal]
@@ -218,8 +225,11 @@ def plan():
     # LOTE_HOY (AAAA-MM-DD): planificar como si fuera ese dia (para repetir un plan que fallo pasada la medianoche)
     hoy = dt.date.fromisoformat(os.environ['LOTE_HOY']) if os.environ.get('LOTE_HOY') else dt.datetime.now(MAD).date()
     for dia in range(1, cfg['horizonte_dias'] + 1):
-        fecha = hoy + dt.timedelta(days=dia)
         for serie, c in cfg['series'].items():
+            if serie in sin_token:
+                continue
+            # "desde_dia": la serie empieza N dias despues del lote (canal de ingenieria: 3 = sabado, para que le de tiempo a pintarse)
+            fecha = hoy + dt.timedelta(days=dia + c.get('desde_dia', 1) - 1)
             for h in c['huecos']:
                 def hora(txt, mas=0):
                     hh, mm = map(int, txt.split(':'))

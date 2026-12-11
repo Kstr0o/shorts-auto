@@ -1,0 +1,248 @@
+{
+ "n": 14,
+ "serie": "cut",
+ "idiomas": [
+  "en"
+ ],
+ "subtitulos": "pop",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "titulo": {
+  "en": "Your coffee's water dances 2.4 billion times a second 🍵"
+ },
+ "descripcion": {
+  "en": "Magnetron, waveguide, metal walls and turntable: how invisible waves shake water molecules into heat.\n\n#engineering #howitworks"
+ },
+ "tags": {
+  "en": [
+   "how a microwave works",
+   "magnetron",
+   "microwave oven inside",
+   "everyday engineering"
+  ]
+ },
+ "originalidad": "Cutaway 3D microwave: magnetron, waveguide, metal walls and why the plate turns.",
+ "blender": {
+  "mecanismo": "microondas"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "HOW A MICROWAVE WORKS"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "A microwave heats your food without any flame or hot coil. Let's look inside."
+   },
+   "destacar": {
+    "en": [
+     "flame"
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "en": "THE MAGNETRON"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "magnetron",
+     "texto": {
+      "en": "Magnetron"
+     },
+     "sub": {
+      "en": "makes the waves"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Next to the oven box sits a magnetron. It turns electricity into invisible waves."
+   },
+   "destacar": {
+    "en": [
+     "invisible"
+    ]
+   },
+   "b3d": "por_dentro"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "en": "THE GUIDE"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "guia_ondas",
+     "texto": {
+      "en": "Waveguide"
+     },
+     "sub": {
+      "en": "sends waves inside"
+     },
+     "lado": "izq",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "A metal channel called the waveguide sends those waves into the box."
+   },
+   "destacar": {
+    "en": [
+     "waveguide"
+    ]
+   },
+   "b3d": "magnetron"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "en": "BOUNCE"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "cavidad",
+     "texto": {
+      "en": "Metal walls"
+     },
+     "sub": {
+      "en": "waves bounce off"
+     },
+     "lado": "der",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "The walls are metal, so the waves bounce around inside instead of escaping."
+   },
+   "destacar": {
+    "en": [
+     "bounce"
+    ]
+   },
+   "b3d": "ondas"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "en": "WATER"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "taza",
+     "texto": {
+      "en": "Your drink"
+     },
+     "sub": {
+      "en": "the water heats up"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "The waves make the water in your food twist back and forth, billions of times a second. That motion is heat."
+   },
+   "destacar": {
+    "en": [
+     "heat."
+    ]
+   },
+   "b3d": "moleculas"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "en": "TURNTABLE"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "plato_mo",
+     "texto": {
+      "en": "Turntable"
+     },
+     "sub": {
+      "en": "evens out hot spots"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Some spots get more waves than others, so the plate turns to heat everything more evenly."
+   },
+   "destacar": {
+    "en": [
+     "evenly."
+    ]
+   },
+   "b3d": "plato"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "Waves in, water shaking, food hot. That's a microwave."
+   },
+   "destacar": {
+    "en": [
+     "shaking,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}
