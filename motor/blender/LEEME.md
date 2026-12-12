@@ -185,8 +185,12 @@ ingeniería: **no se usan en los Y si** de los Laboratorios. Todas heredan de `m
 `"blender": {"mecanismo": "esclusa", "estilo": "barrio", "cielo": "dia"}` (o `"atardecer"`). Lo hace `barrio.py` y no toca las maquetas:
 
 - quita el fondo y las luces de estudio y pone cielo con degradado y sol;
-- pone la maqueta encima de un trozo de terreno cortado como una tarta (césped, tierra, grava con piedras y roca; la cara de
-  delante enseña las capas) con casas de barrio, árboles, valla y nubes detrás;
+- pone la maqueta encima de un trozo de terreno cortado como una tarta (la cara de delante enseña las capas) en **un sitio que
+  tenga sentido para ella** (dueño 12/12: nada de una esclusa en un barrio). `SITIO_DE` en `barrio.py` da el de cada maqueta:
+  `canal` (esclusa entre montes de selva), `rio`, `montana` (presa, tuneladora), `ciudad`, `obra` (grúa, excavadora), `campo`
+  (aerogenerador, panel solar), `industrial`, `aeropuerto`, `mar` (submarino bajo el agua), `barrio` (depósito de agua),
+  `casa` (cocina en corte para los electrodomésticos), `escritorio` y `taller` (el resto). `"sitio"` lo cambia a mano. Si una
+  maqueta trae su propio suelo enorme, se quita y el césped del bloque va a esa altura (los cimientos quedan en la tierra);
 - abre y sube un poco todos los planos (`encuadre`) para que se vean las capas y el cielo, y en cada cambio de frase la cámara
   se desliza 0,9 s desde el plano anterior en vez de cortar (`continua`);
 - la pieza de cada `llamada` se pinta de naranja brillante mientras dura su frase (`resaltar`).
