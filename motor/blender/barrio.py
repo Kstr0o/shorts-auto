@@ -11,7 +11,7 @@ from comun import V, lerp, suave, mat, ruido, caja, cil, esfera, enlazar, luz, F
 
 CIELOS = {
     #            horizonte            cenit               sol (color, fuerza, altura)
-    'dia': ((0.4, 0.66, 1.0), (0.02, 0.16, 0.78), ((1.0, 0.95, 0.85), 4.0, 0.9)),
+    'dia': ((0.22, 0.5, 1.0), (0.0, 0.1, 0.7), ((1.0, 0.95, 0.85), 4.0, 0.9)),
     'atardecer': ((1.0, 0.62, 0.35), (0.42, 0.36, 0.55), ((1.0, 0.62, 0.32), 3.2, 0.35)),
 }
 CASAS = [((0.62, 0.72, 0.85), (0.75, 0.25, 0.1)), ((0.93, 0.92, 0.88), (0.18, 0.18, 0.2)),
@@ -32,6 +32,20 @@ def _caja_maqueta(centro=(0, 0, 0), tam=2.0):
             hi = V(*(max(a, b) for a, b in zip(hi, w)))
     c, r = V(*centro), 2.5 * tam
     return V(*(max(a, b - r) for a, b in zip(lo, c))), V(*(min(a, b + r) for a, b in zip(hi, c)))
+
+
+def _quitar_suelo_propio(centro, tam):
+    """Las maquetas que traen su propio suelo enorme (planos de cesped hasta el horizonte) lo pierden: el suelo es el bloque."""
+    arriba = None
+    for o in list(bpy.data.objects):
+        if o.type != 'MESH' or o.hide_render:
+            continue
+        d = o.dimensions
+        if max(d.x, d.y) > 6 * tam and d.z < 0.08 * max(d.x, d.y):
+            o.hide_render = o.hide_viewport = True
+            z = max((o.matrix_world @ Vector(c)).z for c in o.bound_box)
+            arriba = z if arriba is None else max(arriba, z)
+    return arriba          # altura de ese suelo: ahi va el cesped del bloque (los cimientos quedan dentro de la tierra)
 
 
 def _quitar_estudio():
@@ -89,9 +103,12 @@ def _arbol(i, x, y, z, a, mtronco, mhoja, rnd):
 
 
 def montar(opc, centro=(0, 0, 0), tam=2.0):
-    """Pone el terreno cortado, el barrio y el cielo alrededor de la maqueta ya construida (centro y tam de la maqueta)."""
+    """Pone el terreno cortado, el decorado de su sitio y el cielo alrededor de la maqueta ya construida (centro y tam de la maqueta)."""
+    suelo = _quitar_suelo_propio(centro, tam)
     lo, hi = _caja_maqueta(centro, tam)
     r_maq = tam
+    sitio = opc.get('sitio') or SITIO_DE.get(opc.get('mecanismo', ''), 'taller')
+    dentro = sitio in ('casa', 'escritorio', 'taller')
     _quitar_estudio()
     horizonte, cenit, (csol, fsol, alt) = CIELOS.get(opc.get('cielo', 'dia'), CIELOS['dia'])
     _cielo(horizonte, cenit)
@@ -99,51 +116,321 @@ def montar(opc, centro=(0, 0, 0), tam=2.0):
     sol.rotation_euler = (math.pi / 2 - alt, 0, math.radians(-35))
     sol.data.angle = math.radians(3)
 
-    tam = max(hi.x - lo.x, hi.y - lo.y, 0.5)
-    m = tam * 0.18
-    x0, x1, y0, y1 = lo.x - m, hi.x + m, lo.y - m, hi.y + tam * 0.9      # detras hay sitio para las casas
-    z = lo.z
-    prof = 1.3 * r_maq
-    capas = [
-        ('cesped', 0.035, ruido('cesped', (0.16, 0.42, 0.1), (0.3, 0.55, 0.14), 30, rug=0.9, bultos=0.2)),
-        ('tierra', 0.28, ruido('tierra', (0.2, 0.11, 0.05), (0.3, 0.17, 0.08), 40, rug=0.95, bultos=0.3)),
-        ('grava', 0.32, ruido('grava', (0.55, 0.42, 0.24), (0.78, 0.6, 0.3), 90, rug=0.9, bultos=0.6)),
-        ('roca', 0.365, ruido('roca', (0.3, 0.28, 0.32), (0.42, 0.4, 0.44), 12, rug=0.85, bultos=0.4)),
-    ]
+    tam = max(hi.x - lo.x, hi.y - lo.y, 1.6 * r_maq)
+    m = tam * (0.6 if dentro else 0.18)
+    x0, x1, y0, y1 = lo.x - m, hi.x + m, lo.y - m * 0.6, hi.y + tam * 0.9      # detras queda sitio para el decorado
+    if sitio == 'mar':
+        z = centro[2] + 0.6 * r_maq                  # el submarino va bajo el agua
+    else:
+        z = suelo if suelo is not None else lo.z
+    capas = CAPAS.get(sitio, CAPAS['campo'])
     arriba = z
-    for nombre, parte, mt in capas:
-        abajo = arriba - prof * parte
-        caja(f'capa_{nombre}', x0, x1, y0, y1, abajo, arriba, mt)
+    for k, (parte, c1, c2, esc, bultos, alfa) in enumerate(capas):
+        abajo = arriba - 1.3 * r_maq * parte
+        mt = ruido(f'capa{k}', c1, c2, esc, rug=0.9, bultos=bultos)
+        if alfa < 1:
+            mt = mat(f'capa{k}', c1, 0, 0.05, alfa=alfa)
+        caja(f'capa_{k}', x0, x1, y0, y1, abajo, arriba, mt)
         arriba = abajo
+    D = dict(x0=x0, x1=x1, y0=y0, y1=y1, z=z, yd=hi.y + tam * 0.12, yf=hi.y + tam * 0.45, a=tam * 0.5 if dentro else max(tam * 0.22, 0.6),
+             tam=tam, rnd=random.Random(7))
+    FONDOS.get(sitio, _f_campo)(D)
+    if sitio not in ('casa', 'escritorio', 'taller'):
+        _nubes(D)
 
-    # barrio detras de la maqueta y a los lados del fondo
-    rnd = random.Random(7)
-    a = max(tam * 0.22, 0.6)
-    mv, mpuerta = mat('ventana', (0.08, 0.16, 0.35), 0, 0.15), mat('puerta_casa', (0.32, 0.18, 0.1), 0, 0.6)
-    yc = hi.y + tam * 0.45
-    n = max(2, min(5, int((x1 - x0) / (a * 1.5))))
+
+# ---------------------------------------------------------------- sitios: cada maqueta en un lugar donde tenga sentido
+# (dueno 12/12: "no vas a poner en medio de un barrio una esclusa del canal de Panama"). Opcion "sitio" para cambiarlo.
+SITIO_DE = {
+    'esclusa': 'canal',
+    'molino_agua': 'rio', 'tornillo_arquimedes': 'rio', 'puente_levadizo': 'rio', 'puente_colgante': 'rio',
+    'presa': 'montana', 'tuneladora': 'montana',
+    'amortiguador_masa': 'ciudad', 'ascensor': 'ciudad', 'escalera_mecanica': 'ciudad', 'junta_dilatacion': 'ciudad',
+    'grua': 'obra', 'excavadora': 'obra', 'polipasto': 'obra',
+    'deposito_agua': 'barrio', 'paraguas': 'barrio', 'cadena_bici': 'barrio',
+    'aerogenerador': 'campo', 'panel_solar': 'campo',
+    'reactor_nuclear': 'industrial', 'transformador': 'industrial', 'maquina_vapor': 'industrial', 'brazo_robot': 'industrial',
+    'submarino': 'mar',
+    'turbina_avion': 'aeropuerto', 'helicoptero': 'aeropuerto', 'dron': 'aeropuerto', 'motor_cohete': 'aeropuerto',
+    'microondas': 'casa', 'lavadora': 'casa', 'tostadora': 'casa', 'cafetera': 'casa', 'grifo': 'casa', 'cisterna': 'casa',
+    'nevera': 'casa', 'secador': 'casa', 'aspiradora': 'casa', 'olla_presion': 'casa', 'extintor': 'casa', 'bascula': 'casa',
+    'altavoz': 'casa', 'sacacorchos': 'casa', 'mechero': 'casa', 'piano_tecla': 'casa', 'reloj_mecanico': 'casa',
+    'boligrafo': 'escritorio', 'grapadora': 'escritorio', 'teclado': 'escritorio', 'disco_duro': 'escritorio',
+    'camara_foto': 'escritorio', 'candado': 'escritorio',
+    # el resto (motor de coche, caja de cambios, frenos, turbo, bomba, impresora 3D...): 'taller'
+}
+
+# capas del corte, de arriba abajo: (parte del alto, color 1, color 2, escala del ruido, relieve, opacidad)
+_CESPED = (0.035, (0.16, 0.42, 0.1), (0.3, 0.55, 0.14), 30, 0.2, 1)
+_TIERRA = (0.28, (0.2, 0.11, 0.05), (0.3, 0.17, 0.08), 40, 0.3, 1)
+_GRAVA = (0.32, (0.55, 0.42, 0.24), (0.78, 0.6, 0.3), 90, 0.6, 1)
+_ROCA = (0.365, (0.3, 0.28, 0.32), (0.42, 0.4, 0.44), 12, 0.4, 1)
+CAPAS = {
+    'campo': [_CESPED, _TIERRA, _GRAVA, _ROCA], 'barrio': [_CESPED, _TIERRA, _GRAVA, _ROCA],
+    'canal': [_CESPED, _TIERRA, _GRAVA, _ROCA], 'rio': [_CESPED, _TIERRA, _GRAVA, _ROCA],
+    'montana': [(0.05, (0.42, 0.4, 0.38), (0.55, 0.53, 0.5), 20, 0.5, 1), _GRAVA, _ROCA, _ROCA],
+    'obra': [(0.06, (0.45, 0.3, 0.16), (0.58, 0.4, 0.22), 25, 0.5, 1), _TIERRA, _GRAVA, _ROCA],
+    'ciudad': [(0.03, (0.12, 0.12, 0.13), (0.2, 0.2, 0.21), 60, 0.1, 1), (0.12, (0.55, 0.55, 0.53), (0.65, 0.65, 0.62), 30, 0.2, 1),
+               _TIERRA, _GRAVA, _ROCA],
+    'industrial': [(0.04, (0.45, 0.45, 0.44), (0.55, 0.55, 0.53), 30, 0.2, 1), _TIERRA, _GRAVA, _ROCA],
+    'aeropuerto': [(0.03, (0.1, 0.1, 0.11), (0.18, 0.18, 0.19), 60, 0.1, 1), (0.12, (0.55, 0.55, 0.53), (0.65, 0.65, 0.62), 30, 0.2, 1),
+                   _GRAVA, _ROCA],
+    'mar': [(0.55, (0.05, 0.3, 0.55), (0.1, 0.45, 0.75), 1, 0, 0.22), (0.15, (0.85, 0.75, 0.5), (0.95, 0.85, 0.6), 60, 0.4, 1), _ROCA],
+    'casa': [(0.04, (0.62, 0.45, 0.28), (0.7, 0.52, 0.33), 8, 0.1, 1), (0.25, (0.55, 0.55, 0.53), (0.62, 0.62, 0.6), 30, 0.2, 1),
+             (0.3, (0.75, 0.72, 0.66), (0.8, 0.77, 0.7), 20, 0.1, 1)],
+    'escritorio': [(0.05, (0.5, 0.33, 0.18), (0.6, 0.4, 0.22), 6, 0.1, 1), (0.6, (0.42, 0.28, 0.15), (0.5, 0.34, 0.18), 5, 0.1, 1)],
+    'taller': [(0.04, (0.48, 0.48, 0.47), (0.58, 0.58, 0.56), 30, 0.25, 1), (0.3, (0.55, 0.55, 0.53), (0.62, 0.62, 0.6), 25, 0.2, 1), _GRAVA],
+}
+
+
+def _nubes(D):
+    mnube, rnd, t = mat('nube', (1, 1, 1), 0, 0.9, (1, 1, 1), 0.3), D['rnd'], D['tam']
+    for i in range(4):
+        c = V(rnd.uniform(D['x0'] - t, D['x1'] + t), D['y1'] + t * rnd.uniform(2.5, 4), D['z'] + t * rnd.uniform(1.4, 2.4))
+        for j in range(4):
+            esfera(f'nube{i}_{j}', t * rnd.uniform(0.16, 0.26), c + V(j * t * 0.2, 0, rnd.uniform(-0.05, 0.08) * t), mnube, seg=16)
+
+
+def _arboles(D, n, pino=False, oscuro=False, y=None):
+    rnd, a = D['rnd'], D['a']
+    mtronco = mat('tronco', (0.3, 0.2, 0.12), 0, 0.8)
+    mhoja = ruido('hoja' + ('o' if oscuro else ''), (0.05, 0.25, 0.06) if oscuro else (0.12, 0.38, 0.1),
+                  (0.12, 0.38, 0.1) if oscuro else (0.25, 0.52, 0.15), 8, rug=0.8)
     for i in range(n):
-        x = lerp(x0 + a * 0.8, x1 - a * 0.8, i / max(1, n - 1))
+        x = rnd.uniform(D['x0'] + a * 0.3, D['x1'] - a * 0.3)
+        yy = y if y is not None else rnd.uniform(D['yf'] + a * 0.2, D['y1'] - a * 0.3)
+        s = a * rnd.uniform(1.0, 1.5)
+        if pino:
+            cil(f'tronco_p{i}', s * 0.05, s * 0.3, (x, yy, D['z'] + s * 0.15), m=mtronco, v=10)
+            bpy.ops.mesh.primitive_cone_add(radius1=s * 0.28, depth=s * 0.9, location=(x, yy, D['z'] + s * 0.7), vertices=10)
+            bpy.context.object.data.materials.append(mhoja)
+        else:
+            _arbol(i, x, yy, D['z'], s, mtronco, mhoja, rnd)
+
+
+def _montes(D, n, color=(0.2, 0.45, 0.15), alto=0.6, nieve=False):
+    rnd, t = D['rnd'], D['tam']
+    m = ruido('monte%d' % int(alto * 10), color, tuple(min(1, c * 1.3) for c in color), 6, rug=0.9)
+    mn = mat('nieve', (0.95, 0.96, 1), 0, 0.6)
+    for i in range(n):
+        x = lerp(D['x0'] - t * 0.6, D['x1'] + t * 0.6, (i + rnd.uniform(-0.2, 0.2)) / max(1, n - 1))
+        y = D['y1'] + t * rnd.uniform(0.8, 1.8)
+        h, r = t * alto * rnd.uniform(0.7, 1.2), t * rnd.uniform(0.45, 0.7)
+        bpy.ops.mesh.primitive_cone_add(radius1=r, depth=h, location=(x, y, D['z'] + h / 2 - t * 0.05), vertices=7 if nieve else 24)
+        o = bpy.context.object
+        o.data.materials.append(m)
+        if not nieve:
+            o.scale = (1, 0.7, 0.55)
+        else:
+            bpy.ops.mesh.primitive_cone_add(radius1=r * 0.3, depth=h * 0.3, location=(x, y, D['z'] + h * 0.85 - t * 0.05), vertices=7)
+            bpy.context.object.data.materials.append(mn)
+
+
+def _edificio(i, x, y, z, w, h, color, mv):
+    caja(f'edif{i}', x - w / 2, x + w / 2, y - w / 2, y + w / 2, z, z + h, mat(f'edif{i}', color, 0, 0.6))
+    filas, cols = max(2, int(h / (w * 0.35))), 3
+    for f in range(filas):
+        for c in range(cols):
+            cx = x - w / 2 + w * (c + 0.5) / cols
+            cz = z + h * (f + 0.6) / (filas + 0.3)
+            caja(f'edifv{i}_{f}_{c}', cx - w * 0.1, cx + w * 0.1, y - w / 2 - 0.01 * w, y - w / 2, cz - w * 0.07, cz + w * 0.07, mv)
+
+
+def _nave(i, x, y, z, w, color):
+    """Nave o almacen con tejado a dos aguas bajo."""
+    caja(f'nave{i}', x - w / 2, x + w / 2, y - w * 0.4, y + w * 0.4, z, z + w * 0.45, mat(f'nave{i}', color, 0.3, 0.5))
+    _tejado(f'navet{i}', x - w / 2, x + w / 2, y - w * 0.42, y + w * 0.42, z + w * 0.45, w * 0.12, mat('chapa', (0.5, 0.52, 0.55), 0.6, 0.4))
+
+
+def _f_campo(D):
+    rnd, a = D['rnd'], D['a']
+    msurco = mat('surco', (0.75, 0.62, 0.25), 0, 0.8)
+    for k in range(6):
+        y = D['yf'] + a * 0.2 + k * a * 0.18
+        if y < D['y1'] - a * 0.1:
+            caja(f'surco{k}', D['x0'] + a * 0.2, D['x1'] - a * 0.2, y, y + a * 0.07, D['z'], D['z'] + a * 0.03, msurco)
+    _nave(0, D['x1'] - a, D['y1'] - a * 0.6, D['z'], a * 1.2, (0.6, 0.12, 0.08))
+    _montes(D, 4)
+    _arboles(D, 3)
+
+
+def _f_barrio(D):
+    rnd, a = D['rnd'], D['a']
+    mv, mpuerta = mat('ventana', (0.08, 0.16, 0.35), 0, 0.15), mat('puerta_casa', (0.32, 0.18, 0.1), 0, 0.6)
+    n = max(2, min(5, int((D['x1'] - D['x0']) / (a * 1.5))))
+    for i in range(n):
+        x = lerp(D['x0'] + a * 0.8, D['x1'] - a * 0.8, i / max(1, n - 1))
         cp, ct = CASAS[i % len(CASAS)]
-        _casa(i, x, yc + rnd.uniform(-0.1, 0.1) * a, z, a, mat(f'pared{i}', cp, 0, 0.7), mat(f'teja{i}', ct, 0, 0.6), mv, mpuerta)
-    mtronco, mhoja = mat('tronco', (0.3, 0.2, 0.12), 0, 0.8), ruido('hoja', (0.12, 0.38, 0.1), (0.25, 0.52, 0.15), 8, rug=0.8)
-    for i in range(n + 2):
-        x = rnd.uniform(x0 + a * 0.3, x1 - a * 0.3)
-        _arbol(i, x, rnd.uniform(yc + a * 0.6, y1 - a * 0.3), z, a * rnd.uniform(1.1, 1.5), mtronco, mhoja, rnd)
+        _casa(i, x, D['yf'] + rnd.uniform(-0.1, 0.1) * a, D['z'], a, mat(f'pared{i}', cp, 0, 0.7), mat(f'teja{i}', ct, 0, 0.6), mv, mpuerta)
+    _arboles(D, n + 2)
     mvalla = mat('valla', (0.55, 0.36, 0.2), 0, 0.7)
-    yv = hi.y + tam * 0.12
-    k, x = 0, x0 + a * 0.1
-    while x < x1 - a * 0.1:
-        caja(f'valla{k}', x, x + a * 0.05, yv, yv + a * 0.04, z, z + a * 0.32, mvalla)
+    k, x = 0, D['x0'] + a * 0.1
+    while x < D['x1'] - a * 0.1:
+        caja(f'valla{k}', x, x + a * 0.05, D['yd'], D['yd'] + a * 0.04, D['z'], D['z'] + a * 0.32, mvalla)
         x += a * 0.14
         k += 1
-    caja('valla_barra', x0 + a * 0.1, x1 - a * 0.1, yv - a * 0.01, yv, z + a * 0.2, z + a * 0.25, mvalla)
-    # unas nubes al fondo
-    mnube = mat('nube', (1, 1, 1), 0, 0.9, (1, 1, 1), 0.3)
-    for i in range(4):
-        c = V(rnd.uniform(x0 - tam, x1 + tam), y1 + tam * rnd.uniform(2.5, 4), z + tam * rnd.uniform(1.4, 2.4))
-        for j in range(4):
-            esfera(f'nube{i}_{j}', tam * rnd.uniform(0.16, 0.26), c + V(j * tam * 0.2, 0, rnd.uniform(-0.05, 0.08) * tam), mnube, seg=16)
+
+
+def _f_canal(D):
+    """Canal entre colinas de selva: orillas verdes, edificio de control y montes."""
+    a = D['a']
+    _nave(0, D['x0'] + a * 1.2, D['yf'], D['z'], a * 1.3, (0.85, 0.85, 0.8))
+    caja('torre_control', D['x0'] + a * 2.2, D['x0'] + a * 2.6, D['yf'] - a * 0.2, D['yf'] + a * 0.2, D['z'], D['z'] + a * 1.2,
+         mat('torre_c', (0.85, 0.85, 0.8), 0, 0.6))
+    _montes(D, 6, (0.12, 0.38, 0.1), 0.7)
+    _arboles(D, 10, oscuro=True)
+
+
+def _f_rio(D):
+    a = D['a']
+    agua = mat('rio', (0.15, 0.45, 0.85), 0, 0.1, (0.1, 0.4, 0.9), 0.15, alfa=0.85)
+    caja('rio_fondo', D['x0'], D['x1'], D['yd'] + a * 0.1, D['yd'] + a * 0.9, D['z'] - a * 0.08, D['z'] + 0.005 * a, agua)
+    _montes(D, 5, (0.18, 0.42, 0.13), 0.6)
+    _arboles(D, 6, pino=True, y=None)
+
+
+def _f_montana(D):
+    _montes(D, 5, (0.4, 0.38, 0.36), 1.3, nieve=True)
+    _arboles(D, 8, pino=True)
+
+
+def _f_ciudad(D):
+    rnd, a = D['rnd'], D['a']
+    mv = mat('ventana_e', (0.12, 0.25, 0.45), 0.2, 0.1)
+    cols = [(0.7, 0.72, 0.75), (0.55, 0.6, 0.68), (0.8, 0.76, 0.68), (0.45, 0.5, 0.55)]
+    n = max(3, min(7, int((D['x1'] - D['x0']) / (a * 1.1))))
+    for i in range(n):
+        x = lerp(D['x0'] + a * 0.6, D['x1'] - a * 0.6, i / max(1, n - 1))
+        _edificio(i, x, D['yf'] + rnd.uniform(0, 0.6) * a, D['z'], a * rnd.uniform(0.8, 1.1), a * rnd.uniform(1.8, 4.0), cols[i % 4], mv)
+    mf = mat('farola', (0.2, 0.2, 0.22), 0.6, 0.4)
+    for k in range(3):
+        x = lerp(D['x0'] + a, D['x1'] - a, k / 2)
+        cil(f'farola{k}', a * 0.025, a * 0.8, (x, D['yd'], D['z'] + a * 0.4), m=mf, v=10)
+
+
+def _f_obra(D):
+    rnd, a = D['rnd'], D['a']
+    mval = mat('valla_obra', (0.95, 0.45, 0.05), 0, 0.5)
+    k, x = 0, D['x0'] + a * 0.1
+    while x < D['x1'] - a * 0.4:
+        caja(f'vobra{k}', x, x + a * 0.35, D['yd'], D['yd'] + a * 0.03, D['z'], D['z'] + a * 0.25, mval)
+        x += a * 0.45
+        k += 1
+    mh = mat('hormigon_o', (0.62, 0.62, 0.6), 0, 0.8)
+    x = D['x1'] - a * 1.4                                        # edificio a medio hacer: pilares y forjados
+    for p in range(3):
+        caja(f'forjado{p}', x - a * 0.7, x + a * 0.7, D['yf'], D['yf'] + a, D['z'] + p * a * 0.5, D['z'] + p * a * 0.5 + a * 0.05, mh)
+        for cx in (-0.65, 0.65):
+            for cy in (0.05, 0.95):
+                caja(f'pilar{p}{cx}{cy}', x + cx * a - a * 0.04, x + cx * a + a * 0.04, D['yf'] + cy * a - a * 0.04,
+                     D['yf'] + cy * a + a * 0.04, D['z'] + p * a * 0.5, D['z'] + (p + 1) * a * 0.5, mh)
+    mt = mat('montonte', (0.45, 0.3, 0.16), 0, 0.9)
+    bpy.ops.mesh.primitive_cone_add(radius1=a * 0.6, depth=a * 0.45, location=(D['x0'] + a, D['yf'] + a * 0.3, D['z'] + a * 0.22))
+    bpy.context.object.data.materials.append(mt)
+    _f_ciudad_lejos(D)
+
+
+def _f_ciudad_lejos(D):
+    rnd, a = D['rnd'], D['a']
+    mv = mat('ventana_l', (0.12, 0.25, 0.45), 0.2, 0.1)
+    for i in range(5):
+        x = lerp(D['x0'] - a, D['x1'] + a, i / 4)
+        _edificio(100 + i, x, D['y1'] + D['tam'] * 0.8, D['z'], a * 1.1, a * rnd.uniform(2, 4), (0.65, 0.68, 0.72), mv)
+
+
+def _f_industrial(D):
+    a = D['a']
+    _nave(0, D['x0'] + a * 1.0, D['yf'], D['z'], a * 1.6, (0.6, 0.65, 0.7))
+    _nave(1, D['x1'] - a * 1.0, D['yf'] + a * 0.4, D['z'], a * 1.4, (0.7, 0.68, 0.62))
+    mch = mat('chimenea', (0.6, 0.3, 0.25), 0, 0.7)
+    cil('chimenea', a * 0.12, a * 2.2, (D['x0'] + a * 2.2, D['yf'] + a * 0.5, D['z'] + a * 1.1), m=mch, v=16)
+    _montes(D, 4, (0.25, 0.42, 0.18), 0.5)
+
+
+def _f_aeropuerto(D):
+    a = D['a']
+    mb = mat('pintura_pista', (0.95, 0.95, 0.9), 0, 0.5)
+    k, x = 0, D['x0'] + a * 0.2
+    while x < D['x1'] - a * 0.4:
+        caja(f'pista{k}', x, x + a * 0.3, D['yd'] - a * 0.03, D['yd'] + a * 0.03, D['z'], D['z'] + a * 0.005, mb)
+        x += a * 0.55
+        k += 1
+    _nave(0, D['x0'] + a * 1.3, D['yf'] + a * 0.3, D['z'], a * 1.8, (0.75, 0.77, 0.8))
+    mt = mat('torre_aer', (0.85, 0.85, 0.82), 0, 0.6)
+    cil('torre_aer', a * 0.15, a * 1.6, (D['x1'] - a, D['yf'], D['z'] + a * 0.8), m=mt, v=16)
+    cil('torre_aer_cab', a * 0.3, a * 0.3, (D['x1'] - a, D['yf'], D['z'] + a * 1.75), m=mat('cristal_t', (0.2, 0.4, 0.6), 0.3, 0.1), v=12)
+    _montes(D, 4, (0.25, 0.45, 0.18), 0.4)
+
+
+def _f_mar(D):
+    a = D['a']
+    mpez = mat('pez', (1, 0.55, 0.1), 0, 0.5)
+    for i in range(5):
+        r = D['rnd']
+        esfera(f'pez{i}', a * 0.06, (r.uniform(D['x0'], D['x1']), r.uniform(D['y0'], D['yf']), D['z'] - D['tam'] * r.uniform(0.05, 0.3)), mpez, seg=12)
+        bpy.context.object.scale = (1.8, 0.6, 1)
+    mal = ruido('alga', (0.1, 0.4, 0.15), (0.2, 0.55, 0.2), 5)
+    for i in range(6):
+        r = D['rnd']
+        cil(f'alga{i}', a * 0.03, a * 0.6, (r.uniform(D['x0'], D['x1']), r.uniform(D['yd'], D['y1']), D['z'] - D['tam'] * 0.55 + a * 0.3), m=mal, v=8)
+
+
+def _f_casa(D):
+    """Cocina o salon en corte: pared con ventana y armarios detras de la encimera."""
+    a = D['a']
+    mp = mat('pared_casa', (0.93, 0.9, 0.82), 0, 0.8)
+    caja('pared', D['x0'], D['x1'], D['yd'] + a * 0.4, D['yd'] + a * 0.5, D['z'], D['z'] + a * 2.2, mp)
+    mc = mat('cielo_v', (0.45, 0.68, 1.0), 0, 0.3, (0.45, 0.68, 1.0), 0.6)
+    xv = (D['x0'] + D['x1']) / 2
+    caja('ventana_casa', xv - a * 0.6, xv + a * 0.6, D['yd'] + a * 0.39, D['yd'] + a * 0.4, D['z'] + a * 0.8, D['z'] + a * 1.7, mc)
+    mm = mat('mueble', (0.35, 0.5, 0.45), 0, 0.5)
+    for s in (-1, 1):
+        x = xv + s * a * 1.6
+        caja(f'armario{s}', x - a * 0.5, x + a * 0.5, D['yd'] + a * 0.15, D['yd'] + a * 0.4, D['z'] + a * 1.2, D['z'] + a * 1.8, mm)
+    mpl = ruido('planta', (0.12, 0.4, 0.12), (0.2, 0.55, 0.18), 6)
+    esfera('maceta_planta', a * 0.18, (D['x1'] - a * 0.4, D['yd'] + a * 0.2, D['z'] + a * 0.35), mpl, seg=16)
+    cil('maceta', a * 0.12, a * 0.2, (D['x1'] - a * 0.4, D['yd'] + a * 0.2, D['z'] + a * 0.1), m=mat('barro', (0.7, 0.35, 0.2), 0, 0.7), v=16)
+
+
+def _f_escritorio(D):
+    a = D['a']
+    mp = mat('pared_desp', (0.82, 0.86, 0.9), 0, 0.8)
+    caja('pared', D['x0'], D['x1'], D['yd'] + a * 0.4, D['yd'] + a * 0.5, D['z'], D['z'] + a * 2.2, mp)
+    caja('pantalla', D['x0'] + a * 0.4, D['x0'] + a * 1.6, D['yd'] + a * 0.1, D['yd'] + a * 0.15, D['z'] + a * 0.3, D['z'] + a * 1.0,
+         mat('pantalla_d', (0.05, 0.05, 0.06), 0.3, 0.2, (0.2, 0.45, 0.9), 0.4))
+    mlib = [mat(f'libro{i}', c, 0, 0.6) for i, c in enumerate(((0.7, 0.15, 0.1), (0.1, 0.3, 0.6), (0.85, 0.65, 0.1)))]
+    for i in range(6):
+        x = D['x1'] - a * 1.2 + i * a * 0.13
+        caja(f'libro{i}', x, x + a * 0.11, D['yd'] + a * 0.1, D['yd'] + a * 0.38, D['z'], D['z'] + a * (0.45 + 0.05 * (i % 3)), mlib[i % 3])
+    _f_casa_planta(D)
+
+
+def _f_casa_planta(D):
+    a = D['a']
+    mpl = ruido('planta', (0.12, 0.4, 0.12), (0.2, 0.55, 0.18), 6)
+    esfera('maceta_planta', a * 0.15, (D['x1'] - a * 0.3, D['yd'] - a * 0.1, D['z'] + a * 0.3), mpl, seg=16)
+    cil('maceta', a * 0.1, a * 0.18, (D['x1'] - a * 0.3, D['yd'] - a * 0.1, D['z'] + a * 0.09), m=mat('barro', (0.7, 0.35, 0.2), 0, 0.7), v=16)
+
+
+def _f_taller(D):
+    """Taller: pared con panel de herramientas, estanteria y bidones."""
+    a = D['a']
+    caja('pared', D['x0'], D['x1'], D['yd'] + a * 0.4, D['yd'] + a * 0.5, D['z'], D['z'] + a * 2.2, mat('pared_t', (0.78, 0.76, 0.7), 0, 0.85))
+    xv = (D['x0'] + D['x1']) / 2
+    caja('panel_herr', xv - a * 0.9, xv + a * 0.9, D['yd'] + a * 0.37, D['yd'] + a * 0.4, D['z'] + a * 0.7, D['z'] + a * 1.6,
+         mat('panel_h', (0.55, 0.42, 0.28), 0, 0.7))
+    mh = mat('herramienta', (0.75, 0.1, 0.08), 0.3, 0.4)
+    for i in range(5):
+        x = xv - a * 0.7 + i * a * 0.35
+        caja(f'herr{i}', x - a * 0.03, x + a * 0.03, D['yd'] + a * 0.33, D['yd'] + a * 0.37, D['z'] + a * 0.85, D['z'] + a * 1.35, mh)
+    mb = mat('bidon', (0.1, 0.3, 0.6), 0.4, 0.4)
+    for i in range(2):
+        cil(f'bidon{i}', a * 0.18, a * 0.5, (D['x1'] - a * (0.35 + 0.4 * i), D['yd'] + a * 0.15, D['z'] + a * 0.25), m=mb, v=20)
+
+
+FONDOS = {'campo': _f_campo, 'barrio': _f_barrio, 'canal': _f_canal, 'rio': _f_rio, 'montana': _f_montana,
+          'ciudad': _f_ciudad, 'obra': _f_obra, 'industrial': _f_industrial, 'aeropuerto': _f_aeropuerto, 'mar': _f_mar,
+          'casa': _f_casa, 'escritorio': _f_escritorio, 'taller': _f_taller}
 
 
 def encuadre(pose, tam, aleja=1.45, baja=0.3, sube=0.9):
