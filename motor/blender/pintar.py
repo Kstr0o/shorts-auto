@@ -27,17 +27,30 @@ sc.frame_start, sc.frame_end = 0, TOTAL - 1
 mec = importlib.import_module('mecanismos.' + ep['blender']['mecanismo'])
 cam = comun.Camara()
 m = mec.Mecanismo(ep['blender'])
+BARRIO = ep['blender'].get('estilo') == 'barrio'     # terreno cortado, barrio y camara sin cortes (barrio.py)
+if BARRIO:
+    import barrio
+    barrio.montar(ep['blender'], getattr(m, 'CENTRO', (0, 0, 0)), getattr(m, 'TAM', 2.0) * getattr(m, 'ALEJA', 1.0))
 
+poses, cortes, k_ant = [], [], 0
 for f in range(TOTAL):
     t = f / comun.FPS
     k = max([i for i, e in enumerate(escenas) if t >= e['ini']] or [0])
+    if k != k_ant:
+        cortes.append(f)
+        k_ant = k
     e = escenas[k]
     p = (t - e['ini']) / (e['fin'] - e['ini'])
     b3d = ep['escenas'][k]['b3d']
     b3d = {'accion': b3d} if isinstance(b3d, str) else b3d
-    c, mira, lens = m.fotograma(b3d, p, t, f)
+    poses.append(m.fotograma(b3d, p, t, f))
+if BARRIO:
+    poses = barrio.continua([barrio.encuadre(q, getattr(m, 'TAM', 2.0) * getattr(m, 'ALEJA', 1.0)) for q in poses], cortes)
+for f, (c, mira, lens) in enumerate(poses):
     cam.poner(f, c, mira, lens)
 comun.todo_lineal()
+if BARRIO:
+    barrio.resaltar(ep, escenas)
 
 os.makedirs(SALIDA, exist_ok=True)
 
