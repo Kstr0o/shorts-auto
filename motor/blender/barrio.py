@@ -7,11 +7,11 @@ Lo usa pintar.py cuando el episodio lleva "blender": {"mecanismo": "...", "estil
 """
 import bpy, math, random
 from mathutils import Vector
-from comun import V, lerp, suave, mat, ruido, caja, cil, esfera, enlazar, luz, FPS
+from comun import V, lerp, suave, mat, ruido, caja, cil, esfera, enlazar, luz, biselar, FPS
 
 CIELOS = {
     #            horizonte            cenit               sol (color, fuerza, altura)
-    'dia': ((0.22, 0.5, 1.0), (0.0, 0.1, 0.7), ((1.0, 0.95, 0.85), 4.0, 0.9)),
+    'dia': ((0.3, 0.58, 1.0), (0.02, 0.17, 0.85), ((1.0, 0.93, 0.82), 4.5, 0.75)),
     'atardecer': ((1.0, 0.62, 0.35), (0.42, 0.36, 0.55), ((1.0, 0.62, 0.32), 3.2, 0.35)),
 }
 CASAS = [((0.62, 0.72, 0.85), (0.75, 0.25, 0.1)), ((0.93, 0.92, 0.88), (0.18, 0.18, 0.2)),
@@ -55,22 +55,126 @@ def _quitar_estudio():
             bpy.data.objects.remove(o, do_unlink=True)
 
 
-def _cielo(horizonte, cenit):
+def _cielo(horizonte, cenit, alt, giro):
+    """Cielo fisico (el mismo sol que la luz) con un toque del color del canal en el horizonte; si esta version de Blender no
+    tiene cielo fisico, degradado de siempre."""
     w = bpy.data.worlds.new('cielo')
     bpy.context.scene.world = w
     w.use_nodes = True
     N, L = w.node_tree.nodes, w.node_tree.links
     for n in list(N):
         N.remove(n)
-    tc, sep, cr = N.new('ShaderNodeTexCoord'), N.new('ShaderNodeSeparateXYZ'), N.new('ShaderNodeValToRGB')
     bg, out = N.new('ShaderNodeBackground'), N.new('ShaderNodeOutputWorld')
-    cr.color_ramp.elements[0].position, cr.color_ramp.elements[0].color = 0.0, (*horizonte, 1)
-    cr.color_ramp.elements[1].position, cr.color_ramp.elements[1].color = 0.3, (*cenit, 1)
-    L.new(tc.outputs['Generated'], sep.inputs['Vector'])
-    L.new(sep.outputs['Z'], cr.inputs['Fac'])
-    L.new(cr.outputs['Color'], bg.inputs['Color'])
-    bg.inputs['Strength'].default_value = 1.0
     L.new(bg.outputs['Background'], out.inputs['Surface'])
+    try:
+        sky = N.new('ShaderNodeTexSky')
+        for t in ('MULTIPLE_SCATTERING', 'NISHITA', 'SINGLE_SCATTERING'):
+            try:
+                sky.sky_type = t
+                break
+            except TypeError:
+                continue
+        sky.sun_elevation, sky.sun_rotation = alt, giro
+        if hasattr(sky, 'sun_disc'):
+            sky.sun_disc = False               # el disco lo da la luz del sol; asi no quema el cielo
+        for k, v in (('air_density', 1.0), ('dust_density', 1.6), ('altitude', 200.0)):
+            if hasattr(sky, k):
+                setattr(sky, k, v)
+        mez = N.new('ShaderNodeMix')
+        mez.data_type = 'RGBA'
+        mez.inputs['Factor'].default_value = 0.12
+        L.new(sky.outputs['Color'], mez.inputs['A'])
+        mez.inputs['B'].default_value = (*horizonte, 1)
+        bg.inputs['Strength'].default_value = 0.13
+        # lo que ve la camara: degradado suave de bruma a azul (el cielo fisico por debajo del horizonte sale casi negro);
+        # la luz que llega a la escena sigue siendo la del cielo fisico
+        tc, sep, cr = N.new('ShaderNodeTexCoord'), N.new('ShaderNodeSeparateXYZ'), N.new('ShaderNodeValToRGB')
+        cr.color_ramp.elements[0].position, cr.color_ramp.elements[0].color = 0.0, (*horizonte, 1)
+        cr.color_ramp.elements[1].position, cr.color_ramp.elements[1].color = 0.35, (*cenit, 1)
+        L.new(tc.outputs['Generated'], sep.inputs['Vector'])
+        L.new(sep.outputs['Z'], cr.inputs['Fac'])
+        L.new(mez.outputs['Result'], bg.inputs['Color'])
+        bg2, ms, lp = N.new('ShaderNodeBackground'), N.new('ShaderNodeMixShader'), N.new('ShaderNodeLightPath')
+        L.new(cr.outputs['Color'], bg2.inputs['Color'])
+        bg2.inputs['Strength'].default_value = 1.0
+        L.new(lp.outputs['Is Camera Ray'], ms.inputs['Fac'])
+        L.new(bg.outputs['Background'], ms.inputs[1])
+        L.new(bg2.outputs['Background'], ms.inputs[2])
+        L.new(ms.outputs['Shader'], out.inputs['Surface'])
+    except Exception:
+        tc, sep, cr = N.new('ShaderNodeTexCoord'), N.new('ShaderNodeSeparateXYZ'), N.new('ShaderNodeValToRGB')
+        cr.color_ramp.elements[0].position, cr.color_ramp.elements[0].color = 0.0, (*horizonte, 1)
+        cr.color_ramp.elements[1].position, cr.color_ramp.elements[1].color = 0.3, (*cenit, 1)
+        L.new(tc.outputs['Generated'], sep.inputs['Vector'])
+        L.new(sep.outputs['Z'], cr.inputs['Fac'])
+        L.new(cr.outputs['Color'], bg.inputs['Color'])
+
+
+def natural(nombre, c1, c2, escala=20.0, bultos=0.3, rug=0.85, c3=None, piedras=0.0):
+    """Material con aspecto natural: manchas grandes y pequenas de color, rugosidad que varia, relieve y, si se pide,
+    piedrecitas (voronoi) de otro color (grava, tierra)."""
+    m = bpy.data.materials.new(nombre)
+    m.use_nodes = True
+    N, L = m.node_tree.nodes, m.node_tree.links
+    b = N['Principled BSDF']
+    tc = N.new('ShaderNodeTexCoord')
+    gr = N.new('ShaderNodeTexNoise')
+    gr.inputs['Scale'].default_value = escala * 0.08
+    gr.inputs['Detail'].default_value = 4
+    fi = N.new('ShaderNodeTexNoise')
+    fi.inputs['Scale'].default_value = escala
+    fi.inputs['Detail'].default_value = 10
+    fi.inputs['Roughness'].default_value = 0.6
+    for n in (gr, fi):
+        L.new(tc.outputs['Object'], n.inputs['Vector'])
+    cr = N.new('ShaderNodeValToRGB')
+    cr.color_ramp.elements[0].position, cr.color_ramp.elements[0].color = 0.4, (*c1, 1)
+    cr.color_ramp.elements[1].position, cr.color_ramp.elements[1].color = 0.62, (*c2, 1)
+    mz = N.new('ShaderNodeMath')
+    mz.operation = 'MULTIPLY_ADD'
+    L.new(gr.outputs['Fac'], mz.inputs[0])
+    mz.inputs[1].default_value = 0.6
+    L.new(fi.outputs['Fac'], mz.inputs[2])
+    mz2 = N.new('ShaderNodeMath')
+    mz2.operation = 'MULTIPLY'
+    L.new(mz.outputs['Value'], mz2.inputs[0])
+    mz2.inputs[1].default_value = 0.65
+    L.new(mz2.outputs['Value'], cr.inputs['Fac'])
+    color = cr.outputs['Color']
+    altura = fi.outputs['Fac']
+    if piedras:
+        vo = N.new('ShaderNodeTexVoronoi')
+        vo.inputs['Scale'].default_value = escala * 1.5
+        L.new(tc.outputs['Object'], vo.inputs['Vector'])
+        um = N.new('ShaderNodeMath')
+        um.operation = 'LESS_THAN'
+        L.new(vo.outputs['Distance'], um.inputs[0])
+        um.inputs[1].default_value = piedras
+        mx = N.new('ShaderNodeMix')
+        mx.data_type = 'RGBA'
+        L.new(um.outputs['Value'], mx.inputs['Factor'])
+        L.new(color, mx.inputs['A'])
+        L.new(vo.outputs['Color'], mx.inputs['B']) if c3 is None else None
+        if c3 is not None:
+            mx.inputs['B'].default_value = (*c3, 1)
+        color = mx.outputs['Result']
+        sm = N.new('ShaderNodeMath')
+        sm.operation = 'ADD'
+        L.new(altura, sm.inputs[0])
+        L.new(um.outputs['Value'], sm.inputs[1])
+        altura = sm.outputs['Value']
+    L.new(color, b.inputs['Base Color'])
+    rr = N.new('ShaderNodeMapRange')
+    L.new(fi.outputs['Fac'], rr.inputs['Value'])
+    rr.inputs['To Min'].default_value, rr.inputs['To Max'].default_value = rug - 0.12, min(1.0, rug + 0.1)
+    L.new(rr.outputs['Result'], b.inputs['Roughness'])
+    if bultos:
+        bu = N.new('ShaderNodeBump')
+        bu.inputs['Strength'].default_value = bultos
+        bu.inputs['Distance'].default_value = 0.05
+        L.new(altura, bu.inputs['Height'])
+        L.new(bu.outputs['Normal'], b.inputs['Normal'])
+    return m
 
 
 def _tejado(nombre, x0, x1, y0, y1, z0, alto, m):
@@ -111,10 +215,19 @@ def montar(opc, centro=(0, 0, 0), tam=2.0):
     dentro = sitio in ('casa', 'escritorio', 'taller')
     _quitar_estudio()
     horizonte, cenit, (csol, fsol, alt) = CIELOS.get(opc.get('cielo', 'dia'), CIELOS['dia'])
-    _cielo(horizonte, cenit)
+    vs = bpy.context.scene.view_settings                # colores vivos y naturales (el "medio alto" de estudio deslava el exterior)
+    for look in ('AgX - Punchy', 'AgX - High Contrast'):
+        try:
+            vs.look = look
+            break
+        except TypeError:
+            continue
+    vs.exposure = 0.0
+    giro = math.radians(-35)
+    _cielo(horizonte, cenit, alt, giro + math.pi)
     sol = luz('sol', 'SUN', (0, 0, 10), fsol, csol)
-    sol.rotation_euler = (math.pi / 2 - alt, 0, math.radians(-35))
-    sol.data.angle = math.radians(3)
+    sol.rotation_euler = (math.pi / 2 - alt, 0, giro)
+    sol.data.angle = math.radians(1.5)                 # sombras naturales: nitidas cerca, suaves lejos
 
     tam = max(hi.x - lo.x, hi.y - lo.y, 1.6 * r_maq)
     m = tam * (0.6 if dentro else 0.18)
@@ -127,10 +240,13 @@ def montar(opc, centro=(0, 0, 0), tam=2.0):
     arriba = z
     for k, (parte, c1, c2, esc, bultos, alfa) in enumerate(capas):
         abajo = arriba - 1.3 * r_maq * parte
-        mt = ruido(f'capa{k}', c1, c2, esc, rug=0.9, bultos=bultos)
+        mt = natural(f'capa{k}', c1, c2, esc * 0.5, bultos, 0.88, piedras=0.12 if esc >= 80 else 0.0,
+                     c3=(0.6, 0.58, 0.55) if esc >= 80 else None)
         if alfa < 1:
             mt = mat(f'capa{k}', c1, 0, 0.05, alfa=alfa)
-        caja(f'capa_{k}', x0, x1, y0, y1, abajo, arriba, mt)
+        cp = caja(f'capa_{k}', x0, x1, y0, y1, abajo, arriba, mt)
+        if k == 0:
+            biselar(cp, 0.02 * r_maq, 2)               # canto redondeado arriba, como un corte de verdad
         arriba = abajo
     D = dict(x0=x0, x1=x1, y0=y0, y1=y1, z=z, yd=hi.y + tam * 0.12, yf=hi.y + tam * 0.45, a=tam * 0.5 if dentro else max(tam * 0.22, 0.6),
              tam=tam, rnd=random.Random(7))
@@ -194,8 +310,9 @@ def _nubes(D):
 def _arboles(D, n, pino=False, oscuro=False, y=None):
     rnd, a = D['rnd'], D['a']
     mtronco = mat('tronco', (0.3, 0.2, 0.12), 0, 0.8)
-    mhoja = ruido('hoja' + ('o' if oscuro else ''), (0.05, 0.25, 0.06) if oscuro else (0.12, 0.38, 0.1),
-                  (0.12, 0.38, 0.1) if oscuro else (0.25, 0.52, 0.15), 8, rug=0.8)
+    mhoja = natural('hoja' + ('o' if oscuro else ''), (0.04, 0.2, 0.05) if oscuro else (0.09, 0.3, 0.07),
+                    (0.1, 0.33, 0.08) if oscuro else (0.22, 0.45, 0.12), 6, 0.6, 0.75)
+    mtronco = natural('tronco', (0.22, 0.14, 0.08), (0.32, 0.22, 0.13), 30, 0.5, 0.9)
     for i in range(n):
         x = rnd.uniform(D['x0'] + a * 0.3, D['x1'] - a * 0.3)
         yy = y if y is not None else rnd.uniform(D['yf'] + a * 0.2, D['y1'] - a * 0.3)
@@ -210,24 +327,32 @@ def _arboles(D, n, pino=False, oscuro=False, y=None):
 
 def _montes(D, n, color=(0.2, 0.45, 0.15), alto=0.6, nieve=False):
     rnd, t = D['rnd'], D['tam']
-    m = ruido('monte%d' % int(alto * 10), color, tuple(min(1, c * 1.3) for c in color), 6, rug=0.9)
+    m = natural('monte%d' % int(alto * 10), color, tuple(min(1, c * 1.35) for c in color), 3, 0.4, 0.9)
     mn = mat('nieve', (0.95, 0.96, 1), 0, 0.6)
     for i in range(n):
         x = lerp(D['x0'] - t * 0.6, D['x1'] + t * 0.6, (i + rnd.uniform(-0.2, 0.2)) / max(1, n - 1))
-        y = D['y1'] + t * rnd.uniform(0.8, 1.8)
+        y = D['y1'] + t * rnd.uniform(1.2, 2.2)
         h, r = t * alto * rnd.uniform(0.7, 1.2), t * rnd.uniform(0.45, 0.7)
-        bpy.ops.mesh.primitive_cone_add(radius1=r, depth=h, location=(x, y, D['z'] + h / 2 - t * 0.05), vertices=7 if nieve else 24)
-        o = bpy.context.object
-        o.data.materials.append(m)
-        if not nieve:
-            o.scale = (1, 0.7, 0.55)
+        if not nieve:                                   # colina redondeada y algo irregular
+            bpy.ops.mesh.primitive_ico_sphere_add(radius=r, subdivisions=4, location=(x, y, D['z'] - t * 0.05))
+            o = bpy.context.object
+            o.scale = (1, 0.75, h / r * 0.42)
+            tx = bpy.data.textures.new('colina%d' % i, 'CLOUDS')
+            tx.noise_scale = 0.6
+            md = o.modifiers.new('relieve', 'DISPLACE')
+            md.texture, md.strength = tx, r * 0.12
+            for pl in o.data.polygons:
+                pl.use_smooth = True
+            o.data.materials.append(m)
         else:
+            bpy.ops.mesh.primitive_cone_add(radius1=r, depth=h, location=(x, y, D['z'] + h / 2 - t * 0.05), vertices=7)
+            bpy.context.object.data.materials.append(m)
             bpy.ops.mesh.primitive_cone_add(radius1=r * 0.3, depth=h * 0.3, location=(x, y, D['z'] + h * 0.85 - t * 0.05), vertices=7)
             bpy.context.object.data.materials.append(mn)
 
 
 def _edificio(i, x, y, z, w, h, color, mv):
-    caja(f'edif{i}', x - w / 2, x + w / 2, y - w / 2, y + w / 2, z, z + h, mat(f'edif{i}', color, 0, 0.6))
+    caja(f'edif{i}', x - w / 2, x + w / 2, y - w / 2, y + w / 2, z, z + h, natural(f'edif{i}', color, tuple(c * 0.9 for c in color), 25, 0.15, 0.75))
     filas, cols = max(2, int(h / (w * 0.35))), 3
     for f in range(filas):
         for c in range(cols):
@@ -261,7 +386,8 @@ def _f_barrio(D):
     for i in range(n):
         x = lerp(D['x0'] + a * 0.8, D['x1'] - a * 0.8, i / max(1, n - 1))
         cp, ct = CASAS[i % len(CASAS)]
-        _casa(i, x, D['yf'] + rnd.uniform(-0.1, 0.1) * a, D['z'], a, mat(f'pared{i}', cp, 0, 0.7), mat(f'teja{i}', ct, 0, 0.6), mv, mpuerta)
+        _casa(i, x, D['yf'] + rnd.uniform(-0.1, 0.1) * a, D['z'], a, natural(f'pared{i}', cp, tuple(c * 0.92 for c in cp), 30, 0.15, 0.8),
+              natural(f'teja{i}', ct, tuple(c * 0.8 for c in ct), 40, 0.4, 0.7), mv, mpuerta)
     _arboles(D, n + 2)
     mvalla = mat('valla', (0.55, 0.36, 0.2), 0, 0.7)
     k, x = 0, D['x0'] + a * 0.1
