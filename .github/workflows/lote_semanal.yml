@@ -15,6 +15,9 @@ on:
       hoy:
         description: 'Planificar como si hoy fuera AAAA-MM-DD (vacio = hoy)'
         default: ''
+      renderizar:
+        description: 'Episodios ya planificados que hay que volver a renderizar (ids separados por espacios, p. ej. "ep066 ysi181")'
+        default: ''
 
 permissions:
   contents: write
@@ -24,6 +27,7 @@ concurrency: lote-semanal
 env:
   CUOTA_SUBIDAS_DIA: ${{ vars.CUOTA_SUBIDAS_DIA || '20' }}
   LOTE_HOY: ${{ github.event.inputs.hoy }}
+  RENDERIZAR: ${{ github.event.inputs.renderizar }}
   YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
   YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
   YT_TOKEN_TONI_ES: ${{ secrets.YT_TOKEN_TONI_ES }}
@@ -57,6 +61,7 @@ jobs:
       - id: p
         run: |
           python3 motor/lote.py plan | tee plan.log
+          if [ -n "$RENDERIZAR" ]; then python3 -c "import json,os;f='lote/render.json';l=json.load(open(f));[l.append(e) for e in os.environ['RENDERIZAR'].split() if e not in l];json.dump(l,open(f,'w'))"; fi
           # los episodios con campo "blender" se pintan en Blender (blender3d.yml), el resto con el render de siempre
           python3 -c "import json;eps=json.load(open('lote/render.json'));b=[e for e in eps if 'blender' in json.load(open(f'episodios/{e}.json',encoding='utf-8'))];json.dump([e for e in eps if e not in b],open('lote/render.json','w'));print('blender='+' '.join(e for e in b if not e.startswith('cut')));print('blender_cut='+' '.join(e for e in b if e.startswith('cut')))" >> "$GITHUB_OUTPUT"
           echo "episodios=$(python3 -c "import json;print(json.dumps(json.load(open('lote/render.json'))))")" >> "$GITHUB_OUTPUT"
@@ -94,8 +99,8 @@ jobs:
           VOZ_SUPERTONIC: M5
           VOZ_ES: qwen
         run: |
-          # solo los idiomas planificados de este episodio (ysi: un solo idioma por episodio; el resto es y en)
-          IDIS=$(python3 -c "import json;print(' '.join(v['video'].rsplit('_',1)[1] for v in json.load(open('lote/plan.json'))['videos'] if v['video'].rsplit('_',1)[0]=='${{ matrix.ep }}' and v['estado']=='pendiente'))")
+          # solo los idiomas que declara el episodio (campo "idiomas"); sin el campo, es y en. (No se lee lote/plan.json: este job lo ve sin el plan nuevo)
+          IDIS=$(python3 -c "import json;print(' '.join(i.lower() for i in (json.load(open('episodios/${{ matrix.ep }}.json',encoding='utf-8')).get('idiomas') or ['es','en'])))")
           python3 motor/render.py episodios/${{ matrix.ep }}.json salida ${IDIS:-es en}
       - uses: actions/upload-artifact@v4
         with:
