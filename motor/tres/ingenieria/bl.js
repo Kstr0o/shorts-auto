@@ -52,6 +52,7 @@ export function kit(K) {
       const c = liso ? new THREE.CatmullRomCurve3(v) : (() => { const cp = new THREE.CurvePath(); for (let i = 1; i < v.length; i++) cp.add(new THREE.LineCurve3(v[i - 1], v[i])); return cp; })();
       return poner(nombre, new THREE.TubeGeometry(c, Math.max(16, pts.length * 24), grosor, 10, false), m);
     },
+    malla: (nombre, geo, m) => poner(nombre, geo, m),   // geometria hecha a mano en la maqueta
     extruir(nombre, poly, grosor, m, y0 = null) {      // poligono en el plano XZ extruido en Y
       const s = new THREE.Shape(poly.map(([x, z]) => new THREE.Vector2(x, z)));
       const g = new THREE.ExtrudeGeometry(s, {depth: grosor, bevelEnabled: false}).rotateX(Math.PI / 2).translate(0, (y0 ?? -grosor / 2) + grosor, 0);

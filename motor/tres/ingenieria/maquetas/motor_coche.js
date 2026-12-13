@@ -1,10 +1,34 @@
 // Motor de coche de cuatro tiempos: port de motor/blender/mecanismos/motor_coche.py (mismas acciones, piezas y camaras),
 // dentro de un coche fantasma aparcado en una calle de la ciudad (ESCALA: el coche mide como los del escenario).
+import * as THREE from 'three';
 import { kit } from '../bl.js';
 import { V, lerp } from '../base.js';
 
 const R_CIG = 0.45, L_BIELA = 1.5, Z_CIG = -0.9, Z_CULATA = 2.0;
 const TIEMPOS = {admision: 0, compresion: 1, explosion: 2, escape: 3};
+// Carroceria por secciones (como se modela un coche): en cada x una seccion redondeada entre abajo y arriba,
+// con media anchura w; 'cierra' estrecha la parte alta (la cabina se mete hacia dentro).
+const tramo = pts => x => { if (x <= pts[0][0]) return pts[0][1]; for (let i = 1; i < pts.length; i++) if (x <= pts[i][0]) { const [x0, a] = pts[i - 1], [x1, b] = pts[i], u = (x - x0) / (x1 - x0), q = u * u * (3 - 2 * u); return a + (b - a) * q; } return pts.at(-1)[1]; };
+function seccionada(xs, abajo, arriba, ancho, cierra = 0, n = 5) {
+  const M = 40, pos = [], idx = [];
+  for (const x of xs) {
+    const zb = abajo(x), zt = Math.max(zb + 0.001, arriba(x)), w = ancho(x), zc = (zb + zt) / 2, h = (zt - zb) / 2;
+    for (let j = 0; j < M; j++) {
+      const a = (j / M) * 2 * Math.PI, c = Math.cos(a), s = Math.sin(a);
+      const y = Math.sign(c) * Math.abs(c) ** (2 / n), z = Math.sign(s) * Math.abs(s) ** (2 / n);
+      pos.push(x, y * w * (1 - cierra * Math.max(0, z)), zc + z * h);
+    }
+  }
+  for (let i = 0; i < xs.length - 1; i++) for (let j = 0; j < M; j++) {
+    const a = i * M + j, b = i * M + (j + 1) % M, c = a + M, d = b + M; idx.push(a, b, c, b, d, c);
+  }
+  for (const [i, dir] of [[0, -1], [xs.length - 1, 1]]) {   // tapas delante y detras
+    const k = pos.length / 3, x = xs[i]; pos.push(x, 0, (abajo(x) + Math.max(abajo(x) + 0.001, arriba(x))) / 2);
+    for (let j = 0; j < M; j++) { const a = i * M + j, b = i * M + (j + 1) % M; if (dir > 0) idx.push(k, a, b); else idx.push(k, b, a); }
+  }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setIndex(idx); g.computeVertexNormals(); return g;
+}
+const pasos = (a, b, k) => Array.from({length: k + 1}, (_, i) => a + (b - a) * i / k);
 const VUELTA = 4 * Math.PI, VEL = {rapido: 14, general: 2.5, lejos: 2.5};
 // Angulo del cigueñal continuo en todo el video (antes saltaba al cambiar de frase y el piston se "teletransportaba"):
 // en cada tiempo se recorre su media vuelta; en las demas frases gira a su velocidad y ajusta las vueltas
@@ -42,29 +66,35 @@ export const ESCENARIO = 'ciudad', CAJA = {x0: -3, x1: 3, z0: -2, z1: 2, suelo: 
 
 export function construir(K) {
   const B = kit(K), M = B.M, hijo = B.hijo;
-  // el coche alrededor del motor (contexto): carroceria con capo, parabrisas, techo redondeado y pasos de rueda;
-  // se desvanece poco a poco al entrar (antes era una caja y desaparecia de golpe)
-  const arco = c => [[c + 1.4, -1.2], [c + 1.3, -0.75], [c + 1.0, -0.32], [c + 0.5, -0.08], [c, 0], [c - 0.5, -0.08], [c - 1.0, -0.32], [c - 1.3, -0.75], [c - 1.4, -1.2]];
-  const PERFIL = [[-5.75, -1.15], ...arco(-3.5).reverse(), ...arco(6.6).reverse(), [9.25, -1.15], [9.5, -0.2], [9.55, 1.4], [9.35, 2.55], [8.9, 3.05],
-    [7.9, 4.75], [7.1, 5.15], [4.6, 5.2], [3.7, 4.98], [2.2, 4.1], [-1.5, 3.9], [-4.4, 3.4], [-5.55, 2.4], [-5.85, 1.0], [-5.9, -0.3]];
-  const PINT = B.mat('pintura', [0.62, 0.07, 0.05], 0.5, 0.28), VID = B.mat('vidrio_coche', [0.04, 0.06, 0.09], 0.2, 0.05, null, 0, 0, 0.9);
-  const coche = B.extruir('coche', PERFIL, 5.2, PINT, -2.6), cocheP = [coche];
-  const lado = [[2.45, 4.2], [3.75, 4.85], [6.85, 4.85], [7.65, 4.5], [8.45, 3.25]];
-  for (const y0 of [-2.64, 2.6]) cocheP.push(B.extruir(`ventanilla${y0}`, lado, 0.04, VID, y0), B.caja(`puerta${y0}`, 4.6, 4.64, y0, y0 + 0.04, -0.1, 3.9, VID),
-    B.caja(`maneta${y0}`, 5.0, 5.5, y0 - 0.02, y0 + 0.06, 2.6, 2.75, B.mat('cromo', [0.85, 0.86, 0.9], 1, 0.15)), B.caja(`espejo${y0}`, 2.3, 2.7, y0 - 0.35, y0 + 0.39, 4.0, 4.35, PINT));
-  cocheP.push(B.extruir('parabrisas', [[2.25, 4.15], [3.65, 4.95], [3.75, 4.95], [2.4, 4.15]], 4.6, VID, -2.3));
+  // el coche alrededor del motor (contexto): carroceria por secciones con capo, cabina de cristal mas estrecha,
+  // techo y montantes; se desvanece poco a poco al entrar (antes era una caja y desaparecia de golpe)
+  const PINT = B.mat('pintura', [0.62, 0.07, 0.05], 0.5, 0.25), VID = B.mat('vidrio_coche', [0.16, 0.24, 0.32], 0.6, 0.05, null, 0, 0, 0.8);
+  const ancho = tramo([[-6.0, 2.15], [-5.0, 2.5], [-3.0, 2.62], [7.5, 2.62], [9.3, 2.45], [9.75, 2.25]]);
+  const cintura = tramo([[-6.0, 1.0], [-5.6, 2.2], [-4.6, 2.9], [-1.5, 3.45], [2.3, 3.75], [8.0, 3.85], [9.3, 3.55], [9.75, 2.4]]);
+  const techo = tramo([[2.1, 3.75], [4.6, 5.95], [5.5, 6.2], [7.4, 6.15], [8.3, 5.7], [9.0, 3.85]]);
+  const arco = c => [[c - 1.45, -0.95], [c - 1.3, -0.45], [c - 0.85, -0.05], [c, 0.12], [c + 0.85, -0.05], [c + 1.3, -0.45], [c + 1.45, -0.95]];   // pasos de rueda
+  const bajo = tramo([[-6.0, -0.45], [-5.2, -0.95], ...arco(-3.5), ...arco(6.6), [8.9, -0.95], [9.75, -0.4]]);
+  const coche = B.malla('coche', seccionada(pasos(-6.0, 9.75, 140), bajo, cintura, ancho, 0, 9), PINT);
+  const cabina = B.malla('cabina', seccionada(pasos(2.1, 8.9, 50), x => cintura(x) - 0.3, techo, x => ancho(x) - 0.12, 0.28, 6), VID);
+  const tejado = B.malla('tejado', seccionada(pasos(4.5, 8.3, 30), x => techo(x) - 0.22, x => techo(x) + 0.04, x => (ancho(x) - 0.12) * 0.74, 0, 8), PINT);
+  const cocheP = [coche, cabina, tejado];
+  for (const y of [-1, 1]) {
+    cocheP.push(B.caja(`maneta${y}`, 5.6, 6.1, y * 2.63 - 0.04, y * 2.63 + 0.04, 3.05, 3.2, B.mat('cromo', [0.85, 0.86, 0.9], 1, 0.15)),
+      B.caja(`espejo${y}`, 2.5, 2.75, y * 2.7 - 0.18, y * 2.7 + 0.18, 3.85, 4.1, PINT),
+      B.caja(`puerta${y}`, 5.3, 5.33, y * 2.62 - 0.03, y * 2.62 + 0.03, -0.5, 3.6, B.mat('junta', [0.15, 0.02, 0.02], 0, 0.6)));
+  }
   const ruedas = [];
-  for (const x of [-3.5, 6.6]) for (const y of [-2.45, 2.45]) {
+  for (const x of [-3.5, 6.6]) for (const y of [-2.3, 2.3]) {
     ruedas.push(B.cil(`rueda${x}${y}`, 1.15, 0.7, [x, y, -1.45], [Math.PI / 2, 0, 0], B.mat('goma_coche', [0.05, 0.05, 0.06], 0, 0.8)));
     ruedas.push(B.cil(`llanta${x}${y}`, 0.62, 0.74, [x, y, -1.45], [Math.PI / 2, 0, 0], B.mat('llanta', [0.75, 0.77, 0.8], 1, 0.2)));
   }
   cocheP.push(...ruedas,
-    B.caja('paragolpes_d', -6.05, -5.7, -2.5, 2.5, -1.05, -0.35, B.mat('plastico', [0.08, 0.08, 0.09], 0, 0.6)),
-    B.caja('paragolpes_t', 9.45, 9.75, -2.5, 2.5, -0.95, -0.3, B.mat('plastico', [0.08, 0.08, 0.09], 0, 0.6)),
-    B.caja('rejilla', -5.95, -5.8, -1.2, 1.2, 0.1, 0.9, B.mat('rejilla', [0.12, 0.12, 0.14], 0.8, 0.4)));
+    B.caja('paragolpes_d', -6.1, -5.8, -1.9, 1.9, -0.6, -0.2, B.mat('plastico', [0.08, 0.08, 0.09], 0, 0.6)),
+    B.caja('paragolpes_t', 9.55, 9.85, -1.9, 1.9, -0.55, -0.15, B.mat('plastico', [0.08, 0.08, 0.09], 0, 0.6)),
+    B.caja('rejilla', -6.05, -5.85, -1.1, 1.1, 0.0, 0.8, B.mat('rejilla', [0.12, 0.12, 0.14], 0.8, 0.4)));
   for (const y of [-1.85, 1.85]) {
-    cocheP.push(B.caja(`faro${y}`, -5.95, -5.7, y - 0.5, y + 0.5, 1.05, 1.55, B.mat('faro', [1, 0.95, 0.8], 0, 0.2, [1, 0.92, 0.7], 2.5)));
-    cocheP.push(B.caja(`piloto${y}`, 9.45, 9.62, y - 0.45, y + 0.45, 1.6, 2.1, B.mat('piloto', [0.9, 0.05, 0.04], 0, 0.3, [1, 0.08, 0.04], 1.8)));
+    cocheP.push(B.caja(`faro${y}`, -5.85, -5.45, y - 0.45, y + 0.45, 1.25, 1.65, B.mat('faro', [1, 0.95, 0.8], 0, 0.2, [1, 0.92, 0.7], 2.5)));
+    cocheP.push(B.caja(`piloto${y}`, 9.45, 9.72, y - 0.4, y + 0.4, 1.9, 2.4, B.mat('piloto', [0.9, 0.05, 0.04], 0, 0.3, [1, 0.08, 0.04], 1.8)));
   }
   cocheP.forEach(o => { o.userData.op0 = o.material.opacity; });   // fijado al construir: igual en todas las maquinas
   const fundir = o => { o.material.transparent = true; o.material.depthWrite = o.material.opacity > 0.99; o.visible = o.material.opacity > 0.01; };
