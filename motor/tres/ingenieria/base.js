@@ -40,7 +40,8 @@ export function pose(M, inst, a, p, t) {
   const L = d.length(), m2 = mira.clone().add(V(0, 0, -0.06 * L));
   const c2 = m2.clone().add(mira.clone().add(d).sub(m2).multiplyScalar(1.45)).add(V(0, 0, 0.16 * L));
   if (M.SUELO_CAMARA != null) c2.z = Math.max(c2.z, M.SUELO_CAMARA);    // que el encuadre no meta la camara bajo tierra
-  return {cam: deBlender(c2), mira: deBlender(m2), fov: fovDeLente(lente)};
+  const e = M.ESCALA ?? 1;    // maqueta pequena dentro de un escenario a escala real (ESCALA en la maqueta): la camara se acerca igual
+  return {cam: deBlender(c2.multiplyScalar(e)), mira: deBlender(m2.multiplyScalar(e)), fov: fovDeLente(lente)};
 }
 
 // Cuanto esta abierta la carcasa (0 cerrada, 1 abierta) en una accion

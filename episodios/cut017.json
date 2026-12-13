@@ -1,0 +1,257 @@
+{
+ "n": 17,
+ "serie": "cut",
+ "idiomas": [
+  "en"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "en": "wind turbine"
+ },
+ "titulo": {
+  "en": "Why giant blades need a 100x gearbox 🌬️"
+ },
+ "descripcion": {
+  "en": "The blades turn a slow main shaft at around 15 rpm; a gearbox raises that roughly a hundred times so the generator can make grid electricity, and the nacelle yaws to face the wind. GE's Haliade-X blades are 107 m long. James Blyth built the first electricity-making one in Scotland in 1887.\n\nSources:\nhttps://en.wikipedia.org/wiki/Wind_turbine\nhttps://en.wikipedia.org/wiki/GE_Haliade-X\nhttps://en.wikipedia.org/wiki/James_Blyth_(engineer)\n\n#Shorts #Engineering #HowItWorks #WindPower #Energy"
+ },
+ "tags": {
+  "en": [
+   "wind turbine gearbox",
+   "inside a wind turbine",
+   "how wind power works",
+   "nacelle"
+  ]
+ },
+ "originalidad": "X-ray cutaway of a wind turbine nacelle in the countryside: slow shaft, 1:100 gearbox, generator, yaw.",
+ "blender": {
+  "mecanismo": "aerogenerador",
+  "motor": "tres",
+  "estilo": "rayosx"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "15 TURNS VS 1,500"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "Your giant blades turn just 15 times a minute, but making grid power needs about 1,500 turns a minute."
+   },
+   "destacar": {
+    "en": [
+     "minute."
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "en": "SLOW SHAFT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "eje_lento",
+     "texto": {
+      "en": "Slow shaft"
+     },
+     "sub": {
+      "en": "turns with the blades"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "The wind pushes the blades, and together they turn one thick, slow shaft."
+   },
+   "destacar": {
+    "en": [
+     "shaft"
+    ]
+   },
+   "b3d": "funciona"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "en": "SPEED IT UP"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "multiplicadora",
+     "texto": {
+      "en": "Gearbox"
+     },
+     "sub": {
+      "en": "about 100 times faster"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "That is far too slow, so a gearbox lets a big gear spin a small one about a hundred times faster."
+   },
+   "destacar": {
+    "en": [
+     "Gearbox"
+    ]
+   },
+   "b3d": "multiplicadora"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "en": "MAKE POWER"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "generador",
+     "texto": {
+      "en": "Generator"
+     },
+     "sub": {
+      "en": "makes electricity"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "The fast shaft spins the generator, and electricity flows down through the tall tower."
+   },
+   "destacar": {
+    "en": [
+     "Generator"
+    ]
+   },
+   "b3d": "generador"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "en": "FACE IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "gondola",
+     "texto": {
+      "en": "Nacelle"
+     },
+     "sub": {
+      "en": "turns into the wind"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "The wind keeps changing direction, so the whole nacelle on top turns to face it."
+   },
+   "destacar": {
+    "en": [
+     "Nacelle"
+    ]
+   },
+   "b3d": "orienta"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "en": "THE SCALE"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 107,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": " m",
+     "pie": {
+      "en": "ONE HALIADE-X BLADE"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "The biggest blades are now over a hundred metres long, about the length of a football pitch."
+   },
+   "destacar": {
+    "en": [
+     "pitch."
+    ]
+   },
+   "b3d": "de_cerca"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "You just built a wind turbine, and the first one to make electricity lit a Scottish professor's holiday cottage in 1887."
+   },
+   "destacar": {
+    "en": [
+     "turbine,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

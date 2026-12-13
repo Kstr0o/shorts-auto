@@ -1,0 +1,257 @@
+{
+ "n": 24,
+ "serie": "cut",
+ "idiomas": [
+  "en"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "en": "elevator"
+ },
+ "titulo": {
+  "en": "Why a snapped cable can't drop you 30 floors 🛗"
+ },
+ "descripcion": {
+  "en": "A traction elevator hangs from steel ropes over a motor-driven sheave, with a counterweight on the other side so the motor only lifts the difference. Guide rails keep the car steady and a safety gear clamps them if it overspeeds. Elisha Otis demonstrated the safety brake in New York in 1854.\n\nSources:\nhttps://en.wikipedia.org/wiki/Elevator\nhttps://en.wikipedia.org/wiki/Elisha_Otis\nhttps://en.wikipedia.org/wiki/Burj_Khalifa\n\n#Shorts #Engineering #HowItWorks #Elevator #Skyscraper"
+ },
+ "tags": {
+  "en": [
+   "how elevators work",
+   "elevator counterweight",
+   "elevator safety brake",
+   "otis elevator"
+  ]
+ },
+ "originalidad": "X-ray elevator shaft in a city building: sheave, counterweight, guide rails, safety brake; Otis 1854.",
+ "blender": {
+  "mecanismo": "ascensor",
+  "motor": "tres",
+  "estilo": "rayosx"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "30 FLOORS, ZERO FALLS"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "Lift 10 people up a 30-storey shaft with one motor, and if anything snaps, nobody can fall."
+   },
+   "destacar": {
+    "en": [
+     "nobody"
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "en": "HANG IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "polea_asc",
+     "texto": {
+      "en": "Pulley"
+     },
+     "sub": {
+      "en": "turned by the motor"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Steel cables run over a pulley at the very top, turned by an electric motor."
+   },
+   "destacar": {
+    "en": [
+     "Pulley"
+    ]
+   },
+   "b3d": "polea"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "en": "BALANCE IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "contrapeso",
+     "texto": {
+      "en": "Counterweight"
+     },
+     "sub": {
+      "en": "does most of the work"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Lifting the full car is hard work, so a counterweight on the other side does most of it."
+   },
+   "destacar": {
+    "en": [
+     "Counterweight"
+    ]
+   },
+   "b3d": "contrapeso"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "en": "GUIDE IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "guia",
+     "texto": {
+      "en": "Steel rails"
+     },
+     "sub": {
+      "en": "keep it steady"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "To stop it swinging, the car rides up and down on steel rails."
+   },
+   "destacar": {
+    "en": [
+     "rails"
+    ]
+   },
+   "b3d": "sube"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "en": "CATCH IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "freno_seg",
+     "texto": {
+      "en": "Safety brake"
+     },
+     "sub": {
+      "en": "grabs the rails"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "If it ever falls too fast, a safety brake clamps the rails and stops it dead."
+   },
+   "destacar": {
+    "en": [
+     "brake"
+    ]
+   },
+   "b3d": "freno"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "en": "THE SCALE"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 10,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": " m/s",
+     "pie": {
+      "en": "BURJ KHALIFA"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "In Dubai's Burj Khalifa, the fastest cars climb at 10 metres every second."
+   },
+   "destacar": {
+    "en": [
+     "second."
+    ]
+   },
+   "b3d": "de_cerca"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "You just built an elevator, and in 1854 Elisha Otis rode one at a New York fair and had its rope cut to prove the brake."
+   },
+   "destacar": {
+    "en": [
+     "elevator,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

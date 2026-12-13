@@ -1,0 +1,257 @@
+{
+ "n": 16,
+ "serie": "cut",
+ "idiomas": [
+  "en"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "en": "tuned mass damper"
+ },
+ "titulo": {
+  "en": "The 660-tonne ball that stops a skyscraper swaying 🏙️"
+ },
+ "descripcion": {
+  "en": "A tuned mass damper is a heavy mass hung near the top of a tall building. When wind pushes the tower one way, the mass swings the other way and hydraulic dampers absorb the energy. Taipei 101's steel ball weighs 660 tonnes and hangs between floors 87 and 92.\n\nSources:\nhttps://en.wikipedia.org/wiki/Tuned_mass_damper\nhttps://en.wikipedia.org/wiki/Taipei_101\n\n#Shorts #Engineering #HowItWorks #Skyscraper #Architecture"
+ },
+ "tags": {
+  "en": [
+   "tuned mass damper",
+   "taipei 101 damper",
+   "why skyscrapers do not sway",
+   "skyscraper engineering"
+  ]
+ },
+ "originalidad": "X-ray cutaway of a city skyscraper: the hanging 660-tonne ball, cables and pistons fighting the wind.",
+ "blender": {
+  "mecanismo": "amortiguador_masa",
+  "motor": "tres",
+  "estilo": "rayosx"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "508 M TOWER VS TYPHOON"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "Your 508-metre tower sways in typhoons, and people on the top floors start feeling seasick."
+   },
+   "destacar": {
+    "en": [
+     "seasick."
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "en": "THE PUSH"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "torre_a",
+     "texto": {
+      "en": "Wind"
+     },
+     "sub": {
+      "en": "pushes it sideways"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Wind shoves the whole building sideways, and a stiffer frame would cost a fortune."
+   },
+   "destacar": {
+    "en": [
+     "Wind"
+    ]
+   },
+   "b3d": "viento"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "en": "HANG IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "bola_a",
+     "texto": {
+      "en": "Steel ball"
+     },
+     "sub": {
+      "en": "moves the other way"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "So near the top, you hang a giant steel ball that always moves the opposite way."
+   },
+   "destacar": {
+    "en": [
+     "ball"
+    ]
+   },
+   "b3d": "bola"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "en": "LET IT SWING"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "cable_a",
+     "texto": {
+      "en": "Cables"
+     },
+     "sub": {
+      "en": "let it swing"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Thick cables let it swing, so when the building leans left, the ball pulls it back right."
+   },
+   "destacar": {
+    "en": [
+     "Cables"
+    ]
+   },
+   "b3d": "funciona"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "en": "BRAKE IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "piston_a",
+     "texto": {
+      "en": "Pistons"
+     },
+     "sub": {
+      "en": "soak up the motion"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "But a free ball would swing forever, so huge pistons soak up its motion like car shock absorbers."
+   },
+   "destacar": {
+    "en": [
+     "Pistons"
+    ]
+   },
+   "b3d": "pistones"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "en": "THE SCALE"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 660,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": " t",
+     "pie": {
+      "en": "TAIPEI 101'S BALL"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "In Taipei, that ball weighs 660 tonnes and hangs between floors 87 and 92."
+   },
+   "destacar": {
+    "en": [
+     "floors"
+    ]
+   },
+   "b3d": "de_cerca"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "You just built a tuned mass damper, and it is so famous that it has its own cartoon mascots, the Damper Babies."
+   },
+   "destacar": {
+    "en": [
+     "damper,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

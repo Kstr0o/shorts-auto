@@ -1,0 +1,257 @@
+{
+ "n": 21,
+ "serie": "cut",
+ "idiomas": [
+  "en"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "en": "solar panel"
+ },
+ "titulo": {
+  "en": "1,000 watts per square metre, zero moving parts ☀️"
+ },
+ "descripcion": {
+  "en": "A solar panel is made of silicon cells with an N layer and a P layer. Light frees electrons at the junction, and wires carry them round a circuit as current. Sunlight delivers about 1,000 W per square metre and good modules convert around 22 percent. Edmond Becquerel discovered the photovoltaic effect in 1839, aged 19.\n\nSources:\nhttps://en.wikipedia.org/wiki/Solar_panel\nhttps://en.wikipedia.org/wiki/Photovoltaic_effect\nhttps://en.wikipedia.org/wiki/Edmond_Becquerel\n\n#Shorts #Engineering #HowItWorks #Solar #Energy"
+ },
+ "tags": {
+  "en": [
+   "how solar panels work",
+   "photovoltaic cell",
+   "solar cell inside",
+   "solar energy"
+  ]
+ },
+ "originalidad": "X-ray solar panel in a field at sunset: N and P layers, freed electrons, wires, cloud dimming.",
+ "blender": {
+  "mecanismo": "panel_solar",
+  "motor": "tres",
+  "estilo": "rayosx"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "1,000 W, NO MOVING PARTS"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "Every square metre of sunny ground gets about 1,000 watts. Turn that into electricity with zero moving parts."
+   },
+   "destacar": {
+    "en": [
+     "parts."
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "en": "CATCH IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "celulas",
+     "texto": {
+      "en": "Silicon cells"
+     },
+     "sub": {
+      "en": "catch the light"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Light lands on thin silicon cells, each made of two layers pressed together."
+   },
+   "destacar": {
+    "en": [
+     "cells"
+    ]
+   },
+   "b3d": "celula"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "en": "SPLIT THEM"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "capa_n",
+     "texto": {
+      "en": "Spare electrons"
+     },
+     "sub": {
+      "en": "the N layer"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "One layer has spare electrons, the other is missing some, and light knocks them free across the border."
+   },
+   "destacar": {
+    "en": [
+     "electrons"
+    ]
+   },
+   "b3d": "celula"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "en": "COLLECT IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "caja_conexion",
+     "texto": {
+      "en": "Wires"
+     },
+     "sub": {
+      "en": "collect the current"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Thin wires collect those electrons and send them round a circuit, and that flow is current."
+   },
+   "destacar": {
+    "en": [
+     "Wires"
+    ]
+   },
+   "b3d": "corriente"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "en": "WATCH THE SKY"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "sol",
+     "texto": {
+      "en": "Sun"
+     },
+     "sub": {
+      "en": "less light, less power"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "When a cloud covers the sun, fewer electrons move, and the bulb fades."
+   },
+   "destacar": {
+    "en": [
+     "Sun"
+    ]
+   },
+   "b3d": "nube"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "en": "THE SCALE"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 22,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": " %",
+     "pie": {
+      "en": "OF SUNLIGHT INTO POWER"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "The best home modules turn about 22 percent of that sunlight into power."
+   },
+   "destacar": {
+    "en": [
+     "power."
+    ]
+   },
+   "b3d": "funciona"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "You just built a solar panel, and the effect behind it was found in 1839 by a 19-year-old, Edmond Becquerel."
+   },
+   "destacar": {
+    "en": [
+     "panel,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}
