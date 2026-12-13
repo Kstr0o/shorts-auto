@@ -176,7 +176,7 @@ export function rio(escena, K, caja) {
   g.rotation.y = caja.giro ?? 0; g.position.z = caja.desvio ?? 0;    // giro: PI/2 para un rio a lo largo de X
   const r = rnd(23), A = caja.ancho, ZO = caja.orilla, ZA = caja.agua ?? -0.15;
   const add = (geo, m, x, y, z, p = g) => { const o = new THREE.Mesh(geo, m); o.position.set(x, y, z); o.castShadow = o.receiveShadow = true; p.add(o); return o; };
-  const agua = new THREE.MeshStandardMaterial({color: '#0b1a1c', metalness: 0.15, roughness: 0.35, transparent: true, opacity: 0.85});
+  const agua = new THREE.MeshStandardMaterial({color: '#04100f', metalness: 0, roughness: 0.75, envMapIntensity: 0, transparent: true, opacity: 0.94});
   add(new THREE.BoxGeometry(A * 2 + 0.2, 0.04, 200), agua, 0, ZA, 0);
   const piedra = new THREE.MeshStandardMaterial({color: '#3a3530', roughness: 0.95});
   const acera = new THREE.MeshStandardMaterial({color: '#2a2826', roughness: 0.9});
