@@ -260,7 +260,8 @@
 >   ~115-125 palabras (~45 s, frases cortas, datos ciertos, nada inventado). Todas las escenas con `"y_sub": 1560` y `destacar` en
 >   la palabra clave. En la raiz, `"nombre": {"en": "<lo que es>"}` (p. ej. "canal lock"), que `voz_pantalla.py` busca al final.
 >   1. **Gancho = el problema (escena 0, accion `general`):** la maqueta entera desde el fotograma 0 y el reto en segunda persona,
->      sin decir que es ("Your boat has to climb a 20-metre wall of water."). `cartel` (y 330, tam 72, fija) con el reto en 2-5
+>      sin decir que es ("Your boat has to climb a 20-metre wall of water."). **Siempre con una cifra concreta** en esa primera frase
+>      (metros, piezas, grados, toneladas) y lo que pasa si falla (decision del dueno 13/12). `cartel` (y 330, tam 72, fija) con el reto en 2-5
 >      palabras ("BOAT VS 20 M WALL"), nunca el nombre.
 >   2. **3 o 4 arreglos** (`capitulo` n de 5 con el arreglo en 1-2 palabras en mayusculas: "SEAL IT", "FILL IT"): cada frase dice el
 >      problema que queda y como se arregla ("But water leaks out, so you close a steel gate behind it."), con la accion de la maqueta
@@ -271,14 +272,22 @@
 >      palabras) con una cifra verificable.
 >   4. **Revelacion (ultima escena, sin capitulo, accion `funciona` o `general`):** por fin el nombre, con el detalle que reencuadra todo
 >      ("You just built a canal lock, and the Panama Canal fills three of them for every ship."). Asi el final enlaza con el reto del principio.
+>      **Remate con un giro de historia verificable** (quien lo invento, cuando, algo inesperado de su origen) en vez de repetir lo ya dicho
+>      (decision del dueno 13/12).
 > - **Todo lo que dice la voz pasa en pantalla en esa frase:** si dice que el agua entra, la accion es la del agua entrando; si
 >   nombra una pieza, la llamada a esa pieza va en esa misma escena (ni antes ni despues).
 > - **Temas (decision del dueno 11/12): primero las GRANDES OBRAS** (lo que mas le gusta: esclusas, presas que dan luz, juntas de
 >   dilatacion de los puentes, puentes, tuneles, rascacielos, depositos de agua, gruas...). Cada semana **al menos 10 de los 14** salen de
->   las maquetas de obras: `esclusa`, `presa`, `junta_dilatacion`, `puente_colgante`, `puente_levadizo`, `tuneladora`, `deposito_agua`,
+>   las maquetas de obras: `puente_levadizo`, `tuneladora`, `deposito_agua`,
 >   `amortiguador_masa`, `grua`, `aerogenerador`, `reactor_nuclear`, `ascensor`, `escalera_mecanica`, `molino_agua`, `tornillo_arquimedes`,
 >   `excavadora`, `panel_solar`, `transformador`, `submarino`. El resto, objetos de casa o maquinas. Si se acaban las de obras, avisar
 >   en el resumen para hacer maquetas nuevas (nunca repetir una ya usada).
+> - **NUNCA temas del canal de referencia** (decision del dueno 13/12: que no parezca copia). Prohibidos:
+>   cerradura, cremallera, termo, esclusa, presa o central hidroelectrica, central de bombeo (Dinorwig), junta de dilatacion, puente colgante,
+>   barco de acero que flota, presa Hoover, altavoz, reloj mecanico, torre de Pisa, avion Comet, rascacielos Citicorp. Por eso las maquetas
+>   `esclusa`, `presa`, `junta_dilatacion` y `puente_colgante` no se usan.
+> - **Descripcion larga (decision del dueno 13/12):** 2-4 frases que explican el mecanismo con sus cifras, luego `Sources:` con 2-3 enlaces
+>   reales (Wikipedia, Britannica, la web oficial de la obra...) y al final 4-5 hashtags: `#Shorts #Engineering #HowItWorks` + 2 del tema.
 > - **Titulo con un dato, una pieza o el reto**, sin el nombre (que no destripe la revelacion) y nunca "How X works" (sale "cubierto": el formato tiene mucha competencia). Ejemplos que
 >   pasaron: ver `lote/originalidad.md`. El campo `originalidad` del json y el `angulo` de la propuesta dicen la pieza o el dato.
 > - **Comprobar:** `validar.py` y `motor/blender/voz_pantalla.py` sin avisos, y que cada `llamada` caiga en pantalla: `MOTOR3D=cycles HOJA=<segundos> pintar.py` en local

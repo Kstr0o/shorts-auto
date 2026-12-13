@@ -402,7 +402,7 @@ def render(ruta_ep, dir_salida, idioma):
         descripcion= {'es': f'Idea de {u} 🙌', 'en': f'Idea by {u} 🙌'}.get(idioma, f'{u} 🙌') + '\n' + descripcion
         ep['comentario_canal']= {'es': f'Este vídeo sale de la idea de {u} 🙌 ¿Cuál hacemos después? Deja la tuya.',
                                  'en': f'This one was {u}\'s idea 🙌 What should we do next? Drop yours.'}.get(idioma, '')
-    meta= {'formato': ep.get('formato', ''), 'titulo': ep['titulo'], 'descripcion': descripcion, 'idea_de': ep.get('idea_de'), 'comentario_canal': ep.get('comentario_canal', ''), 'tags': ep.get('tags', []), 'idioma': idioma, 'voz': f'{motor} {voz_edge or ""}'.strip(),
+    meta= {'formato': ep.get('formato', ''), 'titulo': ep['titulo'], 'descripcion': descripcion, 'idea_de': ep.get('idea_de'), 'comentario_canal': ep.get('comentario_canal', ''), 'tags': ep.get('tags', []), 'sintetico': ep.get('serie') != 'cut', 'idioma': idioma, 'voz': f'{motor} {voz_edge or ""}'.strip(),
            'duracion': round(t0, 1), 'archivo': os.path.basename(mp4)}
     json.dump(meta, open(os.path.join(dir_salida, base + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(f'{mp4}  {t0:.1f}s')
