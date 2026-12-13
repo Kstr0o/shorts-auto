@@ -251,26 +251,33 @@
 > - **Ids `cutNNN`** (sigue al ultimo de `episodios/`), `"serie": "cut"`, `"idiomas": ["en"]`, `"tono_voz": "misterio"`, `"musica": "calma"`,
 >   `"subtitulos": "pop"` y `"blender": {"mecanismo": "<maqueta>"}`. Solo las 61 maquetas de ingenieria (las de `_maqueta.py`, tabla en
 >   `motor/blender/LEEME.md`) mas `cerradura`, `bombilla` y `cremallera`. **Una maqueta solo una vez** (mira las ya usadas en `episodios/cut*.json`).
-> - **Forma (desde el 15/12; cut001-cut014 llevan la antigua y no se tocan):** ~115-125 palabras (~45 s, frases cortas con
->   "First", "Then", "Once..."; datos ciertos, nada inventado). Todas las escenas con `"y_sub": 1560` y `destacar` en la palabra clave.
->   1. **Gancho (escena 0, accion `general`):** el objeto entero desde el fotograma 0 (sin intro) y una **paradoja o promesa** en la primera
->      frase ("This tiny pot pushes boiling water uphill."). `cartel` (y 330, tam 72, fija) con una **metafora corta**, no "HOW A ... WORKS".
->   2. **3 pasos** (`capitulo` n de 5, "STEP" o verbo de 1-2 palabras en mayusculas) con UNA `llamada` a la pieza de la frase (`pieza` de
->      sus `PIEZAS`, `lado` izq/der, `y` 470 o 1300 alternando, `en` 0.2).
->   3. **Un "por que"** (capitulo 4): el detalle que responde a la duda obvia, con la accion mas cercana de la maqueta.
->   4. **Dato de escala real** (capitulo 5): `contador` grande que sube (`"v": {"de": 0, "a": N}`, `suf` con la unidad, `pie` de 3-5
->      palabras) con una cifra verificable (tamano, velocidad, cuantos hay en el mundo...).
->   5. **Remate que reencuadra** (origen, record o uso sorprendente, sin capitulo) con la accion `general` del
->      principio, para que el final enlace con el inicio y el Short haga bucle. Nada de "That's a <cosa>." como cierre.
+> - **Forma "problema y arreglo" (decision del dueno 12/12, desde el lote del 15/12; cut001-cut014 llevan la antigua y no se tocan):**
+>   el espectador es quien lo disena: cada frase es un problema y su arreglo, y **lo que es solo se dice en la ULTIMA frase**.
+>   ~115-125 palabras (~45 s, frases cortas, datos ciertos, nada inventado). Todas las escenas con `"y_sub": 1560` y `destacar` en
+>   la palabra clave. En la raiz, `"nombre": {"en": "<lo que es>"}` (p. ej. "canal lock"), que `voz_pantalla.py` busca al final.
+>   1. **Gancho = el problema (escena 0, accion `general`):** la maqueta entera desde el fotograma 0 y el reto en segunda persona,
+>      sin decir que es ("Your boat has to climb a 20-metre wall of water."). `cartel` (y 330, tam 72, fija) con el reto en 2-5
+>      palabras ("BOAT VS 20 M WALL"), nunca el nombre.
+>   2. **3 o 4 arreglos** (`capitulo` n de 5 con el arreglo en 1-2 palabras en mayusculas: "SEAL IT", "FILL IT"): cada frase dice el
+>      problema que queda y como se arregla ("But water leaks out, so you close a steel gate behind it."), con la accion de la maqueta
+>      que ENSENA ese arreglo (nunca `general`, `por_dentro`, `gira`, `lejos` ni `despiece` en un paso) y UNA `llamada` a la pieza que
+>      nombra esa misma frase (`pieza` de sus `PIEZAS`, `lado` izq/der, `y` 470 o 1300 alternando, `en` 0.2). El rotulo de la llamada
+>      usa las mismas palabras que la voz.
+>   3. **Dato de escala real** (capitulo 5): `contador` grande que sube (`"v": {"de": 0, "a": N}`, `suf` con la unidad, `pie` de 3-5
+>      palabras) con una cifra verificable.
+>   4. **Revelacion (ultima escena, sin capitulo, accion `funciona` o `general`):** por fin el nombre, con el detalle que reencuadra todo
+>      ("You just built a canal lock, and the Panama Canal fills three of them for every ship."). Asi el final enlaza con el reto del principio.
+> - **Todo lo que dice la voz pasa en pantalla en esa frase:** si dice que el agua entra, la accion es la del agua entrando; si
+>   nombra una pieza, la llamada a esa pieza va en esa misma escena (ni antes ni despues).
 > - **Temas (decision del dueno 11/12): primero las GRANDES OBRAS** (lo que mas le gusta: esclusas, presas que dan luz, juntas de
 >   dilatacion de los puentes, puentes, tuneles, rascacielos, depositos de agua, gruas...). Cada semana **al menos 10 de los 14** salen de
 >   las maquetas de obras: `esclusa`, `presa`, `junta_dilatacion`, `puente_colgante`, `puente_levadizo`, `tuneladora`, `deposito_agua`,
 >   `amortiguador_masa`, `grua`, `aerogenerador`, `reactor_nuclear`, `ascensor`, `escalera_mecanica`, `molino_agua`, `tornillo_arquimedes`,
 >   `excavadora`, `panel_solar`, `transformador`, `submarino`. El resto, objetos de casa o maquinas. Si se acaban las de obras, avisar
 >   en el resumen para hacer maquetas nuevas (nunca repetir una ya usada).
-> - **Titulo con un dato o una pieza concreta**, no "How X works" (sale "cubierto": el formato tiene mucha competencia). Ejemplos que
+> - **Titulo con un dato, una pieza o el reto**, sin el nombre (que no destripe la revelacion) y nunca "How X works" (sale "cubierto": el formato tiene mucha competencia). Ejemplos que
 >   pasaron: ver `lote/originalidad.md`. El campo `originalidad` del json y el `angulo` de la propuesta dicen la pieza o el dato.
-> - **Comprobar:** `validar.py` sin errores y que cada `llamada` caiga en pantalla: `MOTOR3D=cycles HOJA=<segundos> pintar.py` en local
+> - **Comprobar:** `validar.py` y `motor/blender/voz_pantalla.py` sin avisos, y que cada `llamada` caiga en pantalla: `MOTOR3D=cycles HOJA=<segundos> pintar.py` en local
 >   (con `pip install bpy==5.3.1`) deja `pos.json`; si una pieza sale de la pantalla en esa accion, cambia de pieza o quita la llamada.
 > - **Al FINAL de `lote/cola_auto.json`.** `config.json` (`series.cut`, `desde_dia` 3) los planifica de sabado a viernes y el lote los pinta
 >   en su propia tanda de `blender3d.yml` (cada uno ocupa 20 maquinas 1-4 h); se suben solos al acabar.
