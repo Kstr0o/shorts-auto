@@ -14,7 +14,7 @@ export function construir(K) {
   const B = kit(K), M = B.M, hijo = B.hijo;
   B.cono('torre', 0.5, 0.28, ZG - 0.4, [0, 0.6, (ZG - 0.4) / 2], [0, 0, 0], M.blanco);
   const cabeza = B.vacio('cabeza', [0, 0.6, 0]);
-  const g = hijo(cabeza, B.caja_hueca('gondola', -0.6, 0.6, -0.8, 2.6, ZG - 0.55, ZG + 0.6, 0.06, M.blanco)); B.carcasa(g, 'escudo');
+  const g = hijo(cabeza, B.caja_hueca('gondola', -0.6, 0.6, -0.8, 2.6, ZG - 0.55, ZG + 0.6, 0.06, M.blanco)); B.carcasa(g, 'metal');
   const rotor = hijo(cabeza, B.vacio('rotor_eolico', [0, -1.25, ZG]));
   hijo(rotor, B.cono('buje', 0.45, 0.08, 0.8, [0, -0.2, 0], [GY, 0, 0], M.blanco));
   const palas = [];
@@ -29,7 +29,23 @@ export function construir(K) {
   hijo(rapido, B.rueda_dentada('pinon_rapido', 0.16, 11, 0.16, M.acero_o, 'Y'));
   hijo(rapido, B.cil('eje_rapido', 0.06, 1.4, [0, 0.8, 0], [GY, 0, 0], M.acero));
   hijo(rapido, B.cil('rotor_gen', 0.26, 0.6, [0, 0.6, 0], [GY, 0, 0], M.cobre));
-  const gen = hijo(cabeza, B.tubo('generador', 0.38, 0.3, 0.8, [0, 1.4, ZG + 0.56], M.acero_o, [GY, 0, 0])); B.carcasa(gen, 'escudo');
+  const gen = hijo(cabeza, B.tubo('generador', 0.38, 0.3, 0.8, [0, 1.4, ZG + 0.56], B.mat('estator', [0.15, 0.35, 0.7], 0.6, 0.35), [GY, 0, 0])); B.carcasa(gen, 'metal');
+  // detalle de la gondola: bancada, cojinete principal, disco de freno, carcasa de la multiplicadora, transformador, corona de orientacion,
+  // radiador y anemometro; dentro de la torre una escalera y el cable que baja
+  hijo(cabeza, B.caja('bancada_e', -0.45, 0.45, -0.7, 2.4, ZG - 0.5, ZG - 0.38, M.acero_o));
+  hijo(cabeza, B.cil('cojinete_e', 0.2, 0.3, [0, -0.25, ZG], [GY, 0, 0], M.azul));
+  hijo(cabeza, B.tubo('caja_multi_e', 0.52, 0.48, 0.4, [0, 0.8, ZG + 0.25], B.mat('caja_multi', [0.25, 0.45, 0.3], 0.5, 0.45, null, 0, 0, 0.45), [GY, 0, 0]));
+  hijo(cabeza, B.cil('freno_e', 0.22, 0.03, [0, 1.15, ZG + 0.56], [GY, 0, 0], M.rojo));
+  hijo(cabeza, B.caja('trafo_e', -0.35, 0.35, 2.0, 2.45, ZG - 0.38, ZG + 0.1, B.mat('trafo', [0.6, 0.6, 0.55], 0.3, 0.5)));
+  for (let k = 0; k < 6; k++) hijo(cabeza, B.caja(`aleta_trafo${k}`, -0.37, 0.37, 2.05 + k * 0.07, 2.07 + k * 0.07, ZG - 0.36, ZG + 0.08, M.acero_o));
+  hijo(cabeza, B.caja('radiador_e', -0.5, 0.5, 2.55, 2.62, ZG + 0.62, ZG + 0.95, M.acero_o));
+  hijo(cabeza, B.cil('mastil_anem', 0.015, 0.4, [0.3, 2.3, ZG + 0.8], [0, 0, 0], M.acero));
+  const anem = hijo(cabeza, B.vacio('anem_piv', [0.3, 2.3, ZG + 1.0]));
+  for (let k = 0; k < 3; k++) { const a = k * 2 * Math.PI / 3; hijo(anem, B.esfera(`copa${k}`, 0.05, [0.12 * Math.cos(a), 0.12 * Math.sin(a), 0], M.negro, 10)); }
+  B.anillo('corona_orienta', 0.33, 0.05, [0, 0.6, ZG - 0.45], M.laton);
+  for (const dx of [-0.1, 0.1]) B.caja(`escalera_t${dx}`, dx - 0.01, dx + 0.01, 0.6 - 0.15, 0.6 - 0.13, 0.3, ZG - 0.6, M.acero);
+  for (let z = 0.5; z < ZG - 0.6; z += 0.35) B.caja(`peldano_t${z.toFixed(2)}`, -0.1, 0.1, 0.6 - 0.15, 0.6 - 0.13, z, z + 0.015, M.acero);
+  B.caja('subestacion_e', 1.0, 1.8, 0.2, 1.0, 0, 0.6, B.mat('subest', [0.5, 0.52, 0.5], 0.3, 0.6));
   const LUZ = B.mat('corriente', [1, 0.8, 0.1], 0, 0.3, [1, 0.75, 0.1], 2);
   const cable = B.flujo('chispa_cable', [[0, 1.8, ZG + 0.2], [0, 0.6, ZG - 0.6], [0, 0.6, 0.2]], 10, LUZ, 0.06);
   const viento = [[-2.5, ZG + 1.8], [2.4, ZG - 1.2], [-1.2, ZG - 2.8], [1.6, ZG + 3.0]].map(([x, z], j) => B.flujo(`viento${j}`, [[x, -6, z], [x, 4, z]], 3, M.aire, 0.05));
@@ -38,7 +54,9 @@ export function construir(K) {
   return {
     grupo: B.raiz, piezas: B.n, separa,
     reiniciar() { ang = 0; w = 0; },
+
     animar(a, p, t) {
+      anem.rotation.set(0, 0, t * 5);
       const objetivo = a === 'palas' && p > 0.35 ? 0 : 1.2;
       w += (objetivo - w) * 0.04; ang += w / FPS;
       rotor.rotation.set(0, ang, 0); lento.rotation.set(0, ang, 0); rapido.rotation.set(0, -ang * 0.42 / 0.16, 0);
