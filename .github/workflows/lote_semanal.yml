@@ -47,6 +47,8 @@ jobs:
       blender_cut: ${{ steps.p.outputs.blender_cut }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}  # el plan.json de ahora (si espero a la subida diaria, el commit de partida no tiene sus subidas)
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
       - run: |
