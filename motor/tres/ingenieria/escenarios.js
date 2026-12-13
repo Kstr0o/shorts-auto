@@ -15,6 +15,7 @@ function texVentanas(seed) {
 
 export function ciudad(escena, K, caja) {
   const {x0, x1, z0, z1, suelo} = caja, g = new THREE.Group(); escena.add(g);
+  const ZC = caja.calle ?? 0.6, FILA = caja.fila ?? ZC - 2.8;   // z de la calle y de la primera fila de edificios (detras)
   const r = rnd(11);
   const asfalto = new THREE.MeshStandardMaterial({color: '#1a1a1c', roughness: 0.85});
   const acera = new THREE.MeshStandardMaterial({color: '#3a3836', roughness: 0.9});
@@ -25,20 +26,21 @@ export function ciudad(escena, K, caja) {
   const add = (geo, m, x, y, z, p = g) => { const o = new THREE.Mesh(geo, m); o.position.set(x, y, z); o.castShadow = o.receiveShadow = true; p.add(o); return o; };
 
   // calle encima del tunel (los tuneles suelen ir bajo las calles), aceras y suelo de la ciudad alrededor del bloque
-  const L = 80, ZC = 0.6;
+  const L = 80;
   add(new THREE.BoxGeometry(L, 0.06, 3.0), asfalto, (x0 + x1) / 2, suelo + 0.03, ZC);
   add(new THREE.BoxGeometry(L, 0.12, 1.2), acera, (x0 + x1) / 2, suelo + 0.06, ZC - 2.1);
   add(new THREE.BoxGeometry(L, 0.12, 1.2), acera, (x0 + x1) / 2, suelo + 0.06, ZC + 2.1);
   for (let x = -40; x < 40; x += 2.2) add(new THREE.BoxGeometry(1.1, 0.02, 0.1), marca, x, suelo + 0.07, ZC);
   const plaza = new THREE.MeshStandardMaterial({color: '#141416', roughness: 0.95});
-  add(new THREE.BoxGeometry(L, 0.04, 40), plaza, 0, suelo - 0.03, -20 + z0 - 0.0);    // detras
+  add(new THREE.BoxGeometry(L, 0.04, 40), plaza, 0, suelo - 0.03, -20 + (caja.plaza ?? z0));    // suelo de la ciudad, de `plaza` hacia atras
   // fuera del bloque el suelo se ve como una rejilla de escaner que se apaga a lo lejos
   const rej = new THREE.GridHelper(120, 120, '#5a4a30', '#2a241c'); rej.position.y = suelo - 0.01; rej.material.transparent = true; rej.material.opacity = 0.35; g.add(rej);
 
   // edificios detras de la calle (los de delante taparian el tunel): cerca, sobre el bloque; lejos, la silueta de la ciudad
   const cimientos = [];
   for (let x = x0 - 18; x < x1 + 18;) {
-    const w = 1.4 + r() * 1.8, h = 2.5 + r() * 7, d = 1.6 + r() * 1.4, z = ZC - 2.8 - d / 2 - r() * 0.3;
+    const w = 1.4 + r() * 1.8, h = 2.5 + r() * 7, d = 1.6 + r() * 1.4, z = FILA - d / 2 - r() * 0.3;
+    if (caja.libre && x + w > caja.libre[0] && x < caja.libre[1]) { x += 0.6; continue; }   // hueco para la maqueta
     const e = add(new THREE.BoxGeometry(w, h, d), [fachada(x * 7 + 3, d, h), fachada(x * 7 + 3, d, h), techo, techo, fachada(x * 11 + 5, w, h), fachada(x * 11 + 5, w, h)], x + w / 2, suelo + h / 2, z);
     if (x + w / 2 > x0 && x + w / 2 < x1) cimientos.push([x + w / 2, z, w, d]);
     x += w + 0.25 + r() * 0.4;
@@ -100,5 +102,67 @@ export function ciudad(escena, K, caja) {
       for (const k of coches) { const x = ((k.fase + t * k.vel) % 50) - 25; k.c.position.x = (x0 + x1) / 2 + k.sentido * x; }
     },
     metro,
+  };
+}
+
+// Campo de noche: colinas, valla, camino con un coche, pueblo con luces al fondo y otros molinos con su luz roja.
+// Bajo tierra (rayos X): capas, la zapata de hormigon bajo la maqueta y el cable enterrado hasta una subestacion.
+export function campo(escena, K, caja) {
+  const {x0, x1, z0, z1, suelo} = caja, g = new THREE.Group(); escena.add(g);
+  const r = rnd(5);
+  const add = (geo, m, x, y, z, p = g) => { const o = new THREE.Mesh(geo, m); o.position.set(x, y, z); o.castShadow = o.receiveShadow = true; p.add(o); return o; };
+  const hierba = new THREE.MeshStandardMaterial({color: '#1d2a17', roughness: 1});
+  add(new THREE.BoxGeometry(200, 0.05, 200), hierba, 0, suelo - 0.03, 0);
+  const colina = new THREE.MeshStandardMaterial({color: '#18221a', roughness: 1, flatShading: true});
+  for (let i = 0; i < 14; i++) {       // colinas lejanas
+    const s = add(new THREE.SphereGeometry(1, 10, 6), colina, -70 + i * 11 + r() * 5, suelo - 2, -35 - r() * 30);
+    s.scale.set(8 + r() * 8, 4 + r() * 5, 6 + r() * 6);
+  }
+  const camino = new THREE.MeshStandardMaterial({color: '#2b2722', roughness: 1});
+  const zc = caja.camino ?? z1 + 1.5;
+  add(new THREE.BoxGeometry(200, 0.04, 1.6), camino, 0, suelo, zc);
+  const madera = new THREE.MeshStandardMaterial({color: '#3a2a1c', roughness: 0.9});
+  for (let x = -40; x < 40; x += 1.6) add(new THREE.BoxGeometry(0.08, 0.6, 0.08), madera, x, suelo + 0.3, zc - 1.1);
+  add(new THREE.BoxGeometry(80, 0.05, 0.04), madera, 0, suelo + 0.5, zc - 1.1);
+  const copa = new THREE.MeshStandardMaterial({color: '#16261a', roughness: 0.9, flatShading: true});
+  for (let i = 0; i < 26; i++) { const x = -45 + r() * 90, z = -6 - r() * 25; if (x > x0 - 2 && x < x1 + 2 && z > z0 - 2) continue;
+    add(new THREE.ConeGeometry(0.6 + r() * 0.5, 1.8 + r(), 7), copa, x, suelo + 1, z); }
+  // pueblo al fondo: casitas con ventanas encendidas
+  const casa = new THREE.MeshStandardMaterial({color: '#141414', roughness: 0.9}), ventana = new THREE.MeshBasicMaterial({color: '#ffbf6a'});
+  for (let i = 0; i < 22; i++) { const x = 14 + r() * 30, z = -28 - r() * 10, w = 1 + r() * 1.2;
+    add(new THREE.BoxGeometry(w, 0.9 + r() * 0.6, w), casa, x, suelo + 0.5, z);
+    if (r() < 0.7) add(new THREE.BoxGeometry(0.2, 0.2, 0.02), ventana, x + (r() - 0.5) * w * 0.5, suelo + 0.6, z + w / 2 + 0.01); }
+  // otros molinos lejos, con la luz roja de aviso
+  const blanco = new THREE.MeshStandardMaterial({color: '#9a9a96', roughness: 0.5}), rojo = new THREE.MeshBasicMaterial({color: '#ff2a14'});
+  const lejos = [];
+  for (const [x, z] of [[-30, -30], [-18, -42], [26, -38], [40, -50], [-48, -55]]) {
+    add(new THREE.CylinderGeometry(0.2, 0.35, 9, 10), blanco, x, suelo + 4.5, z);
+    const rot = new THREE.Group(); rot.position.set(x, suelo + 9, z + 0.4); g.add(rot);
+    for (let k = 0; k < 3; k++) { const p = add(new THREE.BoxGeometry(0.25, 4, 0.08), blanco, 0, 2, 0); const pv = new THREE.Group(); pv.rotation.z = k * 2.094; pv.add(p); rot.add(pv); }
+    add(new THREE.SphereGeometry(0.15, 8, 6), rojo, x, suelo + 9.3, z); lejos.push(rot);
+  }
+  const coche = new THREE.Group(); g.add(coche);
+  add(new THREE.BoxGeometry(0.9, 0.3, 0.42), new THREE.MeshStandardMaterial({color: '#6a6a6a', metalness: 0.5, roughness: 0.4}), 0, 0.2, 0, coche);
+  add(new THREE.BoxGeometry(0.03, 0.06, 0.3), new THREE.MeshBasicMaterial({color: '#fff2d0'}), 0.46, 0.2, 0, coche);
+  const faro = new THREE.SpotLight('#ffe6b0', 30, 10, 0.5, 0.5, 1.5); faro.position.set(0.5, 0.3, 0); faro.target.position.set(4, 0, 0); coche.add(faro, faro.target);
+  coche.position.set(0, suelo, zc);
+  const luna = new THREE.DirectionalLight('#b8c4ff', 0.7); luna.position.set(10, 20, 6); escena.add(luna);
+
+  const sub = new THREE.Group(); g.add(sub);
+  for (const [y, c] of [[suelo - 0.8, '#c8a070'], [suelo - 2.2, '#b08a60'], [suelo - 4.0, '#8a7a6a']]) {
+    const pts = [[x0, z0], [x1, z0], [x1, z1], [x0, z1], [x0, z0]].map(([x, z]) => new THREE.Vector3(x, y, z));
+    const ln = new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineDashedMaterial({color: c, dashSize: 0.25, gapSize: 0.18, transparent: true}));
+    ln.computeLineDistances(); sub.add(ln);
+  }
+  const [cx, cz] = caja.centro ?? [0, 0];
+  const zap = new THREE.Mesh(new THREE.CylinderGeometry(1.8, 2.2, 1.6, 32, 1, true), K.fantasmaMat('#f0ece4', 1.1)); zap.position.set(cx, suelo - 1.0, cz); sub.add(zap);
+  const cable = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([[cx, suelo - 0.2, cz], [cx, suelo - 1.6, cz], [cx + 3, suelo - 1.6, cz + 1.5], [x1 + 4, suelo - 1.4, cz + 2.5]].map(p => new THREE.Vector3(...p))), 40, 0.07, 6), K.fantasmaMat('#ffd27a', 1.6));
+  sub.add(cable);
+  add(new THREE.BoxGeometry(1.6, 1.4, 1.2), new THREE.MeshStandardMaterial({color: '#3a3a3a', roughness: 0.6}), x1 + 4.6, suelo + 0.7, cz + 2.5);   // subestacion
+
+  const materiales = []; sub.traverse(o => { if (o.material?.uniforms) materiales.push(o.material); if (o.isLine) materiales.push(o.material); });
+  return {
+    abrir(q) { materiales.forEach(m => { if (m.uniforms) m.uniforms.op.value = q; else m.opacity = 0.75 * q; }); sub.visible = q > 0.001; },
+    animar(t) { lejos.forEach((o, i) => o.rotation.z = t * (0.8 + i * 0.1)); coche.position.x = ((t * 2.5) % 60) - 30; },
   };
 }

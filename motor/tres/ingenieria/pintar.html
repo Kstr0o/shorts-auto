@@ -49,8 +49,16 @@ function estado(t) {     // camara y apertura en el segundo t, con el paso suave
   return {k, a, p, ps, ab};
 }
 
-let resaltado = null;
-function poner(f) {
+let resaltado = null, ultimo = -1;
+function poner(f) {       // maquetas SECUENCIAL (giros que aceleran y frenan): se recorren todos los fotogramas anteriores
+  if (M.SECUENCIAL) {
+    if (f <= ultimo) { inst.reiniciar(); ultimo = -1; }
+    for (let k = ultimo + 1; k < f; k++) { const s = estado(k / FPS); inst.animar(s.a, s.p, k / FPS); }
+    ultimo = f;
+  }
+  return colocar(f);
+}
+function colocar(f) {
   const t = f / FPS, s = estado(t);
   K.animar(t); K.abrir(s.ab);
   inst.animar(s.a, s.p, t); despiece(inst, s.a, s.p);

@@ -37,8 +37,9 @@ export function pose(M, inst, a, p, t) {
   const minimo = (M.CERCA ?? 1.6) * M.TAM * (M.ALEJA ?? 1) * lente / 50;
   if (d.length() < minimo) d.setLength(minimo);
   // encuadre del escenario (como barrio.encuadre): plano mas abierto y algo mas alto, para que se vea donde esta la maqueta
-  const R = M.TAM * (M.ALEJA ?? 1), m2 = mira.clone().add(V(0, 0, -0.3 * R));
-  const c2 = m2.clone().add(mira.clone().add(d).sub(m2).multiplyScalar(1.45)).add(V(0, 0, 0.9 * R));
+  const L = d.length(), m2 = mira.clone().add(V(0, 0, -0.06 * L));
+  const c2 = m2.clone().add(mira.clone().add(d).sub(m2).multiplyScalar(1.45)).add(V(0, 0, 0.16 * L));
+  if (M.SUELO_CAMARA != null) c2.z = Math.max(c2.z, M.SUELO_CAMARA);    // que el encuadre no meta la camara bajo tierra
   return {cam: deBlender(c2), mira: deBlender(m2), fov: fovDeLente(lente)};
 }
 

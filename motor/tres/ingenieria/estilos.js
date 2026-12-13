@@ -149,8 +149,8 @@ function rayosx(renderer, escena) {
       emissive: ['tierra', 'tornillo', 'cuerpo_gato'].includes(n) ? C[n] : '#000', emissiveIntensity: 0.35}),
     carcasa(o, tipo) {
       o.material = o.material.clone(); o.material.transparent = true; solidos.push(o);
-      const gm = fantasma(G[tipo], tipo === 'hormigon' ? 0.55 : tipo === 'escudo' ? 1.3 : 0.75); const gh = new THREE.Mesh(o.geometry, gm); gh.renderOrder = 5; o.add(gh); fantasmas.push(gm);
-      if (tipo !== 'hormigon') { const lm = new THREE.LineBasicMaterial({color: G[tipo], transparent: true, opacity: 0, depthWrite: false}); o.add(new THREE.LineSegments(new THREE.EdgesGeometry(o.geometry, 25), lm)); lineas.push(lm); }
+      const gm = fantasma(G[tipo] || '#ffd27a', tipo === 'hormigon' ? 0.55 : tipo === 'escudo' ? 1.3 : 0.75); const gh = new THREE.Mesh(o.geometry, gm); gh.renderOrder = 5; o.add(gh); fantasmas.push(gm);
+      if (tipo !== 'hormigon') { const lm = new THREE.LineBasicMaterial({color: G[tipo] || '#ffd27a', transparent: true, opacity: 0, depthWrite: false}); o.add(new THREE.LineSegments(new THREE.EdgesGeometry(o.geometry, 25), lm)); lineas.push(lm); }
     },
     fantasmaMat: (c, k) => fantasma(c, k),
     contexto(caja, nombre = 'ciudad') { esc = ESCENARIOS[nombre](escena, this, caja); },
