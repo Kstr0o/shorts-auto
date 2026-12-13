@@ -249,7 +249,10 @@
 > **CANAL DE INGENIERIA EN EL LOTE (decision del dueno 11/12):** A Deeper Look Into Engineering (@DeeperLookEngineering, el antiguo canal de
 > podcasts; token cifrado en la rama `podcasts-nube`) publica Shorts "como funciona X por dentro", pintados en Blender. Cada martes, **14**:
 > - **Ids `cutNNN`** (sigue al ultimo de `episodios/`), `"serie": "cut"`, `"idiomas": ["en"]`, `"tono_voz": "misterio"`, `"musica": "calma"`,
->   `"subtitulos": "pop"` y `"blender": {"mecanismo": "<maqueta>"}`. Solo las 61 maquetas de ingenieria (las de `_maqueta.py`, tabla en
+>   `"subtitulos": "palabra"` y `"blender": {"mecanismo": "<maqueta>", "estilo": "barrio", "cielo": "dia"}` (estilo propio
+>   del canal desde el 12/12: la maqueta sobre un terreno cortado con capas en un sitio con sentido para ella (`SITIO_DE` de
+>   `motor/blender/barrio.py`; nunca una gran obra en un barrio), camara sin cortes y la pieza de la llamada
+>   en naranja; `"cielo": "atardecer"` para variar; escenas con `"y_sub": 980`, subtitulo palabra a palabra en el centro). Solo las 61 maquetas de ingenieria (las de `_maqueta.py`, tabla en
 >   `motor/blender/LEEME.md`) mas `cerradura`, `bombilla` y `cremallera`. **Una maqueta solo una vez** (mira las ya usadas en `episodios/cut*.json`).
 > - **Forma "problema y arreglo" (decision del dueno 12/12, desde el lote del 15/12; cut001-cut014 llevan la antigua y no se tocan):**
 >   el espectador es quien lo disena: cada frase es un problema y su arreglo, y **lo que es solo se dice en la ULTIMA frase**.
