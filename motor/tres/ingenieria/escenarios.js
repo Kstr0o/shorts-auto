@@ -4,7 +4,7 @@
 import * as THREE from 'three';
 
 function rnd(seed) { let s = seed; return () => (s = (s * 16807) % 2147483647) / 2147483647; }
-function texVentanas(seed) {
+export function texVentanas(seed) {
   const c = document.createElement('canvas'); c.width = 64; c.height = 128; const g = c.getContext('2d'), r = rnd(seed);
   g.fillStyle = '#000'; g.fillRect(0, 0, 64, 128);
   for (let y = 4; y < 128; y += 10) for (let x = 3; x < 64; x += 8) {
