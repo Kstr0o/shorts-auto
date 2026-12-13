@@ -42,10 +42,32 @@ export const ESCENARIO = 'ciudad', CAJA = {x0: -3, x1: 3, z0: -2, z1: 2, suelo: 
 
 export function construir(K) {
   const B = kit(K), M = B.M, hijo = B.hijo;
-  // el coche alrededor del motor (contexto): carroceria fantasma de perfil, ruedas y faros
-  const coche = B.carcasa(B.extruir('coche', [[-5.6, -1.7], [9.2, -1.7], [9.2, 2.4], [7.4, 2.9], [6.2, 5.2], [3.2, 5.3], [2.2, 3.3], [-4.9, 3.1], [-5.6, 2.2]], 5.4, B.mat('pintura', [0.55, 0.08, 0.06], 0.4, 0.35), -2.7), 'escudo');
-  for (const x of [-3.5, 6.6]) for (const y of [-2.75, 2.75]) B.cil(`rueda${x}${y}`, 1.15, 0.7, [x, y, -1.45], [Math.PI / 2, 0, 0], M.goma);
-  for (const y of [-2.0, 2.0]) B.caja(`faro${y}`, -5.7, -5.5, y - 0.45, y + 0.45, 1.2, 1.7, B.mat('faro', [1, 0.95, 0.8], 0, 0.2, [1, 0.92, 0.7], 2.5));
+  // el coche alrededor del motor (contexto): carroceria con capo, parabrisas, techo redondeado y pasos de rueda;
+  // se desvanece poco a poco al entrar (antes era una caja y desaparecia de golpe)
+  const arco = c => [[c + 1.4, -1.2], [c + 1.3, -0.75], [c + 1.0, -0.32], [c + 0.5, -0.08], [c, 0], [c - 0.5, -0.08], [c - 1.0, -0.32], [c - 1.3, -0.75], [c - 1.4, -1.2]];
+  const PERFIL = [[-5.75, -1.15], ...arco(-3.5).reverse(), ...arco(6.6).reverse(), [9.25, -1.15], [9.5, -0.2], [9.55, 1.4], [9.35, 2.55], [8.9, 3.05],
+    [7.9, 4.75], [7.1, 5.15], [4.6, 5.2], [3.7, 4.98], [2.2, 4.1], [-1.5, 3.9], [-4.4, 3.4], [-5.55, 2.4], [-5.85, 1.0], [-5.9, -0.3]];
+  const PINT = B.mat('pintura', [0.62, 0.07, 0.05], 0.5, 0.28), VID = B.mat('vidrio_coche', [0.04, 0.06, 0.09], 0.2, 0.05, null, 0, 0, 0.9);
+  const coche = B.extruir('coche', PERFIL, 5.2, PINT, -2.6), cocheP = [coche];
+  const lado = [[2.45, 4.2], [3.75, 4.85], [6.85, 4.85], [7.65, 4.5], [8.45, 3.25]];
+  for (const y0 of [-2.64, 2.6]) cocheP.push(B.extruir(`ventanilla${y0}`, lado, 0.04, VID, y0), B.caja(`puerta${y0}`, 4.6, 4.64, y0, y0 + 0.04, -0.1, 3.9, VID),
+    B.caja(`maneta${y0}`, 5.0, 5.5, y0 - 0.02, y0 + 0.06, 2.6, 2.75, B.mat('cromo', [0.85, 0.86, 0.9], 1, 0.15)), B.caja(`espejo${y0}`, 2.3, 2.7, y0 - 0.35, y0 + 0.39, 4.0, 4.35, PINT));
+  cocheP.push(B.extruir('parabrisas', [[2.25, 4.15], [3.65, 4.95], [3.75, 4.95], [2.4, 4.15]], 4.6, VID, -2.3));
+  const ruedas = [];
+  for (const x of [-3.5, 6.6]) for (const y of [-2.45, 2.45]) {
+    ruedas.push(B.cil(`rueda${x}${y}`, 1.15, 0.7, [x, y, -1.45], [Math.PI / 2, 0, 0], B.mat('goma_coche', [0.05, 0.05, 0.06], 0, 0.8)));
+    ruedas.push(B.cil(`llanta${x}${y}`, 0.62, 0.74, [x, y, -1.45], [Math.PI / 2, 0, 0], B.mat('llanta', [0.75, 0.77, 0.8], 1, 0.2)));
+  }
+  cocheP.push(...ruedas,
+    B.caja('paragolpes_d', -6.05, -5.7, -2.5, 2.5, -1.05, -0.35, B.mat('plastico', [0.08, 0.08, 0.09], 0, 0.6)),
+    B.caja('paragolpes_t', 9.45, 9.75, -2.5, 2.5, -0.95, -0.3, B.mat('plastico', [0.08, 0.08, 0.09], 0, 0.6)),
+    B.caja('rejilla', -5.95, -5.8, -1.2, 1.2, 0.1, 0.9, B.mat('rejilla', [0.12, 0.12, 0.14], 0.8, 0.4)));
+  for (const y of [-1.85, 1.85]) {
+    cocheP.push(B.caja(`faro${y}`, -5.95, -5.7, y - 0.5, y + 0.5, 1.05, 1.55, B.mat('faro', [1, 0.95, 0.8], 0, 0.2, [1, 0.92, 0.7], 2.5)));
+    cocheP.push(B.caja(`piloto${y}`, 9.45, 9.62, y - 0.45, y + 0.45, 1.6, 2.1, B.mat('piloto', [0.9, 0.05, 0.04], 0, 0.3, [1, 0.08, 0.04], 1.8)));
+  }
+  cocheP.forEach(o => { o.userData.op0 = o.material.opacity; });   // fijado al construir: igual en todas las maquinas
+  const fundir = o => { o.material.transparent = true; o.material.depthWrite = o.material.opacity > 0.99; o.visible = o.material.opacity > 0.01; };
   const MET = B.mat('bloque', [0.55, 0.6, 0.66], 0.8, 0.35);
   B.carcasa(B.tubo('cilindro', 0.78, 0.62, 2.4, [0, 0, 0.8], MET), 'metal');
   const cul = B.carcasa(B.caja_hueca('culata', -0.95, 0.95, -0.85, 0.85, Z_CULATA, 2.75, 0.1, MET), 'metal');
@@ -101,7 +123,8 @@ export function construir(K) {
     separa: [[cul, [0, 0, 1.4]], [tapa, [0, 0, 2.0]], ...levas.map(l => [l, [0, 0, 2.0]]), [carter, [0, 0, -0.6]], [piston, [0, -0.6, 0.6]], [biela, [0, -1.1, 0.1]], [cig, [0, 0, -1.2]], [bu, [0, 0, 2.6]],
       ...valvulas.map(([v, x]) => [v, [x * 1.5, 0, 2.2]])],
     animar(a, p, t, k, guion) {
-      coche.visible = ['general', 'lejos', 'por_dentro', 'funciona', 'gira', 'despiece'].includes(a);   // en los primeros planos el coche taparia el motor
+      const op = ['general', 'lejos'].includes(a) ? 1 : a === 'por_dentro' ? Math.max(0, 1 - p / 0.35) ** 1.5 : 0;   // en los primeros planos el coche taparia el motor
+      cocheP.forEach(o => { o.material.opacity = op * o.userData.op0; fundir(o); });
       const th = angulo(k, p, guion);
       const fi = ((th % (4 * Math.PI)) + 4 * Math.PI) % (4 * Math.PI);
       const px = R_CIG * Math.sin(th), pz = Z_CIG + R_CIG * Math.cos(th), zp = pz + Math.sqrt(L_BIELA ** 2 - px ** 2);
