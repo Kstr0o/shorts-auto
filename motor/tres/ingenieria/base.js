@@ -51,7 +51,10 @@ export const abierta = (M, a, p) => (M.CERRADAS || ['general']).includes(a) ? 0 
 export function despiece(inst, a, p) {
   const k = a === 'despiece' ? suave(p * 1.4) : 0;
   for (const [o, d] of inst.separa || []) {
-    o.userData.base ??= o.position.clone();
-    o.position.copy(o.userData.base).add(deBlender(V(...d)).multiplyScalar(k));
+    // se quita el desplazamiento anterior solo si nadie ha movido la pieza desde entonces (animar puede ponerla en su sitio
+    // en cada fotograma: guardar una base fija congelaba el piston durante todo un trozo y saltaba al siguiente)
+    const u = o.userData, off = deBlender(V(...d)).multiplyScalar(k);
+    if (u.off && u.dejado?.equals(o.position)) o.position.sub(u.off);
+    o.position.add(off); u.off = off; u.dejado = o.position.clone();
   }
 }
