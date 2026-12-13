@@ -24,6 +24,18 @@ export function construir(K) {
     return sal;
   };
   B.caja('zapata_g', -1.2, 1.2, -1.2, 1.2, 0, 0.4, B.mat('hormigon', [0.6, 0.6, 0.58], 0, 0.85));
+  // la obra que construye: estructura de hormigon de 3 plantas con pilares, forjados, esperas de acero, andamio y valla
+  const HO = B.mat('hormigon_obra', [0.5, 0.5, 0.48], 0, 0.9), ARM = B.mat('ferralla', [0.55, 0.25, 0.12], 0.6, 0.5);
+  for (let k = 0; k < 3; k++) {
+    B.caja(`forjado_obra${k}`, 6.2, 10.6, -2.2, 2.2, (k + 1) * 1.1 - 0.12, (k + 1) * 1.1, HO);
+    for (const x of [6.4, 7.8, 9.2, 10.4]) for (const y of [-2.0, 0, 2.0]) B.caja(`pilar_obra${k}${x}${y}`, x - 0.1, x + 0.1, y - 0.1, y + 0.1, k * 1.1, (k + 1) * 1.1 - 0.12, HO);
+  }
+  for (const x of [6.4, 7.8, 9.2, 10.4]) for (const y of [-2.0, 0, 2.0]) for (const d of [-0.05, 0.05]) B.caja(`espera${x}${y}${d}`, x + d - 0.01, x + d + 0.01, y - 0.01, y + 0.01, 3.3, 3.75, ARM);
+  for (let z = 0.55; z < 3.4; z += 0.55) B.caja(`andamio_h${z.toFixed(2)}`, 6.0, 10.8, -2.45, -2.38, z, z + 0.03, M.amarillo);
+  for (let x = 6.0; x <= 10.81; x += 0.8) B.caja(`andamio_v${x.toFixed(1)}`, x - 0.02, x + 0.02, -2.45, -2.41, 0, 3.4, M.amarillo);
+  for (let x = -2; x < 11; x += 0.5) B.caja(`valla${x}`, x, x + 0.45, -3.2, -3.17, 0, 0.45, B.mat('valla', [0.9, 0.9, 0.9], 0, 0.6));
+  B.caja('palets_obra', 2.6, 3.6, 1.2, 2.0, 0, 0.35, B.mat('palet2', [0.75, 0.5, 0.25], 0, 0.7));
+  B.caja('bloques_obra', 2.7, 3.5, 1.3, 1.9, 0.35, 0.75, B.mat('bloques', [0.7, 0.68, 0.62], 0, 0.9));
   celosia('mastil', 0, 0, 0.4, ZJ - 0.5, 0.9, M.amarillo, true);
   const alta = B.vacio('giro_piv');
   const hijos = [B.cil('corona', 0.75, 0.3, [0, 0, ZJ - 0.35], [0, 0, 0], M.acero_o)];
@@ -33,6 +45,7 @@ export function construir(K) {
   hijos.push(B.curva('tirante1', [[0, 0, ZJ + 2.6], [6.5, 0, ZJ + 0.7]], 0.025, M.acero, false));
   hijos.push(B.curva('tirante2', [[0, 0, ZJ + 2.6], [XC[0] + 0.3, 0, ZJ + 0.7]], 0.025, M.acero, false));
   const cp = B.caja('contrapeso', XC[0] - 0.1, XC[0] + 1.1, -0.5, 0.5, ZJ - 1.4, ZJ + 0.1, B.mat('hormigon_cp', [0.55, 0.55, 0.53], 0, 0.85));
+  for (let k = 1; k < 5; k++) hijos.push(B.caja(`junta_cp${k}`, XC[0] - 0.11, XC[0] + 1.11, -0.51, 0.51, ZJ - 1.4 + k * 0.3 - 0.015, ZJ - 1.4 + k * 0.3 + 0.015, M.negro));
   const cs = B.carcasa(B.caja_hueca('caseta', XC[1] - 1.0, XC[1] + 0.6, -0.55, 0.55, ZJ + 0.7, ZJ + 1.7, 0.05, M.blanco), 'escudo');
   const tambor = B.vacio('tambor_piv', [XC[1] - 0.2, 0, ZJ + 1.15]);
   hijo(tambor, B.cil('tambor', 0.3, 0.7, [0, 0, 0], [Math.PI / 2, 0, 0], M.acero_o));
