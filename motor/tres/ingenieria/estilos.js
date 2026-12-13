@@ -7,6 +7,7 @@
 //            ladrillo y cartelas con letra de imprenta.
 // Cada estilo da materiales, como se abre la carcasa, luces, fondo y rotulos. La maqueta (tuneladora.js) no cambia.
 import * as THREE from 'three';
+import { ciudad } from './escenarios.js';
 import { RoomEnvironment } from '../node_modules/three/examples/jsm/environments/RoomEnvironment.js';
 
 const tex = (w, h, pinta, rep = 1) => {
@@ -136,8 +137,8 @@ function rayosx(renderer, escena) {
   });
   const C = {terreno: '#4a4038', roca: '#463c34', cesped: '#3c4a30', escudo: '#7a6a50', cabeza: '#ffb22e', radio: '#ffd27a', disco: '#f2f2f2', tornillo: '#ff7a3d',
     cinta: '#3a3a3a', gato: '#e6e6e6', cuerpo_gato: '#ff7a3d', hormigon: '#9c9c98', tierra: '#d08a4a'};
-  const G = {terreno: '#e8c9a0', roca: '#a08a70', cesped: '#5a7044', escudo: '#ffd27a', hormigon: '#f0ece4'};
-  const mats = {}, solidos = [], fantasmas = [];
+  const G = {terreno: '#b89870', roca: '#806a54', cesped: '#5a7044', escudo: '#ffd27a', hormigon: '#f0ece4'};
+  const mats = {}, solidos = [], fantasmas = [], lineas = []; let esc = null;
   escena.add(new THREE.HemisphereLight('#fff1dc', '#1a1410', 0.5));
   const k = new THREE.DirectionalLight('#ffe2b8', 2.4); k.position.set(-5, 10, 8); escena.add(k);
   const rim = new THREE.DirectionalLight('#ffffff', 1.6); rim.position.set(6, 3, -9); escena.add(rim);
@@ -149,16 +150,22 @@ function rayosx(renderer, escena) {
     carcasa(o, tipo) {
       o.material = o.material.clone(); o.material.transparent = true; solidos.push(o);
       const gm = fantasma(G[tipo], tipo === 'hormigon' ? 0.55 : tipo === 'escudo' ? 1.3 : 0.75); const gh = new THREE.Mesh(o.geometry, gm); gh.renderOrder = 5; o.add(gh); fantasmas.push(gm);
+      if (tipo !== 'hormigon') { const lm = new THREE.LineBasicMaterial({color: G[tipo], transparent: true, opacity: 0, depthWrite: false}); o.add(new THREE.LineSegments(new THREE.EdgesGeometry(o.geometry, 25), lm)); lineas.push(lm); }
     },
+    fantasmaMat: (c, k) => fantasma(c, k),
+    contexto(caja) { esc = ciudad(escena, this, caja); },
+    animar(t) { esc?.animar(t); },
     abrir(kk) {
       const q = suave(kk);
       solidos.forEach(o => { o.material.opacity = 1 - q; o.material.depthWrite = q < 0.5; });
       fantasmas.forEach(m => m.uniforms.op.value = q);
+      lineas.forEach(m => m.opacity = 0.55 * q);
+      esc?.abrir(q);
     },
     final() {},
     resaltar(o, si) { o.traverse(m => { if (m.isMesh && m.userData.parte) { m.material = m.material.clone(); m.material.emissive.set(si ? AMBAR : (['tierra', 'tornillo', 'cuerpo_gato'].includes(m.userData.parte) ? C[m.userData.parte] : '#000')); m.material.emissiveIntensity = si ? 0.9 : 0.35; } }); },
     fondo(g, W, H) {
-      const r = g.createRadialGradient(W / 2, H * 0.48, 80, W / 2, H * 0.5, H * 0.75); r.addColorStop(0, '#1d1b19'); r.addColorStop(1, '#070707');
+      const r = g.createLinearGradient(0, 0, 0, H); r.addColorStop(0, '#08080a'); r.addColorStop(0.45, '#1c1712'); r.addColorStop(0.62, '#2a1f14'); r.addColorStop(1, '#060606');
       g.fillStyle = r; g.fillRect(0, 0, W, H);
       g.fillStyle = 'rgba(255,255,255,0.025)'; for (let y = 0; y < H; y += 6) g.fillRect(0, y, W, 2);
     },
@@ -168,7 +175,8 @@ function rayosx(renderer, escena) {
       g.font = '500 26px "Grotesk"'; g.fillStyle = 'rgba(255,255,255,0.45)'; g.fillText('SCAN 07  ·  TBM  ·  Ø 3.0 m', 64, H - 64);
     },
     gancho(g, W, H, txt, a) {
-      g.globalAlpha = a; const t = textoAjustado(g, txt, W - 160, 80, '700 $px "Grotesk"'); g.fillStyle = '#fff'; g.textAlign = 'center';
+      g.globalAlpha = a; const fb = g.createLinearGradient(0, 180, 0, 470); fb.addColorStop(0, 'rgba(6,6,6,0)'); fb.addColorStop(0.35, 'rgba(6,6,6,0.82)'); fb.addColorStop(0.7, 'rgba(6,6,6,0.82)'); fb.addColorStop(1, 'rgba(6,6,6,0)'); g.fillStyle = fb; g.fillRect(0, 180, W, 290);
+      const t = textoAjustado(g, txt, W - 160, 80, '700 $px "Grotesk"'); g.fillStyle = '#fff'; g.textAlign = 'center';
       g.shadowColor = 'rgba(255,178,46,0.6)'; g.shadowBlur = 24; g.fillText(txt, W / 2, 330); g.shadowBlur = 0;
       const w = g.measureText(txt).width; g.fillStyle = AMBAR; g.fillRect((W - w * 0.5) / 2, 360, w * 0.5, 8); g.textAlign = 'left'; g.globalAlpha = 1;
     },

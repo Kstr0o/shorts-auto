@@ -26,7 +26,7 @@ renderer.localClippingEnabled = true; renderer.shadowMap.enabled = true; rendere
 renderer.outputColorSpace = THREE.SRGBColorSpace; renderer.toneMapping = nombre === 'plano' ? THREE.NoToneMapping : THREE.ACESFilmicToneMapping;
 const escena = new THREE.Scene();
 const K = ESTILOS[nombre](renderer, escena);
-const T = construir(K); escena.add(T.grupo); K.final(T.grupo);
+const T = construir(K); escena.add(T.grupo); K.final(T.grupo); K.contexto?.({x0: -9, x1: 6, z0: -3.5, z1: 3.5, suelo: 3.12});
 const cam = new THREE.PerspectiveCamera(42, W / H, 0.1, 200);
 const lienzo = document.createElement('canvas'); lienzo.width = W; lienzo.height = H; document.body.appendChild(lienzo);
 const g = lienzo.getContext('2d');
@@ -58,6 +58,7 @@ function resaltar(o) { if (resaltado === o) return; if (resaltado) K.resaltar(re
 window.duracion = 9;
 window.pintar = t => {
   K.abrir((t - 1.6) / 1.2);
+  K.animar?.(t);
   T.animar(t, {gira: t > 2.2, tierra: t > 2.6, empuje: (t - 7.6) / 1.0, monta: Math.max(0, (t - 5.9) / 1.8)});
   resaltar(t > 3.6 && t < 5.9 ? T.P.cabeza : t > 6.6 ? T.P.anillo : null);
   camara(t);
