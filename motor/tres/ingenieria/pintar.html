@@ -25,7 +25,7 @@ renderer.outputColorSpace = THREE.SRGBColorSpace; renderer.toneMapping = THREE.A
 const escena = new THREE.Scene();
 const K = ESTILOS.rayosx(renderer, escena);
 const inst = M.construir(K); escena.add(inst.grupo); K.final(inst.grupo);
-if (M.ESCENARIO) K.contexto(M.CAJA, M.ESCENARIO);
+if (M.ESCENARIO) K.contexto(M.CAJA, M.ESCENARIO, M.HORA);
 const cam = new THREE.PerspectiveCamera(40, W / H, 0.1, 300);
 const lienzo = document.createElement('canvas'); lienzo.width = W; lienzo.height = H; document.body.appendChild(lienzo);
 const g = lienzo.getContext('2d');

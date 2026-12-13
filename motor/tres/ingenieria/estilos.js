@@ -153,7 +153,10 @@ function rayosx(renderer, escena) {
       if (tipo !== 'hormigon') { const lm = new THREE.LineBasicMaterial({color: G[tipo] || '#ffd27a', transparent: true, opacity: 0, depthWrite: false}); o.add(new THREE.LineSegments(new THREE.EdgesGeometry(o.geometry, 25), lm)); lineas.push(lm); }
     },
     fantasmaMat: (c, k) => fantasma(c, k),
-    contexto(caja, nombre = 'ciudad') { esc = ESCENARIOS[nombre](escena, this, caja); },
+    contexto(caja, nombre = 'ciudad', hora = 'noche') {
+      this.hora = hora; esc = ESCENARIOS[nombre](escena, this, {...caja, hora});
+      if (hora === 'atardecer') { escena.add(new THREE.HemisphereLight('#ffd9b0', '#3a2a20', 0.6)); const s = new THREE.DirectionalLight('#ffb070', 2.2); s.position.set(-12, 6, 6); escena.add(s); }
+    },
     animar(t) { esc?.animar(t); },
     abrir(kk) {
       const q = suave(kk);
@@ -165,6 +168,7 @@ function rayosx(renderer, escena) {
     final() {},
     resaltar(o, si) { o.traverse(m => { if (m.isMesh && m.userData.parte) { m.material = m.material.clone(); m.material.emissive.set(si ? AMBAR : (['tierra', 'tornillo', 'cuerpo_gato'].includes(m.userData.parte) ? C[m.userData.parte] : '#000')); m.material.emissiveIntensity = si ? 0.9 : 0.35; } }); },
     fondo(g, W, H) {
+      if (this.hora === 'atardecer') { const c = g.createLinearGradient(0, 0, 0, H); c.addColorStop(0, '#1c1a3a'); c.addColorStop(0.35, '#6a3a4a'); c.addColorStop(0.55, '#e0874a'); c.addColorStop(0.62, '#2a1f14'); c.addColorStop(1, '#060606'); g.fillStyle = c; g.fillRect(0, 0, W, H); return; }
       const r = g.createLinearGradient(0, 0, 0, H); r.addColorStop(0, '#08080a'); r.addColorStop(0.45, '#1c1712'); r.addColorStop(0.62, '#2a1f14'); r.addColorStop(1, '#060606');
       g.fillStyle = r; g.fillRect(0, 0, W, H);
       g.fillStyle = 'rgba(255,255,255,0.025)'; for (let y = 0; y < H; y += 6) g.fillRect(0, y, W, 2);

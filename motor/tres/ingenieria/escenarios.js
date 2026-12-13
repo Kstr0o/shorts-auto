@@ -111,7 +111,8 @@ export function campo(escena, K, caja) {
   const {x0, x1, z0, z1, suelo} = caja, g = new THREE.Group(); escena.add(g);
   const r = rnd(5);
   const add = (geo, m, x, y, z, p = g) => { const o = new THREE.Mesh(geo, m); o.position.set(x, y, z); o.castShadow = o.receiveShadow = true; p.add(o); return o; };
-  const hierba = new THREE.MeshStandardMaterial({color: '#1d2a17', roughness: 1});
+  const dia = caja.hora === 'atardecer';
+  const hierba = new THREE.MeshStandardMaterial({color: dia ? '#26381a' : '#1d2a17', roughness: 1});
   add(new THREE.BoxGeometry(200, 0.05, 200), hierba, 0, suelo - 0.03, 0);
   const colina = new THREE.MeshStandardMaterial({color: '#18221a', roughness: 1, flatShading: true});
   for (let i = 0; i < 14; i++) {       // colinas lejanas
@@ -146,7 +147,7 @@ export function campo(escena, K, caja) {
   add(new THREE.BoxGeometry(0.03, 0.06, 0.3), new THREE.MeshBasicMaterial({color: '#fff2d0'}), 0.46, 0.2, 0, coche);
   const faro = new THREE.SpotLight('#ffe6b0', 30, 10, 0.5, 0.5, 1.5); faro.position.set(0.5, 0.3, 0); faro.target.position.set(4, 0, 0); coche.add(faro, faro.target);
   coche.position.set(0, suelo, zc);
-  const luna = new THREE.DirectionalLight('#b8c4ff', 0.7); luna.position.set(10, 20, 6); escena.add(luna);
+  if (!dia) { const luna = new THREE.DirectionalLight('#b8c4ff', 0.7); luna.position.set(10, 20, 6); escena.add(luna); }
 
   const sub = new THREE.Group(); g.add(sub);
   for (const [y, c] of [[suelo - 0.8, '#c8a070'], [suelo - 2.2, '#b08a60'], [suelo - 4.0, '#8a7a6a']]) {
@@ -164,5 +165,52 @@ export function campo(escena, K, caja) {
   return {
     abrir(q) { materiales.forEach(m => { if (m.uniforms) m.uniforms.op.value = q; else m.opacity = 0.75 * q; }); sub.visible = q > 0.001; },
     animar(t) { lejos.forEach((o, i) => o.rotation.z = t * (0.8 + i * 0.1)); coche.position.x = ((t * 2.5) % 60) - 30; },
+  };
+}
+
+// Rio de noche (puentes, molinos de agua): el agua corre a lo largo de Z entre dos muelles de piedra con edificios y farolas.
+// caja: {ancho: media anchura del cauce (x), orilla: altura de los muelles, agua: altura del agua}. Bajo el agua, en rayos X,
+// el lecho con sus capas y los pilotes de las pilas (caja.pilotes = [[x, z], ...]).
+export function rio(escena, K, caja) {
+  const g = new THREE.Group(); escena.add(g);
+  const r = rnd(23), A = caja.ancho, ZO = caja.orilla, ZA = caja.agua ?? -0.15;
+  const add = (geo, m, x, y, z, p = g) => { const o = new THREE.Mesh(geo, m); o.position.set(x, y, z); o.castShadow = o.receiveShadow = true; p.add(o); return o; };
+  const agua = new THREE.MeshStandardMaterial({color: '#0b1a1c', metalness: 0.15, roughness: 0.35, transparent: true, opacity: 0.85});
+  add(new THREE.BoxGeometry(A * 2 + 0.2, 0.04, 200), agua, 0, ZA, 0);
+  const piedra = new THREE.MeshStandardMaterial({color: '#3a3530', roughness: 0.95});
+  const acera = new THREE.MeshStandardMaterial({color: '#2a2826', roughness: 0.9});
+  const poste = new THREE.MeshStandardMaterial({color: '#555', metalness: 0.7, roughness: 0.4}), bombilla = new THREE.MeshBasicMaterial({color: '#ffcf8a'});
+  for (const s of [-1, 1]) {
+    add(new THREE.BoxGeometry(60, ZO + 3, 200), piedra, s * (A + 30), (ZO - 3) / 2, 0);              // muelle
+    add(new THREE.BoxGeometry(60, 0.05, 200), acera, s * (A + 30), ZO + 0.02, 0);
+    for (let z = -60; z < 60; z += 5) {
+      add(new THREE.CylinderGeometry(0.04, 0.05, 1.8, 8), poste, s * (A + 0.6), ZO + 0.9, z);
+      add(new THREE.SphereGeometry(0.09, 10, 8), bombilla, s * (A + 0.6), ZO + 1.8, z);
+      const l = new THREE.PointLight('#ffb862', 2.5, 4, 1.6); l.position.set(s * (A + 0.5), ZO + 1.7, z); g.add(l);
+      const reflejo = add(new THREE.PlaneGeometry(0.25, 2.5), new THREE.MeshBasicMaterial({color: '#ffb862', transparent: true, opacity: 0.25}), s * (A - 0.6), ZA + 0.03, z);
+      reflejo.rotation.x = -Math.PI / 2;
+    }
+    for (let z = -70; z < 70;) {         // fila de edificios en cada orilla
+      const w = 2 + r() * 3, h = 2.5 + r() * 6, d = 2 + r() * 2;
+      const t = texVentanas(Math.round(z * 7 + s * 100)); t.repeat.set(Math.max(1, Math.round(w / 1.2)), Math.max(1, Math.round(h / 2.4)));
+      const m = new THREE.MeshStandardMaterial({color: '#121216', roughness: 0.8, envMapIntensity: 0.25, emissive: '#ffffff', emissiveMap: t, emissiveIntensity: 1.3});
+      add(new THREE.BoxGeometry(d, h, w), m, s * (A + 5 + d / 2), ZO + h / 2, z + w / 2);
+      z += w + 0.3 + r() * 0.5;
+    }
+  }
+  const luna = new THREE.DirectionalLight('#b8c4ff', 0.6); luna.position.set(-8, 20, 10); escena.add(luna);
+  const sub = new THREE.Group(); g.add(sub);
+  for (const [y, c] of [[ZA - 1.2, '#c8a070'], [ZA - 2.6, '#b08a60'], [ZA - 4.2, '#8a7a6a']]) {
+    const pts = [[-A, -8], [A, -8], [A, 8], [-A, 8], [-A, -8]].map(([x, z]) => new THREE.Vector3(x, y, z));
+    const ln = new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineDashedMaterial({color: c, dashSize: 0.25, gapSize: 0.18, transparent: true}));
+    ln.computeLineDistances(); sub.add(ln);
+  }
+  for (const [x, z] of caja.pilotes || []) for (const dz of [-0.8, 0, 0.8]) {
+    const p = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.12, 4, 12, 1, true), K.fantasmaMat('#e6d2b0', 1.1)); p.position.set(x, ZA - 2.6, z + dz); sub.add(p);
+  }
+  const materiales = []; sub.traverse(o => { if (o.material?.uniforms) materiales.push(o.material); if (o.isLine) materiales.push(o.material); });
+  return {
+    abrir(q) { materiales.forEach(m => { if (m.uniforms) m.uniforms.op.value = q; else m.opacity = 0.75 * q; }); sub.visible = q > 0.001; },
+    animar() {},
   };
 }
