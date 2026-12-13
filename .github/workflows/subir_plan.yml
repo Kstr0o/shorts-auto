@@ -24,6 +24,8 @@ jobs:
       YT_TOKEN_YSI_EN: ${{ secrets.YT_TOKEN_YSI_EN }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}  # el plan.json de AHORA, no el del momento en que se disparo: si espero a que acabe el lote, el commit de partida aun no tiene sus subidas y las repetiria (13/12)
       - uses: actions/checkout@v4
         with:
           ref: listos
