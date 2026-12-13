@@ -2,9 +2,6 @@
 
 | Sale (Madrid) | Streamer | Campana | Titulo | Enlace |
 |---|---|---|---|---|
-| Mon 30/11 13:30 | Kai Cenat | Kai Cenat | Kai Cenat Offers A Stranger Money And Gets Slapped! 😭 | https://youtube.com/shorts/hZeQnesy8TE |
-| Mon 30/11 15:00 | Lacy | Lacy | Lacy Gets The Ending Where Jason Goes To Jail! 😭 | https://youtube.com/shorts/Nu_0nsx8AYc |
-| Mon 30/11 16:30 | AsianJeff | AsianJeff | AsianJeff Tries To Steal A Car And None Of Them Work! 💀 | https://youtube.com/shorts/p1RRTAfyNcQ |
 | Mon 30/11 18:00 | Kai Cenat | Kai Cenat | Kai Cenat Finds Out He Got The Worst Ending! 😭 | https://youtube.com/shorts/YRz6hUV46IQ |
 | Tue 01/12 12:00 | N3on | - | N3on Wants To Hire Her After She Saves His Trip! 😭 | https://youtube.com/shorts/icvxhLjh41w |
 | Tue 01/12 13:30 | Lacy | Lacy | Lacy Swears He Skipped His Own Birthday Dessert! 😭 | https://youtube.com/shorts/XBSlEjQdBb8 |
@@ -42,3 +39,6 @@
 | Fri 11/12 12:00 | Boeshi | Boeshi | Boeshi Gets Told He Sounds Like A Duck And A Nerd! 😭 | https://youtube.com/shorts/pTu1jl09imA |
 | Fri 11/12 13:30 | Boeshi | Boeshi | Boeshi's Plan To Block A Billboard Goes Wrong! 💀 | https://youtube.com/shorts/Zmu9BVmSSeU |
 | Sat 12/12 12:00 | Lacy | Lacy | Lacy Orders A Late Night Feast From Room Service! 😭 | https://youtube.com/shorts/73iHDGDcI6E |
+| Mon 14/12 12:00 | N3on | - | N3on Sees His New Haircut And Can't Believe It! 😭 | https://youtube.com/shorts/UGPtUHPhgtw |
+| Mon 14/12 13:30 | Boeshi | Boeshi | Boeshi's Real Car Gets Stolen While He Plays GTA 6! 😱 | https://youtube.com/shorts/8BNOjxIad1E |
+| Mon 14/12 15:00 | Boeshi | Boeshi | Boeshi Can't Even Use The Bathroom In Peace! 😭 | https://youtube.com/shorts/6GNxhpa2SEg |
