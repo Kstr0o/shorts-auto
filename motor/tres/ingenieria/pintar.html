@@ -35,6 +35,7 @@ await document.fonts.load('500 26px Grotesk');
 
 const ESC = VOZ.escenas, TOTAL = Math.floor(ESC.at(-1).fin * FPS);
 const accion = k => { const b = EP.escenas[k].b3d; return typeof b === 'string' ? b : b.accion; };
+const GUION = ESC.map((e, j) => ({a: accion(j), dur: e.fin - e.ini}));   // para giros continuos de una frase a otra
 const escenaDe = t => { let k = 0; ESC.forEach((e, i) => { if (t >= e.ini) k = i; }); return k; };
 const avance = (k, t) => Math.max(0, Math.min(1, (t - ESC[k].ini) / (ESC[k].fin - ESC[k].ini)));
 const llamadas = k => (EP.escenas[k].capas || []).filter(c => c.t === 'llamada').map(c => c.pieza);
@@ -55,7 +56,7 @@ let resaltado = null, ultimo = -1;
 function poner(f) {       // maquetas SECUENCIAL (giros que aceleran y frenan): se recorren todos los fotogramas anteriores
   if (M.SECUENCIAL) {
     if (f <= ultimo) { inst.reiniciar(); ultimo = -1; }
-    for (let k = ultimo + 1; k < f; k++) { const s = estado(k / FPS); inst.animar(s.a, s.p, k / FPS); }
+    for (let k = ultimo + 1; k < f; k++) { const s = estado(k / FPS); inst.animar(s.a, s.p, k / FPS, s.k, GUION); }
     ultimo = f;
   }
   return colocar(f);
@@ -63,7 +64,7 @@ function poner(f) {       // maquetas SECUENCIAL (giros que aceleran y frenan): 
 function colocar(f) {
   const t = f / FPS, s = estado(t);
   K.animar(t); K.abrir(s.ab);
-  inst.animar(s.a, s.p, t); despiece(inst, s.a, s.p);
+  inst.animar(s.a, s.p, t, s.k, GUION); despiece(inst, s.a, s.p);
   const r = llamadas(s.k).map(n => inst.piezas[n]).find(Boolean) || null;
   if (r !== resaltado) { if (resaltado) K.resaltar(resaltado, false); if (r) K.resaltar(r, true); resaltado = r; }
   cam.position.copy(s.ps.cam); cam.lookAt(s.ps.mira); cam.fov = s.ps.fov; cam.updateProjectionMatrix();

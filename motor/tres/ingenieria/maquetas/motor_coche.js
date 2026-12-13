@@ -5,6 +5,36 @@ import { V, lerp } from '../base.js';
 
 const R_CIG = 0.45, L_BIELA = 1.5, Z_CIG = -0.9, Z_CULATA = 2.0;
 const TIEMPOS = {admision: 0, compresion: 1, explosion: 2, escape: 3};
+const VUELTA = 4 * Math.PI, VEL = {rapido: 14, general: 2.5, lejos: 2.5};
+// Angulo del cigueñal continuo en todo el video (antes saltaba al cambiar de frase y el piston se "teletransportaba"):
+// en cada tiempo se recorre su media vuelta; en las demas frases gira a su velocidad y ajusta las vueltas
+// para llegar en fase al tiempo siguiente.
+let TABLA = null;
+function angulo(k, p, guion) {
+  if (!TABLA) {
+    TABLA = []; let th = 0;
+    guion.forEach(({a, dur}, j) => {
+      let d;
+      if (a in TIEMPOS) d = Math.PI;
+      else {
+        d = (VEL[a] ?? 4) * dur;
+        if (guion[j + 1]?.a in TIEMPOS) {   // llegar justo al inicio del tiempo siguiente
+          let r = ((Math.PI * TIEMPOS[guion[j + 1].a] - th - d) % VUELTA + VUELTA) % VUELTA;
+          if (r > VUELTA / 2 && d + r - VUELTA > Math.PI) r -= VUELTA;
+          d += r;
+        }
+      }
+      TABLA.push({th, d, dur}); th += d;
+    });
+    TABLA.forEach((e, j) => {   // velocidad al entrar y al salir igual que la frase de al lado: frena sin tirones
+      const v = x => x && x.d / Math.max(x.dur, 0.01), propia = v(e);
+      e.v0 = guion[j].a in TIEMPOS || !TABLA[j - 1] ? propia : v(TABLA[j - 1]);
+      e.v1 = guion[j].a in TIEMPOS || !TABLA[j + 1] ? propia : v(TABLA[j + 1]);
+    });
+  }
+  const {th, d, dur, v0, v1} = TABLA[k], p2 = p * p, p3 = p2 * p;
+  return th + (p3 - 2 * p2 + p) * dur * v0 + (3 * p2 - 2 * p3) * d + (p3 - p2) * dur * v1;
+}
 export const ACCIONES = ['general', 'por_dentro', 'funciona', 'admision', 'compresion', 'explosion', 'escape', 'rapido', 'despiece', 'de_cerca', 'gira', 'lejos'];
 export const PIEZAS = ['piston', 'biela', 'ciguenal', 'valvula_adm', 'valvula_esc', 'bujia', 'mezcla', 'cilindro', 'culata', 'volante'];
 export const CENTRO = [0, 0, 0.5], TAM = 2.3, CERRADAS = ['general', 'lejos'], SUELO_CAMARA = -2.3, ESCALA = 0.08;
@@ -70,9 +100,9 @@ export function construir(K) {
     grupo: B.raiz, piezas: B.n,
     separa: [[cul, [0, 0, 1.4]], [tapa, [0, 0, 2.0]], ...levas.map(l => [l, [0, 0, 2.0]]), [carter, [0, 0, -0.6]], [piston, [0, -0.6, 0.6]], [biela, [0, -1.1, 0.1]], [cig, [0, 0, -1.2]], [bu, [0, 0, 2.6]],
       ...valvulas.map(([v, x]) => [v, [x * 1.5, 0, 2.2]])],
-    animar(a, p, t) {
+    animar(a, p, t, k, guion) {
       coche.visible = ['general', 'lejos', 'por_dentro', 'funciona', 'gira', 'despiece'].includes(a);   // en los primeros planos el coche taparia el motor
-      const th = a in TIEMPOS ? Math.PI * (TIEMPOS[a] + p) : t * ({rapido: 14, general: 2.5, lejos: 2.5}[a] ?? 4);
+      const th = angulo(k, p, guion);
       const fi = ((th % (4 * Math.PI)) + 4 * Math.PI) % (4 * Math.PI);
       const px = R_CIG * Math.sin(th), pz = Z_CIG + R_CIG * Math.cos(th), zp = pz + Math.sqrt(L_BIELA ** 2 - px ** 2);
       cig.rotation.set(0, th, 0);
