@@ -137,19 +137,19 @@ function rayosx(renderer, escena) {
   });
   const C = {terreno: '#4a4038', roca: '#463c34', cesped: '#3c4a30', escudo: '#7a6a50', cabeza: '#ffb22e', radio: '#ffd27a', disco: '#f2f2f2', tornillo: '#ff7a3d',
     cinta: '#3a3a3a', gato: '#e6e6e6', cuerpo_gato: '#ff7a3d', hormigon: '#9c9c98', tierra: '#d08a4a'};
-  const G = {terreno: '#b89870', roca: '#806a54', cesped: '#5a7044', escudo: '#ffd27a', hormigon: '#f0ece4'};
+  const G = {terreno: '#b89870', roca: '#806a54', cesped: '#5a7044', escudo: '#ffd27a', hormigon: '#f0ece4', metal: '#bcd8ff'};
   const mats = {}, solidos = [], fantasmas = [], lineas = []; let esc = null;
   escena.add(new THREE.HemisphereLight('#fff1dc', '#1a1410', 0.5));
   const k = new THREE.DirectionalLight('#ffe2b8', 2.4); k.position.set(-5, 10, 8); escena.add(k);
   const rim = new THREE.DirectionalLight('#ffffff', 1.6); rim.position.set(6, 3, -9); escena.add(rim);
   const brilloIn = new THREE.PointLight(AMBAR, 6, 9, 1.6); brilloIn.position.set(0.5, 0.2, 0.6); escena.add(brilloIn);
   return {
-    nombre: 'Rayos X',
+    nombre: 'Rayos X', luz: brilloIn,
     mat: n => mats[n] ||= new THREE.MeshStandardMaterial({color: C[n] || '#fff', metalness: ['cabeza', 'disco', 'gato', 'radio'].includes(n) ? 0.8 : 0.2, roughness: 0.35,
       emissive: ['tierra', 'tornillo', 'cuerpo_gato'].includes(n) ? C[n] : '#000', emissiveIntensity: 0.35}),
     carcasa(o, tipo) {
       o.material = o.material.clone(); o.material.transparent = true; solidos.push(o);
-      const gm = fantasma(G[tipo] || '#ffd27a', tipo === 'hormigon' ? 0.55 : tipo === 'escudo' ? 1.3 : 0.75); const gh = new THREE.Mesh(o.geometry, gm); gh.renderOrder = 5; o.add(gh); fantasmas.push(gm);
+      const gm = fantasma(G[tipo] || '#ffd27a', tipo === 'hormigon' ? 0.55 : tipo === 'escudo' ? 1.3 : tipo === 'metal' ? 0.6 : 0.75); const gh = new THREE.Mesh(o.geometry, gm); gh.renderOrder = 5; o.add(gh); fantasmas.push(gm);
       if (tipo !== 'hormigon') { const lm = new THREE.LineBasicMaterial({color: G[tipo] || '#ffd27a', transparent: true, opacity: 0, depthWrite: false}); o.add(new THREE.LineSegments(new THREE.EdgesGeometry(o.geometry, 25), lm)); lineas.push(lm); }
     },
     fantasmaMat: (c, k) => fantasma(c, k),

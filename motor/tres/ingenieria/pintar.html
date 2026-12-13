@@ -27,6 +27,7 @@ const K = ESTILOS.rayosx(renderer, escena);
 const inst = M.construir(K); escena.add(inst.grupo); K.final(inst.grupo);
 if (M.ESCALA) inst.grupo.scale.setScalar(M.ESCALA);
 if (M.ESCENARIO) K.contexto(M.CAJA, M.ESCENARIO, M.HORA);
+if (M.ESCALA && K.luz) { const [x, y, z] = M.CENTRO; K.luz.position.set(x * M.ESCALA, z * M.ESCALA, -y * M.ESCALA); K.luz.distance *= M.ESCALA; K.luz.intensity *= 0.25; }   // el brillo de dentro, a la escala de la maqueta
 const cam = new THREE.PerspectiveCamera(40, W / H, M.ESCALA ? 0.01 : 0.1, 300);
 const lienzo = document.createElement('canvas'); lienzo.width = W; lienzo.height = H; document.body.appendChild(lienzo);
 const g = lienzo.getContext('2d');

@@ -215,3 +215,71 @@ export function rio(escena, K, caja) {
     animar() {},
   };
 }
+
+// mar(escena, K, caja): puerto de noche. caja: {superficie (y del mar), fondo (y del lecho), z0 (orilla del puerto, detras)}.
+// La superficie es una lamina translucida con reflejos para que se vea lo que hay debajo (rayos X); al fondo el muelle con
+// grua, edificios y un faro que barre con su luz; boyas con luz roja.
+export function mar(escena, K, caja) {
+  const g = new THREE.Group(); escena.add(g);
+  const r = rnd(41), S = caja.superficie, F = caja.fondo, ZO = caja.z0 ?? -14;
+  const add = (geo, m, x, y, z, p = g) => { const o = new THREE.Mesh(geo, m); o.position.set(x, y, z); p.add(o); return o; };
+  const lamina = new THREE.MeshStandardMaterial({color: '#061c22', metalness: 0, roughness: 0.3, envMapIntensity: 0, transparent: true, opacity: 0.4, depthWrite: false});
+  add(new THREE.BoxGeometry(400, 0.02, 400), lamina, 0, S, 0);
+  const ola = new THREE.GridHelper(80, 80, '#3f8f98', '#2a5c64'); ola.position.y = S + 0.02; ola.material.transparent = true; ola.material.opacity = 0.5; g.add(ola);
+  const agua = new THREE.MeshBasicMaterial({color: '#03161a', transparent: true, opacity: 0.55, depthWrite: false, side: THREE.BackSide});
+  add(new THREE.BoxGeometry(60, S - F, 40), agua, 0, (S + F) / 2, ZO + 20);
+  add(new THREE.BoxGeometry(200, 0.1, 200), new THREE.MeshStandardMaterial({color: '#14110c', roughness: 1, envMapIntensity: 0}), 0, F - 0.05, 0);
+  // muelle al fondo con farolas, grua de puerto y edificios con ventanas
+  const piedra = new THREE.MeshStandardMaterial({color: '#3a3530', roughness: 0.95});
+  add(new THREE.BoxGeometry(200, S - F + 1.2, 30), piedra, 0, (S + F + 1.2) / 2, ZO - 15);
+  const poste = new THREE.MeshStandardMaterial({color: '#555', metalness: 0.7, roughness: 0.4}), bombilla = new THREE.MeshBasicMaterial({color: '#ffcf8a'});
+  for (let x = -30; x < 30; x += 5) {
+    add(new THREE.CylinderGeometry(0.05, 0.06, 2.2, 8), poste, x, S + 1.2 + 1.1, ZO - 0.6);
+    add(new THREE.SphereGeometry(0.11, 10, 8), bombilla, x, S + 1.2 + 2.2, ZO - 0.6);
+    const l = new THREE.PointLight('#ffb862', 3, 6, 1.6); l.position.set(x, S + 3.2, ZO - 0.3); g.add(l);
+    const reflejo = add(new THREE.PlaneGeometry(0.3, 4), new THREE.MeshBasicMaterial({color: '#ffb862', transparent: true, opacity: 0.22}), x, S + 0.03, ZO + 2.2);
+    reflejo.rotation.x = -Math.PI / 2;
+  }
+  for (let x = -40; x < 40;) {
+    const w = 2 + r() * 3, h = 3 + r() * 7, d = 2 + r() * 2;
+    const t = texVentanas(Math.round(x * 9 + 7)); t.repeat.set(Math.max(1, Math.round(w / 1.2)), Math.max(1, Math.round(h / 2.4)));
+    const m = new THREE.MeshStandardMaterial({color: '#121216', roughness: 0.8, envMapIntensity: 0.25, emissive: '#ffffff', emissiveMap: t, emissiveIntensity: 1.3});
+    add(new THREE.BoxGeometry(w, h, d), m, x + w / 2, S + 1.2 + h / 2, ZO - 4 - d / 2 - r() * 3);
+    x += w + 0.4 + r() * 0.8;
+  }
+  const am = new THREE.MeshStandardMaterial({color: '#b07a1a', metalness: 0.4, roughness: 0.5});
+  add(new THREE.BoxGeometry(0.5, 9, 0.5), am, 8, S + 1.2 + 4.5, ZO - 2); add(new THREE.BoxGeometry(9, 0.4, 0.4), am, 6, S + 1.2 + 9, ZO - 2);
+  // faro en un espigon a la izquierda, con el haz girando
+  const fx = -16, fz = ZO + 4;
+  add(new THREE.BoxGeometry(3, S - F + 1, 10), piedra, fx, (S + F + 1) / 2, fz - 4);
+  add(new THREE.CylinderGeometry(0.55, 0.8, 6, 16), new THREE.MeshStandardMaterial({color: '#d8d4cc', roughness: 0.6}), fx, S + 1 + 3, fz);
+  for (let k = 0; k < 3; k++) add(new THREE.CylinderGeometry(0.62 - k * 0.07, 0.68 - k * 0.07, 0.5, 16), new THREE.MeshStandardMaterial({color: '#8a1c14', roughness: 0.6}), fx, S + 1 + 1 + k * 1.8, fz);
+  add(new THREE.SphereGeometry(0.4, 16, 10), new THREE.MeshBasicMaterial({color: '#fff2c0'}), fx, S + 1 + 6.5, fz);
+  const haz = new THREE.Mesh(new THREE.ConeGeometry(2.2, 26, 24, 1, true), new THREE.MeshBasicMaterial({color: '#ffe9a8', transparent: true, opacity: 0.12, depthWrite: false, side: THREE.DoubleSide, blending: THREE.AdditiveBlending}));
+  haz.geometry.translate(0, -13, 0); haz.geometry.rotateZ(Math.PI / 2);
+  const giro = new THREE.Group(); giro.position.set(fx, S + 1 + 6.5, fz); giro.add(haz); g.add(giro);
+  // boyas
+  const boyas = [];
+  for (const [x, z] of [[-7, -3], [9, -5], [14, 4]]) {
+    const b = new THREE.Group(); b.position.set(x, S, z); g.add(b);
+    add(new THREE.CylinderGeometry(0.25, 0.35, 0.6, 12), new THREE.MeshStandardMaterial({color: '#a02018'}), 0, 0.2, 0, b);
+    add(new THREE.SphereGeometry(0.08, 8, 6), new THREE.MeshBasicMaterial({color: '#ff3a20'}), 0, 0.6, 0, b);
+    boyas.push(b);
+  }
+  const luna = new THREE.DirectionalLight('#b8c4ff', 0.7); luna.position.set(-8, 20, 10); escena.add(luna);
+  // bajo el agua en rayos X: lecho con capas y una cadena de ancla
+  const sub = new THREE.Group(); g.add(sub);
+  for (const [y, c] of [[F - 0.8, '#c8a070'], [F - 2.0, '#b08a60']]) {
+    const pts = [[-14, -8], [14, -8], [14, 8], [-14, 8], [-14, -8]].map(([x, z]) => new THREE.Vector3(x, y, z));
+    const ln = new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineDashedMaterial({color: c, dashSize: 0.25, gapSize: 0.18, transparent: true}));
+    ln.computeLineDistances(); sub.add(ln);
+  }
+  const materiales = []; sub.traverse(o => { if (o.isLine) materiales.push(o.material); });
+  return {
+    abrir(q) { materiales.forEach(m => { m.opacity = 0.75 * q; }); sub.visible = q > 0.001; },
+    animar(t) {
+      giro.rotation.y = t * 0.9;
+      boyas.forEach((b, i) => { b.position.y = S + 0.06 * Math.sin(t * 1.4 + i); b.rotation.z = 0.06 * Math.sin(t + i * 2); });
+    },
+  };
+}
