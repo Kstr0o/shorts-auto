@@ -12,6 +12,23 @@ from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
 
+def ya_programado(yt, publicar_a, titulo):
+    """Id de un video del canal con ese mismo titulo y programado a esa misma hora, o None. Evita subir dos veces el mismo video
+    cuando dos ejecuciones coinciden o una no pudo guardar el plan. Si el token no puede leer el canal (clips), no comprueba."""
+    import datetime as dt
+    try:
+        lista= yt.channels().list(part='contentDetails', mine=True).execute()['items'][0]['contentDetails']['relatedPlaylists']['uploads']
+        ids= [i['contentDetails']['videoId'] for i in yt.playlistItems().list(part='contentDetails', playlistId=lista, maxResults=50).execute().get('items', [])]
+        hora= dt.datetime.fromisoformat(publicar_a.replace('Z', '+00:00'))
+        for v in yt.videos().list(part='snippet,status', id=','.join(ids)).execute().get('items', []):
+            t= v['status'].get('publishAt')
+            if t and v['snippet']['title'] == titulo and abs((dt.datetime.fromisoformat(t.replace('Z', '+00:00')) - hora).total_seconds()) < 60:
+                return v['id']
+    except Exception as e:
+        print('no pude comprobar duplicados:', type(e).__name__)
+    return None
+
+
 def subir(mp4, meta_json, canal, publicar_a=None):
     """publicar_a: hora ISO en UTC (2026-11-13T14:00:00Z) para dejarlo programado; YouTube lo exige en privado hasta entonces."""
     meta= json.load(open(meta_json, encoding='utf-8'))
@@ -33,6 +50,11 @@ def subir(mp4, meta_json, canal, publicar_a=None):
     if publicar_a:
         cuerpo['status']['privacyStatus']= 'private'
         cuerpo['status']['publishAt']= publicar_a
+    if publicar_a:
+        previo= ya_programado(yt, publicar_a, cuerpo['snippet']['title'])
+        if previo:
+            print('YA ESTABA SUBIDO (mismo titulo y hora), no se repite:', 'https://youtube.com/shorts/' + previo)
+            return previo
     req= yt.videos().insert(part='snippet,status', body=cuerpo, media_body=MediaFileUpload(mp4, chunksize=-1, resumable=True))
     resp= None
     while resp is None:
