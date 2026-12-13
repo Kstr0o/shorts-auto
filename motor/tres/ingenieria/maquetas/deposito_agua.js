@@ -28,6 +28,22 @@ export function construir(K) {
   B.caja('fregadero_d', XC - 0.1, XC + 0.9, -0.4, 0.4, 0.5, 0.6, M.acero);
   B.cil('manometro_d', 0.18, 0.06, [XC - 0.6, -0.12, 1.25], [Math.PI / 2, 0, 0], M.blanco);
   const aguja = B.vacio('aguja_piv', [XC - 0.6, -0.16, 1.25]); hijo(aguja, B.caja('aguja_d', -0.01, 0.01, -0.005, 0.005, 0, 0.14, M.rojo));
+  // mas detalle: barandilla y escalera del deposito, caseta de la bomba, mas casas del pueblo con su ramal de tuberia
+  B.anillo('barandilla_d', RT + 0.25, 0.025, [XD, 0, ZT0 + 0.45], M.acero); B.anillo('pasarela_d', RT + 0.12, 0.12, [XD, 0, ZT0 - 0.02], M.acero_o);
+  for (let k = 0; k < 16; k++) { const a = k / 16 * 2 * Math.PI; B.cil(`balaustre_d${k}`, 0.015, 0.45, [XD + (RT + 0.25) * Math.cos(a), (RT + 0.25) * Math.sin(a), ZT0 + 0.22], [0, 0, 0], M.acero); }
+  for (const dy of [-0.18, 0.18]) B.caja(`escalera_l${dy}`, XD + 0.46, XD + 0.5, dy - 0.02, dy + 0.02, 0, ZT0, M.acero);
+  for (let z = 0.3; z < ZT0; z += 0.3) B.caja(`peldano_d${z.toFixed(1)}`, XD + 0.46, XD + 0.5, -0.18, 0.18, z, z + 0.03, M.acero);
+  B.carcasa(B.caja_hueca('caseta_bomba_d', XD + 0.55, XD + 1.5, -0.55, 0.55, 0, 0.8, 0.05, B.mat('caseta_d', [0.7, 0.68, 0.62], 0, 0.8)), 'hormigon');
+  B.cil('valvula_d', 0.12, 0.25, [XC - 0.6, 0, 0.3], [Math.PI / 2, 0, 0], M.rojo);
+  const FACH = [[0.95, 0.85, 0.7], [0.75, 0.82, 0.9], [0.9, 0.78, 0.78]];
+  [XC + 2.9, XC + 5.6, XC - 3.2].forEach((x, i) => {
+    const y = i === 2 ? 2.6 : 0;
+    B.carcasa(B.caja_hueca(`casa_v${i}`, x - 1.0, x + 1.0, y - 0.9, y + 0.9, 0, 1.7, 0.1, B.mat(`fachada_v${i}`, FACH[i], 0, 0.8)), 'escudo');
+    B.extruir(`tejado_v${i}`, [[x - 1.2, 1.7], [x + 1.2, 1.7], [x, 2.6]], 2.0, M.rojo, y - 1.0);
+    B.caja(`ventana_v${i}`, x - 0.35, x + 0.35, y - 0.92, y - 0.9, 0.8, 1.3, B.mat('ventana_luz', [1, 0.85, 0.55], 0, 0.4, [1, 0.8, 0.45], 1.2));
+    B.curva(`ramal_v${i}`, [[XC - 0.6, 0, -0.5], [x, y * 0.6, -0.5], [x, y, 0.6]], 0.06, M.acero_o, false);
+    B.caja(`grifo_v${i}`, x - 0.15, x + 0.15, y - 0.05, y + 0.05, 0.6, 0.68, M.acero);
+  });
   const sube = B.flujo('sube_d', [[XD + 1.0, 0, 0.3], [XD + 0.15, 0, 0.3], [XD + 0.15, 0, ZT0 + 0.3]], 14, M.aire, 0.08);
   const baja = B.flujo('baja_d', [[XD - 0.15, 0, ZT0 + 0.1], [XD - 0.15, 0, -0.5], [XC - 0.6, 0, -0.5], [XC - 0.6, 0, 0.9], [XC + 0.4, 0, 0.9], [XC + 0.4, 0, 0.6]], 26, M.aire, 0.08);
   const chorro = B.flujo('chorro_d', [[XC + 0.4, 0, 0.85], [XC + 0.4, 0, 0.6]], 6, M.agua, 0.05);
