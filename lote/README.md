@@ -201,6 +201,7 @@
 > - Comprobar: `python3 motor/literal.py episodios/ysiNNN.json` (sin IA) hasta **0 avisos**, igual que `ritmo.py`.
 >
 > **Y SI CON EL MOTOR 3D DE LOS LARGOS (decision del dueno 8/12, al ver la prueba: "me gusta mucho, hagamoslos asi"; desde el lote del 9/12):**
+> **13/12: `lote.py plan` YA NO PLANIFICA ningun Y si sin `largos3d/ysiNNN.json` ni campo `"blender"`** (se queda en la cola con un aviso). Un Y si sin 3D no sale.
 > TODOS los Y si de los dos Laboratorios que no vayan en Blender se escriben ademas en `largos3d/ysiNNN.json` (`motor/tres`, el motor de los
 > largos HSB: monigotes con volumen, sitios 3D, luz segun el animo y camara que se mueve). Si ese archivo existe, el lote hace el video en 3D
 > (`lote/render_3d.json`); el `episodios/ysiNNN.json` se sigue escribiendo igual (gancho, `literal.py`, `ritmo.py`, originalidad), pero el

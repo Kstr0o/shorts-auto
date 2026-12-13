@@ -188,6 +188,13 @@ def plan_largos(cfg, pl, ocup, margen, avisos):
     return nuevos
 
 
+def con_3d(ep):
+    if os.path.exists(os.path.join(D3, ep + '.json')):
+        return True
+    ruta = os.path.join(RAIZ, 'episodios', ep + '.json')
+    return os.path.exists(ruta) and 'blender' in json.load(open(ruta, encoding='utf-8'))
+
+
 def plan():
     cfg = cargar('config.json', None)
     cola = cargar('cola_auto.json', [])
@@ -245,7 +252,9 @@ def plan():
             for idi, h in (('ES', es), ('EN', en)):
                 if total + 1 > tope or any(abs(o - h) < margen for o in ocup[f'{canal}_{idi}']):
                     continue
-                ep = next((e for e in pendientes if e.startswith(serie) and idi in (idiomas_de(e) or [])), None)
+                # 13/12 (decision del dueno): ningun Y si sale en 2D. Solo entran los que tienen largos3d/<ep>.json o campo "blender";
+                # los demas se quedan en la cola sin planificar hasta que tengan su version 3D.
+                ep = next((e for e in pendientes if e.startswith(serie) and idi in (idiomas_de(e) or []) and con_3d(e)), None)
                 if ep is None:
                     continue
                 en3d = os.path.exists(os.path.join(D3, ep + '.json'))
@@ -291,6 +300,7 @@ def plan():
         total += len(horas)
         if not en3d:
             nuevos.append(ep)
+    avisos += [f'{e}: sin version 3D (largos3d/{e}.json o "blender"), no se planifica' for e in pendientes if e.startswith('ysi') and not con_3d(e)]
     guardar('plan.json', pl)
     guardar('render.json', nuevos)
     guardar('render_largos.json', [v for m, v in largos if m not in ('kaz', 'tres')])
