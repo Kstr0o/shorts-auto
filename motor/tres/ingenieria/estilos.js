@@ -7,7 +7,7 @@
 //            ladrillo y cartelas con letra de imprenta.
 // Cada estilo da materiales, como se abre la carcasa, luces, fondo y rotulos. La maqueta (tuneladora.js) no cambia.
 import * as THREE from 'three';
-import { ciudad } from './escenarios.js';
+import * as ESCENARIOS from './escenarios.js';
 import { RoomEnvironment } from '../node_modules/three/examples/jsm/environments/RoomEnvironment.js';
 
 const tex = (w, h, pinta, rep = 1) => {
@@ -153,7 +153,7 @@ function rayosx(renderer, escena) {
       if (tipo !== 'hormigon') { const lm = new THREE.LineBasicMaterial({color: G[tipo], transparent: true, opacity: 0, depthWrite: false}); o.add(new THREE.LineSegments(new THREE.EdgesGeometry(o.geometry, 25), lm)); lineas.push(lm); }
     },
     fantasmaMat: (c, k) => fantasma(c, k),
-    contexto(caja) { esc = ciudad(escena, this, caja); },
+    contexto(caja, nombre = 'ciudad') { esc = ESCENARIOS[nombre](escena, this, caja); },
     animar(t) { esc?.animar(t); },
     abrir(kk) {
       const q = suave(kk);
@@ -169,10 +169,10 @@ function rayosx(renderer, escena) {
       g.fillStyle = r; g.fillRect(0, 0, W, H);
       g.fillStyle = 'rgba(255,255,255,0.025)'; for (let y = 0; y < H; y += 6) g.fillRect(0, y, W, 2);
     },
-    marco(g, W, H, t) {   // linea de escaneo
+    marco(g, W, H, t) {   // linea de escaneo (pie: texto de abajo a la izquierda)
       const y = ((t * 0.22) % 1) * H; const gr = g.createLinearGradient(0, y - 90, 0, y); gr.addColorStop(0, 'rgba(255,178,46,0)'); gr.addColorStop(1, 'rgba(255,178,46,0.10)');
       g.fillStyle = gr; g.fillRect(0, y - 90, W, 90); g.fillStyle = 'rgba(255,178,46,0.35)'; g.fillRect(0, y, W, 2);
-      g.font = '500 26px "Grotesk"'; g.fillStyle = 'rgba(255,255,255,0.45)'; g.fillText('SCAN 07  ·  TBM  ·  Ø 3.0 m', 64, H - 64);
+      g.font = '500 26px "Grotesk"'; g.fillStyle = 'rgba(255,255,255,0.45)'; g.fillText(this.pie ?? 'A DEEPER LOOK', 64, H - 64);
     },
     gancho(g, W, H, txt, a) {
       g.globalAlpha = a; const fb = g.createLinearGradient(0, 180, 0, 470); fb.addColorStop(0, 'rgba(6,6,6,0)'); fb.addColorStop(0.35, 'rgba(6,6,6,0.82)'); fb.addColorStop(0.7, 'rgba(6,6,6,0.82)'); fb.addColorStop(1, 'rgba(6,6,6,0)'); g.fillStyle = fb; g.fillRect(0, 180, W, 290);
