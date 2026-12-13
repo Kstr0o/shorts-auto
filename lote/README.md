@@ -255,6 +255,12 @@
 >   `motor/blender/barrio.py`; nunca una gran obra en un barrio), camara sin cortes y la pieza de la llamada
 >   en naranja; `"cielo": "atardecer"` para variar; escenas con `"y_sub": 980`, subtitulo palabra a palabra en el centro). Solo las 61 maquetas de ingenieria (las de `_maqueta.py`, tabla en
 >   `motor/blender/LEEME.md`) mas `cerradura`, `bombilla` y `cremallera`. **Una maqueta solo una vez** (mira las ya usadas en `episodios/cut*.json`).
+> - **THREE.JS RAYOS X (decision del dueno 13/12, manda sobre lo de arriba):** si la maqueta ya esta portada a three.js
+>   (hay `motor/tres/ingenieria/maquetas/<maqueta>.js`), el episodio lleva `"blender": {"mecanismo": "<maqueta>", "motor": "tres", "estilo": "rayosx"}`
+>   (sin `cielo`) y escenas con `"y_sub": 1560`: carcasa en fantasma ambar, escenario de noche con sentido (ciudad, campo, rio) y la pieza de
+>   la llamada en ambar. Se pinta con Chromium en `blender3d.yml` en unos minutos. Las que aun no estan portadas siguen en Blender (barrio).
+>   Primero las portadas. Comprobar las llamadas con `HOJA=<segundos> node motor/tres/ingenieria/pintar.js episodios/cutNNN.json voz.json sal/`
+>   (voz.json de prueba: `{"escenas": [{"ini": 0, "fin": 5}, ...]}`) y mirar las hojas.
 > - **Forma "problema y arreglo" (decision del dueno 12/12, desde el lote del 15/12; cut001-cut014 llevan la antigua y no se tocan):**
 >   el espectador es quien lo disena: cada frase es un problema y su arreglo, y **lo que es solo se dice en la ULTIMA frase**.
 >   ~115-125 palabras (~45 s, frases cortas, datos ciertos, nada inventado). Todas las escenas con `"y_sub": 1560` y `destacar` en
