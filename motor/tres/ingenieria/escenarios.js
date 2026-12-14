@@ -404,3 +404,97 @@ export function via(escena, K, caja) {
     animar() {},
   };
 }
+
+// Taller mecanico (piezas de coche: frenos, diferencial, amortiguador, motor): el coche dentro de un taller con luz de
+// tubos, panel de herramientas sobre el banco, carro rojo, pila de neumaticos, estanteria de latas, elevador de dos
+// columnas, bidones y polvo flotando en la luz. Por la ventana alta se ve la noche. caja: {x0, x1, z0, z1, suelo, metro}
+// (metro = unidades por metro: U * ESCALA de la maqueta, 0.3 por defecto). Bajo el suelo, en rayos X: capas, canaleta y aire.
+function texPanel() {
+  const c = document.createElement('canvas'); c.width = 512; c.height = 256; const g = c.getContext('2d'), r = rnd(7);
+  g.fillStyle = '#a8865a'; g.fillRect(0, 0, 512, 256);
+  g.fillStyle = '#5a4630'; for (let y = 8; y < 256; y += 16) for (let x = 8; x < 512; x += 16) g.fillRect(x - 1.5, y - 1.5, 3, 3);
+  const COL = ['#c8ccd2', '#d23a2a', '#2a62c8', '#e8b21a', '#3a3a3e', '#3fa04a'];
+  for (let i = 0; i < 16; i++) {          // llaves fijas en fila
+    const x = 24 + i * 15, h = 40 + i * 3; g.fillStyle = COL[0]; g.fillRect(x, 20, 5, h); g.beginPath(); g.arc(x + 2.5, 20, 6, 0, 7); g.fill();
+  }
+  for (let i = 0; i < 6; i++) {           // martillos, destornilladores y alicates de colores
+    const x = 290 + i * 36, k = COL[1 + (i % 5)];
+    g.fillStyle = '#6a4a2a'; g.fillRect(x, 30, 6, 70); g.fillStyle = '#4a4a50'; g.fillRect(x - 10, 24, 26, 12);
+    g.fillStyle = k; g.fillRect(x + 1, 130, 6, 44); g.fillStyle = '#b8bcc4'; g.fillRect(x + 3, 174, 2, 40);
+  }
+  for (let i = 0; i < 5; i++) { g.strokeStyle = COL[1 + i]; g.lineWidth = 6; g.beginPath(); g.arc(50 + i * 48, 170, 18 + r() * 6, 0, 7); g.stroke(); }   // rollos de cable y mangueras
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t;
+}
+export function taller(escena, K, caja) {
+  const {x0, x1, z0, z1, suelo} = caja, S = caja.metro ?? 0.3, g = new THREE.Group(); escena.add(g);
+  const r = rnd(17), cx = (x0 + x1) / 2;
+  const add = (geo, m, x, y, z, p = g) => { const o = new THREE.Mesh(geo, m); o.position.set(x, y, z); o.castShadow = o.receiveShadow = true; p.add(o); return o; };
+  const B = (w, h, d) => new THREE.BoxGeometry(w * S, h * S, d * S);                  // cajas en metros
+  const P = (x, y, z) => [cx + x * S, suelo + y * S, z * S];
+  const mat = (color, rough = 0.6, metal = 0) => new THREE.MeshStandardMaterial({color, roughness: rough, metalness: metal});
+  // suelo de resina gris con lineas amarillas de la zona de trabajo
+  add(B(60, 0.05, 60), mat('#1e2024', 0.6, 0.05), ...P(0, -0.03, 0));
+  const am = new THREE.MeshBasicMaterial({color: '#e8b21a'});
+  for (const z of [-2.4, 2.4]) add(B(8, 0.01, 0.12), am, ...P(0, 0.003, z));
+  for (const x of [-4, 4]) add(B(0.12, 0.01, 4.8), am, ...P(x, 0.003, 0));
+  // paredes: zocalo azul, pared clara y ventana alta con la noche detras
+  const pared = mat('#4e4a44', 0.9), zocalo = mat('#2f5a86', 0.7);
+  add(B(40, 7, 0.3), pared, ...P(0, 3.5, -6)); add(B(40, 1.2, 0.32), zocalo, ...P(0, 0.6, -6));
+  add(B(0.3, 7, 30), pared, ...P(-10, 3.5, 6)); add(B(0.32, 1.2, 30), zocalo, ...P(-10, 0.6, 6));
+  add(B(14, 1.0, 0.34), new THREE.MeshBasicMaterial({color: '#1a2640'}), ...P(-1, 5.2, -6));
+  // panel de herramientas y banco de trabajo
+  add(B(6, 2.2, 0.05), new THREE.MeshStandardMaterial({map: texPanel(), roughness: 0.8}), ...P(2.5, 2.3, -5.8));
+  const madera = mat('#8a5a32', 0.7);
+  add(B(6, 0.08, 0.9), madera, ...P(2.5, 0.92, -5.3));
+  for (const x of [-0.3, 5.3]) for (const z of [-5.7, -4.95]) add(B(0.08, 0.9, 0.08), mat('#3a3a3e', 0.5, 0.6), ...P(x, 0.45, z));
+  add(B(0.5, 0.35, 0.35), mat('#2a62c8', 0.4, 0.3), ...P(0.5, 1.14, -5.3));      // tornillo de banco y caja de piezas
+  add(B(0.7, 0.25, 0.4), mat('#e8b21a', 0.5), ...P(4.2, 1.08, -5.3));
+  // carro de herramientas rojo con cajones
+  const rojo = mat('#b8261c', 0.35, 0.4); add(B(1.3, 1.05, 0.6), rojo, ...P(-2.2, 0.6, -5.3));
+  for (let k = 0; k < 5; k++) add(B(1.2, 0.02, 0.02), mat('#d8d8dc', 0.3, 0.9), ...P(-2.2, 0.25 + k * 0.18, -4.99));
+  // pilas de neumaticos y estanteria con latas junto a la pared izquierda
+  const goma = mat('#161618', 0.85);
+  for (const [x, z, n] of [[7.2, -4.9, 5], [8.0, -4.4, 3], [6.6, -3.9, 2]])
+    for (let k = 0; k < n; k++) { const t = add(new THREE.TorusGeometry(0.3 * S, 0.11 * S, 10, 24), goma, ...P(x, 0.11 + k * 0.22, z)); t.rotation.x = Math.PI / 2; }
+  const balda = mat('#5a5e66', 0.5, 0.6);
+  for (let k = 0; k < 3; k++) {
+    add(B(0.5, 0.04, 3), balda, ...P(-9.6, 0.6 + k * 0.7, 0));
+    for (let i = 0; i < 7; i++) add(new THREE.CylinderGeometry(0.09 * S, 0.09 * S, 0.28 * S, 12), mat(['#d23a2a', '#2a62c8', '#e8b21a', '#3fa04a'][(i + k) % 4], 0.4, 0.3), ...P(-9.6, 0.76 + k * 0.7, -1.2 + i * 0.4));
+  }
+  for (const z of [-1.5, 1.5]) add(B(0.06, 2.2, 0.06), balda, ...P(-9.35, 1.1, z));
+  // elevador de dos columnas (al lado, libre) y bidones
+  const azul = mat('#2a5aa8', 0.4, 0.5);
+  for (const z of [-1.7, 1.7]) { add(B(0.35, 4, 0.35), azul, ...P(9.5, 2, z)); add(B(1.6, 0.08, 0.15), mat('#e8b21a', 0.5, 0.4), ...P(8.9, 0.12, z)); }
+  add(B(0.3, 0.3, 3.8), azul, ...P(9.5, 4, 0));
+  for (const [x, z, c] of [[-4.0, -5.3, '#a8281c'], [-4.7, -5.4, '#2a4aa8'], [9.2, -5.2, '#3a3a3e']]) add(new THREE.CylinderGeometry(0.3 * S, 0.3 * S, 0.9 * S, 20), mat(c, 0.45, 0.4), ...P(x, 0.45, z));
+  // tubos de luz colgados y su luz
+  const tubo = new THREE.MeshBasicMaterial({color: '#fffaf0'});
+  for (const [x, z] of [[-3, -2], [3, -2], [-3, 2.5], [3, 2.5]]) {
+    add(B(2.4, 0.08, 0.2), tubo, ...P(x, 5.4, z));
+    const l = new THREE.PointLight('#ffe8c8', 0.6, 12 * S, 1.2); l.position.set(...P(x, 5.1, z)); g.add(l);
+  }
+  const foco = new THREE.SpotLight('#ffe0b8', 3, 20 * S, 0.7, 0.6, 1); foco.position.set(...P(-3, 6, 6)); foco.target.position.set(...P(0, 0, 0)); escena.add(foco, foco.target);
+  // polvo flotando en la luz (cada mota sigue una curva fija del tiempo: igual en todas las maquinas)
+  const N = 260, base = [], pos = new Float32Array(N * 3);
+  for (let i = 0; i < N; i++) base.push([(r() - 0.5) * 14, 0.4 + r() * 5, -5 + r() * 9, r() * 6.28]);
+  const motas = new THREE.Points(new THREE.BufferGeometry().setAttribute('position', new THREE.BufferAttribute(pos, 3)),
+    new THREE.PointsMaterial({color: '#ffe6b8', size: 0.035 * S, transparent: true, opacity: 0.55, depthWrite: false, blending: THREE.AdditiveBlending}));
+  g.add(motas);
+  // bajo el suelo en rayos X: capas de la solera, canaleta de desague y tubo de aire comprimido
+  const sub = new THREE.Group(); g.add(sub);
+  for (const [y, c] of [[-0.3, '#c8c0b0'], [-0.9, '#a89880'], [-1.8, '#8a7a6a']]) {
+    const pts = [[x0, z0], [x1, z0], [x1, z1], [x0, z1], [x0, z0]].map(([x, z]) => new THREE.Vector3(x, suelo + y * S, z));
+    const ln = new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineDashedMaterial({color: c, dashSize: 0.25 * S, gapSize: 0.18 * S, transparent: true}));
+    ln.computeLineDistances(); sub.add(ln);
+  }
+  const canal = new THREE.Mesh(new THREE.CylinderGeometry(0.15 * S, 0.15 * S, 16 * S, 16, 1, true).rotateZ(Math.PI / 2), K.fantasmaMat('#9fd0ff', 1.1)); canal.position.set(...P(0, -0.3, 3)); sub.add(canal);
+  const aire = new THREE.Mesh(new THREE.CylinderGeometry(0.05 * S, 0.05 * S, 16 * S, 10, 1, true).rotateZ(Math.PI / 2), K.fantasmaMat('#ffd27a', 1.6)); aire.position.set(...P(0, -0.2, -3.5)); sub.add(aire);
+  const materiales = []; sub.traverse(o => { if (o.material?.uniforms) materiales.push(o.material); if (o.isLine) materiales.push(o.material); });
+  return {
+    abrir(q) { materiales.forEach(m => { if (m.uniforms) m.uniforms.op.value = q; else m.opacity = 0.75 * q; }); sub.visible = q > 0.001; },
+    animar(t) {
+      base.forEach(([x, y, z, f], i) => { pos[i * 3] = cx + (x + 0.3 * Math.sin(t * 0.21 + f)) * S; pos[i * 3 + 1] = suelo + (y + 0.25 * Math.sin(t * 0.33 + f * 2)) * S; pos[i * 3 + 2] = (z + 0.3 * Math.cos(t * 0.17 + f)) * S; });
+      motas.geometry.attributes.position.needsUpdate = true;
+    },
+  };
+}
