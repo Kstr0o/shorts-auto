@@ -314,7 +314,7 @@
 > y todos los textos con la clave `es` en vez de `en` (`texto`, `destacar`, rotulos, `nombre`, `titulo`, `descripcion`, `tags`). Traduccion
 > natural en espanol neutro (no literal), unidades metricas, cifras escritas como se leen, ~115-125 palabras, mismo gancho con cifra y mismo
 > remate; la llamada usa las mismas palabras que dice la voz y el nombre solo sale en la ultima frase (`voz_pantalla.py` lo comprueba
-> tambien en espanol). Descripcion con `Fuentes:` (Wikipedia en espanol si existe) y `#Shorts #Ingenieria #ComoFunciona` + 2 del tema.
+> tambien en espanol). Descripcion sin enlaces ni `Fuentes:`, con `#Shorts #Ingenieria #ComoFunciona` + 2 del tema.
 > Pasa por la originalidad como cualquier otro. Va en `lote/cola_auto.json` justo despues de su version en ingles; "una maqueta solo una vez"
 > se cuenta por idioma. `config.json` (`series.cut`, `por_idioma`) lo pone en los huecos ES (18:00 y 21:00 Madrid, las mismas horas que el ingles).
 >
