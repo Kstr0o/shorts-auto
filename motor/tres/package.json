@@ -3,7 +3,10 @@
   "private": true,
   "description": "Motor 3D propio de los largos (three.js + Chromium sin GPU). Sin IA.",
   "dependencies": {
-    "three": "0.169.0",
-    "@fontsource/fredoka": "5.1.0"
+    "@fontsource/dm-serif-display": "^5.3.1",
+    "@fontsource/fredoka": "5.1.0",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/space-grotesk": "^5.3.1",
+    "three": "0.169.0"
   }
 }

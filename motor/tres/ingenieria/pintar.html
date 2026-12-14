@@ -1,0 +1,98 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Grotesk;font-weight:500;src:url(../node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-500-normal.woff2)}
+html,body{margin:0;background:#000;overflow:hidden}
+</style></head>
+<body>
+<script type="importmap">{"imports":{"three":"../node_modules/three/build/three.module.js"}}</script>
+<script type="module">
+// Pinta un episodio del canal de ingenieria con three.js en el estilo rayos X (lo llama pintar.js).
+// window.EP = episodio, window.VOZ = voz.json de montar.py (inicio y fin de cada escena). 30 fps, 1080x1920.
+// Igual que motor/blender/pintar.py: la accion de cada escena (b3d) mueve la maqueta y la camara; al cambiar de frase la camara
+// se desliza 0,9 s desde donde estaba; la pieza de la llamada de la frase se enciende en ambar.
+import * as THREE from 'three';
+import { ESTILOS } from './estilos.js';
+import { pose, abierta, despiece, suave } from './base.js';
+
+const W = 1080, H = 1920, FPS = 30, DESLIZA = 0.9;
+const EP = window.EP, VOZ = window.VOZ, nombre = EP.blender.mecanismo;
+const M = await import(`./maquetas/${nombre}.js`);
+const renderer = new THREE.WebGLRenderer({antialias: true, alpha: true, stencil: true, preserveDrawingBuffer: true});
+renderer.setSize(W, H); renderer.setPixelRatio(1); renderer.setClearColor(0x000000, 0);
+renderer.localClippingEnabled = true; renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.outputColorSpace = THREE.SRGBColorSpace; renderer.toneMapping = THREE.ACESFilmicToneMapping;
+const escena = new THREE.Scene();
+const K = ESTILOS.rayosx(renderer, escena);
+const inst = M.construir(K); escena.add(inst.grupo); K.final(inst.grupo);
+if (M.ESCALA) inst.grupo.scale.setScalar(M.ESCALA);
+if (M.ESCENARIO) K.contexto(M.CAJA, M.ESCENARIO, M.HORA);
+if (M.ESCALA && K.luz) { const [x, y, z] = M.CENTRO; K.luz.position.set(x * M.ESCALA, z * M.ESCALA, -y * M.ESCALA); K.luz.distance *= M.ESCALA; K.luz.intensity *= 0.25; }   // el brillo de dentro, a la escala de la maqueta
+const cam = new THREE.PerspectiveCamera(40, W / H, M.ESCALA ? 0.01 : 0.1, 300);
+const lienzo = document.createElement('canvas'); lienzo.width = W; lienzo.height = H; document.body.appendChild(lienzo);
+const g = lienzo.getContext('2d');
+await document.fonts.load('500 26px Grotesk');
+
+const ESC = VOZ.escenas, TOTAL = Math.floor(ESC.at(-1).fin * FPS);
+const accion = k => { const b = EP.escenas[k].b3d; return typeof b === 'string' ? b : b.accion; };
+const GUION = ESC.map((e, j) => ({a: accion(j), dur: e.fin - e.ini}));   // para giros continuos de una frase a otra
+const escenaDe = t => { let k = 0; ESC.forEach((e, i) => { if (t >= e.ini) k = i; }); return k; };
+const avance = (k, t) => Math.max(0, Math.min(1, (t - ESC[k].ini) / (ESC[k].fin - ESC[k].ini)));
+const llamadas = k => (EP.escenas[k].capas || []).filter(c => c.t === 'llamada').map(c => c.pieza);
+
+function estado(t) {     // camara y apertura en el segundo t, con el paso suave desde la frase anterior
+  const k = escenaDe(t), a = accion(k), p = avance(k, t);
+  let ps = pose(M, inst, a, p, t), ab = abierta(M, a, p);
+  const dt = t - ESC[k].ini;
+  if (k > 0 && dt < DESLIZA) {
+    const ka = k - 1, q = suave(dt / DESLIZA), pa = pose(M, inst, accion(ka), 1, ESC[ka].fin);
+    ps = {cam: pa.cam.lerp(ps.cam, q), mira: pa.mira.lerp(ps.mira, q), fov: pa.fov + (ps.fov - pa.fov) * q};
+    ab = abierta(M, accion(ka), 1) + (ab - abierta(M, accion(ka), 1)) * q;
+  }
+  return {k, a, p, ps, ab};
+}
+
+let resaltado = null, ultimo = -1;
+function poner(f) {       // maquetas SECUENCIAL (giros que aceleran y frenan): se recorren todos los fotogramas anteriores
+  if (M.SECUENCIAL) {
+    if (f <= ultimo) { inst.reiniciar(); ultimo = -1; }
+    for (let k = ultimo + 1; k < f; k++) { const s = estado(k / FPS); inst.animar(s.a, s.p, k / FPS, s.k, GUION); }
+    ultimo = f;
+  }
+  return colocar(f);
+}
+function colocar(f) {
+  const t = f / FPS, s = estado(t);
+  K.animar(t); K.abrir(s.ab);
+  inst.animar(s.a, s.p, t, s.k, GUION); despiece(inst, s.a, s.p);
+  const r = llamadas(s.k).map(n => inst.piezas[n]).find(Boolean) || null;
+  if (r !== resaltado) { if (resaltado) K.resaltar(resaltado, false); if (r) K.resaltar(r, true); resaltado = r; }
+  cam.position.copy(s.ps.cam); cam.lookAt(s.ps.mira); cam.fov = s.ps.fov; cam.updateProjectionMatrix();
+  inst.grupo.updateMatrixWorld(true);
+  return t;
+}
+
+window.total = TOTAL;
+window.avisos = [...new Set(EP.escenas.map((e, k) => accion(k)).filter(a => !M.ACCIONES.includes(a)).map(a => `accion desconocida: ${a}`)),
+  ...new Set(EP.escenas.flatMap((e, k) => llamadas(k)).filter(n => !inst.piezas[n]).map(n => `pieza desconocida: ${n}`))];
+window.pintar = f => {
+  const t = poner(f);
+  renderer.render(escena, cam);
+  g.clearRect(0, 0, W, H); K.fondo(g, W, H, t); g.drawImage(renderer.domElement, 0, 0); K.marco(g, W, H, t);
+  return lienzo.toDataURL('image/jpeg', 0.92);
+};
+// donde cae en pantalla cada pieza de las llamadas, en todos los fotogramas (centro de su caja), o null si se sale
+window.posiciones = () => {
+  const nombres = [...new Set(EP.escenas.flatMap((e, k) => llamadas(k)))], pos = Object.fromEntries(nombres.map(n => [n, []]));
+  const caja = new THREE.Box3(), c = new THREE.Vector3();
+  for (let f = 0; f < TOTAL; f++) {
+    poner(f);
+    for (const n of nombres) {
+      caja.setFromObject(inst.piezas[n]); caja.getCenter(c); c.project(cam);
+      pos[n].push(c.z < 1 && Math.abs(c.x) <= 1.1 && Math.abs(c.y) <= 1.1 ? [Math.round((c.x + 1) / 2 * W), Math.round((1 - c.y) / 2 * H)] : null);
+    }
+  }
+  return pos;
+};
+window.listo = true;
+</script></body></html>

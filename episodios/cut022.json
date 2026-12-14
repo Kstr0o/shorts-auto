@@ -1,0 +1,257 @@
+{
+ "n": 22,
+ "serie": "cut",
+ "idiomas": [
+  "en"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "en": "watermill"
+ },
+ "titulo": {
+  "en": "Bread for a village, no engine, no animals 🌾"
+ },
+ "descripcion": {
+  "en": "A watermill turns falling water into rotation with a water wheel, wooden gears change the axis to vertical, and the turning upper millstone grinds grain fed from a hopper. The Domesday Book of 1086 lists 5,624 mills in England, and the Roman complex at Barbegal had 16 wheels in a row.\n\nSources:\nhttps://en.wikipedia.org/wiki/Watermill\nhttps://en.wikipedia.org/wiki/Barbegal_aqueduct_and_mill\nhttps://en.wikipedia.org/wiki/Domesday_Book\n\n#Shorts #Engineering #HowItWorks #History #Mill"
+ },
+ "tags": {
+  "en": [
+   "how a watermill works",
+   "water wheel gears",
+   "millstone",
+   "medieval engineering"
+  ]
+ },
+ "originalidad": "X-ray watermill on a river at night: wheel, lantern gear, millstones, hopper; Barbegal and Domesday.",
+ "blender": {
+  "mecanismo": "molino_agua",
+  "motor": "tres",
+  "estilo": "rayosx"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "500 MOUTHS, NO ENGINE"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "Feed a village of 500 people bread every day, with no engine and no animals doing the work."
+   },
+   "destacar": {
+    "en": [
+     "doing"
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "en": "CATCH IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "rueda_agua",
+     "texto": {
+      "en": "Wheel"
+     },
+     "sub": {
+      "en": "turned by falling water"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "A channel drops river water onto a big wheel, and its weight turns it."
+   },
+   "destacar": {
+    "en": [
+     "Wheel"
+    ]
+   },
+   "b3d": "rueda"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "en": "TURN IT UP"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "linterna",
+     "texto": {
+      "en": "Wooden gears"
+     },
+     "sub": {
+      "en": "turn the motion upright"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "But the wheel spins on its side, so wooden gears turn that motion upright."
+   },
+   "destacar": {
+    "en": [
+     "gears"
+    ]
+   },
+   "b3d": "engranajes"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "en": "GRIND IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "piedra_volandera",
+     "texto": {
+      "en": "Top stone"
+     },
+     "sub": {
+      "en": "grinds the grain"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "An upright shaft spins a heavy top stone over a fixed one, crushing grain into flour."
+   },
+   "destacar": {
+    "en": [
+     "stone"
+    ]
+   },
+   "b3d": "piedras"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "en": "FEED IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "tolva",
+     "texto": {
+      "en": "Hopper"
+     },
+     "sub": {
+      "en": "feeds the grain"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "A hopper trickles grain into the hole in the middle, so it never runs dry."
+   },
+   "destacar": {
+    "en": [
+     "Hopper"
+    ]
+   },
+   "b3d": "funciona"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "en": "THE SCALE"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 5624,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": "",
+     "pie": {
+      "en": "IN ENGLAND, 1086"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "By 1086, England's Domesday Book already listed more than 5,600 of them."
+   },
+   "destacar": {
+    "en": [
+     "5,600"
+    ]
+   },
+   "b3d": "de_cerca"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "You just built a watermill, and at Barbegal in France the Romans chained sixteen of them down one hillside."
+   },
+   "destacar": {
+    "en": [
+     "watermill,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

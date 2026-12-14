@@ -1,0 +1,79 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Plex;font-weight:500;src:url(../node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-500-normal.woff2)}
+@font-face{font-family:Plex;font-weight:600;src:url(../node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-600-normal.woff2)}
+@font-face{font-family:Grotesk;font-weight:500;src:url(../node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-500-normal.woff2)}
+@font-face{font-family:Grotesk;font-weight:700;src:url(../node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-700-normal.woff2)}
+@font-face{font-family:Serif;font-weight:400;src:url(../node_modules/@fontsource/dm-serif-display/files/dm-serif-display-latin-400-normal.woff2)}
+@font-face{font-family:Serif;font-weight:400;font-style:italic;src:url(../node_modules/@fontsource/dm-serif-display/files/dm-serif-display-latin-400-italic.woff2)}
+html,body{margin:0;background:#000;overflow:hidden}
+</style></head>
+<body>
+<script type="importmap">{"imports":{"three":"../node_modules/three/build/three.module.js"}}</script>
+<script type="module">
+// Muestra de estilo del canal de ingenieria: ?estilo=plano|rayosx|museo. 9 s en vertical con la tuneladora:
+// gancho con la maqueta cerrada, se abre, capitulo 1 (rueda de corte) y capitulo 2 (anillos).
+import * as THREE from 'three';
+import { construir, XF } from './tuneladora.js';
+import { ESTILOS } from './estilos.js';
+
+const W = 1080, H = 1920;
+const q = new URLSearchParams(location.search), nombre = q.get('estilo') || 'plano';
+const renderer = new THREE.WebGLRenderer({antialias: true, alpha: true, stencil: true, preserveDrawingBuffer: true});
+renderer.setSize(W, H); renderer.setPixelRatio(1); renderer.setClearColor(0x000000, 0);
+renderer.localClippingEnabled = true; renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.outputColorSpace = THREE.SRGBColorSpace; renderer.toneMapping = nombre === 'plano' ? THREE.NoToneMapping : THREE.ACESFilmicToneMapping;
+const escena = new THREE.Scene();
+const K = ESTILOS[nombre](renderer, escena);
+const T = construir(K); escena.add(T.grupo); K.final(T.grupo); K.contexto?.({x0: -9, x1: 6, z0: -3.5, z1: 3.5, suelo: 3.12});
+const cam = new THREE.PerspectiveCamera(42, W / H, 0.1, 200);
+const lienzo = document.createElement('canvas'); lienzo.width = W; lienzo.height = H; document.body.appendChild(lienzo);
+const g = lienzo.getContext('2d');
+await document.fonts.load('600 40px Plex'); await document.fonts.load('500 40px Plex'); await document.fonts.load('700 40px Grotesk'); await document.fonts.load('500 40px Grotesk'); await document.fonts.load('400 40px Serif'); await document.fonts.load('italic 400 40px Serif');
+
+const suave = t => { t = Math.max(0, Math.min(1, t)); return t * t * (3 - 2 * t); };
+const V = (x, y, z) => new THREE.Vector3(x, y, z);
+// planos de camara: [segundo, posicion, a donde mira, fov]. Entre dos planos la camara se desliza.
+const CAMS = [
+  [0.0, V(-19.5, 10.5, 19.5), V(-1.5, -0.6, 0), 42],
+  [1.6, V(-17.5, 9.5, 17.5), V(-1.5, -0.6, 0), 42],
+  [2.8, V(-14, 7.5, 15), V(-1.2, -0.5, 0), 42],
+  [3.6, V(XF + 5.5, 1.8, 6.5), V(XF - 0.5, -0.2, -0.3), 42],
+  [5.6, V(XF + 5.0, 1.6, 6.0), V(XF - 0.5, -0.2, -0.3), 42],
+  [6.4, V(0.8, 2.4, 10), V(-2.6, -0.2, 0), 42],
+  [9.0, V(0.2, 2.0, 9.2), V(-2.6, -0.2, 0), 42],
+];
+function camara(t) {
+  let i = 0; while (i < CAMS.length - 2 && t > CAMS[i + 1][0]) i++;
+  const [t0, p0, m0, f0] = CAMS[i], [t1, p1, m1, f1] = CAMS[i + 1], k = suave((t - t0) / (t1 - t0));
+  cam.position.lerpVectors(p0, p1, k); cam.lookAt(m0.clone().lerp(m1, k)); cam.fov = f0 + (f1 - f0) * k; cam.updateProjectionMatrix();
+}
+const aparece = (t, a, b, f = 0.3) => Math.min(suave((t - a) / f), suave((b - t) / f));
+const pantalla = (o, dy = 0) => { const p = new THREE.Vector3(); o.getWorldPosition(p); p.y += dy; p.project(cam); return [(p.x + 1) / 2 * W, (1 - p.y) / 2 * H]; };
+
+let resaltado = null;
+function resaltar(o) { if (resaltado === o) return; if (resaltado) K.resaltar(resaltado, false); if (o) K.resaltar(o, true); resaltado = o; }
+
+window.duracion = 9;
+window.pintar = t => {
+  K.abrir((t - 1.6) / 1.2);
+  K.animar?.(t);
+  T.animar(t, {gira: t > 2.2, tierra: t > 2.6, empuje: (t - 7.6) / 1.0, monta: Math.max(0, (t - 5.9) / 1.8)});
+  resaltar(t > 3.6 && t < 5.9 ? T.P.cabeza : t > 6.6 ? T.P.anillo : null);
+  camara(t);
+  renderer.render(escena, cam);
+  g.clearRect(0, 0, W, H); K.fondo(g, W, H, t); g.drawImage(renderer.domElement, 0, 0); K.marco(g, W, H, t);
+  if (t < 2.4) K.gancho(g, W, H, 'IT LINES THE TUNNEL AS IT DIGS', aparece(t, 0, 2.4, 0.25));
+  if (t > 3.4 && t < 6.2) {
+    K.capitulo(g, W, H, 1, 5, 'THE CUTTER HEAD', aparece(t, 3.4, 6.2));
+    const [x, y] = pantalla(T.P.cabeza); K.llamada(g, W, H, x, y, 'Cutter head', 'grinds the rock', 'izq', nombre === 'rayosx' ? 1560 : 1250, aparece(t, 3.8, 6.0), t);
+  }
+  if (t > 6.2) {
+    K.capitulo(g, W, H, 2, 5, 'THE RINGS', aparece(t, 6.2, 9.4));
+    const [x, y] = pantalla(T.P.anillo, -1.35); K.llamada(g, W, H, x, y, 'Concrete ring', 'lines the tunnel', 'izq', 1450, aparece(t, 6.6, 9.4), t);
+  }
+  return lienzo.toDataURL('image/jpeg', 0.92);
+};
+window.listo = true;
+</script></body></html>

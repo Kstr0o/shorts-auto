@@ -1,0 +1,257 @@
+{
+ "n": 23,
+ "serie": "cut",
+ "idiomas": [
+  "en"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "en": "Archimedes screw"
+ },
+ "titulo": {
+  "en": "Lifting a river 5 metres with one spiral 🌀"
+ },
+ "descripcion": {
+  "en": "An Archimedes screw is a helical blade inside a tilted tube: each turn traps a pocket of water and lifts it one step until it spills out at the top. It dates from the 3rd century BC and is still used for drainage, and run in reverse it works as a small hydroelectric turbine.\n\nSources:\nhttps://en.wikipedia.org/wiki/Archimedes%27_screw\nhttps://en.wikipedia.org/wiki/Archimedean_screw_turbine\n\n#Shorts #Engineering #HowItWorks #Archimedes #History"
+ },
+ "tags": {
+  "en": [
+   "archimedes screw",
+   "how to lift water without a pump",
+   "ancient engineering",
+   "screw pump"
+  ]
+ },
+ "originalidad": "X-ray Archimedes screw in the fields at sunset: spiral blade, pockets of water, tube, channel.",
+ "blender": {
+  "mecanismo": "tornillo_arquimedes",
+  "motor": "tres",
+  "estilo": "rayosx"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "5 M UP, NO PUMP"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "Your fields sit 5 metres above the river, and without water your crops will dry out."
+   },
+   "destacar": {
+    "en": [
+     "crops"
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "en": "WRAP IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "rosca_a",
+     "texto": {
+      "en": "Spiral blade"
+     },
+     "sub": {
+      "en": "wrapped round a shaft"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Wrap a spiral blade around a long tilted shaft, dip the bottom end in the river, and start turning it."
+   },
+   "destacar": {
+    "en": [
+     "blade"
+    ]
+   },
+   "b3d": "de_cerca"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "en": "SCOOP IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "bolsa0",
+     "texto": {
+      "en": "Pocket of water"
+     },
+     "sub": {
+      "en": "scooped every turn"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Each turn, the low end scoops up a pocket of water."
+   },
+   "destacar": {
+    "en": [
+     "water"
+    ]
+   },
+   "b3d": "abajo"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "en": "CARRY IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "tubo_t",
+     "texto": {
+      "en": "Tube"
+     },
+     "sub": {
+      "en": "keeps it trapped"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Inside a tube, every turn lifts that pocket one step higher, like climbing stairs."
+   },
+   "destacar": {
+    "en": [
+     "Tube"
+    ]
+   },
+   "b3d": "bolsas"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "en": "POUR IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "canal_t",
+     "texto": {
+      "en": "Channel"
+     },
+     "sub": {
+      "en": "feeds the fields"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "At the top, it spills into a channel that carries it all the way to your fields."
+   },
+   "destacar": {
+    "en": [
+     "Channel"
+    ]
+   },
+   "b3d": "sale_arriba"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "en": "THE SCALE"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 2200,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": " yrs",
+     "pie": {
+      "en": "AND STILL IN USE"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "This trick is over 2,200 years old, and it still drains farmland today."
+   },
+   "destacar": {
+    "en": [
+     "today."
+    ]
+   },
+   "b3d": "funciona"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "You just built an Archimedes screw, and today the same spiral runs backwards in rivers to make electricity."
+   },
+   "destacar": {
+    "en": [
+     "screw,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

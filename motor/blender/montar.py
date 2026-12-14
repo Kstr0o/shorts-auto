@@ -17,6 +17,8 @@ from PIL import Image
 
 ROTULOS = ('cartel', 'chip', 'contador', 'texto', 'llamada', 'capitulo')
 POS = {}   # pos.json de pintar.py: {pieza: [[x, y] o None por fotograma]}
+COLOR = {'acento': lab.col('turquesa'), 'tarjeta': '#0c1838', 'borde': '#0a1230', 'sub': 'gris'}   # estilo rayos X (three.js): ambar
+RAYOSX = {'acento': '#ffb22e', 'tarjeta': '#120d08', 'borde': '#140e08', 'sub': '#ffb22e'}
 
 
 def llamada(c, p, n, idioma):
@@ -37,16 +39,16 @@ def llamada(c, p, n, idioma):
     ex, ey = bx + (px - bx) * k, by + (py - by) * k
     r = 9 + 3 * math.sin(n / 6)
     s = (f'<line x1="{bx:.0f}" y1="{by:.0f}" x2="{ex:.0f}" y2="{ey:.0f}" stroke="#ffffff" stroke-width="4" opacity="0.9"/>'
-         f'<line x1="{bx:.0f}" y1="{by:.0f}" x2="{ex:.0f}" y2="{ey:.0f}" stroke="{lab.col("turquesa")}" stroke-width="2"/>')
+         f'<line x1="{bx:.0f}" y1="{by:.0f}" x2="{ex:.0f}" y2="{ey:.0f}" stroke="{COLOR["acento"]}" stroke-width="2"/>')
     if k > 0.98:
-        s += (f'<circle cx="{px}" cy="{py}" r="{r + 10:.1f}" fill="none" stroke="{lab.col("turquesa")}" stroke-width="4" opacity="0.8"/>'
+        s += (f'<circle cx="{px}" cy="{py}" r="{r + 10:.1f}" fill="none" stroke="{COLOR["acento"]}" stroke-width="4" opacity="0.8"/>'
               f'<circle cx="{px}" cy="{py}" r="{r - 2:.1f}" fill="#ffffff"/>')
     s += (f'<g opacity="{min(1, k * 1.6):.2f}"><rect x="{x0:.0f}" y="{y - al / 2:.0f}" width="{an:.0f}" height="{al:.0f}" rx="22" '
-          f'fill="#0c1838" fill-opacity="0.88" stroke="{lab.col("turquesa")}" stroke-width="4"/>')
+          f'fill="{COLOR["tarjeta"]}" fill-opacity="0.88" stroke="{COLOR["acento"]}" stroke-width="4"/>')
     ty = y - al / 2 + tam * 1.05
     s += lab._txt(x0 + 32, ty, c['texto'], tam, 'blanco', ancla='start')
     if sub:
-        s += lab._txt(x0 + 32, ty + tam * 0.78, sub, tam * 0.58, 'gris', ancla='start', peso=600)
+        s += lab._txt(x0 + 32, ty + tam * 0.78, sub, tam * 0.58, COLOR['sub'], ancla='start', peso=600)
     return s + '</g>'
 
 
@@ -60,9 +62,9 @@ def capitulo(c, p, n, idioma):
         llena = ancho * (1 if j < i else lab.suave(p / 0.15) if j == i else 0)
         s += f'<rect x="{x:.0f}" y="{y}" width="{ancho}" height="12" rx="6" fill="#ffffff" fill-opacity="0.25"/>'
         if llena:
-            s += f'<rect x="{x:.0f}" y="{y}" width="{llena:.0f}" height="12" rx="6" fill="{lab.col("turquesa")}"/>'
+            s += f'<rect x="{x:.0f}" y="{y}" width="{llena:.0f}" height="12" rx="6" fill="{COLOR["acento"]}"/>'
         x += ancho + hueco
-    return s + lab._txt(540, y + 78, f'{i} · {c["texto"]}', c.get('tam', 52), 'blanco', borde='#0a1230')
+    return s + lab._txt(540, y + 78, f'{i} · {c["texto"]}', c.get('tam', 52), 'blanco', borde=COLOR['borde'])
 SINTES = ('sintetizar_continuo', 'sintetizar_qwen', 'sintetizar_supertonic', 'sintetizar_chatter')
 
 
@@ -108,6 +110,8 @@ def modo_voz(ep, idi, d):
 
 def modo_video(ep, idi, d, fr, salida):
     g = json.load(open(os.path.join(d, 'voz.json')))
+    if json.load(open(ep, encoding='utf-8')).get('blender', {}).get('estilo') == 'rayosx':
+        COLOR.update(RAYOSX)
 
     def repetir(textos, idioma, wav_out, *a):
         shutil.copy(os.path.join(d, 'continuo.wav'), wav_out)

@@ -1,0 +1,257 @@
+{
+ "n": 15,
+ "serie": "cut",
+ "idiomas": [
+  "en"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "en": "tunnel boring machine"
+ },
+ "titulo": {
+  "en": "A 17-metre steel wheel that chews under cities 🚇"
+ },
+ "descripcion": {
+  "en": "A tunnel boring machine grinds rock with a rotating cutter head, sends the spoil back on a screw conveyor, pushes itself forward with hydraulic jacks and lines the tunnel with concrete rings as it goes. Seattle's Bertha had a 17.5 m cutter head.\n\nSources:\nhttps://en.wikipedia.org/wiki/Tunnel_boring_machine\nhttps://en.wikipedia.org/wiki/Bertha_(tunnel_boring_machine)\nhttps://en.wikipedia.org/wiki/Tunnelling_shield\n\n#Shorts #Engineering #HowItWorks #Tunnel #Construction"
+ },
+ "tags": {
+  "en": [
+   "tunnel boring machine",
+   "how tunnels are dug",
+   "tbm cutter head",
+   "tunnel construction"
+  ]
+ },
+ "originalidad": "X-ray cutaway of a TBM under a city at night: cutter head, screw conveyor, thrust jacks, segment rings; 17.5 m Bertha.",
+ "blender": {
+  "mecanismo": "tuneladora",
+  "motor": "tres",
+  "estilo": "rayosx"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "10 KM UNDER A CITY"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "You need a 10-kilometre tunnel under a busy city, and the street above can't sink even a centimetre."
+   },
+   "destacar": {
+    "en": [
+     "centimetre."
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "en": "CUT IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "cabeza_t",
+     "texto": {
+      "en": "Cutter head"
+     },
+     "sub": {
+      "en": "grinds the rock"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Rock is too hard to dig by hand, so a spinning cutter head grinds it away with hard steel discs."
+   },
+   "destacar": {
+    "en": [
+     "head"
+    ]
+   },
+   "b3d": "cabeza"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "en": "CLEAR IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "tornillo_t",
+     "texto": {
+      "en": "Screw"
+     },
+     "sub": {
+      "en": "carries the soil out"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "The crushed rock piles up at the front, so a long screw carries it back to a conveyor belt."
+   },
+   "destacar": {
+    "en": [
+     "Screw"
+    ]
+   },
+   "b3d": "tornillo"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "en": "PUSH IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "gato_t",
+     "texto": {
+      "en": "Hydraulic jacks"
+     },
+     "sub": {
+      "en": "push it forward"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "To move forward, hydraulic jacks push the whole machine off the tunnel it already built."
+   },
+   "destacar": {
+    "en": [
+     "jacks"
+    ]
+   },
+   "b3d": "gatos"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "en": "LINE IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "anillo_t",
+     "texto": {
+      "en": "Concrete ring"
+     },
+     "sub": {
+      "en": "stops a collapse"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "But fresh tunnel can collapse, so an arm bolts concrete segments into a ring right away."
+   },
+   "destacar": {
+    "en": [
+     "ring"
+    ]
+   },
+   "b3d": "anillos"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "en": "THE SCALE"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 17.5,
+      "fin": 0.6
+     },
+     "dec": 1,
+     "suf": " m",
+     "pie": {
+      "en": "SEATTLE'S CUTTER HEAD"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "Seattle's machine had a cutter head seventeen and a half metres wide, taller than a five-storey building."
+   },
+   "destacar": {
+    "en": [
+     "building."
+    ]
+   },
+   "b3d": "de_cerca"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "You just built a tunnel boring machine, and the first tunnelling shield, used under the Thames in 1825, copied a shipworm boring through wood."
+   },
+   "destacar": {
+    "en": [
+     "machine,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

@@ -1,0 +1,257 @@
+{
+ "n": 20,
+ "serie": "cut",
+ "idiomas": [
+  "en"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "en": "bascule bridge"
+ },
+ "titulo": {
+  "en": "Two 1,000-tonne leaves that let a ship through 🌉"
+ },
+ "descripcion": {
+  "en": "A bascule bridge splits the deck into leaves that pivot upwards. Counterweights inside the piers balance each leaf, so a small motor and pinion can raise it. Tower Bridge's bascules each weigh over 1,000 tonnes and lift around 800 times a year; in 1952 a bus jumped the opening gap.\n\nSources:\nhttps://en.wikipedia.org/wiki/Bascule_bridge\nhttps://en.wikipedia.org/wiki/Tower_Bridge\n\n#Shorts #Engineering #HowItWorks #Bridge #TowerBridge"
+ },
+ "tags": {
+  "en": [
+   "bascule bridge",
+   "tower bridge how it opens",
+   "drawbridge counterweight",
+   "bridge engineering"
+  ]
+ },
+ "originalidad": "X-ray bascule bridge over a city river: two leaves, counterweights in piers, pinion drive, ship passing.",
+ "blender": {
+  "mecanismo": "puente_levadizo",
+  "motor": "tres",
+  "estilo": "rayosx"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "40 M MAST VS ROAD"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "A vessel 40 metres tall must pass your road over the river, and thousands of cars cross it every day."
+   },
+   "destacar": {
+    "en": [
+     "every"
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "en": "SPLIT IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "tablero_i",
+     "texto": {
+      "en": "Two leaves"
+     },
+     "sub": {
+      "en": "swing up"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Split the road into two leaves that swing up like a pair of doors."
+   },
+   "destacar": {
+    "en": [
+     "leaves"
+    ]
+   },
+   "b3d": "sube"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "en": "BALANCE IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "contrapeso_i",
+     "texto": {
+      "en": "Counterweight"
+     },
+     "sub": {
+      "en": "inside the pier"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "In London each leaf weighs over 1,000 tonnes, so a counterweight inside the pier balances it."
+   },
+   "destacar": {
+    "en": [
+     "Counterweight"
+    ]
+   },
+   "b3d": "contrapeso"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "en": "DRIVE IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "pinon_i",
+     "texto": {
+      "en": "Pinion"
+     },
+     "sub": {
+      "en": "a small motor turns it"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Once balanced, a small motor turning a pinion on a toothed arc can raise it."
+   },
+   "destacar": {
+    "en": [
+     "Pinion"
+    ]
+   },
+   "b3d": "motor"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "en": "LET IT PASS"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "barco_p",
+     "texto": {
+      "en": "Ship"
+     },
+     "sub": {
+      "en": "sails through"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "The ship sails through the gap, and then the leaves come back down."
+   },
+   "destacar": {
+    "en": [
+     "Ship"
+    ]
+   },
+   "b3d": "barco"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "en": "THE SCALE"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 800,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": "",
+     "pie": {
+      "en": "LIFTS A YEAR, TOWER BRIDGE"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "London's Tower Bridge lifts its leaves around 800 times a year."
+   },
+   "destacar": {
+    "en": [
+     "times"
+    ]
+   },
+   "b3d": "de_cerca"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "You just built a bascule bridge, and in 1952 a London bus jumped the gap when it began to open under it."
+   },
+   "destacar": {
+    "en": [
+     "bridge,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

@@ -1,0 +1,257 @@
+{
+ "n": 19,
+ "serie": "cut",
+ "idiomas": [
+  "en"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "en": "water tower"
+ },
+ "titulo": {
+  "en": "The tank that adds 1 bar every 10 metres 🚰"
+ },
+ "descripcion": {
+  "en": "A water tower stores water high above the town: pumps fill it when demand is low and gravity supplies homes at the morning peak. Every 10 m of height gives about 1 bar (0.98 bar) of pressure. Large towers hold around a million gallons, and New York still has thousands of wooden rooftop tanks.\n\nSources:\nhttps://en.wikipedia.org/wiki/Water_tower\nhttps://en.wikipedia.org/wiki/Hydrostatic_pressure\nhttps://en.wikipedia.org/wiki/Water_towers_in_New_York_City\n\n#Shorts #Engineering #HowItWorks #Water #CivilEngineering"
+ },
+ "tags": {
+  "en": [
+   "water tower",
+   "how water pressure works",
+   "why water towers exist",
+   "city water supply"
+  ]
+ },
+ "originalidad": "X-ray water tower next to a house in a city: night pumping, gravity flow, 1 bar per 10 m gauge.",
+ "blender": {
+  "mecanismo": "deposito_agua",
+  "motor": "tres",
+  "estilo": "rayosx"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "7 A.M. RUSH"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "Your whole town turns on the shower at 7 a.m., and every single tap still has to gush, not dribble."
+   },
+   "destacar": {
+    "en": [
+     "dribble."
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "en": "STORE IT HIGH"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "deposito_d",
+     "texto": {
+      "en": "Tank"
+     },
+     "sub": {
+      "en": "stores it up high"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "No machine can keep up with that rush, so you store water in a tank high above the town."
+   },
+   "destacar": {
+    "en": [
+     "Tank"
+    ]
+   },
+   "b3d": "deposito"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "en": "FILL AT NIGHT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "bomba_d",
+     "texto": {
+      "en": "Pump"
+     },
+     "sub": {
+      "en": "fills it at night"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "At night, when nobody needs much, a pump quietly fills it back up."
+   },
+   "destacar": {
+    "en": [
+     "Pump"
+    ]
+   },
+   "b3d": "bombea"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "en": "LET IT FALL"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "tuberia_d",
+     "texto": {
+      "en": "Pipes"
+     },
+     "sub": {
+      "en": "gravity does the work"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "In the morning, gravity pushes it down the pipes to every home, with no pump running."
+   },
+   "destacar": {
+    "en": [
+     "Pipes"
+    ]
+   },
+   "b3d": "baja"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "en": "FEEL IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "manometro_d",
+     "texto": {
+      "en": "Pressure"
+     },
+     "sub": {
+      "en": "1 bar per 10 m"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Every 10 metres of height adds about one bar of pressure at your tap."
+   },
+   "destacar": {
+    "en": [
+     "Pressure"
+    ]
+   },
+   "b3d": "presion"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "en": "THE SCALE"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 1000000,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": " gal",
+     "pie": {
+      "en": "IN ONE LARGE TANK"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "A large one holds around a million gallons, ready for the morning rush."
+   },
+   "destacar": {
+    "en": [
+     "morning"
+    ]
+   },
+   "b3d": "de_cerca"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "You just built a water tower, and in New York thousands of them still sit on rooftops, made of wood."
+   },
+   "destacar": {
+    "en": [
+     "tower,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

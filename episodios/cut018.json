@@ -1,0 +1,257 @@
+{
+ "n": 18,
+ "serie": "cut",
+ "idiomas": [
+  "en"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "en": "tower crane"
+ },
+ "titulo": {
+  "en": "10 tonnes, 60 metres up, one thin steel mast 🏗️"
+ },
+ "descripcion": {
+  "en": "A tower crane lifts with a hoist drum, moves the hook along the jib with a trolley, keeps its balance with concrete counterweights and turns on a slewing ring. The Kroll K-10000 can lift up to 120 tonnes. Hans Liebherr built the first mobile tower crane in 1949.\n\nSources:\nhttps://en.wikipedia.org/wiki/Tower_crane\nhttps://en.wikipedia.org/wiki/Kroll_K-10000\nhttps://en.wikipedia.org/wiki/Liebherr_Group\n\n#Shorts #Engineering #HowItWorks #Crane #Construction"
+ },
+ "tags": {
+  "en": [
+   "tower crane",
+   "how cranes lift",
+   "crane counterweight",
+   "construction engineering"
+  ]
+ },
+ "originalidad": "X-ray tower crane on a city building site at night: hoist drum, trolley, counterweight, slewing ring.",
+ "blender": {
+  "mecanismo": "grua",
+  "motor": "tres",
+  "estilo": "rayosx"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "10 T, 60 M UP"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "You must lift 10 tonnes to the top of a 60-metre building, hanging from one thin steel mast that must never tip over."
+   },
+   "destacar": {
+    "en": [
+     "never"
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "en": "LIFT IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "tambor",
+     "texto": {
+      "en": "Drum"
+     },
+     "sub": {
+      "en": "winds the cable"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "A motor winds the steel cable onto a drum, and the load slowly rises."
+   },
+   "destacar": {
+    "en": [
+     "Drum"
+    ]
+   },
+   "b3d": "sube"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "en": "REACH OUT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "carro",
+     "texto": {
+      "en": "Trolley"
+     },
+     "sub": {
+      "en": "runs along the arm"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "To place it anywhere, a trolley rolls the hook out along the long arm."
+   },
+   "destacar": {
+    "en": [
+     "Trolley"
+    ]
+   },
+   "b3d": "carro"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "en": "BALANCE IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "contrapeso",
+     "texto": {
+      "en": "Concrete blocks"
+     },
+     "sub": {
+      "en": "balance the arm"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "That long arm wants to tip everything over, so concrete blocks on the short arm balance it."
+   },
+   "destacar": {
+    "en": [
+     "blocks"
+    ]
+   },
+   "b3d": "contrapeso"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "en": "TURN IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "corona",
+     "texto": {
+      "en": "Slewing ring"
+     },
+     "sub": {
+      "en": "spins the whole top"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "And a slewing ring lets the whole top spin around the mast."
+   },
+   "destacar": {
+    "en": [
+     "ring"
+    ]
+   },
+   "b3d": "gira_grua"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "en": "THE SCALE"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 120,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": " t",
+     "pie": {
+      "en": "KROLL K-10000"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "The biggest of these machines can lift 120 tonnes, about as much as a blue whale."
+   },
+   "destacar": {
+    "en": [
+     "whale."
+    ]
+   },
+   "b3d": "de_cerca"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "You just built a tower crane, and the first mobile one was made in 1949 by Hans Liebherr to help rebuild post-war Germany."
+   },
+   "destacar": {
+    "en": [
+     "crane,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

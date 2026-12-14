@@ -128,13 +128,19 @@ jobs:
         with:
           name: b3dvoz-${{ matrix.tr.id }}
           path: voz
+      - name: Motor (Blender o three.js)
+        id: m
+        run: |
+          # "blender": {"motor": "tres"} = canal de ingenieria en three.js (motor/tres/ingenieria): sin Blender, con Chromium
+          echo "tres=$(python3 -c "import json;print(str(json.load(open('episodios/${{ matrix.tr.id }}.json',encoding='utf-8'))['blender'].get('motor')=='tres').lower())")" >> "$GITHUB_OUTPUT"
       - uses: actions/cache/restore@v4
+        if: steps.m.outputs.tres != 'true'
         id: cache
         with:
           path: blender
           key: blender-5.3.1-linux
       - name: Blender (solo si no estaba en la cache)
-        if: steps.cache.outputs.cache-hit != 'true'
+        if: steps.m.outputs.tres != 'true' && steps.cache.outputs.cache-hit != 'true'
         run: |
           sleep $(( (${{ matrix.tr.t }} % 8) * 20 ))   # escalonado para no bajarlo todas a la vez
           for i in 1 2 3 4 5 6; do
@@ -145,7 +151,17 @@ jobs:
             sleep $((i * 30))
           done
           tar -xJf b.tar.xz && rm b.tar.xz && mv blender-*-linux-x64 blender
+      - name: Pintar trozo ${{ matrix.tr.t }} con three.js
+        if: steps.m.outputs.tres == 'true'
+        env:
+          TROZO: ${{ matrix.tr.t }}/${{ env.TROZOS }}
+        run: |
+          (cd motor/tres && npm i --no-audit --no-fund && npm i --no-save --no-audit --no-fund playwright@1.49.1 && npx playwright install --with-deps chromium) > /dev/null
+          ini=$(date +%s)
+          node motor/tres/ingenieria/pintar.js episodios/${{ matrix.tr.id }}.json voz/voz.json fr
+          echo "${{ matrix.tr.id }} trozo ${{ matrix.tr.t }} (three.js): $(ls fr/f_*.jpg | wc -l) fotogramas en $(( $(date +%s) - ini )) s" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Pintar trozo ${{ matrix.tr.t }}
+        if: steps.m.outputs.tres != 'true'
         env:
           MOTOR3D: cycles
           TROZO: ${{ matrix.tr.t }}/${{ env.TROZOS }}
