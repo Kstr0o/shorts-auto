@@ -1,0 +1,257 @@
+{
+ "n": 34,
+ "serie": "cut",
+ "idiomas": [
+  "es"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "es": "puente basculante"
+ },
+ "titulo": {
+  "es": "Dos hojas de 1000 toneladas que dejan pasar un barco 🌉"
+ },
+ "descripcion": {
+  "es": "Un puente basculante divide el tablero en hojas que giran hacia arriba. Unos contrapesos dentro de las pilas equilibran cada hoja, así que basta un motor pequeño con un piñón para levantarla. Cada hoja del Tower Bridge pesa más de 1000 toneladas y se levanta unas 800 veces al año; en 1952 un autobús saltó el hueco al abrirse.\n\nFuentes:\nhttps://en.wikipedia.org/wiki/Bascule_bridge\nhttps://en.wikipedia.org/wiki/Tower_Bridge\n\n#Shorts #Ingenieria #ComoFunciona #Puentes #Londres"
+ },
+ "tags": {
+  "es": [
+   "puente basculante",
+   "cómo se abre el tower bridge",
+   "puente levadizo contrapeso",
+   "ingeniería de puentes"
+  ]
+ },
+ "originalidad": "X-ray bascule bridge over a city river: two leaves, counterweights in piers, pinion drive, ship passing. (version en espanol de cut020)",
+ "blender": {
+  "mecanismo": "puente_levadizo",
+  "motor": "tres",
+  "estilo": "rayosx"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "MÁSTIL DE 40 M VS CARRETERA"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Una embarcación de 40 metros de alto tiene que cruzar tu carretera sobre el río, y miles de coches pasan por ella cada día."
+   },
+   "destacar": {
+    "es": [
+     "cada"
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "es": "PÁRTELA"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "tablero_i",
+     "texto": {
+      "es": "Dos hojas"
+     },
+     "sub": {
+      "es": "se levantan"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Parte la carretera en dos hojas que se levantan como un par de puertas."
+   },
+   "destacar": {
+    "es": [
+     "hojas"
+    ]
+   },
+   "b3d": "sube"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "es": "EQUILÍBRALA"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "contrapeso_i",
+     "texto": {
+      "es": "Contrapeso"
+     },
+     "sub": {
+      "es": "dentro de la pila"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "En Londres cada hoja pesa más de 1000 toneladas, así que un contrapeso dentro de la pila la equilibra."
+   },
+   "destacar": {
+    "es": [
+     "contrapeso"
+    ]
+   },
+   "b3d": "contrapeso"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "es": "MUÉVELA"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "pinon_i",
+     "texto": {
+      "es": "Piñón"
+     },
+     "sub": {
+      "es": "lo gira un motor pequeño"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Ya equilibrada, basta un motor pequeño que gira un piñón sobre un arco dentado para levantarla."
+   },
+   "destacar": {
+    "es": [
+     "piñón"
+    ]
+   },
+   "b3d": "motor"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "es": "DÉJALO PASAR"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "barco_p",
+     "texto": {
+      "es": "Barco"
+     },
+     "sub": {
+      "es": "pasa por el hueco"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "El barco pasa por el hueco, y luego las hojas vuelven a bajar."
+   },
+   "destacar": {
+    "es": [
+     "barco"
+    ]
+   },
+   "b3d": "barco"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "es": "LA ESCALA"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 800,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": "",
+     "pie": {
+      "es": "VECES AL AÑO, TOWER BRIDGE"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "El Tower Bridge de Londres levanta sus hojas unas 800 veces al año."
+   },
+   "destacar": {
+    "es": [
+     "veces"
+    ]
+   },
+   "b3d": "de_cerca"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "es": "Acabas de construir un puente basculante, y en 1952 un autobús de Londres saltó el hueco cuando empezó a abrirse bajo sus ruedas."
+   },
+   "destacar": {
+    "es": [
+     "basculante,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

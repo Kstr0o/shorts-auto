@@ -1,0 +1,257 @@
+{
+ "n": 33,
+ "serie": "cut",
+ "idiomas": [
+  "es"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "es": "torre de agua"
+ },
+ "titulo": {
+  "es": "El depósito que suma 1 bar cada 10 metros 🚰"
+ },
+ "descripcion": {
+  "es": "Una torre de agua guarda el agua muy por encima del pueblo: las bombas la llenan cuando se gasta poco y la gravedad abastece las casas en la hora punta de la mañana. Cada 10 m de altura dan cerca de 1 bar (0,98 bar) de presión. Las grandes guardan unos 3,8 millones de litros, y Nueva York aún tiene miles de depósitos de madera en sus azoteas.\n\nFuentes:\nhttps://en.wikipedia.org/wiki/Water_tower\nhttps://en.wikipedia.org/wiki/Hydrostatic_pressure\nhttps://en.wikipedia.org/wiki/Water_towers_in_New_York_City\n\n#Shorts #Ingenieria #ComoFunciona #Agua #IngenieriaCivil"
+ },
+ "tags": {
+  "es": [
+   "torre de agua",
+   "depósito elevado",
+   "cómo funciona la presión del agua",
+   "abastecimiento de agua"
+  ]
+ },
+ "originalidad": "X-ray water tower next to a house in a city: night pumping, gravity flow, 1 bar per 10 m gauge. (version en espanol de cut019)",
+ "blender": {
+  "mecanismo": "deposito_agua",
+  "motor": "tres",
+  "estilo": "rayosx"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "LA HORA PUNTA DE LAS 7"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Todo tu pueblo abre la ducha a las 7 de la mañana, y cada grifo tiene que salir a chorro, no gota a gota."
+   },
+   "destacar": {
+    "es": [
+     "gota."
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "es": "GUÁRDALA ARRIBA"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "deposito_d",
+     "texto": {
+      "es": "Depósito"
+     },
+     "sub": {
+      "es": "la guarda en alto"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Ninguna máquina aguanta esa avalancha, así que guardas el agua en un depósito muy por encima del pueblo."
+   },
+   "destacar": {
+    "es": [
+     "depósito"
+    ]
+   },
+   "b3d": "deposito"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "es": "LLÉNALO DE NOCHE"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "bomba_d",
+     "texto": {
+      "es": "Bomba"
+     },
+     "sub": {
+      "es": "lo llena de noche"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Por la noche, cuando casi nadie gasta, una bomba lo vuelve a llenar sin hacer ruido."
+   },
+   "destacar": {
+    "es": [
+     "bomba"
+    ]
+   },
+   "b3d": "bombea"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "es": "DÉJALA CAER"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "tuberia_d",
+     "texto": {
+      "es": "Tuberías"
+     },
+     "sub": {
+      "es": "la gravedad hace el trabajo"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Por la mañana, la gravedad la empuja por las tuberías hasta cada casa, sin ninguna bomba en marcha."
+   },
+   "destacar": {
+    "es": [
+     "tuberías"
+    ]
+   },
+   "b3d": "baja"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "es": "NÓTALA"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "manometro_d",
+     "texto": {
+      "es": "Presión"
+     },
+     "sub": {
+      "es": "1 bar cada 10 m"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Cada 10 metros de altura suman más o menos un bar de presión en tu grifo."
+   },
+   "destacar": {
+    "es": [
+     "presión"
+    ]
+   },
+   "b3d": "presion"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "es": "LA ESCALA"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 3800000,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": " L",
+     "pie": {
+      "es": "EN UN DEPÓSITO GRANDE"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Uno grande guarda casi cuatro millones de litros, listos para la hora punta."
+   },
+   "destacar": {
+    "es": [
+     "punta."
+    ]
+   },
+   "b3d": "de_cerca"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "es": "Acabas de construir una torre de agua, y en Nueva York miles de ellas siguen en las azoteas, hechas de madera."
+   },
+   "destacar": {
+    "es": [
+     "agua,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

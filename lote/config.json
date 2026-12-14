@@ -47,18 +47,19 @@
    "desde_dia": 3,
    "huecos": [
     {
-     "es": "13:00",
-     "en": "17:30",
+     "es": "18:00",
+     "en": "18:00",
      "en_dia_mas": 0
     },
     {
-     "es": "20:30",
-     "en": "23:30",
+     "es": "21:00",
+     "en": "21:00",
      "en_dia_mas": 0
     }
    ],
    "por_idioma": true,
-   "_nota_por_idioma": "Desde el 14/12 (pedido del dueno): ES = Ingenieria a Fondo (@IngenieriaAFondo3D, token YT_TOKEN_PODCASTS_ES en la rama podcasts-nube), EN = A Deeper Look Into Engineering. Cada episodio cut declara \"idiomas\": [\"es\"] o [\"en\"] y ocupa solo el hueco de su idioma; el ES es la version en espanol de un EN (misma maqueta)."
+   "_nota_por_idioma": "Desde el 14/12 (pedido del dueno): ES = Ingenieria a Fondo (@IngenieriaAFondo3D, token YT_TOKEN_PODCASTS_ES en la rama podcasts-nube), EN = A Deeper Look Into Engineering. Cada episodio cut declara \"idiomas\": [\"es\"] o [\"en\"] y ocupa solo el hueco de su idioma; el ES es la version en espanol de un EN (misma maqueta).",
+   "_nota_horas": "Horas pedidas por el dueno 14/12: los dos canales (ES e EN) a las 18:00 y a las 21:00 Madrid."
   }
  },
  "horizonte_dias": 7,

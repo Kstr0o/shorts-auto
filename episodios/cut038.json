@@ -1,0 +1,250 @@
+{
+ "n": 38,
+ "serie": "cut",
+ "idiomas": [
+  "es"
+ ],
+ "subtitulos": "pop",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "titulo": {
+  "es": "El ancla que hace el tictac de los relojes antiguos ⏰"
+ },
+ "descripcion": {
+  "es": "Un reloj de péndulo guarda la energía en un muelle con cuerda. El péndulo oscila a un ritmo constante, y el ancla deja avanzar la rueda de escape un diente en cada oscilación, dándole al péndulo un pequeño empujón cada vez. Un tren de engranajes frena esos pasos para mover las agujas.\n\nFuentes:\nhttps://es.wikipedia.org/wiki/Reloj_de_péndulo\nhttps://en.wikipedia.org/wiki/Anchor_escapement\n\n#Shorts #Ingenieria #ComoFunciona #Relojes #Mecanismos"
+ },
+ "tags": {
+  "es": [
+   "cómo funciona un reloj de péndulo",
+   "escape de áncora",
+   "reloj mecánico",
+   "ingeniería cotidiana"
+  ]
+ },
+ "originalidad": "X-ray pendulum clock at the top of a city clock tower: mainspring, pendulum, anchor escapement, gear train (remake of cut013). (version en espanol de cut026)",
+ "blender": {
+  "mecanismo": "reloj_mecanico",
+  "motor": "tres",
+  "estilo": "rayosx"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "CÓMO FUNCIONA UN RELOJ DE PÉNDULO"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Este reloj no tiene pila ni chip, pero da la hora durante días. Vamos a mirar dentro."
+   },
+   "destacar": {
+    "es": [
+     "pila"
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "es": "ENERGÍA"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "barrilete",
+     "texto": {
+      "es": "Muelle"
+     },
+     "sub": {
+      "es": "guarda la energía"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "La energía sale de un muelle con cuerda. Si lo dejaras suelto, haría girar todos los engranajes de golpe."
+   },
+   "destacar": {
+    "es": [
+     "muelle"
+    ]
+   },
+   "b3d": "por_dentro"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "es": "PÉNDULO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "pendulo",
+     "texto": {
+      "es": "Péndulo"
+     },
+     "sub": {
+      "es": "siempre el mismo vaivén"
+     },
+     "lado": "der",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "El péndulo lo impide. Cada oscilación dura casi exactamente lo mismo."
+   },
+   "destacar": {
+    "es": [
+     "mismo."
+    ]
+   },
+   "b3d": "pendulo"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "es": "ESCAPE"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "ancla",
+     "texto": {
+      "es": "Ancla"
+     },
+     "sub": {
+      "es": "suelta un diente"
+     },
+     "lado": "izq",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Arriba, un ancla se balancea con él. En cada oscilación, deja avanzar la rueda un solo diente. Ese es el tictac."
+   },
+   "destacar": {
+    "es": [
+     "tictac."
+    ]
+   },
+   "b3d": "escape"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "es": "ENGRANAJES"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "rueda_centro",
+     "texto": {
+      "es": "Tren de engranajes"
+     },
+     "sub": {
+      "es": "lo frena"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Luego, un tren de engranajes convierte esos pasitos en el giro lento de las agujas."
+   },
+   "destacar": {
+    "es": [
+     "agujas."
+    ]
+   },
+   "b3d": "engranajes"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "es": "EL EMPUJE"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "rueda_escape",
+     "texto": {
+      "es": "Rueda de escape"
+     },
+     "sub": {
+      "es": "da un empujoncito"
+     },
+     "lado": "izq",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Cada diente de la rueda de escape también le da al péndulo un empujoncito, así que nunca deja de oscilar."
+   },
+   "destacar": {
+    "es": [
+     "empujoncito,"
+    ]
+   },
+   "b3d": "funciona"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "es": "Un muelle para la energía, un péndulo para el ritmo. Eso es un reloj."
+   },
+   "destacar": {
+    "es": [
+     "ritmo."
+    ]
+   },
+   "b3d": "agujas"
+  }
+ ]
+}

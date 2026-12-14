@@ -1,0 +1,257 @@
+{
+ "n": 35,
+ "serie": "cut",
+ "idiomas": [
+  "es"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "es": "panel solar"
+ },
+ "titulo": {
+  "es": "1000 vatios por metro cuadrado y ni una pieza que se mueva ☀️"
+ },
+ "descripcion": {
+  "es": "Un panel solar está hecho de células de silicio con una capa N y una capa P. La luz libera electrones en la unión, y los cables los llevan por un circuito como corriente. El sol aporta unos 1000 W por metro cuadrado y los buenos módulos convierten cerca del 22 %. Edmond Becquerel descubrió el efecto fotovoltaico en 1839, con 19 años.\n\nFuentes:\nhttps://es.wikipedia.org/wiki/Panel_solar\nhttps://es.wikipedia.org/wiki/Efecto_fotovoltaico\nhttps://en.wikipedia.org/wiki/Edmond_Becquerel\n\n#Shorts #Ingenieria #ComoFunciona #EnergiaSolar #Energia"
+ },
+ "tags": {
+  "es": [
+   "cómo funcionan los paneles solares",
+   "célula fotovoltaica",
+   "célula solar por dentro",
+   "energía solar"
+  ]
+ },
+ "originalidad": "X-ray solar panel in a field at sunset: N and P layers, freed electrons, wires, cloud dimming. (version en espanol de cut021)",
+ "blender": {
+  "mecanismo": "panel_solar",
+  "motor": "tres",
+  "estilo": "rayosx"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "1000 W, NADA SE MUEVE"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Cada metro cuadrado de suelo soleado recibe unos 1000 vatios. Conviértelos en electricidad sin una sola pieza que se mueva."
+   },
+   "destacar": {
+    "es": [
+     "mueva."
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "es": "CÁPTALA"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "celulas",
+     "texto": {
+      "es": "Células de silicio"
+     },
+     "sub": {
+      "es": "captan la luz"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "La luz cae sobre finas células de silicio, cada una hecha de dos capas pegadas."
+   },
+   "destacar": {
+    "es": [
+     "células"
+    ]
+   },
+   "b3d": "celula"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "es": "SEPÁRALOS"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "capa_n",
+     "texto": {
+      "es": "Electrones de sobra"
+     },
+     "sub": {
+      "es": "la capa N"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Una capa tiene electrones de sobra, a la otra le faltan, y la luz los suelta a través de la frontera."
+   },
+   "destacar": {
+    "es": [
+     "electrones"
+    ]
+   },
+   "b3d": "celula"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "es": "RECÓGELA"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "caja_conexion",
+     "texto": {
+      "es": "Cables"
+     },
+     "sub": {
+      "es": "recogen la corriente"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Unos cables finos recogen esos electrones y los mandan por un circuito, y ese flujo es la corriente."
+   },
+   "destacar": {
+    "es": [
+     "cables"
+    ]
+   },
+   "b3d": "corriente"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "es": "MIRA EL CIELO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "sol",
+     "texto": {
+      "es": "Sol"
+     },
+     "sub": {
+      "es": "menos luz, menos energía"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Cuando una nube tapa el sol, se mueven menos electrones, y la bombilla se apaga poco a poco."
+   },
+   "destacar": {
+    "es": [
+     "sol,"
+    ]
+   },
+   "b3d": "nube"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "es": "LA ESCALA"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 22,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": " %",
+     "pie": {
+      "es": "DE LA LUZ EN ELECTRICIDAD"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Los mejores módulos para casa convierten en electricidad cerca del 22 por ciento de esa luz."
+   },
+   "destacar": {
+    "es": [
+     "luz."
+    ]
+   },
+   "b3d": "funciona"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "es": "Acabas de construir un panel solar, y el efecto que lo hace funcionar lo descubrió en 1839 un chico de 19 años, Edmond Becquerel."
+   },
+   "destacar": {
+    "es": [
+     "solar,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

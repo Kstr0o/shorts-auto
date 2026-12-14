@@ -1,0 +1,257 @@
+{
+ "n": 30,
+ "serie": "cut",
+ "idiomas": [
+  "es"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "es": "amortiguador de masa"
+ },
+ "titulo": {
+  "es": "La bola de 660 toneladas que frena un rascacielos 🏙️"
+ },
+ "descripcion": {
+  "es": "Un amortiguador de masa sintonizada es una gran masa colgada cerca de la cima de un edificio alto. Cuando el viento empuja la torre hacia un lado, la masa oscila hacia el otro y unos amortiguadores hidráulicos absorben la energía. La bola de acero del Taipei 101 pesa 660 toneladas y cuelga entre los pisos 87 y 92.\n\nFuentes:\nhttps://en.wikipedia.org/wiki/Tuned_mass_damper\nhttps://es.wikipedia.org/wiki/Taipei_101\n\n#Shorts #Ingenieria #ComoFunciona #Rascacielos #Arquitectura"
+ },
+ "tags": {
+  "es": [
+   "amortiguador de masa sintonizada",
+   "taipei 101",
+   "por qué no se mueven los rascacielos",
+   "ingeniería de rascacielos"
+  ]
+ },
+ "originalidad": "X-ray cutaway of a city skyscraper: the hanging 660-tonne ball, cables and pistons fighting the wind. (version en espanol de cut016)",
+ "blender": {
+  "mecanismo": "amortiguador_masa",
+  "motor": "tres",
+  "estilo": "rayosx"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "TORRE DE 508 M VS TIFÓN"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Tu torre de 508 metros se balancea con los tifones, y la gente de los pisos altos empieza a marearse."
+   },
+   "destacar": {
+    "es": [
+     "marearse."
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "es": "EL EMPUJE"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "torre_a",
+     "texto": {
+      "es": "Viento"
+     },
+     "sub": {
+      "es": "lo empuja de lado"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "El viento empuja todo el edificio de lado, y una estructura más rígida costaría una fortuna."
+   },
+   "destacar": {
+    "es": [
+     "viento"
+    ]
+   },
+   "b3d": "viento"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "es": "CUÉLGALA"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "bola_a",
+     "texto": {
+      "es": "Bola de acero"
+     },
+     "sub": {
+      "es": "se mueve al revés"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Así que, cerca de la cima, cuelgas una bola de acero gigante que siempre se mueve al revés."
+   },
+   "destacar": {
+    "es": [
+     "bola"
+    ]
+   },
+   "b3d": "bola"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "es": "DÉJALA OSCILAR"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "cable_a",
+     "texto": {
+      "es": "Cables"
+     },
+     "sub": {
+      "es": "la dejan oscilar"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Unos cables gruesos la dejan oscilar, y cuando el edificio se inclina a la izquierda, la bola tira de él a la derecha."
+   },
+   "destacar": {
+    "es": [
+     "cables"
+    ]
+   },
+   "b3d": "funciona"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "es": "FRÉNALA"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "piston_a",
+     "texto": {
+      "es": "Pistones"
+     },
+     "sub": {
+      "es": "frenan el movimiento"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Pero una bola suelta oscilaría siempre, así que unos pistones enormes frenan su movimiento como la suspensión de un coche."
+   },
+   "destacar": {
+    "es": [
+     "pistones"
+    ]
+   },
+   "b3d": "pistones"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "es": "LA ESCALA"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 660,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": " t",
+     "pie": {
+      "es": "LA BOLA DEL TAIPEI 101"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "En Taipéi, esa bola pesa 660 toneladas y cuelga entre los pisos 87 y 92."
+   },
+   "destacar": {
+    "es": [
+     "pisos"
+    ]
+   },
+   "b3d": "de_cerca"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "es": "Acabas de construir un amortiguador de masa, y es tan famoso que tiene sus propias mascotas de dibujos animados."
+   },
+   "destacar": {
+    "es": [
+     "masa,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

@@ -315,7 +315,7 @@
 > remate; la llamada usa las mismas palabras que dice la voz y el nombre solo sale en la ultima frase (`voz_pantalla.py` lo comprueba
 > tambien en espanol). Descripcion con `Fuentes:` (Wikipedia en espanol si existe) y `#Shorts #Ingenieria #ComoFunciona` + 2 del tema.
 > Pasa por la originalidad como cualquier otro. Va en `lote/cola_auto.json` justo despues de su version en ingles; "una maqueta solo una vez"
-> se cuenta por idioma. `config.json` (`series.cut`, `por_idioma`) lo pone en los huecos ES (13:00 y 20:30 Madrid).
+> se cuenta por idioma. `config.json` (`series.cut`, `por_idioma`) lo pone en los huecos ES (18:00 y 21:00 Madrid, las mismas horas que el ingles).
 >
 > **Broke Toons (Toni):** cada escena con la pose, el sitio y el objeto de lo que pasa en la frase (Toni comiendo, pagando, mirando el movil
 > con la factura...), no Toni de pie hablando delante de un fondo.

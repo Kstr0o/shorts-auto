@@ -1,0 +1,257 @@
+{
+ "n": 32,
+ "serie": "cut",
+ "idiomas": [
+  "es"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "es": "grúa torre"
+ },
+ "titulo": {
+  "es": "10 toneladas a 60 metros, colgando de un mástil fino 🏗️"
+ },
+ "descripcion": {
+  "es": "Una grúa torre levanta la carga con un tambor que enrolla el cable, mueve el gancho a lo largo de la pluma con un carro, se equilibra con contrapesos de hormigón y gira sobre una corona. La Kroll K-10000 puede levantar hasta 120 toneladas. Hans Liebherr construyó la primera grúa torre móvil en 1949.\n\nFuentes:\nhttps://en.wikipedia.org/wiki/Tower_crane\nhttps://en.wikipedia.org/wiki/Kroll_K-10000\nhttps://en.wikipedia.org/wiki/Liebherr_Group\n\n#Shorts #Ingenieria #ComoFunciona #Gruas #Construccion"
+ },
+ "tags": {
+  "es": [
+   "grúa torre",
+   "cómo levanta una grúa",
+   "contrapeso de grúa",
+   "ingeniería de construcción"
+  ]
+ },
+ "originalidad": "X-ray tower crane on a city building site at night: hoist drum, trolley, counterweight, slewing ring. (version en espanol de cut018)",
+ "blender": {
+  "mecanismo": "grua",
+  "motor": "tres",
+  "estilo": "rayosx"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "10 T A 60 M"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Tienes que subir 10 toneladas a lo alto de un edificio de 60 metros, colgadas de un fino mástil de acero que nunca puede volcar."
+   },
+   "destacar": {
+    "es": [
+     "nunca"
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "es": "SÚBELA"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "tambor",
+     "texto": {
+      "es": "Tambor"
+     },
+     "sub": {
+      "es": "enrolla el cable"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Un motor enrolla el cable de acero en un tambor, y la carga sube despacio."
+   },
+   "destacar": {
+    "es": [
+     "tambor,"
+    ]
+   },
+   "b3d": "sube"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "es": "LLÉVALA"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "carro",
+     "texto": {
+      "es": "Carro"
+     },
+     "sub": {
+      "es": "corre por el brazo"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Para dejarla en cualquier sitio, un carro lleva el gancho a lo largo del brazo."
+   },
+   "destacar": {
+    "es": [
+     "carro"
+    ]
+   },
+   "b3d": "carro"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "es": "EQUILÍBRALA"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "contrapeso",
+     "texto": {
+      "es": "Bloques de hormigón"
+     },
+     "sub": {
+      "es": "equilibran el brazo"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Ese brazo largo quiere volcarlo todo, así que unos bloques de hormigón en el brazo corto lo equilibran."
+   },
+   "destacar": {
+    "es": [
+     "bloques"
+    ]
+   },
+   "b3d": "contrapeso"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "es": "GÍRALA"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "corona",
+     "texto": {
+      "es": "Corona de giro"
+     },
+     "sub": {
+      "es": "gira toda la parte alta"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Y una corona de giro deja que toda la parte de arriba gire alrededor del mástil."
+   },
+   "destacar": {
+    "es": [
+     "corona"
+    ]
+   },
+   "b3d": "gira_grua"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "es": "LA ESCALA"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 120,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": " t",
+     "pie": {
+      "es": "KROLL K-10000"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Las más grandes de estas máquinas levantan 120 toneladas, más o menos lo que pesa una ballena azul."
+   },
+   "destacar": {
+    "es": [
+     "azul."
+    ]
+   },
+   "b3d": "de_cerca"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "es": "Acabas de construir una grúa torre, y la primera móvil la hizo Hans Liebherr en 1949 para ayudar a reconstruir Alemania tras la guerra."
+   },
+   "destacar": {
+    "es": [
+     "torre,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}
