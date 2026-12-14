@@ -257,9 +257,15 @@
 >   `motor/blender/LEEME.md`) mas `cerradura`, `bombilla` y `cremallera`. **Una maqueta solo una vez** (mira las ya usadas en `episodios/cut*.json`).
 > - **THREE.JS RAYOS X (decision del dueno 13/12, manda sobre lo de arriba):** si la maqueta ya esta portada a three.js
 >   (hay `motor/tres/ingenieria/maquetas/<maqueta>.js`), el episodio lleva `"blender": {"mecanismo": "<maqueta>", "motor": "tres", "estilo": "rayosx"}`
->   (sin `cielo`) y escenas con `"y_sub": 1560`: carcasa en fantasma ambar, escenario de noche con sentido (ciudad, campo, rio) y la pieza de
->   la llamada en ambar. Se pinta con Chromium en `blender3d.yml` en unos minutos. Las que aun no estan portadas siguen en Blender (barrio).
->   Primero las portadas. Comprobar las llamadas con `HOJA=<segundos> node motor/tres/ingenieria/pintar.js episodios/cutNNN.json voz.json sal/`
+>   (sin `cielo`) y escenas con `"y_sub": 1560`: carcasa en fantasma ambar, escenario de noche con sentido (`ESCENARIO` de la maqueta:
+>   ciudad, campo, rio, mar, aeropuerto, via) y la pieza de la llamada en ambar. Se pinta con Chromium en `blender3d.yml` en unos minutos.
+>   Las que aun no estan portadas siguen en Blender (barrio). Primero las portadas, y entre ellas **primero las de transporte y las maquinas
+>   grandes con mucho mecanismo moviendose** (decision del dueno 14/12: sus favoritas son aerogenerador, tuneladora y reloj; pidio trenes,
+>   vias, aviones y coche): `turbina_avion`, `tren_aterrizaje`, `cambio_agujas`, `freno_disco`, `diferencial`, `amortiguador`, `motor_coche`.
+>   Maquetas nuevas en three.js (decision del dueno 14/12): **cada pieza de un color distinto** para distinguirla (nada todo blanco o ambar),
+>   muy detalladas y con efectos (chispas, fluidos, humo, brillos, movimiento continuo); lo que cambia de una frase a otra (giros, agujas,
+>   recogida) se calcula una vez para todo el guion (`integrar` de `base.js` o una tabla), nunca con estado entre fotogramas (el render va
+>   en 20 maquinas y saltaria). El canal admite **como mucho ~8 subidas al dia** (14/12 YouTube corto con "exceeded the number of videos"). Comprobar las llamadas con `HOJA=<segundos> node motor/tres/ingenieria/pintar.js episodios/cutNNN.json voz.json sal/`
 >   (voz.json de prueba: `{"escenas": [{"ini": 0, "fin": 5}, ...]}`) y mirar las hojas.
 > - **Forma "problema y arreglo" (decision del dueno 12/12, desde el lote del 15/12; cut001-cut014 llevan la antigua y no se tocan):**
 >   el espectador es quien lo disena: cada frase es un problema y su arreglo, y **lo que es solo se dice en la ULTIMA frase**.
