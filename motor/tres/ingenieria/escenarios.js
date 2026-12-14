@@ -342,3 +342,65 @@ export function aeropuerto(escena, K, caja) {
     animar(t) { coche.position.x = ((t * 3) % 80) - 40; rot.visible = Math.sin(t * 12) > 0; baliza.visible = Math.sin(t * 3) > -0.2; },
   };
 }
+
+// Via de tren en el campo de noche (cambio de agujas, bogie, frenos de tren): la via va a lo largo de X en z = 0 y la pone
+// la maqueta; aqui van el terraplen, los postes de catenaria con su hilo, una estacion al fondo con un tren parado,
+// arboles, valla y pueblo. caja.hilo = altura del hilo de contacto. Bajo tierra, en rayos X: capas, dren y cable de senales.
+export function via(escena, K, caja) {
+  const {x0, x1, z0, z1, suelo} = caja, g = new THREE.Group(); escena.add(g);
+  const r = rnd(41);
+  const add = (geo, m, x, y, z, p = g) => { const o = new THREE.Mesh(geo, m); o.position.set(x, y, z); o.castShadow = o.receiveShadow = true; p.add(o); return o; };
+  const dia = caja.hora === 'atardecer';
+  add(new THREE.BoxGeometry(220, 0.05, 220), new THREE.MeshStandardMaterial({color: dia ? '#26381a' : '#1b2616', roughness: 1}), 0, suelo - 0.05, 0);
+  const tierra = new THREE.MeshStandardMaterial({color: '#2a241e', roughness: 1});
+  add(new THREE.BoxGeometry(220, 0.12, 3.4), tierra, 0, suelo - 0.03, -0.25);       // terraplen bajo el balasto
+  const colina = new THREE.MeshStandardMaterial({color: '#151d16', roughness: 1, flatShading: true});
+  for (let i = 0; i < 16; i++) { const s = add(new THREE.SphereGeometry(1, 10, 6), colina, -80 + i * 11 + r() * 5, suelo - 2, -32 - r() * 30); s.scale.set(8 + r() * 8, 4 + r() * 5, 6 + r() * 6); }
+  // catenaria: postes del lado de la camara con su brazo y el hilo de contacto sobre la via recta
+  const hilo = caja.hilo ?? 1.7, poste = new THREE.MeshStandardMaterial({color: '#4a4e55', metalness: 0.6, roughness: 0.5});
+  const cobre = new THREE.MeshStandardMaterial({color: '#b87a40', metalness: 0.8, roughness: 0.35});
+  for (const x of caja.postes ?? [-14, -6.5, 9, 16.5, 24]) {
+    add(new THREE.BoxGeometry(0.08, hilo + 0.5, 0.08), poste, x, suelo + (hilo + 0.5) / 2, 1.0);
+    add(new THREE.BoxGeometry(0.05, 0.05, 1.2), poste, x, suelo + hilo + 0.35, 0.45);
+    add(new THREE.BoxGeometry(0.02, 0.3, 0.02), poste, x, suelo + hilo + 0.18, 0);
+  }
+  add(new THREE.BoxGeometry(220, 0.012, 0.012), cobre, 0, suelo + hilo, 0);
+  add(new THREE.BoxGeometry(220, 0.01, 0.01), cobre, 0, suelo + hilo + 0.3, 0);
+  // valla y arboles
+  const madera = new THREE.MeshStandardMaterial({color: '#3a2a1c', roughness: 0.9});
+  for (let x = -60; x < 60; x += 1.6) add(new THREE.BoxGeometry(0.05, 0.4, 0.05), madera, x, suelo + 0.2, 2.6);
+  add(new THREE.BoxGeometry(120, 0.03, 0.03), madera, 0, suelo + 0.32, 2.6);
+  const copa = new THREE.MeshStandardMaterial({color: '#16261a', roughness: 0.9, flatShading: true});
+  for (let i = 0; i < 40; i++) { const x = -55 + r() * 110, z = -5 - r() * 22; if (x > x0 - 1 && x < x1 + 6 && z > -7) continue;
+    add(new THREE.ConeGeometry(0.5 + r() * 0.5, 1.6 + r(), 7), copa, x, suelo + 0.9, z); }
+  // estacion al fondo de la recta: anden con farolas y un tren parado con las ventanas encendidas
+  add(new THREE.BoxGeometry(16, 0.28, 1.4), new THREE.MeshStandardMaterial({color: '#4a4844', roughness: 0.8}), 22, suelo + 0.14, 1.7);
+  add(new THREE.BoxGeometry(6, 1.2, 1.6), new THREE.MeshStandardMaterial({color: '#1c1c1e', roughness: 0.8, emissive: '#ffffff', emissiveMap: texVentanas(7), emissiveIntensity: 1}), 24, suelo + 0.85, 3.2);
+  const farol = new THREE.MeshBasicMaterial({color: '#ffd9a0'});
+  for (let x = 15; x < 30; x += 3) { add(new THREE.BoxGeometry(0.04, 0.9, 0.04), poste, x, suelo + 0.7, 2.2); add(new THREE.SphereGeometry(0.07, 8, 6), farol, x, suelo + 1.15, 2.2);
+    const l = new THREE.PointLight('#ffcf8a', 0.6, 3, 2); l.position.set(x, suelo + 1.1, 2.0); g.add(l); }
+  const tv = texVentanas(13); tv.repeat.set(8, 1);
+  const tren = new THREE.MeshStandardMaterial({color: '#2a3a52', roughness: 0.5, metalness: 0.3, emissive: '#ffffff', emissiveMap: tv, emissiveIntensity: 0.9});
+  for (let k = 0; k < 3; k++) add(new THREE.BoxGeometry(5.8, 0.9, 0.85), tren, 18 + k * 6, suelo + 0.65, -4.5);
+  const casa = new THREE.MeshStandardMaterial({color: '#141414', roughness: 0.9}), ventana = new THREE.MeshBasicMaterial({color: '#ffbf6a'});
+  for (let i = 0; i < 20; i++) { const x = -40 + r() * 30, z = -26 - r() * 10, w = 1 + r() * 1.2;
+    add(new THREE.BoxGeometry(w, 0.9 + r() * 0.6, w), casa, x, suelo + 0.5, z);
+    if (r() < 0.7) add(new THREE.BoxGeometry(0.2, 0.2, 0.02), ventana, x + (r() - 0.5) * w * 0.5, suelo + 0.6, z + w / 2 + 0.01); }
+  if (!dia) { const luna = new THREE.DirectionalLight('#b8c4ff', 0.7); luna.position.set(10, 20, 6); escena.add(luna); }
+  const foco = new THREE.SpotLight('#ffe2b0', 14, 30, 0.6, 0.6, 1.2); foco.position.set(x0 - 3, suelo + 8, z1 + 5); foco.target.position.set((x0 + x1) / 2, suelo, 0); escena.add(foco, foco.target);
+  // bajo tierra en rayos X: capas, tubo de drenaje y cable de senales
+  const sub = new THREE.Group(); g.add(sub);
+  for (const [y, c] of [[suelo - 0.5, '#c8a070'], [suelo - 1.4, '#b08a60'], [suelo - 2.6, '#8a7a6a']]) {
+    const pts = [[x0, z0], [x1, z0], [x1, z1], [x0, z1], [x0, z0]].map(([x, z]) => new THREE.Vector3(x, y, z));
+    const ln = new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineDashedMaterial({color: c, dashSize: 0.25, gapSize: 0.18, transparent: true}));
+    ln.computeLineDistances(); sub.add(ln);
+  }
+  const dren = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.12, x1 - x0 + 8, 16, 1, true).rotateZ(Math.PI / 2), K.fantasmaMat('#9fd0ff', 1.1)); dren.position.set((x0 + x1) / 2, suelo - 0.7, 1.2); sub.add(dren);
+  const cable = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([[x0 - 4, suelo - 0.35, 0.9], [x1 + 4, suelo - 0.35, 0.9]].map(p => new THREE.Vector3(...p))), 8, 0.04, 6), K.fantasmaMat('#ffd27a', 1.6));
+  sub.add(cable);
+  const materiales = []; sub.traverse(o => { if (o.material?.uniforms) materiales.push(o.material); if (o.isLine) materiales.push(o.material); });
+  return {
+    abrir(q) { materiales.forEach(m => { if (m.uniforms) m.uniforms.op.value = q; else m.opacity = 0.75 * q; }); sub.visible = q > 0.001; },
+    animar() {},
+  };
+}
