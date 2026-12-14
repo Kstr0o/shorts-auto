@@ -206,10 +206,17 @@ def plan():
     listos_dir = os.environ.get('DIR_LISTOS', os.path.join(RAIZ, 'listos'))
     ocup = {}
     sin_token = set()
+    sin_idioma = set()  # (serie, idioma) de una serie por_idioma cuyo canal de ese idioma no tiene token: solo se salta ese idioma
     for serie, c in cfg['series'].items():
         # solo los canales de los idiomas de la serie ("idiomas" en config.json; por defecto ES y EN)
         idis = [i.upper() for i in c.get('idiomas', ['es', 'en'])]
-        if any(f'YT_TOKEN_{c["canal"]}_{i}' not in os.environ for i in idis):
+        if c.get('por_idioma'):
+            for i in idis:
+                if f'YT_TOKEN_{c["canal"]}_{i}' not in os.environ:
+                    sin_idioma.add((serie, i))
+                    avisos.append(f'serie {serie}: sin token de YouTube de {c["canal"]}_{i}, ese idioma no se planifica')
+            idis = [i for i in idis if (serie, i) not in sin_idioma]
+        if not idis or any(f'YT_TOKEN_{c["canal"]}_{i}' not in os.environ for i in idis):
             sin_token.add(serie)
             avisos.append(f'serie {serie}: sin token de YouTube de {c["canal"]}, no se planifica')
             continue
@@ -250,6 +257,8 @@ def plan():
             # 3/12 (decision del dueno): cada idioma es su propio hueco y lleva su propio tema (El Laboratorio solo es, Mad Maybe Lab solo en).
             # Toma el siguiente episodio que declare ese idioma ("idiomas" en su json); los antiguos sin ese campo no entran aqui.
             for idi, h in (('ES', es), ('EN', en)):
+                if (serie, idi) in sin_idioma or idi not in [i.upper() for i in cfg['series'][serie].get('idiomas', ['es', 'en'])]:
+                    continue
                 if total + 1 > tope or any(abs(o - h) < margen for o in ocup[f'{canal}_{idi}']):
                     continue
                 # 13/12 (decision del dueno): ningun Y si sale en 2D. Solo entran los que tienen largos3d/<ep>.json o campo "blender";

@@ -307,6 +307,16 @@
 > - **Al FINAL de `lote/cola_auto.json`.** `config.json` (`series.cut`, `desde_dia` 3) los planifica de sabado a viernes y el lote los pinta
 >   en su propia tanda de `blender3d.yml` (cada uno ocupa 20 maquinas 1-4 h); se suben solos al acabar.
 >
+> **CANAL DE INGENIERIA EN ESPANOL (decision del dueno 14/12): Ingenieria a Fondo (@IngenieriaAFondo3D), token cifrado en la rama
+> `podcasts-nube` (`YT_TOKEN_PODCASTS_ES`).** Por cada `cutNNN` en ingles de la semana, escribe tambien su **version en espanol** como
+> episodio aparte (siguiente id `cutNNN`, `"idiomas": ["es"]`): misma maqueta, mismas acciones `b3d`, mismas `pieza`, `lado`, `y` y tiempos,
+> y todos los textos con la clave `es` en vez de `en` (`texto`, `destacar`, rotulos, `nombre`, `titulo`, `descripcion`, `tags`). Traduccion
+> natural en espanol neutro (no literal), unidades metricas, cifras escritas como se leen, ~115-125 palabras, mismo gancho con cifra y mismo
+> remate; la llamada usa las mismas palabras que dice la voz y el nombre solo sale en la ultima frase (`voz_pantalla.py` lo comprueba
+> tambien en espanol). Descripcion con `Fuentes:` (Wikipedia en espanol si existe) y `#Shorts #Ingenieria #ComoFunciona` + 2 del tema.
+> Pasa por la originalidad como cualquier otro. Va en `lote/cola_auto.json` justo despues de su version en ingles; "una maqueta solo una vez"
+> se cuenta por idioma. `config.json` (`series.cut`, `por_idioma`) lo pone en los huecos ES (13:00 y 20:30 Madrid).
+>
 > **Broke Toons (Toni):** cada escena con la pose, el sitio y el objeto de lo que pasa en la frase (Toni comiendo, pagando, mirando el movil
 > con la factura...), no Toni de pie hablando delante de un fondo.
 > **Historias Sin Blanca (largos y anzuelos):** la `escena` y sus personajes hacen lo que dice la linea; los `inserto` ensenan el objeto exacto

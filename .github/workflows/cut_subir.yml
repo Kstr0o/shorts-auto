@@ -4,6 +4,7 @@ name: Canal de ingenieria - subir tanda puente
 # ya montados que estan en una rama de pruebas (pruebas-blender o pruebas-blender-uno).
 # Se lanza con un push a una rama claude/** que toque motor/blender/subir_cut.txt, una linea por video:
 #   <id del episodio> <hora de publicacion en UTC, 2026-12-12T16:30:00Z> <rama donde esta el mp4>
+# El idioma sale del episodio ("idiomas"): en -> A Deeper Look Into Engineering, es -> Ingenieria a Fondo.
 # Lo ya subido se apunta en motor/blender/subidos_cut.txt y no se vuelve a subir.
 # Token de YouTube del canal: el cifrado en la rama podcasts-nube (clipper/podcasts_config.py).
 on:
@@ -38,14 +39,15 @@ jobs:
           grep -v '^#' motor/blender/subir_cut.txt | while read ID HORA RAMA; do
             [ -n "$ID" ] || continue
             if grep -q "^$ID " motor/blender/subidos_cut.txt; then echo "$ID ya subido"; continue; fi
-            git fetch -q origin "$RAMA" && mkdir -p v && git show "FETCH_HEAD:${ID}_en.mp4" > "v/${ID}_en.mp4" && git show "FETCH_HEAD:${ID}_en.json" > "v/${ID}_en.json" || { echo "falta $ID en $RAMA"; continue; }
-            python3 - "$ID" "$HORA" <<'EOF' || echo "FALLO $ID"
+            IDI=$(python3 -c "import json;print(json.load(open('episodios/$ID.json',encoding='utf-8')).get('idiomas',['en'])[0])")
+            git fetch -q origin "$RAMA" && mkdir -p v && git show "FETCH_HEAD:${ID}_${IDI}.mp4" > "v/${ID}_${IDI}.mp4" && git show "FETCH_HEAD:${ID}_${IDI}.json" > "v/${ID}_${IDI}.json" || { echo "falta $ID en $RAMA"; continue; }
+            python3 - "$ID" "$HORA" "$IDI" <<'EOF' || echo "FALLO $ID"
           import os, sys
           sys.path.insert(0, 'clipper'); sys.path.insert(0, 'motor')
           import podcasts_config, subir
           podcasts_config.cargar('pn')
-          i, h = sys.argv[1], sys.argv[2]
-          vid = subir.subir(f'v/{i}_en.mp4', f'v/{i}_en.json', 'PODCASTS', h)
+          i, h, idi = sys.argv[1], sys.argv[2], sys.argv[3]
+          vid = subir.subir(f'v/{i}_{idi}.mp4', f'v/{i}_{idi}.json', 'PODCASTS' if idi == 'en' else 'PODCASTS_ES', h)
           open('motor/blender/subidos_cut.txt', 'a').write(f'{i} {h} https://youtube.com/shorts/{vid}\n')
           EOF
           done
