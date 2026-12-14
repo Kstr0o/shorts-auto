@@ -4,6 +4,7 @@ name: Canal de ingenieria - permiso de subida
 #   1. Lanzar con todo vacio: el log imprime el enlace de autorizacion de YouTube.
 #   2. Abrirlo, elegir el canal de ingenieria (@DeeperLook3D), aceptar, copiar la direccion de 127.0.0.1 en la que acaba y lanzar otra vez
 #      pegandola en codigo_youtube. Se puede pegar a la vez el enlace de la carpeta de First Press.
+#   Canal en espanol (Ingenieria a Fondo, @IngenieriaAFondo3D): lo mismo con canal = es (en los dos lanzamientos).
 # Lo guardado va CIFRADO a la rama podcasts-nube; nada sale en el log.
 on:
   workflow_dispatch:
@@ -11,6 +12,11 @@ on:
       codigo_youtube:
         description: 'direccion de 127.0.0.1 tras autorizar (vacio = solo imprimir el enlace)'
         default: ''
+      canal:
+        description: 'en = A Deeper Look Into Engineering, es = Ingenieria a Fondo'
+        type: choice
+        options: ['en', 'es']
+        default: 'en'
       enlace_firstpress:
         description: 'enlace de la carpeta de episodios de First Press (Dropbox), opcional'
         default: ''
@@ -39,6 +45,7 @@ jobs:
           # los valores se leen del evento (no van en env: GitHub imprimiria el env al principio del paso)
           CODIGO=$(python3 -c "import json,os;print(json.load(open(os.environ['GITHUB_EVENT_PATH']))['inputs'].get('codigo_youtube','').strip())")
           ENLACE_FP=$(python3 -c "import json,os;print(json.load(open(os.environ['GITHUB_EVENT_PATH']))['inputs'].get('enlace_firstpress','').strip())")
+          CANAL=$(python3 -c "import json,os;print(json.load(open(os.environ['GITHUB_EVENT_PATH']))['inputs'].get('canal') or 'en')")
           FUENTE=$(python3 -c "import json,os;print(json.load(open(os.environ['GITHUB_EVENT_PATH']))['inputs'].get('fuente','').strip())")
           FUENTE_CLAVE=${FUENTE%% *}; FUENTE_URL=${FUENTE#* }
           [ -n "$FUENTE" ] && echo "::add-mask::$FUENTE_URL"
@@ -51,11 +58,11 @@ jobs:
             git worktree add --detach ../podcasts-nube && (cd ../podcasts-nube && git checkout -q --orphan podcasts-nube && git rm -rfq . \
               && echo "Estado del canal de podcasts (lo escribe podcasts_nube.yml)." > README.md && git add README.md && git commit -qm "estado podcasts")
           fi
-          if [ -z "$CODIGO" ] && [ -z "$ENLACE_FP" ] && [ -z "$FUENTE" ]; then python3 clipper/podcasts_config.py enlace; exit 0; fi
+          if [ -z "$CODIGO" ] && [ -z "$ENLACE_FP" ] && [ -z "$FUENTE" ]; then python3 clipper/podcasts_config.py enlace "$CANAL"; exit 0; fi
           ok=0
           if [ -n "$ENLACE_FP" ]; then python3 clipper/podcasts_config.py fuente firstpress "$ENLACE_FP"; fi
           if [ -n "$FUENTE" ]; then python3 clipper/podcasts_config.py fuente "$FUENTE_CLAVE" "$FUENTE_URL"; fi
-          if [ -n "$CODIGO" ]; then python3 clipper/podcasts_config.py youtube "$CODIGO" || ok=1; fi
+          if [ -n "$CODIGO" ]; then python3 clipper/podcasts_config.py youtube "$CODIGO" "$CANAL" || ok=1; fi
           # lo que se haya guardado se sube aunque el codigo de YouTube falle
           (cd ../podcasts-nube && git add -A && git commit -qm "configuracion podcasts" && git push -q origin podcasts-nube) || echo "sin cambios"
-          if [ $ok = 1 ]; then python3 clipper/podcasts_config.py enlace; echo "El codigo fallo: te he mandado un enlace nuevo al movil."; exit 1; fi
+          if [ $ok = 1 ]; then python3 clipper/podcasts_config.py enlace "$CANAL"; echo "El codigo fallo: te he mandado un enlace nuevo al movil."; exit 1; fi

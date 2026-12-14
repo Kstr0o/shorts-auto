@@ -40,22 +40,25 @@
   "cut": {
    "canal": "PODCASTS",
    "idiomas": [
+    "es",
     "en"
    ],
-   "_nota": "Canal de ingenieria A Deeper Look Into Engineering (antes The Podcast Clipper, token cifrado en la rama podcasts-nube): Shorts 'como funciona por dentro' en Blender con las maquetas de _maqueta.py. 2 al dia (pedido 10/12). Solo ingles. desde_dia 3: el lote del miercoles lo planifica de sabado a viernes, asi le da tiempo a pintarse (cada uno ocupa 20 maquinas 1-4 h).",
+   "_nota": "Canal de ingenieria A Deeper Look Into Engineering (antes The Podcast Clipper, token cifrado en la rama podcasts-nube): Shorts 'como funciona por dentro' en Blender con las maquetas de _maqueta.py. 2 al dia (pedido 10/12). Ingles y espanol (ver _nota_por_idioma). desde_dia 3: el lote del miercoles lo planifica de sabado a viernes, asi le da tiempo a pintarse (cada uno ocupa 20 maquinas 1-4 h).",
    "desde_dia": 3,
    "huecos": [
     {
-     "es": "17:30",
+     "es": "13:00",
      "en": "17:30",
      "en_dia_mas": 0
     },
     {
-     "es": "23:30",
+     "es": "20:30",
      "en": "23:30",
      "en_dia_mas": 0
     }
-   ]
+   ],
+   "por_idioma": true,
+   "_nota_por_idioma": "Desde el 14/12 (pedido del dueno): ES = Ingenieria a Fondo (@IngenieriaAFondo3D, token YT_TOKEN_PODCASTS_ES en la rama podcasts-nube), EN = A Deeper Look Into Engineering. Cada episodio cut declara \"idiomas\": [\"es\"] o [\"en\"] y ocupa solo el hueco de su idioma; el ES es la version en espanol de un EN (misma maqueta)."
   }
  },
  "horizonte_dias": 7,

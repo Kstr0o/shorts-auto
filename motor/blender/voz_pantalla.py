@@ -17,11 +17,13 @@ import re
 import sys
 
 SOLO_CAMARA = {'general', 'por_dentro', 'gira', 'lejos', 'despiece'}
-VACIAS = {'the', 'a', 'an', 'of', 'your', 'its', 'and', 'to', 'in', 'on'}
+VACIAS = {'the', 'a', 'an', 'of', 'your', 'its', 'and', 'to', 'in', 'on',
+          'los', 'las', 'del', 'una', 'tus', 'sus', 'con', 'por', 'que', 'para'}  # version en espanol (canal Ingenieria a Fondo)
+IDI = 'en'  # idioma del episodio que se revisa (el primero de "idiomas")
 
 
-def _txt(v, idi='en'):
-    return v.get(idi, '') if isinstance(v, dict) else str(v or '')
+def _txt(v, idi=None):
+    return v.get(idi or IDI, '') if isinstance(v, dict) else str(v or '')
 
 
 def _accion(e):
@@ -30,19 +32,21 @@ def _accion(e):
 
 
 def _palabras(s):
-    return [w for w in re.findall(r"[a-z0-9]+", s.lower()) if w not in VACIAS and len(w) > 2]
+    return [w for w in re.findall(r"[^\W_]+", s.lower()) if w not in VACIAS and len(w) > 2]
 
 
 def _nombra(frase, rotulo):
     """La frase nombra el rotulo si dice todas sus palabras importantes (admite plural: wall/walls)."""
     f = set(_palabras(frase))
-    f |= {w[:-1] for w in f if w.endswith('s')}
+    f |= {w[:-1] for w in f if w.endswith('s')} | {w[:-2] for w in f if w.endswith('es')}  # plurales (walls, motores)
     ps = _palabras(rotulo)
     return bool(ps) and all(p in f or p.rstrip('s') in f for p in ps)
 
 
 def revisar(ruta):
+    global IDI
     ep = json.load(open(ruta, encoding='utf-8'))
+    IDI = (ep.get('idiomas') or ['en'])[0]
     avisos = []
     if ep.get('serie') != 'cut':
         return [f'no es un Short de ingenieria (serie "{ep.get("serie")}")']
