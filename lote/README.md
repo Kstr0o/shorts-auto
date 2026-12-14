@@ -298,8 +298,9 @@
 >   cerradura, cremallera, termo, esclusa, presa o central hidroelectrica, central de bombeo (Dinorwig), junta de dilatacion, puente colgante,
 >   barco de acero que flota, presa Hoover, altavoz, reloj mecanico, torre de Pisa, avion Comet, rascacielos Citicorp. Por eso las maquetas
 >   `esclusa`, `presa`, `junta_dilatacion` y `puente_colgante` no se usan.
-> - **Descripcion larga (decision del dueno 13/12):** 2-4 frases que explican el mecanismo con sus cifras, luego `Sources:` con 2-3 enlaces
->   reales (Wikipedia, Britannica, la web oficial de la obra...) y al final 4-5 hashtags: `#Shorts #Engineering #HowItWorks` + 2 del tema.
+> - **Descripcion larga (decision del dueno 13/12):** 2-4 frases que explican el mecanismo con sus cifras, y al final 4-5 hashtags:
+>   `#Shorts #Engineering #HowItWorks` + 2 del tema. **SIN ENLACES (decision del dueno 14/12, los dos canales):** nada de `Sources:` ni `http...`
+>   (cree que YouTube ensena menos los Shorts con links); por si acaso, `motor/subir.py` los quita al subir en los canales de ingenieria.
 > - **Titulo con un dato, una pieza o el reto**, sin el nombre (que no destripe la revelacion) y nunca "How X works" (sale "cubierto": el formato tiene mucha competencia). Ejemplos que
 >   pasaron: ver `lote/originalidad.md`. El campo `originalidad` del json y el `angulo` de la propuesta dicen la pieza o el dato.
 > - **Comprobar:** `validar.py` y `motor/blender/voz_pantalla.py` sin avisos, y que cada `llamada` caiga en pantalla: `MOTOR3D=cycles HOJA=<segundos> pintar.py` en local
