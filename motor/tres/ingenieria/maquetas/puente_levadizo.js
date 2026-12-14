@@ -67,12 +67,13 @@ export function construir(K) {
       const u = apertura(a, p);
       hojas.forEach(([h, s]) => h.rotation.set(0, s * ANG * u, 0));
       pinones.forEach((pin, i) => pin.rotation.set(0, -hojas[i][1] * ANG * u / 0.3, 0));
-      const y = a === 'funciona' ? -8 + 16 * Math.max(0, Math.min(1, (p - 0.3) / 0.45)) : a === 'barco' ? -6 + 12 * p : null;
+      const y = a === 'funciona' ? -6 + 12 * Math.max(0, Math.min(1, (p - 0.3) / 0.45)) : a === 'barco' ? -6 + 12 * p : null;
       barco.position.set(0, y ?? 0, y === null ? -60 : -0.1);
     },
     plano(a, p, q) {
       if (a === 'contrapeso' || a === 'de_cerca') return [lerp(V(-1.0, -5.0, 1.8), V(-1.2, -4.4, 1.6), q), V(-XP - 0.8, 0, ZP - 0.6), 45];
       if (a === 'motor') return [lerp(V(-0.8, -4.0, 0.8), V(-1.0, -3.6, 0.6), q), V(-XP, 0.9, ZP - 0.9), 45];
+      if (a === 'funciona') return [lerp(V(-4.5, -10.5, 7.0), V(-4.0, -9.5, 6.4), q), V(0, 1.0, 1.0), 45];   // alta y a un lado: el barco pasa por debajo sin tapar
       if (a === 'barco') return [lerp(V(5.0, -9.0, 5.0), V(4.4, -8.0, 4.4), q), V(0, 0, 2.0), 45];
       return null;
     },

@@ -40,6 +40,7 @@ export function construir(K) {
       agua.mover(t, 0.4, a !== 'despiece'); harina.mover(t, 0.5, on && a !== 'rueda');
     },
     plano(a, p, q) {
+      if (a === 'general' || a === 'funciona') return [lerp(V(6.5, -11.5, 6.0), V(5.8, -10.2, 5.4), q), V(0.2, 0.6, ZR + 1.2), 42];   // desde el rio: los edificios de la orilla no tapan la rueda
       if (a === 'de_cerca' || a === 'rueda') return [lerp(V(2.6, -5.0, 3.4), V(2.2, -4.4, 3.2), q), V(0.4, 0, ZR + 0.6), 45];
       if (a === 'engranajes') return [lerp(V(2.2, -2.4, ZR + 1.6), V(1.9, -2.0, ZR + 1.4), q), V(0, YH + 0.5, ZR + 0.7), 45];
       if (a === 'piedras') return [lerp(V(2.4, -2.0, ZR + 3.6), V(2.0, -1.6, ZR + 3.4), q), V(0, YH + 0.8, ZR + 2.6), 45];
