@@ -6,6 +6,7 @@ Variables: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_TOKEN_<CANAL>, YT_PRIVACIDAD (priv
 """
 import json
 import os
+import re
 import sys
 
 from google.oauth2.credentials import Credentials
@@ -36,6 +37,10 @@ def subir(mp4, meta_json, canal, publicar_a=None):
     if es_clip and str(meta.get('fuente', '')).startswith('http') and canal in ('TONI_ES', 'TONI_EN', 'YSI_ES', 'YSI_EN'):
         # clips de videos ajenos nunca a los 4 canales de siempre (avisos de copyright pueden arrastrar la cuenta)
         sys.exit(f'clip de {meta["fuente"]} bloqueado en {canal}: usar un canal de clips en otra cuenta de Google')
+    if canal.startswith('PODCASTS'):
+        # canales de ingenieria (14/12, decision del dueno): sin enlaces en la descripcion (cree que YouTube los ensena menos)
+        meta['descripcion']= re.sub(r'\n*(Sources|Fuentes):\n(https?://\S+\n?)+', '\n', meta['descripcion'])
+        meta['descripcion']= re.sub(r'\n{3,}', '\n\n', re.sub(r'https?://\S+', '', meta['descripcion'])).strip()
     cred= Credentials(None, refresh_token=os.environ[f'YT_TOKEN_{canal}'], client_id=os.environ['YT_CLIENT_ID'],
                       client_secret=os.environ['YT_CLIENT_SECRET'], token_uri='https://oauth2.googleapis.com/token')
     yt= build('youtube', 'v3', credentials=cred)
