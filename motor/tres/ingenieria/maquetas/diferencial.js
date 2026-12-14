@@ -45,7 +45,7 @@ export function construir(K) {
   const pinon = hijo(dif, B.vacio('pinon_piv', [0.49 - 0.07 - 0.3, -0.85, 0]));
   hijo(pinon, B.rueda_dentada('pinon_dif', 0.3, 9, 0.2, AZUL, 'Y'));
   hijo(pinon, B.cil('cardan', 0.09, 12, [0, -6.2, 0], [Math.PI / 2, 0, 0], B.mat('cardan_m', [0.4, 0.42, 0.46], 0.9, 0.35)));
-  hijo(dif, B.caja('aceite_dif', -0.55, 0.85, -1.15, 1.15, -1.25, -0.8, B.mat('aceite_m', [0.45, 0.25, 0.03], 0, 0.15, null, 0, 0, 0.55)));
+  hijo(dif, B.caja('aceite_dif', -0.55, 0.85, -1.15, 1.15, -1.25, -0.8, B.mat('aceite_m', [0.12, 0.05, 0.005], 0, 0.15, null, 0, 0, 0.8)));
   const aceite = B.flujo('gota', Array.from({length: 25}, (_, i) => { const a = -2 * Math.PI * i / 24; return [1.1 * Math.cos(a), -0.74, 1.1 * Math.sin(a)]; }), 16,
     B.mat('gota_m', [1, 0.6, 0.1], 0, 0.2, [1, 0.55, 0.08], 1.6), 0.04);
   let tc = null, dl = null;
