@@ -71,7 +71,8 @@ export function construir(K) {
       pext.position.set(0, -0.12 - g, ZP - 0.175); pint.position.set(0, 0.12 + g, ZP - 0.175); piston.position.set(0, -0.29 - g, ZP - 0.15);
       liquido.mover(t, 0.6, apr > 0.2);
       const rojo = a === 'calor' ? suave(p * 1.3) : a === 'frena' ? 0.25 * suave(p * 2) : 0;
-      const dm = B.n.disco.material; dm.emissive.setRGB(1, 0.22, 0.02); dm.emissiveIntensity = Math.max(0.01, 2.5 * rojo); dm.color.setRGB(0.62 + 0.38 * rojo, 0.63 - 0.3 * rojo, 0.66 - 0.55 * rojo);   // el estilo clona: se usa el de la malla calor.visible = rojo > 0.05; calor.material.opacity = 0.6 * rojo;
+      const dm = B.n.disco.material; dm.emissive.setRGB(1, 0.22, 0.02); dm.emissiveIntensity = Math.max(0.01, 2.5 * rojo); dm.color.setRGB(0.62 + 0.38 * rojo, 0.63 - 0.3 * rojo, 0.66 - 0.55 * rojo);   // el estilo clona: se usa el de la malla
+      calor.visible = rojo > 0.05; calor.material.opacity = 0.6 * rojo;
       calor.material.emissiveIntensity = 2.5 * rojo;
     },
     plano(a, p, q) {

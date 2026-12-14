@@ -283,3 +283,62 @@ export function mar(escena, K, caja) {
     },
   };
 }
+
+// Aeropuerto de noche (motores de avion, tren de aterrizaje): plataforma de hormigon con lineas amarillas de guiado,
+// pista con luces de borde al fondo, terminal con ventanales encendidos, torre de control, otros aviones y un coche de apoyo.
+// caja: {x0, x1, z0, z1, suelo}. Bajo el hormigon, en rayos X, las capas del firme.
+export function aeropuerto(escena, K, caja) {
+  const {x0, x1, z0, z1, suelo} = caja, g = new THREE.Group(); escena.add(g);
+  const r = rnd(23);
+  const add = (geo, m, x, y, z, p = g) => { const o = new THREE.Mesh(geo, m); o.position.set(x, y, z); o.castShadow = o.receiveShadow = true; p.add(o); return o; };
+  add(new THREE.BoxGeometry(240, 0.05, 240), new THREE.MeshStandardMaterial({color: '#1c1d21', roughness: 0.9}), 0, suelo - 0.03, 0);   // plataforma
+  const amarillo = new THREE.MeshBasicMaterial({color: '#e8b21a'});
+  add(new THREE.BoxGeometry(120, 0.01, 0.08), amarillo, 0, suelo + 0.002, z1 + 1.2);
+  for (let x = -60; x < 60; x += 6) add(new THREE.BoxGeometry(0.08, 0.01, 2.5), amarillo, x, suelo + 0.002, z1 + 2.6);
+  // pista al fondo con luces de borde y de eje
+  const pista = new THREE.MeshStandardMaterial({color: '#18191c', roughness: 0.95});
+  add(new THREE.BoxGeometry(240, 0.02, 6), pista, 0, suelo + 0.001, -26);
+  const blanca = new THREE.MeshBasicMaterial({color: '#f2f0e8'}), luzB = new THREE.MeshBasicMaterial({color: '#fff1c8'}), luzV = new THREE.MeshBasicMaterial({color: '#3cff8a'}), luzA = new THREE.MeshBasicMaterial({color: '#4a7dff'});
+  for (let x = -110; x < 110; x += 5) { add(new THREE.BoxGeometry(2.2, 0.01, 0.12), blanca, x, suelo + 0.012, -26);
+    add(new THREE.SphereGeometry(0.07, 6, 4), luzB, x, suelo + 0.08, -29.1); add(new THREE.SphereGeometry(0.07, 6, 4), luzB, x + 2.5, suelo + 0.08, -22.9); }
+  for (let x = -110; x < 110; x += 3) add(new THREE.SphereGeometry(0.05, 6, 4), luzA, x, suelo + 0.06, -13);   // calle de rodaje
+  for (let x = -30; x < 30; x += 2) add(new THREE.SphereGeometry(0.05, 6, 4), luzV, x, suelo + 0.05, -16);
+  // terminal con ventanales y pasarelas, torre de control
+  const fachada = (seed, w, h) => { const t = texVentanas(seed); t.repeat.set(Math.round(w / 1.2), Math.max(1, Math.round(h / 1.6)));
+    return new THREE.MeshStandardMaterial({color: '#101216', roughness: 0.6, metalness: 0.2, emissive: '#ffffff', emissiveMap: t, emissiveIntensity: 1.2}); };
+  add(new THREE.BoxGeometry(90, 4, 8), fachada(31, 90, 4), -10, suelo + 2, -46);
+  add(new THREE.BoxGeometry(92, 0.4, 10), new THREE.MeshStandardMaterial({color: '#1c1e22', roughness: 0.7}), -10, suelo + 4.2, -46);
+  const gris = new THREE.MeshStandardMaterial({color: '#3a3d44', roughness: 0.6, metalness: 0.3});
+  for (const x of [-40, -20, 0, 20]) add(new THREE.BoxGeometry(1.2, 1.2, 9), gris, x, suelo + 3, -37);
+  add(new THREE.CylinderGeometry(0.9, 1.2, 16, 12), gris, 34, suelo + 8, -52);
+  add(new THREE.CylinderGeometry(2.6, 2.0, 2.2, 12), new THREE.MeshStandardMaterial({color: '#0d1a22', emissive: '#4aa8ff', emissiveIntensity: 0.6, roughness: 0.2, metalness: 0.6}), 34, suelo + 17, -52);
+  const baliza = add(new THREE.SphereGeometry(0.25, 8, 6), new THREE.MeshBasicMaterial({color: '#ff2a14'}), 34, suelo + 18.5, -52);
+  // otros aviones aparcados en la terminal (siluetas con luces de posicion)
+  const fus = new THREE.MeshStandardMaterial({color: '#c9ccd2', roughness: 0.45, metalness: 0.2});
+  for (const x of [-45, -25, -5]) {
+    const a = add(new THREE.CylinderGeometry(1, 1, 16, 16), fus, x, suelo + 1.6, -33); a.rotation.x = Math.PI / 2;
+    const ala = add(new THREE.BoxGeometry(16, 0.2, 3), fus, x, suelo + 1.2, -32); ala.rotation.y = 0.15;
+    add(new THREE.BoxGeometry(0.2, 3, 2.2), fus, x, suelo + 3.4, -25.6);
+    add(new THREE.SphereGeometry(0.12, 6, 4), new THREE.MeshBasicMaterial({color: '#ff2a14'}), x - 8, suelo + 1.2, -32);
+    add(new THREE.SphereGeometry(0.12, 6, 4), new THREE.MeshBasicMaterial({color: '#2aff5a'}), x + 8, suelo + 1.2, -32);
+  }
+  // coche de apoyo con rotativo naranja que pasa por la plataforma
+  const coche = new THREE.Group(); g.add(coche);
+  add(new THREE.BoxGeometry(1.4, 0.5, 0.7), new THREE.MeshStandardMaterial({color: '#d8d4c8', roughness: 0.5}), 0, 0.3, 0, coche);
+  const rot = add(new THREE.SphereGeometry(0.1, 8, 6), new THREE.MeshBasicMaterial({color: '#ff9a1a'}), 0, 0.62, 0, coche);
+  coche.position.set(0, suelo, z1 + 6);
+  if (caja.hora !== 'atardecer') { const luna = new THREE.DirectionalLight('#b8c4ff', 0.6); luna.position.set(-10, 20, 8); escena.add(luna); }
+  const foco = new THREE.SpotLight('#ffe2b0', 22, 40, 0.6, 0.6, 1.2); foco.position.set(x0 - 6, suelo + 12, z1 + 8); foco.target.position.set((x0 + x1) / 2, suelo, (z0 + z1) / 2); escena.add(foco, foco.target);
+  // bajo el hormigon, en rayos X: capas del firme
+  const sub = new THREE.Group(); g.add(sub);
+  for (const [y, c] of [[suelo - 0.6, '#c8c0b0'], [suelo - 1.6, '#a89880'], [suelo - 3.0, '#8a7a6a']]) {
+    const pts = [[x0, z0], [x1, z0], [x1, z1], [x0, z1], [x0, z0]].map(([x, z]) => new THREE.Vector3(x, y, z));
+    const ln = new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineDashedMaterial({color: c, dashSize: 0.25, gapSize: 0.18, transparent: true}));
+    ln.computeLineDistances(); sub.add(ln);
+  }
+  const materiales = []; sub.traverse(o => { if (o.isLine) materiales.push(o.material); });
+  return {
+    abrir(q) { materiales.forEach(m => { m.opacity = 0.75 * q; }); sub.visible = q > 0.001; },
+    animar(t) { coche.position.x = ((t * 3) % 80) - 40; rot.visible = Math.sin(t * 12) > 0; baliza.visible = Math.sin(t * 3) > -0.2; },
+  };
+}
