@@ -1,0 +1,257 @@
+{
+ "n": 29,
+ "serie": "cut",
+ "idiomas": [
+  "es"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "es": "tuneladora"
+ },
+ "titulo": {
+  "es": "Una rueda de acero de 17 metros que mastica bajo las ciudades 🚇"
+ },
+ "descripcion": {
+  "es": "Una tuneladora tritura la roca con una cabeza de corte giratoria, saca el escombro con un tornillo transportador, avanza empujándose con gatos hidráulicos y reviste el túnel con anillos de hormigón sobre la marcha. Bertha, la de Seattle, tenía una cabeza de corte de 17,5 m.\n\nFuentes:\nhttps://es.wikipedia.org/wiki/Tuneladora\nhttps://en.wikipedia.org/wiki/Bertha_(tunnel_boring_machine)\nhttps://en.wikipedia.org/wiki/Tunnelling_shield\n\n#Shorts #Ingenieria #ComoFunciona #Tuneles #Construccion"
+ },
+ "tags": {
+  "es": [
+   "tuneladora",
+   "cómo se hacen los túneles",
+   "cabeza de corte",
+   "construcción de túneles"
+  ]
+ },
+ "originalidad": "X-ray cutaway of a TBM under a city at night: cutter head, screw conveyor, thrust jacks, segment rings; 17.5 m Bertha. (version en espanol de cut015)",
+ "blender": {
+  "mecanismo": "tuneladora",
+  "motor": "tres",
+  "estilo": "rayosx"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "10 KM BAJO UNA CIUDAD"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Necesitas un túnel de 10 kilómetros bajo una ciudad llena de gente, y la calle de arriba no puede hundirse ni un centímetro."
+   },
+   "destacar": {
+    "es": [
+     "centímetro."
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "es": "CÓRTALA"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "cabeza_t",
+     "texto": {
+      "es": "Cabeza de corte"
+     },
+     "sub": {
+      "es": "tritura la roca"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "La roca es demasiado dura para cavarla a mano, así que una cabeza de corte giratoria la tritura con discos de acero."
+   },
+   "destacar": {
+    "es": [
+     "corte"
+    ]
+   },
+   "b3d": "cabeza"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "es": "SÁCALA"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "tornillo_t",
+     "texto": {
+      "es": "Tornillo"
+     },
+     "sub": {
+      "es": "saca la tierra"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "La roca triturada se amontona delante, así que un largo tornillo la lleva hacia atrás hasta una cinta transportadora."
+   },
+   "destacar": {
+    "es": [
+     "tornillo"
+    ]
+   },
+   "b3d": "tornillo"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "es": "EMPÚJALA"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "gato_t",
+     "texto": {
+      "es": "Gatos hidráulicos"
+     },
+     "sub": {
+      "es": "la empujan adelante"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Para avanzar, unos gatos hidráulicos empujan toda la máquina contra el túnel que ya ha construido."
+   },
+   "destacar": {
+    "es": [
+     "gatos"
+    ]
+   },
+   "b3d": "gatos"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "es": "REVÍSTELO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "anillo_t",
+     "texto": {
+      "es": "Anillo de hormigón"
+     },
+     "sub": {
+      "es": "evita el derrumbe"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Pero el túnel recién hecho puede derrumbarse, así que un brazo atornilla piezas de hormigón formando un anillo al momento."
+   },
+   "destacar": {
+    "es": [
+     "anillo"
+    ]
+   },
+   "b3d": "anillos"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "es": "LA ESCALA"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 17.5,
+      "fin": 0.6
+     },
+     "dec": 1,
+     "suf": " m",
+     "pie": {
+      "es": "CABEZA DE CORTE DE SEATTLE"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "La máquina de Seattle tenía una cabeza de corte de diecisiete metros y medio, más alta que un edificio de cinco plantas."
+   },
+   "destacar": {
+    "es": [
+     "plantas."
+    ]
+   },
+   "b3d": "de_cerca"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "es": "Acabas de construir una tuneladora, y el primer escudo para túneles, usado bajo el Támesis en 1825, copió a un molusco que perfora la madera."
+   },
+   "destacar": {
+    "es": [
+     "tuneladora,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

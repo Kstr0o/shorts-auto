@@ -1,0 +1,257 @@
+{
+ "n": 31,
+ "serie": "cut",
+ "idiomas": [
+  "es"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "es": "aerogenerador"
+ },
+ "titulo": {
+  "es": "Por qué unas palas gigantes necesitan girar 100 veces más rápido 🌬️"
+ },
+ "descripcion": {
+  "es": "Las palas mueven un eje principal lento, a unas 15 rpm; la multiplicadora lo acelera unas cien veces para que el generador produzca electricidad para la red, y la góndola gira para encarar el viento. Las palas del GE Haliade-X miden 107 m. James Blyth construyó el primero que dio electricidad, en Escocia, en 1887.\n\nFuentes:\nhttps://es.wikipedia.org/wiki/Aerogenerador\nhttps://en.wikipedia.org/wiki/GE_Haliade-X\nhttps://en.wikipedia.org/wiki/James_Blyth_(engineer)\n\n#Shorts #Ingenieria #ComoFunciona #EnergiaEolica #Energia"
+ },
+ "tags": {
+  "es": [
+   "aerogenerador por dentro",
+   "multiplicadora aerogenerador",
+   "cómo funciona la energía eólica",
+   "góndola"
+  ]
+ },
+ "originalidad": "X-ray cutaway of a wind turbine nacelle in the countryside: slow shaft, 1:100 gearbox, generator, yaw. (version en espanol de cut017)",
+ "blender": {
+  "mecanismo": "aerogenerador",
+  "motor": "tres",
+  "estilo": "rayosx"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "15 VUELTAS VS 1500"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Tus palas gigantes giran solo quince veces por minuto, pero para dar electricidad a la red hacen falta unas mil quinientas vueltas por minuto."
+   },
+   "destacar": {
+    "es": [
+     "minuto."
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "es": "EJE LENTO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "eje_lento",
+     "texto": {
+      "es": "Eje lento"
+     },
+     "sub": {
+      "es": "gira con las palas"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "El viento empuja las palas, y juntas hacen girar un eje grueso y lento."
+   },
+   "destacar": {
+    "es": [
+     "eje"
+    ]
+   },
+   "b3d": "funciona"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "es": "ACELÉRALO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "multiplicadora",
+     "texto": {
+      "es": "Multiplicadora"
+     },
+     "sub": {
+      "es": "unas 100 veces más rápido"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Eso es demasiado lento, así que una multiplicadora hace que un engranaje grande mueva uno pequeño unas cien veces más rápido."
+   },
+   "destacar": {
+    "es": [
+     "multiplicadora"
+    ]
+   },
+   "b3d": "multiplicadora"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "es": "GENERA"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "generador",
+     "texto": {
+      "es": "Generador"
+     },
+     "sub": {
+      "es": "produce electricidad"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "El eje rápido mueve el generador, y la electricidad baja por la alta torre."
+   },
+   "destacar": {
+    "es": [
+     "generador,"
+    ]
+   },
+   "b3d": "generador"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "es": "ENCÁRALO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "gondola",
+     "texto": {
+      "es": "Góndola"
+     },
+     "sub": {
+      "es": "gira hacia el viento"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "El viento cambia de dirección sin parar, así que toda la góndola de arriba gira para ponerse de cara."
+   },
+   "destacar": {
+    "es": [
+     "góndola"
+    ]
+   },
+   "b3d": "orienta"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "es": "LA ESCALA"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 107,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": " m",
+     "pie": {
+      "es": "UNA PALA DEL HALIADE-X"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Las palas más grandes ya pasan de los cien metros, casi lo que mide un campo de fútbol."
+   },
+   "destacar": {
+    "es": [
+     "fútbol."
+    ]
+   },
+   "b3d": "de_cerca"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "es": "Acabas de construir un aerogenerador, y el primero que dio electricidad iluminó en 1887 la casa de vacaciones de un profesor escocés."
+   },
+   "destacar": {
+    "es": [
+     "aerogenerador,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

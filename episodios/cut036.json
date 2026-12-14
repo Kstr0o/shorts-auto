@@ -1,0 +1,257 @@
+{
+ "n": 36,
+ "serie": "cut",
+ "idiomas": [
+  "es"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "es": "molino de agua"
+ },
+ "titulo": {
+  "es": "Pan para un pueblo, sin motor y sin animales 🌾"
+ },
+ "descripcion": {
+  "es": "Un molino de agua convierte el agua que cae en giro con una rueda hidráulica; unos engranajes de madera ponen el eje en vertical y la piedra de arriba, al girar, muele el grano que cae de una tolva. El Libro Domesday de 1086 cuenta 5624 molinos en Inglaterra, y el complejo romano de Barbegal tenía 16 ruedas en fila.\n\nFuentes:\nhttps://en.wikipedia.org/wiki/Watermill\nhttps://en.wikipedia.org/wiki/Barbegal_aqueduct_and_mill\nhttps://en.wikipedia.org/wiki/Domesday_Book\n\n#Shorts #Ingenieria #ComoFunciona #Historia #Molinos"
+ },
+ "tags": {
+  "es": [
+   "cómo funciona un molino de agua",
+   "rueda hidráulica",
+   "piedra de molino",
+   "ingeniería medieval"
+  ]
+ },
+ "originalidad": "X-ray watermill on a river at night: wheel, lantern gear, millstones, hopper; Barbegal and Domesday. (version en espanol de cut022)",
+ "blender": {
+  "mecanismo": "molino_agua",
+  "motor": "tres",
+  "estilo": "rayosx"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "500 BOCAS, SIN MOTOR"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Da pan cada día a un pueblo de 500 personas, sin motor y sin animales que hagan el trabajo."
+   },
+   "destacar": {
+    "es": [
+     "trabajo."
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "es": "ATRÁPALA"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "rueda_agua",
+     "texto": {
+      "es": "Rueda"
+     },
+     "sub": {
+      "es": "la mueve el agua que cae"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Un canal deja caer el agua del río sobre una gran rueda, y su peso la hace girar."
+   },
+   "destacar": {
+    "es": [
+     "rueda,"
+    ]
+   },
+   "b3d": "rueda"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "es": "ENDERÉZALO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "linterna",
+     "texto": {
+      "es": "Engranajes de madera"
+     },
+     "sub": {
+      "es": "ponen el giro en vertical"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Pero la rueda gira de lado, así que unos engranajes de madera ponen ese giro en vertical."
+   },
+   "destacar": {
+    "es": [
+     "engranajes"
+    ]
+   },
+   "b3d": "engranajes"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "es": "MUÉLELO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "piedra_volandera",
+     "texto": {
+      "es": "Piedra pesada"
+     },
+     "sub": {
+      "es": "muele el grano"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Un eje vertical hace girar una piedra pesada sobre otra fija, y el grano se convierte en harina."
+   },
+   "destacar": {
+    "es": [
+     "piedra"
+    ]
+   },
+   "b3d": "piedras"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "es": "ALIMÉNTALO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "tolva",
+     "texto": {
+      "es": "Tolva"
+     },
+     "sub": {
+      "es": "echa el grano"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Una tolva deja caer el grano poco a poco en el agujero del centro, para que nunca se quede vacía."
+   },
+   "destacar": {
+    "es": [
+     "tolva"
+    ]
+   },
+   "b3d": "funciona"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "es": "LA ESCALA"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 5624,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": "",
+     "pie": {
+      "es": "EN INGLATERRA, 1086"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "En 1086, el Libro Domesday de Inglaterra ya contaba más de cinco mil seiscientos."
+   },
+   "destacar": {
+    "es": [
+     "seiscientos."
+    ]
+   },
+   "b3d": "de_cerca"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "es": "Acabas de construir un molino de agua, y en Barbegal, en Francia, los romanos pusieron dieciséis en fila por una ladera."
+   },
+   "destacar": {
+    "es": [
+     "agua,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

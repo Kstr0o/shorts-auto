@@ -1,0 +1,286 @@
+{
+ "n": 39,
+ "serie": "cut",
+ "idiomas": [
+  "es"
+ ],
+ "subtitulos": "pop",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "titulo": {
+  "es": "Admisión, compresión, explosión, escape: el ritmo secreto de tu coche 🚗"
+ },
+ "descripcion": {
+  "es": "Un motor de cuatro tiempos repite cuatro pasos en cada cilindro: la válvula de admisión deja entrar aire y gasolina, el pistón los comprime, la bujía los enciende y la explosión empuja el pistón hacia abajo, y después la válvula de escape deja salir el gas quemado. La biela y el cigüeñal convierten ese sube y baja en el giro que mueve las ruedas.\n\nFuentes:\nhttps://es.wikipedia.org/wiki/Motor_de_cuatro_tiempos\nhttps://es.wikipedia.org/wiki/Cigüeñal\n\n#Shorts #Ingenieria #ComoFunciona #Coches #Motor"
+ },
+ "tags": {
+  "es": [
+   "cómo funciona el motor de un coche",
+   "motor de cuatro tiempos",
+   "pistón y cigüeñal",
+   "ingeniería cotidiana"
+  ]
+ },
+ "originalidad": "X-ray four-stroke engine inside a parked car on a city street at night: intake, squeeze, spark, exhaust, crankshaft (remake of cut004). (version en espanol de cut028)",
+ "blender": {
+  "mecanismo": "motor_coche",
+  "motor": "tres",
+  "estilo": "rayosx"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "CÓMO DA FUERZA UN MOTOR"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "El motor de un coche convierte pequeñas explosiones en movimiento, miles de veces por minuto. Vamos a mirar dentro."
+   },
+   "destacar": {
+    "es": [
+     "explosiones"
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 6,
+     "texto": {
+      "es": "EL PISTÓN"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "piston",
+     "texto": {
+      "es": "Pistón"
+     },
+     "sub": {
+      "es": "sube y baja"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Dentro de cada cilindro, un pistón de metal sube y baja. Todo lo demás se construye a su alrededor."
+   },
+   "destacar": {
+    "es": [
+     "pistón"
+    ]
+   },
+   "b3d": "por_dentro"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 6,
+     "texto": {
+      "es": "ADMISIÓN"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "valvula_adm",
+     "texto": {
+      "es": "Válvula de admisión"
+     },
+     "sub": {
+      "es": "deja entrar aire y gasolina"
+     },
+     "lado": "izq",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Primero, se abre la válvula de admisión y el pistón baja, aspirando aire y gasolina."
+   },
+   "destacar": {
+    "es": [
+     "gasolina."
+    ]
+   },
+   "b3d": "admision"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 6,
+     "texto": {
+      "es": "COMPRESIÓN"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "mezcla",
+     "texto": {
+      "es": "Mezcla"
+     },
+     "sub": {
+      "es": "bien apretada"
+     },
+     "lado": "der",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Las dos válvulas se cierran y el pistón sube, apretando esa mezcla en un espacio diminuto."
+   },
+   "destacar": {
+    "es": [
+     "apretando"
+    ]
+   },
+   "b3d": "compresion"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 6,
+     "texto": {
+      "es": "EXPLOSIÓN"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "bujia",
+     "texto": {
+      "es": "Bujía"
+     },
+     "sub": {
+      "es": "hace la chispa"
+     },
+     "lado": "izq",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "La bujía salta. La mezcla explota y empuja el pistón hacia abajo de golpe. Ese empujón es la fuerza."
+   },
+   "destacar": {
+    "es": [
+     "fuerza."
+    ]
+   },
+   "b3d": "explosion"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 6,
+     "texto": {
+      "es": "ESCAPE"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "valvula_esc",
+     "texto": {
+      "es": "Válvula de escape"
+     },
+     "sub": {
+      "es": "saca el gas quemado"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Luego se abre la válvula de escape y el pistón expulsa el gas quemado."
+   },
+   "destacar": {
+    "es": [
+     "escape"
+    ]
+   },
+   "b3d": "escape"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 6,
+     "de": 6,
+     "texto": {
+      "es": "EL CIGÜEÑAL"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "ciguenal",
+     "texto": {
+      "es": "Cigüeñal"
+     },
+     "sub": {
+      "es": "convierte empuje en giro"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "El cigüeñal convierte todo ese sube y baja en giro, y ese giro mueve tus ruedas."
+   },
+   "destacar": {
+    "es": [
+     "giro,"
+    ]
+   },
+   "b3d": "funciona"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "es": "Admisión, compresión, explosión, escape. Eso es el motor de un coche."
+   },
+   "destacar": {
+    "es": [
+     "explosión,"
+    ]
+   },
+   "b3d": "general"
+  }
+ ]
+}

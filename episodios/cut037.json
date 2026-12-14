@@ -1,0 +1,257 @@
+{
+ "n": 37,
+ "serie": "cut",
+ "idiomas": [
+  "es"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "es": "ascensor"
+ },
+ "titulo": {
+  "es": "Por qué un cable roto no te deja caer 30 pisos 🛗"
+ },
+ "descripcion": {
+  "es": "Un ascensor de tracción cuelga de cables de acero que pasan por una polea movida por un motor, con un contrapeso al otro lado para que el motor solo levante la diferencia. Unas guías mantienen firme la cabina y un freno de seguridad se agarra a ellas si va demasiado rápido. Elisha Otis demostró el freno de seguridad en Nueva York en 1854.\n\nFuentes:\nhttps://es.wikipedia.org/wiki/Ascensor\nhttps://en.wikipedia.org/wiki/Elisha_Otis\nhttps://es.wikipedia.org/wiki/Burj_Khalifa\n\n#Shorts #Ingenieria #ComoFunciona #Ascensores #Rascacielos"
+ },
+ "tags": {
+  "es": [
+   "cómo funciona un ascensor",
+   "contrapeso del ascensor",
+   "freno de seguridad",
+   "ascensor otis"
+  ]
+ },
+ "originalidad": "X-ray elevator shaft in a city building: sheave, counterweight, guide rails, safety brake; Otis 1854. (version en espanol de cut024)",
+ "blender": {
+  "mecanismo": "ascensor",
+  "motor": "tres",
+  "estilo": "rayosx"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "30 PISOS, CERO CAÍDAS"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Sube a 10 personas por un hueco de 30 pisos con un solo motor, y si algo se rompe, nadie puede caer."
+   },
+   "destacar": {
+    "es": [
+     "nadie"
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "es": "CUÉLGALO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "polea_asc",
+     "texto": {
+      "es": "Polea"
+     },
+     "sub": {
+      "es": "la mueve el motor"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Unos cables de acero pasan por una polea en lo más alto, que mueve un motor eléctrico."
+   },
+   "destacar": {
+    "es": [
+     "polea"
+    ]
+   },
+   "b3d": "polea"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "es": "EQUILÍBRALO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "contrapeso",
+     "texto": {
+      "es": "Contrapeso"
+     },
+     "sub": {
+      "es": "hace casi todo el trabajo"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Subir la cabina llena cuesta mucho, así que un contrapeso al otro lado hace casi todo el trabajo."
+   },
+   "destacar": {
+    "es": [
+     "contrapeso"
+    ]
+   },
+   "b3d": "contrapeso"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "es": "GUÍALO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "guia",
+     "texto": {
+      "es": "Rieles de acero"
+     },
+     "sub": {
+      "es": "la mantienen firme"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Para que no se balancee, la cabina sube y baja por unos rieles de acero."
+   },
+   "destacar": {
+    "es": [
+     "rieles"
+    ]
+   },
+   "b3d": "sube"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "es": "ATRÁPALO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "freno_seg",
+     "texto": {
+      "es": "Freno de seguridad"
+     },
+     "sub": {
+      "es": "agarra los rieles"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Si alguna vez cae demasiado rápido, un freno de seguridad aprieta los rieles y lo para en seco."
+   },
+   "destacar": {
+    "es": [
+     "freno"
+    ]
+   },
+   "b3d": "freno"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "es": "LA ESCALA"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 10,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": " m/s",
+     "pie": {
+      "es": "BURJ KHALIFA"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "En el Burj Khalifa de Dubái, las cabinas más rápidas suben 10 metros cada segundo."
+   },
+   "destacar": {
+    "es": [
+     "segundo."
+    ]
+   },
+   "b3d": "de_cerca"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "es": "Acabas de construir un ascensor, y en 1854 Elisha Otis subió a uno en una feria de Nueva York y mandó cortar la cuerda para demostrar el freno."
+   },
+   "destacar": {
+    "es": [
+     "ascensor,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}
