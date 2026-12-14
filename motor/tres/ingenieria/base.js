@@ -58,3 +58,16 @@ export function despiece(inst, a, p) {
     o.position.add(off); u.off = off; u.dejado = o.position.clone();
   }
 }
+
+// Giro que acelera y frena (velocidad que cambia por accion) sin estado entre fotogramas: se integra una vez el video
+// entero (guion = [{a, dur}] que pintar.html pasa a animar) y cada fotograma lee su angulo. Asi todas las maquinas
+// del render por trozos dan lo mismo y no hay saltos entre frases. vel(a, p) en rad/s; suav = cuanto sigue a vel.
+export function integrar(guion, vel, suav = 0.12, fps = 30) {
+  const tabla = []; let ang = 0, v = null;
+  guion.forEach(({a, dur}) => {
+    const n = Math.max(1, Math.round(dur * fps)), fila = [];
+    for (let i = 0; i <= n; i++) { const o = vel(a, i / n); v = v === null ? o : v + (o - v) * suav; fila.push(ang); if (i < n) ang += v / fps; }
+    tabla.push(fila);
+  });
+  return (k, p) => { const f = tabla[k], x = Math.max(0, Math.min(1, p)) * (f.length - 1), i = Math.floor(x), j = Math.min(i + 1, f.length - 1); return f[i] + (f[j] - f[i]) * (x - i); };
+}

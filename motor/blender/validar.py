@@ -2,7 +2,7 @@
 
     python3 motor/blender/validar.py episodios/ysiNNN.json ...      (sin argumentos: lista mecanismos y acciones)
 """
-import ast, glob, json, os, sys
+import ast, re, glob, json, os, sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 
@@ -17,6 +17,12 @@ def acciones(que='ACCIONES'):
         for n in ast.walk(arbol):
             if isinstance(n, ast.Assign) and getattr(n.targets[0], 'id', '') == que:
                 res[nombre] = ast.literal_eval(n.value)
+    # maquetas que solo existen en three.js (motor tres): export const ACCIONES = [...] / PIEZAS = [...]
+    for f in sorted(glob.glob(os.path.join(AQUI, '..', 'tres', 'ingenieria', 'maquetas', '*.js'))):
+        nombre = os.path.basename(f)[:-3]
+        m = re.search(r'export const ' + que + r' = (\[[^\]]*\])', open(f, encoding='utf-8').read())
+        if nombre not in res and m:
+            res[nombre] = {k: '' for k in ast.literal_eval(m.group(1))}
     return res
 
 
