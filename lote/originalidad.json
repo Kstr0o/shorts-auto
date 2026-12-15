@@ -21236,5 +21236,1015 @@
    "week",
    "whole"
   ]
+ },
+ "ysi223": {
+  "id": "ysi223",
+  "fecha": "2026-12-15",
+  "titulo": {
+   "es": "¿Y si tu pueblo no viera el sol durante 83 días al año?",
+   "en": "What if your village got no sun for 83 days a year?"
+  },
+  "angulo": "Viganella (Italia): montañas tapan el sol de noviembre a febrero; en 2006 pusieron un espejo de 40 m2 en la ladera",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "83",
+   "ano",
+   "durante",
+   "got",
+   "pueblo",
+   "sol",
+   "sun",
+   "viera",
+   "village",
+   "year"
+  ]
+ },
+ "ysi224": {
+  "id": "ysi224",
+  "fecha": "2026-12-15",
+  "titulo": {
+   "es": "¿Y si un río de vino tinto bajara por tu calle?",
+   "en": "What if a river of red wine ran down your street?"
+  },
+  "angulo": "São Lourenço do Bairro (Portugal, 2023): revientan depósitos de una bodega y 2 millones de litros bajan por la calle",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "bajara",
+   "calle",
+   "ran",
+   "red",
+   "rio",
+   "river",
+   "street",
+   "tinto",
+   "vino",
+   "wine"
+  ]
+ },
+ "ysi225": {
+  "id": "ysi225",
+  "fecha": "2026-12-15",
+  "titulo": {
+   "es": "¿Y si te quedaras encerrado 41 horas en un ascensor?",
+   "en": "What if you got stuck in an elevator for 41 hours?"
+  },
+  "angulo": "Nicholas White, Nueva York 1999: 41 horas solo en un ascensor de oficina, cámara lo grabó todo",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "41",
+   "ascensor",
+   "elevator",
+   "encerrado",
+   "got",
+   "hora",
+   "hour",
+   "quedara",
+   "stuck"
+  ]
+ },
+ "ysi226": {
+  "id": "ysi226",
+  "fecha": "2026-12-15",
+  "titulo": {
+   "es": "¿Y si estornudaras cada minuto durante dos años y medio?",
+   "en": "What if you sneezed every minute for two and a half years?"
+  },
+  "angulo": "Donna Griffiths: 976 días seguidos estornudando (1981-1983), récord Guinness",
+  "propios": [
+   {
+    "video": "YSI_ES/b2AvuaZU3IM",
+    "titulo": "¿Y si estornudaras sin parar durante dos años y medio? 🤧",
+    "parecido": 0.83
+   },
+   {
+    "video": "ysi134",
+    "titulo": "¿Y si estornudaras sin parar durante dos años y medio? 🤧",
+    "parecido": 0.83
+   },
+   {
+    "video": "YSI_EN/2qzxwmr7XN4",
+    "titulo": "What if your city sank half a meter every year? 🏙️",
+    "parecido": 0.5
+   },
+   {
+    "video": "ysi110",
+    "titulo": "What if your city sank half a meter every year? 🏙️",
+    "parecido": 0.5
+   }
+  ],
+  "fuera": {},
+  "motivos": [
+   "casi igual a nuestro YSI_ES/b2AvuaZU3IM (0.83)"
+  ],
+  "veredicto": "repetido",
+  "firma": [
+   "ano",
+   "dos",
+   "durante",
+   "estornudara",
+   "every",
+   "half",
+   "medio",
+   "minute",
+   "minuto",
+   "sneezed",
+   "two",
+   "year"
+  ]
+ },
+ "ysi227": {
+  "id": "ysi227",
+  "fecha": "2026-12-15",
+  "titulo": {
+   "es": "¿Y si una ola de melaza de 8 metros arrasara tu barrio?",
+   "en": "What if an 8-metre wave of molasses flooded your street?"
+  },
+  "angulo": "Boston 1919: revienta un tanque de 8,7 millones de litros y la ola de melaza va a 56 km/h",
+  "propios": [
+   {
+    "video": "YSI_EN/4WU30RFFoxM",
+    "titulo": "What if a wave of molasses flooded your street? 🍯",
+    "parecido": 0.8
+   },
+   {
+    "video": "ysi096",
+    "titulo": "What if a wave of molasses flooded your street? 🍯",
+    "parecido": 0.8
+   },
+   {
+    "video": "YSI_ES/qhstit6tOzI",
+    "titulo": "¿Y si una ola de melaza inundara tu calle? 🍯",
+    "parecido": 0.4
+   },
+   {
+    "video": "ysi096",
+    "titulo": "¿Y si una ola de melaza inundara tu calle? 🍯",
+    "parecido": 0.4
+   }
+  ],
+  "fuera": {},
+  "motivos": [
+   "casi igual a nuestro YSI_EN/4WU30RFFoxM (0.8)"
+  ],
+  "veredicto": "repetido",
+  "firma": [
+   "8",
+   "arrasara",
+   "barrio",
+   "flooded",
+   "melaza",
+   "metre",
+   "metro",
+   "molass",
+   "ola",
+   "street",
+   "wave"
+  ]
+ },
+ "ysi228": {
+  "id": "ysi228",
+  "fecha": "2026-12-15",
+  "titulo": {
+   "es": "¿Y si un meteorito atravesara tu techo mientras duermes la siesta?",
+   "en": "What if a meteorite crashed through your roof during your nap?"
+  },
+  "angulo": "Ann Hodges, Alabama 1954: única persona confirmada golpeada por un meteorito, en su sofá",
+  "propios": [
+   {
+    "video": "ysi215",
+    "titulo": "What if a piece of the space station crashed through your roof? 🛰️",
+    "parecido": 0.5
+   },
+   {
+    "video": "YSI_EN/KbbaO0j6C84",
+    "titulo": "What if frozen blue ice from a plane crashed through your roof? 🧊",
+    "parecido": 0.46
+   },
+   {
+    "video": "ysi106",
+    "titulo": "What if frozen blue ice from a plane crashed through your roof? 🧊",
+    "parecido": 0.46
+   }
+  ],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "atravesara",
+   "crashed",
+   "duerm",
+   "during",
+   "meteorite",
+   "meteorito",
+   "mientra",
+   "nap",
+   "roof",
+   "siesta",
+   "techo",
+   "through"
+  ]
+ },
+ "ysi229": {
+  "id": "ysi229",
+  "fecha": "2026-12-15",
+  "titulo": {
+   "es": "¿Y si tuvieras hipo durante 68 años seguidos?",
+   "en": "What if you had hiccups for 68 years straight?"
+  },
+  "angulo": "Charles Osborne: hipo de 1922 a 1990, unos 430 millones de hipos",
+  "propios": [
+   {
+    "video": "YSI_EN/cwPsHNY0wlI",
+    "titulo": "What if you had hiccups forever? 😖",
+    "parecido": 0.5
+   },
+   {
+    "video": "ysi057",
+    "titulo": "What if you had hiccups forever? 😖",
+    "parecido": 0.5
+   }
+  ],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "68",
+   "ano",
+   "durante",
+   "had",
+   "hiccup",
+   "hipo",
+   "seguido",
+   "straight",
+   "tuviera",
+   "year"
+  ]
+ },
+ "ysi230": {
+  "id": "ysi230",
+  "fecha": "2026-12-15",
+  "titulo": {
+   "es": "¿Y si llovieran telarañas sobre todo tu pueblo?",
+   "en": "What if spider webs rained over your whole town?"
+  },
+  "angulo": "Goulburn y Wagga Wagga (Australia): millones de arañas sueltan hilos para volar (ballooning) y cubren campos enteros",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "llovieran",
+   "pueblo",
+   "rained",
+   "spider",
+   "telarana",
+   "town",
+   "web",
+   "whole"
+  ]
+ },
+ "ysi231": {
+  "id": "ysi231",
+  "fecha": "2026-12-15",
+  "titulo": {
+   "es": "¿Y si una ballena muerta explotara en mitad de tu calle?",
+   "en": "What if a dead whale exploded in the middle of your street?"
+  },
+  "angulo": "Tainan (Taiwán) 2004: cachalote de 60 toneladas explota por los gases mientras lo llevan en camión",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "ballena",
+   "calle",
+   "dead",
+   "exploded",
+   "explotara",
+   "middle",
+   "mitad",
+   "muerta",
+   "street",
+   "whale"
+  ]
+ },
+ "ysi232": {
+  "id": "ysi232",
+  "fecha": "2026-12-15",
+  "titulo": {
+   "es": "¿Y si tu lago soltara una nube invisible una noche?",
+   "en": "What if the lake near your home released an invisible cloud one night?"
+  },
+  "angulo": "Lago Nyos (Camerún) 1986: erupción límnica de CO2 que baja al valle",
+  "propios": [
+   {
+    "video": "YSI_ES/_6UWDZ5TudQ",
+    "titulo": "¿Y si un lago soltara una nube que apaga un valle entero? 🌫️",
+    "parecido": 0.55
+   },
+   {
+    "video": "ysi095",
+    "titulo": "¿Y si un lago soltara una nube que apaga un valle entero? 🌫️",
+    "parecido": 0.55
+   }
+  ],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "cloud",
+   "home",
+   "invisible",
+   "lago",
+   "lake",
+   "near",
+   "night",
+   "noche",
+   "nube",
+   "one",
+   "released",
+   "soltara"
+  ]
+ },
+ "ysi233": {
+  "id": "ysi233",
+  "fecha": "2026-12-15",
+  "titulo": {
+   "es": "¿Y si tu ciudad necesitara espejos gigantes para ver el sol en invierno?",
+   "en": "What if your town needed giant mirrors to see the sun all winter?"
+  },
+  "angulo": "Rjukan (Norway): 3 mirrors on the mountain since 2013 send sunlight to the square, dark Sept-March",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "all",
+   "ciudad",
+   "espejo",
+   "giant",
+   "gigant",
+   "invierno",
+   "mirror",
+   "necesitara",
+   "needed",
+   "see",
+   "sol",
+   "sun",
+   "town",
+   "ver",
+   "winter"
+  ]
+ },
+ "ysi234": {
+  "id": "ysi234",
+  "fecha": "2026-12-15",
+  "titulo": {
+   "es": "¿Y si una ola de cerveza inundara tu calle?",
+   "en": "What if a wave of beer flooded your street?"
+  },
+  "angulo": "London Beer Flood 1814: a vat bursts and 1.4 million litres of beer sweep through St Giles",
+  "propios": [
+   {
+    "video": "YSI_ES/qhstit6tOzI",
+    "titulo": "¿Y si una ola de melaza inundara tu calle? 🍯",
+    "parecido": 0.75
+   },
+   {
+    "video": "ysi096",
+    "titulo": "¿Y si una ola de melaza inundara tu calle? 🍯",
+    "parecido": 0.75
+   },
+   {
+    "video": "YSI_EN/4WU30RFFoxM",
+    "titulo": "What if a wave of molasses flooded your street? 🍯",
+    "parecido": 0.75
+   },
+   {
+    "video": "ysi096",
+    "titulo": "What if a wave of molasses flooded your street? 🍯",
+    "parecido": 0.75
+   }
+  ],
+  "fuera": {},
+  "motivos": [
+   "casi igual a nuestro YSI_ES/qhstit6tOzI (0.75)"
+  ],
+  "veredicto": "repetido",
+  "firma": [
+   "beer",
+   "calle",
+   "cerveza",
+   "flooded",
+   "inundara",
+   "ola",
+   "street",
+   "wave"
+  ]
+ },
+ "ysi235": {
+  "id": "ysi235",
+  "fecha": "2026-12-15",
+  "titulo": {
+   "es": "¿Y si tu trabajo fuera vivir en un faro sin nadie durante meses?",
+   "en": "What if your job was living alone on a lighthouse rock for months?"
+  },
+  "angulo": "lighthouse keepers on rock towers like Eddystone: supplies by boat, months cut off in storms",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "alone",
+   "durante",
+   "faro",
+   "fuera",
+   "job",
+   "lighthouse",
+   "living",
+   "mes",
+   "month",
+   "nadie",
+   "rock",
+   "trabajo",
+   "vivir"
+  ]
+ },
+ "ysi236": {
+  "id": "ysi236",
+  "fecha": "2026-12-15",
+  "titulo": {
+   "es": "¿Y si tu pueblo estuviera construido debajo de una roca gigante?",
+   "en": "What if your whole street was built under a giant overhanging rock?"
+  },
+  "angulo": "Setenil de las Bodegas (Spain): houses carved under cliffs of the river gorge",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "built",
+   "construido",
+   "debajo",
+   "estuviera",
+   "giant",
+   "gigante",
+   "overhanging",
+   "pueblo",
+   "roca",
+   "rock",
+   "street",
+   "under",
+   "whole"
+  ]
+ },
+ "ysi237": {
+  "id": "ysi237",
+  "fecha": "2026-12-15",
+  "titulo": {
+   "es": "¿Y si un rayo de bola entrara por tu ventana?",
+   "en": "What if a glowing ball of lightning floated through your window?"
+  },
+  "angulo": "ball lightning reports indoors, 1-5 seconds, still not fully explained; lab plasma balls",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "ball",
+   "bola",
+   "entrara",
+   "floated",
+   "glowing",
+   "lightning",
+   "rayo",
+   "through",
+   "ventana",
+   "window"
+  ]
+ },
+ "ysi238": {
+  "id": "ysi238",
+  "fecha": "2026-12-15",
+  "titulo": {
+   "es": "¿Y si tu casa estuviera en una isla que solo existe con marea baja?",
+   "en": "What if your house was on an island that only exists at low tide?"
+  },
+  "angulo": "tidal islands: causeway disappears twice a day (Mont Saint-Michel, Holy Island Lindisfarne) and drivers get stranded",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "baja",
+   "casa",
+   "estuviera",
+   "exist",
+   "existe",
+   "house",
+   "isla",
+   "island",
+   "low",
+   "marea",
+   "only",
+   "solo",
+   "tide"
+  ]
+ },
+ "ysi239": {
+  "id": "ysi239",
+  "fecha": "2026-12-15",
+  "titulo": {
+   "es": "¿Y si todo tu pueblo oliera a huevo podrido por un volcán?",
+   "en": "What if your whole town smelled of rotten eggs from a volcano?"
+  },
+  "angulo": "Rotorua (New Zealand): geothermal hydrogen sulphide all day; residents stop noticing",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "egg",
+   "huevo",
+   "oliera",
+   "podrido",
+   "pueblo",
+   "rotten",
+   "smelled",
+   "town",
+   "volcan",
+   "volcano",
+   "whole"
+  ]
+ },
+ "ysi240": {
+  "id": "ysi240",
+  "fecha": "2026-12-15",
+  "titulo": {
+   "es": "¿Y si tu calle se llenara de espuma de mar hasta la cintura?",
+   "en": "What if sea foam filled your street up to your waist?"
+  },
+  "angulo": "storms whip algae proteins into foam (Yamba Australia 2008, Cleveleys): cars disappear",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "calle",
+   "cintura",
+   "espuma",
+   "filled",
+   "foam",
+   "hasta",
+   "llenara",
+   "mar",
+   "sea",
+   "street",
+   "waist"
+  ]
+ },
+ "ysi241": {
+  "id": "ysi241",
+  "fecha": "2026-12-15",
+  "titulo": {
+   "es": "¿Y si tu reloj atrasara un segundo cada vez que vuelas?",
+   "en": "What if every flight you took made you younger by a few nanoseconds?"
+  },
+  "angulo": "Hafele-Keating 1971: atomic clocks flown round the world drifted by nanoseconds (relativity)",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "atrasara",
+   "every",
+   "few",
+   "flight",
+   "made",
+   "nanosecond",
+   "reloj",
+   "segundo",
+   "took",
+   "vez",
+   "vuela",
+   "younger"
+  ]
+ },
+ "cut040": {
+  "id": "cut040",
+  "fecha": "2026-12-15",
+  "titulo": "Every bump would bounce your car 5 times without this oil 🛢️",
+  "angulo": "oil forced through tiny holes in the shock absorber piston damps the spring (x-ray, taller)",
+  "propios": [
+   {
+    "video": "YSI_EN/cBwa6ThbVeM",
+    "titulo": "Why doesn't your car bounce forever after a bump? 🚗",
+    "parecido": 0.43
+   },
+   {
+    "video": "how004",
+    "titulo": "Why doesn't your car bounce forever after a bump? 🚗",
+    "parecido": 0.43
+   },
+   {
+    "video": "how004",
+    "titulo": "Why doesn't your car bounce forever after a bump? 🚗",
+    "parecido": 0.43
+   }
+  ],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "5",
+   "bounce",
+   "bump",
+   "car",
+   "every",
+   "oil",
+   "tim",
+   "without"
+  ]
+ },
+ "cut041": {
+  "id": "cut041",
+  "fecha": "2026-12-15",
+  "titulo": "Cada bache haría botar tu coche 5 veces sin este aceite 🛢️",
+  "angulo": "oil forced through tiny holes in the shock absorber piston damps the spring (x-ray, taller) (version ES)",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "5",
+   "aceite",
+   "bache",
+   "botar",
+   "coche",
+   "haria",
+   "vec"
+  ]
+ },
+ "cut042": {
+  "id": "cut042",
+  "fecha": "2026-12-15",
+  "titulo": "Two steel blades 12 cm apart steer a 1,000-tonne train 🚆",
+  "angulo": "railway switch: point blades, motor, lock, frog and heater (x-ray, via)",
+  "propios": [
+   {
+    "video": "cut020",
+    "titulo": "Two 1,000-tonne leaves that let a ship through 🌉",
+    "parecido": 0.44
+   }
+  ],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "000",
+   "1",
+   "12",
+   "apart",
+   "blad",
+   "steel",
+   "steer",
+   "tonne",
+   "train",
+   "two"
+  ]
+ },
+ "cut043": {
+  "id": "cut043",
+  "fecha": "2026-12-15",
+  "titulo": "Dos cuchillas de acero a 12 cm desvían un tren de 1000 toneladas 🚆",
+  "angulo": "railway switch: point blades, motor, lock, frog and heater (x-ray, via) (version ES)",
+  "propios": [
+   {
+    "video": "cut034",
+    "titulo": "Dos hojas de 1000 toneladas que dejan pasar un barco 🌉",
+    "parecido": 0.4
+   }
+  ],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "1000",
+   "12",
+   "acero",
+   "cuchilla",
+   "desvian",
+   "dos",
+   "tonelada",
+   "tren"
+  ]
+ },
+ "cut044": {
+  "id": "cut044",
+  "fecha": "2026-12-15",
+  "titulo": "On every corner your two wheels travel different distances 🛞",
+  "angulo": "differential: ring gear, spider gears let outer wheel spin faster (x-ray, taller)",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "corner",
+   "different",
+   "distanc",
+   "every",
+   "travel",
+   "two",
+   "wheel"
+  ]
+ },
+ "cut045": {
+  "id": "cut045",
+  "fecha": "2026-12-15",
+  "titulo": "En cada curva tus dos ruedas recorren distancias distintas 🛞",
+  "angulo": "differential: ring gear, spider gears let outer wheel spin faster (x-ray, taller) (version ES)",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "curva",
+   "distancia",
+   "distinta",
+   "dos",
+   "recorren",
+   "rueda"
+  ]
+ },
+ "cut046": {
+  "id": "cut046",
+  "fecha": "2026-12-15",
+  "titulo": "Stopping from 100 km/h heats your brake disc to 500 degrees 🔥",
+  "angulo": "disc brake: caliper squeezes pads, kinetic energy into heat, glowing disc (x-ray, ciudad)",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "100",
+   "500",
+   "brake",
+   "degre",
+   "disc",
+   "heat",
+   "stopping"
+  ]
+ },
+ "cut047": {
+  "id": "cut047",
+  "fecha": "2026-12-15",
+  "titulo": "Frenar desde 100 km/h calienta tu disco a 500 grados 🔥",
+  "angulo": "disc brake: caliper squeezes pads, kinetic energy into heat, glowing disc (x-ray, ciudad) (version ES)",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "100",
+   "500",
+   "calienta",
+   "disco",
+   "frenar",
+   "grado"
+  ]
+ },
+ "cut048": {
+  "id": "cut048",
+  "fecha": "2026-12-15",
+  "titulo": "A 7,000-tonne submarine sinks on purpose, then floats back up 🌊",
+  "angulo": "ballast tanks flooded and blown with compressed air, hydroplanes (x-ray, mar)",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "000",
+   "7",
+   "back",
+   "float",
+   "purpose",
+   "sink",
+   "submarine",
+   "tonne"
+  ]
+ },
+ "cut049": {
+  "id": "cut049",
+  "fecha": "2026-12-15",
+  "titulo": "Un submarino de 7000 toneladas se hunde a propósito y vuelve a flotar 🌊",
+  "angulo": "ballast tanks flooded and blown with compressed air, hydroplanes (x-ray, mar) (version ES)",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "7000",
+   "flotar",
+   "hunde",
+   "proposito",
+   "submarino",
+   "tonelada",
+   "vuelve"
+  ]
+ },
+ "cut050": {
+  "id": "cut050",
+  "fecha": "2026-12-15",
+  "titulo": "Three legs catch a 70-tonne plane at 250 km/h ✈️",
+  "angulo": "landing gear: oleo strut oil and nitrogen, retraction, carbon brakes (x-ray, aeropuerto)",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "250",
+   "70",
+   "catch",
+   "leg",
+   "plane",
+   "three",
+   "tonne"
+  ]
+ },
+ "cut051": {
+  "id": "cut051",
+  "fecha": "2026-12-15",
+  "titulo": "Tres patas frenan un avión de 70 toneladas a 250 km/h ✈️",
+  "angulo": "landing gear: oleo strut oil and nitrogen, retraction, carbon brakes (x-ray, aeropuerto) (version ES)",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "250",
+   "70",
+   "avion",
+   "frenan",
+   "pata",
+   "tonelada",
+   "tre"
+  ]
+ },
+ "cut052": {
+  "id": "cut052",
+  "fecha": "2026-12-15",
+  "titulo": "Its blades spin in gas hotter than their own melting point 🔥",
+  "angulo": "jet engine: fan bypass, compressor, combustor, cooled turbine blades (x-ray, aeropuerto)",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "blad",
+   "gas",
+   "hotter",
+   "melting",
+   "own",
+   "point",
+   "spin"
+  ]
+ },
+ "cut053": {
+  "id": "cut053",
+  "fecha": "2026-12-15",
+  "titulo": "Sus álabes giran en un gas más caliente que su punto de fusión 🔥",
+  "angulo": "jet engine: fan bypass, compressor, combustor, cooled turbine blades (x-ray, aeropuerto) (version ES)",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "alab",
+   "caliente",
+   "fusion",
+   "gas",
+   "giran",
+   "punto"
+  ]
+ },
+ "cut054": {
+  "id": "cut054",
+  "fecha": "2026-12-15",
+  "titulo": "Subir un río 5 metros con una sola espiral 🌀",
+  "angulo": "archimedes screw lifting water (x-ray, campo) version ES de cut023",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "5",
+   "espiral",
+   "metro",
+   "rio",
+   "sola",
+   "subir"
+  ]
  }
 }
