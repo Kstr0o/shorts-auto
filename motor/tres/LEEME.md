@@ -129,6 +129,19 @@ Coste medido (4 núcleos, 1080p): unos 0,46 s por fotograma, es decir, unos 14 s
 Los 19 de `bano` a `campamento` están en `decorados2.js` (6/12) y los 30 de `banco` a `fondo_mar` en `decorados3.js` (10/12:
 dinero y trabajo para HSB, sitios de historias y unos cuantos raros para los Y si).
 
+## Estilo plano (2D dibujado con código, 15/12)
+
+Con `"estilo": "plano"` en el guion, el mismo guion se pinta en 2D plano (personajes de cabeza blanca con contorno negro y escenarios
+dibujados con código, sin IA) en vez de en 3D: `plano/personaje.js` (personaje, 16 poses, 9 caras, 16 objetos, pelo, barba, gafas...),
+`plano/sitios.js` (escenarios con las mismas marcas y cámaras que en 3D) y `plano/plano.js` (cámara, luz y hora). Rótulos, panel,
+etiquetas, símbolos, clima y transiciones son los de siempre. Va unas 10 veces más rápido que el 3D.
+
+Sitios con versión plana: `dormitorio`, `salon`, `cocina`, `calle`, `hospital`, `cafeteria`, `oficina`, `puente`, `pasillo`,
+`interrogatorio`, `azotea`, `sotano`, `metro`, `biblioteca`, `tienda`, `aeropuerto`, `parque`, `fiesta`, `callejon`, `coche`,
+`ascensor`, `laboratorio`, `campamento`, `clase`, `bano`, `gimnasio`, `ciudad`. Otro sitio da error al validar. No admite decorados
+propios (`<id>.js`) ni `tropas`. Norma: nada (símbolos, etiquetas, cascos, manos) tapa caras ni cuerpos; revisar de cerca antes de entregar.
+Un sitio nuevo se añade en `plano/sitios.js` con `fondo`, `delante` (lo que tapa a los personajes, como una mesa), `marcas` y `camaras`.
+
 ## Luz, clima y animaciones encima (6/12, formato de series de HSB)
 
 - `hora`: además de `dia`, `tarde` y `noche`, **`amanecer`** (rosa y dorado, sol bajo) y **`madrugada`** (hora azul).

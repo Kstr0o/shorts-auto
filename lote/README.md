@@ -344,6 +344,13 @@
 > Igual con **CUATRO largos de Historias Sin Blanca** (ingles, ~1.450-1.700 palabras, 9-11 min) en **4 capitulos** con `"partes": true` y **2 anzuelos de reserva** (`_s1_` y `_s2_`) (ver el bloque de partes de arriba) y, si hace falta, planos nuevos:
 > `historias/hisNNN_en.json`, `historias/hisNNN_s1_en.json`... y `historias/hisNNN.js`, siguiendo `historias/LEEME.md`;
 > valida con `python3 motor/historia.py historias/hisNNN_*.json` y anade los cuatro ids a `lote/cola_largos.json`.
+>
+> **ESTILO PLANO EN HSB (decision del dueno 15/12, desde el lote del 23/12; guiones del martes 22/12):** de los CUATRO largos HSB de cada
+> semana, el 1.º y el 3.º que anadas a `lote/cola_largos.json` llevan `"estilo": "plano"` (dibujo 2D hecho con codigo, `motor/tres/plano/`);
+> el 2.º y el 4.º siguen en 3D. Asi se alternan en el canal y se compara cual funciona mejor (vistas, % visto). Sus 2 anzuelos de reserva
+> llevan el MISMO `"estilo"` que su largo, y las partes salen solas del largo. Un largo plano usa SOLO los sitios de la tabla
+> "Estilo plano" de `motor/tres/LEEME.md`, sin `largos3d/hisNNN.js` propio ni `tropas`; el resto del guion (reparto, marcas, camaras,
+> poses, caras, objetos, luz, clima, panel, etiquetas, simbolos...) es igual que en 3D. Valida igual que los demas (`render3d.js ... validar`).
 
 ## Senales de los canales (antes de elegir temas, idea del dueno 23/11)
 

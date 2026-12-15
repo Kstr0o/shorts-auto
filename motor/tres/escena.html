@@ -31,7 +31,12 @@ const q = new URLSearchParams(location.search);
 const guion = await (await fetch(q.get('guion') || 'muestra.json')).json();
 const FAB = {...BIBLIO, ...MAS, ...MAS3, ...BATALLAS, ...(q.get('extra') ? await import('./' + q.get('extra')) : {})};
 const D = {};
-const dec = n => { if (!FAB[n]) throw new Error('decorado desconocido: ' + n); return D[n] ||= FAB[n](P); };
+// estilo plano (2D dibujado con codigo): mismos sitios, marcas y camaras, pintado por plano/plano.js
+const PLANO = guion.estilo === 'plano' ? await import('./plano/plano.js') : null;
+const dec = n => {
+  if (PLANO) { const S = PLANO.SITIOS[n]; if (!S) throw new Error(`sitio sin version plana: ${n} (hay: ${Object.keys(PLANO.SITIOS).join(', ')})`); return D[n] ||= {userData: {camaras: S.camaras, marcas: S.marcas, interior: S.interior}}; }
+  if (!FAB[n]) throw new Error('decorado desconocido: ' + n); return D[n] ||= FAB[n](P);
+};
 
 // ---- del guion a la linea de tiempo: cada escena dura lo que su frase (o su `dur`, o lo que diga la voz) y se trocea en planos de 2-3 s
 const VEL = 0.34;   // segundos por palabra mientras no haya voz
@@ -274,7 +279,8 @@ function encima(t, e, cab) {
   // todo lo que va pintado encima de la imagen en 2D; cab = donde esta la cabeza del primer personaje en pantalla
   const tt = t - e._ini, dur = e._fin - e._ini;
   if (e.panel) panel(e.panel, tt, dur);
-  (e.etiquetas || []).forEach((txt, i) => { const k = suave((tt - 0.3 - i * 0.6) / 0.3); if (k > 0) pastilla(txt.toUpperCase(), VERTICAL ? W * 0.5 : W * 0.66, (VERTICAL ? H * 0.38 : H * 0.2) + i * (VERTICAL ? 66 : 58), k, ['#ff7a2e', '#37c8b4', '#f4c233', '#e86a9a'][i % 4], VERTICAL ? 32 : 28); });
+  const ey = VERTICAL && cab && Math.abs(H * 0.38 - cab[1]) < 300 ? H * 0.16 : VERTICAL ? H * 0.38 : H * 0.2;   // las etiquetas nunca encima de la cara
+  (e.etiquetas || []).forEach((txt, i) => { const k = suave((tt - 0.3 - i * 0.6) / 0.3); if (k > 0) pastilla(txt.toUpperCase(), VERTICAL ? W * 0.5 : W * 0.66, ey + i * (VERTICAL ? 66 : 58), k, ['#ff7a2e', '#37c8b4', '#f4c233', '#e86a9a'][i % 4], VERTICAL ? 32 : 28); });
   if (cab) {
     if (e.anillo) anillo(cab[0], cab[1], tt, dur);
     const arriba = cab[1] - (VERTICAL ? 230 : 180), sitio = arriba > 110 && !e.panel ? [cab[0] + (VERTICAL ? 0 : 20), arriba] : [cab[0] + (cab[0] < W * 0.7 ? 200 : -200), Math.max(110, cab[1])];   // sin sitio encima: al lado
@@ -290,6 +296,13 @@ function encima(t, e, cab) {
 
 window.pintar = (t, limpio = false) => {
   const p = TL.find(p => t < p.ini + p.dur) || TL[TL.length - 1], s = p.s, tl = t - p.ini, k = suave(tl / p.dur) * 0.5 + (tl / p.dur) * 0.5;
+  if (PLANO) {
+    const grado = P.ANIMOS[p.e.animo || 'neutro'], r = PLANO.pintar(g2, p, t, guion, grado, W, H);
+    const destello = r.destello || (p.e.clima === 'tormenta' && azar(Math.floor(t * 3) + 7) > 0.8 && (t * 3 % 1) < 0.3 ? 1 : 0);
+    if (p.e.clima) clima(t, p.e.clima, destello, s.userData.interior); else if (destello) clima(t, '', destello);
+    acabado(grado); if (!limpio) { encima(t, p.e, r.cab); rotulos(t, p.e); }
+    return lienzo.toDataURL('image/jpeg', 0.93);
+  }
   ambientar(s, p.o.hora, p.o.animo);
   colocar(s, p.e, t - p.eIni);
   const destello = luces(s, p.e, t) || (p.e.clima === 'tormenta' && azar(Math.floor(t * 3) + 7) > 0.8 && (t * 3 % 1) < 0.3 ? 1 : 0);
