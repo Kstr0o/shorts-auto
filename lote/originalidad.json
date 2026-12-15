@@ -21244,7 +21244,7 @@
    "es": "¿Y si tu pueblo no viera el sol durante 83 días al año?",
    "en": "What if your village got no sun for 83 days a year?"
   },
-  "angulo": "Viganella (Italia): montañas tapan el sol de noviembre a febrero; en 2006 pusieron un espejo de 40 m2 en la ladera",
+  "angulo": "Viganella (Italia): las montañas tapan el sol de noviembre a febrero; en 2006 pusieron un espejo de 40 m2 en la ladera",
   "propios": [],
   "fuera": {},
   "motivos": [
@@ -21269,38 +21269,10 @@
   "id": "ysi224",
   "fecha": "2026-12-15",
   "titulo": {
-   "es": "¿Y si un río de vino tinto bajara por tu calle?",
-   "en": "What if a river of red wine ran down your street?"
-  },
-  "angulo": "São Lourenço do Bairro (Portugal, 2023): revientan depósitos de una bodega y 2 millones de litros bajan por la calle",
-  "propios": [],
-  "fuera": {},
-  "motivos": [
-   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
-  ],
-  "veredicto": "unico",
-  "parcial": true,
-  "firma": [
-   "bajara",
-   "calle",
-   "ran",
-   "red",
-   "rio",
-   "river",
-   "street",
-   "tinto",
-   "vino",
-   "wine"
-  ]
- },
- "ysi225": {
-  "id": "ysi225",
-  "fecha": "2026-12-15",
-  "titulo": {
    "es": "¿Y si te quedaras encerrado 41 horas en un ascensor?",
    "en": "What if you got stuck in an elevator for 41 hours?"
   },
-  "angulo": "Nicholas White, Nueva York 1999: 41 horas solo en un ascensor de oficina, cámara lo grabó todo",
+  "angulo": "Nicholas White, Nueva York 1999: 41 horas solo en un ascensor de oficina; la cámara lo grabó todo",
   "propios": [],
   "fuera": {},
   "motivos": [
@@ -21320,130 +21292,106 @@
    "stuck"
   ]
  },
+ "ysi225": {
+  "id": "ysi225",
+  "fecha": "2026-12-15",
+  "titulo": {
+   "es": "¿Y si estornudaras cada vez que te llenas comiendo?",
+   "en": "What if you sneezed every time your stomach got full?"
+  },
+  "angulo": "snatiation: reflejo de estornudo con el estómago lleno, descrito en 1989 y hereditario",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "comiendo",
+   "estornudara",
+   "every",
+   "full",
+   "got",
+   "llena",
+   "sneezed",
+   "stomach",
+   "time",
+   "vez"
+  ]
+ },
  "ysi226": {
   "id": "ysi226",
   "fecha": "2026-12-15",
   "titulo": {
-   "es": "¿Y si estornudaras cada minuto durante dos años y medio?",
-   "en": "What if you sneezed every minute for two and a half years?"
+   "es": "¿Y si te pusieran el dedo gordo del pie en la mano?",
+   "en": "What if surgeons moved your big toe onto your hand?"
   },
-  "angulo": "Donna Griffiths: 976 días seguidos estornudando (1981-1983), récord Guinness",
-  "propios": [
-   {
-    "video": "YSI_ES/b2AvuaZU3IM",
-    "titulo": "¿Y si estornudaras sin parar durante dos años y medio? 🤧",
-    "parecido": 0.83
-   },
-   {
-    "video": "ysi134",
-    "titulo": "¿Y si estornudaras sin parar durante dos años y medio? 🤧",
-    "parecido": 0.83
-   },
-   {
-    "video": "YSI_EN/2qzxwmr7XN4",
-    "titulo": "What if your city sank half a meter every year? 🏙️",
-    "parecido": 0.5
-   },
-   {
-    "video": "ysi110",
-    "titulo": "What if your city sank half a meter every year? 🏙️",
-    "parecido": 0.5
-   }
-  ],
+  "angulo": "transferencia dedo del pie a mano: microcirugía que une hueso, tendones, nervios y vasos de 1 mm",
+  "propios": [],
   "fuera": {},
   "motivos": [
-   "casi igual a nuestro YSI_ES/b2AvuaZU3IM (0.83)"
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
   ],
-  "veredicto": "repetido",
+  "veredicto": "unico",
+  "parcial": true,
   "firma": [
-   "ano",
-   "dos",
-   "durante",
-   "estornudara",
-   "every",
-   "half",
-   "medio",
-   "minute",
-   "minuto",
-   "sneezed",
-   "two",
-   "year"
+   "big",
+   "dedo",
+   "gordo",
+   "hand",
+   "mano",
+   "moved",
+   "onto",
+   "pie",
+   "pusieran",
+   "surgeon",
+   "toe"
   ]
  },
  "ysi227": {
   "id": "ysi227",
   "fecha": "2026-12-15",
   "titulo": {
-   "es": "¿Y si una ola de melaza de 8 metros arrasara tu barrio?",
-   "en": "What if an 8-metre wave of molasses flooded your street?"
+   "es": "¿Y si vivieras con dos corazones latiendo a la vez?",
+   "en": "What if you lived with two hearts beating at once?"
   },
-  "angulo": "Boston 1919: revienta un tanque de 8,7 millones de litros y la ola de melaza va a 56 km/h",
+  "angulo": "trasplante heterotópico: el corazón nuevo se conecta junto al viejo y los dos laten",
   "propios": [
    {
-    "video": "YSI_EN/4WU30RFFoxM",
-    "titulo": "What if a wave of molasses flooded your street? 🍯",
-    "parecido": 0.8
-   },
-   {
-    "video": "ysi096",
-    "titulo": "What if a wave of molasses flooded your street? 🍯",
-    "parecido": 0.8
-   },
-   {
-    "video": "YSI_ES/qhstit6tOzI",
-    "titulo": "¿Y si una ola de melaza inundara tu calle? 🍯",
-    "parecido": 0.4
-   },
-   {
-    "video": "ysi096",
-    "titulo": "¿Y si una ola de melaza inundara tu calle? 🍯",
-    "parecido": 0.4
+    "video": "ysi193",
+    "titulo": "¿Y si el corazón se te disparara cada vez que te levantas? 💓",
+    "parecido": 0.44
    }
   ],
   "fuera": {},
   "motivos": [
-   "casi igual a nuestro YSI_EN/4WU30RFFoxM (0.8)"
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
   ],
-  "veredicto": "repetido",
+  "veredicto": "unico",
+  "parcial": true,
   "firma": [
-   "8",
-   "arrasara",
-   "barrio",
-   "flooded",
-   "melaza",
-   "metre",
-   "metro",
-   "molass",
-   "ola",
-   "street",
-   "wave"
+   "beating",
+   "corazon",
+   "dos",
+   "heart",
+   "latiendo",
+   "lived",
+   "once",
+   "two",
+   "vez",
+   "viviera"
   ]
  },
  "ysi228": {
   "id": "ysi228",
   "fecha": "2026-12-15",
   "titulo": {
-   "es": "¿Y si un meteorito atravesara tu techo mientras duermes la siesta?",
-   "en": "What if a meteorite crashed through your roof during your nap?"
+   "es": "¿Y si tu sudor saliera de color azul?",
+   "en": "What if your sweat came out blue?"
   },
-  "angulo": "Ann Hodges, Alabama 1954: única persona confirmada golpeada por un meteorito, en su sofá",
-  "propios": [
-   {
-    "video": "ysi215",
-    "titulo": "What if a piece of the space station crashed through your roof? 🛰️",
-    "parecido": 0.5
-   },
-   {
-    "video": "YSI_EN/KbbaO0j6C84",
-    "titulo": "What if frozen blue ice from a plane crashed through your roof? 🧊",
-    "parecido": 0.46
-   },
-   {
-    "video": "ysi106",
-    "titulo": "What if frozen blue ice from a plane crashed through your roof? 🧊",
-    "parecido": 0.46
-   }
-  ],
+  "angulo": "cromhidrosis: lipofuscina en las glándulas apocrinas tiñe el sudor de azul, verde o negro",
+  "propios": [],
   "fuera": {},
   "motivos": [
    "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
@@ -21451,40 +21399,24 @@
   "veredicto": "unico",
   "parcial": true,
   "firma": [
-   "atravesara",
-   "crashed",
-   "duerm",
-   "during",
-   "meteorite",
-   "meteorito",
-   "mientra",
-   "nap",
-   "roof",
-   "siesta",
-   "techo",
-   "through"
+   "azul",
+   "blue",
+   "came",
+   "color",
+   "saliera",
+   "sudor",
+   "sweat"
   ]
  },
  "ysi229": {
   "id": "ysi229",
   "fecha": "2026-12-15",
   "titulo": {
-   "es": "¿Y si tuvieras hipo durante 68 años seguidos?",
-   "en": "What if you had hiccups for 68 years straight?"
+   "es": "¿Y si vivieras dos meses enterrado en tu coche bajo la nieve?",
+   "en": "What if you lived two months buried in your car under snow?"
   },
-  "angulo": "Charles Osborne: hipo de 1922 a 1990, unos 430 millones de hipos",
-  "propios": [
-   {
-    "video": "YSI_EN/cwPsHNY0wlI",
-    "titulo": "What if you had hiccups forever? 😖",
-    "parecido": 0.5
-   },
-   {
-    "video": "ysi057",
-    "titulo": "What if you had hiccups forever? 😖",
-    "parecido": 0.5
-   }
-  ],
+  "angulo": "Peter Skyllberg, Suecia 2012: 60 días en su coche cubierto de nieve, el coche hizo de iglú",
+  "propios": [],
   "fuera": {},
   "motivos": [
    "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
@@ -21492,26 +21424,30 @@
   "veredicto": "unico",
   "parcial": true,
   "firma": [
-   "68",
-   "ano",
-   "durante",
-   "had",
-   "hiccup",
-   "hipo",
-   "seguido",
-   "straight",
-   "tuviera",
-   "year"
+   "bajo",
+   "buried",
+   "car",
+   "coche",
+   "dos",
+   "enterrado",
+   "lived",
+   "mes",
+   "month",
+   "nieve",
+   "snow",
+   "two",
+   "under",
+   "viviera"
   ]
  },
  "ysi230": {
   "id": "ysi230",
   "fecha": "2026-12-15",
   "titulo": {
-   "es": "¿Y si llovieran telarañas sobre todo tu pueblo?",
-   "en": "What if spider webs rained over your whole town?"
+   "es": "¿Y si sintieras en tu piel cada golpe que ves?",
+   "en": "What if you felt on your skin every hit you see?"
   },
-  "angulo": "Goulburn y Wagga Wagga (Australia): millones de arañas sueltan hilos para volar (ballooning) y cubren campos enteros",
+  "angulo": "sinestesia espejo-tacto: 1-2 de cada 100 personas notan en su cuerpo el tacto que ven en otros",
   "propios": [],
   "fuera": {},
   "motivos": [
@@ -21520,24 +21456,25 @@
   "veredicto": "unico",
   "parcial": true,
   "firma": [
-   "llovieran",
-   "pueblo",
-   "rained",
-   "spider",
-   "telarana",
-   "town",
-   "web",
-   "whole"
+   "every",
+   "felt",
+   "golpe",
+   "hit",
+   "piel",
+   "see",
+   "sintiera",
+   "skin",
+   "ves"
   ]
  },
  "ysi231": {
   "id": "ysi231",
   "fecha": "2026-12-15",
   "titulo": {
-   "es": "¿Y si una ballena muerta explotara en mitad de tu calle?",
-   "en": "What if a dead whale exploded in the middle of your street?"
+   "es": "¿Y si te cosieran la mano dentro de la tripa para salvarla?",
+   "en": "What if doctors sewed your hand inside your belly to save it?"
   },
-  "angulo": "Tainan (Taiwán) 2004: cachalote de 60 toneladas explota por los gases mientras lo llevan en camión",
+  "angulo": "abdominal flap: a burned hand is buried under belly skin for ~3 weeks to grow new blood supply (Houston 2015)",
   "propios": [],
   "fuera": {},
   "motivos": [
@@ -21546,38 +21483,28 @@
   "veredicto": "unico",
   "parcial": true,
   "firma": [
-   "ballena",
-   "calle",
-   "dead",
-   "exploded",
-   "explotara",
-   "middle",
-   "mitad",
-   "muerta",
-   "street",
-   "whale"
+   "belly",
+   "cosieran",
+   "dentro",
+   "doctor",
+   "hand",
+   "inside",
+   "mano",
+   "salvarla",
+   "save",
+   "sewed",
+   "tripa"
   ]
  },
  "ysi232": {
   "id": "ysi232",
   "fecha": "2026-12-15",
   "titulo": {
-   "es": "¿Y si tu lago soltara una nube invisible una noche?",
-   "en": "What if the lake near your home released an invisible cloud one night?"
+   "es": "¿Y si la carretera a tu casa desapareciera bajo el mar dos veces al día?",
+   "en": "What if the road to your house vanished under the sea twice a day?"
   },
-  "angulo": "Lago Nyos (Camerún) 1986: erupción límnica de CO2 que baja al valle",
-  "propios": [
-   {
-    "video": "YSI_ES/_6UWDZ5TudQ",
-    "titulo": "¿Y si un lago soltara una nube que apaga un valle entero? 🌫️",
-    "parecido": 0.55
-   },
-   {
-    "video": "ysi095",
-    "titulo": "¿Y si un lago soltara una nube que apaga un valle entero? 🌫️",
-    "parecido": 0.55
-   }
-  ],
+  "angulo": "Holy Island (Lindisfarne) causeway: tide covers it twice daily, about 1 car a month gets stranded",
+  "propios": [],
   "fuera": {},
   "motivos": [
    "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
@@ -21585,29 +21512,46 @@
   "veredicto": "unico",
   "parcial": true,
   "firma": [
-   "cloud",
-   "home",
-   "invisible",
-   "lago",
-   "lake",
-   "near",
-   "night",
-   "noche",
-   "nube",
-   "one",
-   "released",
-   "soltara"
+   "bajo",
+   "carretera",
+   "casa",
+   "desapareciera",
+   "dos",
+   "house",
+   "mar",
+   "road",
+   "sea",
+   "twice",
+   "under",
+   "vanished",
+   "vec"
   ]
  },
  "ysi233": {
   "id": "ysi233",
   "fecha": "2026-12-15",
   "titulo": {
-   "es": "¿Y si tu ciudad necesitara espejos gigantes para ver el sol en invierno?",
-   "en": "What if your town needed giant mirrors to see the sun all winter?"
+   "es": "¿Y si cada vuelo en avión cambiara la hora de tu reloj?",
+   "en": "What if every flight changed the time on your watch?"
   },
-  "angulo": "Rjukan (Norway): 3 mirrors on the mountain since 2013 send sunlight to the square, dark Sept-March",
-  "propios": [],
+  "angulo": "Hafele-Keating 1971: four atomic clocks flown round the world gained or lost ~59-273 nanoseconds",
+  "propios": [
+   {
+    "video": "YSI_ES/t1IudUVVeYw",
+    "titulo": "¿Y si tu reloj interno durara 25 horas? 🌙",
+    "parecido": 0.4
+   },
+   {
+    "video": "ysi080",
+    "titulo": "¿Y si tu reloj interno durara 25 horas? 🌙",
+    "parecido": 0.4
+   },
+   {
+    "video": "ysi209",
+    "titulo": "What if your heart stopped every time you swallowed? 💓",
+    "parecido": 0.4
+   }
+  ],
   "fuera": {},
   "motivos": [
    "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
@@ -21615,78 +21559,76 @@
   "veredicto": "unico",
   "parcial": true,
   "firma": [
-   "all",
-   "ciudad",
-   "espejo",
-   "giant",
-   "gigant",
-   "invierno",
-   "mirror",
-   "necesitara",
-   "needed",
-   "see",
-   "sol",
-   "sun",
-   "town",
-   "ver",
-   "winter"
+   "avion",
+   "cambiara",
+   "changed",
+   "every",
+   "flight",
+   "hora",
+   "reloj",
+   "time",
+   "vuelo",
+   "watch"
   ]
  },
  "ysi234": {
   "id": "ysi234",
   "fecha": "2026-12-15",
   "titulo": {
-   "es": "¿Y si una ola de cerveza inundara tu calle?",
-   "en": "What if a wave of beer flooded your street?"
+   "es": "¿Y si toda tu ciudad oliera a huevo podrido cada día?",
+   "en": "What if your whole city smelled of rotten eggs every day?"
   },
-  "angulo": "London Beer Flood 1814: a vat bursts and 1.4 million litres of beer sweep through St Giles",
-  "propios": [
-   {
-    "video": "YSI_ES/qhstit6tOzI",
-    "titulo": "¿Y si una ola de melaza inundara tu calle? 🍯",
-    "parecido": 0.75
-   },
-   {
-    "video": "ysi096",
-    "titulo": "¿Y si una ola de melaza inundara tu calle? 🍯",
-    "parecido": 0.75
-   },
-   {
-    "video": "YSI_EN/4WU30RFFoxM",
-    "titulo": "What if a wave of molasses flooded your street? 🍯",
-    "parecido": 0.75
-   },
-   {
-    "video": "ysi096",
-    "titulo": "What if a wave of molasses flooded your street? 🍯",
-    "parecido": 0.75
-   }
-  ],
+  "angulo": "Rotorua (New Zealand): geothermal hydrogen sulphide; noses stop noticing after minutes",
+  "propios": [],
   "fuera": {},
   "motivos": [
-   "casi igual a nuestro YSI_ES/qhstit6tOzI (0.75)"
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
   ],
-  "veredicto": "repetido",
+  "veredicto": "unico",
+  "parcial": true,
   "firma": [
-   "beer",
-   "calle",
-   "cerveza",
-   "flooded",
-   "inundara",
-   "ola",
-   "street",
-   "wave"
+   "city",
+   "ciudad",
+   "egg",
+   "every",
+   "huevo",
+   "oliera",
+   "podrido",
+   "rotten",
+   "smelled",
+   "whole"
   ]
  },
  "ysi235": {
   "id": "ysi235",
   "fecha": "2026-12-15",
   "titulo": {
-   "es": "¿Y si tu trabajo fuera vivir en un faro sin nadie durante meses?",
-   "en": "What if your job was living alone on a lighthouse rock for months?"
+   "es": "¿Y si una ola de espuma de mar se tragara tu calle?",
+   "en": "What if a wave of sea foam swallowed your street?"
   },
-  "angulo": "lighthouse keepers on rock towers like Eddystone: supplies by boat, months cut off in storms",
-  "propios": [],
+  "angulo": "storm-whipped algae proteins turn sea water into foam that buries cars (Yamba 2007, Cleveleys)",
+  "propios": [
+   {
+    "video": "YSI_ES/qhstit6tOzI",
+    "titulo": "¿Y si una ola de melaza inundara tu calle? 🍯",
+    "parecido": 0.44
+   },
+   {
+    "video": "ysi096",
+    "titulo": "¿Y si una ola de melaza inundara tu calle? 🍯",
+    "parecido": 0.44
+   },
+   {
+    "video": "YSI_EN/4WU30RFFoxM",
+    "titulo": "What if a wave of molasses flooded your street? 🍯",
+    "parecido": 0.44
+   },
+   {
+    "video": "ysi096",
+    "titulo": "What if a wave of molasses flooded your street? 🍯",
+    "parecido": 0.44
+   }
+  ],
   "fuera": {},
   "motivos": [
    "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
@@ -21694,29 +21636,26 @@
   "veredicto": "unico",
   "parcial": true,
   "firma": [
-   "alone",
-   "durante",
-   "faro",
-   "fuera",
-   "job",
-   "lighthouse",
-   "living",
-   "mes",
-   "month",
-   "nadie",
-   "rock",
-   "trabajo",
-   "vivir"
+   "calle",
+   "espuma",
+   "foam",
+   "mar",
+   "ola",
+   "sea",
+   "street",
+   "swallowed",
+   "tragara",
+   "wave"
   ]
  },
  "ysi236": {
   "id": "ysi236",
   "fecha": "2026-12-15",
   "titulo": {
-   "es": "¿Y si tu pueblo estuviera construido debajo de una roca gigante?",
-   "en": "What if your whole street was built under a giant overhanging rock?"
+   "es": "¿Y si te hicieran crecer una oreja nueva dentro del brazo?",
+   "en": "What if doctors grew you a new ear inside your arm?"
   },
-  "angulo": "Setenil de las Bodegas (Spain): houses carved under cliffs of the river gorge",
+  "angulo": "Shamika Burrage 2018: cartilage from her ribs shaped into an ear and grown under forearm skin before the transplant",
   "propios": [],
   "fuera": {},
   "motivos": [
@@ -21725,19 +21664,18 @@
   "veredicto": "unico",
   "parcial": true,
   "firma": [
-   "built",
-   "construido",
-   "debajo",
-   "estuviera",
-   "giant",
-   "gigante",
-   "overhanging",
-   "pueblo",
-   "roca",
-   "rock",
-   "street",
-   "under",
-   "whole"
+   "arm",
+   "brazo",
+   "crecer",
+   "dentro",
+   "doctor",
+   "ear",
+   "grew",
+   "hicieran",
+   "inside",
+   "new",
+   "nueva",
+   "oreja"
   ]
  },
  "ysi237": {
