@@ -1,0 +1,1799 @@
+{
+ "id": "his024_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "partes": true,
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "ODA": {
+   "color": "#c08aa0",
+   "halo": "#ffd27a",
+   "pelo": "largo",
+   "peloColor": "#d8d8d8",
+   "k": 0.9
+  },
+  "PIKE": {
+   "color": "#5a5e66",
+   "halo": "#ffffff",
+   "pelo": "gorra"
+  },
+  "TEO": {
+   "color": "#e8a33a",
+   "halo": "#ffffff",
+   "pelo": "rizos",
+   "peloColor": "#2a1a10",
+   "k": 0.8
+  },
+  "LADY": {
+   "color": "#8a5aa8",
+   "halo": "#ffffff",
+   "pelo": "largo",
+   "peloColor": "#6a3a2a"
+  },
+  "NURSE": {
+   "color": "#e8e8f0",
+   "halo": "#3de0ff",
+   "pelo": "coleta",
+   "peloColor": "#1a1010"
+  },
+  "WHISTLE": {
+   "color": "#7a8a4a",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "barba": "#5a4030"
+  },
+  "GRANDAD": {
+   "color": "#8a6a4a",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#d0d0d0",
+   "k": 0.95
+  },
+  "HENRY": {
+   "color": "#4a4a52",
+   "halo": "#ffd27a",
+   "pelo": "sombrero",
+   "gabardina": true
+  }
+ },
+ "titulo": "Your Elevator Has a Floor 13. It Remembers Everyone Who Got Off.",
+ "descripcion": "Your new building has no button for floor 13, but every night at 3:13 the elevator stops there anyway. Each night one neighbour steps out, and by morning everyone has forgotten them. Everyone except you and the old lady from 12B.\n\nAn original animated story in 4 parts. Fiction.\n\n#story #animation",
+ "tags": [
+  "floor 13 story",
+  "elevator story",
+  "animated story",
+  "story time",
+  "mystery story"
+ ],
+ "paquete": {
+  "titulo": "Your Elevator Has a Floor 13. It Remembers Everyone Who Got Off.",
+  "miniatura": "you in an old elevator, the display glowing 13 at 3:13, doors opening on a candlelit corridor of doors; text: 3:13"
+ },
+ "promesa": "By the end of this, you'll know who floor thirteen is really for, and why you're the only one who remembers.",
+ "originalidad": "The hidden floor keeps the people nobody would miss; the cure is a building of strangers learning each other's names, and the old lady has visited her husband there for forty years.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 0,
+  "descartados": [
+   "There's no button for floor 13. It stops there anyway.",
+   "Every night one neighbour steps out at floor 13."
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "ascensor",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 9,
+   "texto": "Your elevator has no button for floor thirteen. But every night at three thirteen, it stops there anyway.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "esquina",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planta": 13,
+   "capitulo": "3:13",
+   "transicion": "flash",
+   "etiquetas": [
+    "3:13",
+    "Floor 13"
+   ]
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 9,
+   "texto": "Tonight the doors are opening, and the old lady from twelve B is stepping out.",
+   "quien": [
+    {
+     "id": "ODA",
+     "en": "fondo",
+     "pose": "andar",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "esquina",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "planta": 13
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 9,
+   "texto": "She turns around, smiles, and says, don't worry, dear. Nobody's going to remember me anyway.",
+   "quien": [
+    {
+     "id": "ODA",
+     "en": "fondo",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "esquina",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planta": 13
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "madrugada",
+   "animo": "terror",
+   "dia": 9,
+   "texto": "Because that's what floor thirteen does. It keeps one person a night, and everyone else forgets they ever existed.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "lejos",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "luz": "parpadeo"
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "madrugada",
+   "animo": "terror",
+   "dia": 9,
+   "texto": "By the end of this, you'll know who floor thirteen is really for, and why you're the only one who remembers.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 1,
+   "texto": "Let's go back nine days, to the morning you moved into the building with one suitcase.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "andar",
+     "e": "feliz",
+     "objeto": "maleta"
+    }
+   ],
+   "transicion": "rebobinar",
+   "panel": {
+    "titulo": "Day",
+    "de": 9,
+    "a": 1,
+    "insignia": "Rewind"
+   }
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 1,
+   "texto": "Twenty floors, old brass doors, cheap rent. And you don't know a single person in this city.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "escaparate",
+     "pose": "quieto",
+     "e": "normal",
+     "objeto": "maleta"
+    }
+   ],
+   "etiquetas": [
+    "20 floors",
+    "Cheap rent"
+   ]
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 1,
+   "texto": "In the elevator you count the buttons. Eleven, twelve, fourteen. No thirteen. Lots of old buildings skip it.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "botones",
+     "pose": "senalar",
+     "e": "normal"
+    }
+   ],
+   "planta": 1,
+   "etiquetas": [
+    "12",
+    "14"
+   ]
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 1,
+   "texto": "A tiny old lady gets in with a bag of oranges. She says, you must be the new one. I'm Mrs. Oda. Twelve B.",
+   "quien": [
+    {
+     "id": "ODA",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "feliz",
+     "objeto": "bolsa"
+    },
+    {
+     "id": "YOU",
+     "en": "esquina",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "planta": 1
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 1,
+   "texto": "She's lived here for forty years. She knows every name on every floor.",
+   "quien": [
+    {
+     "id": "ODA",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "feliz",
+     "objeto": "bolsa"
+    }
+   ],
+   "planta": 5,
+   "sube": 0.6,
+   "etiquetas": [
+    "40 years"
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 1,
+   "texto": "That evening she brings you soup and talks for an hour about the neighbours.",
+   "quien": [
+    {
+     "id": "ODA",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "feliz",
+     "objeto": "taza"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 1,
+   "texto": "The man in nine A who whistles. The nurse in fifteen C. The boy in seven F who plays the trumpet badly.",
+   "quien": [
+    {
+     "id": "ODA",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "9A",
+    "15C",
+    "7F"
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "neutro",
+   "dia": 1,
+   "texto": "That night you can't sleep. Boxes everywhere. Strange noises in the pipes.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "neutro",
+   "dia": 1,
+   "texto": "At three in the morning you go down to the lobby for a bottle of water.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "andar",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "On the way back up, the numbers go ten, eleven, twelve.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "planta": 10,
+   "sube": 1,
+   "panel": {
+    "titulo": "Floor",
+    "de": 10,
+    "a": 12
+   }
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "Then the elevator stops. The display says thirteen. Your watch says three thirteen.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planta": 13,
+   "sfx": "golpe",
+   "etiquetas": [
+    "13",
+    "3:13"
+   ]
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "The doors open on a corridor you've never seen. Warm light. Rows of doors.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "planta": 13
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "There are no numbers on the doors. Just names. And under each name, a year.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "luz": "velas",
+   "etiquetas": [
+    "Names",
+    "Years"
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "At the far end, a man in pyjamas is walking away from you, very slowly.",
+   "quien": [
+    {
+     "id": "WHISTLE",
+     "en": "fondo",
+     "pose": "andar",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "luz": "velas"
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "You call out. He doesn't turn around. He opens a door with his name on it and goes in.",
+   "quien": [
+    {
+     "id": "WHISTLE",
+     "en": "lejos",
+     "pose": "andar",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "senalar",
+     "e": "miedo"
+    }
+   ],
+   "luz": "velas"
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "Behind you the elevator doors start closing. You jump back in, and it drops to your floor like nothing happened.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "esquina",
+     "pose": "correr",
+     "e": "miedo"
+    }
+   ],
+   "planta": 16
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 2,
+   "texto": "In the morning you tell yourself it was a dream. New building. No sleep.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "alerta",
+   "dia": 2,
+   "texto": "Then you see the door of nine A wide open. Empty. Freshly painted. Like nobody ever lived there.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "pensar",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "alerta",
+   "dia": 2,
+   "texto": "The man who whistled. Mrs. Oda told you about him only yesterday.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "alerta",
+   "dia": 2,
+   "texto": "You ask the super. He shrugs and says, nine A? That's been empty for years.",
+   "quien": [
+    {
+     "id": "PIKE",
+     "en": "taquilla",
+     "pose": "cruzado",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "That night you start a list. Every name Mrs. Oda told you about, and every door.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "serio",
+     "objeto": "papel"
+    }
+   ],
+   "capitulo": "The list"
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "Nine A. Whistling man. Gone.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "pensar",
+     "e": "serio",
+     "objeto": "papel"
+    }
+   ],
+   "etiquetas": [
+    "9A: gone"
+   ]
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "Day three. At three thirteen you're already in the elevator, waiting.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "esquina",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "planta": 12
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "It stops at thirteen, the doors open, and the nurse from fifteen C walks out in her uniform.",
+   "quien": [
+    {
+     "id": "NURSE",
+     "en": "fondo",
+     "pose": "andar",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "esquina",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "planta": 13
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "You grab her arm. It's warm. She looks at you kindly, like you're a child.",
+   "quien": [
+    {
+     "id": "NURSE",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "esquina",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planta": 13
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "madrugada",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "She says, it's alright. Nobody visits me anyway. And she steps out.",
+   "quien": [
+    {
+     "id": "NURSE",
+     "en": "fondo",
+     "pose": "andar",
+     "e": "triste"
+    }
+   ],
+   "planta": 13
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "alerta",
+   "dia": 4,
+   "texto": "Next morning fifteen C is empty. Her name is gone from the mailbox.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 4,
+   "texto": "At the hospital where she worked, nobody has ever heard of her.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 4,
+   "texto": "You look at your list and see it. The whistling man lived alone. The nurse lived alone.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "pensar",
+     "e": "serio",
+     "objeto": "papel"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 4,
+   "texto": "Nobody visited them. Nobody called. When they left, there was nobody left to remember.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "triste",
+     "objeto": "papel"
+    }
+   ],
+   "etiquetas": [
+    "Lived alone",
+    "No visitors"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 4,
+   "texto": "Floor thirteen doesn't take people. It takes the people nobody would miss.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "ventana",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 4,
+   "texto": "You knock on Mrs. Oda's door with your list. She reads it and goes very quiet.",
+   "quien": [
+    {
+     "id": "ODA",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "triste",
+     "objeto": "papel"
+    },
+    {
+     "id": "YOU",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 4,
+   "texto": "Then she says, I remember them too. I always remember. That's the problem, dear.",
+   "quien": [
+    {
+     "id": "ODA",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 4,
+   "texto": "Why do the two of you remember, when nobody else does? She just smiles and pours more tea.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla2",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "simbolo": "?"
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 5,
+   "texto": "Day five. You take your list and start knocking on doors.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "andar",
+     "e": "serio",
+     "objeto": "papel"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 5,
+   "texto": "Seven F. The trumpet kid. He lives with his grandad, who barely leaves his chair.",
+   "quien": [
+    {
+     "id": "TEO",
+     "en": "taquilla",
+     "pose": "quieto",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 5,
+   "texto": "Three D. A lady who hasn't spoken to anyone in a month.",
+   "quien": [
+    {
+     "id": "LADY",
+     "en": "taquilla2",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 5,
+   "texto": "There are dozens of them. A whole building of people living alone, one wall apart.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "lejos",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "31 people",
+    "Alone"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 5,
+   "texto": "Then you add one more name to the bottom of the list. Yours.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "triste",
+     "objeto": "papel"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 5,
+   "texto": "You moved here alone. Nobody in this city knows you. Except Mrs. Oda.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "ventana",
+     "pose": "pensar",
+     "e": "triste"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 6,
+   "texto": "Day six. Three thirteen. This time it's the trumpet boy's grandad who shuffles out at thirteen.",
+   "quien": [
+    {
+     "id": "GRANDAD",
+     "en": "fondo",
+     "pose": "andar",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "esquina",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planta": 13
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 6,
+   "texto": "You shout, your grandson plays that trumpet every night for you! He stops.",
+   "quien": [
+    {
+     "id": "GRANDAD",
+     "en": "fondo",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "esquina",
+     "pose": "senalar",
+     "e": "miedo"
+    }
+   ],
+   "planta": 13
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "madrugada",
+   "animo": "asombro",
+   "dia": 6,
+   "texto": "He turns around. For a second, the doors close with him still inside.",
+   "quien": [
+    {
+     "id": "GRANDAD",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "planta": 13
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "madrugada",
+   "animo": "triste",
+   "dia": 6,
+   "texto": "Then they open again, and he walks out anyway. One voice wasn't enough.",
+   "quien": [
+    {
+     "id": "GRANDAD",
+     "en": "fondo",
+     "pose": "andar",
+     "e": "triste"
+    }
+   ],
+   "planta": 13,
+   "silencio": true
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 7,
+   "texto": "Day seven. Seven F is quiet. The trumpet boy tells you he lives alone with his mom. He always has.",
+   "quien": [
+    {
+     "id": "TEO",
+     "en": "taquilla",
+     "pose": "quieto",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "capitulo": "Mrs. Oda"
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 7,
+   "texto": "But he hums the same tune all morning, and he doesn't know where he learned it.",
+   "quien": [
+    {
+     "id": "TEO",
+     "en": "taquilla",
+     "pose": "pensar",
+     "e": "normal"
+    }
+   ],
+   "simbolo": "musica"
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 7,
+   "texto": "So something stays. Not the name. Not the face. But something.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 7,
+   "texto": "In the basement, the super shows you the old building plans.",
+   "quien": [
+    {
+     "id": "PIKE",
+     "en": "cajas",
+     "pose": "quieto",
+     "e": "serio",
+     "objeto": "papel"
+    },
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 7,
+   "texto": "Nineteen eighty-six. Twenty floors, plus a thirteenth that was never built. Just a gap in the shaft.",
+   "quien": [
+    {
+     "id": "PIKE",
+     "en": "cajas",
+     "pose": "senalar",
+     "e": "serio",
+     "objeto": "papel"
+    }
+   ],
+   "etiquetas": [
+    "1986",
+    "Floor 13: never built"
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 7,
+   "texto": "And in the margin, a name written in pencil. Henry Oda.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "!",
+   "etiquetas": [
+    "Henry Oda"
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 7,
+   "texto": "That night, Mrs. Oda finally tells you. Henry was her husband.",
+   "quien": [
+    {
+     "id": "ODA",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 7,
+   "texto": "He was the night watchman here. In nineteen eighty-six he got in the elevator at three thirteen, and never came back.",
+   "quien": [
+    {
+     "id": "ODA",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "3:13",
+    "1986"
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 7,
+   "texto": "The police said he'd left her. The neighbours forgot him within a month. She never did.",
+   "quien": [
+    {
+     "id": "ODA",
+     "en": "silla1",
+     "pose": "pensar",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 7,
+   "texto": "Every night since, at three thirteen, she has ridden up to floor thirteen to visit him.",
+   "quien": [
+    {
+     "id": "ODA",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "simbolo": "corazon"
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 7,
+   "texto": "That's why she remembers. And that's why you do. You both ride that elevator at night.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla2",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 7,
+   "texto": "Then she says the thing you were afraid of. Tomorrow I'm going to stay, dear. I'm tired.",
+   "quien": [
+    {
+     "id": "ODA",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 7,
+   "texto": "Your list has thirty-one names. The first one is hers.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "triste",
+     "objeto": "papel"
+    }
+   ],
+   "etiquetas": [
+    "#1 Mrs. Oda"
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 7,
+   "texto": "You lie awake. If floor thirteen takes the people nobody would miss...",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 7,
+   "texto": "Then the only way to stop it is to make sure everybody is missed.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "ventana",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "simbolo": "idea",
+   "silencio": true
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 8,
+   "texto": "Day eight. You knock on every door in the building. All twenty floors.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "andar",
+     "e": "serio",
+     "objeto": "papel"
+    }
+   ],
+   "capitulo": "Everyone who got off"
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 8,
+   "texto": "You don't sell anything. You just say, Mrs. Oda in twelve B needs visitors tonight. Bring a chair.",
+   "quien": [
+    {
+     "id": "LADY",
+     "en": "taquilla",
+     "pose": "quieto",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 8,
+   "texto": "Most people shut the door. The trumpet boy says yes. So does the lady from three D.",
+   "quien": [
+    {
+     "id": "TEO",
+     "en": "taquilla2",
+     "pose": "saludar",
+     "e": "feliz"
+    },
+    {
+     "id": "LADY",
+     "en": "taquilla",
+     "pose": "saludar",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "alegre",
+   "dia": 8,
+   "texto": "By evening, Mrs. Oda's tiny kitchen is full of strangers drinking her tea.",
+   "quien": [
+    {
+     "id": "ODA",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "feliz",
+     "objeto": "taza"
+    },
+    {
+     "id": "LADY",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "feliz",
+     "objeto": "taza"
+    },
+    {
+     "id": "TEO",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "alegre",
+   "dia": 8,
+   "texto": "She tells them about the man in nine A who whistled. The nurse from fifteen C. Her husband Henry.",
+   "quien": [
+    {
+     "id": "ODA",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 8,
+   "texto": "And for the first time, someone listens. They write the names down.",
+   "quien": [
+    {
+     "id": "LADY",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "feliz",
+     "objeto": "papel"
+    }
+   ],
+   "etiquetas": [
+    "9A",
+    "15C",
+    "Henry"
+   ]
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 8,
+   "texto": "Three thirteen. The elevator comes for her anyway, and she gets in.",
+   "quien": [
+    {
+     "id": "ODA",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "esquina",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planta": 12
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 8,
+   "texto": "But this time she's not alone. You get in with her. So does the trumpet boy. So does the lady from three D.",
+   "quien": [
+    {
+     "id": "ODA",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "esquina",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "TEO",
+     "en": "fondo",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "LADY",
+     "en": "botones",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "planta": 12
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "madrugada",
+   "animo": "asombro",
+   "dia": 8,
+   "texto": "Thirteen. The doors open, and the corridor is full of people in pyjamas, standing at their doors.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "esquina",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "planta": 13
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "madrugada",
+   "animo": "asombro",
+   "dia": 8,
+   "texto": "The whistling man. The nurse. And at the very end, an old man in a watchman's coat.",
+   "quien": [
+    {
+     "id": "WHISTLE",
+     "en": "taquilla",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "NURSE",
+     "en": "taquilla2",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "HENRY",
+     "en": "fondo",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "luz": "velas"
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "madrugada",
+   "animo": "asombro",
+   "dia": 8,
+   "texto": "Floor thirteen was never a trap. It was the only place in the building where they were remembered.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "luz": "velas"
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "madrugada",
+   "animo": "calido",
+   "dia": 8,
+   "texto": "Mrs. Oda walks to the end of the corridor and takes Henry's hand.",
+   "quien": [
+    {
+     "id": "ODA",
+     "en": "fondo",
+     "pose": "abrazo",
+     "e": "feliz"
+    },
+    {
+     "id": "HENRY",
+     "en": "lejos",
+     "pose": "abrazo",
+     "e": "feliz"
+    }
+   ],
+   "luz": "velas"
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "madrugada",
+   "animo": "calido",
+   "dia": 8,
+   "texto": "Behind you, the trumpet boy starts to play, badly. The tune he's been humming all week.",
+   "quien": [
+    {
+     "id": "TEO",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "simbolo": "musica",
+   "luz": "velas"
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "madrugada",
+   "animo": "asombro",
+   "dia": 8,
+   "texto": "And the grandad in pyjamas looks up, because it's his tune. He's the one who taught it.",
+   "quien": [
+    {
+     "id": "GRANDAD",
+     "en": "taquilla",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "TEO",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "luz": "velas"
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "madrugada",
+   "animo": "asombro",
+   "dia": 8,
+   "texto": "One by one the doors on floor thirteen open, and the people walk back toward the elevator.",
+   "quien": [
+    {
+     "id": "WHISTLE",
+     "en": "centro",
+     "pose": "andar",
+     "e": "feliz"
+    },
+    {
+     "id": "NURSE",
+     "en": "lejos",
+     "pose": "andar",
+     "e": "feliz"
+    }
+   ],
+   "luz": "velas"
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "madrugada",
+   "animo": "asombro",
+   "dia": 8,
+   "texto": "Because now somebody downstairs will remember them.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "luz": "velas",
+   "silencio": true
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "madrugada",
+   "animo": "calido",
+   "dia": 8,
+   "texto": "The elevator goes down packed. Twelve. Eleven. All the way to the lobby.",
+   "quien": [
+    {
+     "id": "GRANDAD",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "WHISTLE",
+     "en": "fondo",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "NURSE",
+     "en": "botones",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "esquina",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "planta": 13,
+   "sube": -3,
+   "panel": {
+    "titulo": "Floor",
+    "de": 13,
+    "a": 1
+   }
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 9,
+   "texto": "In the morning, nine A is whistling again. Fifteen C is back from her shift. Seven F has a grandad.",
+   "quien": [
+    {
+     "id": "WHISTLE",
+     "en": "taquilla",
+     "pose": "saludar",
+     "e": "feliz"
+    },
+    {
+     "id": "GRANDAD",
+     "en": "taquilla2",
+     "pose": "saludar",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 9,
+   "texto": "And nobody can remember why they never knocked on each other's doors before.",
+   "quien": [
+    {
+     "id": "LADY",
+     "en": "taquilla",
+     "pose": "saludar",
+     "e": "feliz"
+    },
+    {
+     "id": "TEO",
+     "en": "taquilla2",
+     "pose": "saludar",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 9,
+   "texto": "Mrs. Oda doesn't come back down. She stayed with Henry. She left you a note.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "triste",
+     "objeto": "carta"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 9,
+   "texto": "It says: thank you for remembering. Now make sure somebody remembers you.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "feliz",
+     "objeto": "carta"
+    }
+   ]
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 30,
+   "texto": "Weeks later, you still ride the elevator at night sometimes.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "planta": 12
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 30,
+   "texto": "At three thirteen it still stops between twelve and fourteen. Just for a second.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "planta": 13,
+   "etiquetas": [
+    "3:13"
+   ]
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "madrugada",
+   "animo": "asombro",
+   "dia": 30,
+   "texto": "Not to take anyone. Just to check that someone is still remembering.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "planta": 13,
+   "silencio": true
+  }
+ ]
+}

@@ -1,0 +1,1480 @@
+{
+ "id": "his020_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "partes": true,
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "KID": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e",
+   "pelo": "gorra",
+   "k": 0.85
+  },
+  "GRAN": {
+   "color": "#c08aa0",
+   "halo": "#ffd27a",
+   "pelo": "largo",
+   "peloColor": "#d8d8d8",
+   "gafas": "#3a2a20",
+   "k": 0.9
+  },
+  "MAYA": {
+   "color": "#e8a33a",
+   "halo": "#ffffff",
+   "pelo": "rizos",
+   "peloColor": "#2a1a10"
+  },
+  "BOSS": {
+   "color": "#3a3a44",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "corbata": "#b03030"
+  }
+ },
+ "titulo": "You Can Call Your Past Self for One Minute Every Night.",
+ "descripcion": "Your late grandmother left you her old green phone and a note: 11:59, one minute, be kind to him. When you dial your childhood home, fifteen-year-old you picks up. Every call makes your life better. Then the photos of you and your gran start to disappear.\n\nAn original animated story in 4 parts. Fiction.\n\n#story #animation",
+ "tags": [
+  "call your past self",
+  "time phone story",
+  "animated story",
+  "story time",
+  "emotional story"
+ ],
+ "paquete": {
+  "titulo": "You Can Call Your Past Self for One Minute Every Night.",
+  "miniatura": "you on an old green phone at 11:59, split with your 15-year-old self holding the same phone; text: 1 MINUTE"
+ },
+ "promesa": "By the end of this, you'll know what every call really cost, and what Gran knew all along.",
+ "originalidad": "Each fix steals the evenings the boy spent with his grandmother, and she knew the phone because she once lost her own mother's evenings to it.",
+ "gancho": {
+  "formula": "revelacion",
+  "nota": 0,
+  "descartados": [
+   "Gran died ten years ago, so how does she know?",
+   "Ten calls, ten changes."
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 10,
+   "texto": "Every night at eleven fifty-nine you dial your childhood home on your grandmother's old phone. And you pick up. Fifteen years ago.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "serio",
+     "objeto": "telefono"
+    }
+   ],
+   "capitulo": "11:59",
+   "transicion": "flash",
+   "etiquetas": [
+    "11:59",
+    "1 minute"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 10,
+   "texto": "Ten calls so far. Every single one changed something in your life.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "serio",
+     "objeto": "telefono"
+    }
+   ],
+   "etiquetas": [
+    "10 calls"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 10,
+   "texto": "But tonight, before you can speak, the boy whispers, please stop calling. Gran says you're making it worse.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "susto",
+     "e": "miedo",
+     "objeto": "telefono"
+    }
+   ],
+   "simbolo": "!"
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 10,
+   "texto": "Gran died ten years ago. So how does she know about the calls?",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "pensar",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "?"
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 10,
+   "texto": "By the end of this, you'll know what every call really cost, and what Gran knew all along.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "ventana",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 1,
+   "texto": "Let's go back ten days, to the morning Gran's apartment became yours.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "andar",
+     "e": "triste",
+     "objeto": "llave"
+    }
+   ],
+   "transicion": "rebobinar",
+   "panel": {
+    "titulo": "Day",
+    "de": 10,
+    "a": 1,
+    "insignia": "Rewind"
+   }
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 1,
+   "texto": "You're thirty. You haven't been inside since her funeral.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "triste",
+     "objeto": "llave"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 1,
+   "texto": "Everything is just how she left it. The card table. The cookie tin. The ugly green phone.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "Card table",
+    "Cookie tin",
+    "Green phone"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Taped to the phone there's a note in her handwriting. Eleven fifty-nine. One minute. Be kind to him.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "serio",
+     "objeto": "papel"
+    }
+   ],
+   "etiquetas": [
+    "11:59",
+    "Be kind to him"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 1,
+   "texto": "You smile. Gran loved riddles. You eat a cookie and forget about it.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "But at eleven fifty-nine, without knowing why, you dial the number of the house you grew up in.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "normal",
+     "objeto": "telefono"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "It rings twice. Someone picks up. A boy's voice, cracking, says hello?",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "preocupado",
+     "objeto": "telefono"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Your voice. At fifteen.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "susto",
+     "e": "miedo",
+     "objeto": "telefono"
+    }
+   ],
+   "simbolo": "!",
+   "silencio": true
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "On the other end, in a bedroom full of posters, fifteen-year-old you is holding the phone.",
+   "quien": [
+    {
+     "id": "KID",
+     "en": "cama",
+     "pose": "telefono",
+     "e": "preocupado",
+     "objeto": "telefono"
+    }
+   ],
+   "etiquetas": [
+    "2011"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "You panic and say the first thing that comes to mind. Study for the chemistry test. Page forty-two.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "miedo",
+     "objeto": "telefono"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Then the line goes dead. Exactly one minute.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "panel": {
+    "titulo": "Call",
+    "de": 60,
+    "a": 0
+   }
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 2,
+   "texto": "Next morning there's a framed certificate on the wall you've never seen. Top of the class in chemistry.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Chemistry: A"
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 2,
+   "texto": "And you remember the test now. Both versions. The one you failed, and the one you didn't.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "So the next night you call again. And the night after that.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "serio",
+     "objeto": "telefono"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "Don't quit the swim team. Say sorry to Maya. Never get on the red scooter.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "serio",
+     "objeto": "telefono"
+    }
+   ],
+   "etiquetas": [
+    "Swim team",
+    "Maya",
+    "Red scooter"
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 5,
+   "texto": "Every morning your life is a little better. The scar on your knee is gone. Maya still talks to you.",
+   "quien": [
+    {
+     "id": "MAYA",
+     "en": "escaparate",
+     "pose": "saludar",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "saludar",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 6,
+   "texto": "By day six you have a desk with a window and a boss who knows your name.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "despacho",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "BOSS",
+     "en": "pasillo",
+     "pose": "saludar",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 6,
+   "texto": "One minute a night, and you're rewriting your whole life.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "despacho",
+     "pose": "teclear",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "6 calls"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 6,
+   "texto": "But on the sixth call, the boy says something odd. You sound tired. Are you okay?",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "serio",
+     "objeto": "telefono"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 6,
+   "texto": "You don't answer. The minute runs out.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 7,
+   "texto": "Day seven. You put the cookie tin back on Gran's shelf, and you notice the photos.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "capitulo": "What changed"
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 7,
+   "texto": "There used to be dozens. You and Gran playing cards. Fishing. Burnt birthday cakes.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Photos: 38"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 7,
+   "texto": "Now there are five.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "!",
+   "etiquetas": [
+    "Photos: 5"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 7,
+   "texto": "You try to remember the fishing trip. You can't. It isn't blurry. It's gone.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "pensar",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 7,
+   "texto": "You meet Maya for coffee and ask her. Do you remember my gran's card nights?",
+   "quien": [
+    {
+     "id": "MAYA",
+     "en": "mesa1",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "mesa2",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 7,
+   "texto": "She frowns. You never went to your gran's. You were always home, waiting for some phone call.",
+   "quien": [
+    {
+     "id": "MAYA",
+     "en": "mesa1",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Always waiting"
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 7,
+   "texto": "Every night at eleven fifty-nine, she says. You wouldn't even come to my birthday.",
+   "quien": [
+    {
+     "id": "MAYA",
+     "en": "mesa1",
+     "pose": "cruzado",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "mesa2",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 7,
+   "texto": "And you understand. The boy doesn't go to Gran's anymore. He sits by the phone and waits for you.",
+   "quien": [
+    {
+     "id": "KID",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "triste",
+     "objeto": "telefono"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 7,
+   "texto": "Every evening he used to spend with her, he spends waiting for one minute with a stranger.",
+   "quien": [
+    {
+     "id": "KID",
+     "en": "ventana",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 7,
+   "texto": "You fixed his grades and his knee and his friendships. And you took away his grandmother.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 8,
+   "texto": "Day eight. You decide to fix it with one call. Go to Gran's. Every night. No matter what.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "serio",
+     "objeto": "telefono"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 8,
+   "texto": "The boy listens. He says okay. Then he asks, will you call me tomorrow?",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "preocupado",
+     "objeto": "telefono"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 8,
+   "texto": "And you can't say no to him. So you say yes.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "triste",
+     "objeto": "telefono"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 9,
+   "texto": "Next morning the photos are still gone. He went to Gran's, but he left at eleven thirty to wait by the phone.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "Photos: 4"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 9,
+   "texto": "Every promise to call him again is one more night he isn't with her.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "ventana",
+     "pose": "pensar",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "parque",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 9,
+   "texto": "You walk to the park where Gran used to feed the pigeons, and try to remember her voice.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "banco",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "parque",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 9,
+   "texto": "You get the words. Be kind to him. But not the voice. That's gone too.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "banco",
+     "pose": "pensar",
+     "e": "triste"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 10,
+   "texto": "Day ten. Her face is fading, and the photos are down to three.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "capitulo": "Gran's rule",
+   "etiquetas": [
+    "Photos: 3"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 10,
+   "texto": "You dial, and before you can speak, the boy whispers. Please stop calling. Gran says you're making it worse.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "miedo",
+     "objeto": "telefono"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 10,
+   "texto": "He told her everything. She didn't laugh. She asked to talk to you.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "preocupado",
+     "objeto": "telefono"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 10,
+   "texto": "There's a rustle, and a voice you haven't heard in ten years says, hello, sweetheart.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "triste",
+     "objeto": "telefono"
+    }
+   ],
+   "simbolo": "corazon"
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 10,
+   "texto": "In her kitchen, fifteen years ago, Gran is holding the green phone and smiling.",
+   "quien": [
+    {
+     "id": "GRAN",
+     "en": "silla1",
+     "pose": "telefono",
+     "e": "feliz",
+     "objeto": "telefono"
+    },
+    {
+     "id": "KID",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 10,
+   "texto": "She says, I know this phone. I had one too, when I was young. I called myself for a whole year.",
+   "quien": [
+    {
+     "id": "GRAN",
+     "en": "silla1",
+     "pose": "telefono",
+     "e": "serio",
+     "objeto": "telefono"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 10,
+   "texto": "I fixed everything, and I missed every evening with my own mother. Don't do what I did.",
+   "quien": [
+    {
+     "id": "GRAN",
+     "en": "silla1",
+     "pose": "telefono",
+     "e": "triste",
+     "objeto": "telefono"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 10,
+   "texto": "You try to tell her she dies in five years. She says, I know, sweetheart. That's why he needs to be here.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "triste",
+     "objeto": "telefono"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 10,
+   "texto": "Be kind to him, she says. Then the line goes dead.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "panel": {
+    "titulo": "Call",
+    "de": 3,
+    "a": 0
+   },
+   "silencio": true
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 11,
+   "texto": "Day eleven. You sit by the phone all night. You don't dial.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 11,
+   "texto": "But at eleven fifty-nine, the phone rings by itself.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "luz": "parpadeo",
+   "simbolo": "!"
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 11,
+   "texto": "It's the boy. Calling you. He found your number written on Gran's note.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "miedo",
+     "objeto": "telefono"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 11,
+   "texto": "He says, Gran says I should stop. But you're the only one who knows how it all turns out. I need you.",
+   "quien": [
+    {
+     "id": "KID",
+     "en": "cama",
+     "pose": "telefono",
+     "e": "triste",
+     "objeto": "telefono"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 11,
+   "texto": "And you realise he's scared of tomorrow now. He doesn't want to live his life. He wants you to tell him how.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "triste",
+     "objeto": "telefono"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 12,
+   "texto": "Day twelve. In two thousand eleven, the boy skips school to sit by the phone.",
+   "quien": [
+    {
+     "id": "KID",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "triste",
+     "objeto": "telefono"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 12,
+   "texto": "And on Gran's shelf, the last photo of the two of you slowly fades to white.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Photos: 1"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 12,
+   "texto": "Eleven fifty-nine. One last call.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "serio",
+     "objeto": "telefono"
+    }
+   ],
+   "capitulo": "The last call"
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 12,
+   "texto": "You've written down everything you could tell him. Every test, every mistake, every bad decision you could stop.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "serio",
+     "objeto": "papel"
+    }
+   ],
+   "etiquetas": [
+    "Tests",
+    "Mistakes"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 12,
+   "texto": "Then you tear it up.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 12,
+   "texto": "You dial. He answers on the first ring. He sounds so young.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "triste",
+     "objeto": "telefono"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 12,
+   "texto": "You tell him, I'm not going to call you anymore. Not because you did anything wrong.",
+   "quien": [
+    {
+     "id": "KID",
+     "en": "cama",
+     "pose": "telefono",
+     "e": "triste",
+     "objeto": "telefono"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 12,
+   "texto": "Because the best parts of my life weren't the ones I fixed. They were the nights at Gran's.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "triste",
+     "objeto": "telefono"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 12,
+   "texto": "Fail the chemistry test. Fall off the red scooter. Fight with Maya, and make up.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "feliz",
+     "objeto": "telefono"
+    }
+   ],
+   "etiquetas": [
+    "Fail",
+    "Fall",
+    "Make up"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 12,
+   "texto": "And go to Gran's tonight. Right now. Play cards with her. Let her win.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "feliz",
+     "objeto": "telefono"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 12,
+   "texto": "He's crying. He says, will I be okay?",
+   "quien": [
+    {
+     "id": "KID",
+     "en": "cama",
+     "pose": "telefono",
+     "e": "triste",
+     "objeto": "telefono"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 12,
+   "texto": "You say, you'll be more than okay. You'll be me. Now hang up.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "triste",
+     "objeto": "telefono"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 12,
+   "texto": "And for the first time, he hangs up first.",
+   "quien": [
+    {
+     "id": "KID",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "epico",
+   "dia": 12,
+   "texto": "Fifteen years ago, a boy runs through the rain to his grandmother's door.",
+   "quien": [
+    {
+     "id": "KID",
+     "en": "paso",
+     "pose": "correr",
+     "e": "feliz"
+    }
+   ],
+   "clima": "lluvia",
+   "trafico": false
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 12,
+   "texto": "She opens it in her dressing gown, as if she was expecting him. She was.",
+   "quien": [
+    {
+     "id": "GRAN",
+     "en": "puerta",
+     "pose": "saludar",
+     "e": "feliz"
+    },
+    {
+     "id": "KID",
+     "en": "silla2",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 12,
+   "texto": "She unplugs the green phone and puts it on the top shelf. Then she gets out the cards.",
+   "quien": [
+    {
+     "id": "GRAN",
+     "en": "encimera",
+     "pose": "llevar",
+     "e": "feliz",
+     "objeto": "telefono"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 13,
+   "texto": "Morning. You wake up on Gran's sofa, and you remember. Every single card night.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "flash"
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 13,
+   "texto": "The fishing trip. The burnt cakes. Her laugh, loud and terrible.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "simbolo": "corazon"
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 13,
+   "texto": "The shelf is full of photos again. Thirty-eight.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Photos: 38"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 13,
+   "texto": "Your chemistry grade is back to a C. Your knee has a scar. Your job is worse.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "pensar",
+     "e": "normal"
+    }
+   ],
+   "etiquetas": [
+    "Chemistry: C",
+    "Scar"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 13,
+   "texto": "You've never felt richer.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "ventana",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 13,
+   "texto": "On the shelf there's one photo you've never seen. Gran and the boy at the card table, the green phone unplugged behind them.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 13,
+   "texto": "On the back, in her writing: he came back. Thank you for letting him go.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "triste",
+     "objeto": "papel"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 13,
+   "texto": "That night, at eleven fifty-nine, the old phone rings one more time.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "luz": "parpadeo"
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 13,
+   "texto": "You let it ring. Then you pick up your own phone, and call Maya.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "ventana",
+     "pose": "telefono",
+     "e": "feliz",
+     "objeto": "movil"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 13,
+   "texto": "Because the people worth calling are the ones still here.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "ventana",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "silencio": true
+  }
+ ]
+}

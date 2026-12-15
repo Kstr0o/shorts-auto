@@ -1,0 +1,177 @@
+{
+ "id": "his022_s1_en",
+ "formato": "vertical",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "titulo": "The Whole City Fell Asleep at Noon. Except Me ⏰",
+ "descripcion": "At noon everyone in the city falls asleep where they stand. Except you.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "city fell asleep",
+  "animated story",
+  "mystery story"
+ ],
+ "originalidad": "The noon freeze told from a café counter, ending on a note in your own handwriting.",
+ "gancho": {
+  "formula": "revelacion",
+  "nota": 0
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "LIA": {
+   "color": "#f2a0c0",
+   "halo": "#ffd27a",
+   "pelo": "coleta",
+   "peloColor": "#5a3018",
+   "k": 0.8
+  },
+  "MOM": {
+   "color": "#b0506a",
+   "halo": "#ffd27a",
+   "pelo": "largo",
+   "peloColor": "#3a2418"
+  },
+  "DOC": {
+   "color": "#e8e8f0",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "gafas": "#202020"
+  },
+  "ROSA": {
+   "color": "#c05a3a",
+   "halo": "#ffffff",
+   "pelo": "rizos",
+   "peloColor": "#1a1010",
+   "delantal": "#ffffff"
+  },
+  "MAN": {
+   "color": "#4a5a8a",
+   "halo": "#ffffff",
+   "pelo": "gorra"
+  },
+  "WOMAN": {
+   "color": "#6a8a4a",
+   "halo": "#ffffff",
+   "pelo": "largo",
+   "peloColor": "#c08040"
+  },
+  "GUY": {
+   "color": "#8a6a4a",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "mochila": "#3a3a44"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "At exactly noon, everyone in the café falls asleep. At the same time.",
+   "quien": [
+    {
+     "id": "ROSA",
+     "en": "barra",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "camarero",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "zzz",
+   "anillo": true
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "alerta",
+   "dia": 1,
+   "texto": "Outside, the whole street is asleep. A man is sleeping at the bus stop, standing up.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "parada",
+     "pose": "quieto",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "paso",
+     "pose": "correr",
+     "e": "miedo"
+    }
+   ],
+   "trafico": false
+  },
+  {
+   "sitio": "azotea",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Every clock in the city has stopped at twelve. Except your watch.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "12:00",
+    "12:04"
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "And on your sister's pillow, a note in your handwriting.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "miedo",
+     "objeto": "papel"
+    },
+    {
+     "id": "LIA",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "simbolo": "?"
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Seven days. Fall asleep before they wake up.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "serio",
+     "objeto": "papel"
+    }
+   ],
+   "etiquetas": [
+    "7 days"
+   ],
+   "silencio": true
+  }
+ ]
+}

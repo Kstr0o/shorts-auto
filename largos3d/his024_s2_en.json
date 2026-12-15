@@ -1,0 +1,169 @@
+{
+ "id": "his024_s2_en",
+ "formato": "vertical",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "titulo": "I Made a List of Neighbours Nobody Remembers. I'm on It 📝",
+ "descripcion": "Every night one neighbour vanishes at floor 13, and everyone forgets them. You start a list.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "floor 13",
+  "creepy building story",
+  "animated story"
+ ],
+ "originalidad": "The vanished neighbours share one thing: nobody visited them, and you just moved in alone.",
+ "gancho": {
+  "formula": "a-ti",
+  "nota": 0
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "ODA": {
+   "color": "#c08aa0",
+   "halo": "#ffd27a",
+   "pelo": "largo",
+   "peloColor": "#d8d8d8",
+   "k": 0.9
+  },
+  "PIKE": {
+   "color": "#5a5e66",
+   "halo": "#ffffff",
+   "pelo": "gorra"
+  },
+  "TEO": {
+   "color": "#e8a33a",
+   "halo": "#ffffff",
+   "pelo": "rizos",
+   "peloColor": "#2a1a10",
+   "k": 0.8
+  },
+  "LADY": {
+   "color": "#8a5aa8",
+   "halo": "#ffffff",
+   "pelo": "largo",
+   "peloColor": "#6a3a2a"
+  },
+  "NURSE": {
+   "color": "#e8e8f0",
+   "halo": "#3de0ff",
+   "pelo": "coleta",
+   "peloColor": "#1a1010"
+  },
+  "WHISTLE": {
+   "color": "#7a8a4a",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "barba": "#5a4030"
+  },
+  "GRANDAD": {
+   "color": "#8a6a4a",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#d0d0d0",
+   "k": 0.95
+  },
+  "HENRY": {
+   "color": "#4a4a52",
+   "halo": "#ffd27a",
+   "pelo": "sombrero",
+   "gabardina": true
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "ascensor",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "Every night at three thirteen, one neighbour steps out at floor thirteen.",
+   "quien": [
+    {
+     "id": "NURSE",
+     "en": "fondo",
+     "pose": "andar",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "esquina",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "planta": 13
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "alerta",
+   "dia": 3,
+   "texto": "By morning, nobody remembers they ever lived here.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 3,
+   "texto": "So you make a list of everyone who's gone.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "serio",
+     "objeto": "papel"
+    }
+   ],
+   "etiquetas": [
+    "9A: gone",
+    "15C: gone"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "They all have one thing in common. Nobody ever visited them.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "pensar",
+     "e": "triste",
+     "objeto": "papel"
+    }
+   ],
+   "etiquetas": [
+    "Lived alone"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "And the last name on your list is yours.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "ventana",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true
+  }
+ ]
+}

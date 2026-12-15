@@ -1,0 +1,1881 @@
+{
+ "id": "his022_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "partes": true,
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "LIA": {
+   "color": "#f2a0c0",
+   "halo": "#ffd27a",
+   "pelo": "coleta",
+   "peloColor": "#5a3018",
+   "k": 0.8
+  },
+  "MOM": {
+   "color": "#b0506a",
+   "halo": "#ffd27a",
+   "pelo": "largo",
+   "peloColor": "#3a2418"
+  },
+  "DOC": {
+   "color": "#e8e8f0",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "gafas": "#202020"
+  },
+  "ROSA": {
+   "color": "#c05a3a",
+   "halo": "#ffffff",
+   "pelo": "rizos",
+   "peloColor": "#1a1010",
+   "delantal": "#ffffff"
+  },
+  "MAN": {
+   "color": "#4a5a8a",
+   "halo": "#ffffff",
+   "pelo": "gorra"
+  },
+  "WOMAN": {
+   "color": "#6a8a4a",
+   "halo": "#ffffff",
+   "pelo": "largo",
+   "peloColor": "#c08040"
+  },
+  "GUY": {
+   "color": "#8a6a4a",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "mochila": "#3a3a44"
+  }
+ },
+ "titulo": "The Whole City Fell Asleep at Noon. You Have 7 Days Before It Wakes Up.",
+ "descripcion": "At exactly noon the whole city falls asleep where it stands. Everyone except you, the one person who hasn't slept in three years. On your sister's pillow there's a note in your handwriting: seven days.\n\nAn original animated story in 4 parts. Fiction.\n\n#story #animation",
+ "tags": [
+  "city fell asleep story",
+  "animated story",
+  "insomnia story",
+  "story time",
+  "mystery story"
+ ],
+ "paquete": {
+  "titulo": "The Whole City Fell Asleep at Noon. You Have 7 Days Before It Wakes Up.",
+  "miniatura": "you standing in a frozen street at noon, everyone asleep on their feet, a clock showing 12:00; text: ONLY ME?"
+ },
+ "promesa": "By the end of this, you'll know why you're the only one awake, and who wrote the note in your handwriting.",
+ "originalidad": "The city sleeps inside a coma patient's dream that pulled everyone in to find her insomniac brother; the note is her copy of his handwriting from the birthday cards he read her.",
+ "gancho": {
+  "formula": "fecha-limite",
+  "nota": 0,
+  "descartados": [
+   "Everyone fell asleep at noon except you.",
+   "Your watch is the only clock still ticking."
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "ciudad",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 7,
+   "texto": "This whole city has been asleep for six days. Every single person. Except you.",
+   "quien": [],
+   "capitulo": "Noon",
+   "transicion": "flash",
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "ventana"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 7,
+   "texto": "Cars stopped in the middle of the road. A bus driver asleep at the wheel. A man asleep at the bus stop, standing up.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "parada",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "trafico": false,
+   "simbolo": "zzz"
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 7,
+   "texto": "And tomorrow at noon, they all wake up. Which means you have one day left to get your sister out.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "miedo"
+    },
+    {
+     "id": "LIA",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "etiquetas": [
+    "1 day left"
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 7,
+   "texto": "Out of where? Out of the dream she has been trapped in for three years.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "LIA",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 7,
+   "texto": "By the end of this, you'll know why you're the only one awake, and who wrote the note in your handwriting.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 1,
+   "texto": "Let's go back to the night before it happened. You're awake, of course. You're always awake.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "transicion": "rebobinar",
+   "panel": {
+    "titulo": "Day",
+    "de": 7,
+    "a": 1,
+    "insignia": "Rewind"
+   }
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 1,
+   "texto": "Three years ago your little sister Lia fell asleep after a car crash, and never woke up.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "movil",
+     "e": "triste",
+     "objeto": "movil"
+    }
+   ],
+   "etiquetas": [
+    "Lia, 9",
+    "Coma"
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 1,
+   "texto": "Since that night you haven't slept more than an hour at a time. Doctors call it insomnia. You call it keeping watch.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "ventana",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "simbolo": "x"
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 1,
+   "texto": "Every morning you visit her before work, and you read her one of the birthday cards you wrote for her.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "feliz",
+     "objeto": "carta"
+    },
+    {
+     "id": "LIA",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 1,
+   "texto": "Three birthdays she slept through. Three cards, in your terrible handwriting.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "triste",
+     "objeto": "carta"
+    },
+    {
+     "id": "LIA",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "etiquetas": [
+    "Card 1",
+    "Card 2",
+    "Card 3"
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 1,
+   "texto": "Then you walk to your job at the café on the corner, like any other day.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "andar",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 1,
+   "texto": "At eleven fifty-nine the café is packed. Ms. Rosa is shouting orders. Someone drops a cup.",
+   "quien": [
+    {
+     "id": "ROSA",
+     "en": "barra",
+     "pose": "senalar",
+     "e": "feliz"
+    },
+    {
+     "id": "GUY",
+     "en": "mesa1",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "camarero",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "Then the clock on the wall hits twelve, and every sound in the room stops.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "camarero",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "sfx": "golpe",
+   "etiquetas": [
+    "12:00"
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "Everyone falls asleep at the same moment. Ms. Rosa with the coffee pot still in her hand.",
+   "quien": [
+    {
+     "id": "ROSA",
+     "en": "barra",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "camarero",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "zzz"
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Not fainting. Sleeping. Breathing slow, eyes closed, a little smile on every face.",
+   "quien": [
+    {
+     "id": "GUY",
+     "en": "mesa1",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "simbolo": "zzz"
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "alerta",
+   "dia": 1,
+   "texto": "You run outside. The whole street is asleep. Drivers, shoppers, a kid with a backpack.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "paso",
+     "pose": "correr",
+     "e": "miedo"
+    },
+    {
+     "id": "GUY",
+     "en": "parada",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "trafico": false
+  },
+  {
+   "sitio": "azotea",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "From the roof of your building you can see it. Not one thing is moving in the entire city.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Every clock you can find has stopped at twelve. Every one except your watch.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "12:00",
+    "Your watch: 12:04"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "You call your mom. She's asleep on the sofa with the TV on, and the news anchor is asleep on the screen.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "telefono",
+     "e": "miedo",
+     "objeto": "telefono"
+    }
+   ],
+   "luz": "tele",
+   "simbolo": "zzz"
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "You shake her. You shout her name. She just smiles in her sleep.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "senalar",
+     "e": "miedo"
+    },
+    {
+     "id": "MOM",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "alerta",
+   "dia": 1,
+   "texto": "Then you think of Lia, and you run all the way to the hospital.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "correr",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Nurses asleep in the corridor. Doctors asleep on their feet. And Lia, the same as always.",
+   "quien": [
+    {
+     "id": "LIA",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    },
+    {
+     "id": "DOC",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Except her heart monitor. For three years it beeped slow and steady. Now it's racing.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "susto",
+     "e": "miedo"
+    },
+    {
+     "id": "LIA",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "simbolo": "!",
+   "etiquetas": [
+    "Heart rate",
+    "Racing"
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "On her pillow there's a folded note. In your handwriting.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "miedo",
+     "objeto": "papel"
+    }
+   ],
+   "simbolo": "?"
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "It says: seven days. Fall asleep before they wake up, or she stays there forever.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "miedo",
+     "objeto": "papel"
+    }
+   ],
+   "etiquetas": [
+    "7 days"
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "You didn't write that note. You're sure of it. But it's your handwriting, down to the crooked G.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "pensar",
+     "e": "serio",
+     "objeto": "papel"
+    }
+   ],
+   "capitulo": "The dream"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "So you try what the note says. You lie down. You close your eyes.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "caido",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "Nothing. Three years of insomnia don't switch off because a piece of paper tells them to.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "simbolo": "x"
+  },
+  {
+   "sitio": "supermercado",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 2,
+   "texto": "Day two. You walk into the supermarket and take water for the whole street.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "carro",
+     "pose": "llevar",
+     "e": "serio",
+     "objeto": "caja"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "Nobody needs it. They don't get thirsty. They don't get hungry. Their hearts beat once a minute.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "parada",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "trafico": false,
+   "etiquetas": [
+    "1 beat a minute"
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "Time stopped for them at noon. It only kept going for you.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "trafico": false
+  },
+  {
+   "sitio": "parque",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "That afternoon, walking through the park, you notice something strange.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "camino",
+     "pose": "andar",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "parque",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "A woman asleep on a bench is whispering in her sleep. And the word she whispers is Lia.",
+   "quien": [
+    {
+     "id": "WOMAN",
+     "en": "banco",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "camino",
+     "pose": "pensar",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "zzz",
+   "etiquetas": [
+    "Lia..."
+   ]
+  },
+  {
+   "sitio": "parque",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "So is the man by the fountain. So is the boy under the tree. Everyone in the park is saying your sister's name.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "fuente",
+     "pose": "quieto",
+     "e": "normal"
+    },
+    {
+     "id": "GUY",
+     "en": "arbol",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "simbolo": "zzz"
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "You run back to the café. Ms. Rosa is whispering it too.",
+   "quien": [
+    {
+     "id": "ROSA",
+     "en": "barra",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "zzz"
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "And your mom, on the sofa, whispers something else. Hurry. She's been alone so long.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "zzz"
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "They're not just asleep. They're all in the same dream. And they can see Lia.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "simbolo": "idea",
+   "etiquetas": [
+    "Same dream"
+   ]
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 3,
+   "texto": "Day three. In the library you find a book about the brain in a coma.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "sentado",
+     "e": "serio",
+     "objeto": "libro"
+    }
+   ]
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "Some patients in a coma still dream. Long, lonely dreams, with nobody else in them.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "pensar",
+     "e": "triste",
+     "objeto": "libro"
+    }
+   ]
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 3,
+   "texto": "Lia has been alone in there for three years. And six days ago she found a way to pull the whole city in.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "frente",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "3 years alone"
+   ]
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "To look for the one person who never came.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "frente",
+     "pose": "pensar",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "You. Because you never sleep.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pasillo",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "simbolo": "!",
+   "silencio": true
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "That night you sit by her bed and read the third card again.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "triste",
+     "objeto": "carta"
+    },
+    {
+     "id": "LIA",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "Happy birthday, Lia. I won't sleep until you wake up, so I'll be the first thing you see.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "triste",
+     "objeto": "carta"
+    }
+   ],
+   "burbuja": "I won't sleep"
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "And you realise what your promise did. She can't find you, because you kept it.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "pensar",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "Her monitor beeps faster. Your watch says four days left.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "LIA",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "etiquetas": [
+    "4 days left"
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "You need to fall asleep. And you're the one person in this city who can't.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "consulta",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 4,
+   "texto": "Day four. You walk into the sleep clinic on the third floor. Doctor Vale's clinic.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "medico",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "radiografia",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "capitulo": "Patient seven",
+   "simbolo": "zzz"
+  },
+  {
+   "sitio": "consulta",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 4,
+   "texto": "She treated you for insomnia two years ago. She's asleep at her desk, pen still in her hand.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "medico",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "simbolo": "zzz"
+  },
+  {
+   "sitio": "consulta",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 4,
+   "texto": "Your file is open in front of her. Patient seven. Has not slept more than one hour at a time in three years.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "paciente",
+     "pose": "sentado",
+     "e": "serio",
+     "objeto": "papel"
+    }
+   ],
+   "etiquetas": [
+    "Patient 7",
+    "Max sleep: 1 h"
+   ]
+  },
+  {
+   "sitio": "consulta",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 4,
+   "texto": "In the margin, in her handwriting: he isn't unable to sleep. He's refusing to.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "paciente",
+     "pose": "pensar",
+     "e": "preocupado",
+     "objeto": "papel"
+    }
+   ]
+  },
+  {
+   "sitio": "consulta",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 4,
+   "texto": "And underneath: ask him what he sees when he closes his eyes.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "paciente",
+     "pose": "quieto",
+     "e": "triste",
+     "objeto": "papel"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 4,
+   "texto": "In her lab you find the machine she used on you. A mask. A slow light. A sound like rain.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "delante",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "pantalla": "#3de0ff"
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 4,
+   "texto": "You put it on. You lie back. And for the first time in three years you're scared.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "taburete",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 4,
+   "texto": "Not of sleeping. Of what you'll see.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "taburete",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "coche",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 4,
+   "texto": "Headlights. Rain on the windscreen. Lia in the back seat, asleep, while you were driving.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "conductor",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "LIA",
+     "en": "copiloto",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "transicion": "negro",
+   "clima": "lluvia"
+  },
+  {
+   "sitio": "coche",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 4,
+   "texto": "You were nineteen. You'd been awake for twenty hours.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "conductor",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "20 hours awake"
+   ],
+   "clima": "lluvia"
+  },
+  {
+   "sitio": "coche",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 4,
+   "texto": "You closed your eyes for one second. That's all it took.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "conductor",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "luz": "relampago",
+   "silencio": true,
+   "clima": "lluvia"
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 4,
+   "texto": "That's why you never sleep. Every time you close your eyes, you're back behind the wheel.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "farola",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "clima": "lluvia"
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 4,
+   "texto": "You rip the mask off and walk until morning. Three days left.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "andar",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "3 days left"
+   ],
+   "clima": "lluvia"
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "alerta",
+   "dia": 5,
+   "texto": "Day five. Lia's monitor is screaming now. The nurses can't hear it. Only you can.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "susto",
+     "e": "miedo"
+    },
+    {
+     "id": "LIA",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "luz": "parpadeo"
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 5,
+   "texto": "At home your mom whispers in her sleep again. Tell him it wasn't his fault.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "simbolo": "zzz"
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 5,
+   "texto": "You've never heard her say that. Not once in three years. Not awake.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "pensar",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 5,
+   "texto": "Then she says one more thing. She told me she begged him to drive.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "zzz"
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 5,
+   "texto": "Lia wanted to see the fireworks that night. You said you were too tired. She cried until you said yes.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "ventana",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "Fireworks",
+    "9 pm"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 5,
+   "texto": "For three years she's been in there thinking it was her fault. And you've been out here thinking it was yours.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "ventana",
+     "pose": "pensar",
+     "e": "triste"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "azotea",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 6,
+   "texto": "Day six. On the roof, you finally understand the note.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "serio",
+     "objeto": "papel"
+    }
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 6,
+   "texto": "Lia wrote it. Using the handwriting from three birthday cards you read to her every morning.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "pensar",
+     "e": "serio",
+     "objeto": "papel"
+    }
+   ],
+   "etiquetas": [
+    "Her note",
+    "Your handwriting"
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 6,
+   "texto": "She learned it letter by letter, crooked G and all, while she couldn't even open her eyes.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "triste",
+     "objeto": "papel"
+    }
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 6,
+   "texto": "It's not a threat. It's an invitation. And tomorrow at noon the city wakes up, and the door closes.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Noon"
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 6,
+   "texto": "One day to do the one thing you've refused to do for three years.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "hospital",
+   "hora": "madrugada",
+   "animo": "calido",
+   "dia": 7,
+   "texto": "Day seven. You pull a chair next to her bed and take her hand.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "serio"
+    },
+    {
+     "id": "LIA",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "capitulo": "The last noon"
+  },
+  {
+   "sitio": "hospital",
+   "hora": "madrugada",
+   "animo": "calido",
+   "dia": 7,
+   "texto": "No mask this time. You just tell her the truth, out loud.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "LIA",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "madrugada",
+   "animo": "triste",
+   "dia": 7,
+   "texto": "I was tired that night. I should have said no. And it was never, ever your fault.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "madrugada",
+   "animo": "triste",
+   "dia": 7,
+   "texto": "Then you rest your head on the edge of her bed, and close your eyes.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "LIA",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "simbolo": "zzz"
+  },
+  {
+   "sitio": "coche",
+   "hora": "madrugada",
+   "animo": "terror",
+   "dia": 7,
+   "texto": "Headlights. Rain. The wheel in your hands. Every part of you wants to wake up and run.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "conductor",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "flash",
+   "clima": "lluvia"
+  },
+  {
+   "sitio": "coche",
+   "hora": "madrugada",
+   "animo": "terror",
+   "dia": 7,
+   "texto": "This time you don't run. You let the dream take you.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "conductor",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "clima": "lluvia"
+  },
+  {
+   "sitio": "calle",
+   "hora": "amanecer",
+   "animo": "asombro",
+   "dia": 7,
+   "texto": "And then you're standing in your own street, and it's full of people. Awake.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "preocupado"
+    },
+    {
+     "id": "ROSA",
+     "en": "escaparate",
+     "pose": "saludar",
+     "e": "feliz"
+    },
+    {
+     "id": "MAN",
+     "en": "parada",
+     "pose": "saludar",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "barrido",
+   "trafico": false
+  },
+  {
+   "sitio": "calle",
+   "hora": "amanecer",
+   "animo": "asombro",
+   "dia": 7,
+   "texto": "Ms. Rosa. The man from the bus stop. Your mom. The whole city, inside one little girl's dream.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "paso",
+     "pose": "saludar",
+     "e": "feliz"
+    },
+    {
+     "id": "ROSA",
+     "en": "escaparate",
+     "pose": "saludar",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "trafico": false
+  },
+  {
+   "sitio": "calle",
+   "hora": "amanecer",
+   "animo": "asombro",
+   "dia": 7,
+   "texto": "They've waited seven days for you. And they all point the same way.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "paso",
+     "pose": "senalar",
+     "e": "feliz"
+    },
+    {
+     "id": "ROSA",
+     "en": "escaparate",
+     "pose": "senalar",
+     "e": "feliz"
+    },
+    {
+     "id": "MAN",
+     "en": "parada",
+     "pose": "senalar",
+     "e": "feliz"
+    }
+   ],
+   "trafico": false
+  },
+  {
+   "sitio": "puente",
+   "hora": "amanecer",
+   "animo": "asombro",
+   "dia": 7,
+   "texto": "To the bridge where the fireworks were. And at the railing, in her pyjamas, is Lia.",
+   "quien": [
+    {
+     "id": "LIA",
+     "en": "farola",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "lejos",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "amanecer",
+   "animo": "asombro",
+   "dia": 7,
+   "texto": "She's still nine. She turns around and says, you came. I thought you were angry with me.",
+   "quien": [
+    {
+     "id": "LIA",
+     "en": "farola",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "amanecer",
+   "animo": "calido",
+   "dia": 7,
+   "texto": "You tell her about the cards. The promise. The crash. And that none of it was her fault.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "LIA",
+     "en": "farola",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "amanecer",
+   "animo": "calido",
+   "dia": 7,
+   "texto": "She says, then it wasn't yours either. And she holds out her hand.",
+   "quien": [
+    {
+     "id": "LIA",
+     "en": "farola",
+     "pose": "saludar",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "amanecer",
+   "animo": "calido",
+   "dia": 7,
+   "texto": "Behind you, the whole city starts counting down. Ten. Nine. Eight.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "lejos",
+     "pose": "arriba",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "panel": {
+    "titulo": "Noon in",
+    "de": 10,
+    "a": 0
+   }
+  },
+  {
+   "sitio": "puente",
+   "hora": "amanecer",
+   "animo": "epico",
+   "dia": 7,
+   "texto": "You take her hand, and you walk off the bridge together, toward the light.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "abrazo",
+     "e": "feliz"
+    },
+    {
+     "id": "LIA",
+     "en": "farola",
+     "pose": "abrazo",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 7,
+   "texto": "Noon. You open your eyes in the hospital, and every clock in the city starts ticking again.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "preocupado"
+    },
+    {
+     "id": "LIA",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "transicion": "flash",
+   "etiquetas": [
+    "12:00"
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 7,
+   "texto": "Nurses blink. Doctors yawn. Down in the street a bus driver wakes up and honks.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "puerta",
+     "pose": "arriba",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 7,
+   "texto": "And on the bed, a thin hand squeezes yours.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "LIA",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "simbolo": "corazon"
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 7,
+   "texto": "Lia opens her eyes, and the first thing she sees is you. Just like you promised.",
+   "quien": [
+    {
+     "id": "LIA",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "abrazo",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 7,
+   "texto": "That night, for the first time in three years, you sleep for eleven hours straight.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "caido",
+     "e": "feliz"
+    }
+   ],
+   "simbolo": "zzz",
+   "etiquetas": [
+    "11 hours"
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "amanecer",
+   "animo": "misterio",
+   "dia": 7,
+   "texto": "When you wake up there's a new note on your pillow, in a nine-year-old's handwriting.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "feliz",
+     "objeto": "papel"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "amanecer",
+   "animo": "calido",
+   "dia": 7,
+   "texto": "It says: you can sleep now. I'll keep watch.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "feliz",
+     "objeto": "papel"
+    }
+   ],
+   "silencio": true
+  }
+ ]
+}

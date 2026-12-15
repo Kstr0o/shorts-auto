@@ -1,0 +1,169 @@
+{
+ "id": "his022_s2_en",
+ "formato": "vertical",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "titulo": "Everyone Asleep Was Whispering the Same Name 😶",
+ "descripcion": "The whole city is asleep, and every sleeper is whispering your sister's name.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "sleeping city",
+  "animated story",
+  "creepy story"
+ ],
+ "originalidad": "A whole sleeping city whispering the name of a girl who has been in a coma for three years.",
+ "gancho": {
+  "formula": "a-ti",
+  "nota": 0
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "LIA": {
+   "color": "#f2a0c0",
+   "halo": "#ffd27a",
+   "pelo": "coleta",
+   "peloColor": "#5a3018",
+   "k": 0.8
+  },
+  "MOM": {
+   "color": "#b0506a",
+   "halo": "#ffd27a",
+   "pelo": "largo",
+   "peloColor": "#3a2418"
+  },
+  "DOC": {
+   "color": "#e8e8f0",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "gafas": "#202020"
+  },
+  "ROSA": {
+   "color": "#c05a3a",
+   "halo": "#ffffff",
+   "pelo": "rizos",
+   "peloColor": "#1a1010",
+   "delantal": "#ffffff"
+  },
+  "MAN": {
+   "color": "#4a5a8a",
+   "halo": "#ffffff",
+   "pelo": "gorra"
+  },
+  "WOMAN": {
+   "color": "#6a8a4a",
+   "halo": "#ffffff",
+   "pelo": "largo",
+   "peloColor": "#c08040"
+  },
+  "GUY": {
+   "color": "#8a6a4a",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "mochila": "#3a3a44"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "parque",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "The whole city has been asleep for two days. Today you notice they're talking.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "camino",
+     "pose": "andar",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "parque",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "A woman asleep on a bench whispers one word.",
+   "quien": [
+    {
+     "id": "WOMAN",
+     "en": "banco",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "camino",
+     "pose": "pensar",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "zzz"
+  },
+  {
+   "sitio": "parque",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "So does the man by the fountain. And the boy under the tree.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "fuente",
+     "pose": "quieto",
+     "e": "normal"
+    },
+    {
+     "id": "GUY",
+     "en": "arbol",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "simbolo": "zzz"
+  },
+  {
+   "sitio": "parque",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "Everyone asleep is saying the same name. Your little sister's.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "camino",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Lia..."
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 2,
+   "texto": "And she's been in a coma for three years.",
+   "quien": [
+    {
+     "id": "LIA",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "silencio": true
+  }
+ ]
+}

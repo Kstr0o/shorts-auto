@@ -1,0 +1,136 @@
+{
+ "id": "his020_s2_en",
+ "formato": "vertical",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "titulo": "Every Call to My Past Self Erased a Photo of My Gran 📷",
+ "descripcion": "Every call to your younger self makes your life better, and erases another photo of your grandmother.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "call your past self",
+  "emotional story",
+  "animated story"
+ ],
+ "originalidad": "The price of fixing your past told through vanishing photos of your grandmother.",
+ "gancho": {
+  "formula": "error",
+  "nota": 0
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "KID": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e",
+   "pelo": "gorra",
+   "k": 0.85
+  },
+  "GRAN": {
+   "color": "#c08aa0",
+   "halo": "#ffd27a",
+   "pelo": "largo",
+   "peloColor": "#d8d8d8",
+   "gafas": "#3a2a20",
+   "k": 0.9
+  },
+  "MAYA": {
+   "color": "#e8a33a",
+   "halo": "#ffffff",
+   "pelo": "rizos",
+   "peloColor": "#2a1a10"
+  },
+  "BOSS": {
+   "color": "#3a3a44",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "corbata": "#b03030"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 6,
+   "texto": "Every night you call your fifteen-year-old self, and every morning your life is a little better.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "feliz",
+     "objeto": "telefono"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 7,
+   "texto": "But the photos of you and your gran keep disappearing.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 7,
+   "texto": "Thirty-eight. Then five. Then three.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "panel": {
+    "titulo": "Photos",
+    "de": 38,
+    "a": 3
+   }
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 7,
+   "texto": "Because he doesn't go to her house anymore. He waits by the phone for you.",
+   "quien": [
+    {
+     "id": "KID",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "triste",
+     "objeto": "telefono"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 7,
+   "texto": "You've been stealing his evenings with her.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "silencio": true
+  }
+ ]
+}

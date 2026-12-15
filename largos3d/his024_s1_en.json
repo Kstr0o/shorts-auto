@@ -1,0 +1,177 @@
+{
+ "id": "his024_s1_en",
+ "formato": "vertical",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "titulo": "My Elevator Stopped at a Floor That Doesn't Exist 🛗",
+ "descripcion": "No button for floor 13. At 3:13 the elevator stops there anyway.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "floor 13",
+  "elevator story",
+  "animated story"
+ ],
+ "originalidad": "A missing floor 13 that opens at 3:13 on a corridor of name-plated doors.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 0
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "ODA": {
+   "color": "#c08aa0",
+   "halo": "#ffd27a",
+   "pelo": "largo",
+   "peloColor": "#d8d8d8",
+   "k": 0.9
+  },
+  "PIKE": {
+   "color": "#5a5e66",
+   "halo": "#ffffff",
+   "pelo": "gorra"
+  },
+  "TEO": {
+   "color": "#e8a33a",
+   "halo": "#ffffff",
+   "pelo": "rizos",
+   "peloColor": "#2a1a10",
+   "k": 0.8
+  },
+  "LADY": {
+   "color": "#8a5aa8",
+   "halo": "#ffffff",
+   "pelo": "largo",
+   "peloColor": "#6a3a2a"
+  },
+  "NURSE": {
+   "color": "#e8e8f0",
+   "halo": "#3de0ff",
+   "pelo": "coleta",
+   "peloColor": "#1a1010"
+  },
+  "WHISTLE": {
+   "color": "#7a8a4a",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "barba": "#5a4030"
+  },
+  "GRANDAD": {
+   "color": "#8a6a4a",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#d0d0d0",
+   "k": 0.95
+  },
+  "HENRY": {
+   "color": "#4a4a52",
+   "halo": "#ffd27a",
+   "pelo": "sombrero",
+   "gabardina": true
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "ascensor",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Your elevator has no button for floor thirteen.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "botones",
+     "pose": "senalar",
+     "e": "normal"
+    }
+   ],
+   "planta": 12,
+   "etiquetas": [
+    "12",
+    "14"
+   ],
+   "anillo": true
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "But at three thirteen, it stops there anyway.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planta": 13,
+   "sfx": "golpe",
+   "etiquetas": [
+    "13",
+    "3:13"
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "The doors open on a corridor of doors with names instead of numbers.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "luz": "velas",
+   "etiquetas": [
+    "Names",
+    "Years"
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "A man in pyjamas walks into the door with his name on it.",
+   "quien": [
+    {
+     "id": "WHISTLE",
+     "en": "lejos",
+     "pose": "andar",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "senalar",
+     "e": "miedo"
+    }
+   ],
+   "luz": "velas"
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "alerta",
+   "dia": 2,
+   "texto": "Next morning, his apartment is empty. And nobody remembers him but you.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true
+  }
+ ]
+}
