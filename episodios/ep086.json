@@ -1,0 +1,242 @@
+{
+ "n": 86,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "calido",
+ "titulo_fijo": {
+  "en": "DAY 68: GINGERBREAD HOUSE BUILDER"
+ },
+ "titulo": {
+  "en": "Day 68 of 100 to become a millionaire: a GINGERBREAD HOUSE builder for hire 🏠"
+ },
+ "descripcion": {
+  "en": "Toni owes $31. Day 68: he builds gingerbread houses to order. Building them is easy. Not eating them is the hard part.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "gingerbread house",
+   "gingerbread house fail"
+  ]
+ },
+ "originalidad": "A gingerbread contractor who eats the walls during construction and delivers a gingerbread ruin.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 60
+ },
+ "escenas": [
+  {
+   "fondo": "cocina",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🏠 GINGERBREAD CO."
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 68. Toni builds gingerbread houses. Twelve dollars. Delivered tonight."
+   },
+   "destacar": {
+    "en": [
+     "Twelve",
+     "tonight."
+    ]
+   }
+  },
+  {
+   "fondo": "cocina",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$12"
+     },
+     "etiqueta": {
+      "en": "ORDER"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "First order. A two story house with a chimney."
+   },
+   "destacar": {
+    "en": [
+     "two",
+     "chimney."
+    ]
+   }
+  },
+  {
+   "fondo": "cocina",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🍪 + 🍪 = 🏠"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Four walls. One roof. One wall tastes really good."
+   },
+   "destacar": {
+    "en": [
+     "Four",
+     "good."
+    ]
+   }
+  },
+  {
+   "fondo": "cocina",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "He tests the roof. Then the chimney. For quality."
+   },
+   "destacar": {
+    "en": [
+     "roof.",
+     "quality."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "sorpresa",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$4"
+     },
+     "etiqueta": {
+      "en": "RUIN DISCOUNT"
+     },
+     "color": "#e63946",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "He delivers one wall and a door. She pays four dollars. For the ruin."
+   },
+   "destacar": {
+    "en": [
+     "one",
+     "ruin."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$27"
+     },
+     "etiqueta": {
+      "en": "DAY 68 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "He owes twenty seven. And has a stomachache. Worth it."
+   },
+   "destacar": {
+    "en": [
+     "twenty",
+     "Worth"
+    ]
+   }
+  }
+ ]
+}

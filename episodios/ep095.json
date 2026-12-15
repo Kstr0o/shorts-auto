@@ -1,0 +1,243 @@
+{
+ "n": 95,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "calido",
+ "titulo_fijo": {
+  "en": "DAY 73: MALL ELF WITH A COLD"
+ },
+ "titulo": {
+  "en": "Day 73 of 100 to become a millionaire: a MALL ELF with a cold 🧝"
+ },
+ "descripcion": {
+  "en": "Toni is up $28. Day 73: the mall hires him as Santa's elf. He has the worst cold of his life.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "mall elf",
+   "santa's elf"
+  ]
+ },
+ "originalidad": "Santa's elf at the mall has a cold and sneezes Santa out of his own job, so Toni ends up in the suit.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 60
+ },
+ "escenas": [
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🧝 SANTA'S ELF"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 73. The mall hires Toni as Santa's elf. Twenty dollars. He has a cold."
+   },
+   "destacar": {
+    "en": [
+     "elf.",
+     "cold."
+    ]
+   }
+  },
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$20"
+     },
+     "etiqueta": {
+      "en": "ELF WAGE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "His job: hand each kid to Santa. Smile. Don't sneeze."
+   },
+   "destacar": {
+    "en": [
+     "Smile.",
+     "sneeze."
+    ]
+   }
+  },
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "arriba",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🤧💥"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Kid number forty. He sneezes. Right on Santa's beard."
+   },
+   "destacar": {
+    "en": [
+     "forty.",
+     "beard."
+    ]
+   }
+  },
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "Santa goes home sick. There are still two hundred kids in line."
+   },
+   "destacar": {
+    "en": [
+     "sick.",
+     "two"
+    ]
+   }
+  },
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$20"
+     },
+     "etiqueta": {
+      "en": "SANTA WAGE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "The manager hands Toni the red suit. Double pay. Santa has a cold now."
+   },
+   "destacar": {
+    "en": [
+     "red",
+     "Double"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$68"
+     },
+     "etiqueta": {
+      "en": "DAY 73 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Toni is up sixty eight. Tomorrow is Christmas Eve. He still has the suit."
+   },
+   "destacar": {
+    "en": [
+     "sixty",
+     "suit."
+    ]
+   }
+  }
+ ]
+}

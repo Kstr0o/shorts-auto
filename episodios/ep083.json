@@ -1,0 +1,243 @@
+{
+ "n": 83,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "animado",
+ "titulo_fijo": {
+  "en": "DAY 65: SNOWBALL FIGHT MERCENARY"
+ },
+ "titulo": {
+  "en": "Day 65 of 100 to become a millionaire: a SNOWBALL FIGHT mercenary for hire ☃️"
+ },
+ "descripcion": {
+  "en": "Toni owes $39. Day 65: kids can hire him for their snowball fight. Both teams do.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "snowball fight",
+   "hire for snowball fight"
+  ]
+ },
+ "originalidad": "Both teams hire him for the same fight, and the only thing both sides agree on is the target.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 60
+ },
+ "escenas": [
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "cruzado",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "☃️ FOR HIRE"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 65. Snowball war on his street. Toni rents himself out. Five dollars a fight."
+   },
+   "destacar": {
+    "en": [
+     "war",
+     "Five"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$5"
+     },
+     "etiqueta": {
+      "en": "TEAM RED"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Team red hires him. He builds them a wall."
+   },
+   "destacar": {
+    "en": [
+     "red",
+     "wall."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$10"
+     },
+     "etiqueta": {
+      "en": "TEAM BLUE TOO"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Then team blue pays five. He builds them a wall too."
+   },
+   "destacar": {
+    "en": [
+     "blue",
+     "too."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "The kids figure it out. Both teams stop throwing at each other."
+   },
+   "destacar": {
+    "en": [
+     "figure",
+     "Both"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "arriba",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "❄️❄️❄️❄️❄️❄️"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Forty kids. One target."
+   },
+   "destacar": {
+    "en": [
+     "Forty",
+     "One"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$29"
+     },
+     "etiqueta": {
+      "en": "DAY 65 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "He owes twenty nine. He's still finding snow in his ears."
+   },
+   "destacar": {
+    "en": [
+     "twenty",
+     "ears."
+    ]
+   }
+  }
+ ]
+}

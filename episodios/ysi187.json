@@ -1,0 +1,354 @@
+{
+ "n": 187,
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "curioso",
+ "titulo": {
+  "es": "¿Y si te lloraran los ojos cada vez que comes? 😢"
+ },
+ "descripcion": {
+  "es": "El síndrome de las lágrimas de cocodrilo es real: tras una parálisis facial, los nervios que iban a la saliva acaban en la glándula de las lágrimas.\n\nVídeo divulgativo.\n\n#curiosidades #cuerpohumano"
+ },
+ "tags": {
+  "es": [
+   "lágrimas de cocodrilo",
+   "llorar al comer",
+   "síndrome de Bogorad",
+   "curiosidades"
+  ]
+ },
+ "originalidad": "Lo cuenta desde el cable cruzado: los nervios de la saliva que, al curarse, se reconectan con el ojo.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Lloras con cada bocado.",
+   "Comes y lloras."
+  ]
+ },
+ "blender": {
+  "mecanismo": "ojo"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "b3d": "general",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "boca",
+     "cara": "triste",
+     "lleva": "🥪"
+    },
+    {
+     "t": "objeto",
+     "e": "💧",
+     "x": 760,
+     "y": 900,
+     "tam": 120,
+     "anim": "bote"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "LLORAS AL COMER"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si te lloraran los ojos cada vez que comes?"
+   },
+   "destacar": {
+    "es": [
+     "lloraran",
+     "comes?"
+    ]
+   },
+   "dibujo": "El prota come un bocadillo y le caen lágrimas."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "parpadea",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "boca",
+     "cara": "sorpresa",
+     "lleva": "🍎"
+    },
+    {
+     "t": "objeto",
+     "e": "😢",
+     "x": 780,
+     "y": 820,
+     "tam": 140,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "es": "No estás triste. Das un bocado y te caen lágrimas. Cada bocado."
+   },
+   "destacar": {
+    "es": [
+     "triste.",
+     "Cada"
+    ]
+   },
+   "dibujo": "El prota se lleva comida a la boca y parpadea con lágrimas."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "mira",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "⚡",
+     "x": 780,
+     "y": 820,
+     "tam": 130,
+     "anim": "tiembla"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "NERVIO FACIAL"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "amarillo"
+    },
+    {
+     "t": "senal",
+     "x1": 540,
+     "y1": 1000,
+     "x2": 780,
+     "y2": 700
+    }
+   ],
+   "texto": {
+    "es": "Pasa después de una parálisis en la cara. El nervio se rompe y vuelve a crecer."
+   },
+   "destacar": {
+    "es": [
+     "parálisis",
+     "crecer."
+    ]
+   },
+   "dibujo": "El prota en el hospital con media cara caída y un nervio que crece."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "de_cerca",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 420,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🔀",
+     "x": 780,
+     "y": 820,
+     "tam": 140,
+     "anim": "gira"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿TE LO IMAGINABAS?"
+     },
+     "y": 1540,
+     "tam": 58,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Pero al crecer se equivoca de camino. Los cables de la saliva llegan al ojo."
+   },
+   "destacar": {
+    "es": [
+     "equivoca",
+     "ojo."
+    ]
+   },
+   "dibujo": "Un cable de nervio que va a la boca se desvía hacia el ojo."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "dilata",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "boca",
+     "cara": "triste",
+     "lleva": "🍕"
+    },
+    {
+     "t": "objeto",
+     "e": "👁️",
+     "x": 780,
+     "y": 820,
+     "tam": 140,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "💧",
+     "x": 780,
+     "y": 1050,
+     "tam": 90,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "es": "Así que cuando tu boca pide saliva, tu ojo recibe la orden."
+   },
+   "destacar": {
+    "es": [
+     "saliva,",
+     "orden."
+    ]
+   },
+   "dibujo": "El prota huele la comida y el ojo se llena de agua."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "parpadea",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "boca",
+     "cara": "sorpresa",
+     "lleva": "🥪"
+    },
+    {
+     "t": "objeto",
+     "e": "🐊",
+     "x": 800,
+     "y": 1200,
+     "tam": 160,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "es": "Es el síndrome de las lágrimas de cocodrilo. Y no tiene que ver con la pena."
+   },
+   "destacar": {
+    "es": [
+     "cocodrilo.",
+     "pena."
+    ]
+   },
+   "dibujo": "El prota con un cocodrilo de juguete al lado, llorando y comiendo."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "general",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "boca",
+     "cara": "triste",
+     "lleva": "🥪"
+    },
+    {
+     "t": "objeto",
+     "e": "💧",
+     "x": 760,
+     "y": 900,
+     "tam": 120,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "es": "Por eso hay gente que llora cada vez que come."
+   },
+   "destacar": {
+    "es": [
+     "llora",
+     "come."
+    ]
+   },
+   "dibujo": "El prota vuelve a comer el bocadillo y le cae una lágrima, como al principio."
+  }
+ ]
+}

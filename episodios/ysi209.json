@@ -1,0 +1,363 @@
+{
+ "n": 209,
+ "serie": "ysi",
+ "idiomas": [
+  "en"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "misterio",
+ "titulo": {
+  "en": "What if your heart stopped every time you swallowed? 💓"
+ },
+ "descripcion": {
+  "en": "Swallow syncope is real and rare: a nerve reflex from the food pipe slows the heart so much that some people faint mid-gulp. A pacemaker usually fixes it.\n\nScience explainer. Not medical advice.\n\n#science #humanbody"
+ },
+ "tags": {
+  "en": [
+   "swallow syncope",
+   "heart stops when swallowing",
+   "fainting while eating",
+   "vagus nerve"
+  ]
+ },
+ "originalidad": "Shows the gulp and the heartbeat side by side, so you see the pause happen exactly when the food goes down.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "One sip and you faint.",
+   "Your heart pauses mid-gulp."
+  ]
+ },
+ "blender": {
+  "mecanismo": "corazon",
+  "paleta": "arctic"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "b3d": "late",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "boca",
+     "cara": "normal",
+     "lleva": "🥤"
+    },
+    {
+     "t": "objeto",
+     "e": "❤️",
+     "x": 800,
+     "y": 820,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "EVERY GULP"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "What if your heart stopped every time you swallowed?"
+   },
+   "destacar": {
+    "en": [
+     "stopped",
+     "swallowed?"
+    ]
+   },
+   "dibujo": "You drinking a glass of cold water, your heart beating beside you."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "parado",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "boca",
+     "cara": "sorpresa",
+     "lleva": "🥤"
+    },
+    {
+     "t": "objeto",
+     "e": "❤️",
+     "x": 800,
+     "y": 820,
+     "tam": 150,
+     "anim": "tiembla"
+    }
+   ],
+   "texto": {
+    "en": "You take a big sip of cold soda. Your heart skips. Then it skips again."
+   },
+   "destacar": {
+    "en": [
+     "cold",
+     "skips."
+    ]
+   },
+   "dibujo": "You gulping a soda while the heart beside you freezes."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "parado",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 480,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "💫",
+     "x": 780,
+     "y": 820,
+     "tam": 140,
+     "anim": "gira"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 3,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 800,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "For three seconds, nothing. The room goes dark and you drop to the floor."
+   },
+   "destacar": {
+    "en": [
+     "three",
+     "floor."
+    ]
+   },
+   "dibujo": "You fainting on the kitchen floor, the glass falling."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "electro",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "📈",
+     "x": 780,
+     "y": 820,
+     "tam": 140,
+     "anim": "late"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "EVER HEARD OF IT?"
+     },
+     "y": 1540,
+     "tam": 58,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "en": "It's called swallow syncope, and it's very rare."
+   },
+   "destacar": {
+    "en": [
+     "syncope,",
+     "rare."
+    ]
+   },
+   "dibujo": "A doctor shows your heart monitor with a flat line in the middle."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "de_cerca",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 420,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "senal",
+     "x1": 540,
+     "y1": 1000,
+     "x2": 780,
+     "y2": 700
+    },
+    {
+     "t": "objeto",
+     "e": "❤️",
+     "x": 780,
+     "y": 820,
+     "tam": 130,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "en": "Your food pipe sits right behind your heart. When it stretches, it triggers the vagus nerve."
+   },
+   "destacar": {
+    "en": [
+     "behind",
+     "vagus"
+    ]
+   },
+   "dibujo": "The food pipe stretching behind the heart and a nerve signal firing."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "late",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "❤️",
+     "x": 780,
+     "y": 820,
+     "tam": 140,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "🔋",
+     "x": 880,
+     "y": 1100,
+     "tam": 100,
+     "anim": "quieto"
+    },
+    {
+     "t": "senal",
+     "x1": 540,
+     "y1": 1000,
+     "x2": 780,
+     "y2": 700
+    }
+   ],
+   "texto": {
+    "en": "And that nerve tells your heart to slow down. Way too much. A pacemaker usually fixes it."
+   },
+   "destacar": {
+    "en": [
+     "slow",
+     "pacemaker"
+    ]
+   },
+   "dibujo": "The heart slowing down, then a small pacemaker giving it a steady beat."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "late",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "seria",
+     "lleva": "🥤"
+    },
+    {
+     "t": "objeto",
+     "e": "❤️",
+     "x": 800,
+     "y": 820,
+     "tam": 150,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "en": "Until then, every big gulp is a gamble. Because your heart stops when you swallow."
+   },
+   "destacar": {
+    "en": [
+     "gamble.",
+     "swallow."
+    ]
+   },
+   "dibujo": "You looking at the glass of soda again, heart beating, like at the start."
+  }
+ ]
+}

@@ -1,0 +1,376 @@
+{
+ "n": 193,
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "tension",
+ "musica": "tension",
+ "titulo": {
+  "es": "¿Y si el corazón se te disparara cada vez que te levantas? 💓"
+ },
+ "descripcion": {
+  "es": "El síndrome de taquicardia postural (POTS) es real: al ponerte de pie el pulso sube 30 latidos o más en pocos minutos, con mareo y cansancio.\n\nVídeo divulgativo. Si te pasa, consúltalo con tu médico.\n\n#curiosidades #cuerpohumano"
+ },
+ "tags": {
+  "es": [
+   "taquicardia al levantarse",
+   "POTS",
+   "corazón acelerado",
+   "curiosidades"
+  ]
+ },
+ "originalidad": "Lo cuenta desde la silla: el pulso en un contador que salta de 70 a 120 solo por ponerte de pie.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Te levantas y el corazón se dispara.",
+   "De 70 a 120 latidos."
+  ]
+ },
+ "blender": {
+  "mecanismo": "corazon"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "b3d": "late",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "❤️",
+     "x": 800,
+     "y": 820,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "SOLO DE PIE"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si el corazón se te disparara cada vez que te levantas?"
+   },
+   "destacar": {
+    "es": [
+     "disparara",
+     "levantas?"
+    ]
+   },
+   "dibujo": "El prota se levanta del sofá con el corazón latiendo fuerte."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "late",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "normal"
+    },
+    {
+     "t": "objeto",
+     "e": "❤️",
+     "x": 800,
+     "y": 820,
+     "tam": 130,
+     "anim": "late"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 70,
+      "a": 70,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 800,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Sentado, setenta latidos por minuto. Normal."
+   },
+   "destacar": {
+    "es": [
+     "Sentado,",
+     "Normal."
+    ]
+   },
+   "dibujo": "El prota sentado tranquilo con el pulso en 70."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "rapido",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "miedo",
+     "suda": true
+    },
+    {
+     "t": "objeto",
+     "e": "❤️",
+     "x": 800,
+     "y": 820,
+     "tam": 160,
+     "anim": "tiembla"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 70,
+      "a": 120,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 800,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Te pones de pie. Ciento veinte. Sin correr, sin subir escaleras."
+   },
+   "destacar": {
+    "es": [
+     "Ciento",
+     "escaleras."
+    ]
+   },
+   "dibujo": "El prota de pie, quieto, con el corazón disparado."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "rapido",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "triste",
+     "suda": true
+    },
+    {
+     "t": "objeto",
+     "e": "💫",
+     "x": 780,
+     "y": 820,
+     "tam": 140,
+     "anim": "gira"
+    },
+    {
+     "t": "objeto",
+     "e": "❤️",
+     "x": 640,
+     "y": 700,
+     "tam": 100,
+     "anim": "late"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿LO CONOCÍAS?"
+     },
+     "y": 1540,
+     "tam": 58,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Todo da vueltas. Tienes que volver a sentarte."
+   },
+   "destacar": {
+    "es": [
+     "vueltas.",
+     "sentarte."
+    ]
+   },
+   "dibujo": "El prota mareado se apoya en el sofá."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "sangre",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 420,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "cuerpo",
+     "organos": [
+      "❤️"
+     ],
+     "x": 780,
+     "y": 900
+    },
+    {
+     "t": "objeto",
+     "e": "🩸",
+     "x": 780,
+     "y": 1150,
+     "tam": 110,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "es": "Al levantarte, la sangre baja hacia los pies. Y el corazón late a toda prisa para subirla."
+   },
+   "destacar": {
+    "es": [
+     "pies.",
+     "subirla."
+    ]
+   },
+   "dibujo": "Sangre que baja a las piernas y un corazón que bombea rápido."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "electro",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "📈",
+     "x": 780,
+     "y": 820,
+     "tam": 140,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "🦠",
+     "x": 880,
+     "y": 1100,
+     "tam": 100,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "es": "Su nombre es POTS. Muchas veces aparece después de un virus fuerte."
+   },
+   "destacar": {
+    "es": [
+     "POTS.",
+     "virus"
+    ]
+   },
+   "dibujo": "El médico enseña un electro al prota en el hospital."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "rapido",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "❤️",
+     "x": 800,
+     "y": 820,
+     "tam": 150,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "es": "Y por eso el corazón se dispara cada vez que te levantas."
+   },
+   "destacar": {
+    "es": [
+     "dispara",
+     "levantas."
+    ]
+   },
+   "dibujo": "El prota se levanta otra vez del sofá y el corazón se dispara, como al principio."
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "n": 188,
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "tension",
+ "musica": "tension",
+ "titulo": {
+  "es": "¿Y si se te pinchara un pulmón solo con estirarte? 🫁"
+ },
+ "descripcion": {
+  "es": "El neumotórax espontáneo es real: en chicos jóvenes, altos y delgados, una burbujita en la punta del pulmón puede romperse sin golpe ni aviso.\n\nVídeo divulgativo. Si te pasa, ve a urgencias.\n\n#curiosidades #cuerpohumano"
+ },
+ "tags": {
+  "es": [
+   "neumotórax espontáneo",
+   "pulmón pinchado",
+   "pulmón colapsado",
+   "curiosidades"
+  ]
+ },
+ "originalidad": "Explica por qué les pasa sobre todo a chicos altos y delgados y lo enseña como un globo con una burbuja que revienta.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Te estiras y se te pincha un pulmón.",
+   "Un pulmón se pincha solo."
+  ]
+ },
+ "blender": {
+  "mecanismo": "pulmones"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "b3d": "respira",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "normal"
+    },
+    {
+     "t": "objeto",
+     "e": "🫁",
+     "x": 800,
+     "y": 820,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "SIN GOLPE"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si se te pinchara un pulmón solo con estirarte?"
+   },
+   "destacar": {
+    "es": [
+     "pulmón",
+     "estirarte?"
+    ]
+   },
+   "dibujo": "El prota se estira al levantarse de la cama."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "jadeo",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "tripa",
+     "cara": "miedo",
+     "suda": true
+    },
+    {
+     "t": "objeto",
+     "e": "💥",
+     "x": 780,
+     "y": 820,
+     "tam": 130,
+     "anim": "tiembla"
+    }
+   ],
+   "texto": {
+    "es": "Te estiras al despertar. Un pinchazo en el pecho. Y te falta el aire."
+   },
+   "destacar": {
+    "es": [
+     "pinchazo",
+     "aire."
+    ]
+   },
+   "dibujo": "El prota se lleva la mano al pecho y jadea."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "alveolos",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 420,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🫧",
+     "x": 780,
+     "y": 820,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "es": "BURBUJA EN LA PUNTA"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "amarillo"
+    }
+   ],
+   "texto": {
+    "es": "En la punta del pulmón había una burbujita. Y ha reventado."
+   },
+   "destacar": {
+    "es": [
+     "burbujita.",
+     "reventado."
+    ]
+   },
+   "dibujo": "Una burbuja en la punta del pulmón que revienta."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "aguanta",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "tripa",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🎈",
+     "x": 780,
+     "y": 820,
+     "tam": 150,
+     "anim": "tiembla"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿LO SABÍAS?"
+     },
+     "y": 1540,
+     "tam": 58,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "El aire se escapa por fuera del pulmón y lo aplasta como un globo."
+   },
+   "destacar": {
+    "es": [
+     "escapa",
+     "globo."
+    ]
+   },
+   "dibujo": "El pulmón se arruga como un globo desinflado."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "de_cerca",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "seria"
+    },
+    {
+     "t": "persona",
+     "x": 800,
+     "y": 1400,
+     "color": "amarillo"
+    },
+    {
+     "t": "objeto",
+     "e": "📏",
+     "x": 880,
+     "y": 700,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "Les pasa sobre todo a chicos jóvenes, altos y delgados. El pulmón crece estirado y la punta queda débil."
+   },
+   "destacar": {
+    "es": [
+     "altos",
+     "débil."
+    ]
+   },
+   "dibujo": "Un chico muy alto y delgado en la sala del hospital."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "respira",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "🫁",
+     "x": 780,
+     "y": 820,
+     "tam": 150,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "es": "Un tubo saca el aire de fuera y el pulmón vuelve a hincharse."
+   },
+   "destacar": {
+    "es": [
+     "tubo",
+     "hincharse."
+    ]
+   },
+   "dibujo": "El prota en la cama del hospital con un tubo y el pulmón llenándose."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "general",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "normal"
+    },
+    {
+     "t": "objeto",
+     "e": "🫁",
+     "x": 800,
+     "y": 820,
+     "tam": 150,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "es": "Por eso a veces basta con estirarte para pinchar un pulmón."
+   },
+   "destacar": {
+    "es": [
+     "estirarte",
+     "pulmón."
+    ]
+   },
+   "dibujo": "El prota vuelve a estirarse en el dormitorio, como al principio."
+  }
+ ]
+}

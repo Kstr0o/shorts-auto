@@ -1,0 +1,374 @@
+{
+ "n": 194,
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "asombro",
+ "musica": "epico",
+ "titulo": {
+  "es": "¿Y si un iceberg más grande que Madrid se parara frente a tu costa? 🧊"
+ },
+ "descripcion": {
+  "es": "El iceberg A23a, de unos 3.500 km² (casi seis veces el municipio de Madrid), pasó más de 30 años encallado en la Antártida y en 2025 se quedó varado frente a la isla de Georgia del Sur antes de romperse.\n\nVídeo divulgativo.\n\n#curiosidades #ciencia"
+ },
+ "tags": {
+  "es": [
+   "A23a",
+   "iceberg más grande del mundo",
+   "Georgia del Sur",
+   "curiosidades"
+  ]
+ },
+ "originalidad": "Cuenta el viaje de A23a con la escala de Madrid y el problema real para los pingüinos de la isla.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Un iceberg seis veces Madrid.",
+   "Abres la ventana y hay un iceberg."
+  ]
+ },
+ "blender": {
+  "mecanismo": "iceberg"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "b3d": "barco",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🧊",
+     "x": 800,
+     "y": 800,
+     "tam": 180,
+     "anim": "flota"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "3.500 KM²"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si un iceberg más grande que Madrid se parara frente a tu costa?"
+   },
+   "destacar": {
+    "es": [
+     "Madrid",
+     "costa?"
+    ]
+   },
+   "dibujo": "El prota en la playa mira un muro blanco gigante en el horizonte."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "lejos",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🏙️",
+     "x": 780,
+     "y": 820,
+     "tam": 120,
+     "anim": "quieto"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 1,
+      "a": 6,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 800,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Pasó en dos mil veinticinco. Es el A veintitrés A, casi seis veces Madrid."
+   },
+   "destacar": {
+    "es": [
+     "veinticinco.",
+     "Madrid."
+    ]
+   },
+   "dibujo": "Al lado del iceberg, un mapa de Madrid pequeño que cabe seis veces."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "debajo",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 420,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "⚓",
+     "x": 780,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 1986,
+      "a": 2020,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 800,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Se soltó de la Antártida en mil novecientos ochenta y seis y pasó treinta años atascado en el fondo."
+   },
+   "destacar": {
+    "es": [
+     "Antártida",
+     "treinta"
+    ]
+   },
+   "dibujo": "El prota en el laboratorio señala un iceberg con la base clavada en el fondo."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "general",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🐧",
+     "x": 780,
+     "y": 1150,
+     "tam": 120,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "🧊",
+     "x": 800,
+     "y": 750,
+     "tam": 150,
+     "anim": "flota"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿Y LOS PINGÜINOS?"
+     },
+     "y": 1540,
+     "tam": 58,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Luego flotó hacia el norte. Hasta una isla de pingüinos."
+   },
+   "destacar": {
+    "es": [
+     "norte.",
+     "pingüinos."
+    ]
+   },
+   "dibujo": "El iceberg avanza hacia una isla con pingüinos en la playa."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "de_cerca",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "tripa",
+     "cara": "triste"
+    },
+    {
+     "t": "objeto",
+     "e": "🐧",
+     "x": 700,
+     "y": 1150,
+     "tam": 110,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "🐟",
+     "x": 900,
+     "y": 1150,
+     "tam": 100,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "es": "Se quedó varado frente a Georgia del Sur. Justo en el camino de los pingüinos que salen a pescar."
+   },
+   "destacar": {
+    "es": [
+     "varado",
+     "pescar."
+    ]
+   },
+   "dibujo": "Pingüinos que tienen que rodear el muro de hielo para ir a pescar."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "parte",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🧊",
+     "x": 700,
+     "y": 800,
+     "tam": 120,
+     "anim": "tiembla"
+    },
+    {
+     "t": "objeto",
+     "e": "🧊",
+     "x": 880,
+     "y": 850,
+     "tam": 100,
+     "anim": "tiembla"
+    }
+   ],
+   "texto": {
+    "es": "Después se fue rompiendo en trozos del tamaño de ciudades."
+   },
+   "destacar": {
+    "es": [
+     "rompiendo",
+     "ciudades."
+    ]
+   },
+   "dibujo": "El iceberg partiéndose en trozos enormes de noche."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "barco",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🧊",
+     "x": 800,
+     "y": 800,
+     "tam": 180,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "es": "Y durante meses, hubo un iceberg más grande que Madrid parado frente a una costa."
+   },
+   "destacar": {
+    "es": [
+     "Madrid",
+     "costa."
+    ]
+   },
+   "dibujo": "El prota en la playa vuelve a mirar el muro blanco en el horizonte, como al principio."
+  }
+ ]
+}

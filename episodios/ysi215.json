@@ -1,0 +1,356 @@
+{
+ "n": 215,
+ "serie": "ysi",
+ "idiomas": [
+  "en"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "tension",
+ "musica": "tension",
+ "titulo": {
+  "en": "What if a piece of the space station crashed through your roof? 🛰️"
+ },
+ "descripcion": {
+  "en": "It happened in Florida in March 2024: a metal piece from a battery pallet released from the International Space Station in 2021 survived reentry and went through a family's roof and two floors. NASA confirmed it.\n\nScience explainer.\n\n#science #space"
+ },
+ "tags": {
+  "en": [
+   "space junk hit house",
+   "ISS debris",
+   "space station debris",
+   "space junk"
+  ]
+ },
+ "originalidad": "Follows the real Florida case from the space station to the kitchen floor, with the weight of the pallet and the piece.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Space junk in your living room.",
+   "Something fell through the roof."
+  ]
+ },
+ "blender": {
+  "mecanismo": "satelite",
+  "paleta": "arctic"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "b3d": "cae",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🛰️",
+     "x": 800,
+     "y": 700,
+     "tam": 140,
+     "anim": "tiembla"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "FROM SPACE"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "What if a piece of the space station crashed through your roof?"
+   },
+   "destacar": {
+    "en": [
+     "space",
+     "roof?"
+    ]
+   },
+   "dibujo": "A metal cylinder bursting through the living room ceiling while you look up."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "cae",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🕳️",
+     "x": 780,
+     "y": 820,
+     "tam": 140,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "💥",
+     "x": 640,
+     "y": 700,
+     "tam": 100,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "en": "Florida, two thousand twenty four. A loud crash. A hole through the roof and two floors."
+   },
+   "destacar": {
+    "en": [
+     "Florida,",
+     "floors."
+    ]
+   },
+   "dibujo": "A hole in the ceiling and the floor with dust falling."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "de_cerca",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "sorpresa",
+     "lleva": "🥫"
+    },
+    {
+     "t": "objeto",
+     "e": "🔩",
+     "x": 780,
+     "y": 820,
+     "tam": 130,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "en": "On the floor, a metal cylinder the size of a soda can. Heavier than it looks."
+   },
+   "destacar": {
+    "en": [
+     "cylinder",
+     "Heavier"
+    ]
+   },
+   "dibujo": "You picking up a small metal cylinder from the floor."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "orbita",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 420,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🔋",
+     "x": 780,
+     "y": 820,
+     "tam": 140,
+     "anim": "flota"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 2600,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 800,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "GUESS WHERE IT LANDED?"
+     },
+     "y": 1540,
+     "tam": 58,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "en": "Three years earlier, the space station had released an old pallet of batteries. Over two and a half tons."
+   },
+   "destacar": {
+    "en": [
+     "batteries.",
+     "tons."
+    ]
+   },
+   "dibujo": "The space station letting go of a big pallet in orbit."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "cae",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 420,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🔥",
+     "x": 780,
+     "y": 820,
+     "tam": 140,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "☄️",
+     "x": 640,
+     "y": 700,
+     "tam": 100,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "en": "It was supposed to burn up completely when it fell back. Most of it did."
+   },
+   "destacar": {
+    "en": [
+     "burn",
+     "Most"
+    ]
+   },
+   "dibujo": "The pallet glowing and breaking apart as it falls into the atmosphere."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "general",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "seria",
+     "lleva": "🔩"
+    },
+    {
+     "t": "objeto",
+     "e": "📄",
+     "x": 780,
+     "y": 820,
+     "tam": 130,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "en": "One piece didn't. NASA tested it and confirmed it came from the station."
+   },
+   "destacar": {
+    "en": [
+     "didn't.",
+     "confirmed"
+    ]
+   },
+   "dibujo": "An investigator holding the cylinder next to a NASA report."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "cae",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🛰️",
+     "x": 800,
+     "y": 700,
+     "tam": 140,
+     "anim": "tiembla"
+    }
+   ],
+   "texto": {
+    "en": "So that's what happens when a piece of the space station crashes through your roof."
+   },
+   "destacar": {
+    "en": [
+     "happens",
+     "roof."
+    ]
+   },
+   "dibujo": "The cylinder crashing through the living room ceiling again, like at the start."
+  }
+ ]
+}

@@ -1,0 +1,363 @@
+{
+ "n": 220,
+ "serie": "ysi",
+ "idiomas": [
+  "en"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "asombro",
+ "musica": "calma",
+ "titulo": {
+  "en": "What if your whole island saw only in black and white? 🏝️"
+ },
+ "descripcion": {
+  "en": "On Pingelap, a tiny island in Micronesia, about 1 in 10 people have complete color blindness (achromatopsia), compared with about 1 in 30,000 elsewhere. It traces back to a typhoon around 1775 that left only about 20 survivors.\n\nScience explainer.\n\n#science #humanbody"
+ },
+ "tags": {
+  "en": [
+   "pingelap",
+   "achromatopsia",
+   "island of the color blind",
+   "total color blindness"
+  ]
+ },
+ "originalidad": "Tells how one typhoon and about twenty survivors turned a rare gene into one in ten islanders, and why they fish best at night.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "An island without colors.",
+   "One in ten see no color."
+  ]
+ },
+ "blender": {
+  "mecanismo": "ojo",
+  "paleta": "arctic"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "b3d": "general",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🏝️",
+     "x": 800,
+     "y": 820,
+     "tam": 150,
+     "anim": "flota"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "NO COLORS"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "What if your whole island saw only in black and white?"
+   },
+   "destacar": {
+    "en": [
+     "island",
+     "black"
+    ]
+   },
+   "dibujo": "You on a tropical beach, but the whole scene is gray."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "contrae",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "mira_mano",
+     "cara": "seria"
+    },
+    {
+     "t": "gente",
+     "x": 540,
+     "y": 1400
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 1,
+      "a": 10,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 800,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "On Pingelap, in the Pacific, about one in ten people see no color at all."
+   },
+   "destacar": {
+    "en": [
+     "Pingelap,",
+     "ten"
+    ]
+   },
+   "dibujo": "Ten islanders on the beach, one of them squinting at a gray world."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "contrae",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "triste",
+     "lleva": "🍎"
+    },
+    {
+     "t": "objeto",
+     "e": "☀️",
+     "x": 800,
+     "y": 650,
+     "tam": 130,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "🍃",
+     "x": 880,
+     "y": 1000,
+     "tam": 100,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "en": "Bright sun hurts their eyes. Red fruit and green leaves look the same gray."
+   },
+   "destacar": {
+    "en": [
+     "hurts",
+     "gray."
+    ]
+   },
+   "dibujo": "You squinting in the sun, holding a red fruit that looks gray."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "dilata",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 420,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🗺️",
+     "x": 780,
+     "y": 820,
+     "tam": 140,
+     "anim": "quieto"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "WHY THIS ISLAND?"
+     },
+     "y": 1540,
+     "tam": 58,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "en": "Everywhere else it's about one in thirty thousand. So why here?"
+   },
+   "destacar": {
+    "en": [
+     "thirty",
+     "here?"
+    ]
+   },
+   "dibujo": "A map with one small island lit up among the ocean."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "cerrado",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🌀",
+     "x": 780,
+     "y": 820,
+     "tam": 150,
+     "anim": "gira"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 1000,
+      "a": 20,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 800,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "Around seventeen seventy five, a typhoon hit the island. Only about twenty people survived."
+   },
+   "destacar": {
+    "en": [
+     "typhoon",
+     "twenty"
+    ]
+   },
+   "dibujo": "A typhoon smashing palm trees at night, a few people sheltering."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "mira",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "seria"
+    },
+    {
+     "t": "gente",
+     "x": 540,
+     "y": 1400
+    },
+    {
+     "t": "objeto",
+     "e": "🧬",
+     "x": 780,
+     "y": 820,
+     "tam": 130,
+     "anim": "gira"
+    }
+   ],
+   "texto": {
+    "en": "One of them carried the gene. Generations later, it's everywhere on the island."
+   },
+   "destacar": {
+    "en": [
+     "gene.",
+     "everywhere"
+    ]
+   },
+   "dibujo": "Family generations on the beach, the gene passing from one to the next."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "dilata",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "sonrie",
+     "lleva": "🎣"
+    },
+    {
+     "t": "objeto",
+     "e": "🐟",
+     "x": 800,
+     "y": 1150,
+     "tam": 110,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "en": "Their eyes see better in the dark, so they're the best night fishermen. On the island that sees only black and white."
+   },
+   "destacar": {
+    "en": [
+     "dark,",
+     "fishermen."
+    ]
+   },
+   "dibujo": "You fishing at night with a torch, the sea gray, like the start."
+  }
+ ]
+}

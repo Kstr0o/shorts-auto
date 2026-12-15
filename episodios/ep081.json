@@ -1,0 +1,236 @@
+{
+ "n": 81,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "jugueton",
+ "titulo_fijo": {
+  "en": "DAY 63: WALKING NINE DOGS"
+ },
+ "titulo": {
+  "en": "Day 63 of 100 to become a millionaire: a DOG WALKER with nine dogs and one leash 🐕"
+ },
+ "descripcion": {
+  "en": "Toni owes $40. Day 63: nine dogs, one leash, one very wet park.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "dog walker",
+   "walking many dogs"
+  ]
+ },
+ "originalidad": "Nine dogs tied to one leash pull him into the pond, and the poodle's grooming bill eats the profit.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 60
+ },
+ "escenas": [
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🐕 x9"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 63. Toni walks dogs. Three dollars each. Nine dogs."
+   },
+   "destacar": {
+    "en": [
+     "Three",
+     "Nine"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$27"
+     },
+     "etiqueta": {
+      "en": "NINE DOGS"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Problem: he only has one leash. So he ties them all to it."
+   },
+   "destacar": {
+    "en": [
+     "one",
+     "all"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "arriba",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🐿️ → 🐕🐕🐕🐕🐕🐕🐕🐕🐕"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "A squirrel runs by. Nine dogs. One direction."
+   },
+   "destacar": {
+    "en": [
+     "squirrel",
+     "One"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "They drag him across the park. Straight into the pond."
+   },
+   "destacar": {
+    "en": [
+     "drag",
+     "pond."
+    ]
+   }
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$30"
+     },
+     "etiqueta": {
+      "en": "POODLE GROOMING"
+     },
+     "color": "#e63946",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Eight dogs are fine. The poodle needs a thirty dollar haircut."
+   },
+   "destacar": {
+    "en": [
+     "Eight",
+     "thirty"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$43"
+     },
+     "etiqueta": {
+      "en": "DAY 63 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "He owes forty three. Tomorrow: nine leashes. And no squirrels."
+   },
+   "destacar": {
+    "en": [
+     "forty",
+     "squirrels."
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,379 @@
+{
+ "n": 217,
+ "serie": "ysi",
+ "idiomas": [
+  "en"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "tension",
+ "musica": "tension",
+ "titulo": {
+  "en": "What if an MRI pulled a chair across the room? 🧲"
+ },
+ "descripcion": {
+  "en": "An MRI magnet is always on, even at night: around 1.5 to 3 tesla, tens of thousands of times stronger than Earth's field. Metal chairs, floor polishers and oxygen tanks have been pulled in.\n\nScience explainer.\n\n#science #physics"
+ },
+ "tags": {
+  "en": [
+   "mri magnet",
+   "mri pulls metal",
+   "how strong is an mri",
+   "magnet accident"
+  ]
+ },
+ "originalidad": "Explains why the MRI magnet can't be switched off at night, with a chair flying across the room as the hook.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "A chair flies across the room.",
+   "The magnet never turns off."
+  ]
+ },
+ "blender": {
+  "mecanismo": "iman",
+  "paleta": "arctic"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "b3d": "atrae",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🪑",
+     "x": 800,
+     "y": 900,
+     "tam": 140,
+     "anim": "tiembla"
+    },
+    {
+     "t": "objeto",
+     "e": "🧲",
+     "x": 800,
+     "y": 700,
+     "tam": 120,
+     "anim": "late"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "ALWAYS ON"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "What if an MRI pulled a chair across the room?"
+   },
+   "destacar": {
+    "en": [
+     "MRI",
+     "chair"
+    ]
+   },
+   "dibujo": "A metal chair flying toward a big MRI machine while you watch."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "campo",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🧲",
+     "x": 780,
+     "y": 820,
+     "tam": 140,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "🌙",
+     "x": 880,
+     "y": 600,
+     "tam": 100,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "en": "The scanner room is empty. The lights are off. The magnet is still on."
+   },
+   "destacar": {
+    "en": [
+     "empty.",
+     "still"
+    ]
+   },
+   "dibujo": "An empty dark hospital room with the magnet field glowing."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "campo",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 420,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🧲",
+     "x": 780,
+     "y": 820,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 60000,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 800,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "It's about sixty thousand times stronger than the Earth's magnetic field."
+   },
+   "destacar": {
+    "en": [
+     "sixty",
+     "magnetic"
+    ]
+   },
+   "dibujo": "The field lines around the magnet, huge."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "atrae",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "miedo",
+     "lleva": "🪑"
+    },
+    {
+     "t": "objeto",
+     "e": "🪑",
+     "x": 800,
+     "y": 850,
+     "tam": 130,
+     "anim": "tiembla"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "WOULD YOU RISK IT?"
+     },
+     "y": 1540,
+     "tam": 58,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "en": "Someone walks in with a metal chair. It leaves their hands and flies into the machine."
+   },
+   "destacar": {
+    "en": [
+     "metal",
+     "flies"
+    ]
+   },
+   "dibujo": "A metal chair slipping out of someone's hands and slamming into the scanner."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "de_cerca",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🧹",
+     "x": 700,
+     "y": 900,
+     "tam": 110,
+     "anim": "tiembla"
+    },
+    {
+     "t": "objeto",
+     "e": "🧯",
+     "x": 880,
+     "y": 900,
+     "tam": 110,
+     "anim": "tiembla"
+    }
+   ],
+   "texto": {
+    "en": "Floor polishers, oxygen tanks, even office chairs have ended up stuck in scanners."
+   },
+   "destacar": {
+    "en": [
+     "polishers,",
+     "stuck"
+    ]
+   },
+   "dibujo": "A floor polisher and an oxygen tank stuck to the scanner."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "general",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 420,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "💨",
+     "x": 780,
+     "y": 820,
+     "tam": 140,
+     "anim": "flota"
+    },
+    {
+     "t": "objeto",
+     "e": "❄️",
+     "x": 880,
+     "y": 1000,
+     "tam": 90,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "en": "And they can't just switch it off. Shutting it down boils away the liquid helium and takes days to restart."
+   },
+   "destacar": {
+    "en": [
+     "switch",
+     "helium"
+    ]
+   },
+   "dibujo": "Helium steam blasting out of the top of the machine."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "atrae",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🪑",
+     "x": 800,
+     "y": 900,
+     "tam": 140,
+     "anim": "tiembla"
+    },
+    {
+     "t": "objeto",
+     "e": "🧲",
+     "x": 800,
+     "y": 700,
+     "tam": 120,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "en": "That's why one metal chair can fly across an MRI room."
+   },
+   "destacar": {
+    "en": [
+     "metal",
+     "MRI"
+    ]
+   },
+   "dibujo": "The metal chair flying toward the MRI again, like at the start."
+  }
+ ]
+}

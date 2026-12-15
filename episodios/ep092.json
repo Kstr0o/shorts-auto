@@ -1,0 +1,243 @@
+{
+ "n": 92,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "animado",
+ "titulo_fijo": {
+  "en": "DAY 71: WEDDING DJ, ONE SONG"
+ },
+ "titulo": {
+  "en": "Day 71 of 100 to become a millionaire: a WEDDING DJ with one song 💿"
+ },
+ "descripcion": {
+  "en": "Toni owes $12. Day 71: he DJs a winter wedding. He owns exactly one song.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "wedding dj",
+   "only one song"
+  ]
+ },
+ "originalidad": "He DJs a whole wedding with a single song, and by the end the guests refuse to dance to anything else.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 60
+ },
+ "escenas": [
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "💿 DJ TONI"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 71. A winter wedding hires a DJ. Forty dollars. Toni has one song."
+   },
+   "destacar": {
+    "en": [
+     "Forty",
+     "one"
+    ]
+   }
+  },
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$40"
+     },
+     "etiqueta": {
+      "en": "DJ FEE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "The first dance. He plays the song. Beautiful."
+   },
+   "destacar": {
+    "en": [
+     "first",
+     "Beautiful."
+    ]
+   }
+  },
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🔁 AGAIN"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "The cake comes in. Same song. The bouquet. Same song."
+   },
+   "destacar": {
+    "en": [
+     "cake",
+     "Same"
+    ]
+   }
+  },
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "Hour three. Same song. The bride walks over."
+   },
+   "destacar": {
+    "en": [
+     "three.",
+     "bride"
+    ]
+   }
+  },
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$10"
+     },
+     "etiqueta": {
+      "en": "TIP"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "She tips him ten. Everyone knows the dance now. Nobody wants another song."
+   },
+   "destacar": {
+    "en": [
+     "ten.",
+     "Nobody"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$38"
+     },
+     "etiqueta": {
+      "en": "DAY 71 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Toni is up thirty eight. First time in the green. Same song on the way home."
+   },
+   "destacar": {
+    "en": [
+     "thirty",
+     "green."
+    ]
+   }
+  }
+ ]
+}

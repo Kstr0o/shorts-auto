@@ -1,0 +1,241 @@
+{
+ "n": 84,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "calido",
+ "titulo_fijo": {
+  "en": "DAY 66: PHOTOGRAPHER, NO CAMERA"
+ },
+ "titulo": {
+  "en": "Day 66 of 100 to become a millionaire: a PHOTOGRAPHER with a broken camera 📷"
+ },
+ "descripcion": {
+  "en": "Toni owes $29. Day 66: Christmas family photos. The camera is broken. He draws them instead.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "family photos",
+   "broken camera"
+  ]
+ },
+ "originalidad": "With a broken camera he draws the family portraits by hand, and his terrible drawing becomes the hit.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 60
+ },
+ "escenas": [
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "📷 XMAS PHOTOS"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 66. Christmas family photos. Eight dollars each. Toni has a camera."
+   },
+   "destacar": {
+    "en": [
+     "Eight",
+     "camera."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "😁📸"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "First family. Big smiles. Click."
+   },
+   "destacar": {
+    "en": [
+     "First",
+     "Click."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "📷❌ NO FILM"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Nothing. The camera's been broken since his radio days."
+   },
+   "destacar": {
+    "en": [
+     "Nothing.",
+     "broken"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "The family is still smiling. Holding the pose."
+   },
+   "destacar": {
+    "en": [
+     "still",
+     "pose."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "sorpresa",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$8"
+     },
+     "etiqueta": {
+      "en": "PORTRAIT"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "So he draws them. By hand. The grandma looks like a potato. They love it."
+   },
+   "destacar": {
+    "en": [
+     "draws",
+     "potato."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$21"
+     },
+     "etiqueta": {
+      "en": "DAY 66 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "He owes twenty one. Now three families want to be potatoes."
+   },
+   "destacar": {
+    "en": [
+     "twenty",
+     "potatoes."
+    ]
+   }
+  }
+ ]
+}

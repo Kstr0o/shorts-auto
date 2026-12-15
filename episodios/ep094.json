@@ -1,0 +1,243 @@
+{
+ "n": 94,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "calido",
+ "titulo_fijo": {
+  "en": "DAY 74: CHIMNEY SWEEP ON CHRISTMAS EVE"
+ },
+ "titulo": {
+  "en": "Day 74 of 100 to become a millionaire: a CHIMNEY SWEEP before Christmas Eve 🧹"
+ },
+ "descripcion": {
+  "en": "Toni is up $68. Day 74: Christmas Eve. Everyone wants a clean chimney for Santa. Toni has a broom.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "chimney sweep",
+   "christmas eve"
+  ]
+ },
+ "originalidad": "A chimney sweep gets stuck on Christmas Eve still wearing the mall Santa suit, and the kids think Santa came early.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 60
+ },
+ "escenas": [
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🧹 CHIMNEY SWEEP"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 74. Christmas Eve. Clean chimneys for Santa. Twenty five dollars. Toni has a broom."
+   },
+   "destacar": {
+    "en": [
+     "Christmas",
+     "broom."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$25"
+     },
+     "etiqueta": {
+      "en": "CHIMNEY"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "First house. He climbs in. Still wearing the Santa suit from the mall."
+   },
+   "destacar": {
+    "en": [
+     "climbs",
+     "Santa"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "arriba",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🎅⬇️🧱"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Halfway down, he gets stuck. Only his boots stick out."
+   },
+   "destacar": {
+    "en": [
+     "stuck.",
+     "boots"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "The kids of the house come downstairs."
+   },
+   "destacar": {
+    "en": [
+     "kids",
+     "downstairs."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$10"
+     },
+     "etiqueta": {
+      "en": "COOKIES & TIP"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "They scream. Santa is real. Their dad pays extra for the show."
+   },
+   "destacar": {
+    "en": [
+     "Santa",
+     "extra"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$103"
+     },
+     "etiqueta": {
+      "en": "DAY 74 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Toni is up one hundred three. He's still in the chimney. Merry Christmas."
+   },
+   "destacar": {
+    "en": [
+     "hundred",
+     "Christmas."
+    ]
+   }
+  }
+ ]
+}

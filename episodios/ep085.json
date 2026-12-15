@@ -1,0 +1,242 @@
+{
+ "n": 85,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "jugueton",
+ "titulo_fijo": {
+  "en": "DAY 67: ICE RINK IN THE KITCHEN"
+ },
+ "titulo": {
+  "en": "Day 67 of 100 to become a millionaire: an ICE RINK in his flooded kitchen ⛸️"
+ },
+ "descripcion": {
+  "en": "Toni owes $21. Day 67: he floods his kitchen, opens the window and waits for the cold. Ice rink, three dollars a skate.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "ice rink at home",
+   "diy ice rink"
+  ]
+ },
+ "originalidad": "He turns his frozen kitchen into a paid ice rink until the thaw leaks into the neighbor downstairs.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 60
+ },
+ "escenas": [
+  {
+   "fondo": "cocina",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "⛸️ ICE RINK"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 67. Minus ten outside. Toni floods his kitchen and opens the window."
+   },
+   "destacar": {
+    "en": [
+     "Minus",
+     "floods"
+    ]
+   }
+  },
+  {
+   "fondo": "cocina",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🧊🧊🧊"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "By morning, a perfect sheet of ice. Ice rink. Three dollars a skate."
+   },
+   "destacar": {
+    "en": [
+     "perfect",
+     "Three"
+    ]
+   }
+  },
+  {
+   "fondo": "cocina",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$15"
+     },
+     "etiqueta": {
+      "en": "5 SKATERS"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Five neighbors skate around the fridge."
+   },
+   "destacar": {
+    "en": [
+     "Five",
+     "fridge."
+    ]
+   }
+  },
+  {
+   "fondo": "cocina",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "Then the sun comes out."
+   },
+   "destacar": {
+    "en": [
+     "sun",
+     "out."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$25"
+     },
+     "etiqueta": {
+      "en": "NEIGHBOR'S CEILING"
+     },
+     "color": "#e63946",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "The rink melts. Through the floor. Onto the neighbor downstairs."
+   },
+   "destacar": {
+    "en": [
+     "melts.",
+     "downstairs."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$31"
+     },
+     "etiqueta": {
+      "en": "DAY 67 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "He owes thirty one. Tonight it's minus ten again."
+   },
+   "destacar": {
+    "en": [
+     "thirty",
+     "minus"
+    ]
+   }
+  }
+ ]
+}

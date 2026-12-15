@@ -1,0 +1,241 @@
+{
+ "n": 87,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "curioso",
+ "titulo_fijo": {
+  "en": "DAY 69: SELLING AN EATEN ADVENT CALENDAR"
+ },
+ "titulo": {
+  "en": "Day 69 of 100 to become a millionaire: selling his ADVENT CALENDAR (already eaten) 📅"
+ },
+ "descripcion": {
+  "en": "Toni owes $27. Day 69: he sells the windows of his advent calendar one by one. They're all empty.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "advent calendar",
+   "chocolate advent calendar"
+  ]
+ },
+ "originalidad": "He rents out the windows of an advent calendar he already ate, selling 'mystery' as the prize.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 60
+ },
+ "escenas": [
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "📅 MYSTERY WINDOWS"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 69. Toni sells the windows of his advent calendar. One dollar each."
+   },
+   "destacar": {
+    "en": [
+     "windows",
+     "One"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$6"
+     },
+     "etiqueta": {
+      "en": "6 WINDOWS"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Kids line up. Six windows sold. Chocolate inside, they think."
+   },
+   "destacar": {
+    "en": [
+     "Six",
+     "Chocolate"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🍫❌"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "He ate every chocolate on December first."
+   },
+   "destacar": {
+    "en": [
+     "every",
+     "first."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "The first kid opens window one. Empty."
+   },
+   "destacar": {
+    "en": [
+     "first",
+     "Empty."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "sorpresa",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "❓ MYSTERY PRIZE"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Toni says it's a mystery window. The mystery is where it went. They buy more."
+   },
+   "destacar": {
+    "en": [
+     "mystery",
+     "more."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$18"
+     },
+     "etiqueta": {
+      "en": "DAY 69 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "He owes eighteen. Window twenty four is a mystery too."
+   },
+   "destacar": {
+    "en": [
+     "eighteen.",
+     "mystery"
+    ]
+   }
+  }
+ ]
+}

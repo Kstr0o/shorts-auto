@@ -1,0 +1,379 @@
+{
+ "n": 191,
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "calma",
+ "musica": "asombro",
+ "titulo": {
+  "es": "¿Y si el lago de tu pueblo se congelara con los peces dentro? 🐟"
+ },
+ "descripcion": {
+  "es": "Los lagos se congelan por arriba: el hielo flota y abrigo, y el agua del fondo se queda a unos 4 °C porque es la más pesada. Por eso los peces pasan el invierno debajo.\n\nVídeo divulgativo.\n\n#curiosidades #ciencia"
+ },
+ "tags": {
+  "es": [
+   "peces congelados",
+   "lago congelado",
+   "por qué el hielo flota",
+   "curiosidades"
+  ]
+ },
+ "originalidad": "Cuenta por qué los peces atrapados en el hielo son la excepción: el agua más pesada a 4 grados guarda el fondo.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Un pez dentro del hielo.",
+   "El lago se congela."
+  ]
+ },
+ "blender": {
+  "mecanismo": "hielo"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "b3d": "congela",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🐟",
+     "x": 800,
+     "y": 1100,
+     "tam": 130,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🧊",
+     "x": 800,
+     "y": 900,
+     "tam": 140,
+     "anim": "quieto"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "-15 °C"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si el lago de tu pueblo se congelara con los peces dentro?"
+   },
+   "destacar": {
+    "es": [
+     "lago",
+     "peces"
+    ]
+   },
+   "dibujo": "El prota mira el lago helado del parque con un pez atrapado en el hielo."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "congela",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "❄️",
+     "x": 780,
+     "y": 820,
+     "tam": 130,
+     "anim": "flota"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": -15,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 800,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Una noche a quince bajo cero y el lago amanece duro como el suelo."
+   },
+   "destacar": {
+    "es": [
+     "quince",
+     "suelo."
+    ]
+   },
+   "dibujo": "El prota pisa el lago congelado de noche."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "de_cerca",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "triste"
+    },
+    {
+     "t": "objeto",
+     "e": "🐟",
+     "x": 780,
+     "y": 1150,
+     "tam": 130,
+     "anim": "quieto"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿Y LOS DEMÁS?"
+     },
+     "y": 1540,
+     "tam": 58,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Ves un pez atrapado en el hielo. Parece el final de todos."
+   },
+   "destacar": {
+    "es": [
+     "atrapado",
+     "todos."
+    ]
+   },
+   "dibujo": "Un pez quieto dentro del bloque de hielo, el prota agachado mirándolo."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "general",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 420,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🧊",
+     "x": 780,
+     "y": 820,
+     "tam": 140,
+     "anim": "flota"
+    },
+    {
+     "t": "vaso",
+     "x": 780,
+     "y": 1050
+    }
+   ],
+   "texto": {
+    "es": "Pero el hielo flota. El lago se congela por arriba, no por abajo."
+   },
+   "destacar": {
+    "es": [
+     "flota.",
+     "arriba,"
+    ]
+   },
+   "dibujo": "Un cubo de hielo flotando en un vaso de agua."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "gotea",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 420,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "💧",
+     "x": 780,
+     "y": 820,
+     "tam": 120,
+     "anim": "bote"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 4,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 800,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Y el agua a cuatro grados es la más pesada. Baja al fondo y se queda ahí."
+   },
+   "destacar": {
+    "es": [
+     "cuatro",
+     "fondo"
+    ]
+   },
+   "dibujo": "Gotas de agua templada bajando al fondo del lago."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "charco",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "mira_mano",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "🐟",
+     "x": 760,
+     "y": 1200,
+     "tam": 110,
+     "anim": "flota"
+    },
+    {
+     "t": "objeto",
+     "e": "🐠",
+     "x": 880,
+     "y": 1250,
+     "tam": 100,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "es": "Debajo de la tapa de hielo, los peces nadan despacio todo el invierno."
+   },
+   "destacar": {
+    "es": [
+     "tapa",
+     "invierno."
+    ]
+   },
+   "dibujo": "El prota mira por un agujero en el hielo y ve peces nadando debajo."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "congela",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🐟",
+     "x": 800,
+     "y": 1100,
+     "tam": 130,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🧊",
+     "x": 800,
+     "y": 900,
+     "tam": 140,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "El del hielo tuvo mala suerte. El resto del lago sigue vivo debajo."
+   },
+   "destacar": {
+    "es": [
+     "suerte.",
+     "vivo"
+    ]
+   },
+   "dibujo": "El lago helado otra vez con el pez atrapado y sombras de peces debajo, como al principio."
+  }
+ ]
+}

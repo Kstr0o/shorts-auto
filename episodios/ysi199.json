@@ -1,0 +1,381 @@
+{
+ "n": 199,
+ "serie": "ysi",
+ "idiomas": [
+  "en"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "energia",
+ "musica": "curioso",
+ "titulo": {
+  "en": "Why does your laptop slow down when it gets hot? 💻"
+ },
+ "descripcion": {
+  "en": "Thermal throttling is real: when a processor gets close to about 100 °C it cuts its own speed to avoid damage. Dust in the fan makes it happen sooner.\n\nScience explainer.\n\n#science #tech"
+ },
+ "tags": {
+  "en": [
+   "thermal throttling",
+   "laptop slow when hot",
+   "cpu temperature",
+   "why laptop is slow"
+  ]
+ },
+ "originalidad": "Shows the chip lowering its own speed in 3D like a self-defense move, with the speed counter dropping.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Your laptop is slowing itself down.",
+   "Hot laptop, slow laptop."
+  ]
+ },
+ "blender": {
+  "mecanismo": "chip",
+  "paleta": "arctic"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "b3d": "general",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "triste",
+     "lleva": "💻"
+    },
+    {
+     "t": "objeto",
+     "e": "🔥",
+     "x": 800,
+     "y": 820,
+     "tam": 130,
+     "anim": "late"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "HOT = SLOW"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "Why does your laptop slow down when it gets hot?"
+   },
+   "destacar": {
+    "en": [
+     "laptop",
+     "hot?"
+    ]
+   },
+   "dibujo": "You on the sofa with a laptop on your knees, frustrated."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "datos",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "sorpresa",
+     "lleva": "💻"
+    },
+    {
+     "t": "objeto",
+     "e": "🎮",
+     "x": 780,
+     "y": 820,
+     "tam": 130,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "🐌",
+     "x": 640,
+     "y": 700,
+     "tam": 100,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "en": "Your game is smooth. Ten minutes later, everything starts to lag."
+   },
+   "destacar": {
+    "en": [
+     "smooth.",
+     "lag."
+    ]
+   },
+   "dibujo": "You playing on the laptop, then the screen freezing."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "calor",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 420,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🔥",
+     "x": 780,
+     "y": 820,
+     "tam": 140,
+     "anim": "late"
+    },
+    {
+     "t": "chip",
+     "texto": {
+      "en": "BILLIONS PER SECOND"
+     },
+     "y": 1420,
+     "tam": 48,
+     "fija": true,
+     "color": "amarillo"
+    }
+   ],
+   "texto": {
+    "en": "Inside, the processor is doing billions of switches a second. Every switch makes heat."
+   },
+   "destacar": {
+    "en": [
+     "billions",
+     "heat."
+    ]
+   },
+   "dibujo": "The chip glowing red with heat in the lab."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "calor",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 420,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🌡️",
+     "x": 780,
+     "y": 820,
+     "tam": 140,
+     "anim": "tiembla"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 40,
+      "a": 100,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 800,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "DID YOU KNOW?"
+     },
+     "y": 1540,
+     "tam": 58,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "en": "Near one hundred degrees, it would start to damage itself."
+   },
+   "destacar": {
+    "en": [
+     "hundred",
+     "damage"
+    ]
+   },
+   "dibujo": "A thermometer climbing next to the glowing chip."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "dentro",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 420,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "❄️",
+     "x": 780,
+     "y": 820,
+     "tam": 130,
+     "anim": "flota"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 4,
+      "a": 2,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 800,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "So it slows itself down on purpose. Fewer switches, less heat. It's called thermal throttling."
+   },
+   "destacar": {
+    "en": [
+     "purpose.",
+     "throttling."
+    ]
+   },
+   "dibujo": "The chip's speed counter drops and the glow cools down."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "de_cerca",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "sorpresa",
+     "lleva": "💻"
+    },
+    {
+     "t": "objeto",
+     "e": "🌀",
+     "x": 780,
+     "y": 820,
+     "tam": 130,
+     "anim": "gira"
+    },
+    {
+     "t": "objeto",
+     "e": "🛏️",
+     "x": 780,
+     "y": 1150,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "en": "Dust in the fan or a laptop on a blanket makes it happen much sooner."
+   },
+   "destacar": {
+    "en": [
+     "Dust",
+     "blanket"
+    ]
+   },
+   "dibujo": "You lift the laptop off a blanket and dust flies out of the fan."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "general",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "triste",
+     "lleva": "💻"
+    },
+    {
+     "t": "objeto",
+     "e": "🔥",
+     "x": 800,
+     "y": 820,
+     "tam": 130,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "en": "That's why your laptop slows down when it gets hot."
+   },
+   "destacar": {
+    "en": [
+     "slows",
+     "hot."
+    ]
+   },
+   "dibujo": "You on the sofa with the warm laptop again, like at the start."
+  }
+ ]
+}

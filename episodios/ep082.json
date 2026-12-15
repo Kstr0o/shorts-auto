@@ -1,0 +1,233 @@
+{
+ "n": 82,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "curioso",
+ "titulo_fijo": {
+  "en": "DAY 64: SELLING SNOW IN JARS"
+ },
+ "titulo": {
+  "en": "Day 64 of 100 to become a millionaire: selling SNOW from the park in jars ❄️"
+ },
+ "descripcion": {
+  "en": "Toni owes $43. Day 64: fresh snow from the park, in jars, delivered next day.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "selling snow",
+   "snow in a jar"
+  ]
+ },
+ "originalidad": "The snow melts before delivery, so he rebrands it as 'melted snow water' and still sells it.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 60
+ },
+ "escenas": [
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "❄️ PARK SNOW"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 64. It snowed. Toni fills jars with park snow. Two dollars each."
+   },
+   "destacar": {
+    "en": [
+     "snowed.",
+     "Two"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$12"
+     },
+     "etiqueta": {
+      "en": "6 JARS SOLD"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "People in warm countries order it online. Six jars sold."
+   },
+   "destacar": {
+    "en": [
+     "warm",
+     "Six"
+    ]
+   }
+  },
+  {
+   "fondo": "cocina",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🫙💧"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "He keeps them by the heater until shipping day."
+   },
+   "destacar": {
+    "en": [
+     "heater",
+     "shipping"
+    ]
+   }
+  },
+  {
+   "fondo": "cocina",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "Next morning, six jars of water."
+   },
+   "destacar": {
+    "en": [
+     "six",
+     "water."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "movil",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "💧 ARTISAN SNOW WATER"
+     },
+     "y": 650,
+     "tam": 90,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "He changes the label. Artisan melted snow water. Two of them still buy it."
+   },
+   "destacar": {
+    "en": [
+     "label.",
+     "Two"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$39"
+     },
+     "etiqueta": {
+      "en": "DAY 64 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "He owes thirty nine. Tomorrow he's waiting for more snow."
+   },
+   "destacar": {
+    "en": [
+     "thirty",
+     "snow."
+    ]
+   }
+  }
+ ]
+}

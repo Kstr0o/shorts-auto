@@ -1,0 +1,243 @@
+{
+ "n": 78,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "jugueton",
+ "titulo_fijo": {
+  "en": "DAY 61: CHRISTMAS TREES BY BICYCLE"
+ },
+ "titulo": {
+  "en": "Day 61 of 100 to become a millionaire: a CHRISTMAS TREE delivery on a bicycle 🎄"
+ },
+ "descripcion": {
+  "en": "Toni owes $55. Day 61: he delivers Christmas trees on his bike. The trees are taller than the bike.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "christmas tree delivery",
+   "bicycle delivery"
+  ]
+ },
+ "originalidad": "The tree is bigger than the bike, so every delivery loses branches until the last client gets a stick.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 60
+ },
+ "escenas": [
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🎄🚲 TREE DELIVERY"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 61. Toni owes fifty five. New business: Christmas trees, delivered by bicycle."
+   },
+   "destacar": {
+    "en": [
+     "fifty",
+     "bicycle."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$10"
+     },
+     "etiqueta": {
+      "en": "PER TREE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Ten dollars a tree. The first tree is two meters tall. The bike is not."
+   },
+   "destacar": {
+    "en": [
+     "Ten",
+     "two"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🎄💨🌲💨"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Every corner, the tree hits a lamp post. Branches everywhere."
+   },
+   "destacar": {
+    "en": [
+     "corner,",
+     "Branches"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "By the last house, the tree has three branches left."
+   },
+   "destacar": {
+    "en": [
+     "last",
+     "three"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$5"
+     },
+     "etiqueta": {
+      "en": "HALF PAID"
+     },
+     "color": "#e63946",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "His mom opens the door. She pays half. For half a tree."
+   },
+   "destacar": {
+    "en": [
+     "mom",
+     "half"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$50"
+     },
+     "etiqueta": {
+      "en": "DAY 61 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "He owes fifty. Tomorrow he sells the branches. As tiny trees."
+   },
+   "destacar": {
+    "en": [
+     "fifty.",
+     "tiny"
+    ]
+   }
+  }
+ ]
+}

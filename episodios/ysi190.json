@@ -1,0 +1,366 @@
+{
+ "n": 190,
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "misterio",
+ "titulo": {
+  "es": "¿Y si oyeras una explosión cada vez que te duermes? 💥"
+ },
+ "descripcion": {
+  "es": "El síndrome de la cabeza explosiva es real e inofensivo: al dormirte oyes un estallido que no ha sonado. En un estudio, casi uno de cada cinco estudiantes lo había notado.\n\nVídeo divulgativo.\n\n#curiosidades #cerebro"
+ },
+ "tags": {
+  "es": [
+   "síndrome de la cabeza explosiva",
+   "ruido al dormirse",
+   "cerebro",
+   "curiosidades"
+  ]
+ },
+ "originalidad": "Lo explica desde las neuronas del oído que se apagan tarde, con el dato de cuánta gente lo nota sin saber el nombre.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "¡PUM! Justo al dormirte.",
+   "Un disparo en tu cabeza."
+  ]
+ },
+ "blender": {
+  "mecanismo": "neurona"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "b3d": "apagada",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "normal"
+    },
+    {
+     "t": "objeto",
+     "e": "💤",
+     "x": 780,
+     "y": 820,
+     "tam": 130,
+     "anim": "flota"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¡PUM!"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si oyeras una explosión cada vez que te duermes?"
+   },
+   "destacar": {
+    "es": [
+     "explosión",
+     "duermes?"
+    ]
+   },
+   "dibujo": "El prota en la cama, a punto de dormirse, y un estallido."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "senal",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "💥",
+     "x": 780,
+     "y": 820,
+     "tam": 150,
+     "anim": "tiembla"
+    },
+    {
+     "t": "objeto",
+     "e": "🛏️",
+     "x": 300,
+     "y": 1250,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "Cierras los ojos. Casi dormido. Y suena un portazo dentro de tu cabeza."
+   },
+   "destacar": {
+    "es": [
+     "portazo",
+     "cabeza."
+    ]
+   },
+   "dibujo": "El prota se despierta de golpe tapándose las orejas en la cama."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "general",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🔦",
+     "x": 800,
+     "y": 900,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "Sales a mirar. No hay nada. Nadie ha oído nada."
+   },
+   "destacar": {
+    "es": [
+     "nada.",
+     "Nadie"
+    ]
+   },
+   "dibujo": "El prota en el salón a oscuras, mirando a todos lados."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "red",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 420,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "💤",
+     "x": 300,
+     "y": 700,
+     "tam": 100,
+     "anim": "flota"
+    },
+    {
+     "t": "objeto",
+     "e": "🧠",
+     "x": 780,
+     "y": 820,
+     "tam": 140,
+     "anim": "late"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿TE HA PASADO?"
+     },
+     "y": 1540,
+     "tam": 58,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Al dormirte, tu cerebro apaga sus neuronas por turnos. Las del oído, a veces, tarde."
+   },
+   "destacar": {
+    "es": [
+     "turnos.",
+     "tarde."
+    ]
+   },
+   "dibujo": "Un cerebro que se apaga por zonas y la del oído sigue encendida."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "sinapsis",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🧠",
+     "x": 780,
+     "y": 820,
+     "tam": 140,
+     "anim": "tiembla"
+    },
+    {
+     "t": "objeto",
+     "e": "⚡",
+     "x": 640,
+     "y": 700,
+     "tam": 100,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "es": "Y se disparan todas a la vez. Tu cerebro oye un ruido que no ha sonado."
+   },
+   "destacar": {
+    "es": [
+     "todas",
+     "sonado."
+    ]
+   },
+   "dibujo": "Las neuronas del oído se disparan juntas como un petardo."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "red",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "clase",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "sonrie"
+    },
+    {
+     "t": "gente",
+     "x": 540,
+     "y": 1400
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 1,
+      "a": 5,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 800,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Es el síndrome de la cabeza explosiva. En un estudio, casi uno de cada cinco estudiantes lo había notado."
+   },
+   "destacar": {
+    "es": [
+     "explosiva.",
+     "cinco"
+    ]
+   },
+   "dibujo": "El prota en clase entre compañeros: uno de cada cinco levanta la mano."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "apagada",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "normal"
+    },
+    {
+     "t": "objeto",
+     "e": "💤",
+     "x": 780,
+     "y": 820,
+     "tam": 130,
+     "anim": "flota"
+    },
+    {
+     "t": "objeto",
+     "e": "💥",
+     "x": 540,
+     "y": 700,
+     "tam": 110,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "es": "No hace daño, no es peligroso. Solo hace pum justo cuando te duermes."
+   },
+   "destacar": {
+    "es": [
+     "peligroso.",
+     "duermes."
+    ]
+   },
+   "dibujo": "El prota vuelve a la cama, cierra los ojos y suena el pum, como al principio."
+  }
+ ]
+}

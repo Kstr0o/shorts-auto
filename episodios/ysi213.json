@@ -1,0 +1,428 @@
+{
+ "n": 213,
+ "serie": "ysi",
+ "idiomas": [
+  "en"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "asombro",
+ "musica": "asombro",
+ "titulo": {
+  "en": "What if a waterspout dropped frogs on your street? 🐸"
+ },
+ "descripcion": {
+  "en": "It has really happened: in 1873 a storm dropped frogs on Kansas City, and in 2005 a Serbian town woke up to thousands of tiny frogs. Waterspouts can suck up a pond and drop it miles away.\n\nScience explainer.\n\n#science #weather"
+ },
+ "tags": {
+  "en": [
+   "raining frogs",
+   "waterspout",
+   "animal rain",
+   "weird weather"
+  ]
+ },
+ "originalidad": "Follows one frog from the pond, up the waterspout and onto your street, with the real Kansas City and Serbia cases.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "It's raining frogs.",
+   "Frogs falling from the sky."
+  ]
+ },
+ "blender": {
+  "mecanismo": "tornado",
+  "paleta": "arctic"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "b3d": "general",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🐸",
+     "x": 800,
+     "y": 700,
+     "tam": 130,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "☔",
+     "x": 300,
+     "y": 800,
+     "tam": 120,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "💧",
+     "x": 660,
+     "y": 600,
+     "tam": 80,
+     "anim": "bote"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "FROG RAIN"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "What if a waterspout dropped frogs on your street?"
+   },
+   "destacar": {
+    "en": [
+     "waterspout",
+     "frogs"
+    ]
+   },
+   "dibujo": "You on the street under an umbrella while frogs fall from the sky."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "se_forma",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🌪️",
+     "x": 800,
+     "y": 820,
+     "tam": 170,
+     "anim": "gira"
+    },
+    {
+     "t": "objeto",
+     "e": "💧",
+     "x": 800,
+     "y": 1150,
+     "tam": 100,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "en": "Miles away, a spinning column of wind touches down on a pond."
+   },
+   "destacar": {
+    "en": [
+     "spinning",
+     "pond."
+    ]
+   },
+   "dibujo": "A waterspout forming over a pond in the park."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "arrastra",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🌪️",
+     "x": 780,
+     "y": 820,
+     "tam": 170,
+     "anim": "gira"
+    },
+    {
+     "t": "objeto",
+     "e": "🐟",
+     "x": 680,
+     "y": 700,
+     "tam": 90,
+     "anim": "gira"
+    },
+    {
+     "t": "objeto",
+     "e": "🐸",
+     "x": 880,
+     "y": 650,
+     "tam": 90,
+     "anim": "gira"
+    },
+    {
+     "t": "objeto",
+     "e": "💧",
+     "x": 780,
+     "y": 1100,
+     "tam": 90,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "en": "It sucks up the water. And everything light enough to fly with it. Fish. Frogs."
+   },
+   "destacar": {
+    "en": [
+     "sucks",
+     "Frogs."
+    ]
+   },
+   "dibujo": "Water, fish and frogs spinning up into the column."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "lejos",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "⛈️",
+     "x": 780,
+     "y": 800,
+     "tam": 150,
+     "anim": "flota"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "WOULD YOU BELIEVE IT?"
+     },
+     "y": 1540,
+     "tam": 58,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "en": "The storm carries them for miles. When the wind weakens, it lets go."
+   },
+   "destacar": {
+    "en": [
+     "miles.",
+     "weakens,"
+    ]
+   },
+   "dibujo": "The storm cloud drifting over town, frogs inside."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "escombros",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "gente",
+     "x": 540,
+     "y": 1400
+    },
+    {
+     "t": "objeto",
+     "e": "🐸",
+     "x": 780,
+     "y": 700,
+     "tam": 110,
+     "anim": "bote"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 1800,
+      "a": 1873,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 800,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "In eighteen seventy three, Kansas City got a shower of frogs."
+   },
+   "destacar": {
+    "en": [
+     "seventy",
+     "frogs."
+    ]
+   },
+   "dibujo": "Frogs landing on an old street with people looking up."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "escombros",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🐸",
+     "x": 700,
+     "y": 1300,
+     "tam": 80,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "🐸",
+     "x": 880,
+     "y": 1320,
+     "tam": 80,
+     "anim": "bote"
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 1000,
+      "ini": 0.0,
+      "fin": 0.6
+     },
+     "y": 800,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "In two thousand five, a town in Serbia woke up to thousands of tiny frogs."
+   },
+   "destacar": {
+    "en": [
+     "Serbia",
+     "thousands"
+    ]
+   },
+   "dibujo": "You stepping out of your door in the morning onto a street full of tiny frogs."
+  },
+  {
+   "fondo": "lab",
+   "b3d": "general",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🐸",
+     "x": 800,
+     "y": 700,
+     "tam": 130,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "☔",
+     "x": 300,
+     "y": 800,
+     "tam": 120,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "💧",
+     "x": 660,
+     "y": 600,
+     "tam": 80,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "en": "So yes. A waterspout really can drop frogs on your street."
+   },
+   "destacar": {
+    "en": [
+     "really",
+     "street."
+    ]
+   },
+   "dibujo": "You under the umbrella again with frogs falling, like at the start."
+  }
+ ]
+}

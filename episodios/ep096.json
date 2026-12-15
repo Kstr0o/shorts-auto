@@ -1,0 +1,242 @@
+{
+ "n": 96,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "jugueton",
+ "titulo_fijo": {
+  "en": "DAY 72: WRAPPING CARS AS PRESENTS"
+ },
+ "titulo": {
+  "en": "Day 72 of 100 to become a millionaire: wrapping CARS as Christmas presents 🎀"
+ },
+ "descripcion": {
+  "en": "Toni is up $38. Day 72: a man wants his wife's new car wrapped like a present. Toni wraps a car.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "wrap a car as a gift",
+   "christmas car bow"
+  ]
+ },
+ "originalidad": "He wraps a whole car like a Christmas present with a giant bow and gets the wrong car.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 60
+ },
+ "escenas": [
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🎀🚗 CAR WRAPPING"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 72. Toni is finally up thirty eight. A man pays thirty to wrap a car as a gift."
+   },
+   "destacar": {
+    "en": [
+     "finally",
+     "thirty"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$30"
+     },
+     "etiqueta": {
+      "en": "WRAP JOB"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Red car, he says. Parked on Main Street. Surprise for my wife."
+   },
+   "destacar": {
+    "en": [
+     "Red",
+     "wife."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🎁🎁🎁"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Forty meters of paper. A bow the size of a door. Midnight."
+   },
+   "destacar": {
+    "en": [
+     "Forty",
+     "door."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "In the morning, the man walks out. His red car is two cars down."
+   },
+   "destacar": {
+    "en": [
+     "morning,",
+     "two"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$40"
+     },
+     "etiqueta": {
+      "en": "WRONG CAR"
+     },
+     "color": "#e63946",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Toni wrapped a stranger's car. The stranger is not happy. He wants it unwrapped."
+   },
+   "destacar": {
+    "en": [
+     "stranger's",
+     "unwrapped."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$28"
+     },
+     "etiqueta": {
+      "en": "DAY 72 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Toni is up twenty eight. Still up. Tomorrow, he checks the license plate."
+   },
+   "destacar": {
+    "en": [
+     "twenty",
+     "plate."
+    ]
+   }
+  }
+ ]
+}
