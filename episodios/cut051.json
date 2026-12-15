@@ -1,0 +1,258 @@
+{
+ "n": 51,
+ "serie": "cut",
+ "idiomas": [
+  "es"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "es": "tren de aterrizaje"
+ },
+ "titulo": {
+  "es": "Tres patas frenan un avión de 70 toneladas a 250 km/h ✈️"
+ },
+ "descripcion": {
+  "es": "El tren de aterrizaje de un avión de pasajeros baja con actuadores hidráulicos y se bloquea recto con un tirante plegable. Al tocar suelo, el amortiguador aprieta aceite por un agujero pequeño y comprime una bolsa de nitrógeno, que hace de muelle, y los frenos de carbono de las ruedas se comen la velocidad. Las ruedas se inflan con nitrógeno a unos 14 bares.\n\n#Shorts #Ingenieria #ComoFunciona #Aviones #Aviacion"
+ },
+ "tags": {
+  "es": [
+   "tren de aterrizaje",
+   "cómo funciona el tren de aterrizaje",
+   "amortiguador de avión",
+   "frenos de avión"
+  ]
+ },
+ "originalidad": "X-ray landing gear at an airport at sunset: actuator, side brace lock, oleo strut with oil and nitrogen, carbon brakes. (version en espanol de cut050)",
+ "blender": {
+  "mecanismo": "tren_aterrizaje",
+  "motor": "tres",
+  "estilo": "rayosx",
+  "hora": "atardecer"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "70 T A 250 KM/H"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Un avión de setenta toneladas golpea la pista a doscientos cincuenta kilómetros por hora, sobre solo tres patas."
+   },
+   "destacar": {
+    "es": [
+     "tres"
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "es": "BÁJALA"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "actuador",
+     "texto": {
+      "es": "Actuador"
+     },
+     "sub": {
+      "es": "baja la pata"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Antes de aterrizar, un actuador hidráulico saca cada pata de su hueco."
+   },
+   "destacar": {
+    "es": [
+     "actuador"
+    ]
+   },
+   "b3d": "baja"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "es": "BLOQUÉALA"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "tirante",
+     "texto": {
+      "es": "Tirante"
+     },
+     "sub": {
+      "es": "la deja recta"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Un tirante plegable se estira y se bloquea, para que no pueda doblarse."
+   },
+   "destacar": {
+    "es": [
+     "bloquea,"
+    ]
+   },
+   "b3d": "bloqueo"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "es": "AMORTÍGUALA"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "nitrogeno",
+     "texto": {
+      "es": "Nitrógeno"
+     },
+     "sub": {
+      "es": "el muelle de la pata"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Al tocar suelo, un pistón aprieta aceite y una bolsa de nitrógeno, que hace de muelle."
+   },
+   "destacar": {
+    "es": [
+     "nitrógeno,"
+    ]
+   },
+   "b3d": "amortiguador"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "es": "FRÉNALA"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "frenos_carbono",
+     "texto": {
+      "es": "Frenos de carbono"
+     },
+     "sub": {
+      "es": "se ponen al rojo"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Luego, los frenos de carbono de cada rueda aprietan y se comen la velocidad."
+   },
+   "destacar": {
+    "es": [
+     "carbono"
+    ]
+   },
+   "b3d": "frenos"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "es": "LA ESCALA"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 14,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": "bar",
+     "pie": {
+      "es": "EN CADA RUEDA"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Cada rueda va a unos catorce bares, cinco veces más que la de un coche, y con nitrógeno en vez de aire."
+   },
+   "destacar": {
+    "es": [
+     "catorce"
+    ]
+   },
+   "b3d": "de_cerca"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "es": "Acabas de construir un tren de aterrizaje, y tras despegar tiene que plegarse dentro del avión en unos diez segundos."
+   },
+   "destacar": {
+    "es": [
+     "aterrizaje,"
+    ]
+   },
+   "b3d": "sube"
+  }
+ ]
+}

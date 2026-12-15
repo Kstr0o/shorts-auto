@@ -1,0 +1,415 @@
+{
+ "n": 229,
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "frio",
+ "titulo": {
+  "es": "¿Y si vivieras dos meses enterrado en tu coche bajo la nieve? ❄️"
+ },
+ "descripcion": {
+  "es": "En febrero de 2012, en el norte de Suecia, encontraron a Peter Skyllberg dentro de su coche enterrado en nieve, muy débil pero vivo. Dijo que llevaba allí desde diciembre. Fuera se llegó a 30 grados bajo cero, pero la nieve aisló el coche como un iglú y su cuerpo bajó el ritmo.\n\n#Shorts #curiosidades #supervivencia"
+ },
+ "tags": {
+  "es": [
+   "Peter Skyllberg",
+   "atrapado en la nieve",
+   "coche enterrado en nieve",
+   "iglú"
+  ]
+ },
+ "originalidad": "Por qué un coche tapado de nieve hace de iglú: el caso de Peter Skyllberg en Suecia (2012).",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Tu coche se convierte en un iglú.",
+   "Dos meses bajo la nieve."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🚗",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "❄️",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "bote"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "60 DÍAS DENTRO"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si vivieras dos meses enterrado en tu coche bajo la nieve?"
+   },
+   "destacar": {
+    "es": [
+     "meses",
+     "nieve?"
+    ]
+   },
+   "dibujo": "El prota dentro de un coche tapado de nieve."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🌲",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🚗",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "En dos mil doce, en el norte de Suecia, encontraron un coche enterrado junto a un bosque."
+   },
+   "destacar": {
+    "es": [
+     "Suecia,",
+     "enterrado"
+    ]
+   },
+   "dibujo": "Unos vecinos en el bosque señalan un bulto de nieve con forma de coche."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "triste"
+    },
+    {
+     "t": "objeto",
+     "e": "🛌",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "💤",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "es": "Dentro estaba Peter Skyllberg, en su saco de dormir, muy delgado pero vivo."
+   },
+   "destacar": {
+    "es": [
+     "Skyllberg,",
+     "vivo."
+    ]
+   },
+   "dibujo": "Un hombre muy flaco tumbado en un saco de dormir dentro del coche."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "oficina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "📅",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿CUÁNTO AGUANTARÍAS?"
+     },
+     "y": 1540,
+     "tam": 56,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Dijo que llevaba allí desde diciembre, unos dos meses."
+   },
+   "destacar": {
+    "es": [
+     "diciembre,",
+     "meses."
+    ]
+   },
+   "dibujo": "Un calendario que pasa de diciembre a febrero."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🌡️",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "tiembla"
+    },
+    {
+     "t": "objeto",
+     "e": "❄️",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "es": "Fuera se llegó a treinta grados bajo cero."
+   },
+   "destacar": {
+    "es": [
+     "treinta",
+     "cero."
+    ]
+   },
+   "dibujo": "Un termómetro marca menos treinta en la noche nevada."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 330,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🧊",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🚗",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🌡️",
+     "x": 680,
+     "y": 760,
+     "tam": 120,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "es": "Pero la nieve tapó el coche como un iglú y dentro se quedó cerca de cero grados."
+   },
+   "destacar": {
+    "es": [
+     "iglú",
+     "cero"
+    ]
+   },
+   "dibujo": "Un corte del coche bajo la nieve: dentro está más templado."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "boca",
+     "cara": "triste"
+    },
+    {
+     "t": "objeto",
+     "e": "❄️",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "💧",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "es": "Contó que solo tomaba nieve derretida para beber."
+   },
+   "destacar": {
+    "es": [
+     "nieve",
+     "beber."
+    ]
+   },
+   "dibujo": "El prota se lleva un puñado de nieve a la boca."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🐻",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "💤",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "es": "Su cuerpo bajó el ritmo, casi como un oso que hiberna, dentro de su coche bajo la nieve."
+   },
+   "destacar": {
+    "es": [
+     "hiberna,",
+     "nieve."
+    ]
+   },
+   "dibujo": "Un oso dormido junto al prota dormido en su saco."
+  }
+ ]
+}

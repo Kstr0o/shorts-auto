@@ -1,0 +1,260 @@
+{
+ "id": "ysi234",
+ "formato": "vertical",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "misterio",
+ "titulo": {
+  "en": "What if your whole city smelled of rotten eggs every day? 🥚"
+ },
+ "descripcion": {
+  "en": "Rotorua, in New Zealand, sits on an active geothermal field. Steam and hot springs release hydrogen sulphide, the gas that smells of rotten eggs, from parks, gardens and even street drains. Visitors notice at once; locals stop noticing because noses get used to a constant smell. The same heat warms pools and cooks food.\n\n#Shorts #science #geology"
+ },
+ "tags": {
+  "en": [
+   "Rotorua",
+   "rotten egg smell",
+   "hydrogen sulphide",
+   "geothermal city"
+  ]
+ },
+ "originalidad": "A day in Rotorua: the smell, where it comes from and why locals stop noticing it.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Your city smells like rotten eggs.",
+   "The ground under your city is steaming."
+  ]
+ },
+ "reparto": {
+  "TU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "DOC": {
+   "color": "#f2f2f2",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "peloColor": "#cfcfcf"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "acera",
+     "pose": "andar",
+     "e": "mueca"
+    }
+   ],
+   "etiquetas": [
+    "Rotten eggs?!"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "What if your whole city smelled of rotten eggs every day?"
+   }
+  },
+  {
+   "sitio": "ciudad",
+   "hora": "dia",
+   "animo": "neutro",
+   "quien": [],
+   "etiquetas": [
+    "Rotorua",
+    "New Zealand"
+   ],
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "ventana"
+    }
+   ],
+   "texto": {
+    "en": "In Rotorua, New Zealand, tens of thousands of people live with it."
+   }
+  },
+  {
+   "sitio": "parque",
+   "hora": "dia",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "fuente",
+     "pose": "senalar",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Hot springs",
+    "Steam"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "The city sits on volcanic ground, with hot springs and steam coming out of the earth."
+   }
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "mesa",
+     "pose": "susto",
+     "e": "mueca"
+    }
+   ],
+   "etiquetas": [
+    "H₂S"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "That steam carries hydrogen sulphide, the gas that smells like rotten eggs."
+   }
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "alerta",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "paso",
+     "pose": "senalar",
+     "e": "mueca"
+    }
+   ],
+   "etiquetas": [
+    "Even the drains"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "It puffs out of parks, gardens, and even the drains in the street."
+   }
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "mesa1",
+     "pose": "sentado",
+     "e": "feliz",
+     "objeto": "taza"
+    }
+   ],
+   "etiquetas": [
+    "Tourists 🤢",
+    "Locals 🙂"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "Visitors notice it at once, but locals say they stop smelling it after a while."
+   }
+  },
+  {
+   "sitio": "piscina",
+   "hora": "dia",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "borde",
+     "pose": "llevar",
+     "e": "feliz",
+     "objeto": "bolsa"
+    }
+   ],
+   "etiquetas": [
+    "Free heat",
+    "Ground oven"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "The same heat warms pools, and people even cook food buried in the hot ground."
+   }
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "acera",
+     "pose": "saludar",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Home"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "So in Rotorua, the smell of rotten eggs is just the smell of home."
+   }
+  }
+ ]
+}

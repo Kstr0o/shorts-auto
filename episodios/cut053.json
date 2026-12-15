@@ -1,0 +1,258 @@
+{
+ "n": 53,
+ "serie": "cut",
+ "idiomas": [
+  "es"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "es": "motor a reacción"
+ },
+ "titulo": {
+  "es": "Sus álabes giran en un gas más caliente que su punto de fusión 🔥"
+ },
+ "descripcion": {
+  "es": "En un turbofán, un gran ventilador mueve casi todo el aire, un compresor aprieta el resto unas 40 veces, el combustible arde en la cámara de combustión a unos 1500 °C y el gas caliente hace girar una turbina que mueve el ventilador y el compresor por un eje. Los álabes de la turbina son de aleaciones de níquel que se ablandan cerca de 1300 °C, así que aguantan gracias al aire fresco que sale por agujeritos y a una capa de cerámica.\n\n#Shorts #Ingenieria #ComoFunciona #Aviones #MotorAReaccion"
+ },
+ "tags": {
+  "es": [
+   "motor a reacción",
+   "cómo funciona un motor de avión",
+   "turbofán",
+   "álabes de turbina"
+  ]
+ },
+ "originalidad": "X-ray jet engine at an airport at night: fan, compressor, combustor, turbine blades cooled through tiny holes. (version en espanol de cut052)",
+ "blender": {
+  "mecanismo": "turbina_avion",
+  "motor": "tres",
+  "estilo": "rayosx",
+  "hora": "noche"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "MÁS CALIENTE QUE SU METAL"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Bajo el ala de un avión, unos álabes de metal giran en un gas más caliente que el que los fundiría."
+   },
+   "destacar": {
+    "es": [
+     "fundiría."
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "es": "TRÁGALO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "ventilador",
+     "texto": {
+      "es": "Ventilador"
+     },
+     "sub": {
+      "es": "mueve casi todo el aire"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Delante, un ventilador gigante traga más de una tonelada de aire cada segundo."
+   },
+   "destacar": {
+    "es": [
+     "ventilador"
+    ]
+   },
+   "b3d": "ventilador"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "es": "APRIÉTALO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "compresor",
+     "texto": {
+      "es": "Compresor"
+     },
+     "sub": {
+      "es": "aprieta el aire"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Detrás, un compresor de álabes cada vez más pequeños aprieta ese aire unas cuarenta veces."
+   },
+   "destacar": {
+    "es": [
+     "compresor"
+    ]
+   },
+   "b3d": "compresor"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "es": "QUÉMALO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "camara_comb",
+     "texto": {
+      "es": "Cámara de combustión"
+     },
+     "sub": {
+      "es": "donde arde el combustible"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Se rocía combustible en la cámara de combustión, y arde sin parar."
+   },
+   "destacar": {
+    "es": [
+     "cámara"
+    ]
+   },
+   "b3d": "combustion"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "es": "GÍRALA"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "turbina",
+     "texto": {
+      "es": "Turbina"
+     },
+     "sub": {
+      "es": "la enfrían agujeritos"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Ese gas mueve una turbina cuyos álabes respiran aire fresco por agujeritos, y así nunca se funden."
+   },
+   "destacar": {
+    "es": [
+     "turbina"
+    ]
+   },
+   "b3d": "turbina"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "es": "LA ESCALA"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 1500,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": "°C",
+     "pie": {
+      "es": "EN LA LLAMA"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "La llama llega a unos mil quinientos grados, y el metal de los álabes empieza a ablandarse cerca de mil trescientos."
+   },
+   "destacar": {
+    "es": [
+     "quinientos"
+    ]
+   },
+   "b3d": "combustion"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "es": "Acabas de construir un motor a reacción, y Frank Whittle patentó la idea en 1930, con solo veintidós años."
+   },
+   "destacar": {
+    "es": [
+     "reacción,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

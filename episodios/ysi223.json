@@ -1,0 +1,415 @@
+{
+ "n": 223,
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "asombro",
+ "titulo": {
+  "es": "¿Y si tu pueblo no viera el sol durante 83 días al año? ☀️"
+ },
+ "descripcion": {
+  "es": "Viganella, en los Alpes italianos, se queda sin sol directo de noviembre a febrero porque la montaña lo tapa. En 2006 instalaron en la ladera un espejo de 40 metros cuadrados, movido por ordenador, que refleja la luz sobre la plaza unas seis horas al día.\n\n#Shorts #curiosidades #ciencia"
+ },
+ "tags": {
+  "es": [
+   "Viganella",
+   "pueblo sin sol",
+   "espejo gigante",
+   "sol en invierno"
+  ]
+ },
+ "originalidad": "El espejo de 40 m2 que sigue al sol para iluminar la plaza de Viganella, contado desde un vecino.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Tu pueblo pasa el invierno a la sombra.",
+   "Un espejo gigante hace de sol."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "triste"
+    },
+    {
+     "t": "objeto",
+     "e": "⛰️",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "☀️",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "tiembla"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "83 DÍAS A OSCURAS"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si tu pueblo no viera el sol durante ochenta y tres días al año?"
+   },
+   "destacar": {
+    "es": [
+     "sol",
+     "ochenta"
+    ]
+   },
+   "dibujo": "El prota en la calle del pueblo mira arriba: la montaña tapa el sol."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🏔️",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🏘️",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "Pasa en Viganella, un pueblo de los Alpes italianos."
+   },
+   "destacar": {
+    "es": [
+     "Viganella,",
+     "Alpes"
+    ]
+   },
+   "dibujo": "El prota señala las casas del pueblo entre dos montañas."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "triste"
+    },
+    {
+     "t": "objeto",
+     "e": "⛰️",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🌥️",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "es": "De noviembre a febrero, la montaña tapa el sol todo el día."
+   },
+   "destacar": {
+    "es": [
+     "noviembre",
+     "tapa"
+    ]
+   },
+   "dibujo": "El sol bajo se esconde detrás de la montaña y la calle queda en sombra."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🪞",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "⛰️",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿PONDRÍAS UN ESPEJO EN TU CALLE?"
+     },
+     "y": 1540,
+     "tam": 56,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "En dos mil seis pusieron un espejo de cuarenta metros cuadrados en la ladera."
+   },
+   "destacar": {
+    "es": [
+     "espejo",
+     "cuarenta"
+    ]
+   },
+   "dibujo": "Un espejo enorme clavado en la montaña de enfrente."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "💻",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🌻",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "gira"
+    }
+   ],
+   "texto": {
+    "es": "Un ordenador lo gira para seguir al sol."
+   },
+   "destacar": {
+    "es": [
+     "ordenador",
+     "sol."
+    ]
+   },
+   "dibujo": "Un ordenador hace girar el espejo para seguir al sol."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "☀️",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "🪞",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "Y refleja la luz sobre la plaza, unas seis horas al día."
+   },
+   "destacar": {
+    "es": [
+     "plaza,",
+     "seis"
+    ]
+   },
+   "dibujo": "Un rayo de luz cae sobre la plaza y el prota abre los brazos."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "👥",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "☀️",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "es": "La gente sale a ponerse debajo."
+   },
+   "destacar": {
+    "es": [
+     "gente",
+     "debajo."
+    ]
+   },
+   "dibujo": "Vecinos de pie en la plaza bajo el rayo de luz."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "saluda",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "🌄",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "⛰️",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "Hasta que en febrero el sol de verdad vuelve a asomar por la montaña."
+   },
+   "destacar": {
+    "es": [
+     "febrero",
+     "asomar"
+    ]
+   },
+   "dibujo": "El sol sale por encima de la montaña y el prota saluda."
+  }
+ ]
+}

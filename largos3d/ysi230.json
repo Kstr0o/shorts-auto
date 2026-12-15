@@ -1,0 +1,264 @@
+{
+ "id": "ysi230",
+ "formato": "vertical",
+ "idiomas": [
+  "es"
+ ],
+ "tono_voz": "misterio",
+ "titulo": {
+  "es": "¿Y si sintieras en tu piel cada golpe que ves? 🤕"
+ },
+ "descripcion": {
+  "es": "En la sinestesia espejo-tacto, ver que tocan o golpean a alguien produce una sensación de tacto en el propio cuerpo. Según los estudios, la tiene alrededor de 1 o 2 de cada 100 personas, y en ellas las zonas del cerebro que se activan al ver un tacto se activan de más.\n\n#Shorts #curiosidades #cerebro"
+ },
+ "tags": {
+  "es": [
+   "sinestesia espejo tacto",
+   "mirror touch",
+   "sentir lo que ven",
+   "empatía"
+  ]
+ },
+ "originalidad": "La sinestesia espejo-tacto contada con escenas del día a día: una caricia vista, una caída en la tele.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Ves un golpe y te duele a ti.",
+   "Una caricia en la tele, y la notas tú."
+  ]
+ },
+ "reparto": {
+  "TU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "DOC": {
+   "color": "#f2f2f2",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "peloColor": "#cfcfcf"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "sofa",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "¡Ay!"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "¿Y si sintieras en tu piel cada golpe que ves?"
+   }
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "pantalla",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "1-2 de cada 100"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Le pasa a una o dos personas de cada cien, y es la sinestesia espejo-tacto."
+   }
+  },
+  {
+   "sitio": "parque",
+   "hora": "dia",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "banco2",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Roce"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Ven que acarician la mejilla de alguien y notan el roce en su propia cara."
+   }
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "alerta",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "sofa",
+     "pose": "susto",
+     "e": "mueca"
+    }
+   ],
+   "etiquetas": [
+    "Caída en la tele",
+    "Duele aquí"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Ven una caída en la tele y les duele la rodilla."
+   }
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "noche",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "delante",
+     "pose": "senalar",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Zonas del tacto",
+    "¡Encendidas!"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "En su cerebro, las zonas que se encienden al ver un tacto se activan de más."
+   }
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "sofa2",
+     "pose": "movil",
+     "e": "serio",
+     "objeto": "movil"
+    }
+   ],
+   "etiquetas": [
+    "Sin pelis de peleas"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Por eso muchas evitan películas de peleas y vídeos de accidentes."
+   }
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "mesa1",
+     "pose": "abrazo",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Más empatía"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "A cambio, suelen notar mejor lo que sienten los demás."
+   }
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "sofa",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "¿Lo sientes?"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Así que si ves un golpe y te encoges tú, quizá lo estés sintiendo en tu piel."
+   }
+  }
+ ]
+}

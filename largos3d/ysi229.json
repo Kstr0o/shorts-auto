@@ -1,0 +1,273 @@
+{
+ "id": "ysi229",
+ "formato": "vertical",
+ "idiomas": [
+  "es"
+ ],
+ "tono_voz": "misterio",
+ "titulo": {
+  "es": "¿Y si vivieras dos meses enterrado en tu coche bajo la nieve? ❄️"
+ },
+ "descripcion": {
+  "es": "En febrero de 2012, en el norte de Suecia, encontraron a Peter Skyllberg dentro de su coche enterrado en nieve, muy débil pero vivo. Dijo que llevaba allí desde diciembre. Fuera se llegó a 30 grados bajo cero, pero la nieve aisló el coche como un iglú y su cuerpo bajó el ritmo.\n\n#Shorts #curiosidades #supervivencia"
+ },
+ "tags": {
+  "es": [
+   "Peter Skyllberg",
+   "atrapado en la nieve",
+   "coche enterrado en nieve",
+   "iglú"
+  ]
+ },
+ "originalidad": "Por qué un coche tapado de nieve hace de iglú: el caso de Peter Skyllberg en Suecia (2012).",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Tu coche se convierte en un iglú.",
+   "Dos meses bajo la nieve."
+  ]
+ },
+ "reparto": {
+  "TU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "DOC": {
+   "color": "#f2f2f2",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "peloColor": "#cfcfcf"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "coche",
+   "hora": "noche",
+   "animo": "frio",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "conductor",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Bajo la nieve"
+   ],
+   "parado": true,
+   "clima": "nieve",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "¿Y si vivieras dos meses enterrado en tu coche bajo la nieve?"
+   }
+  },
+  {
+   "sitio": "bosque",
+   "hora": "dia",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "camino",
+     "pose": "senalar",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Suecia",
+    "2012"
+   ],
+   "clima": "nieve",
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "En dos mil doce, en el norte de Suecia, encontraron un coche enterrado junto a un bosque."
+   }
+  },
+  {
+   "sitio": "coche",
+   "hora": "dia",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "copiloto",
+     "pose": "caido",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "Vivo"
+   ],
+   "parado": true,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Dentro estaba Peter Skyllberg, en su saco de dormir, muy delgado pero vivo."
+   }
+  },
+  {
+   "sitio": "nieve",
+   "hora": "dia",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "cabana",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Diciembre → febrero"
+   ],
+   "clima": "nieve",
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Dijo que llevaba allí desde diciembre, unos dos meses."
+   }
+  },
+  {
+   "sitio": "nieve",
+   "hora": "noche",
+   "animo": "frio",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "centro",
+     "pose": "cruzado",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "−30 °C"
+   ],
+   "clima": "nieve",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Fuera se llegó a treinta grados bajo cero."
+   }
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "pizarra",
+     "pose": "senalar",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Efecto iglú",
+    "≈ 0 °C dentro"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Pero la nieve tapó el coche como un iglú y dentro se quedó cerca de cero grados."
+   }
+  },
+  {
+   "sitio": "coche",
+   "hora": "madrugada",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "conductor",
+     "pose": "sentado",
+     "e": "triste",
+     "objeto": "taza"
+    }
+   ],
+   "etiquetas": [
+    "Solo nieve"
+   ],
+   "parado": true,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Contó que solo tomaba nieve derretida para beber."
+   }
+  },
+  {
+   "sitio": "coche",
+   "hora": "noche",
+   "animo": "sueno",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "conductor",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "etiquetas": [
+    "Modo oso 🐻"
+   ],
+   "parado": true,
+   "clima": "nieve",
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Su cuerpo bajó el ritmo, casi como un oso que hiberna, dentro de su coche bajo la nieve."
+   }
+  }
+ ]
+}

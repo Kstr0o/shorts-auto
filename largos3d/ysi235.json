@@ -1,0 +1,268 @@
+{
+ "id": "ysi235",
+ "formato": "vertical",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "misterio",
+ "titulo": {
+  "en": "What if a wave of sea foam swallowed your street? 🫧"
+ },
+ "descripcion": {
+  "en": "Sea foam forms when storms churn sea water full of proteins and fats from dead algae and plants: they trap air like soap. In 2007 in Yamba, Australia, foam piled up metres high over the beach and nearby buildings. It is usually harmless, but it can hide rocks, holes and pollution.\n\n#Shorts #science #ocean"
+ },
+ "tags": {
+  "en": [
+   "sea foam",
+   "Yamba sea foam",
+   "foam storm",
+   "ocean foam"
+  ]
+ },
+ "originalidad": "Why storms turn the sea into soap-like foam, from the Yamba 2007 event to foam rolling into streets.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Your street fills with foam.",
+   "The sea turned into soap."
+  ]
+ },
+ "reparto": {
+  "TU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "DOC": {
+   "color": "#f2f2f2",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "peloColor": "#cfcfcf"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "acera",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Foam wave!"
+   ],
+   "trafico": false,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "What if a wave of sea foam swallowed your street?"
+   }
+  },
+  {
+   "sitio": "costa",
+   "hora": "dia",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "toalla",
+     "pose": "senalar",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Yamba, 2007"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "In 2007, in Yamba, Australia, foam piled up so high it buried the beach."
+   }
+  },
+  {
+   "sitio": "fondo_mar",
+   "hora": "dia",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Dead algae",
+    "Proteins"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "It starts in the sea, where dead algae leave proteins and fats in the water."
+   }
+  },
+  {
+   "sitio": "costa",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "orilla",
+     "pose": "cruzado",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Storm",
+    "Like soap 🧼"
+   ],
+   "clima": "lluvia",
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "When a storm whips the waves, that water traps air like soap in a bath."
+   }
+  },
+  {
+   "sitio": "costa",
+   "hora": "tarde",
+   "animo": "alerta",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "arena",
+     "pose": "arriba",
+     "e": "mueca"
+    }
+   ],
+   "etiquetas": [
+    "Wind"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "The bubbles stack up, and the wind pushes them onto the shore."
+   }
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "paso",
+     "pose": "senalar",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Cars hidden"
+   ],
+   "trafico": false,
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "In some towns it rolls into the streets and hides cars up to the windows."
+   }
+  },
+  {
+   "sitio": "costa",
+   "hora": "dia",
+   "animo": "alerta",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "orilla",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Hidden rocks",
+    "⚠️"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "It's usually harmless, but it can hide rocks, holes and even pollution."
+   }
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "acera",
+     "pose": "saludar",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Pop!"
+   ],
+   "trafico": false,
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "Then the storm calms down, and your foam wave quietly pops away."
+   }
+  }
+ ]
+}

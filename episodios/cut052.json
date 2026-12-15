@@ -1,0 +1,258 @@
+{
+ "n": 52,
+ "serie": "cut",
+ "idiomas": [
+  "en"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "en": "jet engine"
+ },
+ "titulo": {
+  "en": "Its blades spin in gas hotter than their own melting point 🔥"
+ },
+ "descripcion": {
+  "en": "In a turbofan, a big fan moves most of the air, a compressor squeezes the rest about 40 times, fuel burns in the combustor at around 1,500 °C, and the hot gas spins a turbine that drives the fan and compressor through a shaft. The turbine blades are made of nickel alloys that soften near 1,300 °C, so they survive thanks to cool air blown through tiny holes and a ceramic coating.\n\n#Shorts #Engineering #HowItWorks #Aviation #JetEngine"
+ },
+ "tags": {
+  "en": [
+   "jet engine",
+   "how a jet engine works",
+   "turbofan",
+   "turbine blades"
+  ]
+ },
+ "originalidad": "X-ray jet engine at an airport at night: fan, compressor, combustor, turbine blades cooled through tiny holes.",
+ "blender": {
+  "mecanismo": "turbina_avion",
+  "motor": "tres",
+  "estilo": "rayosx",
+  "hora": "noche"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "HOTTER THAN ITS METAL"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "Under a plane's wing, metal blades spin in gas hotter than the temperature that would melt them."
+   },
+   "destacar": {
+    "en": [
+     "melt"
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "en": "SWALLOW IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "ventilador",
+     "texto": {
+      "en": "Fan"
+     },
+     "sub": {
+      "en": "moves most of the air"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Up front, a giant fan swallows over a tonne of air every second."
+   },
+   "destacar": {
+    "en": [
+     "fan"
+    ]
+   },
+   "b3d": "ventilador"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "en": "SQUEEZE IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "compresor",
+     "texto": {
+      "en": "Compressor"
+     },
+     "sub": {
+      "en": "squeezes the air"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Behind it, a compressor of smaller and smaller blades squeezes that air about forty times."
+   },
+   "destacar": {
+    "en": [
+     "compressor"
+    ]
+   },
+   "b3d": "compresor"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "en": "BURN IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "camara_comb",
+     "texto": {
+      "en": "Combustor"
+     },
+     "sub": {
+      "en": "where the fuel burns"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Fuel is sprayed into the combustor, and it burns non-stop."
+   },
+   "destacar": {
+    "en": [
+     "combustor,"
+    ]
+   },
+   "b3d": "combustion"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "en": "SPIN IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "turbina",
+     "texto": {
+      "en": "Turbine"
+     },
+     "sub": {
+      "en": "cooled through tiny holes"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "That gas spins a turbine whose blades breathe cool air through tiny holes, so they never melt."
+   },
+   "destacar": {
+    "en": [
+     "turbine"
+    ]
+   },
+   "b3d": "turbina"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "en": "THE SCALE"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 1500,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": "°C",
+     "pie": {
+      "en": "IN THE FLAME"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "The flame reaches about fifteen hundred degrees, while the blade metal starts to soften near thirteen hundred."
+   },
+   "destacar": {
+    "en": [
+     "fifteen"
+    ]
+   },
+   "b3d": "combustion"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "You just built a jet engine, and Frank Whittle patented the idea in 1930, when he was just twenty-two."
+   },
+   "destacar": {
+    "en": [
+     "engine,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

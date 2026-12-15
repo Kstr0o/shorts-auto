@@ -1,0 +1,401 @@
+{
+ "n": 234,
+ "serie": "ysi",
+ "idiomas": [
+  "en"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "jugueton",
+ "titulo": {
+  "en": "What if your whole city smelled of rotten eggs every day? 🥚"
+ },
+ "descripcion": {
+  "en": "Rotorua, in New Zealand, sits on an active geothermal field. Steam and hot springs release hydrogen sulphide, the gas that smells of rotten eggs, from parks, gardens and even street drains. Visitors notice at once; locals stop noticing because noses get used to a constant smell. The same heat warms pools and cooks food.\n\n#Shorts #science #geology"
+ },
+ "tags": {
+  "en": [
+   "Rotorua",
+   "rotten egg smell",
+   "hydrogen sulphide",
+   "geothermal city"
+  ]
+ },
+ "originalidad": "A day in Rotorua: the smell, where it comes from and why locals stop noticing it.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Your city smells like rotten eggs.",
+   "The ground under your city is steaming."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "boca",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🥚",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "tiembla"
+    },
+    {
+     "t": "olor",
+     "x": 880,
+     "y": 1020
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "SMELLS LIKE HOME"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "What if your whole city smelled of rotten eggs every day?"
+   },
+   "destacar": {
+    "en": [
+     "smelled",
+     "eggs"
+    ]
+   },
+   "dibujo": "You walk down the street holding your nose."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "saluda",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "🇳🇿",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🏘️",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "en": "In Rotorua, New Zealand, tens of thousands of people live with it."
+   },
+   "destacar": {
+    "en": [
+     "Rotorua,",
+     "thousands"
+    ]
+   },
+   "dibujo": "You wave at neighbours on a sunny New Zealand street."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "♨️",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "🌋",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "en": "The city sits on volcanic ground, with hot springs and steam coming out of the earth."
+   },
+   "destacar": {
+    "en": [
+     "volcanic",
+     "steam"
+    ]
+   },
+   "dibujo": "Steam rising from the grass of a park."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "boca",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🥚",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "olor",
+     "x": 880,
+     "y": 1020
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "COULD YOU LIVE THERE?"
+     },
+     "y": 1540,
+     "tam": 56,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "en": "That steam carries hydrogen sulphide, the gas that smells like rotten eggs."
+   },
+   "destacar": {
+    "en": [
+     "hydrogen",
+     "rotten"
+    ]
+   },
+   "dibujo": "A cloud labelled H2S with a cracked egg inside."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "olor",
+     "x": 780,
+     "y": 820
+    },
+    {
+     "t": "objeto",
+     "e": "🕳️",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "en": "It puffs out of parks, gardens, and even the drains in the street."
+   },
+   "destacar": {
+    "en": [
+     "parks,",
+     "drains"
+    ]
+   },
+   "dibujo": "Steam coming out of a street drain next to your feet."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "boca",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "👃",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "olor",
+     "x": 880,
+     "y": 1020
+    }
+   ],
+   "texto": {
+    "en": "Visitors notice it at once, but locals say they stop smelling it after a while."
+   },
+   "destacar": {
+    "en": [
+     "Visitors",
+     "stop"
+    ]
+   },
+   "dibujo": "A tourist holds their nose while a local smiles."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "sonrie",
+     "lleva": "🍗"
+    },
+    {
+     "t": "objeto",
+     "e": "♨️",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "🍲",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "en": "The same heat warms pools, and people even cook food buried in the hot ground."
+   },
+   "destacar": {
+    "en": [
+     "pools,",
+     "cook"
+    ]
+   },
+   "dibujo": "Food is lifted out of a steaming hole in the ground."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "saluda",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "🏡",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "olor",
+     "x": 880,
+     "y": 1020
+    }
+   ],
+   "texto": {
+    "en": "So in Rotorua, the smell of rotten eggs is just the smell of home."
+   },
+   "destacar": {
+    "en": [
+     "smell",
+     "home."
+    ]
+   },
+   "dibujo": "You stand at your front door, breathe in and smile."
+  }
+ ]
+}

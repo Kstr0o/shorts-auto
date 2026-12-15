@@ -1,0 +1,258 @@
+{
+ "n": 42,
+ "serie": "cut",
+ "idiomas": [
+  "en"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "en": "railway switch"
+ },
+ "titulo": {
+  "en": "Two steel blades 12 cm apart steer a 1,000-tonne train 🚆"
+ },
+ "descripcion": {
+  "en": "At a railway switch, two tapered steel blades slide about 12 cm to guide the wheel flanges onto one track or the other. An electric point motor moves them, a lock holds them while the train passes, and at the crossing a gap (the frog) and a check rail keep the wheels on course. Heaters keep snow from jamming them in winter.\n\n#Shorts #Engineering #HowItWorks #Trains #Railway"
+ },
+ "tags": {
+  "en": [
+   "railway switch",
+   "train points",
+   "how trains change tracks",
+   "point motor"
+  ]
+ },
+ "originalidad": "X-ray railway switch at sunset: sliding blades, point motor, lock, frog and check rail under a passing bogie.",
+ "blender": {
+  "mecanismo": "cambio_agujas",
+  "motor": "tres",
+  "estilo": "rayosx",
+  "hora": "atardecer"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "1,000 T, NO STEERING"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "Your 1,000-tonne train has no steering wheel, yet it must swap tracks without stopping."
+   },
+   "destacar": {
+    "en": [
+     "steering"
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "en": "SLIDE IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "aguja_desvio",
+     "texto": {
+      "en": "Blade"
+     },
+     "sub": {
+      "en": "slides about 12 cm"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Two tapered steel blades slide sideways about twelve centimetres and press against one rail."
+   },
+   "destacar": {
+    "en": [
+     "Blade"
+    ]
+   },
+   "b3d": "agujas"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "en": "PUSH IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "motor_agujas",
+     "texto": {
+      "en": "Point motor"
+     },
+     "sub": {
+      "en": "moves the blades"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Nobody pulls a lever outside anymore: an electric point motor pushes them across."
+   },
+   "destacar": {
+    "en": [
+     "motor"
+    ]
+   },
+   "b3d": "motor"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "en": "LOCK IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "cerrojo",
+     "texto": {
+      "en": "Lock"
+     },
+     "sub": {
+      "en": "holds them shut"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "A blade moving under a train would be a disaster, so a lock clamps it in place."
+   },
+   "destacar": {
+    "en": [
+     "lock"
+    ]
+   },
+   "b3d": "cerrojo"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "en": "CROSS IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "corazon",
+     "texto": {
+      "en": "Frog"
+     },
+     "sub": {
+      "en": "where the rails cross"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Where two rails cross, a gap called the frog lets the wheel flanges slip through."
+   },
+   "destacar": {
+    "en": [
+     "frog"
+    ]
+   },
+   "b3d": "corazon"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "en": "THE SCALE"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 12,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": "cm",
+     "pie": {
+      "en": "ALL IT TAKES"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "Just twelve centimetres of steel decide which city your train ends up in."
+   },
+   "destacar": {
+    "en": [
+     "twelve"
+    ]
+   },
+   "b3d": "de_cerca"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "You just built a railway switch, and on old lines a signalman once threw every one by hand, from a wall of levers."
+   },
+   "destacar": {
+    "en": [
+     "switch,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

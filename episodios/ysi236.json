@@ -1,0 +1,415 @@
+{
+ "n": 236,
+ "serie": "ysi",
+ "idiomas": [
+  "en"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "asombro",
+ "titulo": {
+  "en": "What if doctors grew you a new ear inside your arm? 👂"
+ },
+ "descripcion": {
+  "en": "In 2018, US Army plastic surgeons in El Paso rebuilt an ear for Private Shamika Burrage, who had lost hers in a car crash: they carved cartilage from her ribs into an ear, grew it under the skin of her forearm so it gained new blood vessels, and then moved it to her head.\n\n#Shorts #science #medicine"
+ },
+ "tags": {
+  "en": [
+   "ear grown on arm",
+   "Shamika Burrage",
+   "ear reconstruction",
+   "forearm ear"
+  ]
+ },
+ "originalidad": "The ear carved from rib cartilage and grown under a soldier's forearm skin, step by step.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Your new ear grows on your arm.",
+   "Doctors grew an ear under the skin."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "mira_mano",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "👂",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "💪",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "MADE IN HER ARM"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "What if doctors grew you a new ear inside your arm?"
+   },
+   "destacar": {
+    "en": [
+     "ear",
+     "arm?"
+    ]
+   },
+   "dibujo": "You stare at an ear shape under the skin of your forearm."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "triste"
+    },
+    {
+     "t": "objeto",
+     "e": "🚗",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "tiembla"
+    },
+    {
+     "t": "objeto",
+     "e": "💥",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "en": "In 2018, army surgeons did it for a soldier who lost her ear in a car crash."
+   },
+   "destacar": {
+    "en": [
+     "soldier",
+     "crash."
+    ]
+   },
+   "dibujo": "A car crash at night on the road."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🦴",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "👂",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "en": "They took cartilage from her ribs and carved it into the shape of an ear."
+   },
+   "destacar": {
+    "en": [
+     "ribs",
+     "carved"
+    ]
+   },
+   "dibujo": "A small white ear shape being carved on the lab table."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "mira_mano",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "💪",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "👂",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "WOULD YOU DO IT?"
+     },
+     "y": 1540,
+     "tam": 56,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "en": "Then they slid it under the skin of her forearm."
+   },
+   "destacar": {
+    "en": [
+     "slid",
+     "forearm."
+    ]
+   },
+   "dibujo": "The ear shape tucked under the skin of the forearm."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "mira_mano",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🩸",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "📅",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "en": "For months, her arm fed the new ear with blood and grew skin over it."
+   },
+   "destacar": {
+    "en": [
+     "months,",
+     "blood"
+    ]
+   },
+   "dibujo": "Months pass as you check your arm in bed."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "👂",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "✂️",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "en": "Then surgeons moved it, with its own blood vessels, to the side of her head."
+   },
+   "destacar": {
+    "en": [
+     "moved",
+     "head."
+    ]
+   },
+   "dibujo": "Surgeons move the ear from the arm to the head."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "bano",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "👂",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "✨",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "en": "Slowly, feeling came back into her new ear."
+   },
+   "destacar": {
+    "en": [
+     "feeling",
+     "ear."
+    ]
+   },
+   "dibujo": "You touch your new ear in the mirror and smile."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "saluda",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "👂",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "💪",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "en": "So the ear she wears today first grew up inside her arm."
+   },
+   "destacar": {
+    "en": [
+     "today",
+     "arm."
+    ]
+   },
+   "dibujo": "You wave in the park, showing the arm where the ear grew."
+  }
+ ]
+}

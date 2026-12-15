@@ -1,0 +1,259 @@
+{
+ "n": 40,
+ "serie": "cut",
+ "idiomas": [
+  "en"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "en": "shock absorber"
+ },
+ "titulo": {
+  "en": "Every bump would bounce your car 5 times without this oil 🛢️"
+ },
+ "descripcion": {
+  "en": "A shock absorber is a piston moving through a sealed tube of oil. The oil can only squeeze through small holes in the piston, so the spring's bounce is turned into heat and the car settles after a bump instead of bobbing up and down. Every car has one at each wheel, and the same trick stops heavy doors slamming.\n\n#Shorts #Engineering #HowItWorks #Cars #Suspension"
+ },
+ "tags": {
+  "en": [
+   "shock absorber",
+   "car suspension",
+   "how a damper works",
+   "coil spring"
+  ]
+ },
+ "originalidad": "X-ray shock absorber in a garage: coil spring, sealed oil tube, piston with tiny holes, bounce turned into heat.",
+ "blender": {
+  "mecanismo": "amortiguador",
+  "motor": "tres",
+  "estilo": "rayosx",
+  "escenario": "taller",
+  "hora": "noche"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "BUMP VS 5 BOUNCES"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "Your car hits a pothole, and on springs alone it would bounce up and down four or five times."
+   },
+   "destacar": {
+    "en": [
+     "bounce"
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "en": "FLEX IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "muelle_s",
+     "texto": {
+      "en": "Coil spring"
+     },
+     "sub": {
+      "en": "squashes on the bump"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "First, a steel coil spring squashes, so the wheel can rise without lifting the whole car."
+   },
+   "destacar": {
+    "en": [
+     "spring"
+    ]
+   },
+   "b3d": "muelle"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "en": "TRAP IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "aceite",
+     "texto": {
+      "en": "Oil"
+     },
+     "sub": {
+      "en": "sealed in a tube"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "But a spring keeps bouncing, so you seal it together with a bath of oil."
+   },
+   "destacar": {
+    "en": [
+     "oil."
+    ]
+   },
+   "b3d": "sin_aceite"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "en": "SQUEEZE IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "piston_amort",
+     "texto": {
+      "en": "Piston"
+     },
+     "sub": {
+      "en": "full of tiny holes"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Inside, a piston pushes through that oil, which can only squeeze through tiny holes."
+   },
+   "destacar": {
+    "en": [
+     "holes."
+    ]
+   },
+   "b3d": "aceite"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "en": "HEAT IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "tubo_amort",
+     "texto": {
+      "en": "Tube"
+     },
+     "sub": {
+      "en": "soaks up the heat"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "That squeeze warms the tube, turning each bounce into heat, so the car simply settles."
+   },
+   "destacar": {
+    "en": [
+     "settles."
+    ]
+   },
+   "b3d": "bache"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "en": "THE SCALE"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 4,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": "",
+     "pie": {
+      "en": "ONE AT EVERY WHEEL"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "Your car carries four of them, one quietly working at every wheel."
+   },
+   "destacar": {
+    "en": [
+     "four"
+    ]
+   },
+   "b3d": "de_cerca"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "You just built a shock absorber, and the same oil trick is what stops heavy doors from slamming shut."
+   },
+   "destacar": {
+    "en": [
+     "absorber,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

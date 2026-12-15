@@ -1,0 +1,264 @@
+{
+ "id": "ysi231",
+ "formato": "vertical",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "misterio",
+ "titulo": {
+  "en": "What if doctors sewed your hand inside your belly to save it? ✋"
+ },
+ "descripcion": {
+  "en": "When a hand is badly burned and its skin has no blood supply left, surgeons can tuck it under the skin of the belly for about three weeks. The belly feeds it, new blood vessels grow in, and then the hand is cut free with a living layer of skin. An 87-year-old man in Texas had exactly this done.\n\n#Shorts #science #medicine"
+ },
+ "tags": {
+  "en": [
+   "hand sewn into stomach",
+   "abdominal flap",
+   "hand surgery",
+   "burned hand"
+  ]
+ },
+ "originalidad": "The abdominal flap: a burned hand lives inside the belly for three weeks, told from the patient's side.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Your hand lives in your belly for 3 weeks.",
+   "Doctors hid a hand under the skin."
+  ]
+ },
+ "reparto": {
+  "TU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "DOC": {
+   "color": "#f2f2f2",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "peloColor": "#cfcfcf"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Hand → belly"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "What if doctors sewed your hand inside your belly to save it?"
+   }
+  },
+  {
+   "sitio": "hospital",
+   "hora": "tarde",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Age 87",
+    "3 weeks"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "An eighty-seven-year-old man in Texas lived like that for three weeks."
+   }
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "encimera",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Burned",
+    "No blood supply"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "His hand was badly burned, and the skin had no blood supply left."
+   }
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "etiquetas": [
+    "Under the skin"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "So surgeons tucked it under the skin of his belly, where blood is everywhere."
+   }
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "pantalla",
+     "pose": "senalar",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "New blood vessels"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "For three weeks, his belly fed the hand, and new blood vessels grew into it."
+   }
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "mueca"
+    }
+   ],
+   "etiquetas": [
+    "Wiggle!"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "He could wiggle his fingers, but he couldn't take his hand out."
+   }
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "cama",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Cut free",
+    "New skin"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "Then surgeons cut it free, wrapped in a fresh layer of living belly skin."
+   }
+  },
+  {
+   "sitio": "hospital",
+   "hora": "tarde",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Safe place"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "Sometimes the safest place to keep your hand is inside your own belly."
+   }
+  }
+ ]
+}

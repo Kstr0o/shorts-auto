@@ -1,0 +1,267 @@
+{
+ "id": "ysi233",
+ "formato": "vertical",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "misterio",
+ "titulo": {
+  "en": "What if every flight changed the time on your watch? ⏱️"
+ },
+ "descripcion": {
+  "en": "In 1971, Joseph Hafele and Richard Keating flew four atomic clocks around the world on ordinary passenger flights, once eastward and once westward, and compared them with clocks left at the US Naval Observatory. Eastward they lost about 59 nanoseconds and westward they gained about 273, as relativity predicted.\n\n#Shorts #science #physics"
+ },
+ "tags": {
+  "en": [
+   "Hafele-Keating",
+   "atomic clocks on planes",
+   "time dilation",
+   "relativity"
+  ]
+ },
+ "originalidad": "The 1971 Hafele-Keating experiment told as a trip with clocks in passenger seats.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Your watch is wrong after every flight.",
+   "They flew clocks around the world."
+  ]
+ },
+ "reparto": {
+  "TU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "DOC": {
+   "color": "#f2f2f2",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "peloColor": "#cfcfcf"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "aeropuerto",
+   "hora": "dia",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "asiento",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Time shift?"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "What if every flight changed the time on your watch?"
+   }
+  },
+  {
+   "sitio": "aeropuerto",
+   "hora": "dia",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "maleta",
+     "pose": "llevar",
+     "e": "serio",
+     "objeto": "caja"
+    }
+   ],
+   "etiquetas": [
+    "1971",
+    "4 atomic clocks"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "In 1971, two scientists flew four atomic clocks around the world on normal passenger planes."
+   }
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "pizarra",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "East",
+    "West",
+    "Ground"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "One trip went east, one went west, and matching clocks stayed on the ground."
+   }
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "tarde",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "mesa",
+     "pose": "susto",
+     "e": "mueca"
+    }
+   ],
+   "etiquetas": [
+    "Not the same!"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "When they landed, the clocks no longer matched."
+   }
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "tarde",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "pantalla",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "−59 ns"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "Flying east, they had lost about fifty-nine billionths of a second."
+   }
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "noche",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "pantalla",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "+273 ns"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "Flying west, they had gained about two hundred and seventy-three."
+   }
+  },
+  {
+   "sitio": "clase",
+   "hora": "dia",
+   "animo": "epico",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "pizarra",
+     "pose": "senalar",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Speed",
+    "Gravity",
+    "Einstein"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "Speed slows time down, and weaker gravity up high speeds it up, just as Einstein said."
+   }
+  },
+  {
+   "sitio": "aeropuerto",
+   "hora": "tarde",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "cristal",
+     "pose": "pensar",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Too small to notice"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "So your watch really drifts on every flight, just far too little to ever notice."
+   }
+  }
+ ]
+}

@@ -1,0 +1,399 @@
+{
+ "n": 231,
+ "serie": "ysi",
+ "idiomas": [
+  "en"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "curioso",
+ "titulo": {
+  "en": "What if doctors sewed your hand inside your belly to save it? ✋"
+ },
+ "descripcion": {
+  "en": "When a hand is badly burned and its skin has no blood supply left, surgeons can tuck it under the skin of the belly for about three weeks. The belly feeds it, new blood vessels grow in, and then the hand is cut free with a living layer of skin. An 87-year-old man in Texas had exactly this done.\n\n#Shorts #science #medicine"
+ },
+ "tags": {
+  "en": [
+   "hand sewn into stomach",
+   "abdominal flap",
+   "hand surgery",
+   "burned hand"
+  ]
+ },
+ "originalidad": "The abdominal flap: a burned hand lives inside the belly for three weeks, told from the patient's side.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Your hand lives in your belly for 3 weeks.",
+   "Doctors hid a hand under the skin."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "tripa",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "✋",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "🫃",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "HAND IN BELLY"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "What if doctors sewed your hand inside your belly to save it?"
+   },
+   "destacar": {
+    "en": [
+     "hand",
+     "belly"
+    ]
+   },
+   "dibujo": "You in a hospital bed with your hand tucked into your belly."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "👴",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "📅",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "en": "An eighty-seven-year-old man in Texas lived like that for three weeks."
+   },
+   "destacar": {
+    "en": [
+     "Texas",
+     "three"
+    ]
+   },
+   "dibujo": "An old man in a hospital bed, a calendar counting three weeks."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "mira_mano",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🔥",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "en": "His hand was badly burned, and the skin had no blood supply left."
+   },
+   "destacar": {
+    "en": [
+     "burned,",
+     "blood"
+    ]
+   },
+   "dibujo": "You look at your burned hand next to a fire."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "tripa",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🩸",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "✋",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "WOULD YOU DO IT?"
+     },
+     "y": 1540,
+     "tam": 56,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "en": "So surgeons tucked it under the skin of his belly, where blood is everywhere."
+   },
+   "destacar": {
+    "en": [
+     "tucked",
+     "everywhere."
+    ]
+   },
+   "dibujo": "Surgeons slide the hand under the belly skin."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🩸",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "✋",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "en": "For three weeks, his belly fed the hand, and new blood vessels grew into it."
+   },
+   "destacar": {
+    "en": [
+     "fed",
+     "vessels"
+    ]
+   },
+   "dibujo": "Red lines of new blood vessels grow from the belly into the hand."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "tripa",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "👋",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "en": "He could wiggle his fingers, but he couldn't take his hand out."
+   },
+   "destacar": {
+    "en": [
+     "wiggle",
+     "out."
+    ]
+   },
+   "dibujo": "You on the sofa wiggling your fingers from inside your shirt."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "mira_mano",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "✂️",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "✋",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "en": "Then surgeons cut it free, wrapped in a fresh layer of living belly skin."
+   },
+   "destacar": {
+    "en": [
+     "free,",
+     "skin."
+    ]
+   },
+   "dibujo": "The hand comes out with a new patch of skin."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "tripa",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "✋",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🫃",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "en": "Sometimes the safest place to keep your hand is inside your own belly."
+   },
+   "destacar": {
+    "en": [
+     "safest",
+     "belly."
+    ]
+   },
+   "dibujo": "You smile with your hand back on your belly, like at the start."
+  }
+ ]
+}

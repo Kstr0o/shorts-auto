@@ -1,0 +1,258 @@
+{
+ "n": 49,
+ "serie": "cut",
+ "idiomas": [
+  "es"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "es": "submarino"
+ },
+ "titulo": {
+  "es": "Un submarino de 7000 toneladas se hunde a propósito y vuelve a flotar 🌊"
+ },
+ "descripcion": {
+  "es": "Un submarino se sumerge dejando entrar agua de mar en los tanques de lastre del casco hasta pesar más que el agua que desplaza, y los timones de profundidad de la popa lo inclinan hacia abajo. Para subir, sopla aire comprimido a muchísima presión dentro de los tanques y echa el agua fuera. A 300 m el mar aprieta el casco con unas 30 veces la presión del aire normal.\n\n#Shorts #Ingenieria #ComoFunciona #Submarino #Oceano"
+ },
+ "tags": {
+  "es": [
+   "cómo se sumerge un submarino",
+   "tanques de lastre",
+   "cómo sube un submarino",
+   "timones de profundidad"
+  ]
+ },
+ "originalidad": "X-ray submarine at sea at night: ballast tanks flooding, dive planes, compressed air bottles blowing the tanks. (version en espanol de cut048)",
+ "blender": {
+  "mecanismo": "submarino",
+  "motor": "tres",
+  "estilo": "rayosx",
+  "hora": "noche"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "7000 T QUE SE HUNDE"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Un casco de acero de siete mil toneladas flota como un barco, y en un minuto puede desaparecer bajo las olas."
+   },
+   "destacar": {
+    "es": [
+     "desaparecer"
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "es": "INÚNDALO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "tanque_lastre0",
+     "texto": {
+      "es": "Tanque de lastre"
+     },
+     "sub": {
+      "es": "se llena de mar"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Arriba se abren unas válvulas, y el océano entra en grandes tanques de lastre a lo largo del casco."
+   },
+   "destacar": {
+    "es": [
+     "lastre"
+    ]
+   },
+   "b3d": "sumerge"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "es": "INCLÍNALO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "timon_p",
+     "texto": {
+      "es": "Timones"
+     },
+     "sub": {
+      "es": "bajan el morro"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Unos timones en la popa se inclinan, el morro apunta abajo y baja todavía más."
+   },
+   "destacar": {
+    "es": [
+     "timones"
+    ]
+   },
+   "b3d": "timones"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "es": "GUÁRDALO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "botella_aire0",
+     "texto": {
+      "es": "Botella de aire"
+     },
+     "sub": {
+      "es": "a muchísima presión"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Para volver, lleva botellas de aire apretado a cientos de veces la presión normal."
+   },
+   "destacar": {
+    "es": [
+     "botellas"
+    ]
+   },
+   "b3d": "funciona"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "es": "SÓPLALO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "agua_tanque0",
+     "texto": {
+      "es": "Agua de mar"
+     },
+     "sub": {
+      "es": "sale por abajo"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Ábrelas hacia los tanques, el aire echa el agua de mar fuera, y vuelve a subir."
+   },
+   "destacar": {
+    "es": [
+     "subir."
+    ]
+   },
+   "b3d": "emerge"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "es": "LA ESCALA"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 300,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": "m",
+     "pie": {
+      "es": "30 VECES LA PRESIÓN"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "A trescientos metros, el océano aprieta el casco con treinta veces la presión que notas tú."
+   },
+   "destacar": {
+    "es": [
+     "treinta"
+    ]
+   },
+   "b3d": "de_cerca"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "es": "Acabas de construir un submarino, y en 1864 el primero que hundió un barco de guerra, el Hunley, lo movían siete hombres girando una manivela."
+   },
+   "destacar": {
+    "es": [
+     "submarino,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "id": "ysi228",
+ "formato": "vertical",
+ "idiomas": [
+  "es"
+ ],
+ "tono_voz": "misterio",
+ "titulo": {
+  "es": "¿Y si tu sudor saliera de color azul? 💧"
+ },
+ "descripcion": {
+  "es": "La cromhidrosis es una rareza: las glándulas apocrinas acumulan lipofuscina y el sudor sale amarillo, verde, azul o incluso negro, sobre todo en axilas y cara. No es peligrosa, mancha la ropa y se trata con cremas o bloqueando esas glándulas durante meses.\n\n#Shorts #curiosidades #cuerpohumano"
+ },
+ "tags": {
+  "es": [
+   "cromhidrosis",
+   "sudor azul",
+   "sudor de colores",
+   "lipofuscina"
+  ]
+ },
+ "originalidad": "El sudor de colores (cromhidrosis) explicado desde una camiseta manchada, con el pigmento que lo causa.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Tu camiseta acaba azul.",
+   "Hay gente que suda colores."
+  ]
+ },
+ "reparto": {
+  "TU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "DOC": {
+   "color": "#f2f2f2",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "peloColor": "#cfcfcf"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "gimnasio",
+   "hora": "dia",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "cinta",
+     "pose": "correr",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Sudor azul"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "¿Y si tu sudor saliera de color azul?"
+   }
+  },
+  {
+   "sitio": "consulta",
+   "hora": "dia",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "paciente",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Cromhidrosis"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Pasa, aunque muy poco: es la cromhidrosis."
+   }
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "mesa",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Lipofuscina"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Unas glándulas de las axilas y la cara guardan un pigmento, la lipofuscina."
+   }
+  },
+  {
+   "sitio": "bano",
+   "hora": "dia",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "espejo",
+     "pose": "quieto",
+     "e": "mueca"
+    }
+   ],
+   "etiquetas": [
+    "Amarillo",
+    "Verde",
+    "Azul",
+    "Negro"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Cuando hay mucho, el sudor sale amarillo, verde, azul o incluso negro."
+   }
+  },
+  {
+   "sitio": "callejon",
+   "hora": "noche",
+   "animo": "alerta",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "centro",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Esfuerzo",
+    "Susto"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Suele salir con un esfuerzo o un susto, cuando esas glándulas se aprietan."
+   }
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "cama",
+     "pose": "llevar",
+     "e": "serio",
+     "objeto": "papel"
+    }
+   ],
+   "etiquetas": [
+    "No es peligroso"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Mancha la camiseta y la almohada, pero no es peligroso."
+   }
+  },
+  {
+   "sitio": "consulta",
+   "hora": "dia",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "paciente",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Cremas",
+    "Unos meses"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Se trata con cremas, o bloqueando esas glándulas durante unos meses."
+   }
+  },
+  {
+   "sitio": "bano",
+   "hora": "noche",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "espejo",
+     "pose": "pensar",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Cromhidrosis"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Así que si ves gotas azules en tu frente, ya sabes su nombre: cromhidrosis."
+   }
+  }
+ ]
+}

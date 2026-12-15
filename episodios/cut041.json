@@ -1,0 +1,259 @@
+{
+ "n": 41,
+ "serie": "cut",
+ "idiomas": [
+  "es"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "es": "amortiguador"
+ },
+ "titulo": {
+  "es": "Cada bache haría botar tu coche 5 veces sin este aceite 🛢️"
+ },
+ "descripcion": {
+  "es": "Un amortiguador es un pistón que se mueve dentro de un tubo cerrado lleno de aceite. El aceite solo puede pasar por agujeros pequeños del pistón, así que el rebote del muelle se convierte en calor y el coche se asienta tras el bache en vez de botar. Cada coche lleva uno en cada rueda, y el mismo truco evita que las puertas pesadas den un portazo.\n\n#Shorts #Ingenieria #ComoFunciona #Coches #Suspension"
+ },
+ "tags": {
+  "es": [
+   "amortiguador",
+   "suspensión del coche",
+   "cómo funciona un amortiguador",
+   "muelle"
+  ]
+ },
+ "originalidad": "X-ray shock absorber in a garage: coil spring, sealed oil tube, piston with tiny holes, bounce turned into heat. (version en espanol de cut040)",
+ "blender": {
+  "mecanismo": "amortiguador",
+  "motor": "tres",
+  "estilo": "rayosx",
+  "escenario": "taller",
+  "hora": "noche"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "1 BACHE, 5 BOTES"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Tu coche pisa un bache y, sin nada más, botaría arriba y abajo cuatro o cinco veces."
+   },
+   "destacar": {
+    "es": [
+     "botaría"
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "es": "FLEXIÓNALO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "muelle_s",
+     "texto": {
+      "es": "Muelle"
+     },
+     "sub": {
+      "es": "se aplasta en el bache"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Primero, un muelle de acero se aplasta, y la rueda sube sin levantar todo el coche."
+   },
+   "destacar": {
+    "es": [
+     "muelle"
+    ]
+   },
+   "b3d": "muelle"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "es": "ENCIÉRRALO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "aceite",
+     "texto": {
+      "es": "Aceite"
+     },
+     "sub": {
+      "es": "encerrado en un tubo"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Pero un muelle no deja de botar, así que lo cierras junto a un baño de aceite."
+   },
+   "destacar": {
+    "es": [
+     "aceite."
+    ]
+   },
+   "b3d": "sin_aceite"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "es": "APRIÉTALO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "piston_amort",
+     "texto": {
+      "es": "Pistón"
+     },
+     "sub": {
+      "es": "lleno de agujeritos"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Dentro, un pistón empuja ese aceite, que solo puede pasar por agujeros diminutos."
+   },
+   "destacar": {
+    "es": [
+     "agujeros"
+    ]
+   },
+   "b3d": "aceite"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "es": "CALIÉNTALO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "tubo_amort",
+     "texto": {
+      "es": "Tubo"
+     },
+     "sub": {
+      "es": "se lleva el calor"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Ese apretón calienta el tubo, convierte cada bote en calor, y el coche se queda quieto."
+   },
+   "destacar": {
+    "es": [
+     "calor,"
+    ]
+   },
+   "b3d": "bache"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "es": "LA ESCALA"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 4,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": "",
+     "pie": {
+      "es": "UNO EN CADA RUEDA"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Tu coche lleva cuatro, uno trabajando en silencio en cada rueda."
+   },
+   "destacar": {
+    "es": [
+     "cuatro,"
+    ]
+   },
+   "b3d": "de_cerca"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "es": "Acabas de construir un amortiguador, y el mismo truco del aceite es el que evita que las puertas pesadas den un portazo."
+   },
+   "destacar": {
+    "es": [
+     "amortiguador,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

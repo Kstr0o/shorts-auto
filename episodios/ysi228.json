@@ -1,0 +1,425 @@
+{
+ "n": 228,
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "curioso",
+ "titulo": {
+  "es": "¿Y si tu sudor saliera de color azul? 💧"
+ },
+ "descripcion": {
+  "es": "La cromhidrosis es una rareza: las glándulas apocrinas acumulan lipofuscina y el sudor sale amarillo, verde, azul o incluso negro, sobre todo en axilas y cara. No es peligrosa, mancha la ropa y se trata con cremas o bloqueando esas glándulas durante meses.\n\n#Shorts #curiosidades #cuerpohumano"
+ },
+ "tags": {
+  "es": [
+   "cromhidrosis",
+   "sudor azul",
+   "sudor de colores",
+   "lipofuscina"
+  ]
+ },
+ "originalidad": "El sudor de colores (cromhidrosis) explicado desde una camiseta manchada, con el pigmento que lo causa.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Tu camiseta acaba azul.",
+   "Hay gente que suda colores."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "💧",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "🔵",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "SUDOR AZUL"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si tu sudor saliera de color azul?"
+   },
+   "destacar": {
+    "es": [
+     "sudor",
+     "azul?"
+    ]
+   },
+   "dibujo": "El prota corriendo suda gotas azules por la frente."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "📋",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "💧",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "es": "Pasa, aunque muy poco: es la cromhidrosis."
+   },
+   "destacar": {
+    "es": [
+     "poco:",
+     "cromhidrosis."
+    ]
+   },
+   "dibujo": "La médica escribe la palabra en un papel."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🔬",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🟤",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "es": "Unas glándulas de las axilas y la cara guardan un pigmento, la lipofuscina."
+   },
+   "destacar": {
+    "es": [
+     "glándulas",
+     "lipofuscina."
+    ]
+   },
+   "dibujo": "Al microscopio, glándulas llenas de puntos de pigmento."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "bano",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 330,
+     "y": 1400,
+     "brazo": "mira_mano",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🟡",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "🟢",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "🔵",
+     "x": 680,
+     "y": 760,
+     "tam": 120,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "⚫",
+     "x": 330,
+     "y": 950,
+     "tam": 120,
+     "anim": "bote"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿QUÉ COLOR ELEGIRÍAS?"
+     },
+     "y": 1540,
+     "tam": 56,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Cuando hay mucho, el sudor sale amarillo, verde, azul o incluso negro."
+   },
+   "destacar": {
+    "es": [
+     "amarillo,",
+     "negro."
+    ]
+   },
+   "dibujo": "Cuatro gotas de colores sobre la mano del prota en el baño."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "💧",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "😱",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "es": "Suele salir con un esfuerzo o un susto, cuando esas glándulas se aprietan."
+   },
+   "destacar": {
+    "es": [
+     "esfuerzo",
+     "susto,"
+    ]
+   },
+   "dibujo": "El prota se asusta en la calle y le brotan gotas azules."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "seria",
+     "lleva": "👕"
+    },
+    {
+     "t": "objeto",
+     "e": "🛏️",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🔵",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "Mancha la camiseta y la almohada, pero no es peligroso."
+   },
+   "destacar": {
+    "es": [
+     "camiseta",
+     "peligroso."
+    ]
+   },
+   "dibujo": "El prota sostiene una camiseta con manchas azules junto a la cama."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "sonrie",
+     "lleva": "🧴"
+    },
+    {
+     "t": "objeto",
+     "e": "💉",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "Se trata con cremas, o bloqueando esas glándulas durante unos meses."
+   },
+   "destacar": {
+    "es": [
+     "cremas,",
+     "meses."
+    ]
+   },
+   "dibujo": "El prota con un bote de crema en la consulta."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "bano",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "💧",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "🔵",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "es": "Así que si ves gotas azules en tu frente, ya sabes su nombre: cromhidrosis."
+   },
+   "destacar": {
+    "es": [
+     "azules",
+     "cromhidrosis."
+    ]
+   },
+   "dibujo": "El prota se mira al espejo y ve una gota azul en la frente."
+  }
+ ]
+}

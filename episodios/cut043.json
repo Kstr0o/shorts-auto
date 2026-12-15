@@ -1,0 +1,258 @@
+{
+ "n": 43,
+ "serie": "cut",
+ "idiomas": [
+  "es"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "es": "cambio de agujas"
+ },
+ "titulo": {
+  "es": "Dos cuchillas de acero a 12 cm desvían un tren de 1000 toneladas 🚆"
+ },
+ "descripcion": {
+  "es": "En un cambio de agujas, dos cuchillas de acero afiladas se deslizan unos 12 cm y guían las pestañas de las ruedas hacia una vía u otra. Un motor eléctrico las mueve, un cerrojo las sujeta mientras pasa el tren, y en el cruce un hueco (el corazón) y un contracarril mantienen las ruedas en su sitio. En invierno, unas resistencias evitan que la nieve las atasque.\n\n#Shorts #Ingenieria #ComoFunciona #Trenes #Ferrocarril"
+ },
+ "tags": {
+  "es": [
+   "cambio de agujas",
+   "desvío ferroviario",
+   "cómo cambia de vía un tren",
+   "motor de agujas"
+  ]
+ },
+ "originalidad": "X-ray railway switch at sunset: sliding blades, point motor, lock, frog and check rail under a passing bogie. (version en espanol de cut042)",
+ "blender": {
+  "mecanismo": "cambio_agujas",
+  "motor": "tres",
+  "estilo": "rayosx",
+  "hora": "atardecer"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "1000 T SIN VOLANTE"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Tu tren de mil toneladas no tiene volante, y aun así debe cambiar de vía sin pararse."
+   },
+   "destacar": {
+    "es": [
+     "volante,"
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "es": "DESLÍZALAS"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "aguja_desvio",
+     "texto": {
+      "es": "Aguja"
+     },
+     "sub": {
+      "es": "se mueve unos 12 cm"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Dos cuchillas de acero afiladas, las agujas, se deslizan unos doce centímetros y se pegan a un carril."
+   },
+   "destacar": {
+    "es": [
+     "agujas,"
+    ]
+   },
+   "b3d": "agujas"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "es": "EMPÚJALAS"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "motor_agujas",
+     "texto": {
+      "es": "Motor"
+     },
+     "sub": {
+      "es": "mueve las agujas"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Ya nadie tira de una palanca: un motor eléctrico las empuja de un lado a otro."
+   },
+   "destacar": {
+    "es": [
+     "motor"
+    ]
+   },
+   "b3d": "motor"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "es": "BLOQUÉALAS"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "cerrojo",
+     "texto": {
+      "es": "Cerrojo"
+     },
+     "sub": {
+      "es": "las sujeta"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Si una se moviera bajo el tren sería un desastre, así que un cerrojo la sujeta."
+   },
+   "destacar": {
+    "es": [
+     "cerrojo"
+    ]
+   },
+   "b3d": "cerrojo"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "es": "CRÚZALAS"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "corazon",
+     "texto": {
+      "es": "Corazón"
+     },
+     "sub": {
+      "es": "donde se cruzan los carriles"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Donde se cruzan dos carriles, un hueco llamado corazón deja pasar la pestaña de las ruedas."
+   },
+   "destacar": {
+    "es": [
+     "corazón"
+    ]
+   },
+   "b3d": "corazon"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "es": "LA ESCALA"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 12,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": "cm",
+     "pie": {
+      "es": "NO HACE FALTA MÁS"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Solo doce centímetros de acero deciden a qué ciudad llega tu tren."
+   },
+   "destacar": {
+    "es": [
+     "doce"
+    ]
+   },
+   "b3d": "de_cerca"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "es": "Acabas de construir un cambio de agujas, y en las líneas antiguas un guardavías los movía todos a mano, desde una pared de palancas."
+   },
+   "destacar": {
+    "es": [
+     "agujas,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

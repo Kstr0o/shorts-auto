@@ -1,0 +1,263 @@
+{
+ "id": "ysi225",
+ "formato": "vertical",
+ "idiomas": [
+  "es"
+ ],
+ "tono_voz": "misterio",
+ "titulo": {
+  "es": "¿Y si estornudaras cada vez que te llenas comiendo? 🤧"
+ },
+ "descripcion": {
+  "es": "En 1989 dos médicos describieron el caso de un hombre que estornudaba entre 3 y 15 veces después de cada comida copiosa, igual que varios familiares suyos. Lo llamaron snatiation (sneeze + satiation): un reflejo raro y hereditario que salta con el estómago lleno, no con un alimento concreto.\n\n#Shorts #curiosidades #cuerpohumano"
+ },
+ "tags": {
+  "es": [
+   "snatiation",
+   "estornudar después de comer",
+   "reflejo de estornudo",
+   "estómago lleno"
+  ]
+ },
+ "originalidad": "El reflejo de estornudar con el estómago lleno (snatiation, 1989), no el estornudo con el sol ni récords.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Te terminas el plato y estornudas.",
+   "Estornudar de postre existe."
+  ]
+ },
+ "reparto": {
+  "TU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "DOC": {
+   "color": "#f2f2f2",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "peloColor": "#cfcfcf"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "restaurante",
+   "hora": "dia",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "mesa",
+     "pose": "pensar",
+     "e": "mueca"
+    }
+   ],
+   "etiquetas": [
+    "¡Atchís!"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "¿Y si estornudaras cada vez que te llenas comiendo?"
+   }
+  },
+  {
+   "sitio": "consulta",
+   "hora": "dia",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "paciente",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "1989"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "En mil novecientos ochenta y nueve, dos médicos describieron a un hombre al que le pasaba."
+   }
+  },
+  {
+   "sitio": "hamburgueseria",
+   "hora": "dia",
+   "animo": "alerta",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "mesa",
+     "pose": "susto",
+     "e": "mueca",
+     "objeto": "hamburguesa"
+    }
+   ],
+   "etiquetas": [
+    "3 a 15 estornudos"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Tras cada comida grande, estornudaba entre tres y quince veces."
+   }
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "pizarra",
+     "pose": "senalar",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Snatiation",
+    "Estornudo + lleno"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Le pusieron de nombre snatiation: estornudo y saciedad en inglés."
+   }
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Estómago lleno"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "No lo provoca un alimento, sino la cantidad: el estómago lleno y estirado."
+   }
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "fiesta",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "sofa",
+     "pose": "saludar",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Pasa de padres a hijos"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Y se hereda: también lo tenían su padre y varios de sus hijos."
+   }
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "delante",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Misterio"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Nadie sabe aún por qué el aviso de estómago lleno dispara el estornudo."
+   }
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "¿Tu familia?"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Así que si estornudas al acabar de comer, igual es que te has llenado."
+   }
+  }
+ ]
+}

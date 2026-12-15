@@ -1,0 +1,423 @@
+{
+ "n": 225,
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "jugueton",
+ "titulo": {
+  "es": "¿Y si estornudaras cada vez que te llenas comiendo? 🤧"
+ },
+ "descripcion": {
+  "es": "En 1989 dos médicos describieron el caso de un hombre que estornudaba entre 3 y 15 veces después de cada comida copiosa, igual que varios familiares suyos. Lo llamaron snatiation (sneeze + satiation): un reflejo raro y hereditario que salta con el estómago lleno, no con un alimento concreto.\n\n#Shorts #curiosidades #cuerpohumano"
+ },
+ "tags": {
+  "es": [
+   "snatiation",
+   "estornudar después de comer",
+   "reflejo de estornudo",
+   "estómago lleno"
+  ]
+ },
+ "originalidad": "El reflejo de estornudar con el estómago lleno (snatiation, 1989), no el estornudo con el sol ni récords.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Te terminas el plato y estornudas.",
+   "Estornudar de postre existe."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "boca",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🤧",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "🍝",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "ATCHÍS DE POSTRE"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si estornudaras cada vez que te llenas comiendo?"
+   },
+   "destacar": {
+    "es": [
+     "estornudaras",
+     "llenas"
+    ]
+   },
+   "dibujo": "El prota acaba un plato enorme y estornuda."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "👨‍⚕️",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "📋",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "En mil novecientos ochenta y nueve, dos médicos describieron a un hombre al que le pasaba."
+   },
+   "destacar": {
+    "es": [
+     "médicos",
+     "hombre"
+    ]
+   },
+   "dibujo": "Dos médicos en la consulta apuntan el caso en un papel."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 330,
+     "y": 1400,
+     "brazo": "boca",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🍔",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🤧",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "🤧",
+     "x": 680,
+     "y": 760,
+     "tam": 120,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "es": "Tras cada comida grande, estornudaba entre tres y quince veces."
+   },
+   "destacar": {
+    "es": [
+     "comida",
+     "quince"
+    ]
+   },
+   "dibujo": "El prota termina una hamburguesa y estornuda sin parar."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "🤧",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🍽️",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿TE HA PASADO?"
+     },
+     "y": 1540,
+     "tam": 56,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Le pusieron de nombre snatiation: estornudo y saciedad en inglés."
+   },
+   "destacar": {
+    "es": [
+     "snatiation:",
+     "saciedad"
+    ]
+   },
+   "dibujo": "En la pizarra del laboratorio: estornudo más plato lleno."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "tripa",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🫃",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "🍝",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "No lo provoca un alimento, sino la cantidad: el estómago lleno y estirado."
+   },
+   "destacar": {
+    "es": [
+     "cantidad:",
+     "estirado."
+    ]
+   },
+   "dibujo": "El prota se toca la tripa hinchada después de comer."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "saluda",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "👨‍👩‍👧",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "🤧",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "es": "Y se hereda: también lo tenían su padre y varios de sus hijos."
+   },
+   "destacar": {
+    "es": [
+     "hereda:",
+     "hijos."
+    ]
+   },
+   "dibujo": "Una familia sentada a la mesa estornudando a la vez."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "❓",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "🧠",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "Nadie sabe aún por qué el aviso de estómago lleno dispara el estornudo."
+   },
+   "destacar": {
+    "es": [
+     "sabe",
+     "estornudo."
+    ]
+   },
+   "dibujo": "El prota se rasca la cabeza ante un cerebro con interrogación."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "boca",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "🤧",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "🍰",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "Así que si estornudas al acabar de comer, igual es que te has llenado."
+   },
+   "destacar": {
+    "es": [
+     "estornudas",
+     "llenado."
+    ]
+   },
+   "dibujo": "El prota en la mesa familiar estornuda al terminar el postre."
+  }
+ ]
+}

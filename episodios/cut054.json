@@ -1,0 +1,259 @@
+{
+ "n": 54,
+ "serie": "cut",
+ "idiomas": [
+  "es"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "es": "tornillo de Arquímedes"
+ },
+ "titulo": {
+  "es": "Subir un río 5 metros con una sola espiral 🌀"
+ },
+ "descripcion": {
+  "es": "Un tornillo de Arquímedes es una hélice dentro de un tubo inclinado: cada vuelta atrapa una bolsa de agua y la sube un escalón, hasta que se derrama arriba. Es del siglo III antes de Cristo y aún se usa para drenar campos, y girando al revés funciona como una pequeña turbina hidroeléctrica.\n\n#Shorts #Ingenieria #ComoFunciona #Historia #Arquimedes"
+ },
+ "tags": {
+  "es": [
+   "tornillo de Arquímedes",
+   "subir agua sin bomba",
+   "ingeniería antigua",
+   "bomba de tornillo"
+  ]
+ },
+ "originalidad": "X-ray Archimedes screw in the fields at night: spiral blade, pockets of water, tube, channel. (version en espanol de cut023)",
+ "blender": {
+  "mecanismo": "tornillo_arquimedes",
+  "motor": "tres",
+  "estilo": "rayosx",
+  "escenario": "campo",
+  "hora": "noche"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "5 M ARRIBA, SIN BOMBA"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Tus campos están cinco metros por encima del río y, sin agua, tu cosecha se secará."
+   },
+   "destacar": {
+    "es": [
+     "cosecha"
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "es": "ENRÓLLALA"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "rosca_a",
+     "texto": {
+      "es": "Espiral"
+     },
+     "sub": {
+      "es": "enrollada en un eje"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Enrolla una espiral en un eje largo e inclinado, mete la punta de abajo en el río y hazlo girar."
+   },
+   "destacar": {
+    "es": [
+     "espiral"
+    ]
+   },
+   "b3d": "de_cerca"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "es": "RECÓGELA"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "bolsa0",
+     "texto": {
+      "es": "Bolsa de agua"
+     },
+     "sub": {
+      "es": "una por vuelta"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "En cada vuelta, la punta de abajo recoge una bolsa de agua."
+   },
+   "destacar": {
+    "es": [
+     "bolsa"
+    ]
+   },
+   "b3d": "abajo"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "es": "SÚBELA"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "tubo_t",
+     "texto": {
+      "es": "Tubo"
+     },
+     "sub": {
+      "es": "la mantiene atrapada"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Dentro de un tubo, cada vuelta sube esa bolsa un escalón, como quien sube una escalera."
+   },
+   "destacar": {
+    "es": [
+     "tubo,"
+    ]
+   },
+   "b3d": "bolsas"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "es": "VIÉRTELA"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "canal_t",
+     "texto": {
+      "es": "Canal"
+     },
+     "sub": {
+      "es": "riega los campos"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Arriba, se vierte en un canal que la lleva hasta tus campos."
+   },
+   "destacar": {
+    "es": [
+     "canal"
+    ]
+   },
+   "b3d": "sale_arriba"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "es": "LA ESCALA"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 2200,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": "años",
+     "pie": {
+      "es": "Y SIGUE EN USO"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Este truco tiene más de dos mil doscientos años, y todavía drena campos hoy."
+   },
+   "destacar": {
+    "es": [
+     "hoy."
+    ]
+   },
+   "b3d": "funciona"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "es": "Acabas de construir un tornillo de Arquímedes, y hoy la misma espiral gira al revés en los ríos para dar electricidad."
+   },
+   "destacar": {
+    "es": [
+     "Arquímedes,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

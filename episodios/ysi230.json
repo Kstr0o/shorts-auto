@@ -1,0 +1,416 @@
+{
+ "n": 230,
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "misterio",
+ "titulo": {
+  "es": "¿Y si sintieras en tu piel cada golpe que ves? 🤕"
+ },
+ "descripcion": {
+  "es": "En la sinestesia espejo-tacto, ver que tocan o golpean a alguien produce una sensación de tacto en el propio cuerpo. Según los estudios, la tiene alrededor de 1 o 2 de cada 100 personas, y en ellas las zonas del cerebro que se activan al ver un tacto se activan de más.\n\n#Shorts #curiosidades #cerebro"
+ },
+ "tags": {
+  "es": [
+   "sinestesia espejo tacto",
+   "mirror touch",
+   "sentir lo que ven",
+   "empatía"
+  ]
+ },
+ "originalidad": "La sinestesia espejo-tacto contada con escenas del día a día: una caricia vista, una caída en la tele.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Ves un golpe y te duele a ti.",
+   "Una caricia en la tele, y la notas tú."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "📺",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "💥",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "LO VES, LO SIENTES"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si sintieras en tu piel cada golpe que ves?"
+   },
+   "destacar": {
+    "es": [
+     "piel",
+     "golpe"
+    ]
+   },
+   "dibujo": "El prota ve un golpe en la tele y se lleva la mano a la cabeza."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🧠",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "🪞",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "Le pasa a una o dos personas de cada cien, y es la sinestesia espejo-tacto."
+   },
+   "destacar": {
+    "es": [
+     "cien,",
+     "espejo-tacto."
+    ]
+   },
+   "dibujo": "Un cerebro y un espejo en la pantalla del laboratorio."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🫱",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "😊",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "Ven que acarician la mejilla de alguien y notan el roce en su propia cara."
+   },
+   "destacar": {
+    "es": [
+     "mejilla",
+     "cara."
+    ]
+   },
+   "dibujo": "Una pareja se acaricia en el banco y el prota se toca la mejilla."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "tripa",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "📺",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "tiembla"
+    },
+    {
+     "t": "objeto",
+     "e": "🦵",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿TE PASA ALGO PARECIDO?"
+     },
+     "y": 1540,
+     "tam": 56,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Ven una caída en la tele y les duele la rodilla."
+   },
+   "destacar": {
+    "es": [
+     "caída",
+     "rodilla."
+    ]
+   },
+   "dibujo": "El prota se encoge en el sofá al ver una caída en la tele."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🧠",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "⚡",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "es": "En su cerebro, las zonas que se encienden al ver un tacto se activan de más."
+   },
+   "destacar": {
+    "es": [
+     "cerebro,",
+     "más."
+    ]
+   },
+   "dibujo": "Un cerebro en la pantalla con zonas que brillan mucho."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "seria",
+     "lleva": "📱"
+    },
+    {
+     "t": "objeto",
+     "e": "🎬",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🚫",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "es": "Por eso muchas evitan películas de peleas y vídeos de accidentes."
+   },
+   "destacar": {
+    "es": [
+     "peleas",
+     "accidentes."
+    ]
+   },
+   "dibujo": "El prota aparta el móvil cuando sale un vídeo de un accidente."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "saluda",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "🤝",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "❤️",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "es": "A cambio, suelen notar mejor lo que sienten los demás."
+   },
+   "destacar": {
+    "es": [
+     "cambio,",
+     "demás."
+    ]
+   },
+   "dibujo": "El prota da la mano a un amigo y los dos sonríen."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "📺",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "💥",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "es": "Así que si ves un golpe y te encoges tú, quizá lo estés sintiendo en tu piel."
+   },
+   "destacar": {
+    "es": [
+     "encoges",
+     "piel."
+    ]
+   },
+   "dibujo": "El prota vuelve a encogerse ante un golpe en la tele."
+  }
+ ]
+}

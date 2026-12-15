@@ -1,0 +1,259 @@
+{
+ "n": 47,
+ "serie": "cut",
+ "idiomas": [
+  "es"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "es": "freno de disco"
+ },
+ "titulo": {
+  "es": "Frenar desde 100 km/h convierte tu disco en una estufa 🔥"
+ },
+ "descripcion": {
+  "es": "Un freno de disco convierte la velocidad en calor. El líquido de frenos empuja un pistón de la pinza, el pistón aprieta dos pastillas contra un disco de acero que gira con la rueda, y el roce calienta el disco. Una frenada desde 100 km/h en un coche de 1500 kg suelta unos 580 kJ, más o menos lo que hace falta para hervir un hervidor lleno, y en un circuito los discos pueden ponerse al rojo.\n\n#Shorts #Ingenieria #ComoFunciona #Coches #Frenos"
+ },
+ "tags": {
+  "es": [
+   "freno de disco",
+   "cómo funcionan los frenos",
+   "pastillas de freno",
+   "pinza de freno"
+  ]
+ },
+ "originalidad": "X-ray disc brake in a garage at sunset: spinning disc, fluid, piston, pads, heat of one stop from 100 km/h. (version en espanol de cut046)",
+ "blender": {
+  "mecanismo": "freno_disco",
+  "motor": "tres",
+  "estilo": "rayosx",
+  "escenario": "taller",
+  "hora": "atardecer"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "DE 100 A 0"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Pisas el freno a cien por hora, y tu coche tiene que perder toda esa velocidad en tres segundos."
+   },
+   "destacar": {
+    "es": [
+     "Pisas"
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "es": "GÍRALO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "disco",
+     "texto": {
+      "es": "Disco"
+     },
+     "sub": {
+      "es": "gira con la rueda"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Atornillado a cada rueda va un disco de acero que gira con ella."
+   },
+   "destacar": {
+    "es": [
+     "disco"
+    ]
+   },
+   "b3d": "funciona"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "es": "EMPÚJALO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "piston_freno",
+     "texto": {
+      "es": "Pistón"
+     },
+     "sub": {
+      "es": "lo empuja el líquido"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Tu pie empuja líquido por un tubo, y ese líquido empuja un pistón."
+   },
+   "destacar": {
+    "es": [
+     "pistón."
+    ]
+   },
+   "b3d": "piston"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "es": "PELLÍZCALO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "pastilla_ext",
+     "texto": {
+      "es": "Pastillas"
+     },
+     "sub": {
+      "es": "aprietan las dos caras"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "El pistón aprieta dos pastillas contra las dos caras del disco, como dedos pellizcando una moneda."
+   },
+   "destacar": {
+    "es": [
+     "pastillas"
+    ]
+   },
+   "b3d": "pastillas"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "es": "QUÉMALO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "disco",
+     "texto": {
+      "es": "Calor"
+     },
+     "sub": {
+      "es": "al rojo en un circuito"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Ese roce convierte tu velocidad en calor, y en un circuito puede ponerse al rojo."
+   },
+   "destacar": {
+    "es": [
+     "calor,"
+    ]
+   },
+   "b3d": "calor"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "es": "LA ESCALA"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 580,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": "kJ",
+     "pie": {
+      "es": "EN UNA FRENADA"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "A cien por hora, una sola frenada suelta energía para hervir un hervidor entero."
+   },
+   "destacar": {
+    "es": [
+     "hervir"
+    ]
+   },
+   "b3d": "frena"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "es": "Acabas de construir un freno de disco, y en 1953 ayudó a Jaguar a ganar Le Mans frenando más tarde que nadie."
+   },
+   "destacar": {
+    "es": [
+     "disco,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

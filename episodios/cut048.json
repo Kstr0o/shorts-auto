@@ -1,0 +1,258 @@
+{
+ "n": 48,
+ "serie": "cut",
+ "idiomas": [
+  "en"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "en": "submarine"
+ },
+ "titulo": {
+  "en": "A 7,000-tonne submarine sinks on purpose, then floats back up 🌊"
+ },
+ "descripcion": {
+  "en": "A submarine dives by letting sea water into ballast tanks along its hull until it weighs more than the water it displaces, and dive planes at the stern tilt it down. To surface, compressed air stored at very high pressure is blown into the tanks and pushes the water out. At 300 m the sea presses on the hull with about 30 times normal air pressure.\n\n#Shorts #Engineering #HowItWorks #Submarine #Ocean"
+ },
+ "tags": {
+  "en": [
+   "how a submarine dives",
+   "ballast tanks",
+   "submarine surfacing",
+   "dive planes"
+  ]
+ },
+ "originalidad": "X-ray submarine at sea at night: ballast tanks flooding, dive planes, compressed air bottles blowing the tanks.",
+ "blender": {
+  "mecanismo": "submarino",
+  "motor": "tres",
+  "estilo": "rayosx",
+  "hora": "noche"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "7,000 T THAT SINKS"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "A seven-thousand-tonne steel hull floats like a ship, yet in one minute it can vanish under the waves."
+   },
+   "destacar": {
+    "en": [
+     "vanish"
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "en": "FLOOD IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "tanque_lastre0",
+     "texto": {
+      "en": "Ballast tank"
+     },
+     "sub": {
+      "en": "fills with sea water"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Vents open on top, and the ocean rushes into big ballast tanks along the hull."
+   },
+   "destacar": {
+    "en": [
+     "ballast"
+    ]
+   },
+   "b3d": "sumerge"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "en": "TILT IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "timon_p",
+     "texto": {
+      "en": "Dive plane"
+     },
+     "sub": {
+      "en": "tilts the nose down"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Small dive planes at the stern tilt, so the nose points down and it glides deeper."
+   },
+   "destacar": {
+    "en": [
+     "dive"
+    ]
+   },
+   "b3d": "timones"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "en": "STORE IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "botella_aire0",
+     "texto": {
+      "en": "Air bottle"
+     },
+     "sub": {
+      "en": "packed at high pressure"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "To come back, it carries bottles of air squeezed to hundreds of times normal pressure."
+   },
+   "destacar": {
+    "en": [
+     "bottles"
+    ]
+   },
+   "b3d": "funciona"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "en": "BLOW IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "agua_tanque0",
+     "texto": {
+      "en": "Sea water"
+     },
+     "sub": {
+      "en": "blown out the bottom"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Open them into the tanks, and that air blasts the sea water out, so it rises again."
+   },
+   "destacar": {
+    "en": [
+     "rises"
+    ]
+   },
+   "b3d": "emerge"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "en": "THE SCALE"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 300,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": "m",
+     "pie": {
+      "en": "30 TIMES THE PRESSURE"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "At three hundred metres down, the ocean squeezes the hull with thirty times the pressure you feel."
+   },
+   "destacar": {
+    "en": [
+     "thirty"
+    ]
+   },
+   "b3d": "de_cerca"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "You just built a submarine, and in 1864 the first one to sink a warship, the Hunley, was driven by seven men turning a crank."
+   },
+   "destacar": {
+    "en": [
+     "submarine,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

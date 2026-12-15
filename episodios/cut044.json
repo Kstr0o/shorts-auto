@@ -1,0 +1,259 @@
+{
+ "n": 44,
+ "serie": "cut",
+ "idiomas": [
+  "en"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "en": "differential"
+ },
+ "titulo": {
+  "en": "On every corner your two wheels travel different distances 🛞"
+ },
+ "descripcion": {
+  "en": "In a U-turn the outer wheel of a car with a track of about 1.5 m covers almost 5 m more than the inner one. The differential lets that happen: the pinion turns the ring gear, and spider gears inside its case let one side gear speed up while the other slows. Its weakness is that power escapes to a wheel with no grip, which is why some cars add a lock.\n\n#Shorts #Engineering #HowItWorks #Cars #Gears"
+ },
+ "tags": {
+  "en": [
+   "car differential",
+   "differential gears",
+   "why wheels turn at different speeds",
+   "spider gears"
+  ]
+ },
+ "originalidad": "X-ray differential on a city street at night: pinion, ring gear, spider gears, side gears, a U-turn with 5 m extra.",
+ "blender": {
+  "mecanismo": "diferencial",
+  "motor": "tres",
+  "estilo": "rayosx",
+  "escenario": "ciudad",
+  "hora": "noche"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "5 METRES MORE"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "In a U-turn, your outer tyre travels almost five metres more than the inner one, but one engine drives both."
+   },
+   "destacar": {
+    "en": [
+     "metres"
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "en": "TURN IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "pinon_dif",
+     "texto": {
+      "en": "Pinion"
+     },
+     "sub": {
+      "en": "turned by the driveshaft"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "The driveshaft spins a small pinion, which turns a big ring gear at a right angle."
+   },
+   "destacar": {
+    "en": [
+     "pinion,"
+    ]
+   },
+   "b3d": "pinon_corona"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "en": "SPLIT IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "satelite",
+     "texto": {
+      "en": "Spider gears"
+     },
+     "sub": {
+      "en": "free to spin"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "A solid axle would drag one tyre, so the ring carries little spider gears that are free to spin."
+   },
+   "destacar": {
+    "en": [
+     "spider"
+    ]
+   },
+   "b3d": "satelites"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "en": "LET IT SLIP"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "planetario_izq",
+     "texto": {
+      "en": "Side gear"
+     },
+     "sub": {
+      "en": "drives one wheel"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "In a corner they turn, so one side gear speeds up while the other slows down."
+   },
+   "destacar": {
+    "en": [
+     "side"
+    ]
+   },
+   "b3d": "curva"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "en": "THE CATCH"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "rueda_dif_der",
+     "texto": {
+      "en": "Wheel"
+     },
+     "sub": {
+      "en": "spinning on ice"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "The catch: if one wheel is on ice, the power escapes to it, so some cars add a lock."
+   },
+   "destacar": {
+    "en": [
+     "ice,"
+    ]
+   },
+   "b3d": "atascada"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "en": "THE SCALE"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 5,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": "m",
+     "pie": {
+      "en": "EXTRA IN A U-TURN"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "Almost five extra metres on every U-turn, and not a single scrape."
+   },
+   "destacar": {
+    "en": [
+     "five"
+    ]
+   },
+   "b3d": "de_cerca"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "You just built a differential, and historians think a Chinese south-pointing chariot used the same idea about 1,800 years ago."
+   },
+   "destacar": {
+    "en": [
+     "differential,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

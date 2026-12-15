@@ -1,0 +1,267 @@
+{
+ "id": "ysi232",
+ "formato": "vertical",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "misterio",
+ "titulo": {
+  "en": "What if the road to your house vanished under the sea twice a day? 🌊"
+ },
+ "descripcion": {
+  "en": "Holy Island (Lindisfarne), off the coast of England, is joined to the mainland by a causeway that the North Sea covers twice a day. Tide tables at both ends say when it is safe, yet every year some drivers get stranded, and there is a refuge box on stilts for people caught halfway.\n\n#Shorts #science #tides"
+ },
+ "tags": {
+  "en": [
+   "Holy Island causeway",
+   "Lindisfarne",
+   "tidal road",
+   "stranded by the tide"
+  ]
+ },
+ "originalidad": "Daily life on a tidal island: the road that disappears and the refuge box on stilts.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Your road disappears at 3pm.",
+   "The sea takes your road twice a day."
+  ]
+ },
+ "reparto": {
+  "TU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "DOC": {
+   "color": "#f2f2f2",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "peloColor": "#cfcfcf"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "costa",
+   "hora": "tarde",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "orilla",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Road under the sea"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "What if the road to your house vanished under the sea twice a day?"
+   }
+  },
+  {
+   "sitio": "costa",
+   "hora": "dia",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "palmera",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Holy Island",
+    "England"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "On Holy Island, in England, the tide covers the only road for hours."
+   }
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "acera",
+     "pose": "saludar",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Small village"
+   ],
+   "trafico": false,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "Just a small village lives there, with a castle and an old priory."
+   }
+  },
+  {
+   "sitio": "coche",
+   "hora": "dia",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "conductor",
+     "pose": "pensar",
+     "e": "serio",
+     "objeto": "papel"
+    }
+   ],
+   "etiquetas": [
+    "Safe crossing times"
+   ],
+   "parado": true,
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "Tide tables at both ends tell you exactly when it's safe to drive across."
+   }
+  },
+  {
+   "sitio": "coche",
+   "hora": "tarde",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "conductor",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Stuck!"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "Still, every year some drivers ignore them and get stuck in the rising water."
+   }
+  },
+  {
+   "sitio": "costa",
+   "hora": "noche",
+   "animo": "alerta",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "sombrilla",
+     "pose": "arriba",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Refuge box"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "Halfway along, there's a wooden refuge box on stilts for anyone trapped."
+   }
+  },
+  {
+   "sitio": "costa",
+   "hora": "noche",
+   "animo": "epico",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "orilla",
+     "pose": "saludar",
+     "e": "feliz",
+     "objeto": "linterna"
+    }
+   ],
+   "etiquetas": [
+    "Lifeboat",
+    "Helicopter"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "From there, rescuers send a lifeboat or even a helicopter."
+   }
+  },
+  {
+   "sitio": "costa",
+   "hora": "tarde",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "orilla",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Back under the sea"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "So islanders plan their whole day around the moment the sea takes the road back."
+   }
+  }
+ ]
+}

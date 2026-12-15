@@ -1,0 +1,268 @@
+{
+ "id": "ysi226",
+ "formato": "vertical",
+ "idiomas": [
+  "es"
+ ],
+ "tono_voz": "misterio",
+ "titulo": {
+  "es": "¿Y si te pusieran el dedo gordo del pie en la mano? 🦶"
+ },
+ "descripcion": {
+  "es": "Cuando se pierde el pulgar, la mano pierde buena parte de su función. La transferencia de un dedo del pie a la mano une hueso, tendones, nervios y arterias de un milímetro con microscopio. El primer trasplante de un dedo del pie a la mano se hizo en China en 1966.\n\n#Shorts #curiosidades #medicina"
+ },
+ "tags": {
+  "es": [
+   "dedo del pie a la mano",
+   "trasplante de dedo",
+   "microcirugía",
+   "pulgar"
+  ]
+ },
+ "originalidad": "La microcirugía que convierte el dedo gordo del pie en pulgar, contada paso a paso.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Tu pulgar nuevo viene del pie.",
+   "Te mudan un dedo del pie a la mano."
+  ]
+ },
+ "reparto": {
+  "TU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "DOC": {
+   "color": "#f2f2f2",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "peloColor": "#cfcfcf"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "cama",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Pie → mano"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "¿Y si te pusieran el dedo gordo del pie en la mano?"
+   }
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "encimera",
+     "pose": "llevar",
+     "e": "triste",
+     "objeto": "taza"
+    }
+   ],
+   "etiquetas": [
+    "Sin pulgar",
+    "−50 %"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Sin el pulgar, tu mano pierde casi la mitad de lo que hace."
+   }
+  },
+  {
+   "sitio": "consulta",
+   "hora": "dia",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "camilla",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Dedo gordo",
+    "→ pulgar"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Así que hay cirujanos que mueven el dedo gordo del pie al sitio del pulgar."
+   }
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Arterias de 1 mm"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Unen hueso, tendones y arterias de un milímetro, con microscopio."
+   }
+  },
+  {
+   "sitio": "hospital",
+   "hora": "madrugada",
+   "animo": "sueno",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "etiquetas": [
+    "+6 horas"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "La operación puede pasar de seis horas."
+   }
+  },
+  {
+   "sitio": "clase",
+   "hora": "dia",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "pizarra",
+     "pose": "senalar",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "China",
+    "1966"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "El primero se hizo en China en mil novecientos sesenta y seis."
+   }
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "dia",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "mesa",
+     "pose": "teclear",
+     "e": "feliz",
+     "objeto": "libro"
+    }
+   ],
+   "etiquetas": [
+    "Pinza",
+    "Escribe"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Con meses de ejercicios, aprende a pinzar, a escribir y a abrochar botones."
+   }
+  },
+  {
+   "sitio": "parque",
+   "hora": "dia",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "camino",
+     "pose": "andar",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "4 dedos en el pie",
+    "👍"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Y tu pie se apaña con cuatro, mientras su dedo gordo trabaja ahora en tu mano."
+   }
+  }
+ ]
+}

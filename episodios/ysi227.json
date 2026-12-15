@@ -1,0 +1,415 @@
+{
+ "n": 227,
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "asombro",
+ "titulo": {
+  "es": "¿Y si vivieras con dos corazones latiendo a la vez? ❤️"
+ },
+ "descripcion": {
+  "es": "En el trasplante heterotópico no se quita el corazón enfermo: el del donante se conecta a su lado y los dos laten a la vez, cada uno a su ritmo. Christiaan Barnard hizo el primero en 1974. Hoy se usa muy poco, pero hay pacientes cuyo corazón se recuperó y pudieron volver a vivir con uno.\n\n#Shorts #curiosidades #medicina"
+ },
+ "tags": {
+  "es": [
+   "dos corazones",
+   "trasplante heterotópico",
+   "corazón a cuestas",
+   "Christiaan Barnard"
+  ]
+ },
+ "originalidad": "El trasplante en el que te dejan tu corazón y te ponen otro al lado: dos latidos en el mismo pecho.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Tu pecho tiene dos latidos.",
+   "Un corazón nuevo sin quitar el viejo."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "❤️",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "❤️",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "DOS LATIDOS"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si vivieras con dos corazones latiendo a la vez?"
+   },
+   "destacar": {
+    "es": [
+     "dos",
+     "latiendo"
+    ]
+   },
+   "dibujo": "El prota con dos corazones latiendo en el pecho."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🫀",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "📋",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "Existe: es el trasplante heterotópico."
+   },
+   "destacar": {
+    "es": [
+     "Existe:",
+     "heterotópico."
+    ]
+   },
+   "dibujo": "El médico señala un dibujo con dos corazones."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "tripa",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🫀",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🫀",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "es": "En vez de quitarte tu corazón enfermo, te dejan el tuyo y conectan el nuevo a su lado."
+   },
+   "destacar": {
+    "es": [
+     "enfermo,",
+     "lado."
+    ]
+   },
+   "dibujo": "Dos corazones uno junto al otro, unidos por tubos."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 330,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "❤️",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "❤️",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "🩸",
+     "x": 680,
+     "y": 760,
+     "tam": 120,
+     "anim": "flota"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿TE IMAGINAS?"
+     },
+     "y": 1540,
+     "tam": 56,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Los dos laten, cada uno a su ritmo, y se reparten el trabajo de mover la sangre."
+   },
+   "destacar": {
+    "es": [
+     "ritmo,",
+     "sangre."
+    ]
+   },
+   "dibujo": "Dos corazones laten a distinto ritmo y mueven gotas de sangre."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "📈",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "🥁",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "es": "En el electro salen dos latidos mezclados, como dos tambores."
+   },
+   "destacar": {
+    "es": [
+     "electro",
+     "tambores."
+    ]
+   },
+   "dibujo": "La pantalla del electro con dos líneas de latido cruzadas."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "clase",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🇿🇦",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "📅",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "El primero lo hizo Christiaan Barnard, en Sudáfrica, en mil novecientos setenta y cuatro."
+   },
+   "destacar": {
+    "es": [
+     "Barnard,",
+     "Sudáfrica,"
+    ]
+   },
+   "dibujo": "En la pizarra: Barnard, Sudáfrica, 1974."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "dormitorio",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "🫀",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "💤",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "es": "Se usa cuando tu corazón aún puede recuperarse con descanso."
+   },
+   "destacar": {
+    "es": [
+     "corazón",
+     "descanso."
+    ]
+   },
+   "dibujo": "El prota descansa en la cama y su corazón late tranquilo."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "❤️",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "es": "Y si se recupera, a veces quitan el prestado, y vuelves a vivir con uno."
+   },
+   "destacar": {
+    "es": [
+     "prestado,",
+     "uno."
+    ]
+   },
+   "dibujo": "El prota sale del hospital al parque con un solo corazón."
+  }
+ ]
+}

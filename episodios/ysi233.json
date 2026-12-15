@@ -1,0 +1,423 @@
+{
+ "n": 233,
+ "serie": "ysi",
+ "idiomas": [
+  "en"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "curioso",
+ "titulo": {
+  "en": "What if every flight changed the time on your watch? ⏱️"
+ },
+ "descripcion": {
+  "en": "In 1971, Joseph Hafele and Richard Keating flew four atomic clocks around the world on ordinary passenger flights, once eastward and once westward, and compared them with clocks left at the US Naval Observatory. Eastward they lost about 59 nanoseconds and westward they gained about 273, as relativity predicted.\n\n#Shorts #science #physics"
+ },
+ "tags": {
+  "en": [
+   "Hafele-Keating",
+   "atomic clocks on planes",
+   "time dilation",
+   "relativity"
+  ]
+ },
+ "originalidad": "The 1971 Hafele-Keating experiment told as a trip with clocks in passenger seats.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Your watch is wrong after every flight.",
+   "They flew clocks around the world."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "oficina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "mira_mano",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "⌚",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "✈️",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "flota"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "CLOCKS ON A PLANE"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "What if every flight changed the time on your watch?"
+   },
+   "destacar": {
+    "en": [
+     "flight",
+     "watch?"
+    ]
+   },
+   "dibujo": "You on a plane staring at your watch."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "oficina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "⏰",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "✈️",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "en": "In 1971, two scientists flew four atomic clocks around the world on normal passenger planes."
+   },
+   "destacar": {
+    "en": [
+     "atomic",
+     "passenger"
+    ]
+   },
+   "dibujo": "Two scientists carry clocks onto a passenger plane."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 330,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "➡️",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "⬅️",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "⏰",
+     "x": 680,
+     "y": 760,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "en": "One trip went east, one went west, and matching clocks stayed on the ground."
+   },
+   "destacar": {
+    "en": [
+     "east,",
+     "ground."
+    ]
+   },
+   "dibujo": "A map with one plane flying east and one flying west."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "⏰",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "tiembla"
+    },
+    {
+     "t": "objeto",
+     "e": "❗",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "GUESS BY HOW MUCH"
+     },
+     "y": 1540,
+     "tam": 56,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "en": "When they landed, the clocks no longer matched."
+   },
+   "destacar": {
+    "en": [
+     "landed,",
+     "matched."
+    ]
+   },
+   "dibujo": "Two clocks side by side showing different times."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "➖",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "⏱️",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "en": "Flying east, they had lost about fifty-nine billionths of a second."
+   },
+   "destacar": {
+    "en": [
+     "east,",
+     "fifty-nine"
+    ]
+   },
+   "dibujo": "A counter goes down by 59."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "➕",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "⏱️",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "en": "Flying west, they had gained about two hundred and seventy-three."
+   },
+   "destacar": {
+    "en": [
+     "west,",
+     "seventy-three."
+    ]
+   },
+   "dibujo": "A counter goes up by 273."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "clase",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "🧠",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "🌍",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "gira"
+    }
+   ],
+   "texto": {
+    "en": "Speed slows time down, and weaker gravity up high speeds it up, just as Einstein said."
+   },
+   "destacar": {
+    "en": [
+     "Speed",
+     "Einstein"
+    ]
+   },
+   "dibujo": "A chalkboard with Einstein's name, a plane and the Earth."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "oficina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "mira_mano",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "⌚",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "✈️",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "en": "So your watch really drifts on every flight, just far too little to ever notice."
+   },
+   "destacar": {
+    "en": [
+     "drifts",
+     "notice."
+    ]
+   },
+   "dibujo": "You look at your watch again after landing and shrug."
+  }
+ ]
+}

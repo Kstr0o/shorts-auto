@@ -1,0 +1,261 @@
+{
+ "id": "ysi224",
+ "formato": "vertical",
+ "idiomas": [
+  "es"
+ ],
+ "tono_voz": "misterio",
+ "titulo": {
+  "es": "¿Y si te quedaras encerrado 41 horas en un ascensor? 🛗"
+ },
+ "descripcion": {
+  "es": "En octubre de 1999, Nicholas White se quedó atrapado 41 horas en un ascensor de un edificio de oficinas de Nueva York, de viernes por la noche a domingo por la tarde. La cámara del ascensor lo grabó todo.\n\n#Shorts #curiosidades #historiasreales"
+ },
+ "tags": {
+  "es": [
+   "Nicholas White",
+   "atrapado en un ascensor",
+   "41 horas",
+   "ascensor"
+  ]
+ },
+ "originalidad": "Las 41 horas de Nicholas White contadas desde dentro del ascensor, con lo que hizo cada día.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Tu ascensor se para entre dos plantas.",
+   "Nadie contesta a la alarma."
+  ]
+ },
+ "reparto": {
+  "TU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "DOC": {
+   "color": "#f2f2f2",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "peloColor": "#cfcfcf"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "ascensor",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "centro",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "41 horas"
+   ],
+   "planta": 13,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "¿Y si te quedaras encerrado cuarenta y una horas en un ascensor?"
+   }
+  },
+  {
+   "sitio": "ciudad",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [],
+   "etiquetas": [
+    "Nueva York",
+    "1999"
+   ],
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "ventana"
+    }
+   ],
+   "texto": {
+    "es": "Le pasó a Nicholas White, en Nueva York, en mil novecientos noventa y nueve."
+   }
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "noche",
+   "animo": "alerta",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "botones",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Parado entre plantas"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Un viernes por la noche bajó a fumar, y el ascensor se paró entre dos plantas."
+   }
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "botones",
+     "pose": "senalar",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Alarma",
+    "Sin respuesta"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Pulsó la alarma. Gritó por el interfono. Nadie contestó."
+   }
+  },
+  {
+   "sitio": "oficina",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "pasillo",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "Edificio vacío"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Era fin de semana y nadie miró la cámara."
+   }
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "madrugada",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "esquina",
+     "pose": "caido",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "Sin agua",
+    "Sin comida"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Sin agua ni comida, durmió en el suelo."
+   }
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "sofa",
+     "pose": "movil",
+     "e": "preocupado",
+     "objeto": "movil"
+    }
+   ],
+   "etiquetas": [
+    "Grabado",
+    "Visto en todo el mundo"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "La cámara lo grabó todo, y ese vídeo dio la vuelta al mundo."
+   }
+  },
+  {
+   "sitio": "ascensor",
+   "hora": "tarde",
+   "animo": "alerta",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "centro",
+     "pose": "andar",
+     "e": "mueca"
+    }
+   ],
+   "etiquetas": [
+    "Domingo",
+    "41 horas"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Lo sacaron el domingo por la tarde, cuarenta y una horas después."
+   }
+  }
+ ]
+}

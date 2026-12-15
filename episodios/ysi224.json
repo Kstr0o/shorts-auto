@@ -1,0 +1,400 @@
+{
+ "n": 224,
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "tension",
+ "titulo": {
+  "es": "¿Y si te quedaras encerrado 41 horas en un ascensor? 🛗"
+ },
+ "descripcion": {
+  "es": "En octubre de 1999, Nicholas White se quedó atrapado 41 horas en un ascensor de un edificio de oficinas de Nueva York, de viernes por la noche a domingo por la tarde. La cámara del ascensor lo grabó todo.\n\n#Shorts #curiosidades #historiasreales"
+ },
+ "tags": {
+  "es": [
+   "Nicholas White",
+   "atrapado en un ascensor",
+   "41 horas",
+   "ascensor"
+  ]
+ },
+ "originalidad": "Las 41 horas de Nicholas White contadas desde dentro del ascensor, con lo que hizo cada día.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Tu ascensor se para entre dos plantas.",
+   "Nadie contesta a la alarma."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "oficina",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🛗",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "tiembla"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "VIERNES 23:00"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si te quedaras encerrado cuarenta y una horas en un ascensor?"
+   },
+   "destacar": {
+    "es": [
+     "encerrado",
+     "ascensor?"
+    ]
+   },
+   "dibujo": "El prota dentro de un ascensor parado, con las manos en la cabeza."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🏙️",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "Le pasó a Nicholas White, en Nueva York, en mil novecientos noventa y nueve."
+   },
+   "destacar": {
+    "es": [
+     "Nicholas",
+     "Nueva"
+    ]
+   },
+   "dibujo": "Un edificio de oficinas de Nueva York de noche."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "oficina",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🛗",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "tiembla"
+    },
+    {
+     "t": "objeto",
+     "e": "🚬",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "Un viernes por la noche bajó a fumar, y el ascensor se paró entre dos plantas."
+   },
+   "destacar": {
+    "es": [
+     "viernes",
+     "paró"
+    ]
+   },
+   "dibujo": "El prota entra al ascensor y este frena de golpe."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "oficina",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🔔",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "tiembla"
+    },
+    {
+     "t": "objeto",
+     "e": "📞",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿QUÉ HARÍAS TÚ?"
+     },
+     "y": 1540,
+     "tam": 56,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Pulsó la alarma. Gritó por el interfono. Nadie contestó."
+   },
+   "destacar": {
+    "es": [
+     "alarma.",
+     "Nadie"
+    ]
+   },
+   "dibujo": "El prota aprieta el botón de alarma una y otra vez."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "oficina",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "abajo",
+     "cara": "triste"
+    },
+    {
+     "t": "objeto",
+     "e": "📹",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "🪑",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "Era fin de semana y nadie miró la cámara."
+   },
+   "destacar": {
+    "es": [
+     "semana",
+     "cámara."
+    ]
+   },
+   "dibujo": "Una oficina vacía de noche y una pantalla de vigilancia que nadie mira."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "oficina",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "tripa",
+     "cara": "triste"
+    },
+    {
+     "t": "objeto",
+     "e": "💧",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "tiembla"
+    },
+    {
+     "t": "objeto",
+     "e": "💤",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "es": "Sin agua ni comida, durmió en el suelo."
+   },
+   "destacar": {
+    "es": [
+     "agua",
+     "suelo."
+    ]
+   },
+   "dibujo": "El prota tumbado en el suelo del ascensor, con un reloj que gira."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "oficina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sorpresa",
+     "lleva": "📱"
+    },
+    {
+     "t": "objeto",
+     "e": "📹",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "🌍",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "gira"
+    }
+   ],
+   "texto": {
+    "es": "La cámara lo grabó todo, y ese vídeo dio la vuelta al mundo."
+   },
+   "destacar": {
+    "es": [
+     "cámara",
+     "mundo."
+    ]
+   },
+   "dibujo": "El vídeo de la cámara del ascensor se ve en un móvil."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "oficina",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🛗",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "⏰",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "es": "Lo sacaron el domingo por la tarde, cuarenta y una horas después."
+   },
+   "destacar": {
+    "es": [
+     "domingo",
+     "cuarenta"
+    ]
+   },
+   "dibujo": "Las puertas del ascensor se abren y el prota sale aturdido."
+  }
+ ]
+}

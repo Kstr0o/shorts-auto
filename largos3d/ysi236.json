@@ -1,0 +1,262 @@
+{
+ "id": "ysi236",
+ "formato": "vertical",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "misterio",
+ "titulo": {
+  "en": "What if doctors grew you a new ear inside your arm? 👂"
+ },
+ "descripcion": {
+  "en": "In 2018, US Army plastic surgeons in El Paso rebuilt an ear for Private Shamika Burrage, who had lost hers in a car crash: they carved cartilage from her ribs into an ear, grew it under the skin of her forearm so it gained new blood vessels, and then moved it to her head.\n\n#Shorts #science #medicine"
+ },
+ "tags": {
+  "en": [
+   "ear grown on arm",
+   "Shamika Burrage",
+   "ear reconstruction",
+   "forearm ear"
+  ]
+ },
+ "originalidad": "The ear carved from rib cartilage and grown under a soldier's forearm skin, step by step.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Your new ear grows on your arm.",
+   "Doctors grew an ear under the skin."
+  ]
+ },
+ "reparto": {
+  "TU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "DOC": {
+   "color": "#f2f2f2",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "peloColor": "#cfcfcf"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "cama",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Ear in arm?"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "What if doctors grew you a new ear inside your arm?"
+   }
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "Car crash",
+    "2018"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "In 2018, army surgeons did it for a soldier who lost her ear in a car crash."
+   }
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "mesa",
+     "pose": "llevar",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Rib cartilage"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "They took cartilage from her ribs and carved it into the shape of an ear."
+   }
+  },
+  {
+   "sitio": "consulta",
+   "hora": "dia",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "camilla",
+     "pose": "sentado",
+     "e": "mueca"
+    }
+   ],
+   "etiquetas": [
+    "Under the skin"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "Then they slid it under the skin of her forearm."
+   }
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "sueno",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "etiquetas": [
+    "Months of growing"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "For months, her arm fed the new ear with blood and grew skin over it."
+   }
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "etiquetas": [
+    "Arm → head"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "Then surgeons moved it, with its own blood vessels, to the side of her head."
+   }
+  },
+  {
+   "sitio": "bano",
+   "hora": "dia",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "espejo",
+     "pose": "pensar",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Feeling back"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "Slowly, feeling came back into her new ear."
+   }
+  },
+  {
+   "sitio": "parque",
+   "hora": "dia",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "camino",
+     "pose": "saludar",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Grown in an arm"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "So the ear she wears today first grew up inside her arm."
+   }
+  }
+ ]
+}

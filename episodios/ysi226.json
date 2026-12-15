@@ -1,0 +1,416 @@
+{
+ "n": 226,
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "curioso",
+ "titulo": {
+  "es": "¿Y si te pusieran el dedo gordo del pie en la mano? 🦶"
+ },
+ "descripcion": {
+  "es": "Cuando se pierde el pulgar, la mano pierde buena parte de su función. La transferencia de un dedo del pie a la mano une hueso, tendones, nervios y arterias de un milímetro con microscopio. El primer trasplante de un dedo del pie a la mano se hizo en China en 1966.\n\n#Shorts #curiosidades #medicina"
+ },
+ "tags": {
+  "es": [
+   "dedo del pie a la mano",
+   "trasplante de dedo",
+   "microcirugía",
+   "pulgar"
+  ]
+ },
+ "originalidad": "La microcirugía que convierte el dedo gordo del pie en pulgar, contada paso a paso.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Tu pulgar nuevo viene del pie.",
+   "Te mudan un dedo del pie a la mano."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "mira_mano",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🦶",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "✋",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "bote"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "DE PIE A MANO"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "¿Y si te pusieran el dedo gordo del pie en la mano?"
+   },
+   "destacar": {
+    "es": [
+     "dedo",
+     "mano?"
+    ]
+   },
+   "dibujo": "El prota se mira la mano y el pie a la vez."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "cocina",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "triste"
+    },
+    {
+     "t": "objeto",
+     "e": "✋",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "tiembla"
+    },
+    {
+     "t": "objeto",
+     "e": "🥤",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "tiembla"
+    }
+   ],
+   "texto": {
+    "es": "Sin el pulgar, tu mano pierde casi la mitad de lo que hace."
+   },
+   "destacar": {
+    "es": [
+     "pulgar,",
+     "mitad"
+    ]
+   },
+   "dibujo": "El prota intenta coger un vaso sin pulgar y se le escapa."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🦶",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "✋",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "Así que hay cirujanos que mueven el dedo gordo del pie al sitio del pulgar."
+   },
+   "destacar": {
+    "es": [
+     "cirujanos",
+     "pulgar."
+    ]
+   },
+   "dibujo": "Un cirujano señala el pie y luego la mano del prota en la camilla."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "laboratorio",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 330,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🔬",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "🦴",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🩸",
+     "x": 680,
+     "y": 760,
+     "tam": 120,
+     "anim": "bote"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "¿LO HARÍAS?"
+     },
+     "y": 1540,
+     "tam": 56,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "es": "Unen hueso, tendones y arterias de un milímetro, con microscopio."
+   },
+   "destacar": {
+    "es": [
+     "arterias",
+     "microscopio."
+    ]
+   },
+   "dibujo": "Un microscopio sobre la mano, con hilos finos uniendo venas."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "hospital",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "⏱️",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "gira"
+    }
+   ],
+   "texto": {
+    "es": "La operación puede pasar de seis horas."
+   },
+   "destacar": {
+    "es": [
+     "operación",
+     "seis"
+    ]
+   },
+   "dibujo": "El reloj del quirófano corre mientras el prota duerme."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "clase",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "🇨🇳",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "📅",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "es": "El primero se hizo en China en mil novecientos sesenta y seis."
+   },
+   "destacar": {
+    "es": [
+     "China",
+     "sesenta"
+    ]
+   },
+   "dibujo": "En la pizarra de clase: China, 1966."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "salon",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "sonrie",
+     "lleva": "✏️"
+    },
+    {
+     "t": "objeto",
+     "e": "🧷",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "✍️",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "es": "Con meses de ejercicios, aprende a pinzar, a escribir y a abrochar botones."
+   },
+   "destacar": {
+    "es": [
+     "pinzar,",
+     "botones."
+    ]
+   },
+   "dibujo": "El prota escribe con su pulgar nuevo y se abrocha la camisa."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "parque",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "saluda",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "🦶",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "👍",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "es": "Y tu pie se apaña con cuatro, mientras su dedo gordo trabaja ahora en tu mano."
+   },
+   "destacar": {
+    "es": [
+     "cuatro,",
+     "mano."
+    ]
+   },
+   "dibujo": "El prota camina por el parque y levanta el pulgar."
+  }
+ ]
+}

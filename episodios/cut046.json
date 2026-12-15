@@ -1,0 +1,259 @@
+{
+ "n": 46,
+ "serie": "cut",
+ "idiomas": [
+  "en"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "en": "disc brake"
+ },
+ "titulo": {
+  "en": "Stopping from 100 km/h turns your brake disc into a heater 🔥"
+ },
+ "descripcion": {
+  "en": "A disc brake turns speed into heat. Brake fluid pushes a piston in the caliper, the piston clamps two pads against a steel disc that spins with the wheel, and the friction heats the disc. One stop from 100 km/h in a 1.5-tonne car releases about 580 kJ, roughly what it takes to boil a full kettle, and on a race track the discs can glow red.\n\n#Shorts #Engineering #HowItWorks #Cars #Brakes"
+ },
+ "tags": {
+  "en": [
+   "disc brake",
+   "how car brakes work",
+   "brake pads",
+   "brake caliper"
+  ]
+ },
+ "originalidad": "X-ray disc brake in a garage at sunset: spinning disc, fluid, piston, pads, heat of one stop from 100 km/h.",
+ "blender": {
+  "mecanismo": "freno_disco",
+  "motor": "tres",
+  "estilo": "rayosx",
+  "escenario": "taller",
+  "hora": "atardecer"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "100 KM/H TO ZERO"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "You slam the brakes at a hundred kilometres an hour, and your car must lose all that speed in three seconds."
+   },
+   "destacar": {
+    "en": [
+     "slam"
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "en": "SPIN IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "disco",
+     "texto": {
+      "en": "Disc"
+     },
+     "sub": {
+      "en": "spins with the wheel"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Bolted to each wheel is a steel disc that spins with it."
+   },
+   "destacar": {
+    "en": [
+     "disc"
+    ]
+   },
+   "b3d": "funciona"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "en": "PUSH IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "piston_freno",
+     "texto": {
+      "en": "Piston"
+     },
+     "sub": {
+      "en": "pushed by brake fluid"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "Your foot pushes fluid down a hose, and that fluid shoves a piston."
+   },
+   "destacar": {
+    "en": [
+     "piston."
+    ]
+   },
+   "b3d": "piston"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "en": "PINCH IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "pastilla_ext",
+     "texto": {
+      "en": "Pads"
+     },
+     "sub": {
+      "en": "grip both faces"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "The piston clamps two pads against both faces of the disc, like fingers pinching a coin."
+   },
+   "destacar": {
+    "en": [
+     "pads"
+    ]
+   },
+   "b3d": "pastillas"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "en": "BURN IT"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "disco",
+     "texto": {
+      "en": "Heat"
+     },
+     "sub": {
+      "en": "can glow red on a track"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "en": "That friction turns your speed into heat, and on a race track it can glow red."
+   },
+   "destacar": {
+    "en": [
+     "heat,"
+    ]
+   },
+   "b3d": "calor"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "en": "THE SCALE"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 580,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": "kJ",
+     "pie": {
+      "en": "IN ONE STOP"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "At a hundred kilometres an hour, one stop dumps enough energy to boil a full kettle."
+   },
+   "destacar": {
+    "en": [
+     "kettle."
+    ]
+   },
+   "b3d": "frena"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "en": "You just built a disc brake, and in 1953 it helped Jaguar win Le Mans by braking later than everyone else."
+   },
+   "destacar": {
+    "en": [
+     "brake,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

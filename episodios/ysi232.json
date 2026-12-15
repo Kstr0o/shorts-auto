@@ -1,0 +1,415 @@
+{
+ "n": 232,
+ "serie": "ysi",
+ "idiomas": [
+  "en"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "misterio",
+ "titulo": {
+  "en": "What if the road to your house vanished under the sea twice a day? 🌊"
+ },
+ "descripcion": {
+  "en": "Holy Island (Lindisfarne), off the coast of England, is joined to the mainland by a causeway that the North Sea covers twice a day. Tide tables at both ends say when it is safe, yet every year some drivers get stranded, and there is a refuge box on stilts for people caught halfway.\n\n#Shorts #science #tides"
+ },
+ "tags": {
+  "en": [
+   "Holy Island causeway",
+   "Lindisfarne",
+   "tidal road",
+   "stranded by the tide"
+  ]
+ },
+ "originalidad": "Daily life on a tidal island: the road that disappears and the refuge box on stilts.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Your road disappears at 3pm.",
+   "The sea takes your road twice a day."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🌊",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "tiembla"
+    },
+    {
+     "t": "objeto",
+     "e": "🛣️",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "ROAD GONE AT 3PM"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "What if the road to your house vanished under the sea twice a day?"
+   },
+   "destacar": {
+    "en": [
+     "road",
+     "twice"
+    ]
+   },
+   "dibujo": "You on the beach watching the sea cover the road."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🏝️",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🌊",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "en": "On Holy Island, in England, the tide covers the only road for hours."
+   },
+   "destacar": {
+    "en": [
+     "Holy",
+     "hours."
+    ]
+   },
+   "dibujo": "You point at a small island with a castle across the water."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "saluda",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "🏰",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🏘️",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "en": "Just a small village lives there, with a castle and an old priory."
+   },
+   "destacar": {
+    "en": [
+     "village",
+     "castle"
+    ]
+   },
+   "dibujo": "You wave on the little island street with a castle behind."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "📋",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🕒",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "WOULD YOU RISK IT?"
+     },
+     "y": 1540,
+     "tam": 56,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "en": "Tide tables at both ends tell you exactly when it's safe to drive across."
+   },
+   "destacar": {
+    "en": [
+     "Tide",
+     "safe"
+    ]
+   },
+   "dibujo": "You read the tide timetable sign before driving."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🚗",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "tiembla"
+    },
+    {
+     "t": "objeto",
+     "e": "💧",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "en": "Still, every year some drivers ignore them and get stuck in the rising water."
+   },
+   "destacar": {
+    "en": [
+     "ignore",
+     "rising"
+    ]
+   },
+   "dibujo": "A car stuck in water up to its doors."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🛖",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🌊",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "en": "Halfway along, there's a wooden refuge box on stilts for anyone trapped."
+   },
+   "destacar": {
+    "en": [
+     "refuge",
+     "stilts"
+    ]
+   },
+   "dibujo": "A small hut on tall legs above the sea."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "saluda",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🚤",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "🚁",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "en": "From there, rescuers send a lifeboat or even a helicopter."
+   },
+   "destacar": {
+    "en": [
+     "lifeboat",
+     "helicopter."
+    ]
+   },
+   "dibujo": "A lifeboat and a helicopter come for you at night."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🕒",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "🌊",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "tiembla"
+    }
+   ],
+   "texto": {
+    "en": "So islanders plan their whole day around the moment the sea takes the road back."
+   },
+   "destacar": {
+    "en": [
+     "plan",
+     "road"
+    ]
+   },
+   "dibujo": "You check your watch as the sea starts to cover the road again."
+  }
+ ]
+}

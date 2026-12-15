@@ -1,0 +1,407 @@
+{
+ "n": 235,
+ "serie": "ysi",
+ "idiomas": [
+  "en"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "asombro",
+ "titulo": {
+  "en": "What if a wave of sea foam swallowed your street? 🫧"
+ },
+ "descripcion": {
+  "en": "Sea foam forms when storms churn sea water full of proteins and fats from dead algae and plants: they trap air like soap. In 2007 in Yamba, Australia, foam piled up metres high over the beach and nearby buildings. It is usually harmless, but it can hide rocks, holes and pollution.\n\n#Shorts #science #ocean"
+ },
+ "tags": {
+  "en": [
+   "sea foam",
+   "Yamba sea foam",
+   "foam storm",
+   "ocean foam"
+  ]
+ },
+ "originalidad": "Why storms turn the sea into soap-like foam, from the Yamba 2007 event to foam rolling into streets.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Your street fills with foam.",
+   "The sea turned into soap."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🫧",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "🌊",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "tiembla"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "THE SEA BECAME SOAP"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "What if a wave of sea foam swallowed your street?"
+   },
+   "destacar": {
+    "en": [
+     "foam",
+     "street?"
+    ]
+   },
+   "dibujo": "A wall of white foam rolls up your street."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🫧",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "🇦🇺",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "en": "In 2007, in Yamba, Australia, foam piled up so high it buried the beach."
+   },
+   "destacar": {
+    "en": [
+     "Yamba,",
+     "buried"
+    ]
+   },
+   "dibujo": "A beach covered in foam metres high."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🦠",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "late"
+    },
+    {
+     "t": "objeto",
+     "e": "💧",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "en": "It starts in the sea, where dead algae leave proteins and fats in the water."
+   },
+   "destacar": {
+    "en": [
+     "algae",
+     "fats"
+    ]
+   },
+   "dibujo": "Tiny green algae floating in sea water."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "💧",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "tiembla"
+    },
+    {
+     "t": "objeto",
+     "e": "🫧",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "WOULD YOU JUMP IN?"
+     },
+     "y": 1540,
+     "tam": 56,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "en": "When a storm whips the waves, that water traps air like soap in a bath."
+   },
+   "destacar": {
+    "en": [
+     "storm",
+     "soap"
+    ]
+   },
+   "dibujo": "Stormy waves whipping up bubbles."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🫧",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "💨",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "en": "The bubbles stack up, and the wind pushes them onto the shore."
+   },
+   "destacar": {
+    "en": [
+     "stack",
+     "shore."
+    ]
+   },
+   "dibujo": "Wind blowing piles of foam onto the beach."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🚗",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🫧",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "en": "In some towns it rolls into the streets and hides cars up to the windows."
+   },
+   "destacar": {
+    "en": [
+     "streets",
+     "windows."
+    ]
+   },
+   "dibujo": "A parked car half buried in foam."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🪨",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "⚠️",
+     "x": 880,
+     "y": 1100,
+     "tam": 120,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "en": "It's usually harmless, but it can hide rocks, holes and even pollution."
+   },
+   "destacar": {
+    "en": [
+     "harmless,",
+     "pollution."
+    ]
+   },
+   "dibujo": "A warning sign next to a rock hidden under foam."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "saluda",
+     "cara": "sonrie"
+    },
+    {
+     "t": "objeto",
+     "e": "🫧",
+     "x": 780,
+     "y": 900,
+     "tam": 150,
+     "anim": "flota"
+    }
+   ],
+   "texto": {
+    "en": "Then the storm calms down, and your foam wave quietly pops away."
+   },
+   "destacar": {
+    "en": [
+     "calms",
+     "pops"
+    ]
+   },
+   "dibujo": "The last bubbles float away from your street."
+  }
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "n": 45,
+ "serie": "cut",
+ "idiomas": [
+  "es"
+ ],
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "calma",
+ "nombre": {
+  "es": "diferencial"
+ },
+ "titulo": {
+  "es": "En cada curva tus dos ruedas recorren distancias distintas 🛞"
+ },
+ "descripcion": {
+  "es": "En un cambio de sentido, la rueda exterior de un coche con un ancho de vía de 1,5 m recorre casi 5 m más que la interior. El diferencial lo permite: el piñón mueve la corona, y los satélites de su caja dejan que un planetario acelere mientras el otro frena. Su punto débil es que la fuerza se escapa a la rueda que no agarra, y por eso algunos coches llevan bloqueo.\n\n#Shorts #Ingenieria #ComoFunciona #Coches #Engranajes"
+ },
+ "tags": {
+  "es": [
+   "diferencial del coche",
+   "engranajes del diferencial",
+   "por qué las ruedas giran distinto",
+   "satélites"
+  ]
+ },
+ "originalidad": "X-ray differential on a city street at night: pinion, ring gear, spider gears, side gears, a U-turn with 5 m extra. (version en espanol de cut044)",
+ "blender": {
+  "mecanismo": "diferencial",
+  "motor": "tres",
+  "estilo": "rayosx",
+  "escenario": "ciudad",
+  "hora": "noche"
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "cartel",
+     "texto": {
+      "es": "5 METROS DE MÁS"
+     },
+     "y": 330,
+     "tam": 72,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Al cambiar de sentido, tu neumático de fuera recorre casi cinco metros más que el de dentro, con un solo motor."
+   },
+   "destacar": {
+    "es": [
+     "metros"
+    ]
+   },
+   "b3d": "general"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 1,
+     "de": 5,
+     "texto": {
+      "es": "GÍRALO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "pinon_dif",
+     "texto": {
+      "es": "Piñón"
+     },
+     "sub": {
+      "es": "lo mueve la transmisión"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "El eje de transmisión hace girar un piñón pequeño, que mueve una gran corona en ángulo recto."
+   },
+   "destacar": {
+    "es": [
+     "piñón"
+    ]
+   },
+   "b3d": "pinon_corona"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 2,
+     "de": 5,
+     "texto": {
+      "es": "DIVÍDELO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "satelite",
+     "texto": {
+      "es": "Satélites"
+     },
+     "sub": {
+      "es": "giran libres"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "Un eje rígido arrastraría un lado, así que la corona lleva satélites, engranajes que giran libres."
+   },
+   "destacar": {
+    "es": [
+     "satélites,"
+    ]
+   },
+   "b3d": "satelites"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 3,
+     "de": 5,
+     "texto": {
+      "es": "DÉJALO PATINAR"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "planetario_izq",
+     "texto": {
+      "es": "Planetario"
+     },
+     "sub": {
+      "es": "mueve una rueda"
+     },
+     "lado": "der",
+     "y": 470,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "En la curva giran, y un planetario acelera mientras el otro frena."
+   },
+   "destacar": {
+    "es": [
+     "planetario"
+    ]
+   },
+   "b3d": "curva"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 4,
+     "de": 5,
+     "texto": {
+      "es": "EL TRUCO"
+     }
+    },
+    {
+     "t": "llamada",
+     "pieza": "rueda_dif_der",
+     "texto": {
+      "es": "Rueda"
+     },
+     "sub": {
+      "es": "patina en el hielo"
+     },
+     "lado": "izq",
+     "y": 1300,
+     "en": 0.2
+    }
+   ],
+   "texto": {
+    "es": "El problema: si una rueda pisa hielo, la fuerza se escapa por ella, y hay coches con bloqueo."
+   },
+   "destacar": {
+    "es": [
+     "hielo,"
+    ]
+   },
+   "b3d": "atascada"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [
+    {
+     "t": "capitulo",
+     "n": 5,
+     "de": 5,
+     "texto": {
+      "es": "LA ESCALA"
+     }
+    },
+    {
+     "t": "contador",
+     "v": {
+      "de": 0,
+      "a": 5,
+      "fin": 0.6
+     },
+     "dec": 0,
+     "suf": "m",
+     "pie": {
+      "es": "DE MÁS EN UN GIRO"
+     },
+     "y": 760,
+     "tam": 150,
+     "color": "amarillo",
+     "fija": true
+    }
+   ],
+   "texto": {
+    "es": "Casi cinco metros de más en cada cambio de sentido, y sin un solo arañazo."
+   },
+   "destacar": {
+    "es": [
+     "cinco"
+    ]
+   },
+   "b3d": "de_cerca"
+  },
+  {
+   "fondo": "lab",
+   "y_sub": 1560,
+   "capas": [],
+   "texto": {
+    "es": "Acabas de construir un diferencial, y un carro chino que apuntaba al sur quizá ya usaba la idea hace unos 1800 años."
+   },
+   "destacar": {
+    "es": [
+     "diferencial,"
+    ]
+   },
+   "b3d": "funciona"
+  }
+ ]
+}

@@ -1,0 +1,263 @@
+{
+ "id": "ysi227",
+ "formato": "vertical",
+ "idiomas": [
+  "es"
+ ],
+ "tono_voz": "misterio",
+ "titulo": {
+  "es": "¿Y si vivieras con dos corazones latiendo a la vez? ❤️"
+ },
+ "descripcion": {
+  "es": "En el trasplante heterotópico no se quita el corazón enfermo: el del donante se conecta a su lado y los dos laten a la vez, cada uno a su ritmo. Christiaan Barnard hizo el primero en 1974. Hoy se usa muy poco, pero hay pacientes cuyo corazón se recuperó y pudieron volver a vivir con uno.\n\n#Shorts #curiosidades #medicina"
+ },
+ "tags": {
+  "es": [
+   "dos corazones",
+   "trasplante heterotópico",
+   "corazón a cuestas",
+   "Christiaan Barnard"
+  ]
+ },
+ "originalidad": "El trasplante en el que te dejan tu corazón y te ponen otro al lado: dos latidos en el mismo pecho.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Tu pecho tiene dos latidos.",
+   "Un corazón nuevo sin quitar el viejo."
+  ]
+ },
+ "reparto": {
+  "TU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "DOC": {
+   "color": "#f2f2f2",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "peloColor": "#cfcfcf"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "cama",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "❤️ + ❤️"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "¿Y si vivieras con dos corazones latiendo a la vez?"
+   }
+  },
+  {
+   "sitio": "consulta",
+   "hora": "dia",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "radiografia",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Trasplante heterotópico"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Existe: es el trasplante heterotópico."
+   }
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "etiquetas": [
+    "El tuyo",
+    "El nuevo"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "En vez de quitarte tu corazón enfermo, te dejan el tuyo y conectan el nuevo a su lado."
+   }
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "pantalla",
+     "pose": "senalar",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Dos ritmos"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Los dos laten, cada uno a su ritmo, y se reparten el trabajo de mover la sangre."
+   }
+  },
+  {
+   "sitio": "hospital",
+   "hora": "tarde",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Bip... bip-bip"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "En el electro salen dos latidos mezclados, como dos tambores."
+   }
+  },
+  {
+   "sitio": "clase",
+   "hora": "dia",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "pizarra",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Christiaan Barnard",
+    "1974"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "El primero lo hizo Christiaan Barnard, en Sudáfrica, en mil novecientos setenta y cuatro."
+   }
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Descanso"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Se usa cuando tu corazón aún puede recuperarse con descanso."
+   }
+  },
+  {
+   "sitio": "parque",
+   "hora": "dia",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "camino",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Vuelta a uno ❤️"
+   ],
+   "planos": [
+    {
+     "cam": "cara:TU"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "es": "Y si se recupera, a veces quitan el prestado, y vuelves a vivir con uno."
+   }
+  }
+ ]
+}
