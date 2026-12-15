@@ -1,0 +1,148 @@
+{
+ "id": "his014_s2_en",
+ "formato": "vertical",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "titulo": "My Mom's Countdown Hit Zero the Day I Was Born ⏳",
+ "descripcion": "Your mom's countdown hit zero on the day you were born. Your best friend's hit zero the day you met.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "countdown story",
+  "animated story",
+  "best friend story"
+ ],
+ "originalidad": "The rule of the countdowns worked out from two zeros: your mom's and your best friend's.",
+ "gancho": {
+  "formula": "revelacion",
+  "nota": 0
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "MO": {
+   "color": "#e8a33a",
+   "halo": "#ffffff",
+   "pelo": "rizos",
+   "peloColor": "#2a1a10"
+  },
+  "MOM": {
+   "color": "#b0506a",
+   "halo": "#ffd27a",
+   "pelo": "largo",
+   "peloColor": "#3a2418"
+  },
+  "HALE": {
+   "color": "#5a5e66",
+   "halo": "#ff3d2e",
+   "pelo": "sombrero",
+   "gabardina": true,
+   "k": 1.1
+  },
+  "DOC": {
+   "color": "#e8e8f0",
+   "halo": "#3de0ff",
+   "pelo": "corto"
+  },
+  "RINA": {
+   "color": "#3a7a4a",
+   "halo": "#ffd27a",
+   "pelo": "coleta",
+   "peloColor": "#c04020",
+   "delantal": "#ffffff"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 1,
+   "texto": "Your mom's countdown hit zero on the day you were born.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "sofa",
+     "pose": "abrazo",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "abrazo",
+     "e": "feliz"
+    }
+   ],
+   "simbolo": "corazon",
+   "etiquetas": [
+    "Mom",
+    "Zero: your birthday"
+   ]
+  },
+  {
+   "sitio": "clase",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 2,
+   "texto": "Your best friend's hit zero in kindergarten, on the day you met.",
+   "quien": [
+    {
+     "id": "MO",
+     "en": "pupitre2",
+     "pose": "senalar",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "pupitre",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Mo's zero",
+    "Met you"
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "amanecer",
+   "animo": "asombro",
+   "dia": 12,
+   "texto": "So a zero isn't something that happens to you. It's the moment you change someone's life.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "simbolo": "idea"
+  },
+  {
+   "sitio": "azotea",
+   "hora": "amanecer",
+   "animo": "tension",
+   "dia": 12,
+   "texto": "Your number says one day. So whose life are you about to change?",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "anillo": true,
+   "panel": {
+    "titulo": "Your number",
+    "de": 2,
+    "a": 1,
+    "insignia": "Day"
+   },
+   "silencio": true
+  }
+ ]
+}

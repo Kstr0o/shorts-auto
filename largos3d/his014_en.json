@@ -1,0 +1,2070 @@
+{
+ "id": "his014_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "partes": true,
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "MO": {
+   "color": "#e8a33a",
+   "halo": "#ffffff",
+   "pelo": "rizos",
+   "peloColor": "#2a1a10"
+  },
+  "MOM": {
+   "color": "#b0506a",
+   "halo": "#ffd27a",
+   "pelo": "largo",
+   "peloColor": "#3a2418"
+  },
+  "HALE": {
+   "color": "#5a5e66",
+   "halo": "#ff3d2e",
+   "pelo": "sombrero",
+   "gabardina": true,
+   "k": 1.1
+  },
+  "DOC": {
+   "color": "#e8e8f0",
+   "halo": "#3de0ff",
+   "pelo": "corto"
+  },
+  "RINA": {
+   "color": "#3a7a4a",
+   "halo": "#ffd27a",
+   "pelo": "coleta",
+   "peloColor": "#c04020",
+   "delantal": "#ffffff"
+  }
+ },
+ "titulo": "Everyone Has a Countdown Over Their Head. Yours Hit Zero Yesterday",
+ "descripcion": "Everyone is born with a number over their head, counting down to something nobody can explain. Yours hit zero at midnight. Nothing happened. Then it turned red, and the only person who seems to know why is a man in a grey coat.\n\nAn original animated story in 4 parts. Fiction.\n\n#story #animation",
+ "tags": [
+  "countdown story",
+  "animated story",
+  "timer over your head",
+  "story time",
+  "mystery story"
+ ],
+ "paquete": {
+  "titulo": "Everyone Has a Countdown Over Their Head. Yours Hit Zero Yesterday",
+  "miniatura": "you on a metro platform with a red blinking 00:00:00 over your head, people stepping back; text: STILL HERE?"
+ },
+ "promesa": "By the end of this, you'll know what the numbers really count down to.",
+ "originalidad": "The zero is the moment you change someone else's life; the red zero is an open debt, and the man chasing you has carried one for thirty years.",
+ "gancho": {
+  "formula": "revelacion",
+  "nota": 0,
+  "descartados": [
+   "Your number hit zero. Nothing happened.",
+   "Everyone stepped back when they saw your zero."
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 11,
+   "texto": "Everyone has a countdown floating over their head. Yours hit zero two days ago. And you're still here.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "capitulo": "Zero",
+   "anillo": true,
+   "transicion": "flash",
+   "luz": "parpadeo"
+  },
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "alerta",
+   "dia": 11,
+   "texto": "The whole platform steps back, because your zero is blinking red, and nobody alive has ever seen that.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "banco",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "!",
+   "etiquetas": [
+    "00:00:00",
+    "Red"
+   ]
+  },
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 11,
+   "texto": "A man in a grey coat stops right in front of you and says, you're not supposed to still be here.",
+   "quien": [
+    {
+     "id": "HALE",
+     "en": "banco2",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "banco",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 11,
+   "texto": "By the end of this, you'll know what the numbers really count down to.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 1,
+   "texto": "So let's rewind to nine days before zero, when your number still said nine days, and nine days felt like forever.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "andar",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "rebobinar",
+   "panel": {
+    "titulo": "Day",
+    "de": 11,
+    "a": 1,
+    "insignia": "Rewind"
+   },
+   "clima": "hojas"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "amanecer",
+   "animo": "calido",
+   "dia": 1,
+   "texto": "Here's how it works. You're born, and a number appears over your head, counting down.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "The countdown",
+    "Since birth"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 1,
+   "texto": "Nobody knows what it counts to. When it hits zero, something big happens, and then a new number starts.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "feliz",
+     "objeto": "taza"
+    },
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 1,
+   "texto": "Your mom's hit zero on the day you were born. She says that's not a coincidence.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "sofa2",
+     "pose": "abrazo",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "abrazo",
+     "e": "feliz"
+    }
+   ],
+   "simbolo": "corazon",
+   "etiquetas": [
+    "Mom",
+    "Zero: your birthday"
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 1,
+   "texto": "People get a job, a baby, a best friend, right on zero. Then the next countdown pops up, like nothing happened.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "paso",
+     "pose": "andar",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "clase",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 2,
+   "texto": "At school, everyone's numbers are years long. Everyone's except yours. Nine days.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pupitre",
+     "pose": "sentado",
+     "e": "preocupado"
+    },
+    {
+     "id": "MO",
+     "en": "pupitre2",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "panel": {
+    "titulo": "Your number",
+    "de": 9,
+    "a": 9,
+    "insignia": "Days"
+   },
+   "anillo": true
+  },
+  {
+   "sitio": "clase",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 2,
+   "texto": "Mo, your best friend since kindergarten, has three years left, and thinks yours is the coolest thing in the world.",
+   "quien": [
+    {
+     "id": "MO",
+     "en": "pupitre2",
+     "pose": "senalar",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "pupitre",
+     "pose": "sentado",
+     "e": "mueca"
+    }
+   ],
+   "etiquetas": [
+    "Mo",
+    "Best friend"
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "tarde",
+   "animo": "alegre",
+   "dia": 2,
+   "texto": "Mo wants to film your zero for a video. Mo wants a million views.",
+   "quien": [
+    {
+     "id": "MO",
+     "en": "mesa1",
+     "pose": "movil",
+     "e": "feliz",
+     "objeto": "movil"
+    },
+    {
+     "id": "YOU",
+     "en": "mesa2",
+     "pose": "sentado",
+     "e": "mueca",
+     "objeto": "taza"
+    }
+   ],
+   "burbuja": "1M views?"
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "Rina, who runs the cafe, slides you a free hot chocolate and says, nine days is very soon, sweetheart.",
+   "quien": [
+    {
+     "id": "RINA",
+     "en": "barra",
+     "pose": "quieto",
+     "e": "preocupado",
+     "objeto": "taza"
+    },
+    {
+     "id": "YOU",
+     "en": "mesa2",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Rina",
+    "The cafe"
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "You just want to know what's coming. That's all you want.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa2",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "tarde",
+   "animo": "asombro",
+   "dia": 3,
+   "texto": "And here's the crazy part, this is real: there's a clock for the whole planet.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "sentado",
+     "e": "normal",
+     "objeto": "libro"
+    }
+   ],
+   "etiquetas": [
+    "Real",
+    "Doomsday Clock"
+   ]
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "tarde",
+   "animo": "asombro",
+   "dia": 3,
+   "texto": "It's called the Doomsday Clock. Scientists have moved its hands every year since nineteen forty seven.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "estante",
+     "pose": "pensar",
+     "e": "serio",
+     "objeto": "libro"
+    }
+   ],
+   "etiquetas": [
+    "Real",
+    "Since 1947"
+   ]
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 3,
+   "texto": "That one counts down to disaster. Nobody has ever told you what yours counts down to.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "frente",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "luz": "foco"
+  },
+  {
+   "sitio": "parque",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 5,
+   "texto": "The days go fast. Five left. Mo makes you a paper calendar and crosses off each day with a big red X.",
+   "quien": [
+    {
+     "id": "MO",
+     "en": "banco",
+     "pose": "sentado",
+     "e": "feliz",
+     "objeto": "papel"
+    },
+    {
+     "id": "YOU",
+     "en": "banco2",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "transicion": "avance",
+   "panel": {
+    "titulo": "Days left",
+    "de": 9,
+    "a": 5,
+    "insignia": "Fast forward"
+   },
+   "clima": "hojas"
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 6,
+   "texto": "Your mom takes you for a checkup, just in case. The doctor says you're perfectly healthy.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pie",
+     "pose": "senalar",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "MOM",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 6,
+   "texto": "Then he looks up at your number, and he stops smiling.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pie",
+     "pose": "pensar",
+     "e": "preocupado"
+    },
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "?"
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 9,
+   "texto": "The night before zero, Mom makes your favorite dinner and doesn't ask a single question.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "encimera",
+     "pose": "llevar",
+     "e": "triste",
+     "objeto": "hamburguesa"
+    },
+    {
+     "id": "YOU",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "luz": "velas"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 9,
+   "texto": "Midnight. Mo is sitting on your bed, phone recording. Three seconds.",
+   "quien": [
+    {
+     "id": "MO",
+     "en": "cama",
+     "pose": "movil",
+     "e": "preocupado",
+     "objeto": "movil"
+    },
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "panel": {
+    "titulo": "Seconds",
+    "de": 3,
+    "a": 3
+   },
+   "anillo": true
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 9,
+   "texto": "Two. One. Zero.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "flash",
+   "luz": "parpadeo",
+   "silencio": true
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 10,
+   "texto": "Nothing happens. No bell. No new number. Just a zero, blinking.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "MO",
+     "en": "cama",
+     "pose": "movil",
+     "e": "preocupado",
+     "objeto": "movil"
+    }
+   ],
+   "simbolo": "?"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "alerta",
+   "dia": 10,
+   "texto": "And then it turns red. By morning, the whole street can see it.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "ventana",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "luz": "neon",
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 10,
+   "texto": "Your countdown hit zero last night, and instead of starting again, it turned red.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "capitulo": "Red zero",
+   "clima": "niebla",
+   "etiquetas": [
+    "00:00:00",
+    "Red"
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "alerta",
+   "dia": 10,
+   "texto": "On the way to school, a woman pulls her kid across the road just to get away from you.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "paso",
+     "pose": "andar",
+     "e": "triste"
+    }
+   ],
+   "simbolo": "!"
+  },
+  {
+   "sitio": "autobus",
+   "hora": "dia",
+   "animo": "frio",
+   "dia": 10,
+   "texto": "On the bus, the seats around you empty, one by one.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "asiento",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "frio",
+   "dia": 10,
+   "texto": "At school, the hallway goes quiet when you walk in. Even the teachers stare.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "andar",
+     "e": "preocupado"
+    },
+    {
+     "id": "MO",
+     "en": "taquilla",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 10,
+   "texto": "Mo, of course, is thrilled. The video of your zero has two million views by lunch.",
+   "quien": [
+    {
+     "id": "MO",
+     "en": "taquilla",
+     "pose": "movil",
+     "e": "feliz",
+     "objeto": "movil"
+    },
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "mueca"
+    }
+   ],
+   "panel": {
+    "titulo": "Million views",
+    "de": 0,
+    "a": 2
+   }
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 10,
+   "texto": "The comments are worse than the stares. Stay away from the red one. Don't let it touch you.",
+   "quien": [
+    {
+     "id": "MO",
+     "en": "taquilla",
+     "pose": "movil",
+     "e": "preocupado",
+     "objeto": "movil"
+    },
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "Stay away",
+    "Don't touch it"
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 10,
+   "texto": "Mo reads them out loud, then deletes every single one, and sits next to you at lunch like always.",
+   "quien": [
+    {
+     "id": "MO",
+     "en": "centro",
+     "pose": "sentado",
+     "e": "serio",
+     "objeto": "movil"
+    },
+    {
+     "id": "YOU",
+     "en": "taquilla2",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "simbolo": "corazon"
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 10,
+   "texto": "Even Rina won't let you in. She can't look at you. She just points at the door.",
+   "quien": [
+    {
+     "id": "RINA",
+     "en": "puerta",
+     "pose": "senalar",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "sola",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 10,
+   "texto": "On the news, they call you the only zero still walking.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "luz": "tele"
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 10,
+   "texto": "Mom turns the TV off, sits down next to you, and doesn't say anything for a long time.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "sofa2",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 10,
+   "texto": "And here's the crazy part, this is real: once you notice something, your brain starts seeing it everywhere.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "tele",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Real",
+    "Frequency illusion"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 10,
+   "texto": "Scientists call it the frequency illusion. That's why every red light outside now looks like your number.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "ventana",
+     "pose": "pensar",
+     "e": "miedo"
+    }
+   ],
+   "luz": "neon"
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 11,
+   "texto": "Mom takes you back to the hospital. This time, six doctors come in.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pie",
+     "pose": "pensar",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "miedo"
+    },
+    {
+     "id": "MOM",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "frio",
+   "dia": 11,
+   "texto": "Your heart is normal. Your blood is normal. Your number is impossible.",
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "pie",
+     "pose": "senalar",
+     "e": "serio",
+     "objeto": "papel"
+    },
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Heart: normal",
+    "Blood: normal",
+    "Zero: ???"
+   ]
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 11,
+   "texto": "Then a man in a grey coat asks to talk to you alone. His name is Hale, and he keeps the registry of numbers.",
+   "quien": [
+    {
+     "id": "HALE",
+     "en": "frente",
+     "pose": "quieto",
+     "e": "serio",
+     "objeto": "libro"
+    },
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Hale",
+    "The registry"
+   ]
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 11,
+   "texto": "He says every zero in history ended with something changing. Yours didn't. Yours is still open.",
+   "quien": [
+    {
+     "id": "HALE",
+     "en": "frente",
+     "pose": "senalar",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "tarde",
+   "animo": "terror",
+   "dia": 11,
+   "texto": "He wants you to come with him tonight. He says it's safer for everyone.",
+   "quien": [
+    {
+     "id": "HALE",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "luz": "parpadeo"
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 11,
+   "texto": "You ask him, safer for who? He doesn't answer. He just looks at the door, like he's waiting for someone.",
+   "quien": [
+    {
+     "id": "HALE",
+     "en": "espejo",
+     "pose": "pensar",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "simbolo": "?"
+  },
+  {
+   "sitio": "callejon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 11,
+   "texto": "So you run. Out the back door, through the alleys, all the way to the metro.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "correr",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "barrido",
+   "clima": "lluvia"
+  },
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 11,
+   "texto": "Hale finds you on the platform. You're not supposed to still be here, he says.",
+   "quien": [
+    {
+     "id": "HALE",
+     "en": "banco2",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "banco",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 11,
+   "texto": "But you're not looking at him. You're looking at Mo, who just ran down the stairs after you.",
+   "quien": [
+    {
+     "id": "MO",
+     "en": "lejos",
+     "pose": "correr",
+     "e": "preocupado"
+    },
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 11,
+   "texto": "Mo's number used to say three years. Now it says two days.",
+   "quien": [
+    {
+     "id": "MO",
+     "en": "columna",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "panel": {
+    "titulo": "Mo's number",
+    "de": 1095,
+    "a": 2,
+    "insignia": "Days"
+   },
+   "anillo": true,
+   "silencio": true
+  },
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 11,
+   "texto": "Your number is stuck on zero, and your best friend's just dropped from three years to two days.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "MO",
+     "en": "banco2",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "capitulo": "Two days"
+  },
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 11,
+   "texto": "Hale stares at Mo's number for a long time. Then he walks away without a word.",
+   "quien": [
+    {
+     "id": "HALE",
+     "en": "lejos",
+     "pose": "andar",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "madrugada",
+   "animo": "frio",
+   "dia": 12,
+   "texto": "That night, you and Mo sit on the roof and try to work out the rule.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "sentado",
+     "e": "serio"
+    },
+    {
+     "id": "MO",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "clima": "niebla"
+  },
+  {
+   "sitio": "azotea",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 12,
+   "texto": "What happened at your mom's zero? You were born.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Mom's zero",
+    "You"
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 12,
+   "texto": "What happened at Mo's last zero, back in kindergarten? Mo met you.",
+   "quien": [
+    {
+     "id": "MO",
+     "en": "sofa",
+     "pose": "senalar",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "etiquetas": [
+    "Mo's zero",
+    "Met you"
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "amanecer",
+   "animo": "asombro",
+   "dia": 12,
+   "texto": "A zero isn't something that happens to you. It's the moment you change someone else's life.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "simbolo": "idea",
+   "silencio": true
+  },
+  {
+   "sitio": "azotea",
+   "hora": "amanecer",
+   "animo": "tension",
+   "dia": 12,
+   "texto": "So whose life did you change last night? Nobody's. Not yet.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "amanecer",
+   "animo": "alerta",
+   "dia": 12,
+   "texto": "Unless it's Mo's. In two days.",
+   "quien": [
+    {
+     "id": "MO",
+     "en": "sofa",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "panel": {
+    "titulo": "Hours",
+    "de": 48,
+    "a": 47
+   },
+   "anillo": true
+  },
+  {
+   "sitio": "azotea",
+   "hora": "amanecer",
+   "animo": "tension",
+   "dia": 12,
+   "texto": "Mo laughs it off. Mo says the numbers are just numbers, and you're being dramatic.",
+   "quien": [
+    {
+     "id": "MO",
+     "en": "sofa",
+     "pose": "cruzado",
+     "e": "mueca"
+    },
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "amanecer",
+   "animo": "triste",
+   "dia": 12,
+   "texto": "But you saw Mo's hands shaking on the platform. And Mo has never been scared of anything.",
+   "quien": [
+    {
+     "id": "MO",
+     "en": "sofa",
+     "pose": "quieto",
+     "e": "preocupado"
+    },
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "pensar",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 12,
+   "texto": "And here's the crazy part, this is real: the first second you look at a clock feels longer than the others.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "sentado",
+     "e": "normal",
+     "objeto": "libro"
+    }
+   ],
+   "etiquetas": [
+    "Real",
+    "Chronostasis"
+   ]
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 12,
+   "texto": "Your brain fills the gap while your eyes move. Scientists call it the stopped clock illusion.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "estante",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 12,
+   "texto": "In an old registry book, you find something worse. Thirty years ago, there was another red zero.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "sentado",
+     "e": "miedo",
+     "objeto": "libro"
+    }
+   ],
+   "etiquetas": [
+    "30 years ago",
+    "Red zero"
+   ]
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 12,
+   "texto": "The page with the name has been torn out.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "frente",
+     "pose": "quieto",
+     "e": "serio",
+     "objeto": "papel"
+    }
+   ],
+   "simbolo": "!"
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 12,
+   "texto": "Only one word is left at the bottom, in old ink. Waiting.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "sentado",
+     "e": "miedo",
+     "objeto": "papel"
+    }
+   ],
+   "etiquetas": [
+    "Waiting"
+   ],
+   "luz": "foco"
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 12,
+   "texto": "You tell Mom everything. She holds your hands and says, then stay close to Mo. Whatever happens.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "silla1",
+     "pose": "abrazo",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "silla2",
+     "pose": "abrazo",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "parque",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 12,
+   "texto": "So you do. You follow Mo everywhere for two days. Mo hates it, a little.",
+   "quien": [
+    {
+     "id": "MO",
+     "en": "camino",
+     "pose": "andar",
+     "e": "mueca"
+    },
+    {
+     "id": "YOU",
+     "en": "arbol",
+     "pose": "andar",
+     "e": "serio"
+    }
+   ],
+   "clima": "hojas"
+  },
+  {
+   "sitio": "parque",
+   "hora": "tarde",
+   "animo": "alegre",
+   "dia": 12,
+   "texto": "Mo films it anyway. The new video is called, my best friend is my bodyguard.",
+   "quien": [
+    {
+     "id": "MO",
+     "en": "camino",
+     "pose": "movil",
+     "e": "feliz",
+     "objeto": "movil"
+    }
+   ],
+   "burbuja": "Bodyguard!"
+  },
+  {
+   "sitio": "parque",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 12,
+   "texto": "Then Mo stops filming and asks the question you've been avoiding. What if it's you? What if you're the danger?",
+   "quien": [
+    {
+     "id": "MO",
+     "en": "camino",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "arbol",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "burbuja": "What if it's me?"
+  },
+  {
+   "sitio": "parque",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 12,
+   "texto": "You don't have an answer. So you walk Mo home, and you sleep on the floor outside Mo's door.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "camino",
+     "pose": "andar",
+     "e": "triste"
+    }
+   ],
+   "clima": "niebla"
+  },
+  {
+   "sitio": "tienda",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 13,
+   "texto": "Every hour, Mo's number gets smaller, and nothing happens. A shop. A sandwich. A bad joke.",
+   "quien": [
+    {
+     "id": "MO",
+     "en": "cliente",
+     "pose": "llevar",
+     "e": "feliz",
+     "objeto": "bolsa"
+    },
+    {
+     "id": "YOU",
+     "en": "cola",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "panel": {
+    "titulo": "Hours left",
+    "de": 24,
+    "a": 3
+   }
+  },
+  {
+   "sitio": "tienda",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 13,
+   "texto": "Mo buys two sandwiches and gives you the bigger one. Just in case it's my last, Mo says. It isn't funny.",
+   "quien": [
+    {
+     "id": "MO",
+     "en": "caja",
+     "pose": "llevar",
+     "e": "mueca",
+     "objeto": "bolsa"
+    },
+    {
+     "id": "YOU",
+     "en": "cola",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "alerta",
+   "dia": 13,
+   "texto": "Three hours left. And then you see Hale, across the street, watching Mo.",
+   "quien": [
+    {
+     "id": "HALE",
+     "en": "escaparate",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "clima": "lluvia"
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 13,
+   "texto": "He starts walking, fast, straight towards your best friend.",
+   "quien": [
+    {
+     "id": "HALE",
+     "en": "paso",
+     "pose": "andar",
+     "e": "serio"
+    },
+    {
+     "id": "MO",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "clima": "tormenta",
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 13,
+   "texto": "Your number has been stuck on zero for two days, and your best friend has three minutes left.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "MO",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "capitulo": "The last minute",
+   "clima": "tormenta",
+   "panel": {
+    "titulo": "Minutes",
+    "de": 3,
+    "a": 3
+   }
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 13,
+   "texto": "Mo runs from Hale, out onto the bridge, into the storm.",
+   "quien": [
+    {
+     "id": "MO",
+     "en": "centro",
+     "pose": "correr",
+     "e": "miedo"
+    },
+    {
+     "id": "HALE",
+     "en": "farola",
+     "pose": "andar",
+     "e": "serio"
+    }
+   ],
+   "transicion": "barrido",
+   "clima": "tormenta"
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "alerta",
+   "dia": 13,
+   "texto": "You shout Mo's name, but the rain eats every word. Two minutes.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "correr",
+     "e": "miedo"
+    }
+   ],
+   "panel": {
+    "titulo": "Minutes",
+    "de": 3,
+    "a": 2
+   },
+   "clima": "tormenta"
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 13,
+   "texto": "Behind you, Hale is shouting too. Not at Mo. At you. Go, he says. Go now.",
+   "quien": [
+    {
+     "id": "HALE",
+     "en": "farola",
+     "pose": "senalar",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "correr",
+     "e": "miedo"
+    }
+   ],
+   "clima": "tormenta"
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "alerta",
+   "dia": 13,
+   "texto": "One minute. Above the bridge, a huge metal sign starts to shake in the wind.",
+   "quien": [
+    {
+     "id": "MO",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "anillo": true,
+   "luz": "relampago",
+   "clima": "tormenta"
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 13,
+   "texto": "Mo freezes, right underneath it.",
+   "quien": [
+    {
+     "id": "MO",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "!",
+   "clima": "tormenta"
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 13,
+   "texto": "You can see the bolts popping out of the sign, one by one, flashing in the lightning.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "luz": "relampago",
+   "clima": "tormenta",
+   "etiquetas": [
+    "Bolt 1",
+    "Bolt 2",
+    "Bolt 3"
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 13,
+   "texto": "And here's the crazy part, this is real: freezing in danger is a reflex. It's older than running.",
+   "quien": [
+    {
+     "id": "MO",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Real",
+    "Freeze response"
+   ],
+   "clima": "lluvia"
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 13,
+   "texto": "Ten seconds. You run.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "correr",
+     "e": "miedo"
+    }
+   ],
+   "panel": {
+    "titulo": "Seconds",
+    "de": 10,
+    "a": 3
+   },
+   "transicion": "zoom",
+   "clima": "tormenta"
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "epico",
+   "dia": 13,
+   "texto": "You grab Mo by the jacket and pull, and the sign crashes exactly where Mo was standing.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "abrazo",
+     "e": "miedo"
+    },
+    {
+     "id": "MO",
+     "en": "centro",
+     "pose": "abrazo",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "transicion": "flash",
+   "clima": "tormenta"
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "epico",
+   "dia": 13,
+   "texto": "Zero.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "caido",
+     "e": "serio"
+    },
+    {
+     "id": "MO",
+     "en": "farola",
+     "pose": "caido",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "clima": "lluvia"
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 13,
+   "texto": "Mo's number flashes, and starts again. Sixty years.",
+   "quien": [
+    {
+     "id": "MO",
+     "en": "farola",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "panel": {
+    "titulo": "Mo's number",
+    "de": 0,
+    "a": 60,
+    "insignia": "Years"
+   },
+   "simbolo": "estrella",
+   "clima": "lluvia"
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 13,
+   "texto": "Mo is laughing and crying at the same time, saying I'm sorry, I'm sorry, over and over.",
+   "quien": [
+    {
+     "id": "MO",
+     "en": "farola",
+     "pose": "abrazo",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "abrazo",
+     "e": "feliz"
+    }
+   ],
+   "simbolo": "corazon",
+   "clima": "lluvia"
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 13,
+   "texto": "And yours, finally, stops blinking red. A new number. One day.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "anillo": true,
+   "panel": {
+    "titulo": "Your number",
+    "de": 0,
+    "a": 1,
+    "insignia": "Day"
+   },
+   "clima": "lluvia"
+  },
+  {
+   "sitio": "puente",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 14,
+   "texto": "Hale is standing at the end of the bridge, soaking wet. He wasn't chasing Mo. He was trying to get there first.",
+   "quien": [
+    {
+     "id": "HALE",
+     "en": "lejos",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "clima": "lluvia"
+  },
+  {
+   "sitio": "puente",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 14,
+   "texto": "You ask him why he didn't just tell you. He says a zero only closes if you choose to run toward it.",
+   "quien": [
+    {
+     "id": "HALE",
+     "en": "lejos",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "madrugada",
+   "animo": "triste",
+   "dia": 14,
+   "texto": "He takes off his hat. And over his head, for the first time, you see his number.",
+   "quien": [
+    {
+     "id": "HALE",
+     "en": "farola",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "clima": "niebla"
+  },
+  {
+   "sitio": "puente",
+   "hora": "madrugada",
+   "animo": "terror",
+   "dia": 14,
+   "texto": "Zero. Red. Blinking. For thirty years.",
+   "quien": [
+    {
+     "id": "HALE",
+     "en": "farola",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "Hale",
+    "Red zero",
+    "30 years"
+   ],
+   "clima": "niebla"
+  },
+  {
+   "sitio": "puente",
+   "hora": "madrugada",
+   "animo": "triste",
+   "dia": 14,
+   "texto": "He tells you about a girl on a frozen lake, thirty years ago. He was one second too slow.",
+   "quien": [
+    {
+     "id": "HALE",
+     "en": "farola",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "clima": "nieve"
+  },
+  {
+   "sitio": "puente",
+   "hora": "madrugada",
+   "animo": "triste",
+   "dia": 14,
+   "texto": "Ever since, he has watched every new red zero, hoping one of them would get there in time.",
+   "quien": [
+    {
+     "id": "HALE",
+     "en": "lejos",
+     "pose": "pensar",
+     "e": "triste"
+    }
+   ],
+   "clima": "niebla"
+  },
+  {
+   "sitio": "puente",
+   "hora": "amanecer",
+   "animo": "calido",
+   "dia": 14,
+   "texto": "Mom arrives with a blanket. Mo won't let go of your arm. The sun comes up over the river.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "centro",
+     "pose": "abrazo",
+     "e": "feliz"
+    },
+    {
+     "id": "MO",
+     "en": "acera",
+     "pose": "abrazo",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "farola",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "amanecer",
+   "animo": "misterio",
+   "dia": 14,
+   "texto": "He was the torn page. The other open zero, waiting thirty years for someone to save.",
+   "quien": [
+    {
+     "id": "HALE",
+     "en": "farola",
+     "pose": "pensar",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "amanecer",
+   "animo": "calido",
+   "dia": 14,
+   "texto": "He looks at your new number and smiles for the first time. It's okay, he says. I can wait one more day.",
+   "quien": [
+    {
+     "id": "HALE",
+     "en": "farola",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "amanecer",
+   "animo": "asombro",
+   "dia": 14,
+   "texto": "And your new number, one day, is counting down to him.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "simbolo": "?",
+   "silencio": true
+  }
+ ]
+}

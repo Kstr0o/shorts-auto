@@ -1,0 +1,381 @@
+{
+ "n": 222,
+ "serie": "ysi",
+ "idiomas": [
+  "en"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "misterio",
+ "titulo": {
+  "en": "What if your car door froze shut for a whole week? 🧊"
+ },
+ "descripcion": {
+  "en": "Freezing rain falls as liquid water and turns to ice the moment it touches a cold surface, so a car can end up inside a shell of clear ice. Water in the rubber door seal freezes like glue. Warm (never boiling) water or patience is the fix.\n\nScience explainer.\n\n#science #weather"
+ },
+ "tags": {
+  "en": [
+   "freezing rain",
+   "car door frozen shut",
+   "ice storm car",
+   "frozen car door"
+  ]
+ },
+ "originalidad": "Explains freezing rain and the frozen rubber seal from the driver's side, including why boiling water is a bad idea.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Your car is inside an ice cube.",
+   "The door won't open."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "sorpresa",
+     "lleva": "🔑"
+    },
+    {
+     "t": "objeto",
+     "e": "🚗",
+     "x": 800,
+     "y": 1150,
+     "tam": 190,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🧊",
+     "x": 800,
+     "y": 900,
+     "tam": 140,
+     "anim": "quieto"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "WON'T OPEN"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "What if your car door froze shut for a whole week?"
+   },
+   "destacar": {
+    "en": [
+     "door",
+     "week?"
+    ]
+   },
+   "dibujo": "You with your keys next to your car covered in ice."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "💧",
+     "x": 700,
+     "y": 700,
+     "tam": 100,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "🚗",
+     "x": 800,
+     "y": 1150,
+     "tam": 180,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🧊",
+     "x": 900,
+     "y": 950,
+     "tam": 100,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "en": "Freezing rain falls as water, then turns to ice the moment it touches your car."
+   },
+   "destacar": {
+    "en": [
+     "water,",
+     "ice"
+    ]
+   },
+   "dibujo": "Rain drops hit the car and turn into ice."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🚗",
+     "x": 800,
+     "y": 1150,
+     "tam": 190,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🧊",
+     "x": 800,
+     "y": 950,
+     "tam": 220,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "en": "Layer after layer, until the whole car is inside a shell of clear ice."
+   },
+   "destacar": {
+    "en": [
+     "Layer",
+     "shell"
+    ]
+   },
+   "dibujo": "The car fully wrapped in a thick layer of clear ice."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🚪",
+     "x": 800,
+     "y": 950,
+     "tam": 150,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "💧",
+     "x": 700,
+     "y": 800,
+     "tam": 90,
+     "anim": "bote"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "WOULD YOU PULL?"
+     },
+     "y": 1540,
+     "tam": 58,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "en": "Water also creeps into the rubber seal around the door, and freezes it like glue."
+   },
+   "destacar": {
+    "en": [
+     "seal",
+     "glue."
+    ]
+   },
+   "dibujo": "Water freezing inside the rubber seal of the car door."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🚪",
+     "x": 800,
+     "y": 950,
+     "tam": 150,
+     "anim": "tiembla"
+    },
+    {
+     "t": "objeto",
+     "e": "💥",
+     "x": 700,
+     "y": 750,
+     "tam": 100,
+     "anim": "late"
+    }
+   ],
+   "texto": {
+    "en": "Pull too hard and you can rip the rubber right off."
+   },
+   "destacar": {
+    "en": [
+     "Pull",
+     "rip"
+    ]
+   },
+   "dibujo": "You yanking the frozen door handle while the door shakes."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "seria",
+     "lleva": "☕"
+    },
+    {
+     "t": "objeto",
+     "e": "💧",
+     "x": 780,
+     "y": 850,
+     "tam": 110,
+     "anim": "bote"
+    },
+    {
+     "t": "objeto",
+     "e": "🚗",
+     "x": 800,
+     "y": 1150,
+     "tam": 170,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "en": "So people pour warm water on the seal, never boiling, because hot water can crack cold glass."
+   },
+   "destacar": {
+    "en": [
+     "warm",
+     "crack"
+    ]
+   },
+   "dibujo": "You pouring a cup of warm water on the frozen door seal."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "calle",
+     "hora": "noche"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "agarra",
+     "cara": "sorpresa",
+     "lleva": "🔑"
+    },
+    {
+     "t": "objeto",
+     "e": "🚗",
+     "x": 800,
+     "y": 1150,
+     "tam": 190,
+     "anim": "quieto"
+    },
+    {
+     "t": "objeto",
+     "e": "🧊",
+     "x": 800,
+     "y": 900,
+     "tam": 140,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "en": "And in a long ice storm, that's how your car door stays frozen shut for a whole week."
+   },
+   "destacar": {
+    "en": [
+     "storm,",
+     "week."
+    ]
+   },
+   "dibujo": "You and your keys next to the frozen car again, like at the start."
+  }
+ ]
+}

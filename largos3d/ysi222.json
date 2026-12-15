@@ -1,0 +1,248 @@
+{
+ "id": "ysi222",
+ "formato": "vertical",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "misterio",
+ "titulo": {
+  "en": "What if your car door froze shut for a whole week? 🧊"
+ },
+ "descripcion": {
+  "en": "Freezing rain falls as liquid water and turns to ice the moment it touches a cold surface, so a car can end up inside a shell of clear ice. Water in the rubber door seal freezes like glue. Warm (never boiling) water or patience is the fix.\n\nScience explainer.\n\n#science #weather"
+ },
+ "tags": {
+  "en": [
+   "freezing rain",
+   "car door frozen shut",
+   "ice storm car",
+   "frozen car door"
+  ]
+ },
+ "originalidad": "Explains freezing rain and the frozen rubber seal from the driver's side, including why boiling water is a bad idea.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Your car is inside an ice cube.",
+   "The door won't open."
+  ]
+ },
+ "reparto": {
+  "TU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "DOC": {
+   "color": "#f2f2f2",
+   "halo": "#3de0ff",
+   "pelo": "corto",
+   "peloColor": "#cfcfcf"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "calle_hielo",
+   "hora": "madrugada",
+   "animo": "frio",
+   "hielo": "capa",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "acera",
+     "pose": "llevar",
+     "e": "miedo",
+     "objeto": "llave"
+    }
+   ],
+   "etiquetas": [
+    "Frozen shut"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "What if your car door froze shut for a whole week?"
+   }
+  },
+  {
+   "sitio": "calle_hielo",
+   "hora": "noche",
+   "animo": "misterio",
+   "hielo": "sin",
+   "clima": "lluvia",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "escaparate",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Freezing rain"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "Freezing rain falls as water, then turns to ice the moment it touches your car."
+   }
+  },
+  {
+   "sitio": "calle_hielo",
+   "hora": "madrugada",
+   "animo": "asombro",
+   "hielo": "capa",
+   "clima": "lluvia",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "acera",
+     "pose": "pensar",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Layer after layer"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "Layer after layer, until the whole car is inside a shell of clear ice."
+   }
+  },
+  {
+   "sitio": "calle_hielo",
+   "hora": "madrugada",
+   "animo": "tension",
+   "hielo": "junta",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "acera",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Rubber seal",
+    "Frozen like glue"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "Water also creeps into the rubber seal around the door, and freezes it like glue."
+   }
+  },
+  {
+   "sitio": "calle_hielo",
+   "hora": "dia",
+   "animo": "alerta",
+   "hielo": "tirar",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "acera",
+     "pose": "arriba",
+     "e": "mueca"
+    }
+   ],
+   "etiquetas": [
+    "Rip!"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "Pull too hard and you can rip the rubber right off."
+   }
+  },
+  {
+   "sitio": "calle_hielo",
+   "hora": "dia",
+   "animo": "calido",
+   "hielo": "capa",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "acera",
+     "pose": "llevar",
+     "e": "serio",
+     "objeto": "taza"
+    }
+   ],
+   "etiquetas": [
+    "Warm water",
+    "Never boiling"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "So people pour warm water on the seal, never boiling, because hot water can crack cold glass."
+   }
+  },
+  {
+   "sitio": "calle_hielo",
+   "hora": "madrugada",
+   "animo": "frio",
+   "hielo": "capa",
+   "quien": [
+    {
+     "id": "TU",
+     "en": "acera",
+     "pose": "llevar",
+     "e": "miedo",
+     "objeto": "llave"
+    }
+   ],
+   "etiquetas": [
+    "Ice storm"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:TU"
+    }
+   ],
+   "texto": {
+    "en": "And in a long ice storm, that's how your car door stays frozen shut for a whole week."
+   }
+  }
+ ]
+}

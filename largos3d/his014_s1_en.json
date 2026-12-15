@@ -1,0 +1,150 @@
+{
+ "id": "his014_s1_en",
+ "formato": "vertical",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "titulo": "My Countdown Hit Zero. Then It Turned Red 🔴",
+ "descripcion": "Everyone has a countdown over their head. Yours hit zero at midnight, and nothing happened.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "countdown story",
+  "animated story",
+  "frequency illusion"
+ ],
+ "originalidad": "The red zero told through the real frequency illusion: once you notice it, you see it everywhere.",
+ "gancho": {
+  "formula": "revelacion",
+  "nota": 0
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "MO": {
+   "color": "#e8a33a",
+   "halo": "#ffffff",
+   "pelo": "rizos",
+   "peloColor": "#2a1a10"
+  },
+  "MOM": {
+   "color": "#b0506a",
+   "halo": "#ffd27a",
+   "pelo": "largo",
+   "peloColor": "#3a2418"
+  },
+  "HALE": {
+   "color": "#5a5e66",
+   "halo": "#ff3d2e",
+   "pelo": "sombrero",
+   "gabardina": true,
+   "k": 1.1
+  },
+  "DOC": {
+   "color": "#e8e8f0",
+   "halo": "#3de0ff",
+   "pelo": "corto"
+  },
+  "RINA": {
+   "color": "#3a7a4a",
+   "halo": "#ffd27a",
+   "pelo": "coleta",
+   "peloColor": "#c04020",
+   "delantal": "#ffffff"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 9,
+   "texto": "Everyone has a countdown over their head. Yours just hit zero.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "anillo": true,
+   "panel": {
+    "titulo": "Seconds",
+    "de": 3,
+    "a": 0
+   }
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 10,
+   "texto": "No bell. No new number. Then it turns red.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "ventana",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "luz": "neon",
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "alerta",
+   "dia": 10,
+   "texto": "In the morning, the whole street steps back when you walk past.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "andar",
+     "e": "triste"
+    }
+   ],
+   "simbolo": "!",
+   "clima": "niebla"
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 10,
+   "texto": "And here's the crazy part, this is real: once you notice something, your brain sees it everywhere.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Real",
+    "Frequency illusion"
+   ],
+   "luz": "tele"
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 10,
+   "texto": "So now every red light looks like your zero. And it still hasn't started again.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "ventana",
+     "pose": "pensar",
+     "e": "miedo"
+    }
+   ],
+   "luz": "neon",
+   "silencio": true
+  }
+ ]
+}

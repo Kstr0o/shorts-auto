@@ -1,0 +1,388 @@
+{
+ "n": 212,
+ "serie": "ysi",
+ "idiomas": [
+  "en"
+ ],
+ "formato": "formula1",
+ "subtitulos": "palabra",
+ "tono_voz": "misterio",
+ "musica": "tension",
+ "titulo": {
+  "en": "What if an iceberg flipped over right next to your boat? 🧊"
+ },
+ "descripcion": {
+  "en": "Icebergs roll over without warning: about 90% of the ice is under water, and as the sea melts it unevenly the balance shifts until the whole block turns. The roll can push out a wave meters high.\n\nScience explainer.\n\n#science #ocean"
+ },
+ "tags": {
+  "en": [
+   "iceberg flipping over",
+   "iceberg rolls",
+   "iceberg wave",
+   "why icebergs flip"
+  ]
+ },
+ "originalidad": "Shows the hidden 90% under the water and explains the flip as a balance problem, from the deck of a small boat.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "The iceberg is about to roll.",
+   "Thousands of tons turn over in seconds."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "sorpresa"
+    },
+    {
+     "t": "objeto",
+     "e": "🧊",
+     "x": 800,
+     "y": 800,
+     "tam": 180,
+     "anim": "flota"
+    },
+    {
+     "t": "objeto",
+     "e": "⛵",
+     "x": 300,
+     "y": 1100,
+     "tam": 120,
+     "anim": "bote"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "IT'S MOVING"
+     },
+     "y": 590,
+     "tam": 80,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "What if an iceberg flipped over right next to your boat?"
+   },
+   "destacar": {
+    "en": [
+     "iceberg",
+     "boat?"
+    ]
+   },
+   "dibujo": "You on a small boat pointing at an iceberg next to you."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "frente",
+     "cara": "sonrie",
+     "lleva": "📱"
+    },
+    {
+     "t": "objeto",
+     "e": "🧊",
+     "x": 800,
+     "y": 800,
+     "tam": 170,
+     "anim": "flota"
+    },
+    {
+     "t": "objeto",
+     "e": "🏠",
+     "x": 880,
+     "y": 1150,
+     "tam": 100,
+     "anim": "quieto"
+    }
+   ],
+   "texto": {
+    "en": "You're filming it from a small boat. It's quiet, white, and as tall as a house."
+   },
+   "destacar": {
+    "en": [
+     "filming",
+     "house."
+    ]
+   },
+   "dibujo": "You filming the iceberg with your phone; a house beside it for scale."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🧊",
+     "x": 800,
+     "y": 700,
+     "tam": 120,
+     "anim": "flota"
+    },
+    {
+     "t": "objeto",
+     "e": "💧",
+     "x": 800,
+     "y": 1100,
+     "tam": 180,
+     "anim": "late"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "90% HIDDEN"
+     },
+     "y": 330,
+     "tam": 70,
+     "fija": true
+    }
+   ],
+   "texto": {
+    "en": "But that's only the top. About ninety percent of it is hidden under the water."
+   },
+   "destacar": {
+    "en": [
+     "top.",
+     "ninety"
+    ]
+   },
+   "dibujo": "The huge hidden part of the iceberg under the water, much bigger than the top."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "cabeza",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🧊",
+     "x": 800,
+     "y": 820,
+     "tam": 170,
+     "anim": "tiembla"
+    },
+    {
+     "t": "objeto",
+     "e": "💧",
+     "x": 700,
+     "y": 1150,
+     "tam": 90,
+     "anim": "bote"
+    },
+    {
+     "t": "cartel",
+     "texto": {
+      "en": "WOULD YOU STAY THAT CLOSE?"
+     },
+     "y": 1540,
+     "tam": 58,
+     "fija": true,
+     "en": 0.3
+    }
+   ],
+   "texto": {
+    "en": "As the sea melts the bottom, the heavy part moves, and the whole thing becomes unstable."
+   },
+   "destacar": {
+    "en": [
+     "melts",
+     "unstable."
+    ]
+   },
+   "dibujo": "The iceberg starts to wobble as the bottom melts."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🧊",
+     "x": 800,
+     "y": 820,
+     "tam": 180,
+     "anim": "gira"
+    },
+    {
+     "t": "objeto",
+     "e": "🔄",
+     "x": 640,
+     "y": 650,
+     "tam": 100,
+     "anim": "gira"
+    }
+   ],
+   "texto": {
+    "en": "Then it rolls. Thousands of tons turning over in seconds."
+   },
+   "destacar": {
+    "en": [
+     "rolls.",
+     "seconds."
+    ]
+   },
+   "dibujo": "The iceberg rolls over completely."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "tarde"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "arriba",
+     "cara": "miedo"
+    },
+    {
+     "t": "objeto",
+     "e": "🌊",
+     "x": 800,
+     "y": 900,
+     "tam": 200,
+     "anim": "tiembla"
+    },
+    {
+     "t": "objeto",
+     "e": "⛵",
+     "x": 350,
+     "y": 1150,
+     "tam": 110,
+     "anim": "tiembla"
+    },
+    {
+     "t": "objeto",
+     "e": "💧",
+     "x": 650,
+     "y": 700,
+     "tam": 80,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "en": "The flip pushes out a wave several meters high, straight at your boat."
+   },
+   "destacar": {
+    "en": [
+     "wave",
+     "boat."
+    ]
+   },
+   "dibujo": "A big wave rolls out from the flipped iceberg toward your boat."
+  },
+  {
+   "fondo": "lab",
+   "capas": [
+    {
+     "t": "escenario",
+     "lugar": "playa",
+     "hora": "dia"
+    },
+    {
+     "t": "prota",
+     "ropa": "turquesa",
+     "pelo": "#3a2a4a",
+     "x": 540,
+     "y": 1400,
+     "brazo": "apunta",
+     "cara": "seria"
+    },
+    {
+     "t": "objeto",
+     "e": "🧊",
+     "x": 800,
+     "y": 800,
+     "tam": 180,
+     "anim": "flota"
+    },
+    {
+     "t": "objeto",
+     "e": "⛵",
+     "x": 300,
+     "y": 1100,
+     "tam": 120,
+     "anim": "bote"
+    }
+   ],
+   "texto": {
+    "en": "That's why boats keep their distance, because any iceberg can flip right next to your boat."
+   },
+   "destacar": {
+    "en": [
+     "distance,",
+     "boat."
+    ]
+   },
+   "dibujo": "You on the boat looking at the iceberg again, like at the start."
+  }
+ ]
+}
