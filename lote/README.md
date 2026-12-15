@@ -258,7 +258,13 @@
 > - **THREE.JS RAYOS X (decision del dueno 13/12, manda sobre lo de arriba):** si la maqueta ya esta portada a three.js
 >   (hay `motor/tres/ingenieria/maquetas/<maqueta>.js`), el episodio lleva `"blender": {"mecanismo": "<maqueta>", "motor": "tres", "estilo": "rayosx"}`
 >   (sin `cielo`) y escenas con `"y_sub": 1560`: carcasa en fantasma ambar, escenario de noche con sentido (`ESCENARIO` de la maqueta:
->   ciudad, campo, rio, mar, aeropuerto, via) y la pieza de la llamada en ambar. Se pinta con Chromium en `blender3d.yml` en unos minutos.
+>   ciudad, campo, rio, mar, aeropuerto, via) y la pieza de la llamada en ambar.
+>   **Un escenario distinto en cada video** (pedido del dueno 14/12, aprendido del canal de referencia: sus Shorts que despegan
+>   ponen cada objeto en su sitio de verdad, y los dos que se quedaron en ~40 vistas iban sobre un fondo vacio): en `blender`,
+>   `"escenario"` y `"hora"` (`noche` o `atardecer`) cambian los de la maqueta. Nunca el mismo escenario con la misma hora que el
+>   Short anterior del canal (mira el ultimo `episodios/cut*.json` de ese idioma). Las piezas de coche (`freno_disco`, `diferencial`,
+>   `amortiguador`, `motor_coche`) van en `"escenario": "taller"` (taller mecanico con banco, herramientas y elevador) o en
+>   `ciudad`, alternando; las demas solo cambian la `hora` (sus escenarios usan otra `CAJA`). La version ES lleva los mismos. Se pinta con Chromium en `blender3d.yml` en unos minutos.
 >   Las que aun no estan portadas siguen en Blender (barrio). Primero las portadas, y entre ellas **primero las de transporte y las maquinas
 >   grandes con mucho mecanismo moviendose** (decision del dueno 14/12: sus favoritas son aerogenerador, tuneladora y reloj; pidio trenes,
 >   vias, aviones y coche): `turbina_avion`, `tren_aterrizaje`, `cambio_agujas`, `freno_disco`, `diferencial`, `amortiguador`, `motor_coche`.
