@@ -1,57 +1,51 @@
 # Originalidad 2026-12-15
 
-Busquedas en YouTube: 26 (unas 2626 unidades de cuota).
+Busquedas en YouTube: 30 (unas 3030 unidades de cuota).
 
 | id | veredicto | titulo | por que |
 |---|---|---|---|
-| ep078 | unico | Day 61 of 100 to become a millionaire: a CHRISTMAS TREE delivery on a bicycle 🎄 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep079 | unico | Day 62 of 100 to become a millionaire: a professional QUEUE STANDER outside the toy store 🧸 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep080 | repetido | Day 63 of 100 to become a millionaire: an ESCAPE ROOM in his bathroom 🚪 | casi igual a nuestro TONI_EN/t2h2iRLxjII (0.86) |
-| ep081 | unico | Day 64 of 100 to become a millionaire: a DOG WALKER with nine dogs and one leash 🐕 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep082 | unico | Day 65 of 100 to become a millionaire: selling SNOW from the park in jars ❄️ | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep083 | unico | Day 66 of 100 to become a millionaire: a SNOWBALL FIGHT mercenary for hire ☃️ | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep084 | unico | Day 67 of 100 to become a millionaire: a PHOTOGRAPHER with a broken camera 📷 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep085 | unico | Day 68 of 100 to become a millionaire: an ICE RINK in his flooded kitchen ⛸️ | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep086 | unico | Day 69 of 100 to become a millionaire: a GINGERBREAD HOUSE builder for hire 🏠 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep087 | unico | Day 70 of 100 to become a millionaire: selling his ADVENT CALENDAR (already eaten) 📅 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep088 | repetido | Day 71 of 100 to become a millionaire: a CAR WASH in a snowstorm 🚗 | casi igual a nuestro TONI_EN/0NrJgfepSd4 (0.71) |
-| ep089 | repetido | Day 72 of 100 to become a millionaire: a TOUR GUIDE of his own street 🗺️ | casi igual a nuestro TONI_EN/XnHhDRyotFc (0.88) |
-| ep090 | repetido | Day 73 of 100 to become a millionaire: a FOOD DELIVERY service with no vehicle 🏃 | casi igual a nuestro TONI_EN/X4n34LvNE_k (0.67) |
-| ep091 | unico | Day 74 of 100 to become a millionaire: a PERSONAL TRAINER who can't do a push-up 💪 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep092 | unico | Day 75 of 100 to become a millionaire: a WEDDING DJ with one song 💿 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep093 | unico | Day 76 of 100 to become a millionaire: a GIFT RETURN line runner 🧾 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep094 | unico | Day 77 of 100 to become a millionaire: a CHIMNEY SWEEP before Christmas Eve 🧹 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep095 | unico | Day 78 of 100 to become a millionaire: a MALL ELF with a cold 🧝 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep096 | unico | Day 79 of 100 to become a millionaire: wrapping CARS as Christmas presents 🎀 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep097 | unico | Day 80 of 100 to become a millionaire: a NEW YEAR'S countdown clock that's always wrong ⏰ | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ysi187 | unico | ¿Y si te lloraran los ojos cada vez que comes? / What if your eyes cried every time you ate? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ysi188 | unico | ¿Y si se te pinchara un pulmón solo con estirarte? / What if your lung popped just from stretching? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ysi189 | cubierto | ¿Y si te doliera una muela solo al subir a un avión? / What if a tooth only hurt on planes? | es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ysi190 | unico | ¿Y si oyeras una explosión cada vez que te duermes? / What if you heard an explosion every time you fell asleep? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ysi191 | unico | ¿Y si el lago de tu pueblo se congelara con los peces dentro? / What if your lake froze with the fish still inside? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi192 | cubierto | ¿Y si naciera un volcán en tu huerto? / What if a volcano grew in your field? | es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi193 | unico | ¿Y si el corazón se te disparara cada vez que te levantas? / What if your heart raced every time you stood up? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi194 | unico | ¿Y si un iceberg más grande que Madrid se parara frente a tu costa? / What if an iceberg bigger than a city parked off your coast? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi195 | cubierto | ¿Y si un rayo te cayera estando dentro de casa? / What if lightning hit you inside your house? | es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi197 | cubierto | Why are casino dice see-through with sharp corners? / ¿Por qué los dados del casino son transparentes y con esquinas afiladas? | en: 6 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; es: 4 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi198 | cubierto | Why do fridge magnets only stick on one side? / ¿Por qué los imanes de la nevera solo pegan por un lado? | en: 25 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; es: 11 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi199 | unico | Why does your laptop slow down when it gets hot? / ¿Por qué tu portátil va lento cuando se calienta? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi200 | cubierto | Why do you feel your phone buzz when it didn't? / ¿Por qué notas que vibra el móvil cuando no ha vibrado? | en: 7 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; es: 2 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi201 | cubierto | Why doesn't Earth have craters like the Moon? / ¿Por qué la Tierra no tiene cráteres como la Luna? | en: 9 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano; es: 11 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi202 | cubierto | What if your phone battery swelled up in your pocket? / ¿Y si la batería del móvil se te hinchara en el bolsillo? | en: 5 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano; es: 1 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi203 | cubierto | What if you put a diamond in a fire? / ¿Y si metieras un diamante en el fuego? | en: 8 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano; es: 7 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi204 | cubierto | Why do GPS satellites need to run their clocks slow? / ¿Por qué los relojes de los satélites GPS van a otro ritmo? | en: 7 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; es: 2 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi205 | cubierto | Why is the Sun actually white, not yellow? / ¿Por qué el Sol es blanco y no amarillo? | en: 12 casi iguales en el top 25, 2 con mas de 100,000 vistas este ano; es: 19 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano |
+| ysi206 | cubierto | Why does the smallest gear on a bike make you fastest? / ¿Por qué el piñón más pequeño de la bici es el más rápido? | en: 3 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano; es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi207 | cubierto | What if a volcano erupted under a glacier? / ¿Y si un volcán entrara en erupción bajo un glaciar? | en: 5 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; es: 7 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
 
 ## Lo que YouTube autocompleta (lo que la gente busca de verdad)
 Usalo para el titulo: mejor si contiene una de estas frases tal cual (sin cambiar el nicho).
 
-- ep078 (en): christmas vacation downhill fast | christmas vacation dump truck | christ on a bike | christmas motorcycle
-- ep081 (en): dog walking a dog
-- ep083 (en): hire someone for snowball fight | hire someone for snowball fighting simulator codes | hire someone for snowball fighting simulator
-- ep084 (en): broken camera short film | photography gone wrong
-- ep085 (en): ice rink freezing | ice rink in house
-- ep086 (en): gingerbread house construction | gingerbread house fail | build a gingerbread house
-- ep087 (en): last to stop eating advent calendar
-- ep091 (en): personal trainer can't do push ups
-- ep092 (en): wedding dj only one song | wedding dj only one song on spotify
-- ep093 (en): returning gifts for people services
-- ep094 (en): chimney sweep children
-- ep095 (en): elf at the mall | elf funny | elf funny videos
-- ep096 (en): how to wrap a car as a gift | how to wrap a gift with clear wrap | wrapping a car pink | how to wrap a toy car gift
-- ep097 (en): new year countdown wrong time | new year countdown wrong time lyrics | new year countdown wrong time zone
-- ysi187 (en): crying when eating | crying while eating food
-- ysi188 (es): neumotorax espontaneo | neumotorax espontaneo primario
-- ysi188 (en): spontaneous pneumothorax animation | spontaneous pneumothorax | spontaneous pneumothorax treatment | spontaneous lung collapse
-- ysi189 (es): dolor de muela insoportable | dolor de muela insoportable que hacer | dolor de la muela | dolor de muela intenso
-- ysi190 (es): sindrome cabeza explosiva
-- ysi190 (en): exploding head syndrome | exploding head syndrome sound | exploding head syndrome simulation | exploding head syndrome sound effect | exploding head syndrome sound simulation | exploding head syndrome spiritual | exploding head syndrome noise | exploding head syndrome (ehs) | exploding head syndrome creepypasta | exploding head syndrome treatment
-- ysi191 (es): peces congelados | peces congelados vuelven a la vida
-- ysi191 (en): fish frozen in ice
+- ysi192 (es): volcanes de la sierra | volcan de taburiente | volcan activos en el mundo
+- ysi192 (en): volcano birth of an island | volcano born | volcano forming time lapse
+- ysi193 (es): taquicardia al dormir | taquicardia ansiedad | taquicardia al despertar por la mañana
+- ysi193 (en): heart racing when standing up
+- ysi194 (es): iceberg mas grande del mundo | iceberg mas grande del mundo se rompe
+- ysi194 (en): biggest iceberg in the world | biggest glacier in the world | big glacier in the world | biggest mountain glacier in the world | largest iceberg in the world
+- ysi195 (en): lightning strike in shower | lightning showers | lightning inside house
+- ysi197 (en): how to roll casino dice | casino dice table
+- ysi197 (es): dados de casino
+- ysi198 (en): fridge magnet problem | fridge magnet not working | fridge magnet not sticking | fridge magnet making diy | fridge magnets at home
+- ysi198 (es): imanes de nevera | imanes de refrigerador
+- ysi199 (en): laptop slow open hota hai | laptop slow on hota hai | laptop lag hota hai to kya kare | laptop slow and heating up | laptop getting very slow | laptop slow when plugged in | laptop lagging while plugged in
+- ysi200 (en): phantom phone vibration | phantom phone calls | phantom vibration syndrome
+- ysi200 (es): vibracion constante movil | vibraciones movil
+- ysi202 (en): swollen phone battery | swollen phone battery fix | swollen phone battery repair | bloated phone battery | swollen mobile battery repair | bulging phone battery | swollen cell phone battery | how to dispose swollen phone battery | how to remove swollen phone battery
+- ysi202 (es): bateria movil hinchada | bateria hinchada celular | bateria hinchada
+- ysi203 (en): diamond in fire | diamond firetail finch | diamond fireworks | diamond fire button | diamond fireworks 16 shot | diamond fireworks magic sky | diamond fireworks eddy | diamond fireworks amazing leaning tower | diamond fireworks business is booming | diamond in the sky firework
+- ysi203 (es): diamantes de tierra | diamante en el cielo
+- ysi204 (en): gps time dilation | gps satellite time dilation | gps satellites
+- ysi204 (es): gps reloj | reloj senderismo gps | relojes con gps para running
+- ysi205 (en): why is the sun white | why is the sun white instead of yellow | why is the sun white meme | why is the sun white now | why the sun appears white at noon
+- ysi205 (es): porque el sol es blanco | porque el sol es amarillo
+- ysi206 (en): bike gears explained small gear fastest
+- ysi206 (es): marchas de bicicleta
+- ysi207 (en): volcano in antarctica erupting
+- ysi207 (es): volcán hunga tonga | volcan exploto | volcan frio
