@@ -5,6 +5,11 @@ name: Lote semanal
 # Lo que se renderiza sale de lote/cola_auto.json (Shorts) y lote/cola_largos.json (largos 16:9 de ~11 min y sus Shorts anzuelo);
 # las dos las rellena la sesion semanal de guiones. Los anzuelos se publican siempre despues de su largo.
 on:
+  # Arranque normal: la sesion de guiones del martes, al acabar, escribe la fecha en lote/disparo.txt y lo sube (pedido del dueno 16/12:
+  # el cron de GitHub llego a retrasarse casi 11 h). El cron del miercoles queda de reserva y no hace nada si ya hubo disparo esta semana.
+  push:
+    branches: [main]
+    paths: ['lote/disparo.txt']
   schedule:
     - cron: '0 5 * * 3'
   workflow_dispatch:
@@ -36,7 +41,23 @@ env:
   YT_TOKEN_YSI_EN: ${{ secrets.YT_TOKEN_YSI_EN }}
 
 jobs:
+  puerta:
+    runs-on: ubuntu-latest
+    outputs:
+      seguir: ${{ steps.g.outputs.seguir }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: '${{ github.ref_name }}'}
+      - id: g
+        run: |
+          D=$(cat lote/disparo.txt 2>/dev/null || echo 2000-01-01)
+          if [ "${{ github.event_name }}" = schedule ] && [ $(( $(date +%s) - $(date -d "$D" +%s) )) -lt 259200 ]; then
+            echo "Ya lo lanzaron los guiones del $D: el cron de reserva no hace nada"; echo seguir=0 >> "$GITHUB_OUTPUT"
+          else echo seguir=1 >> "$GITHUB_OUTPUT"; fi
+
   plan:
+    needs: puerta
+    if: needs.puerta.outputs.seguir == '1'
     runs-on: ubuntu-latest
     outputs:
       episodios: ${{ steps.p.outputs.episodios }}
