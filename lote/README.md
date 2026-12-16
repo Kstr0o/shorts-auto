@@ -331,7 +331,7 @@
 > **Largos y anzuelos del Laboratorio (mapas):** el tipo de escena (`v.tipo`) ensena lo que dice la frase (si compara tamanos, `compara`;
 > si habla de gente, `cuadros`/`barras` de personas; si cuenta un viaje, `mapa` con `etiquetas` del recorrido), y el `doc` reacciona a lo que pasa.
 
-> **LARGOS DEL LABORATORIO PAUSADOS HASTA EL 15/12 (decision del dueno 1/12): NO escribir ni anadir a `lote/cola_largos.json` largos `labNNN` ni sus anzuelos hasta esa fecha; el esfuerzo va a los Shorts del Laboratorio. Lo ya programado no se toca. Los largos de Historias Sin Blanca siguen igual. Lo que sigue de este bloque y del siguiente sobre largos del Laboratorio queda en suspenso hasta el 15/12.**
+> **LARGOS DEL LABORATORIO PAUSADOS HASTA QUE EL CANAL PASE DE UNOS 500 SUBS (decision del dueno 15/12, ampliando la del 1/12 que era hasta el 15/12): NO escribir ni anadir a `lote/cola_largos.json` largos `labNNN` ni sus anzuelos; el esfuerzo va a los Shorts del Laboratorio. Lo ya programado no se toca. Los largos de Historias Sin Blanca siguen igual. Lo que sigue de este bloque y del siguiente sobre largos del Laboratorio queda en suspenso hasta esa condicion.**
 >
 > **OBLIGATORIO CADA MARTES (decision del dueno 23/11):** la sesion de guiones escribe SIEMPRE, ademas de los Shorts, los **2 largos del Laboratorio**
 > de la semana (viernes y lunes, 18:00, voz Jorge) con sus 3 anzuelos cada uno, y los anade a `lote/cola_largos.json`. Aunque el prompt de la tarea
