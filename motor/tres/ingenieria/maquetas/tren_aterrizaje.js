@@ -53,6 +53,7 @@ export function construir(K) {
     for (let k = 0; k < 5; k++) hijo(desliza, B.cil(`disco${s}${k}`, 0.5, 0.04, [0, s * (0.2 + k * 0.05), -LARGO], [GX, 0, 0], k % 2 ? CARB2 : CARB));
     hijo(desliza, B.caja(`pinza_freno${s}`, -0.2, 0.2, s * 0.17 - 0.03, s * 0.46 + 0.03, -LARGO + 0.38, -LARGO + 0.6, ORO));
   }
+  B.n.frenos_carbono = B.n['disco-12'];   // la pieza de PIEZAS: el disco de en medio de la rueda de la camara
   const CALOR = B.mat('calor_freno', [0.15, 0.02, 0], 0, 0.5, [1, 0.12, 0], 1.3, 0, 0.4);
   const calores = [-1, 1].map(s => hijo(desliza, B.cil(`calor${s}`, 0.53, 0.26, [0, s * 0.3, -LARGO], [GX, 0, 0], CALOR)));
   // compas (dos brazos naranja en tijera) que impide que el vastago gire
