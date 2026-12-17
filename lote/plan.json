@@ -1740,6 +1740,141 @@
    "canal": "TONI_EN",
    "publishAt": "2026-12-24T23:00:00Z",
    "estado": "pendiente"
+  },
+  {
+   "video": "his014_en",
+   "canal": "TONI_ES",
+   "publishAt": "2026-12-18T16:00:00Z",
+   "estado": "pendiente",
+   "tipo": "largo"
+  },
+  {
+   "video": "his014_p1_en",
+   "canal": "TONI_ES",
+   "publishAt": "2026-12-18T19:00:00Z",
+   "estado": "pendiente",
+   "tipo": "parte",
+   "largo": "his014_en"
+  },
+  {
+   "video": "his014_p2_en",
+   "canal": "TONI_ES",
+   "publishAt": "2026-12-19T11:00:00Z",
+   "estado": "pendiente",
+   "tipo": "parte",
+   "largo": "his014_en"
+  },
+  {
+   "video": "his014_p3_en",
+   "canal": "TONI_ES",
+   "publishAt": "2026-12-19T18:00:00Z",
+   "estado": "pendiente",
+   "tipo": "parte",
+   "largo": "his014_en"
+  },
+  {
+   "video": "his014_p4_en",
+   "canal": "TONI_ES",
+   "publishAt": "2026-12-20T11:00:00Z",
+   "estado": "pendiente",
+   "tipo": "parte",
+   "largo": "his014_en"
+  },
+  {
+   "video": "ysi223_es",
+   "canal": "YSI_ES",
+   "publishAt": "2026-12-20T12:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "video": "ysi212_en",
+   "canal": "YSI_EN",
+   "publishAt": "2026-12-20T14:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "video": "ysi224_es",
+   "canal": "YSI_ES",
+   "publishAt": "2026-12-20T19:30:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "video": "ysi222_en",
+   "canal": "YSI_EN",
+   "publishAt": "2026-12-20T23:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "video": "ysi225_es",
+   "canal": "YSI_ES",
+   "publishAt": "2026-12-21T12:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "video": "ysi231_en",
+   "canal": "YSI_EN",
+   "publishAt": "2026-12-21T14:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "video": "ysi226_es",
+   "canal": "YSI_ES",
+   "publishAt": "2026-12-21T19:30:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "video": "ysi232_en",
+   "canal": "YSI_EN",
+   "publishAt": "2026-12-21T23:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "video": "ysi227_es",
+   "canal": "YSI_ES",
+   "publishAt": "2026-12-22T12:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "video": "ysi233_en",
+   "canal": "YSI_EN",
+   "publishAt": "2026-12-22T14:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "video": "ysi228_es",
+   "canal": "YSI_ES",
+   "publishAt": "2026-12-22T19:30:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "video": "ysi234_en",
+   "canal": "YSI_EN",
+   "publishAt": "2026-12-22T23:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "video": "cut051_es",
+   "canal": "PODCASTS_ES",
+   "publishAt": "2026-12-22T20:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "video": "cut050_en",
+   "canal": "PODCASTS_EN",
+   "publishAt": "2026-12-22T20:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "video": "ysi235_en",
+   "canal": "YSI_EN",
+   "publishAt": "2026-12-23T14:00:00Z",
+   "estado": "pendiente"
+  },
+  {
+   "video": "ysi236_en",
+   "canal": "YSI_EN",
+   "publishAt": "2026-12-23T23:00:00Z",
+   "estado": "pendiente"
   }
  ]
 }
