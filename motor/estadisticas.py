@@ -39,6 +39,12 @@ from googleapiclient.discovery import build
 CANALES= {'TONI_ES': 'Historias Sin Blanca', 'TONI_EN': 'Broke Toons',
           'YSI_ES': 'El Laboratorio del Y Si', 'YSI_EN': 'The Mad Maybe Lab',
           'CLIPS': 'Daily Streamer Clips'}  # canal de clips: su token necesita los mismos permisos de lectura
+# canales del dashboard sin token de lectura: solo datos publicos (subs, videos, vistas, likes, comentarios) con YT_API_KEY
+PUBLICOS= {'ING_EN': ('A Deeper Look Into Engineering', 'UCt3X6K09eTAF8Z71EkYoKWw'),
+           'ING_ES': ('Ingenieria a Fondo', 'UCRbF4VnfaxIaJoshVq5kUxg'),
+           'ROBLOX': ('Stud Town Stories', 'UC8OTRR9qpOneJ6ztlU7_MnQ'),
+           'PODCASTS': ('The Podcast Clipper', 'UCaiRwlehZq8ha3ZR1hMjsLg')}
+NOMBRES= {**CANALES, **{k: n for k, (n, _) in PUBLICOS.items()}}
 OBJETIVO_PCT_VISTO= 80  # objetivo orientativo de % visto en Shorts (no es regla oficial de YouTube)
 METRICAS= 'views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,likes,comments,shares,subscribersGained'
 INICIO= '2026-11-01'
@@ -69,8 +75,9 @@ def tabla(resp):
     return [dict(zip(cols, fila)) for fila in resp.get('rows', [])]
 
 
-def videos_del_canal(yt):
-    canal= yt.channels().list(part='id,statistics,contentDetails', mine=True).execute()['items'][0]
+def videos_del_canal(yt, canal_id=None):
+    filtro= {'id': canal_id} if canal_id else {'mine': True}
+    canal= yt.channels().list(part='id,statistics,contentDetails', **filtro).execute()['items'][0]
     lista= canal['contentDetails']['relatedPlaylists']['uploads']
     ids, pagina= [], None
     while True:
@@ -392,7 +399,7 @@ def triaje(coms):
 def informe_md(hoy, todo):
     l= [f'# Informe de los canales {hoy}', '']
     for canal, d in todo.items():
-        l.append(f'## {CANALES[canal]}')
+        l.append(f'## {NOMBRES[canal]}')
         if 'error' in d:
             l+= [f'Error: {d["error"]}', '']
             continue
@@ -510,6 +517,19 @@ def main(carpeta):
             todo[canal]['senales']= senales(todo[canal])
             filas= todo[canal]['analitica'].get('por_video')
             todo[canal]['retencion']= retencion(ya, hoy, filas, videos, POR_TITULO) if isinstance(filas, list) else {}
+        except Exception as e:
+            todo[canal]= {'error': str(e)[:300]}
+        print(canal, 'ok' if 'error' not in todo[canal] else todo[canal]['error'])
+    for canal, (_, canal_id) in PUBLICOS.items():
+        if not LECTOR:
+            print('sin YT_API_KEY:', canal)
+            continue
+        try:
+            info, videos= videos_del_canal(LECTOR, canal_id)
+            todo[canal]= {'canal_id': info['id'], 'suscriptores': info['statistics'].get('subscriberCount'),
+                          'videos': videos, 'analitica': {}, 'publico': True,
+                          'comentarios_nuevos': comentarios(LECTOR, videos, desde),
+                          'comentarios_resumen': resumen_comentarios(LECTOR, videos, info['id'])}
         except Exception as e:
             todo[canal]= {'error': str(e)[:300]}
         print(canal, 'ok' if 'error' not in todo[canal] else todo[canal]['error'])
