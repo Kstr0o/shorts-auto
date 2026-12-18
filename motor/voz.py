@@ -700,19 +700,26 @@ def sintetizar_qwen(textos, idioma, wav_out, tono='misterio'):
         m= _qwen['m']
         clave= tono if idioma == 'en' else 'es'
         if clave not in _qwen:
-            if idioma == 'es' and os.path.exists(os.path.join(DIR_QWEN, 'es_alvaro.wav')):
-                # 29/11: el usuario eligio Qwen clonando entera (timbre y acento de Espana) la referencia es_alvaro.wav;
-                # la de antes (solo timbre de la voz inglesa) sacaba acento mexicano
-                with open(os.path.join(DIR_QWEN, 'es_alvaro.txt'), encoding='utf-8') as f:
-                    _qwen[clave]= m.create_voice_clone_prompt(ref_audio=os.path.join(DIR_QWEN, 'es_alvaro.wav'), ref_text=f.read().strip())
+            if idioma == 'es' and os.path.exists(os.path.join(DIR_QWEN, 'es_voz.wav')):
+                # 18/12: el usuario quiere para siempre la voz clonada de es_voz.wav (14 s con su texto exacto), clonada
+                # ENTERA (timbre, tono y entonacion), igual que el audio de prueba que aprobo
+                with open(os.path.join(DIR_QWEN, 'es_voz.txt'), encoding='utf-8-sig') as f:
+                    _qwen[clave]= m.create_voice_clone_prompt(ref_audio=os.path.join(DIR_QWEN, 'es_voz.wav'), ref_text=f.read().strip())
             elif idioma == 'es':
-                # 23/11: voz inglesa hablando espanol (solo el timbre); reserva si falta es_alvaro.wav
+                # 23/11: voz inglesa hablando espanol (solo el timbre); reserva si falta es_voz.wav
                 _qwen[clave]= m.create_voice_clone_prompt(ref_audio=os.path.join(DIR_QWEN, 'misterio.wav'), x_vector_only_mode=True)
             else:
                 with open(os.path.join(DIR_QWEN, f'{tono}.txt'), encoding='utf-8') as f:
                     _qwen[clave]= m.create_voice_clone_prompt(ref_audio=os.path.join(DIR_QWEN, f'{tono}.wav'), ref_text=f.read().strip())
         prompt= _qwen[clave]
         lengua= 'English' if idioma == 'en' else 'Spanish'
+        if idioma == 'es' and len(textos) > 1 and os.environ.get('VOZ_ES_SEGUIDA', '1') != '0':
+            # 18/12: en espanol el guion ENTERO de una vez (como el audio aprobado): pausas y enfasis naturales.
+            # Si no sale bien, sigue abajo escena a escena con la misma voz.
+            try:
+                return _qwen_seguida(m, prompt, textos, wav_out)
+            except Exception as e:
+                print(f'  qwen seguida no valio ({e!r}): escena a escena', flush=True)
         sr= None
         trozos, limites, t0= [], [], 0.0
         for t in textos:
@@ -735,6 +742,46 @@ def sintetizar_qwen(textos, idioma, wav_out, tono='misterio'):
         raise
     except Exception as e:
         raise VozFallo(f'qwen: {e!r}')
+    return _duracion(wav_out), por_escena
+
+
+def _qwen_seguida(m, prompt, textos, wav_out, tomas=3):
+    """Espanol: narra el guion entero en una sola pasada (hasta 3 tomas, semillas 11+97*t como en el PC), escucha
+    cada toma con whisper, se queda con la que mejor dice el guion y reparte las palabras entre escenas."""
+    import difflib
+    import numpy as np
+    import soundfile as sf
+    import torch
+    _LENG[0]= 'es'
+    texto= ' '.join(_hablado(t.strip(), 'es') for t in textos)
+    esperado= ''.join(_norm(w) for t in textos for w in t.split())
+    tmp= wav_out.replace('.wav', '_qs.wav')
+    mejor= None
+    for t in range(tomas):
+        torch.manual_seed(11 + 97 * t)
+        wavs, sr= m.generate_voice_clone(text=texto, language='Spanish', voice_clone_prompt=prompt)
+        a= np.asarray(wavs[0], dtype=np.float32).squeeze()
+        nz= np.where(np.abs(a) > 0.01)[0]
+        if len(nz):
+            a= a[max(0, nz[0] - int(sr * 0.04)):nz[-1] + int(sr * 0.1)]
+        a= _acortar_silencios(a, sr, 0.5)  # las pausas naturales se respetan; las de mas de 0,5 s se acortan
+        sf.write(tmp, a, sr)
+        marcas= _marcas_whisper(tmp, 'es')
+        oido= ''.join(_norm(x['p']) for x in marcas)
+        parecido= difflib.SequenceMatcher(None, esperado, oido, autojunk=False).ratio()
+        print(f'  qwen seguida toma {t}: parecido {parecido:.3f}, {len(a) / sr:.1f} s', flush=True)
+        if mejor is None or parecido > mejor[0]:
+            mejor= (parecido, a, sr, marcas)
+        if parecido >= 0.98:
+            break
+    parecido, a, sr, marcas= mejor
+    if parecido < 0.93:
+        raise VozFallo(f'qwen seguida: parecido {parecido:.2f}')
+    por_escena= alinear(textos, marcas)
+    if por_escena is None or any(not r for r in por_escena):
+        raise VozFallo('qwen seguida: no cuadran las escenas')
+    sf.write(tmp, a, sr)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', tmp, '-ac', '1', '-ar', '44100', wav_out], check=True)
     return _duracion(wav_out), por_escena
 
 
