@@ -346,7 +346,7 @@ Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados, i
 
 Moderacion: 0 videos con restriccion de edad, rechazo o bloqueo
 
-Programados: 10 (del 2026-12-19T12:00 al 2026-12-23T19:30 UTC)
+Programados: 9 (del 2026-12-19T19:30 al 2026-12-23T19:30 UTC)
 Comentarios de primer nivel: 11, sin responder: 3
 
 Comentarios nuevos: 3
@@ -594,6 +594,7 @@ Suscriptores: 7. Videos: 3.
 - % de vistas desde la busqueda de YouTube: ?%
 - Destacados (>= 3x la mediana de ? vistas): ninguno. Sacar pronto mas del mismo estilo (mismo nicho, formato, titulo y miniatura parecidos).
 Aun no hay analitica (YouTube tarda 1-2 dias en dar datos).
+No pude leer los comentarios de 2 videos: <HttpError 400 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&videoId=y-ltKHk7HNA&maxResults=100&order=time&tex
 
 Moderacion: 0 videos con restriccion de edad, rechazo o bloqueo
 
