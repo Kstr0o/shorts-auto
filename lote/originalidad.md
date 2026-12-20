@@ -1,48 +1,41 @@
 # Originalidad 2026-12-20
 
-Busquedas en YouTube: 26 (unas 2626 unidades de cuota).
+Busquedas en YouTube: 20 (unas 2020 unidades de cuota).
 
 | id | veredicto | titulo | por que |
 |---|---|---|---|
-| ysi262 | cubierto | ¿Y si tuvieras hipo durante 68 años sin parar? / What if you had hiccups for 68 years straight? | es: 19 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 16 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ysi263 | unico | ¿Y si oyeras una explosión dentro de tu cabeza al quedarte dormido? / What if you heard an explosion inside your head every time you fell asleep? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ysi264 | repetido | ¿Y si te lloraran los ojos cada vez que comes? / What if your eyes watered every single time you ate? | casi igual a nuestro YSI_ES/ZrXEzj86sZM (1.0) |
-| ysi265 | unico | ¿Y si al reírte se te doblaran las piernas? / What if laughing made your legs give out? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ysi266 | cubierto | ¿Y si tus dedos se volvieran blancos como la tiza con el frío? / What if your fingers turned white as chalk in the cold? | es: 9 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 15 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano |
-| ysi267 | cubierto | ¿Y si pudieras hacer rugir tus oídos cuando quisieras? / What if you could make your ears rumble whenever you wanted? | es: 1 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 9 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ysi268 | unico | ¿Y si te desmayaras al levantarte por la noche a hacer pis? / What if you fainted every time you got up at night to pee? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ysi269 | cubierto | ¿Y si pudieras oír cómo se mueven tus ojos? / What if you could hear your own eyeballs move? | es: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 23 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ysi270 | unico | ¿Y si un ruido fuerte te dejara tieso como una tabla? / What if a sudden noise made you fall over stiff as a board? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ysi271 | cubierto | ¿Y si después de operarte los ojos pudieras ver la luz ultravioleta? / What if eye surgery let you see ultraviolet light? | es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ysi272 | cubierto | ¿Y si pudieras ver con la lengua? / What if you could see with your tongue? | es: 2 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 10 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ysi273 | unico | ¿Y si notaras vibrar el móvil en el bolsillo sin que vibre? / What if you felt your phone buzz in your pocket when it never did? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ysi274 | repetido | ¿Y si tu corazón diera un vuelco cada vez que tragas agua fría? / What if your heart skipped every time you swallowed cold water? | casi igual a nuestro YSI_EN/ejyiBiAxcHo (0.67) |
-| ysi275 | unico | ¿Y si estornudaras cada vez que te arrancas una ceja? / What if you sneezed every time you plucked an eyebrow? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ysi276 | cubierto | ¿Y si la parte de tu cerebro que ve se encendiera con un ruido? / What if a sudden sound made you see a flash of light? | es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi277 | cubierto | ¿Y si se te quedara la boca abierta después de bostezar? / What if your jaw got stuck open after a yawn? | es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 4 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi278 | unico | ¿Y si tosieras cada vez que te limpias el oído? / What if you coughed every time you cleaned your ear? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi279 | unico | ¿Y si te despertaras con una mano que no puedes levantar? / What if you woke up with a hand you could not lift? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi280 | unico | ¿Y si te rugieran las tripas tan fuerte que lo oyera toda la clase? / What if your stomach growled so loud the whole class heard it? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi281 | repetido | ¿Y si oyeras tu propia respiración dentro de los oídos todo el día? / What if you heard your own breathing inside your ears all day? | casi igual a nuestro YSI_ES/f6IubDQXmPQ (0.67) |
+| ysi282 | unico | ¿Y si tocar una reja fría y templada a la vez te pareciera quemar? / What if touching cool and warm bars together felt like burning? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi283 | unico | ¿Y si se te moviera el párpado solo durante una semana? / What if your eyelid twitched on its own for a whole week? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi284 | cubierto | ¿Y si tu brazo flotara solo después de empujar una pared? / What if your arm floated up by itself after you pushed on a wall? | es: 7 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 1 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi285 | unico | ¿Y si la habitación diera vueltas cada vez que te tumbas en la cama? / What if the room spun every time you lay down in bed? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi286 | cubierto | ¿Y si olieras a tostada quemada sin que haya ninguna? / What if you smelled burnt toast that was not there? | es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 8 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi287 | unico | ¿Y si no pudieras parar de estornudar durante casi tres años? / What if you could not stop sneezing for almost three years? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
 
 ## Lo que YouTube autocompleta (lo que la gente busca de verdad)
 Usalo para el titulo: mejor si contiene una de estas frases tal cual (sin cambiar el nicho).
 
-- ysi262 (es): hipo repentino | hipo constante | hipo causas
-- ysi262 (en): man hiccups for 68 years | man who had hiccups for 68 years | man with hiccups for years | man hiccups
-- ysi263 (es): 8 horas de silencio absoluto | 10h de silencio absoluto | no puedo dormir en silencio porque el silencio hace demasiado ruido
-- ysi265 (es): reirse sin sonreir | reirse en momentos serios
-- ysi265 (en): leg memes | laughing at pain
-- ysi266 (es): dedos blancos
-- ysi266 (en): fingers turn white and numb when cold | finger cold | white fingers in the cold
-- ysi267 (es): como sonar la oreja | como hacer sonar la oreja
-- ysi267 (en): how to make ears move | how to move ears tutorial
-- ysi268 (es): dolor en la vejiga despues de orinar | sensacion de dolor al orinar | dolor al terminar de orinar | me duele la vejiga despues de orinar
-- ysi269 (es): como se produce la vision en el ojo | como se forman las imagenes en el ojo
-- ysi269 (en): hear your eyeballs move when we sleep | hear your eyeballs move
-- ysi270 (en): loud sounds that hurt your ears | loud noise that hurt your ears
-- ysi271 (es): luz ultravioleta que es | como ver luz ultravioleta | luz ultravioleta para ver manchas
-- ysi271 (en): blurriness after cataract surgery | eye procedure after cataract surgery | what to expect from cataract surgery | side effects after cataract surgery
-- ysi272 (es): la lengua del ciego | video de la lengua | lenguaje de ciegos | ojo con la lengua con la lengua
-- ysi272 (en): seeing with your tongue
-- ysi273 (es): como hacer que tu telefono no vibre | hacer que vibre el movil
-- ysi273 (en): this vibrates your phone | this will make your phone vibrate
-- ysi275 (es): que hacer si te depilas mal las cejas
-- ysi275 (en): sneezing while plucking eyebrows | sneeze eyebrows
-- ysi276 (es): ver luces como destellos | ver destellos de luz espiritualidad
-- ysi276 (en): seeing flashes of light when eyes are closed | why do i see flashes of light | seeing flashes of light
+- ysi277 (es): bostezar | bostezar mucho
+- ysi277 (en): jaw stuck open after yawning | jaw locked open after yawning | mouth stuck open after yawn | mouth gets stuck open when yawning
+- ysi278 (es): tapón en el oído
+- ysi278 (en): cough when cleaning ears
+- ysi279 (es): rehabilitacion mano caida | descomprimir nervio radial | deslizamiento nervio radial | deslizamiento nervio cubital | deslizamiento nervio mediano
+- ysi279 (en): woke up with sore shoulder | woke up with shoulder pain can't lift arm | woke up with shoulder pain
+- ysi280 (es): tripas cuento | tripas rugiendo | tripas historia
+- ysi280 (en): stomach growls in class | pov your stomach growls in class | stomach growling in class asmr | girl stomach growling in class | when your stomach growls in class | stomach rumbling in class | stomach noises in class | hungry stomach growling in class | my stomach growling in class | when your stomach growls in class gacha life
+- ysi282 (es): agua fria y caliente sonido | fría y caliente
+- ysi282 (en): thermal grill illusion
+- ysi283 (es): movimiento en el parpado del ojo | porque mi parpado se mueve solo | porque se te mueve el parpado del ojo izquierdo | porque se mueven los parpados delos ojos
+- ysi283 (en): eyelid twitching for months
+- ysi284 (es): brazos de monitor | brazo de monitor doble | como salir del estancamiento en press banca
+- ysi284 (en): arm on the wall trick
+- ysi285 (es): habitacion gris | habitacion 10m2 | habitacion insonorizada locura
+- ysi285 (en): room spinning while lying down
+- ysi286 (es): olor a quemado | que significa oler a quemado | significado de oler a quemado
+- ysi286 (en): what does it mean when you smell burnt toast | i can smell burnt toast | smell burnt toast
+- ysi287 (es): estornudos internos perros | estornudos perros
+- ysi287 (en): sneezing for 977 days captive | sneezing for 977 days
