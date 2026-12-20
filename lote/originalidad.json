@@ -25791,5 +25791,540 @@
    "time",
    "walked"
   ]
+ },
+ "ysi303": {
+  "id": "ysi303",
+  "fecha": "2026-12-20",
+  "titulo": "¿Y si tu párpado subiera solo cada vez que masticas chicle?",
+  "angulo": "síndrome de Marcus Gunn: dos nervios cruzados desde que naces",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "parpado se levanta al masticar marcus gunn",
+    "resultados": 5,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
+   "falta el titulo en en: sin el no se comprueba el otro canal"
+  ],
+  "autocompletar": {
+   "es": [
+    "porque al masticar me suena la mandibula",
+    "dolor al masticar mandibula",
+    "dolores en la mandibula",
+    "porque me tiembla la mandibula",
+    "chasquidos en la mandibula"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "chicle",
+   "mastica",
+   "parpado",
+   "solo",
+   "subiera",
+   "vez"
+  ]
+ },
+ "ysi304": {
+  "id": "ysi304",
+  "fecha": "2026-12-20",
+  "titulo": "¿Y si te salieran ronchas cada vez que sales de la ducha al frío?",
+  "angulo": "urticaria por frío: la piel suelta histamina con el cambio de temperatura",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "urticaria por frio al salir de la ducha",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
+   "falta el titulo en en: sin el no se comprueba el otro canal"
+  ],
+  "autocompletar": {
+   "es": [
+    "alergia al agua fria",
+    "alergia por el sudor"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "ducha",
+   "frio",
+   "roncha",
+   "sal",
+   "salieran",
+   "vez"
+  ]
+ },
+ "ysi305": {
+  "id": "ysi305",
+  "fecha": "2026-12-20",
+  "titulo": "¿Y si la piña te dejara la boca dormida y picando?",
+  "angulo": "la piña lleva una enzima que digiere tu propia boca mientras la comes",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "por que pica la boca al comer piña bromelina",
+    "resultados": 25,
+    "casi_iguales": 2,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "¿Por qué la PIÑA te pica en la boca? 🍍",
+      "vistas": 1281,
+      "fecha": "2026-11-28",
+      "canal": "El Porqué de Todo"
+     },
+     {
+      "titulo": "¿Por qué la piña pica en la boca?",
+      "vistas": 1069,
+      "fecha": "2026-12-13",
+      "canal": "Cuchara Curiosa"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
+   "falta el titulo en en: sin el no se comprueba el otro canal"
+  ],
+  "autocompletar": {
+   "es": [
+    "porque cuando como piña me pica la boca",
+    "porque pica la lengua cuando comes piña",
+    "que hacer cuando comes piña y te pica la lengua"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "boca",
+   "dejara",
+   "dormida",
+   "picando",
+   "pina"
+  ]
+ },
+ "ysi306": {
+  "id": "ysi306",
+  "fecha": "2026-12-20",
+  "titulo": "¿Y si al despertarte con fiebre tu cuarto pareciera diminuto?",
+  "angulo": "síndrome de Alicia: el cerebro calcula mal los tamaños",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "sindrome de alicia en el pais de las maravillas fiebre",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
+   "falta el titulo en en: sin el no se comprueba el otro canal"
+  ],
+  "autocompletar": {
+   "es": [
+    "sindrome de alicia en el pais de las maravillas"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "cuarto",
+   "despertarte",
+   "diminuto",
+   "fiebre",
+   "pareciera"
+  ]
+ },
+ "ysi307": {
+  "id": "ysi307",
+  "fecha": "2026-12-20",
+  "titulo": "¿Y si oyeras tu propia voz retumbar dentro de la cabeza?",
+  "angulo": "trompa de Eustaquio que se queda abierta: autofonía",
+  "propios": [
+   {
+    "video": "ysi263",
+    "titulo": "¿Y si oyeras una explosión dentro de tu cabeza al quedarte dormido? 💥",
+    "parecido": 0.5
+   },
+   {
+    "video": "YSI_ES/f6IubDQXmPQ",
+    "titulo": "¿Y si oyeras tu corazón dentro del oído todo el día? 👂",
+    "parecido": 0.4
+   },
+   {
+    "video": "YSI_ES/FAbplSKX5BU",
+    "titulo": "¿Y si oyeras tu corazón dentro del oído todo el día? 👂",
+    "parecido": 0.4
+   },
+   {
+    "video": "ysi167",
+    "titulo": "¿Y si oyeras tu corazón dentro del oído todo el día? 👂",
+    "parecido": 0.4
+   }
+  ],
+  "fuera": {
+   "es": {
+    "q": "oir tu propia voz retumbar trompa de eustaquio abierta",
+    "resultados": 0,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
+   "falta el titulo en en: sin el no se comprueba el otro canal"
+  ],
+  "autocompletar": {
+   "es": [
+    "oido trompa de eustaquio",
+    "trompa de eustaquio tapada"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "cabeza",
+   "dentro",
+   "oyera",
+   "propia",
+   "retumbar",
+   "voz"
+  ]
+ },
+ "ysi308": {
+  "id": "ysi308",
+  "fecha": "2026-12-20",
+  "titulo": "¿Y si todo te supiera a metal durante días después de comer piñones?",
+  "angulo": "síndrome de la boca de piñón: un sabor amargo que tarda en salir",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "sabor a metal despues de comer piñones",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
+   "falta el titulo en en: sin el no se comprueba el otro canal"
+  ],
+  "autocompletar": {
+   "es": []
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "comer",
+   "despu",
+   "durante",
+   "metal",
+   "pinon",
+   "supiera"
+  ]
+ },
+ "ysi309": {
+  "id": "ysi309",
+  "fecha": "2026-12-20",
+  "titulo": "¿Y si un zumo de lima al sol te dejara ampollas en la mano?",
+  "angulo": "fitofotodermatitis: la lima vuelve la piel sensible a la luz",
+  "propios": [],
+  "fuera": {
+   "es": null
+  },
+  "motivos": [
+   "busqueda es fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=ampollas+por+lima+y+sol+f",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)",
+   "falta el titulo en en: sin el no se comprueba el otro canal"
+  ],
+  "veredicto": "cubierto",
+  "parcial": true,
+  "firma": [
+   "ampolla",
+   "dejara",
+   "lima",
+   "mano",
+   "sol",
+   "zumo"
+  ]
+ },
+ "ysi310": {
+  "id": "ysi310",
+  "fecha": "2026-12-20",
+  "titulo": "¿Y si tu pis saliera rosa después de comer remolacha?",
+  "angulo": "beeturia: solo a algunos les pasa y depende del estómago",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "orina rosa despues de comer remolacha",
+    "resultados": 25,
+    "casi_iguales": 2,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "¿ORINAS ROSA DESPUÉS DE COMER BETABEL/ REMOLACHA? #betabel #remolacha #beetroot #orina #intestino",
+      "vistas": 2468,
+      "fecha": "2024-02-05",
+      "canal": "Dra. Marisela Granito"
+     },
+     {
+      "titulo": "¿Pis rosa después de comer remolacha? Por qué pasa 💗 #shorts",
+      "vistas": 997,
+      "fecha": "2026-12-08",
+      "canal": "Ponyatno"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
+   "falta el titulo en en: sin el no se comprueba el otro canal"
+  ],
+  "autocompletar": {
+   "es": []
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "comer",
+   "despu",
+   "pis",
+   "remolacha",
+   "rosa",
+   "saliera"
+  ]
+ },
+ "ysi311": {
+  "id": "ysi311",
+  "fecha": "2026-12-20",
+  "titulo": "What if your arm floated up on its own after you pushed against a wall?",
+  "angulo": "Kohnstamm phenomenon: the muscle keeps getting the push signal",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "arm floats up after pushing wall kohnstamm",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
+   "falta el titulo en es: sin el no se comprueba el otro canal"
+  ],
+  "autocompletar": {
+   "en": [
+    "arm on the wall trick"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "after",
+   "against",
+   "arm",
+   "floated",
+   "own",
+   "pushed",
+   "wall"
+  ]
+ },
+ "ysi312": {
+  "id": "ysi312",
+  "fecha": "2026-12-20",
+  "titulo": "What if you could hear your own eyeballs moving?",
+  "angulo": "a missing sliver of bone over the inner ear turns it into a microphone",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "hear your eyeballs move superior canal dehiscence",
+    "resultados": 25,
+    "casi_iguales": 9,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Man Hears His Eyeball Moving",
+      "vistas": 3013,
+      "fecha": "2011-08-30",
+      "canal": "InsidersHealth"
+     },
+     {
+      "titulo": "What If You Could HEAR Your Eyeballs Move? 👀 #shorts",
+      "vistas": 1409,
+      "fecha": "2026-11-06",
+      "canal": "Press X To Know"
+     },
+     {
+      "titulo": "Why you can hear your own eyeballs in your ear #medical #anatomy #hearing",
+      "vistas": 1020,
+      "fecha": "2026-11-21",
+      "canal": "Little Big Medicine"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "en: 9 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "en": [
+    "hear your eyeballs move superior canal dehiscence",
+    "hear your eyeballs move superior canal dehiscence syndrome",
+    "hear your eyeballs move superior canal dehiscence surgery"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "eyeball",
+   "hear",
+   "moving",
+   "own"
+  ]
+ },
+ "ysi313": {
+  "id": "ysi313",
+  "fecha": "2026-12-20",
+  "titulo": "What if writing on your skin with a fingernail left raised letters?",
+  "angulo": "dermatographism: scratches release histamine in a line",
+  "propios": [],
+  "fuera": {
+   "en": null
+  },
+  "motivos": [
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=skin+writing+raised+welts",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)",
+   "falta el titulo en es: sin el no se comprueba el otro canal"
+  ],
+  "veredicto": "cubierto",
+  "parcial": true,
+  "firma": [
+   "fingernail",
+   "left",
+   "letter",
+   "raised",
+   "skin",
+   "writing"
+  ]
+ },
+ "ysi314": {
+  "id": "ysi314",
+  "fecha": "2026-12-20",
+  "titulo": "What if scratching your leg made a spot on your back itch?",
+  "angulo": "referred itch: the spinal cord mixes up two addresses",
+  "propios": [],
+  "fuera": {
+   "en": null
+  },
+  "motivos": [
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=scratching+one+spot+itche",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)",
+   "falta el titulo en es: sin el no se comprueba el otro canal"
+  ],
+  "veredicto": "cubierto",
+  "parcial": true,
+  "firma": [
+   "back",
+   "itch",
+   "leg",
+   "made",
+   "scratching",
+   "spot"
+  ]
+ },
+ "ysi315": {
+  "id": "ysi315",
+  "fecha": "2026-12-20",
+  "titulo": "What if your teeth hurt every time a plane took off?",
+  "angulo": "trapped air under a filling grows as cabin pressure drops",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "tooth pain on airplane barodontalgia",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
+   "falta el titulo en es: sin el no se comprueba el otro canal"
+  ],
+  "autocompletar": {
+   "en": [
+    "tooth pain no cavity",
+    "why is tooth pain so painful"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "every",
+   "hurt",
+   "off",
+   "plane",
+   "teeth",
+   "time",
+   "took"
+  ]
+ },
+ "ysi316": {
+  "id": "ysi316",
+  "fecha": "2026-12-20",
+  "titulo": "What if taking your ponytail out made your whole scalp ache?",
+  "angulo": "hair follicle nerves stay switched on after hours of pulling",
+  "propios": [],
+  "fuera": {
+   "en": null
+  },
+  "motivos": [
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=why+does+your+scalp+hurt+",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)",
+   "falta el titulo en es: sin el no se comprueba el otro canal"
+  ],
+  "veredicto": "cubierto",
+  "parcial": true,
+  "firma": [
+   "ache",
+   "made",
+   "ponytail",
+   "scalp",
+   "taking",
+   "whole"
+  ]
+ },
+ "ysi317": {
+  "id": "ysi317",
+  "fecha": "2026-12-20",
+  "titulo": "What if your cheek sweated every time you smelled food?",
+  "angulo": "Frey syndrome: saliva nerves rewired to sweat glands",
+  "propios": [],
+  "fuera": {
+   "en": null
+  },
+  "motivos": [
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=cheek+sweating+when+eatin",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)",
+   "falta el titulo en es: sin el no se comprueba el otro canal"
+  ],
+  "veredicto": "cubierto",
+  "parcial": true,
+  "firma": [
+   "cheek",
+   "every",
+   "food",
+   "smelled",
+   "sweated",
+   "time"
+  ]
  }
 }
