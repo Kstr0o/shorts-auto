@@ -217,11 +217,13 @@
 >   print(r)"
 >   ```
 >   y escribe SOLO los que falten hasta 14 ES + 14 EN (si ya hay 7 ES, escribe 7 ES). Los de la reserva no vuelven a pasar por la
->   originalidad ni se reescriben. Reserva del 20/12: ES ysi251, 268, 278, 279, 280; EN ysi270, 273, 275, 282, 283, 285
+>   originalidad ni se reescriben. Reserva del 20/12 (completa, 14 + 14): ES ysi251, 268, 278, 279, 280, 288, 291, 292, 293, 294,
+>   303, 304, 306, 308; EN ysi270, 273, 275, 282, 283, 285, 297, 298, 299, 301, 302, 311, 314, 315
 >   (ysi263, 265 y 287 quitados: repetian ysi190, ysi157 y ysi134 de nuestros canales; `originalidad.py` no lo vio porque solo
 >   compara titulos: antes de escribir, busca tambien el MECANISMO en `episodios/*.json`, en los dos idiomas).
->   Quemados (cubiertos o repetidos, no reusar): ysi242-250, 252-267, 269, 271, 272, 274, 276, 277, 281, 284, 286, 287.
->   Siguiente id libre: **ysi288**. Ninguno de la reserva lleva `"prueba": "lista"` (esa prueba la deciden los guiones del martes 22/12).
+>   Quemados (propuestos y no escritos, no reusar): ysi242-250, 252-267, 269, 271, 272, 274, 276, 277, 281, 284, 286, 287,
+>   289, 290, 295, 296, 300, 305, 307, 309, 310, 312, 313, 316, 317.
+>   Siguiente id libre: **ysi318**. Ninguno de la reserva lleva `"prueba": "lista"` (esa prueba la deciden los guiones del martes 22/12).
 >
 > **Y si (Laboratorio y Mad Maybe Lab):**
 > - Cada escena lleva `"dibujo"`: una linea con lo que se ve ("El prota apoya la mano en la sarten y luego se mira la ampolla").
