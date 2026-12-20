@@ -9,7 +9,7 @@
 > `titulo`, `descripcion`, `tags` y `texto` de las escenas, y `config.json` reparte cada idioma en su propio hueco (`series.ysi.por_idioma`).
 > Ningun tema compartido entre los dos canales: Mad Maybe Lab prioriza sus "Why...?" de ingenieria/objetos cotidianos y espacio.
 > En `propuestas.json` de cada ysi pon `"idiomas"` y el `titulo` en LOS DOS idiomas (el del otro canal es la traduccion del tema): la
-> comprobacion de originalidad lo compara tambien con los videos del otro canal y, si falta, lo deja en "cubierto". Los ysi sin `idiomas` (antiguos, es + en)
+> comprobacion de originalidad lo compara tambien con los videos del otro canal y, si falta, lo deja en "incompleto" (no entra). Los ysi sin `idiomas` (antiguos, es + en)
 > ya no entran en el plan. Lo ya subido no se toca.
 >
 > **ARRANQUE DEL LOTE (decision del dueno 16/12).** El lote ya no espera al cron del miercoles 06:00 (GitHub llego a retrasarlo casi 11 h).
@@ -206,7 +206,7 @@
 >   Las hojas de revision quedan 14 dias como artefacto `hoja-<video>` de la ejecucion del lote.
 > - Originalidad, gancho y cuota igual que siempre. `literal.py` y `ritmo.py` no aplican a estos episodios (no tienen capas).
 > - **RESERVA HECHA POR ADELANTADO (20/12, pedido del dueno: "dejar hechas muchisimas escenas").** Puede haber Y si del LabMotor ya
->   escritos, con originalidad "unico" comprobada, en la cola y sin planificar. ANTES de proponer temas, cuenta cuantos hay por idioma:
+>   escritos, con la comprobacion hecha, en la cola y sin planificar. ANTES de proponer temas, cuenta cuantos hay por idioma:
 >   ```
 >   python3 -c "import json,os;c=json.load(open('lote/cola_auto.json'));ya={v['video'].rsplit('_',1)[0] for v in json.load(open('lote/plan.json'))['videos']};r={'es':0,'en':0}
 >   for e in c:
@@ -217,11 +217,13 @@
 >   print(r)"
 >   ```
 >   y escribe SOLO los que falten hasta 14 ES + 14 EN (si ya hay 7 ES, escribe 7 ES). Los de la reserva no vuelven a pasar por la
->   originalidad ni se reescriben. Reserva del 20/12: ES ysi251, 268, 278, 279, 280; EN ysi270, 273, 275, 282, 283, 285
+>   originalidad ni se reescriben. Reserva del 20/12 (completa, 14 + 14): ES ysi251, 268, 278, 279, 280, 288, 291, 292, 293, 294,
+>   303, 304, 306, 308; EN ysi270, 273, 275, 282, 283, 285, 297, 298, 299, 301, 302, 311, 314, 315
 >   (ysi263, 265 y 287 quitados: repetian ysi190, ysi157 y ysi134 de nuestros canales; `originalidad.py` no lo vio porque solo
 >   compara titulos: antes de escribir, busca tambien el MECANISMO en `episodios/*.json`, en los dos idiomas).
->   Quemados (cubiertos o repetidos, no reusar): ysi242-250, 252-267, 269, 271, 272, 274, 276, 277, 281, 284, 286, 287.
->   Siguiente id libre: **ysi288**. Ninguno de la reserva lleva `"prueba": "lista"` (esa prueba la deciden los guiones del martes 22/12).
+>   Quemados (propuestos y no escritos, no reusar): ysi242-250, 252-267, 269, 271, 272, 274, 276, 277, 281, 284, 286, 287,
+>   289, 290, 295, 296, 300, 305, 307, 309, 310, 312, 313, 316, 317.
+>   Siguiente id libre: **ysi318**. Ninguno de la reserva lleva `"prueba": "lista"` (esa prueba la deciden los guiones del martes 22/12).
 >
 > **Y si (Laboratorio y Mad Maybe Lab):**
 > - Cada escena lleva `"dibujo"`: una linea con lo que se ve ("El prota apoya la mano en la sarten y luego se mira la ampolla").
@@ -469,10 +471,15 @@ pon `"tono_voz"`: `misterio` (intriga, historias raras), `energia` (curiosidad, 
 o `drama` (emotivo, serio). Elige por el contenido, no por el canal. Si falta, se usa el de la serie (ep humor, how/ysi energia, his misterio).
 El espanol no cambia (Jorge).
 
-## Originalidad (obligatorio antes de escribir cualquier guion, pedido del dueno 22/11)
+## Originalidad -> VIRALIDAD (cambio del dueno 20/12: "busquemos la viralidad a partir de ahora, no la originalidad"; "eso si, sin repetirnos")
 
-Ningun episodio, largo ni historia entra en el plan si `lote/originalidad.json` no lo da por **"unico"** (lo exige `motor/lote.py`).
-Siempre dentro del mismo nicho de cada canal: se cambia el angulo, el dato o el formato, nunca el tipo de canal.
+Se eligen los temas que MAS PUEDEN VIRALIZAR, aunque haya videos parecidos en otros canales. Lo unico que no vale es repetirnos:
+ni un tema ya publicado en nuestros canales, ni uno que ya este en nuestra cola o en `episodios/` (en los dos idiomas: ES y EN siguen
+con temas distintos). La comprobacion se sigue lanzando igual (compara con lo nuestro y apunta el autocompletado), pero el veredicto
+**cubierto ya NO bloquea**: `motor/lote.py` deja entrar **unico** y **cubierto**, y para **repetido**, **incompleto** o sin comprobacion.
+Como `originalidad.py` solo compara titulos, busca ademas el MECANISMO del tema en `episodios/*.json` antes de escribir.
+Para la viralidad mira `datos` (historial.csv): en los Y si, los casos raros del dia a dia que te pueden pasar (en clase, en la cama,
+con el movil) retienen mas (decision del dueno 20/12 por tarjeta). Siempre dentro del mismo nicho de cada canal.
 
 1. Escribe `propuestas.json` con mas temas de los que necesitas (unos 1,5 por guion): por cada uno
    `{"id": "ysi015", "serie": "ysi", "titulo": {"es": "...", "en": "..."}, "angulo": "que lo hace distinto",
@@ -482,9 +489,8 @@ Siempre dentro del mismo nicho de cada canal: se cambia el angulo, el dato o el 
    `B=$(gzip -9c propuestas.json | base64 -w0)` y
    `gh api -X POST repos/Kstr0o/shorts-auto/actions/workflows/originalidad.yml/dispatches -f ref=main -f "inputs[propuestas]=$B"`.
    A los ~2 min lee `lote/originalidad.md` de main (`gh api "repos/Kstr0o/shorts-auto/contents/lote/originalidad.md" -H "Accept: application/vnd.github.raw"`).
-3. Veredictos: **unico** = escribelo. **cubierto** = ya hay 3 o mas videos casi iguales en el top 25 de YouTube o uno de mas de 100.000
-   vistas este ano: busca un angulo propio (dato concreto poco conocido, caso real, escala o personaje distinto, comparativa, serie por partes),
-   cambia titulo y busqueda y vuelve a comprobar (una segunda ronda como mucho). **repetido** = ya lo tenemos: descartalo.
+3. Veredictos: **unico** o **cubierto** = escribelo (cubierto solo dice que hay videos parecidos fuera; desde el 20/12 no importa).
+   **repetido** = ya lo tenemos: descartalo. **incompleto** = falta el titulo del otro idioma: anadelo y vuelve a comprobar.
    Si la busqueda en YouTube falla (API o cuota), lo que no se parece a nada nuestro sale **unico** con `"parcial": true`: relanza una vez
    y, si sigue fallando, haz 1 busqueda web por tema para descartar los trillados y escribelo igual (nunca nos quedamos sin videos por la API).
 4. No cambies mucho el titulo despues de comprobarlo (si cambia, `lote.py` pide comprobarlo otra vez).
