@@ -9,7 +9,13 @@ personaje fijo por partes, rótulos-píldora que siguen al objeto, anillos amari
   los tiempos (`load`, `phase`, `wt`, `at`), los subtítulos, la mezcla de efectos y el montaje con loudnorm -14 LUFS.
 - `lab.py`: `python lab.py escenas/<tema>.py <carpeta> <es|en> [grid]`. Sin `grid` renderiza `<Tema>-<LANG>-final.mp4` en la carpeta.
 - `escenas/pie.py`, `escenas/pomo.py`: los dos vídeos de prueba aprobados, ya sobre el motor común (salida comprobada igual que los originales).
-- `fondos/estallido.png`: hoja de fondos pintados (salón y neuronas).
+- `fondos/estallido.png`: hoja de fondos pintados (salón y neuronas) de las dos pruebas.
+- `fondos/lab/`: **biblioteca de 260 fondos pintados** (1080x1920, sin personas ni texto). `fondos/lab/catalogo.json` da por cada uno
+  `id`, `tipo` y `tema`, y `luz` (brillo medio de 0 a 255, para saber si es de día o de noche).
+  - `escenario` (224): vida diaria (casa, ciudad, colegio, hospital, tiendas, transporte, deporte y naturaleza, además de espacio e industria). Tienen el suelo libre en el tercio de abajo para el personaje.
+  - `interior` (36, números 45-60 y 241-260): fondos oscuros con el centro vacío, para la parte del mecanismo "por dentro".
+  - En una escena: `ROOM = fondo('68-salon-chimenea')` y `INSIDE = fondo('45-interior-neuronas')`, con `oscurecer=.3` si las piezas no resaltan.
+    Cuantos más fondos distintos, mejor: no repitas el mismo escenario dos días seguidos en el mismo canal.
 
 ## Qué necesita la carpeta de un vídeo
 - `voz.wav`: la toma elegida (ES: voz clonada Qwen3-TTS, 3 tomas del guion entero; EN: Qwen clonada de maqueta realista). Nunca estirar el audio ES.
@@ -23,6 +29,7 @@ TX = {'es': {...}, 'en': {...}}[LANG]      # todos los textos en pantalla, por i
 def frame(t) -> PIL.Image                  # 1080x1920 RGB; los subtítulos los pone el motor
 def sonidos(note, zap, rng)                # efectos: note(inicio, dur, vol, f0, f1, decay, noise)
 ```
+Fondos: `fondo('<id>')` de `fondos/lab/catalogo.json`. Elige un escenario que pegue con la pregunta y un interior que pegue con el mecanismo.
 `i, u, p = phase(t)` da la frase actual, el avance dentro de ella y la posición continua.
 Estructura del guion (14 frases aprox.): 0 gancho-pregunta, 1-2 el personaje lo vive, 3 corte al interior,
 4-10 mecanismo paso a paso con rótulos, 11 nombre técnico (aparece cuando se dice: `wt(11, -1)`), 12-13 vuelta tranquila y cierre/tarjeta.
