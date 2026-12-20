@@ -1,0 +1,104 @@
+{
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "labmotor": {
+  "escena": "ysi306"
+ },
+ "titulo": {
+  "es": "¿Y si al despertarte con fiebre tu cuarto pareciera diminuto? 🤒"
+ },
+ "descripcion": {
+  "es": "El tamaño de las cosas no lo ven los ojos: lo calcula una zona de atrás del cerebro. Con fiebre alta puede fallar un rato y las paredes parecen lejísimos y las manos enormes. Es el síndrome de Alicia en el País de las Maravillas, más común en niños.\n\n#Shorts #curiosidades #cuerpohumano"
+ },
+ "tags": {
+  "es": [
+   "síndrome de Alicia",
+   "fiebre",
+   "cerebro",
+   "tamaños"
+  ]
+ },
+ "originalidad": "El cuarto que se encoge con la fiebre, contado con la zona del cerebro que calcula los tamaños y se equivoca.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Tienes fiebre… y tu cuarto encoge.",
+   "Las paredes se alejan. Tus manos crecen."
+  ]
+ },
+ "escenas": [
+  {
+   "texto": {
+    "es": "¿Y si al despertarte con fiebre tu cuarto pareciera diminuto?"
+   }
+  },
+  {
+   "texto": {
+    "es": "Tienes fiebre y te despiertas en mitad de la noche."
+   }
+  },
+  {
+   "texto": {
+    "es": "Miras tu cuarto y todo parece lejísimos, como de juguete."
+   }
+  },
+  {
+   "texto": {
+    "es": "Mira lo que pasa en tu cerebro."
+   }
+  },
+  {
+   "texto": {
+    "es": "Tus ojos solo ven formas: el tamaño lo calcula tu cerebro."
+   }
+  },
+  {
+   "texto": {
+    "es": "Lo hace una zona de atrás, que junta lo que ves con lo que sientes."
+   }
+  },
+  {
+   "texto": {
+    "es": "Con la fiebre alta, esa zona puede fallar un rato."
+   }
+  },
+  {
+   "texto": {
+    "es": "Entonces calcula mal las distancias y los tamaños."
+   }
+  },
+  {
+   "texto": {
+    "es": "Las paredes se alejan, y tus manos parecen enormes."
+   }
+  },
+  {
+   "texto": {
+    "es": "Tus ojos están bien: el error está en la cuenta del cerebro."
+   }
+  },
+  {
+   "texto": {
+    "es": "Suele durar unos minutos y se va solo."
+   }
+  },
+  {
+   "texto": {
+    "es": "Se llama síndrome de Alicia en el País de las Maravillas."
+   }
+  },
+  {
+   "texto": {
+    "es": "Es más común en niños, con fiebre o con migraña."
+   }
+  },
+  {
+   "texto": {
+    "es": "Al bajar la fiebre, tu cuarto vuelve a su tamaño."
+   }
+  }
+ ]
+}
