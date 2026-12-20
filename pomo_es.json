@@ -1,0 +1,32 @@
+{
+ "formato": "labmotor",
+ "titulo": {
+  "es": "¿Por qué te da calambre el pomo de la puerta? ⚡",
+  "en": "Why does the door handle shock you? ⚡"
+ },
+ "descripcion": {
+  "es": "Al arrastrar los calcetines arrancas electrones y tu cuerpo se carga. Al acercar la mano al metal, la carga salta de golpe en forma de chispa.\n\n#Shorts #curiosidades #ciencia",
+  "en": "Shuffling your socks rips off electrons and your body charges up. When your hand gets close to the metal, the charge jumps all at once as a spark.\n\n#Shorts #science #facts"
+ },
+ "idea_de": null,
+ "comentario_canal": "",
+ "tags": {
+  "es": [
+   "electricidad estatica",
+   "calambre",
+   "pomo",
+   "electrones"
+  ],
+  "en": [
+   "static electricity",
+   "static shock",
+   "door handle",
+   "electrons"
+  ]
+ },
+ "sintetico": true,
+ "idioma": "es",
+ "voz": "qwen clonada (toma 0, parecido 1.0)",
+ "duracion": 40.5,
+ "archivo": "pomo_es.mp4"
+}
