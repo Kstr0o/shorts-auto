@@ -25216,7 +25216,10 @@
  "ysi288": {
   "id": "ysi288",
   "fecha": "2026-12-20",
-  "titulo": "¿Y si oyeras tu nombre en una sala llena de ruido sin estar escuchando?",
+  "titulo": {
+   "es": "¿Y si oyeras tu nombre en una sala llena de ruido sin estar escuchando?",
+   "en": "What if you heard your name across a noisy room without listening?"
+  },
   "angulo": "el cerebro vigila tu nombre aunque no prestes atencion (efecto fiesta)",
   "propios": [],
   "fuera": {
@@ -25226,26 +25229,63 @@
     "casi_iguales": 0,
     "grandes_ultimo_ano": 0,
     "ejemplos": []
+   },
+   "en": {
+    "q": "hear your name in a noisy room without listening",
+    "resultados": 25,
+    "casi_iguales": 11,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Heard your name in a noisy room? You weren&#39;t even listening (cocktail party effect)",
+      "vistas": 1163,
+      "fecha": "2026-11-18",
+      "canal": "Qalevia | Mind & Manifestation"
+     },
+     {
+      "titulo": "Why You Hear Your Name in a Noisy Room #shorts",
+      "vistas": 1117,
+      "fecha": "2026-12-18",
+      "canal": "Story_Voss"
+     },
+     {
+      "titulo": "Why do you hear your NAME across a noisy room? 👂 #shorts",
+      "vistas": 1045,
+      "fecha": "2026-12-19",
+      "canal": "Fun Fact's Fictions"
+     }
+    ]
    }
   },
   "motivos": [
-   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
-   "falta el titulo en en: sin el no se comprueba el otro canal"
+   "es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "en: 11 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
   ],
   "autocompletar": {
    "es": [
     "sonido como si estuvieras en una fiesta"
+   ],
+   "en": [
+    "i can only hear your name",
+    "i hear sounds in the hallway"
    ]
   },
   "veredicto": "cubierto",
   "firma": [
+   "acros",
    "escuchando",
    "estar",
+   "heard",
+   "listening",
    "llena",
+   "name",
+   "noisy",
    "nombre",
    "oyera",
+   "room",
    "ruido",
-   "sala"
+   "sala",
+   "without"
   ]
  },
  "ysi289": {
@@ -25339,119 +25379,122 @@
  "ysi291": {
   "id": "ysi291",
   "fecha": "2026-12-20",
-  "titulo": "¿Y si buscaras tus gafas por toda la casa llevándolas puestas?",
+  "titulo": {
+   "es": "¿Y si buscaras tus gafas por toda la casa llevándolas puestas?",
+   "en": "What if you searched the whole house for glasses you were wearing?"
+  },
   "angulo": "el cerebro deja de notar lo que no cambia y la busqueda falla",
   "propios": [],
   "fuera": {
-   "es": {
-    "q": "buscar las gafas llevandolas puestas por que",
-    "resultados": 25,
-    "casi_iguales": 1,
-    "grandes_ultimo_ano": 0,
-    "ejemplos": [
-     {
-      "titulo": "¿Alguna vez has buscado tus gafas… LLEVÁNDOLAS PUESTAS?🤓😂",
-      "vistas": 2854,
-      "fecha": "2026-10-05",
-      "canal": "BitCreation"
-     }
-    ]
-   }
+   "es": null,
+   "en": null
   },
   "motivos": [
-   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
-   "falta el titulo en en: sin el no se comprueba el otro canal"
+   "busqueda es fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=buscar+las+gafas+llevando",
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=searching+for+glasses+you",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
   ],
-  "autocompletar": {
-   "es": [
-    "como sacarle los cristales a unas gafas",
-    "como quitarle los cristales a unas gafas",
-    "como se cambian los cristales de las gafas",
-    "que es antirreflejo en los lentes"
-   ]
-  },
-  "veredicto": "cubierto",
+  "veredicto": "unico",
+  "parcial": true,
   "firma": [
    "buscara",
    "casa",
    "gafa",
+   "glass",
+   "house",
    "llevandola",
-   "puesta"
+   "puesta",
+   "searched",
+   "wearing",
+   "whole"
   ]
  },
  "ysi292": {
   "id": "ysi292",
   "fecha": "2026-12-20",
-  "titulo": "¿Y si te mordieras la lengua dormido todas las noches?",
+  "titulo": {
+   "es": "¿Y si te mordieras la lengua dormido todas las noches?",
+   "en": "What if you bit your tongue in your sleep every night?"
+  },
   "angulo": "mandibula que se mueve sola en el sueño y la lengua en medio",
-  "propios": [],
-  "fuera": {
-   "es": {
-    "q": "morderse la lengua dormido por que",
-    "resultados": 20,
-    "casi_iguales": 0,
-    "grandes_ultimo_ano": 0,
-    "ejemplos": []
+  "propios": [
+   {
+    "video": "YSI_EN/sV2VLboTvNo",
+    "titulo": "Why is every day a tiny bit longer than it used to be? 🌍",
+    "parecido": 0.4
+   },
+   {
+    "video": "ysi123",
+    "titulo": "Why is every day a tiny bit longer than it used to be? 🌍",
+    "parecido": 0.4
    }
+  ],
+  "fuera": {
+   "es": null,
+   "en": null
   },
   "motivos": [
-   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
-   "falta el titulo en en: sin el no se comprueba el otro canal"
+   "busqueda es fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=morderse+la+lengua+dormid",
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=biting+tongue+in+sleep+wh",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
   ],
-  "autocompletar": {
-   "es": [
-    "morder la lengua dormido"
-   ]
-  },
-  "veredicto": "cubierto",
+  "veredicto": "unico",
+  "parcial": true,
   "firma": [
+   "bit",
    "dormido",
+   "every",
    "lengua",
    "mordiera",
-   "noch"
+   "night",
+   "noch",
+   "sleep",
+   "tongue"
   ]
  },
  "ysi293": {
   "id": "ysi293",
   "fecha": "2026-12-20",
-  "titulo": "¿Y si te dormías tres segundos en clase sin darte cuenta?",
+  "titulo": {
+   "es": "¿Y si te dormías tres segundos en clase sin darte cuenta?",
+   "en": "What if you fell asleep for three seconds in class without noticing?"
+  },
   "angulo": "microsueño: zonas del cerebro se apagan con los ojos abiertos",
   "propios": [],
   "fuera": {
-   "es": {
-    "q": "microsueño en clase ojos abiertos",
-    "resultados": 23,
-    "casi_iguales": 0,
-    "grandes_ultimo_ano": 0,
-    "ejemplos": []
-   }
+   "es": null,
+   "en": null
   },
   "motivos": [
-   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
-   "falta el titulo en en: sin el no se comprueba el otro canal"
+   "busqueda es fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=microsue%C3%B1o+en+clase+",
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=microsleep+in+class+eyes+",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
   ],
-  "autocompletar": {
-   "es": [
-    "mirar a los ojos experimento",
-    "los ojos abiertos",
-    "dormido con los ojos abiertos",
-    "gente dormida con los ojos abiertos"
-   ]
-  },
-  "veredicto": "cubierto",
+  "veredicto": "unico",
+  "parcial": true,
   "firma": [
+   "asleep",
+   "clas",
    "clase",
    "cuenta",
    "darte",
    "dormia",
+   "fell",
+   "noticing",
+   "second",
    "segundo",
-   "tre"
+   "three",
+   "tre",
+   "without"
   ]
  },
  "ysi294": {
   "id": "ysi294",
   "fecha": "2026-12-20",
-  "titulo": "¿Y si se te escapara un gallo en mitad de una exposición?",
+  "titulo": {
+   "es": "¿Y si se te escapara un gallo en mitad de una exposición?",
+   "en": "What if your voice cracked in the middle of a class presentation?"
+  },
   "angulo": "las cuerdas vocales cambian de modo de golpe",
   "propios": [],
   "fuera": {
@@ -25461,23 +25504,30 @@
     "casi_iguales": 0,
     "grandes_ultimo_ano": 0,
     "ejemplos": []
-   }
+   },
+   "en": null
   },
   "motivos": [
-   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
-   "falta el titulo en en: sin el no se comprueba el otro canal"
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=why+does+your+voice+crack",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
   ],
   "autocompletar": {
    "es": [
     "gallo en la voz"
    ]
   },
-  "veredicto": "cubierto",
+  "veredicto": "unico",
+  "parcial": true,
   "firma": [
+   "clas",
+   "cracked",
    "escapara",
    "exposicion",
    "gallo",
-   "mitad"
+   "middle",
+   "mitad",
+   "presentation",
+   "voice"
   ]
  },
  "ysi295": {
@@ -25557,106 +25607,116 @@
  "ysi297": {
   "id": "ysi297",
   "fecha": "2026-12-20",
-  "titulo": "What if you jolted awake every night feeling like you fell off a cliff?",
+  "titulo": {
+   "es": "¿Y si te despertaras de golpe cada noche sintiendo que caes?",
+   "en": "What if you jolted awake every night feeling like you fell off a cliff?"
+  },
   "angulo": "hypnic jerk: the brain misreads relaxing muscles as falling",
   "propios": [],
   "fuera": {
-   "en": {
-    "q": "why do you jerk awake falling feeling",
-    "resultados": 25,
-    "casi_iguales": 0,
-    "grandes_ultimo_ano": 0,
-    "ejemplos": []
-   }
+   "es": null,
+   "en": null
   },
   "motivos": [
-   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
-   "falta el titulo en es: sin el no se comprueba el otro canal"
+   "busqueda es fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=sacudida+al+dormirse+sens",
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=why+do+you+jerk+awake+fal",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
   ],
-  "autocompletar": {
-   "en": [
-    "jerk when falling asleep"
-   ]
-  },
-  "veredicto": "cubierto",
+  "veredicto": "unico",
+  "parcial": true,
   "firma": [
    "awake",
+   "cae",
    "cliff",
+   "despertara",
    "every",
    "feeling",
    "fell",
+   "golpe",
    "jolted",
    "like",
    "night",
-   "off"
+   "noche",
+   "off",
+   "sintiendo"
   ]
  },
  "ysi298": {
   "id": "ysi298",
   "fecha": "2026-12-20",
-  "titulo": "What if every slushie gave you a headache behind your eyes for a minute?",
+  "titulo": {
+   "es": "¿Y si cada granizado te diera un dolor detrás de los ojos?",
+   "en": "What if every slushie gave you a headache behind your eyes for a minute?"
+  },
   "angulo": "cold palate, a widening artery, and referred pain",
   "propios": [],
   "fuera": {
-   "en": {
-    "q": "brain freeze why slushie headache",
-    "resultados": 25,
-    "casi_iguales": 0,
-    "grandes_ultimo_ano": 0,
-    "ejemplos": []
-   }
+   "es": null,
+   "en": null
   },
   "motivos": [
-   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
-   "falta el titulo en es: sin el no se comprueba el otro canal"
+   "busqueda es fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=dolor+de+cabeza+por+grani",
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=brain+freeze+why+slushie+",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
   ],
-  "autocompletar": {
-   "en": [
-    "brain freeze headache"
-   ]
-  },
-  "veredicto": "cubierto",
+  "veredicto": "unico",
+  "parcial": true,
   "firma": [
    "behind",
+   "detra",
+   "diera",
+   "dolor",
    "every",
    "eye",
    "gave",
+   "granizado",
    "headache",
    "minute",
+   "ojo",
    "slushie"
   ]
  },
  "ysi299": {
   "id": "ysi299",
   "fecha": "2026-12-20",
-  "titulo": "What if your fingers wrinkled in the bath because your nerves told them to?",
+  "titulo": {
+   "es": "¿Y si tus dedos se arrugaran en el baño porque tus nervios lo ordenan?",
+   "en": "What if your fingers wrinkled in the bath because your nerves told them to?"
+  },
   "angulo": "prune fingers are a nerve reflex, not water soaking in",
   "propios": [],
   "fuera": {
-   "en": {
-    "q": "why do fingers wrinkle in water nerves",
-    "resultados": 25,
+   "es": {
+    "q": "por que se arrugan los dedos en el agua nervios",
+    "resultados": 24,
     "casi_iguales": 0,
     "grandes_ultimo_ano": 0,
     "ejemplos": []
-   }
+   },
+   "en": null
   },
   "motivos": [
-   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
-   "falta el titulo en es: sin el no se comprueba el otro canal"
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=why+do+fingers+wrinkle+in",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
   ],
   "autocompletar": {
-   "en": [
-    "why do fingers wrinkle in water",
-    "why does your fingers wrinkle in water"
+   "es": [
+    "porque se te arrugan los dedos en el agua"
    ]
   },
-  "veredicto": "cubierto",
+  "veredicto": "unico",
+  "parcial": true,
   "firma": [
+   "arrugaran",
+   "bano",
    "bath",
    "because",
+   "dedo",
    "finger",
    "nerv",
+   "nervio",
+   "ordenan",
+   "porque",
    "them",
    "told",
    "wrinkled"
@@ -25719,34 +25779,33 @@
  "ysi301": {
   "id": "ysi301",
   "fecha": "2026-12-20",
-  "titulo": "What if your leg cramped so hard at night it woke you up screaming?",
+  "titulo": {
+   "es": "¿Y si un calambre en la pierna te despertara gritando de noche?",
+   "en": "What if your leg cramped so hard at night it woke you up screaming?"
+  },
   "angulo": "a tired nerve keeps the calf muscle switched on",
   "propios": [],
   "fuera": {
-   "en": {
-    "q": "why do night leg cramps happen",
-    "resultados": 25,
-    "casi_iguales": 0,
-    "grandes_ultimo_ano": 0,
-    "ejemplos": []
-   }
+   "es": null,
+   "en": null
   },
   "motivos": [
-   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
-   "falta el titulo en es: sin el no se comprueba el otro canal"
+   "busqueda es fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=calambre+en+la+pierna+de+",
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=why+do+night+leg+cramps+h",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
   ],
-  "autocompletar": {
-   "en": [
-    "why do leg cramps happen at night",
-    "why leg cramps happen at night"
-   ]
-  },
-  "veredicto": "cubierto",
+  "veredicto": "unico",
+  "parcial": true,
   "firma": [
+   "calambre",
    "cramped",
+   "despertara",
+   "gritando",
    "hard",
    "leg",
    "night",
+   "noche",
+   "pierna",
    "screaming",
    "woke"
   ]
@@ -25754,7 +25813,10 @@
  "ysi302": {
   "id": "ysi302",
   "fecha": "2026-12-20",
-  "titulo": "What if you forgot why you walked into a room every single time?",
+  "titulo": {
+   "es": "¿Y si olvidaras a qué entraste cada vez que cruzas una puerta?",
+   "en": "What if you forgot why you walked into a room every single time?"
+  },
   "angulo": "doorways split memories into separate events",
   "propios": [
    {
@@ -25764,105 +25826,99 @@
    }
   ],
   "fuera": {
-   "en": {
-    "q": "why do you forget why you walked into a room",
-    "resultados": 25,
-    "casi_iguales": 0,
-    "grandes_ultimo_ano": 0,
-    "ejemplos": []
-   }
+   "es": null,
+   "en": null
   },
   "motivos": [
-   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
-   "falta el titulo en es: sin el no se comprueba el otro canal"
+   "busqueda es fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=olvidar+a+que+entraste+en",
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=why+do+you+forget+why+you",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
   ],
-  "autocompletar": {
-   "en": [
-    "why do you forget why you walked into a room",
-    "when you forget why you walked into a room"
-   ]
-  },
-  "veredicto": "cubierto",
+  "veredicto": "unico",
+  "parcial": true,
   "firma": [
+   "cruza",
+   "entraste",
    "every",
    "forgot",
+   "olvidara",
+   "puerta",
    "room",
    "single",
    "time",
+   "vez",
    "walked"
   ]
  },
  "ysi303": {
   "id": "ysi303",
   "fecha": "2026-12-20",
-  "titulo": "¿Y si tu párpado subiera solo cada vez que masticas chicle?",
+  "titulo": {
+   "es": "¿Y si tu párpado subiera solo cada vez que masticas chicle?",
+   "en": "What if your eyelid lifted every time you chewed gum?"
+  },
   "angulo": "síndrome de Marcus Gunn: dos nervios cruzados desde que naces",
   "propios": [],
   "fuera": {
-   "es": {
-    "q": "parpado se levanta al masticar marcus gunn",
-    "resultados": 5,
-    "casi_iguales": 0,
-    "grandes_ultimo_ano": 0,
-    "ejemplos": []
-   }
+   "es": null,
+   "en": null
   },
   "motivos": [
-   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
-   "falta el titulo en en: sin el no se comprueba el otro canal"
+   "busqueda es fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=parpado+se+levanta+al+mas",
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=eyelid+lifts+when+chewing",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
   ],
-  "autocompletar": {
-   "es": [
-    "porque al masticar me suena la mandibula",
-    "dolor al masticar mandibula",
-    "dolores en la mandibula",
-    "porque me tiembla la mandibula",
-    "chasquidos en la mandibula"
-   ]
-  },
-  "veredicto": "cubierto",
+  "veredicto": "unico",
+  "parcial": true,
   "firma": [
+   "chewed",
    "chicle",
+   "every",
+   "eyelid",
+   "gum",
+   "lifted",
    "mastica",
    "parpado",
    "solo",
    "subiera",
+   "time",
    "vez"
   ]
  },
  "ysi304": {
   "id": "ysi304",
   "fecha": "2026-12-20",
-  "titulo": "¿Y si te salieran ronchas cada vez que sales de la ducha al frío?",
+  "titulo": {
+   "es": "¿Y si te salieran ronchas cada vez que sales de la ducha al frío?",
+   "en": "What if you broke out in hives every time you left a warm shower?"
+  },
   "angulo": "urticaria por frío: la piel suelta histamina con el cambio de temperatura",
   "propios": [],
   "fuera": {
-   "es": {
-    "q": "urticaria por frio al salir de la ducha",
-    "resultados": 25,
-    "casi_iguales": 0,
-    "grandes_ultimo_ano": 0,
-    "ejemplos": []
-   }
+   "es": null,
+   "en": null
   },
   "motivos": [
-   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
-   "falta el titulo en en: sin el no se comprueba el otro canal"
+   "busqueda es fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=urticaria+por+frio+al+sal",
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=cold+urticaria+hives+afte",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
   ],
-  "autocompletar": {
-   "es": [
-    "alergia al agua fria",
-    "alergia por el sudor"
-   ]
-  },
-  "veredicto": "cubierto",
+  "veredicto": "unico",
+  "parcial": true,
   "firma": [
+   "broke",
    "ducha",
+   "every",
    "frio",
+   "hiv",
+   "left",
    "roncha",
    "sal",
    "salieran",
-   "vez"
+   "shower",
+   "time",
+   "vez",
+   "warm"
   ]
  },
  "ysi305": {
@@ -25916,34 +25972,34 @@
  "ysi306": {
   "id": "ysi306",
   "fecha": "2026-12-20",
-  "titulo": "¿Y si al despertarte con fiebre tu cuarto pareciera diminuto?",
+  "titulo": {
+   "es": "¿Y si al despertarte con fiebre tu cuarto pareciera diminuto?",
+   "en": "What if your bedroom looked tiny when you woke up with a fever?"
+  },
   "angulo": "síndrome de Alicia: el cerebro calcula mal los tamaños",
   "propios": [],
   "fuera": {
-   "es": {
-    "q": "sindrome de alicia en el pais de las maravillas fiebre",
-    "resultados": 25,
-    "casi_iguales": 0,
-    "grandes_ultimo_ano": 0,
-    "ejemplos": []
-   }
+   "es": null,
+   "en": null
   },
   "motivos": [
-   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
-   "falta el titulo en en: sin el no se comprueba el otro canal"
+   "busqueda es fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=sindrome+de+alicia+en+el+",
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=alice+in+wonderland+syndr",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
   ],
-  "autocompletar": {
-   "es": [
-    "sindrome de alicia en el pais de las maravillas"
-   ]
-  },
-  "veredicto": "cubierto",
+  "veredicto": "unico",
+  "parcial": true,
   "firma": [
+   "bedroom",
    "cuarto",
    "despertarte",
    "diminuto",
+   "fever",
    "fiebre",
-   "pareciera"
+   "looked",
+   "pareciera",
+   "tiny",
+   "woke"
   ]
  },
  "ysi307": {
@@ -26005,33 +26061,37 @@
  "ysi308": {
   "id": "ysi308",
   "fecha": "2026-12-20",
-  "titulo": "¿Y si todo te supiera a metal durante días después de comer piñones?",
+  "titulo": {
+   "es": "¿Y si todo te supiera a metal durante días después de comer piñones?",
+   "en": "What if everything tasted like metal for days after eating pine nuts?"
+  },
   "angulo": "síndrome de la boca de piñón: un sabor amargo que tarda en salir",
   "propios": [],
   "fuera": {
-   "es": {
-    "q": "sabor a metal despues de comer piñones",
-    "resultados": 25,
-    "casi_iguales": 0,
-    "grandes_ultimo_ano": 0,
-    "ejemplos": []
-   }
+   "es": null,
+   "en": null
   },
   "motivos": [
-   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
-   "falta el titulo en en: sin el no se comprueba el otro canal"
+   "busqueda es fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=sabor+a+metal+despues+de+",
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=pine+mouth+metallic+taste",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
   ],
-  "autocompletar": {
-   "es": []
-  },
-  "veredicto": "cubierto",
+  "veredicto": "unico",
+  "parcial": true,
   "firma": [
+   "after",
    "comer",
    "despu",
    "durante",
+   "eating",
+   "everything",
+   "like",
    "metal",
+   "nut",
+   "pine",
    "pinon",
-   "supiera"
+   "supiera",
+   "tasted"
   ]
  },
  "ysi309": {
@@ -26107,35 +26167,36 @@
  "ysi311": {
   "id": "ysi311",
   "fecha": "2026-12-20",
-  "titulo": "What if your arm floated up on its own after you pushed against a wall?",
+  "titulo": {
+   "es": "¿Y si tu brazo flotara solo después de empujar una pared?",
+   "en": "What if your arm floated up on its own after you pushed against a wall?"
+  },
   "angulo": "Kohnstamm phenomenon: the muscle keeps getting the push signal",
   "propios": [],
   "fuera": {
-   "en": {
-    "q": "arm floats up after pushing wall kohnstamm",
-    "resultados": 25,
-    "casi_iguales": 0,
-    "grandes_ultimo_ano": 0,
-    "ejemplos": []
-   }
+   "es": null,
+   "en": null
   },
   "motivos": [
-   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
-   "falta el titulo en es: sin el no se comprueba el otro canal"
+   "busqueda es fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=brazo+flota+solo+despues+",
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=arm+floats+up+after+pushi",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
   ],
-  "autocompletar": {
-   "en": [
-    "arm on the wall trick"
-   ]
-  },
-  "veredicto": "cubierto",
+  "veredicto": "unico",
+  "parcial": true,
   "firma": [
    "after",
    "against",
    "arm",
+   "brazo",
+   "despu",
+   "empujar",
    "floated",
+   "flotara",
    "own",
+   "pared",
    "pushed",
+   "solo",
    "wall"
   ]
  },
@@ -26219,24 +26280,33 @@
  "ysi314": {
   "id": "ysi314",
   "fecha": "2026-12-20",
-  "titulo": "What if scratching your leg made a spot on your back itch?",
+  "titulo": {
+   "es": "¿Y si rascarte la pierna te diera picor en la espalda?",
+   "en": "What if scratching your leg made a spot on your back itch?"
+  },
   "angulo": "referred itch: the spinal cord mixes up two addresses",
   "propios": [],
   "fuera": {
+   "es": null,
    "en": null
   },
   "motivos": [
+   "busqueda es fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=rascarse+un+sitio+y+pica+",
    "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=scratching+one+spot+itche",
-   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)",
-   "falta el titulo en es: sin el no se comprueba el otro canal"
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
   ],
-  "veredicto": "cubierto",
+  "veredicto": "unico",
   "parcial": true,
   "firma": [
    "back",
+   "diera",
+   "espalda",
    "itch",
    "leg",
    "made",
+   "picor",
+   "pierna",
+   "rascarte",
    "scratching",
    "spot"
   ]
@@ -26244,37 +26314,36 @@
  "ysi315": {
   "id": "ysi315",
   "fecha": "2026-12-20",
-  "titulo": "What if your teeth hurt every time a plane took off?",
+  "titulo": {
+   "es": "¿Y si te dolieran las muelas cada vez que despega un avión?",
+   "en": "What if your teeth hurt every time a plane took off?"
+  },
   "angulo": "trapped air under a filling grows as cabin pressure drops",
   "propios": [],
   "fuera": {
-   "en": {
-    "q": "tooth pain on airplane barodontalgia",
-    "resultados": 25,
-    "casi_iguales": 0,
-    "grandes_ultimo_ano": 0,
-    "ejemplos": []
-   }
+   "es": null,
+   "en": null
   },
   "motivos": [
-   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
-   "falta el titulo en es: sin el no se comprueba el otro canal"
+   "busqueda es fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=dolor+de+muelas+en+el+avi",
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=tooth+pain+on+airplane+ba",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
   ],
-  "autocompletar": {
-   "en": [
-    "tooth pain no cavity",
-    "why is tooth pain so painful"
-   ]
-  },
-  "veredicto": "cubierto",
+  "veredicto": "unico",
+  "parcial": true,
   "firma": [
+   "avion",
+   "despega",
+   "dolieran",
    "every",
    "hurt",
+   "muela",
    "off",
    "plane",
    "teeth",
    "time",
-   "took"
+   "took",
+   "vez"
   ]
  },
  "ysi316": {
