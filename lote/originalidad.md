@@ -1,52 +1,48 @@
 # Originalidad 2026-12-20
 
-Busquedas en YouTube: 30 (unas 3030 unidades de cuota).
+Busquedas en YouTube: 26 (unas 2626 unidades de cuota).
 
 | id | veredicto | titulo | por que |
 |---|---|---|---|
-| ysi242 | cubierto | ¿Por qué das un salto justo cuando te estás quedando dormido? / Why do you jolt awake just as you fall asleep? | es: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 15 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ysi243 | cubierto | ¿Por qué se te olvida a qué ibas justo al cruzar una puerta? / Why do you forget what you came for the moment you walk through a door? | es: 25 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ysi244 | cubierto | ¿Por qué te quedas en blanco en un examen aunque te lo sepas? / Why does your mind go blank in an exam even when you know it? | es: 16 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 15 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ysi245 | cubierto | ¿Por qué chirría la tiza en la pizarra? / Why does chalk screech on a blackboard? | es: 8 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 5 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ysi246 | cubierto | ¿Por qué ves estrellitas al levantarte de golpe del sofá? / Why do you see stars when you stand up too fast from the couch? | es: 2 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 16 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ysi247 | cubierto | ¿Por qué se te tapa solo un lado de la nariz por la noche? / Why is only one side of your nose blocked at night? | es: 4 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 5 casi iguales en el top 25, 2 con mas de 100,000 vistas este ano |
-| ysi248 | cubierto | ¿Por qué te pitan los oídos cuando tu cuarto está en silencio? / Why do your ears ring when your room is silent? | es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 16 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ysi249 | cubierto | ¿Por qué te despiertas un minuto antes de que suene la alarma? / Why do you wake up a minute before your alarm goes off? | es: 24 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 23 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ysi250 | cubierto | ¿Por qué se te pone la piel de gallina con una canción? / Why do some songs give you goosebumps? | es: 17 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ysi251 | unico | ¿Por qué bostezas cuando ves bostezar a alguien en clase? / Why do you yawn when someone in class yawns? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ysi252 | cubierto | ¿Por qué el segundero del reloj parece pararse cuando lo miras? / Why does the clock's second hand freeze when you first look at it? | es: 4 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 23 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ysi253 | cubierto | ¿Por qué la cámara del móvil ve la luz del mando de la tele? / Why can your phone camera see your TV remote's light? | es: 6 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 18 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ysi254 | cubierto | ¿Por qué se apagan las estrellas fosforescentes del techo antes de que amanezca? / Why do glow-in-the-dark stars on your ceiling fade before morning? | es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 5 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ysi255 | cubierto | ¿Por qué olvidas el sueño a los pocos segundos de despertar? / Why do you forget your dream seconds after waking up? | es: 14 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 5 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano |
-| ysi256 | cubierto | ¿Por qué la pantalla del móvil no te hace caso con guantes? / Why does your phone screen ignore you when you wear gloves? | es: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 1 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi262 | cubierto | ¿Y si tuvieras hipo durante 68 años sin parar? / What if you had hiccups for 68 years straight? | es: 19 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 16 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi263 | unico | ¿Y si oyeras una explosión dentro de tu cabeza al quedarte dormido? / What if you heard an explosion inside your head every time you fell asleep? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi264 | repetido | ¿Y si te lloraran los ojos cada vez que comes? / What if your eyes watered every single time you ate? | casi igual a nuestro YSI_ES/ZrXEzj86sZM (1.0) |
+| ysi265 | unico | ¿Y si al reírte se te doblaran las piernas? / What if laughing made your legs give out? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi266 | cubierto | ¿Y si tus dedos se volvieran blancos como la tiza con el frío? / What if your fingers turned white as chalk in the cold? | es: 9 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 15 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano |
+| ysi267 | cubierto | ¿Y si pudieras hacer rugir tus oídos cuando quisieras? / What if you could make your ears rumble whenever you wanted? | es: 1 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 9 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi268 | unico | ¿Y si te desmayaras al levantarte por la noche a hacer pis? / What if you fainted every time you got up at night to pee? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi269 | cubierto | ¿Y si pudieras oír cómo se mueven tus ojos? / What if you could hear your own eyeballs move? | es: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 23 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi270 | unico | ¿Y si un ruido fuerte te dejara tieso como una tabla? / What if a sudden noise made you fall over stiff as a board? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi271 | cubierto | ¿Y si después de operarte los ojos pudieras ver la luz ultravioleta? / What if eye surgery let you see ultraviolet light? | es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi272 | cubierto | ¿Y si pudieras ver con la lengua? / What if you could see with your tongue? | es: 2 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 10 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi273 | unico | ¿Y si notaras vibrar el móvil en el bolsillo sin que vibre? / What if you felt your phone buzz in your pocket when it never did? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi274 | repetido | ¿Y si tu corazón diera un vuelco cada vez que tragas agua fría? / What if your heart skipped every time you swallowed cold water? | casi igual a nuestro YSI_EN/ejyiBiAxcHo (0.67) |
+| ysi275 | unico | ¿Y si estornudaras cada vez que te arrancas una ceja? / What if you sneezed every time you plucked an eyebrow? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi276 | cubierto | ¿Y si la parte de tu cerebro que ve se encendiera con un ruido? / What if a sudden sound made you see a flash of light? | es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
 
 ## Lo que YouTube autocompleta (lo que la gente busca de verdad)
 Usalo para el titulo: mejor si contiene una de estas frases tal cual (sin cambiar el nicho).
 
-- ysi242 (es): porque salto al dormir
-- ysi242 (en): why do we twitch when you fall asleep | why do you jump before falling asleep | why you twitch when falling asleep | sleep jerks when falling asleep | jolting awake when trying to fall asleep
-- ysi243 (es): olvidar a una ex | como olvidar un viejo amor | olvidar definitivamente a alguien | olvidar a alguien
-- ysi243 (en): when you forget why you walked into a room | have you ever walked into a room and forget why
-- ysi244 (en): why mind goes blank in exams
-- ysi245 (es): ruido tiza pizarra
-- ysi245 (en): chalk on a blackboard | chalk on a chalkboard
-- ysi246 (es): ver estrellitas en los ojos | ver estrellitas
-- ysi246 (en): why see stars when standing up fast
-- ysi247 (en): why only one nostril blocked at night
-- ysi248 (es): pitido de oidos sonido | ruido de silencio en los oídos | pitido de los oidos
-- ysi248 (en): why ears ring in silent room
-- ysi249 (es): porque me despierto antes de la alarma | para alarmas de despertar
-- ysi249 (en): why you wake up right before your alarm | waking up early vs late | wake up before alarm
-- ysi250 (es): musica piel de gallina | piel de gallina cancion
-- ysi250 (en): why music gives you goosebumps | why does music give you chills
-- ysi251 (es): porque se contagia el bostezo
-- ysi251 (en): why are yawns contagious | why is yawning contagious ted ed | why is yawning contagious vsauce
-- ysi252 (es): como poner 30 segundos en el reloj
-- ysi252 (en): second hand freezes when you look at their instagram | second hand freezes when you look at someone | second hand freezes when you look at me
-- ysi253 (es): camara oscura iphone | camara parpadea | camara movil
-- ysi253 (en): phone infrared remote control | infrared sensor for tv remote | tv remote using my phone
-- ysi254 (es): estrellas fosforescentes | estrellas fosforescentes para el techo | estrellas fluorescentes en el techo | estrellas fluorescentes | estrellas luces
-- ysi254 (en): why glow in the dark stars fade
-- ysi255 (es): recordar los sueños al despertar | como olvidar un sueño
-- ysi256 (es): como conectar un movil con la pantalla rota a pc | como manejar celular con tactil roto | como usar telefono con tactil dañado en pc
-- ysi256 (en): why is touch screen not working | how to fix non responding touch screen | touchscreen doesn't work
+- ysi262 (es): hipo repentino | hipo constante | hipo causas
+- ysi262 (en): man hiccups for 68 years | man who had hiccups for 68 years | man with hiccups for years | man hiccups
+- ysi263 (es): 8 horas de silencio absoluto | 10h de silencio absoluto | no puedo dormir en silencio porque el silencio hace demasiado ruido
+- ysi265 (es): reirse sin sonreir | reirse en momentos serios
+- ysi265 (en): leg memes | laughing at pain
+- ysi266 (es): dedos blancos
+- ysi266 (en): fingers turn white and numb when cold | finger cold | white fingers in the cold
+- ysi267 (es): como sonar la oreja | como hacer sonar la oreja
+- ysi267 (en): how to make ears move | how to move ears tutorial
+- ysi268 (es): dolor en la vejiga despues de orinar | sensacion de dolor al orinar | dolor al terminar de orinar | me duele la vejiga despues de orinar
+- ysi269 (es): como se produce la vision en el ojo | como se forman las imagenes en el ojo
+- ysi269 (en): hear your eyeballs move when we sleep | hear your eyeballs move
+- ysi270 (en): loud sounds that hurt your ears | loud noise that hurt your ears
+- ysi271 (es): luz ultravioleta que es | como ver luz ultravioleta | luz ultravioleta para ver manchas
+- ysi271 (en): blurriness after cataract surgery | eye procedure after cataract surgery | what to expect from cataract surgery | side effects after cataract surgery
+- ysi272 (es): la lengua del ciego | video de la lengua | lenguaje de ciegos | ojo con la lengua con la lengua
+- ysi272 (en): seeing with your tongue
+- ysi273 (es): como hacer que tu telefono no vibre | hacer que vibre el movil
+- ysi273 (en): this vibrates your phone | this will make your phone vibrate
+- ysi275 (es): que hacer si te depilas mal las cejas
+- ysi275 (en): sneezing while plucking eyebrows | sneeze eyebrows
+- ysi276 (es): ver luces como destellos | ver destellos de luz espiritualidad
+- ysi276 (en): seeing flashes of light when eyes are closed | why do i see flashes of light | seeing flashes of light
