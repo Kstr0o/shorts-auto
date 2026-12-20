@@ -1,0 +1,119 @@
+{
+ "serie": "ysi",
+ "idiomas": [
+  "es",
+  "en"
+ ],
+ "_nota": "Ejemplo aprobado por el dueno (19-20/12) para probar el LabMotor; no va en la cola del lote.",
+ "labmotor": {
+  "escena": "pie"
+ },
+ "titulo": {
+  "es": "¿Por qué se te duerme el pie al cruzar las piernas? 🦶",
+  "en": "Why does your foot fall asleep when you cross your legs? 🦶"
+ },
+ "descripcion": {
+  "es": "Un nervio aplastado contra el hueso deja al cerebro sin noticias del pie. Al soltarlo, despierta enviando mensajes desordenados: el hormigueo se llama parestesia.\n\n#Shorts #curiosidades #ciencia",
+  "en": "A nerve squeezed against the bone leaves your brain with no news from your foot. When it is released it wakes up firing scrambled messages: that tingling is called paresthesia.\n\n#Shorts #science #facts"
+ },
+ "tags": {
+  "es": [
+   "pie dormido",
+   "parestesia",
+   "nervio",
+   "hormigueo"
+  ],
+  "en": [
+   "foot asleep",
+   "paresthesia",
+   "nerve",
+   "pins and needles"
+  ]
+ },
+ "escenas": [
+  {
+   "texto": {
+    "es": "¿Por qué se te duerme el pie al cruzar las piernas?",
+    "en": "Why does your foot fall asleep when you cross your legs?"
+   }
+  },
+  {
+   "texto": {
+    "es": "Llevas un rato en el sofá, con una pierna encima de la otra.",
+    "en": "You've been on the couch for a while, one leg over the other."
+   }
+  },
+  {
+   "texto": {
+    "es": "Te levantas y, de repente, no sientes el pie.",
+    "en": "You stand up and, suddenly, you can't feel your foot."
+   }
+  },
+  {
+   "texto": {
+    "es": "Mira lo que pasa por dentro.",
+    "en": "Look at what's happening inside."
+   }
+  },
+  {
+   "texto": {
+    "es": "Por la pierna baja un nervio, como un cable lleno de mensajes.",
+    "en": "A nerve runs down your leg, like a cable full of messages."
+   }
+  },
+  {
+   "texto": {
+    "es": "Al cruzar las piernas, el peso lo aplasta contra el hueso.",
+    "en": "When you cross your legs, the weight squeezes it against the bone."
+   }
+  },
+  {
+   "texto": {
+    "es": "Los mensajes casi no pueden pasar.",
+    "en": "The messages can barely get through."
+   }
+  },
+  {
+   "texto": {
+    "es": "Y la sangre que lo alimenta llega con menos fuerza.",
+    "en": "And the blood that feeds it arrives with less force."
+   }
+  },
+  {
+   "texto": {
+    "es": "El cerebro deja de recibir noticias del pie.",
+    "en": "Your brain stops getting news from your foot."
+   }
+  },
+  {
+   "texto": {
+    "es": "Cuando te mueves, el nervio se libera.",
+    "en": "When you move, the nerve is released."
+   }
+  },
+  {
+   "texto": {
+    "es": "Al despertar, dispara mensajes desordenados.",
+    "en": "As it wakes up, it fires scrambled messages."
+   }
+  },
+  {
+   "texto": {
+    "es": "Ese hormigueo tiene nombre: parestesia.",
+    "en": "That tingling has a name: paresthesia."
+   }
+  },
+  {
+   "texto": {
+    "es": "En un par de minutos, todo vuelve a la normalidad.",
+    "en": "In a couple of minutes, everything goes back to normal."
+   }
+  },
+  {
+   "texto": {
+    "es": "Si te pasa a menudo y sin motivo, coméntalo con tu médico.",
+    "en": "If it happens often for no reason, talk to your doctor."
+   }
+  }
+ ]
+}

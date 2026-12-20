@@ -1,0 +1,40 @@
+# LabMotor: motor de los shorts del Laboratorio (formato aprobado 19/12)
+
+Dibujo 2D vectorial (PIL), 9:16, 1080x1920 a 30 fps. Mundo de 540x960 con cámara (zoom en vez de cortes),
+personaje fijo por partes, rótulos-píldora que siguen al objeto, anillos amarillos, subtítulos cortos.
+
+## Archivos
+- `base.py`: el motor común. Cámara (`camset`), primitivas (`oval`, `rect`, `tube`, `curve`, `body`, `arrow`, `bolt`, `ring`, `zzz`),
+  textos (`title`, `hook`, `tag`, `card`), fondos (`painted`, `dark`, `background`), el personaje (`person`),
+  los tiempos (`load`, `phase`, `wt`, `at`), los subtítulos, la mezcla de efectos y el montaje con loudnorm -14 LUFS.
+- `lab.py`: `python lab.py escenas/<tema>.py <carpeta> <es|en> [grid]`. Sin `grid` renderiza `<Tema>-<LANG>-final.mp4` en la carpeta.
+- `escenas/pie.py`, `escenas/pomo.py`: los dos vídeos de prueba aprobados, ya sobre el motor común (salida comprobada igual que los originales).
+- `fondos/estallido.png`: hoja de fondos pintados (salón y neuronas).
+
+## Qué necesita la carpeta de un vídeo
+- `voz.wav`: la toma elegida (ES: voz clonada Qwen3-TTS, 3 tomas del guion entero; EN: Qwen clonada de maqueta realista). Nunca estirar el audio ES.
+- `frases.json`: `{"duracion": s, "frases": [{"ini": s, "fin": s}, ...]}`, una entrada por frase del guion.
+- `palabras.json`: `[[frase, palabra, ini, fin], ...]` de Whisper alineado al guion (`palabras.py`).
+
+## Contrato de una escena (`escenas/<tema>.py`)
+```python
+from base import *
+TX = {'es': {...}, 'en': {...}}[LANG]      # todos los textos en pantalla, por idioma
+def frame(t) -> PIL.Image                  # 1080x1920 RGB; los subtítulos los pone el motor
+def sonidos(note, zap, rng)                # efectos: note(inicio, dur, vol, f0, f1, decay, noise)
+```
+`i, u, p = phase(t)` da la frase actual, el avance dentro de ella y la posición continua.
+Estructura del guion (14 frases aprox.): 0 gancho-pregunta, 1-2 el personaje lo vive, 3 corte al interior,
+4-10 mecanismo paso a paso con rótulos, 11 nombre técnico (aparece cuando se dice: `wt(11, -1)`), 12-13 vuelta tranquila y cierre/tarjeta.
+
+## Plan para el lote semanal (shorts-auto)
+1. La sesión semanal de guiones escribe por cada vídeo del Laboratorio: `guion.txt` ES y EN, y `escenas/<tema>.py` siguiendo este contrato.
+2. Actions: voz (Qwen ES/EN en CPU), Whisper (`palabras.py`) y elección de toma por fidelidad y pausas, `lab.py grid` para la hoja de revisión, render y subida como ahora.
+3. Si Whisper no da similitud 1.0 o una escena falla, ese vídeo no entra en el lote y queda avisado.
+
+## En la nube (shorts-auto)
+- `montar.py <ysiNNN_es> <salida>`: guion desde `escenas[].texto` del episodio, voz clonada en CPU (3 tomas del guion entero; EN con
+  `en_ref.wav` y frenada 9 %), `palabras.py`, `frases.json`, hoja (`<video>_hoja.jpg`), video y metadatos para la subida.
+  `--seco` hace solo la hoja con tiempos repartidos por letras, sin voz.
+- `.github/workflows/labmotor.yml`: un video por maquina; lo llama el lote con `lote/render_lab.json`. Para probar, poner ids en
+  `prueba.txt` y hacer push a una rama `claude/...`: deja mp4 y hoja en la rama `pruebas-lab`.
