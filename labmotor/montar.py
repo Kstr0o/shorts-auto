@@ -116,7 +116,8 @@ def main():
     shutil.copy(d / 'prev.jpg', salida / f'{vid}_hoja.jpg')
     dur = float(sp.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', mp4], capture_output=True, text=True).stdout)
     meta = {'formato': 'labmotor', 'titulo': ep['titulo'], 'descripcion': ep['descripcion'], 'idea_de': ep.get('idea_de'), 'comentario_canal': '',
-            'tags': ep.get('tags', []), 'sintetico': True, 'idioma': idi, 'voz': f'qwen clonada (toma {t}, parecido {parecido})',
+            'tags': ep.get('tags', []), 'sintetico': False,  # sin etiqueta de IA (pedido del dueno 20/12)
+            'idioma': idi, 'voz': f'qwen clonada (toma {t}, parecido {parecido})',
             'duracion': round(dur, 1), 'archivo': mp4.name}
     json.dump(meta, open(salida / f'{vid}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(f'{mp4}  {dur:.1f}s  toma {t}  parecido {parecido}')
