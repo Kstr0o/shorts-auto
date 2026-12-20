@@ -1,16 +1,44 @@
 {
  "TONI_ES": {
   "canal_id": "UCcL56SAkRs-TVzwWPrclX3Q",
-  "suscriptores": "29",
+  "suscriptores": "30",
   "videos": {
+   "aQ_Xun8JMks": {
+    "titulo": "The Whole City Fell Asleep at Noon. You Have 7 Days Before It Wakes Up. (Part 1)",
+    "publicado": "2026-12-20T19:00:06Z",
+    "privacidad": "public",
+    "programado": null,
+    "duracion": "PT2M8S",
+    "vistas_publicas": 407,
+    "likes_publicos": 11,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
+   "uM6jXqF-QP8": {
+    "titulo": "The Whole City Fell Asleep at Noon. You Have 7 Days Before It Wakes Up.",
+    "publicado": "2026-12-20T16:00:02Z",
+    "privacidad": "public",
+    "programado": null,
+    "duracion": "PT7M19S",
+    "vistas_publicas": 2,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
    "7U-67mFnWMM": {
     "titulo": "Everyone Has a Countdown Over Their Head. Yours Hit Zero Yesterday (Part 4)",
     "publicado": "2026-12-20T11:00:24Z",
     "privacidad": "public",
     "programado": null,
     "duracion": "PT1M52S",
-    "vistas_publicas": 2,
-    "likes_publicos": 0,
+    "vistas_publicas": 122,
+    "likes_publicos": 1,
     "comentarios_publicos": 0,
     "restringido_edad": false,
     "estado_subida": "processed",
@@ -23,7 +51,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT1M53S",
-    "vistas_publicas": 18,
+    "vistas_publicas": 15,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -79,7 +107,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT1M47S",
-    "vistas_publicas": 448,
+    "vistas_publicas": 447,
     "likes_publicos": 4,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -107,7 +135,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT7M36S",
-    "vistas_publicas": 17,
+    "vistas_publicas": 19,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -289,34 +317,6 @@
     "privacidad": "private",
     "programado": "2026-12-21T11:00:00Z",
     "duracion": "PT1M39S",
-    "vistas_publicas": 0,
-    "likes_publicos": 0,
-    "comentarios_publicos": 0,
-    "restringido_edad": false,
-    "estado_subida": "processed",
-    "rechazo": null,
-    "bloqueo_region": null
-   },
-   "aQ_Xun8JMks": {
-    "titulo": "The Whole City Fell Asleep at Noon. You Have 7 Days Before It Wakes Up. (Part 1)",
-    "publicado": "2026-12-16T19:04:05Z",
-    "privacidad": "private",
-    "programado": "2026-12-20T19:00:00Z",
-    "duracion": "PT2M8S",
-    "vistas_publicas": 0,
-    "likes_publicos": 0,
-    "comentarios_publicos": 0,
-    "restringido_edad": false,
-    "estado_subida": "processed",
-    "rechazo": null,
-    "bloqueo_region": null
-   },
-   "uM6jXqF-QP8": {
-    "titulo": "The Whole City Fell Asleep at Noon. You Have 7 Days Before It Wakes Up.",
-    "publicado": "2026-12-16T19:04:01Z",
-    "privacidad": "private",
-    "programado": "2026-12-20T16:00:00Z",
-    "duracion": "PT7M19S",
     "vistas_publicas": 0,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
@@ -569,7 +569,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT22S",
-    "vistas_publicas": 1000,
+    "vistas_publicas": 1001,
     "likes_publicos": 10,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -766,7 +766,7 @@
     "programado": null,
     "duracion": "PT24S",
     "vistas_publicas": 1010,
-    "likes_publicos": 24,
+    "likes_publicos": 23,
     "comentarios_publicos": 0,
     "restringido_edad": false,
     "estado_subida": "processed",
@@ -1311,7 +1311,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT34S",
-    "vistas_publicas": 3,
+    "vistas_publicas": 4,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -1808,6 +1808,17 @@
      "subscribersGained": 0
     },
     {
+     "video": "1KjNYTBkDXI",
+     "views": 38,
+     "estimatedMinutesWatched": 31,
+     "averageViewDuration": 76,
+     "averageViewPercentage": 70.73,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
      "video": "WMJJxj0tN04",
      "views": 33,
      "estimatedMinutesWatched": 8,
@@ -1929,22 +1940,33 @@
      "subscribersGained": 0
     },
     {
-     "video": "LHYCvQkO7XI",
-     "views": 20,
-     "estimatedMinutesWatched": 3,
-     "averageViewDuration": 18,
-     "averageViewPercentage": 13.37,
+     "video": "RKQLf_gRFsQ",
+     "views": 21,
+     "estimatedMinutesWatched": 11,
+     "averageViewDuration": 38,
+     "averageViewPercentage": 34.84,
      "likes": 0,
      "comments": 0,
      "shares": 0,
      "subscribersGained": 0
     },
     {
-     "video": "RKQLf_gRFsQ",
+     "video": "TyS4VHc-Pjg",
+     "views": 21,
+     "estimatedMinutesWatched": 19,
+     "averageViewDuration": 61,
+     "averageViewPercentage": 48.25,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "LHYCvQkO7XI",
      "views": 20,
-     "estimatedMinutesWatched": 10,
-     "averageViewDuration": 38,
-     "averageViewPercentage": 34.84,
+     "estimatedMinutesWatched": 3,
+     "averageViewDuration": 18,
+     "averageViewPercentage": 13.37,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -1978,6 +2000,17 @@
      "estimatedMinutesWatched": 5,
      "averageViewDuration": 20,
      "averageViewPercentage": 4.68,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "vh_3flAjrnQ",
+     "views": 17,
+     "estimatedMinutesWatched": 14,
+     "averageViewDuration": 53,
+     "averageViewPercentage": 11.66,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -2028,6 +2061,28 @@
      "subscribersGained": 0
     },
     {
+     "video": "EqYJxS-qvwU",
+     "views": 13,
+     "estimatedMinutesWatched": 2,
+     "averageViewDuration": 12,
+     "averageViewPercentage": 2.77,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "VoKYwsSYAhE",
+     "views": 13,
+     "estimatedMinutesWatched": 4,
+     "averageViewDuration": 24,
+     "averageViewPercentage": 26.85,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
      "video": "t_FJXRX1NvA",
      "views": 13,
      "estimatedMinutesWatched": 1,
@@ -2039,34 +2094,12 @@
      "subscribersGained": 0
     },
     {
-     "video": "EqYJxS-qvwU",
-     "views": 12,
-     "estimatedMinutesWatched": 2,
-     "averageViewDuration": 12,
-     "averageViewPercentage": 2.75,
-     "likes": 1,
-     "comments": 0,
-     "shares": 0,
-     "subscribersGained": 0
-    },
-    {
      "video": "OOsqQ_-ERFo",
      "views": 11,
      "estimatedMinutesWatched": 20,
      "averageViewDuration": 123,
      "averageViewPercentage": 23.22,
      "likes": 1,
-     "comments": 0,
-     "shares": 0,
-     "subscribersGained": 0
-    },
-    {
-     "video": "VoKYwsSYAhE",
-     "views": 11,
-     "estimatedMinutesWatched": 4,
-     "averageViewDuration": 22,
-     "averageViewPercentage": 24.43,
-     "likes": 0,
      "comments": 0,
      "shares": 0,
      "subscribersGained": 0
@@ -2508,6 +2541,12 @@
      "views": 37,
      "subscribersGained": 0,
      "estimatedMinutesWatched": 16
+    },
+    {
+     "day": "2026-12-18",
+     "views": 80,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 66
     }
    ],
    "edad_genero": [
@@ -2585,7 +2624,7 @@
    "paises": [
     {
      "country": "US",
-     "views": 8137
+     "views": 8184
     },
     {
      "country": "ES",
@@ -2647,15 +2686,15 @@
    "origen_trafico": [
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 19940
+     "views": 19999
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 502
+     "views": 505
     },
     {
      "insightTrafficSourceType": "RELATED_VIDEO",
-     "views": 161
+     "views": 179
     },
     {
      "insightTrafficSourceType": "YT_CHANNEL",
@@ -2693,8 +2732,8 @@
    "suscritos_o_no": [
     {
      "subscribedStatus": "UNSUBSCRIBED",
-     "views": 20771,
-     "averageViewPercentage": 47.31
+     "views": 20851,
+     "averageViewPercentage": 46.72
     },
     {
      "subscribedStatus": "SUBSCRIBED",
@@ -3102,37 +3141,37 @@
      3
     ]
    ],
-   "mediana_vistas": 43,
+   "mediana_vistas": 38,
    "destacados": [
     {
      "video": "nXZx8Kl_oBg",
      "titulo": "Every screen on Earth shows a countdown. Except yours (Part 1) ⏳",
      "vistas": 1144,
-     "veces_mediana": 26.6
+     "veces_mediana": 30.1
     },
     {
      "video": "kvV2ELQEqfc",
      "titulo": "My Dad Hasn't Said My Name in 12 Years. He Said It Every Night 🌉",
      "vistas": 1057,
-     "veces_mediana": 24.6
+     "veces_mediana": 27.8
     },
     {
      "video": "o6AGhDF-BRQ",
      "titulo": "I Woke Up as a Bus Driver. The Old Man Knew It Wasn't Her 🚌",
      "vistas": 1024,
-     "veces_mediana": 23.8
+     "veces_mediana": 26.9
     },
     {
      "video": "DNZMzAoBTYI",
      "titulo": "Apagón en el centro comercial con 2.000 personas (Parte 4) 🔑 #shorts",
      "vistas": 1016,
-     "veces_mediana": 23.6
+     "veces_mediana": 26.7
     },
     {
      "video": "9BehE1KLoWU",
      "titulo": "Día 7 de 100 para ser millonario: vende la TELE 📺 #shorts",
      "vistas": 1014,
-     "veces_mediana": 23.6
+     "veces_mediana": 26.7
     }
    ]
   },
@@ -3583,13 +3622,27 @@
   "canal_id": "UCDBfo3EB4ZaHoRhsdhoPQuw",
   "suscriptores": "16",
   "videos": {
+   "Nq8XqnRb6sA": {
+    "titulo": "Day 65 of 100 to become a millionaire: a SNOWBALL FIGHT mercenary for hire ☃️",
+    "publicado": "2026-12-20T14:00:01Z",
+    "privacidad": "public",
+    "programado": null,
+    "duracion": "PT23S",
+    "vistas_publicas": 66,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
    "JXa0A__S6XY": {
     "titulo": "Day 64 of 100 to become a millionaire: selling SNOW from the park in jars ❄️",
     "publicado": "2026-12-19T23:00:34Z",
     "privacidad": "public",
     "programado": null,
     "duracion": "PT24S",
-    "vistas_publicas": 145,
+    "vistas_publicas": 155,
     "likes_publicos": 1,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -3645,7 +3698,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT25S",
-    "vistas_publicas": 713,
+    "vistas_publicas": 706,
     "likes_publicos": 4,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -3687,8 +3740,8 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT27S",
-    "vistas_publicas": 61,
-    "likes_publicos": 2,
+    "vistas_publicas": 65,
+    "likes_publicos": 3,
     "comentarios_publicos": 0,
     "restringido_edad": false,
     "estado_subida": "processed",
@@ -3701,7 +3754,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT25S",
-    "vistas_publicas": 796,
+    "vistas_publicas": 797,
     "likes_publicos": 3,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -3813,20 +3866,6 @@
     "privacidad": "private",
     "programado": "2026-12-20T23:00:00Z",
     "duracion": "PT25S",
-    "vistas_publicas": 0,
-    "likes_publicos": 0,
-    "comentarios_publicos": 0,
-    "restringido_edad": false,
-    "estado_subida": "processed",
-    "rechazo": null,
-    "bloqueo_region": null
-   },
-   "Nq8XqnRb6sA": {
-    "titulo": "Day 65 of 100 to become a millionaire: a SNOWBALL FIGHT mercenary for hire ☃️",
-    "publicado": "2026-12-16T00:48:15Z",
-    "privacidad": "private",
-    "programado": "2026-12-20T14:00:00Z",
-    "duracion": "PT23S",
     "vistas_publicas": 0,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
@@ -4801,10 +4840,10 @@
     },
     {
      "video": "oVmdTNqcpt4",
-     "views": 626,
-     "estimatedMinutesWatched": 93,
+     "views": 633,
+     "estimatedMinutesWatched": 94,
      "averageViewDuration": 14,
-     "averageViewPercentage": 57.22999999999999,
+     "averageViewPercentage": 57.72999999999999,
      "likes": 1,
      "comments": 0,
      "shares": 0,
@@ -4999,10 +5038,10 @@
     },
     {
      "video": "-VwDhePYW2Q",
-     "views": 119,
-     "estimatedMinutesWatched": 12,
-     "averageViewDuration": 12,
-     "averageViewPercentage": 48.06,
+     "views": 125,
+     "estimatedMinutesWatched": 13,
+     "averageViewDuration": 13,
+     "averageViewPercentage": 49.08,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -5098,10 +5137,10 @@
     },
     {
      "video": "xFdfGg-TkeQ",
-     "views": 64,
+     "views": 66,
      "estimatedMinutesWatched": 11,
-     "averageViewDuration": 28,
-     "averageViewPercentage": 106.5,
+     "averageViewDuration": 27,
+     "averageViewPercentage": 102.41,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -5339,6 +5378,17 @@
      "subscribersGained": 0
     },
     {
+     "video": "73u-PB9wdiQ",
+     "views": 11,
+     "estimatedMinutesWatched": 2,
+     "averageViewDuration": 14,
+     "averageViewPercentage": 53.290000000000006,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
      "video": "Sc8-NbTV-kA",
      "views": 9,
      "estimatedMinutesWatched": 0,
@@ -5366,6 +5416,17 @@
      "estimatedMinutesWatched": 0,
      "averageViewDuration": 31,
      "averageViewPercentage": 96.88,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "bzpTrB2bttQ",
+     "views": 1,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 0,
+     "averageViewPercentage": 0,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -5665,6 +5726,12 @@
      "views": 648,
      "subscribersGained": 0,
      "estimatedMinutesWatched": 97
+    },
+    {
+     "day": "2026-12-18",
+     "views": 27,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 5
     }
    ],
    "edad_genero": [
@@ -5722,7 +5789,7 @@
    "paises": [
     {
      "country": "US",
-     "views": 10971
+     "views": 10995
     },
     {
      "country": "GB",
@@ -5784,7 +5851,7 @@
    "origen_trafico": [
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 16331
+     "views": 16357
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
@@ -5792,7 +5859,7 @@
     },
     {
      "insightTrafficSourceType": "YT_OTHER_PAGE",
-     "views": 138
+     "views": 139
     },
     {
      "insightTrafficSourceType": "YT_CHANNEL",
@@ -5818,13 +5885,13 @@
    "suscritos_o_no": [
     {
      "subscribedStatus": "UNSUBSCRIBED",
-     "views": 16836,
+     "views": 16861,
      "averageViewPercentage": 60.35
     },
     {
      "subscribedStatus": "SUBSCRIBED",
-     "views": 142,
-     "averageViewPercentage": 71.86
+     "views": 144,
+     "averageViewPercentage": 71.38
     }
    ],
    "terminos_busqueda": [
@@ -6230,37 +6297,37 @@
      2
     ]
    ],
-   "mediana_vistas": 87,
+   "mediana_vistas": 85,
    "destacados": [
     {
      "video": "c_VXIcg4L9Y",
      "titulo": "Day 2 of 100 to become a millionaire: selling a COURSE 🤑 #shorts",
      "vistas": 1271,
-     "veces_mediana": 14.6
+     "veces_mediana": 15.0
     },
     {
      "video": "Iwne3VF2yrA",
      "titulo": "Day 1 of 100 to become a millionaire: selling AIR 💨 #shorts",
      "vistas": 1227,
-     "veces_mediana": 14.1
+     "veces_mediana": 14.4
     },
     {
      "video": "ciemLaEbah8",
      "titulo": "Day 28 of 100 to become a millionaire: a CLOWN who can't stop crying 🤡",
      "vistas": 1027,
-     "veces_mediana": 11.8
+     "veces_mediana": 12.1
     },
     {
      "video": "e7cQ6vZ_vl0",
      "titulo": "Blackout at the mall with 2,000 people (Part 1) 🔦 #shorts",
      "vistas": 1006,
-     "veces_mediana": 11.6
+     "veces_mediana": 11.8
     },
     {
      "video": "HYmX_zCeN7M",
      "titulo": "Day 38 of 100 to become a millionaire: a FORTUNE TELLER with one cookie 🥠",
      "vistas": 998,
-     "veces_mediana": 11.5
+     "veces_mediana": 11.7
     }
    ]
   },
@@ -6603,34 +6670,34 @@
    },
    "oVmdTNqcpt4": {
     "duracion": 25,
-    "inicio": 1.259,
+    "inicio": 1.265,
     "corte_gancho_s": 3.0,
-    "pierde_gancho_pct": 10.5,
+    "pierde_gancho_pct": 10.6,
     "caidas": [
      {
       "seg": 4.8,
-      "pierde_pct": 4.2,
-      "se_decia": "escena 1: Day 48. Toni starts a wake-up service. With a trumpet. He can't play the trumpet."
-     },
-     {
-      "seg": 4.2,
-      "pierde_pct": 3.7,
+      "pierde_pct": 4.1,
       "se_decia": "escena 1: Day 48. Toni starts a wake-up service. With a trumpet. He can't play the trumpet."
      },
      {
       "seg": 4.5,
-      "pierde_pct": 3.4,
+      "pierde_pct": 3.6,
+      "se_decia": "escena 1: Day 48. Toni starts a wake-up service. With a trumpet. He can't play the trumpet."
+     },
+     {
+      "seg": 4.2,
+      "pierde_pct": 3.6,
       "se_decia": "escena 1: Day 48. Toni starts a wake-up service. With a trumpet. He can't play the trumpet."
      }
     ],
-    "final_pct": 20.6,
-    "desliza_pct_por_punto": 0.79,
+    "final_pct": 21.0,
+    "desliza_pct_por_punto": 0.78,
     "vs_parecidos": 0.41,
     "guion": "episodios/ep065.json",
     "gancho": "Day 48.",
     "formula": "reloj",
-    "pct_visto": 57.22999999999999,
-    "vistas": 626
+    "pct_visto": 57.72999999999999,
+    "vistas": 633
    },
    "y6Jkz7hwnjk": {
     "duracion": 31,
@@ -6726,6 +6793,20 @@
   "canal_id": "UC-BTDvSsSyoAyBqH6SI9lCQ",
   "suscriptores": "109",
   "videos": {
+   "svxkvx9omns": {
+    "titulo": "¿Y si te quedaras encerrado 41 horas en un ascensor? 🛗",
+    "publicado": "2026-12-20T19:30:15Z",
+    "privacidad": "public",
+    "programado": null,
+    "duracion": "PT28S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
    "lT7frUjzRTo": {
     "titulo": "¿Y si tu pueblo no viera el sol durante 83 días al año? ☀️",
     "publicado": "2026-12-20T12:00:26Z",
@@ -6746,7 +6827,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT30S",
-    "vistas_publicas": 27,
+    "vistas_publicas": 33,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -6760,7 +6841,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT27S",
-    "vistas_publicas": 3,
+    "vistas_publicas": 5,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -6774,7 +6855,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT27S",
-    "vistas_publicas": 1065,
+    "vistas_publicas": 1066,
     "likes_publicos": 11,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -6858,7 +6939,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT27S",
-    "vistas_publicas": 1262,
+    "vistas_publicas": 1263,
     "likes_publicos": 11,
     "comentarios_publicos": 4,
     "restringido_edad": false,
@@ -6872,7 +6953,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT26S",
-    "vistas_publicas": 1140,
+    "vistas_publicas": 1141,
     "likes_publicos": 14,
     "comentarios_publicos": 2,
     "restringido_edad": false,
@@ -6908,27 +6989,13 @@
     "rechazo": null,
     "bloqueo_region": null
    },
-   "svxkvx9omns": {
-    "titulo": "¿Y si te quedaras encerrado 41 horas en un ascensor? 🛗",
-    "publicado": "2026-12-17T08:42:57Z",
-    "privacidad": "private",
-    "programado": "2026-12-20T19:30:00Z",
-    "duracion": "PT28S",
-    "vistas_publicas": 0,
-    "likes_publicos": 0,
-    "comentarios_publicos": 0,
-    "restringido_edad": false,
-    "estado_subida": "processed",
-    "rechazo": null,
-    "bloqueo_region": null
-   },
    "vneVBHJxW6w": {
     "titulo": "¿Y si tu pelo se volviera blanco en pocas semanas? 🤍",
     "publicado": "2026-12-16T19:30:07Z",
     "privacidad": "public",
     "programado": null,
     "duracion": "PT32S",
-    "vistas_publicas": 1138,
+    "vistas_publicas": 1140,
     "likes_publicos": 14,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -7139,7 +7206,7 @@
     "programado": null,
     "duracion": "PT27S",
     "vistas_publicas": 1346,
-    "likes_publicos": 16,
+    "likes_publicos": 15,
     "comentarios_publicos": 0,
     "restringido_edad": false,
     "estado_subida": "processed",
@@ -8135,7 +8202,7 @@
     },
     {
      "video": "FdX-XAd-tAk",
-     "views": 1479,
+     "views": 1480,
      "estimatedMinutesWatched": 339,
      "averageViewDuration": 21,
      "averageViewPercentage": 63.67,
@@ -8189,23 +8256,23 @@
      "subscribersGained": 1
     },
     {
-     "video": "I7VxaqKkaps",
-     "views": 1325,
-     "estimatedMinutesWatched": 246,
-     "averageViewDuration": 21,
-     "averageViewPercentage": 60.04999999999999,
-     "likes": 17,
+     "video": "Y4tT1patokk",
+     "views": 1327,
+     "estimatedMinutesWatched": 326,
+     "averageViewDuration": 26,
+     "averageViewPercentage": 65.71,
+     "likes": 20,
      "comments": 0,
      "shares": 1,
      "subscribersGained": 3
     },
     {
-     "video": "Y4tT1patokk",
-     "views": 1323,
-     "estimatedMinutesWatched": 324,
-     "averageViewDuration": 26,
-     "averageViewPercentage": 65.65,
-     "likes": 20,
+     "video": "I7VxaqKkaps",
+     "views": 1326,
+     "estimatedMinutesWatched": 246,
+     "averageViewDuration": 21,
+     "averageViewPercentage": 60.04999999999999,
+     "likes": 17,
      "comments": 0,
      "shares": 1,
      "subscribersGained": 3
@@ -8234,7 +8301,7 @@
     },
     {
      "video": "-oR5CMIHmqo",
-     "views": 1293,
+     "views": 1294,
      "estimatedMinutesWatched": 267,
      "averageViewDuration": 18,
      "averageViewPercentage": 43.43,
@@ -8267,7 +8334,7 @@
     },
     {
      "video": "KkIwhIS7b1M",
-     "views": 1275,
+     "views": 1277,
      "estimatedMinutesWatched": 274,
      "averageViewDuration": 19,
      "averageViewPercentage": 60.53999999999999,
@@ -8275,6 +8342,17 @@
      "comments": 0,
      "shares": 0,
      "subscribersGained": 4
+    },
+    {
+     "video": "VISeIEhEEKQ",
+     "views": 1259,
+     "estimatedMinutesWatched": 225,
+     "averageViewDuration": 18,
+     "averageViewPercentage": 69,
+     "likes": 10,
+     "comments": 3,
+     "shares": 4,
+     "subscribersGained": 1
     },
     {
      "video": "t1SfX7gpv_U",
@@ -8289,7 +8367,7 @@
     },
     {
      "video": "6MPtVsvQg-0",
-     "views": 1237,
+     "views": 1238,
      "estimatedMinutesWatched": 339,
      "averageViewDuration": 26,
      "averageViewPercentage": 65.42,
@@ -8297,6 +8375,17 @@
      "comments": 0,
      "shares": 0,
      "subscribersGained": 3
+    },
+    {
+     "video": "B-jDlHGTYu8",
+     "views": 1217,
+     "estimatedMinutesWatched": 257,
+     "averageViewDuration": 18,
+     "averageViewPercentage": 49.51,
+     "likes": 17,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 4
     },
     {
      "video": "96VfuELOtgA",
@@ -8321,17 +8410,6 @@
      "subscribersGained": 3
     },
     {
-     "video": "VISeIEhEEKQ",
-     "views": 1212,
-     "estimatedMinutesWatched": 216,
-     "averageViewDuration": 18,
-     "averageViewPercentage": 69.08,
-     "likes": 10,
-     "comments": 3,
-     "shares": 4,
-     "subscribersGained": 1
-    },
-    {
      "video": "yS3WjABHzis",
      "views": 1211,
      "estimatedMinutesWatched": 206,
@@ -8341,17 +8419,6 @@
      "comments": 0,
      "shares": 0,
      "subscribersGained": 0
-    },
-    {
-     "video": "B-jDlHGTYu8",
-     "views": 1208,
-     "estimatedMinutesWatched": 255,
-     "averageViewDuration": 18,
-     "averageViewPercentage": 49.5,
-     "likes": 16,
-     "comments": 0,
-     "shares": 0,
-     "subscribersGained": 4
     },
     {
      "video": "tWRFvZ4R5KU",
@@ -8377,10 +8444,10 @@
     },
     {
      "video": "sE0mUeNnhQA",
-     "views": 1177,
+     "views": 1180,
      "estimatedMinutesWatched": 278,
      "averageViewDuration": 26,
-     "averageViewPercentage": 82.71,
+     "averageViewPercentage": 82.61,
      "likes": 11,
      "comments": 0,
      "shares": 0,
@@ -8388,7 +8455,7 @@
     },
     {
      "video": "HNkGA5v5OgM",
-     "views": 1170,
+     "views": 1171,
      "estimatedMinutesWatched": 283,
      "averageViewDuration": 24,
      "averageViewPercentage": 64.19,
@@ -8431,6 +8498,17 @@
      "subscribersGained": 1
     },
     {
+     "video": "MNDok-PSP3Y",
+     "views": 1145,
+     "estimatedMinutesWatched": 237,
+     "averageViewDuration": 19,
+     "averageViewPercentage": 60.25,
+     "likes": 15,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
      "video": "ghECAW0XtsU",
      "views": 1144,
      "estimatedMinutesWatched": 272,
@@ -8451,6 +8529,17 @@
      "comments": 1,
      "shares": 0,
      "subscribersGained": 5
+    },
+    {
+     "video": "vneVBHJxW6w",
+     "views": 1137,
+     "estimatedMinutesWatched": 214,
+     "averageViewDuration": 17,
+     "averageViewPercentage": 55.31,
+     "likes": 14,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 1
     },
     {
      "video": "XBRZ68wPlH4",
@@ -8475,17 +8564,6 @@
      "subscribersGained": 0
     },
     {
-     "video": "vneVBHJxW6w",
-     "views": 1130,
-     "estimatedMinutesWatched": 213,
-     "averageViewDuration": 17,
-     "averageViewPercentage": 55.3,
-     "likes": 14,
-     "comments": 0,
-     "shares": 0,
-     "subscribersGained": 1
-    },
-    {
      "video": "vhrJDSRLWfc",
      "views": 1120,
      "estimatedMinutesWatched": 216,
@@ -8495,6 +8573,17 @@
      "comments": 0,
      "shares": 0,
      "subscribersGained": 3
+    },
+    {
+     "video": "ZrXEzj86sZM",
+     "views": 1119,
+     "estimatedMinutesWatched": 186,
+     "averageViewDuration": 15,
+     "averageViewPercentage": 61.03000000000001,
+     "likes": 14,
+     "comments": 1,
+     "shares": 0,
+     "subscribersGained": 0
     },
     {
      "video": "eu8GQ9rH-W4",
@@ -8530,17 +8619,6 @@
      "subscribersGained": 3
     },
     {
-     "video": "ZrXEzj86sZM",
-     "views": 1102,
-     "estimatedMinutesWatched": 183,
-     "averageViewDuration": 15,
-     "averageViewPercentage": 61.07,
-     "likes": 14,
-     "comments": 1,
-     "shares": 0,
-     "subscribersGained": 0
-    },
-    {
      "video": "doQ-4GdFlqk",
      "views": 1099,
      "estimatedMinutesWatched": 456,
@@ -8574,6 +8652,17 @@
      "subscribersGained": 2
     },
     {
+     "video": "UwFKyFogsXU",
+     "views": 1090,
+     "estimatedMinutesWatched": 228,
+     "averageViewDuration": 19,
+     "averageViewPercentage": 62.5,
+     "likes": 15,
+     "comments": 0,
+     "shares": 1,
+     "subscribersGained": 2
+    },
+    {
      "video": "b2AvuaZU3IM",
      "views": 1084,
      "estimatedMinutesWatched": 269,
@@ -8585,19 +8674,8 @@
      "subscribersGained": 3
     },
     {
-     "video": "UwFKyFogsXU",
-     "views": 1082,
-     "estimatedMinutesWatched": 227,
-     "averageViewDuration": 19,
-     "averageViewPercentage": 62.74999999999999,
-     "likes": 15,
-     "comments": 0,
-     "shares": 1,
-     "subscribersGained": 2
-    },
-    {
      "video": "DhP8jIT4fBE",
-     "views": 1076,
+     "views": 1077,
      "estimatedMinutesWatched": 431,
      "averageViewDuration": 35,
      "averageViewPercentage": 81.6,
@@ -8605,6 +8683,28 @@
      "comments": 0,
      "shares": 0,
      "subscribersGained": 2
+    },
+    {
+     "video": "Jkieodh0-3g",
+     "views": 1062,
+     "estimatedMinutesWatched": 227,
+     "averageViewDuration": 21,
+     "averageViewPercentage": 63.05,
+     "likes": 22,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "czM_xFMB_cM",
+     "views": 1062,
+     "estimatedMinutesWatched": 226,
+     "averageViewDuration": 21,
+     "averageViewPercentage": 65.06,
+     "likes": 10,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 3
     },
     {
      "video": "wwjxbQ-J-Hk",
@@ -8618,33 +8718,11 @@
      "subscribersGained": 2
     },
     {
-     "video": "Jkieodh0-3g",
-     "views": 1060,
-     "estimatedMinutesWatched": 226,
-     "averageViewDuration": 21,
-     "averageViewPercentage": 62.97999999999999,
-     "likes": 22,
-     "comments": 0,
-     "shares": 0,
-     "subscribersGained": 0
-    },
-    {
-     "video": "czM_xFMB_cM",
-     "views": 1060,
-     "estimatedMinutesWatched": 226,
-     "averageViewDuration": 21,
-     "averageViewPercentage": 65.06,
-     "likes": 10,
-     "comments": 0,
-     "shares": 0,
-     "subscribersGained": 3
-    },
-    {
      "video": "f6IubDQXmPQ",
-     "views": 1051,
+     "views": 1052,
      "estimatedMinutesWatched": 208,
      "averageViewDuration": 18,
-     "averageViewPercentage": 58.37,
+     "averageViewPercentage": 58.31000000000001,
      "likes": 15,
      "comments": 0,
      "shares": 2,
@@ -8652,10 +8730,10 @@
     },
     {
      "video": "DHsFVCsH8hs",
-     "views": 1049,
+     "views": 1051,
      "estimatedMinutesWatched": 265,
      "averageViewDuration": 23,
-     "averageViewPercentage": 53.849999999999994,
+     "averageViewPercentage": 53.839999999999996,
      "likes": 12,
      "comments": 0,
      "shares": 0,
@@ -8673,11 +8751,22 @@
      "subscribersGained": 0
     },
     {
+     "video": "3F-_i52-8bY",
+     "views": 1043,
+     "estimatedMinutesWatched": 213,
+     "averageViewDuration": 19,
+     "averageViewPercentage": 72.64,
+     "likes": 11,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
      "video": "LFLUEvp3lvg",
-     "views": 1036,
-     "estimatedMinutesWatched": 178,
+     "views": 1038,
+     "estimatedMinutesWatched": 179,
      "averageViewDuration": 17,
-     "averageViewPercentage": 53.11,
+     "averageViewPercentage": 53.21,
      "likes": 8,
      "comments": 0,
      "shares": 0,
@@ -9219,6 +9308,12 @@
      "views": 2381,
      "subscribersGained": 1,
      "estimatedMinutesWatched": 409
+    },
+    {
+     "day": "2026-12-18",
+     "views": 2300,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 470
     }
    ],
    "edad_genero": [
@@ -9255,7 +9350,7 @@
     {
      "ageGroup": "age35-44",
      "gender": "female",
-     "viewerPercentage": 14
+     "viewerPercentage": 13.9
     },
     {
      "ageGroup": "age35-44",
@@ -9296,85 +9391,85 @@
    "paises": [
     {
      "country": "MX",
-     "views": 17244
+     "views": 17878
     },
     {
      "country": "US",
-     "views": 15792
+     "views": 16346
     },
     {
      "country": "AR",
-     "views": 9074
+     "views": 9264
     },
     {
      "country": "ES",
-     "views": 8975
+     "views": 9101
     },
     {
      "country": "CO",
-     "views": 5857
+     "views": 6023
     },
     {
      "country": "PE",
-     "views": 4551
+     "views": 4612
     },
     {
      "country": "CL",
-     "views": 4273
+     "views": 4337
     },
     {
      "country": "VE",
-     "views": 3064
-    },
-    {
-     "country": "EC",
-     "views": 1989
+     "views": 3115
     },
     {
      "country": "DO",
-     "views": 1985
+     "views": 2082
+    },
+    {
+     "country": "EC",
+     "views": 2014
     },
     {
      "country": "BO",
-     "views": 1734
+     "views": 1757
     },
     {
      "country": "GT",
-     "views": 1367
+     "views": 1389
     },
     {
      "country": "PY",
-     "views": 1316
+     "views": 1372
     },
     {
      "country": "HN",
-     "views": 1217
+     "views": 1260
     },
     {
      "country": "SV",
-     "views": 1058
+     "views": 1085
     }
    ],
    "origen_trafico": [
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 82062
+     "views": 84286
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 2608
+     "views": 2664
     },
     {
      "insightTrafficSourceType": "YT_CHANNEL",
-     "views": 257
+     "views": 266
     },
     {
      "insightTrafficSourceType": "YT_OTHER_PAGE",
-     "views": 176
+     "views": 184
     },
     {
      "insightTrafficSourceType": "SUBSCRIBER",
-     "views": 43
+     "views": 44
     },
     {
      "insightTrafficSourceType": "NO_LINK_OTHER",
@@ -9382,7 +9477,7 @@
     },
     {
      "insightTrafficSourceType": "EXT_URL",
-     "views": 11
+     "views": 13
     },
     {
      "insightTrafficSourceType": "SOUND_PAGE",
@@ -9404,13 +9499,13 @@
    "suscritos_o_no": [
     {
      "subscribedStatus": "UNSUBSCRIBED",
-     "views": 84766,
-     "averageViewPercentage": 64.14
+     "views": 87049,
+     "averageViewPercentage": 64.17
     },
     {
      "subscribedStatus": "SUBSCRIBED",
-     "views": 422,
-     "averageViewPercentage": 52.290000000000006
+     "views": 439,
+     "averageViewPercentage": 52.07000000000001
     }
    ],
    "terminos_busqueda": [
@@ -9432,7 +9527,7 @@
     },
     {
      "insightTrafficSourceDetail": "sexos sudor y calor",
-     "views": 12
+     "views": 15
     },
     {
      "insightTrafficSourceDetail": "its timeee",
@@ -9540,7 +9635,7 @@
     "FdX-XAd-tAk": {
      "NO_LINK_OTHER": 1,
      "SUBSCRIBER": 2,
-     "YT_CHANNEL": 1,
+     "YT_CHANNEL": 2,
      "YT_SEARCH": 66,
      "YT_OTHER_PAGE": 6,
      "SHORTS": 1403
@@ -9890,7 +9985,7 @@
   "senales": {
    "pct_suscritos": 0.5,
    "comentarios_por_mil": 0.2,
-   "pct_busqueda": 3.1,
+   "pct_busqueda": 3.0,
    "terminos": [
     [
      "abejas",
@@ -9910,7 +10005,7 @@
     ],
     [
      "sexos sudor y calor",
-     12
+     15
     ],
     [
      "its timeee",
@@ -10194,7 +10289,7 @@
     "vs_parecidos": 0.55,
     "formula": "pregunta (titulo)",
     "pct_visto": 63.67,
-    "vistas": 1479
+    "vistas": 1480
    },
    "uqlhqruNK-o": {
     "duracion": 45,
@@ -10320,6 +10415,37 @@
     "pct_visto": 61.309999999999995,
     "vistas": 1346
    },
+   "Y4tT1patokk": {
+    "duracion": 41,
+    "inicio": 1.178,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 7.1,
+    "caidas": [
+     {
+      "seg": 39.8,
+      "pierde_pct": 3.2,
+      "se_decia": "escena 10: Ya puedes respirar. Y sígueme para el próximo ¿y si?"
+     },
+     {
+      "seg": 39.4,
+      "pierde_pct": 2.4,
+      "se_decia": "escena 10: Ya puedes respirar. Y sígueme para el próximo ¿y si?"
+     },
+     {
+      "seg": 4.5,
+      "pierde_pct": 2.4,
+      "se_decia": "escena 2: A los 30 segundos todo va bien. Tienes oxígeno de sobra."
+     }
+    ],
+    "final_pct": 21.8,
+    "desliza_pct_por_punto": 0.77,
+    "vs_parecidos": 0.43,
+    "guion": "episodios/ysi006.json",
+    "gancho": "¿Cuánto puedes aguantar sin respirar?",
+    "formula": "pregunta",
+    "pct_visto": 65.71,
+    "vistas": 1327
+   },
    "I7VxaqKkaps": {
     "duracion": 35,
     "inicio": 1.249,
@@ -10349,38 +10475,7 @@
     "gancho": "Este es el Imperio Mongol, puesto a escala sobre el mapa de hoy.",
     "formula": "prueba",
     "pct_visto": 60.04999999999999,
-    "vistas": 1325
-   },
-   "Y4tT1patokk": {
-    "duracion": 41,
-    "inicio": 1.177,
-    "corte_gancho_s": 3.0,
-    "pierde_gancho_pct": 7.0,
-    "caidas": [
-     {
-      "seg": 39.8,
-      "pierde_pct": 3.2,
-      "se_decia": "escena 10: Ya puedes respirar. Y sígueme para el próximo ¿y si?"
-     },
-     {
-      "seg": 39.4,
-      "pierde_pct": 2.4,
-      "se_decia": "escena 10: Ya puedes respirar. Y sígueme para el próximo ¿y si?"
-     },
-     {
-      "seg": 4.5,
-      "pierde_pct": 2.4,
-      "se_decia": "escena 2: A los 30 segundos todo va bien. Tienes oxígeno de sobra."
-     }
-    ],
-    "final_pct": 21.8,
-    "desliza_pct_por_punto": 0.77,
-    "vs_parecidos": 0.43,
-    "guion": "episodios/ysi006.json",
-    "gancho": "¿Cuánto puedes aguantar sin respirar?",
-    "formula": "pregunta",
-    "pct_visto": 65.65,
-    "vistas": 1323
+    "vistas": 1326
    }
   }
  },
@@ -10388,13 +10483,27 @@
   "canal_id": "UCCNBHsaC8T0TLnqKWOnqmlQ",
   "suscriptores": "25",
   "videos": {
+   "mY1W2lVx0XU": {
+    "titulo": "What if an iceberg flipped over right next to your boat? 🧊",
+    "publicado": "2026-12-20T14:00:28Z",
+    "privacidad": "public",
+    "programado": null,
+    "duracion": "PT30S",
+    "vistas_publicas": 746,
+    "likes_publicos": 15,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
    "Q8Ll_UwZh4U": {
     "titulo": "What if your whole island saw only in black and white? 🏝️",
     "publicado": "2026-12-19T23:00:30Z",
     "privacidad": "public",
     "programado": null,
     "duracion": "PT35S",
-    "vistas_publicas": 890,
+    "vistas_publicas": 892,
     "likes_publicos": 3,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -10422,7 +10531,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT32S",
-    "vistas_publicas": 943,
+    "vistas_publicas": 937,
     "likes_publicos": 5,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -10436,7 +10545,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT33S",
-    "vistas_publicas": 914,
+    "vistas_publicas": 945,
     "likes_publicos": 5,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -10506,7 +10615,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT30S",
-    "vistas_publicas": 640,
+    "vistas_publicas": 684,
     "likes_publicos": 2,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -10534,7 +10643,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT30S",
-    "vistas_publicas": 1311,
+    "vistas_publicas": 1324,
     "likes_publicos": 14,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -10562,20 +10671,6 @@
     "privacidad": "private",
     "programado": "2026-12-20T23:00:00Z",
     "duracion": "PT31S",
-    "vistas_publicas": 0,
-    "likes_publicos": 0,
-    "comentarios_publicos": 0,
-    "restringido_edad": false,
-    "estado_subida": "processed",
-    "rechazo": null,
-    "bloqueo_region": null
-   },
-   "mY1W2lVx0XU": {
-    "titulo": "What if an iceberg flipped over right next to your boat? 🧊",
-    "publicado": "2026-12-17T08:42:50Z",
-    "privacidad": "private",
-    "programado": "2026-12-20T14:00:00Z",
-    "duracion": "PT30S",
     "vistas_publicas": 0,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
@@ -11405,6 +11500,17 @@
      "subscribersGained": 2
     },
     {
+     "video": "7giBCieWz_I",
+     "views": 1299,
+     "estimatedMinutesWatched": 204,
+     "averageViewDuration": 17,
+     "averageViewPercentage": 58.72999999999999,
+     "likes": 13,
+     "comments": 0,
+     "shares": 1,
+     "subscribersGained": 0
+    },
+    {
      "video": "qC0da7WkOYE",
      "views": 1298,
      "estimatedMinutesWatched": 246,
@@ -11458,17 +11564,6 @@
      "comments": 0,
      "shares": 1,
      "subscribersGained": 1
-    },
-    {
-     "video": "7giBCieWz_I",
-     "views": 1235,
-     "estimatedMinutesWatched": 192,
-     "averageViewDuration": 17,
-     "averageViewPercentage": 57.8,
-     "likes": 12,
-     "comments": 0,
-     "shares": 1,
-     "subscribersGained": 0
     },
     {
      "video": "3cBA4CU1Wfc",
@@ -11746,6 +11841,17 @@
      "subscribersGained": 0
     },
     {
+     "video": "CxCcgzb681o",
+     "views": 532,
+     "estimatedMinutesWatched": 98,
+     "averageViewDuration": 24,
+     "averageViewPercentage": 73.06,
+     "likes": 3,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
      "video": "FLtNOAuCFiY",
      "views": 431,
      "estimatedMinutesWatched": 81,
@@ -11796,6 +11902,17 @@
      "averageViewDuration": 14,
      "averageViewPercentage": 41.73,
      "likes": 2,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "3o_Bg1YCAIs",
+     "views": 196,
+     "estimatedMinutesWatched": 45,
+     "averageViewDuration": 34,
+     "averageViewPercentage": 115.47,
+     "likes": 1,
      "comments": 0,
      "shares": 0,
      "subscribersGained": 0
@@ -11988,23 +12105,23 @@
      "subscribersGained": 0
     },
     {
+     "video": "ejyiBiAxcHo",
+     "views": 5,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 12,
+     "averageViewPercentage": 39.71,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
      "video": "LFYBB-Q3kFA",
      "views": 4,
      "estimatedMinutesWatched": 0,
      "averageViewDuration": 17,
      "averageViewPercentage": 44.72,
      "likes": 1,
-     "comments": 0,
-     "shares": 0,
-     "subscribersGained": 0
-    },
-    {
-     "video": "ejyiBiAxcHo",
-     "views": 3,
-     "estimatedMinutesWatched": 0,
-     "averageViewDuration": 10,
-     "averageViewPercentage": 31.759999999999998,
-     "likes": 0,
      "comments": 0,
      "shares": 0,
      "subscribersGained": 0
@@ -12303,18 +12420,24 @@
      "views": 1242,
      "subscribersGained": 0,
      "estimatedMinutesWatched": 193
+    },
+    {
+     "day": "2026-12-18",
+     "views": 794,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 156
     }
    ],
    "edad_genero": [
     {
      "ageGroup": "age13-17",
      "gender": "female",
-     "viewerPercentage": 4.9
+     "viewerPercentage": 4.8
     },
     {
      "ageGroup": "age13-17",
      "gender": "male",
-     "viewerPercentage": 16.5
+     "viewerPercentage": 16.4
     },
     {
      "ageGroup": "age18-24",
@@ -12324,17 +12447,17 @@
     {
      "ageGroup": "age18-24",
      "gender": "male",
-     "viewerPercentage": 9.5
+     "viewerPercentage": 9.4
     },
     {
      "ageGroup": "age25-34",
      "gender": "female",
-     "viewerPercentage": 7.1
+     "viewerPercentage": 7.2
     },
     {
      "ageGroup": "age25-34",
      "gender": "male",
-     "viewerPercentage": 21
+     "viewerPercentage": 21.2
     },
     {
      "ageGroup": "age35-44",
@@ -12344,17 +12467,17 @@
     {
      "ageGroup": "age35-44",
      "gender": "male",
-     "viewerPercentage": 14.5
+     "viewerPercentage": 14.7
     },
     {
      "ageGroup": "age45-54",
      "gender": "female",
-     "viewerPercentage": 4.9
+     "viewerPercentage": 4.8
     },
     {
      "ageGroup": "age45-54",
      "gender": "male",
-     "viewerPercentage": 7.2
+     "viewerPercentage": 7.1
     },
     {
      "ageGroup": "age55-64",
@@ -12380,15 +12503,15 @@
    "paises": [
     {
      "country": "US",
-     "views": 17050
-    },
-    {
-     "country": "IN",
-     "views": 1955
+     "views": 17475
     },
     {
      "country": "PH",
-     "views": 1949
+     "views": 1990
+    },
+    {
+     "country": "IN",
+     "views": 1983
     },
     {
      "country": "GB",
@@ -12396,7 +12519,7 @@
     },
     {
      "country": "CA",
-     "views": 1007
+     "views": 1038
     },
     {
      "country": "ID",
@@ -12442,15 +12565,15 @@
    "origen_trafico": [
     {
      "insightTrafficSourceType": "SHORTS",
-     "views": 38419
+     "views": 39161
     },
     {
      "insightTrafficSourceType": "YT_SEARCH",
-     "views": 917
+     "views": 949
     },
     {
      "insightTrafficSourceType": "YT_OTHER_PAGE",
-     "views": 292
+     "views": 309
     },
     {
      "insightTrafficSourceType": "YT_CHANNEL",
@@ -12462,7 +12585,7 @@
     },
     {
      "insightTrafficSourceType": "EXT_URL",
-     "views": 31
+     "views": 34
     },
     {
      "insightTrafficSourceType": "NO_LINK_OTHER",
@@ -12480,8 +12603,8 @@
    "suscritos_o_no": [
     {
      "subscribedStatus": "UNSUBSCRIBED",
-     "views": 39832,
-     "averageViewPercentage": 66.07
+     "views": 40626,
+     "averageViewPercentage": 66.31
     },
     {
      "subscribedStatus": "SUBSCRIBED",
@@ -12577,6 +12700,14 @@
      "EXT_URL": 1,
      "SHORTS": 1272
     },
+    "7giBCieWz_I": {
+     "NO_LINK_OTHER": 0,
+     "SUBSCRIBER": 1,
+     "YT_SEARCH": 54,
+     "YT_OTHER_PAGE": 23,
+     "EXT_URL": 3,
+     "SHORTS": 1218
+    },
     "qC0da7WkOYE": {
      "NO_LINK_OTHER": 0,
      "SUBSCRIBER": 5,
@@ -12617,13 +12748,6 @@
      "YT_SEARCH": 26,
      "YT_OTHER_PAGE": 12,
      "SHORTS": 1194
-    },
-    "7giBCieWz_I": {
-     "NO_LINK_OTHER": 0,
-     "SUBSCRIBER": 1,
-     "YT_SEARCH": 33,
-     "YT_OTHER_PAGE": 21,
-     "SHORTS": 1180
     },
     "3cBA4CU1Wfc": {
      "NO_LINK_OTHER": 0,
@@ -12779,7 +12903,7 @@
   },
   "senales": {
    "pct_suscritos": 0.3,
-   "comentarios_por_mil": 0.4,
+   "comentarios_por_mil": 0.3,
    "pct_busqueda": 2.3,
    "terminos": [
     [
@@ -12823,7 +12947,7 @@
      4
     ]
    ],
-   "mediana_vistas": 948,
+   "mediana_vistas": 946,
    "destacados": []
   },
   "retencion": {
@@ -12919,6 +13043,37 @@
     "formula": "pregunta",
     "pct_visto": 63.25999999999999,
     "vistas": 1335
+   },
+   "7giBCieWz_I": {
+    "duracion": 30,
+    "inicio": 1.243,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 12.3,
+    "caidas": [
+     {
+      "seg": 4.5,
+      "pierde_pct": 3.7,
+      "se_decia": "escena 2: Your game is smooth. Ten minutes later, everything starts to lag."
+     },
+     {
+      "seg": 5.1,
+      "pierde_pct": 3.1,
+      "se_decia": "escena 2: Your game is smooth. Ten minutes later, everything starts to lag."
+     },
+     {
+      "seg": 4.8,
+      "pierde_pct": 3.1,
+      "se_decia": "escena 2: Your game is smooth. Ten minutes later, everything starts to lag."
+     }
+    ],
+    "final_pct": 22.2,
+    "desliza_pct_por_punto": 0.73,
+    "vs_parecidos": 0.39,
+    "guion": "episodios/ysi199.json",
+    "gancho": "Why does your laptop slow down when it gets hot?",
+    "formula": "pregunta",
+    "pct_visto": 58.72999999999999,
+    "vistas": 1299
    },
    "qC0da7WkOYE": {
     "duracion": 32,
@@ -13074,37 +13229,6 @@
     "formula": "dato",
     "pct_visto": 79.01,
     "vistas": 1238
-   },
-   "7giBCieWz_I": {
-    "duracion": 30,
-    "inicio": 1.23,
-    "corte_gancho_s": 3.0,
-    "pierde_gancho_pct": 11.7,
-    "caidas": [
-     {
-      "seg": 4.5,
-      "pierde_pct": 3.9,
-      "se_decia": "escena 2: Your game is smooth. Ten minutes later, everything starts to lag."
-     },
-     {
-      "seg": 5.1,
-      "pierde_pct": 3.3,
-      "se_decia": "escena 2: Your game is smooth. Ten minutes later, everything starts to lag."
-     },
-     {
-      "seg": 4.8,
-      "pierde_pct": 3.0,
-      "se_decia": "escena 2: Your game is smooth. Ten minutes later, everything starts to lag."
-     }
-    ],
-    "final_pct": 21.6,
-    "desliza_pct_por_punto": 0.75,
-    "vs_parecidos": 0.38,
-    "guion": "episodios/ysi199.json",
-    "gancho": "Why does your laptop slow down when it gets hot?",
-    "formula": "pregunta",
-    "pct_visto": 57.8,
-    "vistas": 1235
    },
    "3cBA4CU1Wfc": {
     "duracion": 30,
@@ -15849,6 +15973,12 @@
      "views": 4,
      "subscribersGained": 0,
      "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-18",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
     }
    ],
    "edad_genero": [],
@@ -16144,6 +16274,34 @@
   "canal_id": "UCt3X6K09eTAF8Z71EkYoKWw",
   "suscriptores": "0",
   "videos": {
+   "YHmweoJahsE": {
+    "titulo": "Two steel blades 12 cm apart steer a 1,000-tonne train 🚆",
+    "publicado": "2026-12-20T20:00:15Z",
+    "privacidad": "public",
+    "programado": null,
+    "duracion": "PT37S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
+   "rWFvMWrRYXA": {
+    "titulo": "Every bump would bounce your car 5 times without this oil 🛢️",
+    "publicado": "2026-12-20T17:00:16Z",
+    "privacidad": "public",
+    "programado": null,
+    "duracion": "PT36S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
    "iGhZ-hinpP0": {
     "titulo": "Why a snapped cable can't drop you 30 floors 🛗",
     "publicado": "2026-12-18T20:00:35Z",
@@ -16298,13 +16456,41 @@
   "canal_id": "UCRbF4VnfaxIaJoshVq5kUxg",
   "suscriptores": "1",
   "videos": {
+   "HMWIZVOBkiM": {
+    "titulo": "Dos cuchillas de acero a 12 cm desvían un tren de 1000 toneladas 🚆",
+    "publicado": "2026-12-20T20:00:23Z",
+    "privacidad": "public",
+    "programado": null,
+    "duracion": "PT36S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
+   "IrpzWaOroaE": {
+    "titulo": "Cada bache haría botar tu coche 5 veces sin este aceite 🛢️",
+    "publicado": "2026-12-20T17:00:17Z",
+    "privacidad": "public",
+    "programado": null,
+    "duracion": "PT35S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
    "_PetKjE79G8": {
     "titulo": "Admisión, compresión, explosión, escape: el ritmo secreto de tu coche 🚗",
     "publicado": "2026-12-19T20:00:36Z",
     "privacidad": "public",
     "programado": null,
     "duracion": "PT43S",
-    "vistas_publicas": 0,
+    "vistas_publicas": 4,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -16318,7 +16504,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT37S",
-    "vistas_publicas": 7,
+    "vistas_publicas": 16,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -16464,15 +16650,29 @@
  },
  "ROBLOX": {
   "canal_id": "UC8OTRR9qpOneJ6ztlU7_MnQ",
-  "suscriptores": "6",
+  "suscriptores": "10",
   "videos": {
+   "qh9cpjc88Bk": {
+    "titulo": "Every Kid Gets a Dragon Egg. Mine Was a Rock 🐉",
+    "publicado": "2026-12-20T16:01:32Z",
+    "privacidad": "public",
+    "programado": null,
+    "duracion": "PT1M39S",
+    "vistas_publicas": 1124,
+    "likes_publicos": 24,
+    "comentarios_publicos": 2,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
    "9bP5IWoOH98": {
     "titulo": "Your Candle Shows Who Would Miss You 🕯️",
     "publicado": "2026-12-19T16:01:38Z",
     "privacidad": "public",
     "programado": null,
     "duracion": "PT1M41S",
-    "vistas_publicas": 1123,
+    "vistas_publicas": 1118,
     "likes_publicos": 27,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -16525,9 +16725,18 @@
   },
   "analitica": {},
   "publico": true,
-  "comentarios_nuevos": [],
+  "comentarios_nuevos": [
+   {
+    "video": "qh9cpjc88Bk",
+    "autor": "@rimmyjoy2136",
+    "texto": "😢 I feel bad  because you don't have much comments",
+    "likes": 1,
+    "fecha": "2026-12-20T19:13:40Z",
+    "respuestas": 1
+   }
+  ],
   "comentarios_resumen": {
-   "total": 0,
+   "total": 1,
    "sin_responder": 0,
    "pendientes": []
   }

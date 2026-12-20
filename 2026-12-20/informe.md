@@ -1,14 +1,14 @@
 # Informe de los canales 2026-12-20
 
 ## Historias Sin Blanca
-Suscriptores: 29. Videos: 98.
+Suscriptores: 30. Videos: 98.
 
 ### Senales de crecimiento
 - Impresiones (miniaturas, ultimos 7 dias): 6621, CTR medio 0.7%. Si suben sin que suban las vistas, YouTube esta probando el video: mejorar titulo y miniatura.
 - % de vistas de suscritos (la API no da "recurrentes"; es lo mas parecido): 0.3%
 - Comentarios por cada 1.000 vistas: 0.4
 - % de vistas desde la busqueda de YouTube: 2.4% | buscan: "countdown" (18), "body swap" (7), "bodyswap" (7), "midnight bus" (6), "everyone was busy on my birthday" (4), "my first my last my everything barry white" (4), "countdown series" (3), "touch screen tv" (3), "v196 drone" (3), "what if you swapped bodies with an abusive husband" (3)
-- Destacados (>= 3x la mediana de 43 vistas): Every screen on Earth shows a countdown. Except yours (Part 1) ⏳ (1144 vistas, x26.6); My Dad Hasn't Said My Name in 12 Years. He Said It Every Night 🌉 (1057 vistas, x24.6); I Woke Up as a Bus Driver. The Old Man Knew It Wasn't Her 🚌 (1024 vistas, x23.8); Apagón en el centro comercial con 2.000 personas (Parte 4) 🔑 #shorts (1016 vistas, x23.6); Día 7 de 100 para ser millonario: vende la TELE 📺 #shorts (1014 vistas, x23.6). Sacar pronto mas del mismo estilo (mismo nicho, formato, titulo y miniatura parecidos).
+- Destacados (>= 3x la mediana de 38 vistas): Every screen on Earth shows a countdown. Except yours (Part 1) ⏳ (1144 vistas, x30.1); My Dad Hasn't Said My Name in 12 Years. He Said It Every Night 🌉 (1057 vistas, x27.8); I Woke Up as a Bus Driver. The Old Man Knew It Wasn't Her 🚌 (1024 vistas, x26.9); Apagón en el centro comercial con 2.000 personas (Parte 4) 🔑 #shorts (1016 vistas, x26.7); Día 7 de 100 para ser millonario: vende la TELE 📺 #shorts (1014 vistas, x26.7). Sacar pronto mas del mismo estilo (mismo nicho, formato, titulo y miniatura parecidos).
 
 ### Donde se va la gente (retencion por segundo, videos con 100 vistas o mas)
 Pierde en el gancho = % del publico inicial que se va en los 3 primeros segundos (Short) o 30 (largo); en Shorts, por debajo de 25 va bien. Caida = el momento con la bajada mas brusca y lo que sonaba ahi (aprox., por palabras de cada escena). vs parecidos: 0,5 = igual que videos de la misma duracion en YouTube; mas es mejor.
@@ -33,7 +33,7 @@ Pierde en el gancho = % del publico inicial que se va en los 3 primeros segundos
 
 Por formula de gancho (menos perdida = mejor; con pocas muestras es solo una pista): reloj: 4 videos, pierde 6.5% en el gancho, 55.5% visto; sin-formula: 7 videos, pierde 11.1% en el gancho, 74.9% visto; a-ti: 4 videos, pierde 11.8% en el gancho, 76.5% visto
 
-% visto medio (ponderado por vistas): 65%. Objetivo Shorts: 80% o mas (lo ideal, mas de 100% = lo ven otra vez). Por debajo: 71 de 77 videos (marcados con *).
+% visto medio (ponderado por vistas): 65%. Objetivo Shorts: 80% o mas (lo ideal, mas de 100% = lo ven otra vez). Por debajo: 74 de 80 videos (marcados con *).
 El swipe rate (se quedan vs deslizan) solo sale en Studio, no en la API.
 
 Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados, impresiones y CTR si hay, % busqueda en los mas vistos):
@@ -76,6 +76,7 @@ Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados, i
 - Every Body I Wake Up In Has the Same Group Chat 📱 [2026-12-08T11:00]: 61 vistas, 89% visto, 0 likes, 0 compartidos, +0 subs, 3 impresiones, CTR 0.0%
 - * I Got My Life Back. Then I Read the Note on My Mirror 🕛 [2026-12-07T18:00]: 51 vistas, 67% visto, 0 likes, 0 compartidos, +0 subs, 2 impresiones, CTR 0.0%
 - * You Swapped Bodies With Your Boss the Day He Planned to Fire You (Part 4) [2026-12-15T11:00]: 43 vistas, 48% visto, 0 likes, 0 compartidos, +0 subs, 390 impresiones, CTR 0.0%
+- * Your New Apartment Came With 9 Rules. Rule 9 Is About You (Part 4) [2026-12-18T11:00]: 38 vistas, 71% visto, 1 likes, 0 compartidos, +0 subs, 1 impresiones, CTR 0.0%
 - * The Last Bus Always Drops You Off Tomorrow [2026-11-27T16:00]: 33 vistas, 2% visto, 0 likes, 0 compartidos, +0 subs, 1 impresiones, CTR 0.0%
 - * You Swap Bodies With Whoever Touches You Last Before Midnight [2026-12-11T16:00]: 31 vistas, 10% visto, 0 likes, 0 compartidos, +0 subs, 46 impresiones, CTR 0.0%
 - * Someone Paid My Rent for 6 Months and Never Told Me 🧾 [2026-12-02T18:00]: 29 vistas, 49% visto, 1 likes, 0 compartidos, +0 subs
@@ -87,19 +88,21 @@ Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados, i
 - * Every Midnight You and a Stranger Swap Lives. Tonight She Didn't Swap Back. [2026-12-04T16:00]: 25 vistas, 7% visto, 0 likes, 0 compartidos, +0 subs, 1 impresiones, CTR 0.0%
 - * You Woke Up in the Body of the Person Who Will Replace You (Part 1) [2026-12-14T19:00]: 24 vistas, 27% visto, 0 likes, 0 compartidos, +0 subs, 97 impresiones, CTR 0.0%
 - * Her Brother Said: You Won't Be Needing Any of It 🖋️ [2026-12-06T18:00]: 24 vistas, 69% visto, 0 likes, 0 compartidos, +0 subs, 2 impresiones, CTR 0.0%
+- * Your New Apartment Came With 9 Rules. Rule 9 Is About You (Part 2) [2026-12-17T11:00]: 21 vistas, 35% visto, 0 likes, 0 compartidos, +0 subs, 21 impresiones, CTR 0.0%
+- * Everyone Has a Countdown Over Their Head. Yours Hit Zero Yesterday (Part 1) [2026-12-18T19:00]: 21 vistas, 48% visto, 0 likes, 0 compartidos, +0 subs, 1 impresiones, CTR 0.0%
 - * You Woke Up in the Body of the Person Who Will Replace You (Part 4) [2026-12-16T11:00]: 20 vistas, 13% visto, 0 likes, 0 compartidos, +0 subs, 63 impresiones, CTR 0.0%
-- * Your New Apartment Came With 9 Rules. Rule 9 Is About You (Part 2) [2026-12-17T11:00]: 20 vistas, 35% visto, 0 likes, 0 compartidos, +0 subs, 21 impresiones, CTR 0.0%
 - * You Wake Up in a New Body Every Morning. All of Them Know Each Other. [2026-12-07T16:00]: 20 vistas, 14% visto, 0 likes, 0 compartidos, +0 subs, 11 impresiones, CTR 9.1%
 - * He Has My Face and My Keys. But He Isn't Me 🔑 [2026-11-30T11:00]: 18 vistas, 48% visto, 0 likes, 0 compartidos, +0 subs
 - * Your New Apartment Came With 9 Rules. Rule 9 Is About You [2026-12-16T16:00]: 17 vistas, 5% visto, 0 likes, 0 compartidos, +0 subs, 2193 impresiones, CTR 1.1%
+- * Everyone Has a Countdown Over Their Head. Yours Hit Zero Yesterday [2026-12-18T16:00]: 17 vistas, 12% visto, 0 likes, 0 compartidos, +0 subs, 709 impresiones, CTR 1.4%
 - * You Swapped Bodies With Your Boss the Day He Planned to Fire You [2026-12-13T16:00]: 16 vistas, 5% visto, 0 likes, 0 compartidos, +0 subs, 115 impresiones, CTR 1.7%
 - * Your New Apartment Came With 9 Rules. Rule 9 Is About You (Part 1) [2026-12-16T19:00]: 16 vistas, 38% visto, 0 likes, 0 compartidos, +0 subs, 14 impresiones, CTR 0.0%
 - * You Swap Bodies With Whoever Touches You Last Before Midnight (Part 4) [2026-12-13T11:00]: 15 vistas, 18% visto, 0 likes, 0 compartidos, +0 subs, 153 impresiones, CTR 0.0%
 - * You Swapped Bodies With Your Boss the Day He Planned to Fire You (Part 2) [2026-12-14T11:00]: 14 vistas, 38% visto, 0 likes, 0 compartidos, +0 subs, 224 impresiones, CTR 0.0%
+- * You Woke Up in the Body of the Person Who Will Replace You [2026-12-14T16:00]: 13 vistas, 3% visto, 1 likes, 0 compartidos, +0 subs, 1583 impresiones, CTR 0.7%
+- * Your New Apartment Came With 9 Rules. Rule 9 Is About You (Part 3) [2026-12-17T18:00]: 13 vistas, 27% visto, 0 likes, 0 compartidos, +0 subs, 19 impresiones, CTR 0.0%
 - * I Fell Asleep on the Last Bus and Woke Up Tomorrow 🚌 [2026-11-27T19:00]: 13 vistas, 51% visto, 0 likes, 0 compartidos, +0 subs, 4 impresiones, CTR 0.0%
-- * You Woke Up in the Body of the Person Who Will Replace You [2026-12-14T16:00]: 12 vistas, 3% visto, 1 likes, 0 compartidos, +0 subs, 1583 impresiones, CTR 0.7%
 - * Every Night at 3:07 AM the World Resets. Only You Remember. [2026-11-20T16:00]: 11 vistas, 23% visto, 1 likes, 0 compartidos, +0 subs
-- * Your New Apartment Came With 9 Rules. Rule 9 Is About You (Part 3) [2026-12-17T18:00]: 11 vistas, 24% visto, 0 likes, 0 compartidos, +0 subs, 19 impresiones, CTR 0.0%
 - * Día 2 de 100 para ser millonario: vende un CURSO 🤑 #shorts [2026-11-13T12:15]: 11 vistas, 28% visto, 2 likes, 0 compartidos, +0 subs
 - * Día 1 de 100 para ser millonario: vende AIRE 💨 #shorts [2026-11-13T12:34]: 10 vistas, 52% visto, 2 likes, 0 compartidos, +0 subs, 3 impresiones, CTR 0.0%
 - * You Swap Bodies With Whoever Touches You Last Before Midnight (Part 1) [2026-12-11T19:00]: 10 vistas, 17% visto, 0 likes, 0 compartidos, +0 subs, 190 impresiones, CTR 0.0%
@@ -117,7 +120,7 @@ Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados, i
 
 Moderacion: 0 videos con restriccion de edad, rechazo o bloqueo
 
-Programados: 15 (del 2026-12-20T16:00 al 2026-12-25T11:00 UTC)
+Programados: 13 (del 2026-12-21T11:00 al 2026-12-25T11:00 UTC)
 Comentarios de primer nivel: 2, sin responder: 1
 
 Comentarios nuevos: 0
@@ -130,7 +133,7 @@ Suscriptores: 16. Videos: 78.
 - % de vistas de suscritos (la API no da "recurrentes"; es lo mas parecido): 0.8%
 - Comentarios por cada 1.000 vistas: 0.8
 - % de vistas desde la busqueda de YouTube: 2.2% | buscan: "100 to" (7), "snoring asmr" (5), "toni animation" (5), "burn big x" (4), "how to make slime at school" (4), "sus" (3), "when i'm babysitting a millionaire" (3), "1 100" (2), "asmr" (2), "atomic tank game" (2)
-- Destacados (>= 3x la mediana de 87 vistas): Day 2 of 100 to become a millionaire: selling a COURSE 🤑 #shorts (1271 vistas, x14.6); Day 1 of 100 to become a millionaire: selling AIR 💨 #shorts (1227 vistas, x14.1); Day 28 of 100 to become a millionaire: a CLOWN who can't stop crying 🤡 (1027 vistas, x11.8); Blackout at the mall with 2,000 people (Part 1) 🔦 #shorts (1006 vistas, x11.6); Day 38 of 100 to become a millionaire: a FORTUNE TELLER with one cookie 🥠 (998 vistas, x11.5). Sacar pronto mas del mismo estilo (mismo nicho, formato, titulo y miniatura parecidos).
+- Destacados (>= 3x la mediana de 85 vistas): Day 2 of 100 to become a millionaire: selling a COURSE 🤑 #shorts (1271 vistas, x15.0); Day 1 of 100 to become a millionaire: selling AIR 💨 #shorts (1227 vistas, x14.4); Day 28 of 100 to become a millionaire: a CLOWN who can't stop crying 🤡 (1027 vistas, x12.1); Blackout at the mall with 2,000 people (Part 1) 🔦 #shorts (1006 vistas, x11.8); Day 38 of 100 to become a millionaire: a FORTUNE TELLER with one cookie 🥠 (998 vistas, x11.7). Sacar pronto mas del mismo estilo (mismo nicho, formato, titulo y miniatura parecidos).
 
 ### Donde se va la gente (retencion por segundo, videos con 100 vistas o mas)
 Pierde en el gancho = % del publico inicial que se va en los 3 primeros segundos (Short) o 30 (largo); en Shorts, por debajo de 25 va bien. Caida = el momento con la bajada mas brusca y lo que sonaba ahi (aprox., por palabras de cada escena). vs parecidos: 0,5 = igual que videos de la misma duracion en YouTube; mas es mejor.
@@ -139,7 +142,7 @@ Pierde en el gancho = % del publico inicial que se va en los 3 primeros segundos
 |---|---|---|---|---|---|---|
 | When you have $4 and they say "let's split it even | 29 s | 14.1% | -4.5% en el seg 28 (escena 12: Follow. If you've ever been this broke.) | 31.9% | 0.44 | sin-formula |
 | Day 36 of 100 to become a millionaire: paid to CLA | 31 s | 10.7% | -5.9% en el seg 5 (escena 1: Day 36. Toni rents himself out as an audience. One man. Guaranteed applause.) | 24.0% | 0.62 | reloj |
-| Day 48 of 100 to become a millionaire: waking peop | 25 s | 10.5% | -4.2% en el seg 5 (escena 1: Day 48. Toni starts a wake-up service. With a trumpet. He can't play the trumpet.) | 20.6% | 0.41 | reloj |
+| Day 48 of 100 to become a millionaire: waking peop | 25 s | 10.6% | -4.1% en el seg 5 (escena 1: Day 48. Toni starts a wake-up service. With a trumpet. He can't play the trumpet.) | 21.0% | 0.41 | reloj |
 | Blackout at the mall with 2,000 people (Part 1) 🔦  | 31 s | 9.8% | -6.4% en el seg 30 (escena 8: Do you go down or stay? Follow for part two.) | 31.9% | 0.47 | sin-formula |
 | Day 37 of 100 to become a millionaire: a MYSTERY B | 34 s | 9.1% | -6.2% en el seg 33 (escena 7: He owes 67 now. His drawer is empty. Mystery solved.) | 20.9% | 0.61 | reloj |
 | Day 39 of 100 to become a millionaire: a PLANT BAB | 30 s | 8.3% | -5.9% en el seg 4 (escena 2: Four neighbors on vacation. Three dollars a plant. Twelve dollars.) | 25.3% | 0.59 | reloj |
@@ -153,9 +156,9 @@ Pierde en el gancho = % del publico inicial que se va en los 3 primeros segundos
 | Day 12 of 100 to become a millionaire: DOG WALKING | 46 s | 3.2% | -6.6% en el seg 5 | 23.7% | 0.57 | reloj (titulo) |
 | Day 17 of 100 to become a millionaire: selling AUT | 49 s | 2.3% | -5.6% en el seg 7 | 10.2% | 0.23 | reloj (titulo) |
 
-Por formula de gancho (menos perdida = mejor; con pocas muestras es solo una pista): reloj: 12 videos, pierde 6.6% en el gancho, 58.8% visto; sin-formula: 3 videos, pierde 9.3% en el gancho, 71.6% visto
+Por formula de gancho (menos perdida = mejor; con pocas muestras es solo una pista): reloj: 12 videos, pierde 6.6% en el gancho, 58.9% visto; sin-formula: 3 videos, pierde 9.3% en el gancho, 71.6% visto
 
-% visto medio (ponderado por vistas): 61%. Objetivo Shorts: 80% o mas (lo ideal, mas de 100% = lo ven otra vez). Por debajo: 60 de 64 videos (marcados con *).
+% visto medio (ponderado por vistas): 61%. Objetivo Shorts: 80% o mas (lo ideal, mas de 100% = lo ven otra vez). Por debajo: 62 de 66 videos (marcados con *).
 El swipe rate (se quedan vs deslizan) solo sale en Studio, no en la API.
 
 Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados, impresiones y CTR si hay, % busqueda en los mas vistos):
@@ -170,7 +173,7 @@ Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados, i
 - * Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴 [2026-12-06T14:00]: 878 vistas, 59% visto, 7 likes, 0 compartidos, +1 subs, 2 impresiones, CTR 0.0%, 2% busqueda
 - * When you have $4 and they say "let's split it evenly" 💀 #shorts [2026-11-12T11:39]: 847 vistas, 77% visto, 21 likes, 1 compartidos, +3 subs, 1 impresiones, CTR 0.0%, 1% busqueda
 - * Day 20 of 100 to become a millionaire: his SNORES as ASMR 😴 [2026-11-26T23:00]: 759 vistas, 51% visto, 9 likes, 0 compartidos, +1 subs, 8 impresiones, CTR 0.0%
-- * Day 48 of 100 to become a millionaire: waking people up with a TRUMPET he can't play 🎺 [2026-12-17T23:00]: 626 vistas, 57% visto, 1 likes, 0 compartidos, +0 subs, 5 impresiones, CTR 0.0%
+- * Day 48 of 100 to become a millionaire: waking people up with a TRUMPET he can't play 🎺 [2026-12-17T23:00]: 633 vistas, 58% visto, 1 likes, 0 compartidos, +0 subs, 5 impresiones, CTR 0.0%
 - * Day 36 of 100 to become a millionaire: paid to CLAP for strangers 👏 [2026-12-04T23:00]: 617 vistas, 67% visto, 5 likes, 0 compartidos, +1 subs, 8 impresiones, CTR 0.0%
 - * Day 35 of 100 to become a millionaire: a PET DETECTIVE (the only lost pet is his) 🐈 [2026-12-04T14:00]: 464 vistas, 79% visto, 7 likes, 0 compartidos, +0 subs, 4 impresiones, CTR 0.0%
 - * Day 17 of 100 to become a millionaire: selling AUTOGRAPHS ✍️ #shorts [2026-11-24T23:00]: 314 vistas, 48% visto, 5 likes, 0 compartidos, +0 subs
@@ -188,7 +191,7 @@ Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados, i
 - * Day 19 of 100 to become a millionaire: an ESCAPE ROOM in his bathroom 🚽 [2026-11-26T14:00]: 143 vistas, 52% visto, 2 likes, 0 compartidos, +0 subs, 4 impresiones, CTR 0.0%
 - * Blackout at the mall with 2,000 people (Part 3) ⚡ #shorts [2026-11-16T23:00]: 142 vistas, 45% visto, 0 likes, 0 compartidos, +0 subs
 - * Day 5 of 100 to become a millionaire: DELIVERY guy with no bike 🍕 #shorts [2026-11-16T14:00]: 133 vistas, 67% visto, 0 likes, 0 compartidos, +0 subs, 4 impresiones, CTR 0.0%
-- * Day 60 of 100 to become a millionaire: TASTE TESTER for the bakery 🥐 [2026-12-16T23:00]: 119 vistas, 48% visto, 0 likes, 0 compartidos, +0 subs, 18 impresiones, CTR 0.0%
+- * Day 60 of 100 to become a millionaire: TASTE TESTER for the bakery 🥐 [2026-12-16T23:00]: 125 vistas, 49% visto, 0 likes, 0 compartidos, +0 subs, 18 impresiones, CTR 0.0%
 - * Day 30 of 100 to become a millionaire: renting his WIFI password 📶 [2026-12-01T23:00]: 107 vistas, 74% visto, 1 likes, 0 compartidos, +0 subs, 2 impresiones, CTR 0.0%
 - * Day 40 of 100 to become a millionaire: selling a PARKING SPOT he doesn't own 🅿️ [2026-12-06T23:00]: 87 vistas, 65% visto, 4 likes, 0 compartidos, +0 subs, 13 impresiones, CTR 0.0%
 - * Blackout at the mall with 2,000 people (Part 2) 🔦 #shorts [2026-11-15T23:00]: 85 vistas, 49% visto, 3 likes, 0 compartidos, +0 subs, 1 impresiones, CTR 0.0%
@@ -197,7 +200,7 @@ Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados, i
 - Day 23 of 100 to become a millionaire: paid to WAIT IN LINE 🧍 [2026-11-28T14:00]: 73 vistas, 102% visto, 2 likes, 0 compartidos, +0 subs
 - * Day 31 of 100 to become a millionaire: a PIGEON delivery service 🐦 [2026-12-02T14:00]: 73 vistas, 34% visto, 0 likes, 0 compartidos, +0 subs, 3 impresiones, CTR 0.0%
 - * Day 45 of 100 to become a millionaire: a CHRISTMAS LIGHTS show that kills the power 🎄 [2026-12-09T14:00]: 70 vistas, 63% visto, 3 likes, 0 compartidos, +0 subs, 5 impresiones, CTR 0.0%
-- Day 59 of 100 to become a millionaire: a CHRISTMAS CAROL singer who knows one line 🎶 [2026-12-16T14:00]: 64 vistas, 106% visto, 0 likes, 0 compartidos, +0 subs, 24 impresiones, CTR 4.2%
+- Day 59 of 100 to become a millionaire: a CHRISTMAS CAROL singer who knows one line 🎶 [2026-12-16T14:00]: 66 vistas, 102% visto, 0 likes, 0 compartidos, +0 subs, 24 impresiones, CTR 4.2%
 - * Day 44 of 100 to become a millionaire: GIFT WRAPPING with newspaper 🎁 [2026-12-08T23:00]: 57 vistas, 65% visto, 0 likes, 0 compartidos, +0 subs, 7 impresiones, CTR 0.0%
 - * Day 24 of 100 to become a millionaire: a HAUNTED HOUSE (his own) 👻 [2026-11-28T23:00]: 56 vistas, 58% visto, 2 likes, 0 compartidos, +0 subs
 - * Day 53 of 100 to become a millionaire: a PHONE CHARGER rental with one cable 🔌 [2026-12-13T14:00]: 55 vistas, 64% visto, 1 likes, 0 compartidos, +0 subs, 30 impresiones, CTR 0.0%
@@ -219,14 +222,16 @@ Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados, i
 - * Day 54 of 100 to become a millionaire: a HOT CHOCOLATE stand with one mug ☕ [2026-12-13T23:00]: 16 vistas, 73% visto, 0 likes, 0 compartidos, +0 subs, 63 impresiones, CTR 0.0%
 - * Day 57 of 100 to become a millionaire: BUBBLE WRAP popping sessions 🫧 [2026-12-15T14:00]: 13 vistas, 46% visto, 0 likes, 0 compartidos, +0 subs, 33 impresiones, CTR 0.0%
 - * Day 51 of 100 to become a millionaire: a SECRET SANTA where he is every Santa 🎅 [2026-12-12T14:00]: 12 vistas, 49% visto, 0 likes, 0 compartidos, +0 subs, 11 impresiones, CTR 0.0%
+- * Day 61 of 100 to become a millionaire: a CHRISTMAS TREE delivery on a bicycle 🎄 [2026-12-18T14:00]: 11 vistas, 53% visto, 0 likes, 0 compartidos, +0 subs, 4 impresiones, CTR 0.0%
 - * Day 46 of 100 to become a millionaire: a RADIO STATION from his window 📻 [2026-12-09T23:00]: 9 vistas, 22% visto, 0 likes, 0 compartidos, +0 subs, 24 impresiones, CTR 0.0%
 - * Day 43 of 100 to become a millionaire: a SNOWMAN rental service ⛄ [2026-12-08T14:00]: 3 vistas, 13% visto, 0 likes, 0 compartidos, +0 subs, 20 impresiones, CTR 0.0%
 - Day 6 of 100 to become a millionaire: launching TONICOIN 🪙 #shorts [2026-11-17T14:00]: 3 vistas, 97% visto, 0 likes, 0 compartidos, +0 subs
+- * Day 62 of 100 to become a millionaire: a professional QUEUE STANDER outside the toy store 🧸 [2026-12-18T23:00]: 1 vistas, 0% visto, 0 likes, 0 compartidos, +0 subs
 - * Day 47 of 100 to become a millionaire: a professional EXCUSE writer 📝 [2026-12-17T14:00]: 0 vistas, 0% visto, 0 likes, 0 compartidos, +0 subs, 52 impresiones, CTR 0.0%
 
 Moderacion: 0 videos con restriccion de edad, rechazo o bloqueo
 
-Programados: 10 (del 2026-12-20T14:00 al 2026-12-24T23:00 UTC)
+Programados: 9 (del 2026-12-20T23:00 al 2026-12-24T23:00 UTC)
 Comentarios de primer nivel: 10, sin responder: 1
 
 Comentarios nuevos: 0
@@ -238,7 +243,7 @@ Suscriptores: 109. Videos: 94.
 - Impresiones (miniaturas, ultimos 7 dias): 2217, CTR medio 1.9%. Si suben sin que suban las vistas, YouTube esta probando el video: mejorar titulo y miniatura.
 - % de vistas de suscritos (la API no da "recurrentes"; es lo mas parecido): 0.5%
 - Comentarios por cada 1.000 vistas: 0.2
-- % de vistas desde la busqueda de YouTube: 3.1% | buscan: "abejas" (24), "fede vigevani" (21), "videos" (16), "volcanes" (16), "sexos sudor y calor" (12), "its timeee" (10), "aguantar la respiración" (9), "medusas" (9), "tiktoks 2026 nuevos" (8), "aguanta la respiración" (7)
+- % de vistas desde la busqueda de YouTube: 3.0% | buscan: "abejas" (24), "fede vigevani" (21), "videos" (16), "volcanes" (16), "sexos sudor y calor" (15), "its timeee" (10), "aguantar la respiración" (9), "medusas" (9), "tiktoks 2026 nuevos" (8), "aguanta la respiración" (7)
 - Destacados (>= 3x la mediana de 1120 vistas): ninguno. Sacar pronto mas del mismo estilo (mismo nicho, formato, titulo y miniatura parecidos).
 
 ### Donde se va la gente (retencion por segundo, videos con 100 vistas o mas)
@@ -258,13 +263,13 @@ Pierde en el gancho = % del publico inicial que se va en los 3 primeros segundos
 | ¿Y si la Luna desapareciera esta noche? 🌙 #shorts | 44 s | 8.2% | -3.1% en el seg 43 (escena 9: Esta noche, mírala. Y sígueme para el próximo ¿y si?) | 29.6% | 0.59 | pregunta |
 | ¿Qué pasa si dejas de beber agua? 💧 #shorts | 45 s | 7.2% | -4.7% en el seg 43 (escena 10: Y sígueme para el próximo ¿y si?) | 25.2% | 0.57 | pregunta |
 | ¿Y si caes por un agujero que atraviesa la Tierra? | 40 s | 7.1% | -4.6% en el seg 39 (escena 9: Mejor coge un avión. Y sígueme para el próximo ¿y si?) | 31.1% | 0.63 | pregunta |
-| ¿Cuánto puedes aguantar sin respirar? 😮‍💨 #shorts | 41 s | 7.0% | -3.2% en el seg 40 (escena 10: Ya puedes respirar. Y sígueme para el próximo ¿y si?) | 21.8% | 0.43 | pregunta |
+| ¿Cuánto puedes aguantar sin respirar? 😮‍💨 #shorts | 41 s | 7.1% | -3.2% en el seg 40 (escena 10: Ya puedes respirar. Y sígueme para el próximo ¿y si?) | 21.8% | 0.43 | pregunta |
 | ¿Y si no parpadearas en todo un día? 👁️ | 40 s | 5.4% | -16.0% en el seg 40 (escena 8: Acabas de parpadear. ¿Y si no parpadearas en todo un día?) | 19.9% | 0.56 | pregunta |
 | ¿Y si la gravedad desapareciera 5 segundos? 🎈 #sho | 45 s | 4.5% | -5.0% en el seg 42 (escena 9: Vota el siguiente en comentarios. Y sígueme para el próximo ¿y si?) | 22.3% | 0.54 | pregunta |
 
 Por formula de gancho (menos perdida = mejor; con pocas muestras es solo una pista): pregunta: 12 videos, pierde 8.3% en el gancho, 72.6% visto; prueba: 1 videos, pierde 8.7% en el gancho, 60.0% visto; superlativo: 1 videos, pierde 10.6% en el gancho, 58.9% visto; sin-formula: 1 videos, pierde 10.9% en el gancho, 63.7% visto
 
-% visto medio (ponderado por vistas): 64%. Objetivo Shorts: 80% o mas (lo ideal, mas de 100% = lo ven otra vez). Por debajo: 74 de 81 videos (marcados con *).
+% visto medio (ponderado por vistas): 64%. Objetivo Shorts: 80% o mas (lo ideal, mas de 100% = lo ven otra vez). Por debajo: 76 de 83 videos (marcados con *).
 El swipe rate (se quedan vs deslizan) solo sale en Studio, no en la API.
 
 Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados, impresiones y CTR si hay, % busqueda en los mas vistos):
@@ -276,56 +281,58 @@ Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados, i
 - * ¿Y si hoy cayera un meteorito como el de los dinosaurios? ☄️ [2026-11-21T19:30]: 1491 vistas, 54% visto, 12 likes, 0 compartidos, +1 subs, 8 impresiones, CTR 0.0%, 4% busqueda
 - * ¿Y si no te duchas en un año? 🚿 [2026-11-17T19:30]: 1488 vistas, 64% visto, 22 likes, 0 compartidos, +2 subs, 1 impresiones, CTR 0.0%, 2% busqueda
 - * Este imperio era más grande que África entera 🌍 [2026-11-22T12:00]: 1482 vistas, 59% visto, 21 likes, 4 compartidos, +0 subs, 5 impresiones, CTR 0.0%, 6% busqueda
-- * ¿Y si desaparecieran todas las abejas? 🐝 [2026-11-20T19:30]: 1479 vistas, 64% visto, 6 likes, 0 compartidos, +1 subs, 1 impresiones, CTR 0.0%, 4% busqueda
+- * ¿Y si desaparecieran todas las abejas? 🐝 [2026-11-20T19:30]: 1480 vistas, 64% visto, 6 likes, 0 compartidos, +1 subs, 1 impresiones, CTR 0.0%, 4% busqueda
 - * ¿Qué pasa si dejas de beber agua? 💧 #shorts [2026-11-13T12:17]: 1455 vistas, 73% visto, 41 likes, 1 compartidos, +5 subs, 4 impresiones, CTR 0.0%, 5% busqueda
 - * ¿Y si la gravedad desapareciera 5 segundos? 🎈 #shorts [2026-11-16T12:00]: 1420 vistas, 73% visto, 38 likes, 0 compartidos, +6 subs, 2 impresiones, CTR 0.0%
 - * ¿Y si en tu colegio nadie pudiera parar de reír? 😂 [2026-12-11T12:00]: 1377 vistas, 80% visto, 15 likes, 1 compartidos, +3 subs, 21 impresiones, CTR 0.0%
 - * ¿Y si una de tus manos empezara a hacer cosas sola? ✋ [2026-12-09T19:30]: 1346 vistas, 61% visto, 16 likes, 0 compartidos, +1 subs, 23 impresiones, CTR 0.0%
-- * El Imperio Mongol, a escala sobre el mapa de hoy 🌍 [2026-11-20T21:00]: 1325 vistas, 60% visto, 17 likes, 1 compartidos, +3 subs, 10 impresiones, CTR 0.0%
-- * ¿Cuánto puedes aguantar sin respirar? 😮‍💨 #shorts [2026-11-15T12:00]: 1323 vistas, 66% visto, 20 likes, 1 compartidos, +3 subs, 49 impresiones, CTR 8.2%
+- * ¿Cuánto puedes aguantar sin respirar? 😮‍💨 #shorts [2026-11-15T12:00]: 1327 vistas, 66% visto, 20 likes, 1 compartidos, +3 subs, 49 impresiones, CTR 8.2%
+- * El Imperio Mongol, a escala sobre el mapa de hoy 🌍 [2026-11-20T21:00]: 1326 vistas, 60% visto, 17 likes, 1 compartidos, +3 subs, 10 impresiones, CTR 0.0%
 - * ¿Qué pasa si dejas de dormir? 😵 #shorts [2026-11-12T11:34]: 1318 vistas, 45% visto, 29 likes, 2 compartidos, +9 subs
 - * ¿Y si el Sol se apagara ahora mismo? ☀️ #shorts [2026-11-15T19:30]: 1314 vistas, 70% visto, 28 likes, 1 compartidos, +4 subs, 4 impresiones, CTR 0.0%
-- * ¿Y si nunca se hiciera de noche? ☀️ [2026-11-23T19:30]: 1293 vistas, 43% visto, 30 likes, 0 compartidos, +3 subs, 21 impresiones, CTR 0.0%
+- * ¿Y si nunca se hiciera de noche? ☀️ [2026-11-23T19:30]: 1294 vistas, 43% visto, 30 likes, 0 compartidos, +3 subs, 21 impresiones, CTR 0.0%
 - * ¿Y si la Tierra dejara de girar de golpe? 🌍 #shorts [2026-11-13T18:00]: 1288 vistas, 59% visto, 25 likes, 1 compartidos, +3 subs
 - * ¿Cuánto aguantas en el espacio sin traje? 🧑‍🚀 #shorts [2026-11-17T12:00]: 1278 vistas, 66% visto, 33 likes, 1 compartidos, +2 subs, 1 impresiones, CTR 0.0%
-- * ¿Y si se te pudiera romper el corazón de verdad? 💔 [2026-12-14T12:00]: 1275 vistas, 61% visto, 20 likes, 0 compartidos, +4 subs, 103 impresiones, CTR 1.9%
+- * ¿Y si se te pudiera romper el corazón de verdad? 💔 [2026-12-14T12:00]: 1277 vistas, 61% visto, 20 likes, 0 compartidos, +4 subs, 103 impresiones, CTR 1.9%
+- * ¿Y si se te pinchara un pulmón solo con estirarte? 🫁 [2026-12-17T19:30]: 1259 vistas, 69% visto, 10 likes, 4 compartidos, +1 subs, 28 impresiones, CTR 3.6%
 - * ¿Y si pasas 30 días a oscuras? 🌑 [2026-11-18T12:00]: 1259 vistas, 67% visto, 33 likes, 0 compartidos, +0 subs, 2 impresiones, CTR 0.0%
-- * ¿Y si todos los volcanes del mundo entraran en erupción a la vez? 🌋 [2026-11-20T12:00]: 1237 vistas, 65% visto, 30 likes, 0 compartidos, +3 subs, 2 impresiones, CTR 0.0%
+- * ¿Y si todos los volcanes del mundo entraran en erupción a la vez? 🌋 [2026-11-20T12:00]: 1238 vistas, 65% visto, 30 likes, 0 compartidos, +3 subs, 2 impresiones, CTR 0.0%
+- * ¿Y si repitieras la misma pregunta cada pocos minutos? 🔁 [2026-12-15T19:30]: 1217 vistas, 50% visto, 17 likes, 0 compartidos, +4 subs, 53 impresiones, CTR 0.0%
 - * ¿Y si cayera lluvia roja en tu pueblo durante dos meses? 🩸 [2026-12-10T12:00]: 1214 vistas, 77% visto, 16 likes, 1 compartidos, +1 subs, 48 impresiones, CTR 0.0%
 - * España llegó a ser 3 veces más grande que la UE 🗺️ [2026-11-21T12:00]: 1213 vistas, 45% visto, 19 likes, 1 compartidos, +3 subs, 5 impresiones, CTR 0.0%
-- * ¿Y si se te pinchara un pulmón solo con estirarte? 🫁 [2026-12-17T19:30]: 1212 vistas, 69% visto, 10 likes, 4 compartidos, +1 subs, 28 impresiones, CTR 3.6%
 - * ¿Y si tu móvil pesara como el primero de 1983? 📱 [2026-12-01T12:00]: 1211 vistas, 54% visto, 25 likes, 0 compartidos, +0 subs, 6 impresiones, CTR 0.0%
-- * ¿Y si repitieras la misma pregunta cada pocos minutos? 🔁 [2026-12-15T19:30]: 1208 vistas, 50% visto, 16 likes, 0 compartidos, +4 subs, 53 impresiones, CTR 0.0%
 - * ¿Y si nadie supiera que sigues vivo a 700 metros bajo tierra? ⛏️ [2026-12-05T19:30]: 1200 vistas, 57% visto, 7 likes, 0 compartidos, +1 subs, 5 impresiones, CTR 0.0%
 - * ¿Qué pasa si bebes agua del mar? 🌊 [2026-11-19T19:30]: 1183 vistas, 53% visto, 22 likes, 0 compartidos, +0 subs, 2 impresiones, CTR 0.0%
-- ¿Y si te quedaras ciego de un ojo por mirar el móvil en la cama? 📱 [2026-12-16T12:00]: 1177 vistas, 83% visto, 11 likes, 0 compartidos, +1 subs, 348 impresiones, CTR 3.4%
-- * ¿Y si no parpadearas durante 24 horas? 👁️ [2026-11-24T12:00]: 1170 vistas, 64% visto, 22 likes, 0 compartidos, +1 subs, 1 impresiones, CTR 0.0%
+- ¿Y si te quedaras ciego de un ojo por mirar el móvil en la cama? 📱 [2026-12-16T12:00]: 1180 vistas, 83% visto, 11 likes, 0 compartidos, +1 subs, 348 impresiones, CTR 3.4%
+- * ¿Y si no parpadearas durante 24 horas? 👁️ [2026-11-24T12:00]: 1171 vistas, 64% visto, 22 likes, 0 compartidos, +1 subs, 1 impresiones, CTR 0.0%
 - * ¿Y si comieras solo azúcar durante treinta días? 🍬 [2026-11-22T19:30]: 1167 vistas, 52% visto, 24 likes, 0 compartidos, +1 subs, 1 impresiones, CTR 0.0%
 - * ¿Y si se derritiera todo el hielo de la Tierra? 🧊 [2026-11-21T12:00]: 1165 vistas, 59% visto, 20 likes, 0 compartidos, +2 subs, 3 impresiones, CTR 0.0%
 - * España crecería hasta medir como Turquía (y Madrid como Cuba) 🇪🇸 [2026-11-29T15:30]: 1157 vistas, 40% visto, 6 likes, 0 compartidos, +1 subs, 4 impresiones, CTR 0.0%
+- * ¿Y si oyeras una explosión cada vez que te duermes? 💥 [2026-12-18T12:00]: 1145 vistas, 60% visto, 15 likes, 0 compartidos, +0 subs, 134 impresiones, CTR 0.7%
 - * ¿Y si te desmayaras cada vez que te ríes? 😂 [2026-12-13T12:00]: 1144 vistas, 60% visto, 12 likes, 0 compartidos, +0 subs, 12 impresiones, CTR 0.0%
 - * ¿Y si en tu ciudad no lloviera en 14 años? 🏜️ [2026-12-05T12:00]: 1143 vistas, 75% visto, 12 likes, 0 compartidos, +5 subs, 3 impresiones, CTR 0.0%
+- * ¿Y si tu pelo se volviera blanco en pocas semanas? 🤍 [2026-12-16T19:30]: 1137 vistas, 55% visto, 14 likes, 0 compartidos, +1 subs, 87 impresiones, CTR 0.0%
 - * ¿Y si un día en la Tierra durara como en Venus? 🪐 [2026-11-27T12:00]: 1136 vistas, 66% visto, 24 likes, 0 compartidos, +2 subs, 9 impresiones, CTR 0.0%
 - * Bangladés crecería 19 veces con un reparto justo de la tierra 🌏 [2026-11-28T15:30]: 1132 vistas, 50% visto, 18 likes, 0 compartidos, +0 subs, 2 impresiones, CTR 0.0%
-- * ¿Y si tu pelo se volviera blanco en pocas semanas? 🤍 [2026-12-16T19:30]: 1130 vistas, 55% visto, 14 likes, 0 compartidos, +1 subs, 87 impresiones, CTR 0.0%
 - * Si la tierra se repartiera por personas, Rusia sería Argelia 🗺️ [2026-11-27T21:00]: 1120 vistas, 48% visto, 15 likes, 0 compartidos, +3 subs, 3 impresiones, CTR 0.0%
+- * ¿Y si te lloraran los ojos cada vez que comes? 😢 [2026-12-17T12:00]: 1119 vistas, 61% visto, 14 likes, 0 compartidos, +0 subs, 54 impresiones, CTR 1.9%
 - * ¿Y si tus genes te dejaran dormir 6 horas y estar perfecto? 😴 [2026-12-07T19:30]: 1118 vistas, 49% visto, 15 likes, 0 compartidos, +1 subs, 25 impresiones, CTR 4.0%
 - * ¿Y si tu ciudad entera tuviera que mudarse 3 kilómetros? 🏘️ [2026-12-08T19:30]: 1112 vistas, 64% visto, 15 likes, 0 compartidos, +1 subs, 8 impresiones, CTR 0.0%
 - * ¿Y si las abejas votaran dónde vivir? 🐝 [2026-12-10T19:30]: 1106 vistas, 53% visto, 13 likes, 0 compartidos, +3 subs, 92 impresiones, CTR 2.2%
-- * ¿Y si te lloraran los ojos cada vez que comes? 😢 [2026-12-17T12:00]: 1102 vistas, 61% visto, 14 likes, 0 compartidos, +0 subs, 54 impresiones, CTR 1.9%
 - ¿Y si mañana dejaras de sentir dolor? 🩹 [2026-11-26T12:00]: 1099 vistas, 91% visto, 19 likes, 0 compartidos, +2 subs, 20 impresiones, CTR 0.0%
 - * ¿Y si el café te oliera a basura? ☕ [2026-12-12T12:00]: 1098 vistas, 59% visto, 23 likes, 0 compartidos, +1 subs, 42 impresiones, CTR 0.0%
 - ¿Y si te faltara un músculo y nunca lo hubieras notado? 💪 [2026-12-09T12:00]: 1091 vistas, 109% visto, 13 likes, 0 compartidos, +2 subs, 3 impresiones, CTR 0.0%
+- * ¿Y si dejaras de sudar para siempre? 🥵 [2026-12-14T19:30]: 1090 vistas, 62% visto, 15 likes, 1 compartidos, +2 subs, 521 impresiones, CTR 1.5%
 - * ¿Y si estornudaras sin parar durante dos años y medio? 🤧 [2026-12-11T19:30]: 1084 vistas, 77% visto, 10 likes, 0 compartidos, +3 subs, 27 impresiones, CTR 0.0%
-- * ¿Y si dejaras de sudar para siempre? 🥵 [2026-12-14T19:30]: 1082 vistas, 63% visto, 15 likes, 1 compartidos, +2 subs, 521 impresiones, CTR 1.5%
-- ¿Y si la Tierra tuviera anillos como Saturno? 🪐 [2026-11-25T12:00]: 1076 vistas, 82% visto, 23 likes, 0 compartidos, +2 subs, 4 impresiones, CTR 0.0%
+- ¿Y si la Tierra tuviera anillos como Saturno? 🪐 [2026-11-25T12:00]: 1077 vistas, 82% visto, 23 likes, 0 compartidos, +2 subs, 4 impresiones, CTR 0.0%
+- * ¿Y si siguieras mareado meses después de bajar de un barco? 🚢 [2026-12-15T12:00]: 1062 vistas, 63% visto, 22 likes, 0 compartidos, +0 subs, 67 impresiones, CTR 4.5%
+- * ¿Y si tu ciudad se quedara sin sombra dos días al año? ☀️ [2026-12-12T19:30]: 1062 vistas, 65% visto, 10 likes, 0 compartidos, +3 subs, 72 impresiones, CTR 1.4%
 - * ¿Y si tu corazón dejara de latir 60 segundos? ❤️ [2026-11-27T19:30]: 1061 vistas, 65% visto, 9 likes, 0 compartidos, +2 subs, 6 impresiones, CTR 0.0%
-- * ¿Y si siguieras mareado meses después de bajar de un barco? 🚢 [2026-12-15T12:00]: 1060 vistas, 63% visto, 22 likes, 0 compartidos, +0 subs, 67 impresiones, CTR 4.5%
-- * ¿Y si tu ciudad se quedara sin sombra dos días al año? ☀️ [2026-12-12T19:30]: 1060 vistas, 65% visto, 10 likes, 0 compartidos, +3 subs, 72 impresiones, CTR 1.4%
-- * ¿Y si oyeras tu corazón dentro del oído todo el día? 👂 [2026-12-13T19:30]: 1051 vistas, 58% visto, 15 likes, 2 compartidos, +1 subs, 61 impresiones, CTR 1.6%
-- * ¿Y si respiraras oxígeno puro? 🫁 [2026-11-24T19:30]: 1049 vistas, 54% visto, 12 likes, 0 compartidos, +1 subs, 6 impresiones, CTR 0.0%
+- * ¿Y si oyeras tu corazón dentro del oído todo el día? 👂 [2026-12-13T19:30]: 1052 vistas, 58% visto, 15 likes, 2 compartidos, +1 subs, 61 impresiones, CTR 1.6%
+- * ¿Y si respiraras oxígeno puro? 🫁 [2026-11-24T19:30]: 1051 vistas, 54% visto, 12 likes, 0 compartidos, +1 subs, 6 impresiones, CTR 0.0%
 - * ¿Y si te picara una medusa más pequeña que tu uña? 🪼 [2026-12-06T12:00]: 1049 vistas, 69% visto, 11 likes, 0 compartidos, +0 subs, 26 impresiones, CTR 3.8%
-- * ¿Y si te cayera hielo azul de un avión en el tejado? 🧊 [2026-12-06T19:30]: 1036 vistas, 53% visto, 8 likes, 0 compartidos, +4 subs, 18 impresiones, CTR 0.0%
+- * ¿Y si el lago de tu pueblo se congelara con los peces dentro? 🐟 [2026-12-18T19:30]: 1043 vistas, 73% visto, 11 likes, 0 compartidos, +0 subs, 11 impresiones, CTR 0.0%
+- * ¿Y si te cayera hielo azul de un avión en el tejado? 🧊 [2026-12-06T19:30]: 1038 vistas, 53% visto, 8 likes, 0 compartidos, +4 subs, 18 impresiones, CTR 0.0%
 - * ¿Y si un lago soltara una nube que apaga un valle entero? 🌫️ [2026-12-04T12:00]: 1026 vistas, 62% visto, 18 likes, 0 compartidos, +2 subs, 16 impresiones, CTR 0.0%
 - * ¿Y si tu piloto saliera por la ventanilla en pleno vuelo? ✈️ [2026-12-03T19:30]: 1017 vistas, 49% visto, 8 likes, 0 compartidos, +0 subs, 6 impresiones, CTR 0.0%
 - * ¿Y si una ola de melaza inundara tu calle? 🍯 [2026-12-04T19:30]: 1014 vistas, 70% visto, 12 likes, 0 compartidos, +1 subs, 8 impresiones, CTR 0.0%
@@ -352,7 +359,7 @@ Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados, i
 
 Moderacion: 0 videos con restriccion de edad, rechazo o bloqueo
 
-Programados: 7 (del 2026-12-20T19:30 al 2026-12-23T19:30 UTC)
+Programados: 6 (del 2026-12-21T12:00 al 2026-12-23T19:30 UTC)
 Comentarios de primer nivel: 11, sin responder: 3
 
 Comentarios nuevos: 0
@@ -363,9 +370,9 @@ Suscriptores: 25. Videos: 70.
 ### Senales de crecimiento
 - Impresiones (miniaturas, ultimos 7 dias): 650, CTR medio 1.5%. Si suben sin que suban las vistas, YouTube esta probando el video: mejorar titulo y miniatura.
 - % de vistas de suscritos (la API no da "recurrentes"; es lo mas parecido): 0.3%
-- Comentarios por cada 1.000 vistas: 0.4
+- Comentarios por cada 1.000 vistas: 0.3
 - % de vistas desde la busqueda de YouTube: 2.3% | buscan: "volcano" (27), "planes" (14), "angler fish real footage" (5), "hey its me its variety" (5), "auto brewery syndrome" (4), "euphoric brothers" (4), "gilla vr" (4), "skills" (4), "spider-man miles morales" (4), "tuned mass damper" (4)
-- Destacados (>= 3x la mediana de 948 vistas): ninguno. Sacar pronto mas del mismo estilo (mismo nicho, formato, titulo y miniatura parecidos).
+- Destacados (>= 3x la mediana de 946 vistas): ninguno. Sacar pronto mas del mismo estilo (mismo nicho, formato, titulo y miniatura parecidos).
 
 ### Donde se va la gente (retencion por segundo, videos con 100 vistas o mas)
 Pierde en el gancho = % del publico inicial que se va en los 3 primeros segundos (Short) o 30 (largo); en Shorts, por debajo de 25 va bien. Caida = el momento con la bajada mas brusca y lo que sonaba ahi (aprox., por palabras de cada escena). vs parecidos: 0,5 = igual que videos de la misma duracion en YouTube; mas es mejor.
@@ -376,7 +383,7 @@ Pierde en el gancho = % del publico inicial que se va en los 3 primeros segundos
 | Why doesn't your car bounce forever after a bump?  | 32 s | 14.4% | -5.4% en el seg 31 (escena 9: Remember. By pure physics,) | 20.4% | 0.42 | a-ti |
 | What if a dinosaur-killer asteroid hit us today? ☄ | 39 s | 14.0% | -4.9% en el seg 5 | 25.1% | 0.5 | pregunta (titulo) |
 | Why do plane wings bend up at the tip? ✈️ | 30 s | 13.0% | -3.8% en el seg 1 (escena 1: Why do plane wings bend up at the tip?) | 42.6% | 0.71 | sin-formula |
-| Why does your laptop slow down when it gets hot? 💻 | 30 s | 11.7% | -3.9% en el seg 4 (escena 2: Your game is smooth. Ten minutes later, everything starts to lag.) | 21.6% | 0.38 | pregunta |
+| Why does your laptop slow down when it gets hot? 💻 | 30 s | 12.3% | -3.7% en el seg 4 (escena 2: Your game is smooth. Ten minutes later, everything starts to lag.) | 22.2% | 0.39 | pregunta |
 | What if you fell through a hole in the Earth? 🕳️ # | 34 s | 11.6% | -4.5% en el seg 32 (escena 9: Maybe just take a plane. And follow for the next what if.) | 23.4% | 0.34 | pregunta |
 | Why is every day a tiny bit longer than it used to | 33 s | 10.9% | -3.1% en el seg 7 (escena 2: Every century, your day gets about two thousandths of a second longer.) | 24.9% | 0.55 | pregunta |
 | What if you did not shower for a year? 🚿 | 32 s | 10.7% | -4.5% en el seg 31 (escena 8: Everyone else can. And it all starts the day…) | 28.1% | 0.46 | a-ti |
@@ -388,21 +395,21 @@ Pierde en el gancho = % del publico inicial que se va en los 3 primeros segundos
 | What if an otter stole your surfboard mid-wave? 🦦 | 34 s | 4.2% | -5.4% en el seg 5 (escena 2: In 2023, in Santa Cruz, California, a sea otter kept doing exactly that.) | 15.6% | 0.43 | pregunta |
 | What if you never slept again? 😵 #shorts | 39 s | 3.9% | -4.2% en el seg 38 (escena 10: So tonight, get some sleep. And follow for the next what if.) | 22.0% | 0.43 | pregunta |
 
-Por formula de gancho (menos perdida = mejor; con pocas muestras es solo una pista): aviso: 1 videos, pierde 5.9% en el gancho, 101.6% visto; pregunta: 10 videos, pierde 8.2% en el gancho, 62.0% visto; a-ti: 2 videos, pierde 12.6% en el gancho, 64.3% visto; sin-formula: 1 videos, pierde 13.0% en el gancho, 92.1% visto; dato: 1 videos, pierde 20.3% en el gancho, 79.0% visto
+Por formula de gancho (menos perdida = mejor; con pocas muestras es solo una pista): aviso: 1 videos, pierde 5.9% en el gancho, 101.6% visto; pregunta: 10 videos, pierde 8.3% en el gancho, 62.1% visto; a-ti: 2 videos, pierde 12.6% en el gancho, 64.3% visto; sin-formula: 1 videos, pierde 13.0% en el gancho, 92.1% visto; dato: 1 videos, pierde 20.3% en el gancho, 79.0% visto
 
-% visto medio (ponderado por vistas): 65%. Objetivo Shorts: 80% o mas (lo ideal, mas de 100% = lo ven otra vez). Por debajo: 50 de 59 videos (marcados con *).
+% visto medio (ponderado por vistas): 66%. Objetivo Shorts: 80% o mas (lo ideal, mas de 100% = lo ven otra vez). Por debajo: 51 de 61 videos (marcados con *).
 El swipe rate (se quedan vs deslizan) solo sale en Studio, no en la API.
 
 Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados, impresiones y CTR si hay, % busqueda en los mas vistos):
 - Why do some truck wheels not touch the road? 🚛 [2026-11-18T23:00]: 1848 vistas, 102% visto, 21 likes, 2 compartidos, +2 subs, 3 impresiones, CTR 0.0%, 2% busqueda
 - * What if you never slept again? 😵 #shorts [2026-11-12T11:36]: 1367 vistas, 62% visto, 24 likes, 3 compartidos, +4 subs, 1 impresiones, CTR 0.0%, 1% busqueda
 - * Why is every day a tiny bit longer than it used to be? 🌍 [2026-12-11T23:00]: 1335 vistas, 63% visto, 13 likes, 1 compartidos, +2 subs, 5 impresiones, CTR 0.0%, 3% busqueda
+- * Why does your laptop slow down when it gets hot? 💻 [2026-12-17T14:00]: 1299 vistas, 59% visto, 13 likes, 1 compartidos, +0 subs, 273 impresiones, CTR 2.9%, 4% busqueda
 - * What if you did not shower for a year? 🚿 [2026-11-17T23:00]: 1298 vistas, 68% visto, 9 likes, 0 compartidos, +0 subs, 5 impresiones, CTR 0.0%, 2% busqueda
 - * Why do old CDs slowly rot? 💿 [2026-12-10T14:00]: 1267 vistas, 47% visto, 17 likes, 0 compartidos, +2 subs, 101 impresiones, CTR 1.0%, 2% busqueda
 - * What if you fell through a hole in the Earth? 🕳️ #shorts [2026-11-14T14:00]: 1248 vistas, 68% visto, 15 likes, 0 compartidos, +2 subs, 2% busqueda
 - * How long can you last in space with no suit? 🧑‍🚀 #shorts [2026-11-17T14:00]: 1247 vistas, 69% visto, 31 likes, 0 compartidos, +2 subs, 2% busqueda
 - * Why is a 660 ton ball hanging inside this skyscraper? 🏙️ [2026-11-20T14:00]: 1238 vistas, 79% visto, 31 likes, 1 compartidos, +1 subs, 5 impresiones, CTR 0.0%, 2% busqueda
-- * Why does your laptop slow down when it gets hot? 💻 [2026-12-17T14:00]: 1235 vistas, 58% visto, 12 likes, 1 compartidos, +0 subs, 273 impresiones, CTR 2.9%, 3% busqueda
 - Why do plane wings bend up at the tip? ✈️ [2026-11-17T14:00]: 1214 vistas, 92% visto, 17 likes, 1 compartidos, +1 subs, 3% busqueda
 - * Why doesn't your car bounce forever after a bump? 🚗 [2026-11-19T14:00]: 1189 vistas, 61% visto, 13 likes, 1 compartidos, +0 subs, 5 impresiones, CTR 0.0%
 - * What if you were missing a muscle and never knew? 💪 [2026-12-09T14:00]: 1187 vistas, 70% visto, 15 likes, 0 compartidos, +1 subs, 7 impresiones, CTR 0.0%
@@ -428,11 +435,13 @@ Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados, i
 - * What if you fell out of a plane into the jungle? 🌴 [2026-12-02T14:00]: 917 vistas, 47% visto, 10 likes, 0 compartidos, +0 subs
 - * What if one of your hands started acting on its own? ✋ [2026-12-09T23:00]: 659 vistas, 54% visto, 5 likes, 0 compartidos, +0 subs, 19 impresiones, CTR 0.0%
 - * Why does every airplane window have a tiny hole? ✈️ [2026-11-23T23:00]: 617 vistas, 66% visto, 6 likes, 1 compartidos, +0 subs
+- * What if a piece of the space station crashed through your roof? 🛰️ [2026-12-18T23:00]: 532 vistas, 73% visto, 3 likes, 0 compartidos, +0 subs, 1 impresiones, CTR 0.0%
 - * What if you stopped feeling pain tomorrow? 🩹 [2026-11-26T14:00]: 431 vistas, 67% visto, 9 likes, 0 compartidos, +0 subs
 - * Why do some power lines have giant colored balls? ⚡ [2026-11-24T23:00]: 384 vistas, 45% visto, 9 likes, 0 compartidos, +0 subs, 1 impresiones, CTR 0.0%
 - * What if time ran faster on top of Everest? ⏱️ [2026-11-29T23:00]: 303 vistas, 61% visto, 9 likes, 2 compartidos, +1 subs
 - * What if a lake breathed out a cloud that silenced a whole valley? 🌫️ [2026-12-04T14:00]: 290 vistas, 78% visto, 3 likes, 0 compartidos, +0 subs
 - * What if your captain was hanging out of the cockpit at 17,000 feet? ✈️ [2026-12-03T23:00]: 254 vistas, 42% visto, 2 likes, 0 compartidos, +0 subs
+- What if a waterspout dropped frogs on your street? 🐸 [2026-12-18T14:00]: 196 vistas, 115% visto, 1 likes, 0 compartidos, +0 subs, 8 impresiones, CTR 0.0%
 - * What if your body dropped to -3 degrees like a squirrel? 🐿️ [2026-11-30T23:00]: 151 vistas, 49% visto, 1 likes, 0 compartidos, +0 subs, 1 impresiones, CTR 0.0%
 - * What if the current that warms Europe stopped? 🌊 [2026-11-30T14:00]: 115 vistas, 47% visto, 2 likes, 0 compartidos, +0 subs, 1 impresiones, CTR 0.0%
 - * What if your body clock ran on 25 hours? 🌙 [2026-12-01T23:00]: 113 vistas, 41% visto, 2 likes, 0 compartidos, +0 subs
@@ -450,13 +459,13 @@ Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados, i
 - * What if your city sank half a meter every year? 🏙️ [2026-12-08T14:00]: 5 vistas, 18% visto, 0 likes, 0 compartidos, +0 subs
 - What if the Sun went out right now? ☀️ #shorts [2026-11-15T23:00]: 5 vistas, 88% visto, 1 likes, 0 compartidos, +0 subs
 - What if you stopped drinking water? 💧 #shorts [2026-11-13T14:00]: 5 vistas, 95% visto, 1 likes, 0 compartidos, +0 subs
+- * What if your heart stopped every time you swallowed? 💓 [2026-12-17T23:00]: 5 vistas, 40% visto, 0 likes, 0 compartidos, +0 subs, 21 impresiones, CTR 0.0%
 - * How long can you hold your breath? 😮‍💨 #shorts [2026-11-15T14:00]: 4 vistas, 45% visto, 1 likes, 0 compartidos, +0 subs
-- * What if your heart stopped every time you swallowed? 💓 [2026-12-17T23:00]: 3 vistas, 32% visto, 0 likes, 0 compartidos, +0 subs, 21 impresiones, CTR 0.0%
 - * What if it didn't rain in your city for 14 years? 🏜️ [2026-12-05T14:00]: 3 vistas, 15% visto, 0 likes, 0 compartidos, +0 subs, 2 impresiones, CTR 0.0%
 
 Moderacion: 0 videos con restriccion de edad, rechazo o bloqueo
 
-Programados: 8 (del 2026-12-20T14:00 al 2026-12-23T23:00 UTC)
+Programados: 7 (del 2026-12-20T23:00 al 2026-12-23T23:00 UTC)
 Comentarios de primer nivel: 10, sin responder: 1
 
 Comentarios nuevos: 0
@@ -553,7 +562,7 @@ Comentarios de primer nivel: 0, sin responder: 0
 Comentarios nuevos: 0
 
 ## A Deeper Look Into Engineering
-Suscriptores: 0. Videos: 10.
+Suscriptores: 0. Videos: 12.
 
 ### Senales de crecimiento
 - Impresiones (miniaturas, ultimos ? dias): sin datos. Si suben sin que suban las vistas, YouTube esta probando el video: mejorar titulo y miniatura.
@@ -571,7 +580,7 @@ Comentarios de primer nivel: 0, sin responder: 0
 Comentarios nuevos: 0
 
 ## Ingenieria a Fondo
-Suscriptores: 1. Videos: 11.
+Suscriptores: 1. Videos: 13.
 
 ### Senales de crecimiento
 - Impresiones (miniaturas, ultimos ? dias): sin datos. Si suben sin que suban las vistas, YouTube esta probando el video: mejorar titulo y miniatura.
@@ -589,7 +598,7 @@ Comentarios de primer nivel: 0, sin responder: 0
 Comentarios nuevos: 0
 
 ## Stud Town Stories
-Suscriptores: 6. Videos: 4.
+Suscriptores: 10. Videos: 5.
 
 ### Senales de crecimiento
 - Impresiones (miniaturas, ultimos ? dias): sin datos. Si suben sin que suban las vistas, YouTube esta probando el video: mejorar titulo y miniatura.
@@ -602,9 +611,11 @@ Aun no hay analitica (YouTube tarda 1-2 dias en dar datos).
 Moderacion: 0 videos con restriccion de edad, rechazo o bloqueo
 
 Programados: 0
-Comentarios de primer nivel: 0, sin responder: 0
+Comentarios de primer nivel: 1, sin responder: 0
 
-Comentarios nuevos: 0
+Comentarios nuevos: 1
+Triaje: preguntas 0, correcciones 0, cebo 0, elogios 1 (preguntas = contestar y apuntar como temas; correcciones = si tienen razon, reconocerlo; cebo = no contestar)
+- (Every Kid Gets a Dragon Egg. Mine Was a Rock 🐉) "😢 I feel bad  because you don't have much comments" [1 likes]
 
 ## The Podcast Clipper
 Error: 'items'
