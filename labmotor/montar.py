@@ -58,7 +58,7 @@ def oir(d, wav, idi):
     print(r.stdout, r.stderr[-2000:] if r.returncode else '', flush=True)
     if r.returncode:
         raise RuntimeError('palabras.py fallo')
-    pausas = json.loads(re.search(r'pausas (\[.*\])', r.stdout).group(1))
+    pausas = [float(x) for x in re.findall(r'-?\d+\.?\d*', re.search(r'pausas (\[.*\])', r.stdout).group(1).replace('np.float64', ''))]
     return (float(re.search(r'parecido ([\d.]+)', r.stdout).group(1)), all(0.1 <= x <= 0.5 for x in pausas),
             float(re.search(r' dur ([\d.]+)', r.stdout).group(1)))
 
