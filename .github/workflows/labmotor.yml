@@ -1,0 +1,87 @@
+name: Laboratorio LabMotor
+
+# Shorts del Laboratorio (El Laboratorio del Y Si / The Mad Maybe Lab) con el LabMotor (labmotor/): voz clonada Qwen del guion entero
+# (3 tomas, Whisper elige), hoja de revision y video. Un video por maquina.
+# - Lote semanal: lote_semanal.yml lo llama con lote/render_lab.json y recoge los artefactos video-<id> (mp4 + json).
+# - Pruebas: ids de labmotor/prueba.txt (push a una rama claude/**) o a mano. Deja mp4 y hoja en la rama pruebas-lab. No sube nada a YouTube.
+on:
+  workflow_call:
+    inputs:
+      ids:
+        description: 'Videos separados por espacios (ysi240_es ysi241_en ...)'
+        type: string
+        required: true
+      lote:
+        description: '1 = llamado desde el lote (no deja nada en pruebas-lab)'
+        type: string
+        default: ''
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: 'Videos separados por espacios (vacio = labmotor/prueba.txt)'
+        default: ''
+  push:
+    branches: ['claude/**']
+    paths: ['labmotor/prueba.txt']
+
+permissions:
+  contents: write
+
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    outputs:
+      ids: ${{ steps.l.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: |
+          IDS="${{ inputs.ids }}"; [ -n "$IDS" ] || IDS=$(cat labmotor/prueba.txt)
+          echo "ids=$(python3 -c "import json,sys;print(json.dumps(sys.argv[1:]))" $IDS)" >> "$GITHUB_OUTPUT"
+
+  video:
+    needs: lista
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        id: ${{ fromJSON(needs.lista.outputs.ids) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: Dependencias
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-liberation
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu qwen-tts faster-whisper soundfile pillow numpy
+      - name: Voz, Whisper, hoja y video
+        run: python3 labmotor/montar.py ${{ matrix.id }} salida
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ matrix.id }}
+          path: |
+            salida/*.mp4
+            salida/*.json
+          retention-days: 3
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hoja-${{ matrix.id }}
+          path: salida/*_hoja.jpg
+          retention-days: 14
+
+  pruebas:
+    # solo al probar (no desde el lote): mp4 y hoja a la rama pruebas-lab para verlos sin descargar artefactos
+    needs: video
+    if: ${{ always() && inputs.lote != '1' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {path: nuevos, merge-multiple: true}
+      - run: |
+          git init -q r && cd r && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+          git fetch -q --depth 1 origin pruebas-lab && git checkout -q FETCH_HEAD || git checkout -q --orphan pruebas-lab
+          cp ../nuevos/* . && git config user.name "shorts-bot" && git config user.email "shorts-bot@users.noreply.github.com"
+          git add -A && git commit -qm "Pruebas LabMotor" && git push -q origin HEAD:pruebas-lab

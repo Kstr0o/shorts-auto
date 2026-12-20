@@ -192,7 +192,13 @@ def con_3d(ep):
     if os.path.exists(os.path.join(D3, ep + '.json')):
         return True
     ruta = os.path.join(RAIZ, 'episodios', ep + '.json')
-    return os.path.exists(ruta) and 'blender' in json.load(open(ruta, encoding='utf-8'))
+    return os.path.exists(ruta) and any(k in json.load(open(ruta, encoding='utf-8')) for k in ('blender', 'labmotor'))
+
+
+def con_labmotor(ep):
+    """20/12 (decision del dueno): Y si con escena propia del LabMotor (labmotor/escenas/), formato del pie y el pomo"""
+    ruta = os.path.join(RAIZ, 'episodios', ep + '.json')
+    return os.path.exists(ruta) and 'labmotor' in json.load(open(ruta, encoding='utf-8'))
 
 
 def plan():
@@ -251,7 +257,7 @@ def plan():
                 huecos.append((hora(h['es']), hora(h['en'], h['en_dia_mas']), serie, c['canal']))
     huecos.sort(key=lambda x: x[0])
     total += len(largos)
-    nuevos, tres = [], []
+    nuevos, tres, lab = [], [], []
     for es, en, serie, canal in huecos:
         if cfg['series'][serie].get('por_idioma'):
             # 3/12 (decision del dueno): cada idioma es su propio hueco y lleva su propio tema (El Laboratorio solo es, Mad Maybe Lab solo en).
@@ -277,6 +283,8 @@ def plan():
                 total += 1
                 if en3d:
                     tres.append(f'{ep}_{idi.lower()}')
+                elif con_labmotor(ep):
+                    lab.append(f'{ep}_{idi.lower()}')
                 elif ep not in nuevos:
                     nuevos.append(ep)
             continue
@@ -309,14 +317,15 @@ def plan():
         total += len(horas)
         if not en3d:
             nuevos.append(ep)
-    avisos += [f'{e}: sin version 3D (largos3d/{e}.json o "blender"), no se planifica' for e in pendientes if e.startswith('ysi') and not con_3d(e)]
+    avisos += [f'{e}: sin version 3D (largos3d/{e}.json, "blender" o "labmotor"), no se planifica' for e in pendientes if e.startswith('ysi') and not con_3d(e)]
     guardar('plan.json', pl)
     guardar('render.json', nuevos)
     guardar('render_largos.json', [v for m, v in largos if m not in ('kaz', 'tres')])
     guardar('render_3d.json', [v for m, v in largos if m == 'tres'] + tres)
     guardar('render_historias.json', [v for m, v in largos if m == 'kaz'])
+    guardar('render_lab.json', lab)
     print('largos y anzuelos planificados:', [v for _, v in largos])
-    print('episodios planificados:', nuevos, 'en 3D:', tres)
+    print('episodios planificados:', nuevos, 'en 3D:', tres, 'LabMotor:', lab)
     print('avisos:', avisos)
     print(f'videos pendientes de subir: {total} (tope por cuota: {tope})')
     if pendientes:
