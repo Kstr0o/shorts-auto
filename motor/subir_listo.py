@@ -90,15 +90,11 @@ def limpiar_aviso(canales):
             pag= r.get('nextPageToken')
             if not pag:
                 break
-        con, limpios, casilla= 0, 0, 0
+        con, limpios= 0, 0
         for k in range(0, len(ids), 50):
             for v in yt.videos().list(part='snippet,status', id=','.join(ids[k:k + 50])).execute().get('items', []):
                 sn= v['snippet']
                 desc= sn.get('description', '')
-                if v['status'].get('containsSyntheticMedia') and v['status'].get('publishAt'):
-                    # la casilla no se puede quitar por API (los tokens no tienen permiso de editar): se avisa para quitarla en Studio
-                    casilla+= 1
-                    print('casilla IA:', json.dumps({'canal': c, 'id': v['id'], 'titulo': sn['title'][:70], 'publishAt': v['status']['publishAt']}, ensure_ascii=False))
                 if not any(a in desc for a in AVISOS_IA):
                     continue
                 con+= 1
@@ -117,7 +113,7 @@ def limpiar_aviso(canales):
                     res= 'NO SE PUDO: ' + str(e)[:160]
                 print('aviso:', json.dumps({'canal': c, 'id': v['id'], 'titulo': sn['title'][:70], 'priv': v['status'].get('privacyStatus'),
                       'publishAt': v['status'].get('publishAt'), 'resultado': res}, ensure_ascii=False))
-        print(f'resumen {c}: {len(ids)} videos, {con} con aviso, {limpios} limpiados, {casilla} programados con casilla IA')
+        print(f'resumen {c}: {len(ids)} videos, {con} con aviso, {limpios} limpiados')
 
 
 if __name__ == '__main__':
