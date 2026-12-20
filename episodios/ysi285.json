@@ -1,0 +1,104 @@
+{
+ "serie": "ysi",
+ "idiomas": [
+  "en"
+ ],
+ "labmotor": {
+  "escena": "ysi285"
+ },
+ "titulo": {
+  "en": "What if the room spun every time you lay down in bed? 😵‍💫"
+ },
+ "descripcion": {
+  "en": "In BPPV (benign paroxysmal positional vertigo), tiny crystals in your inner ear break loose and drift into a fluid-filled loop. When you lie down, they tumble and keep the fluid moving, so your brain thinks you're spinning. A doctor can roll them back with a few head moves.\n\n#Shorts #science #body"
+ },
+ "tags": {
+  "en": [
+   "BPPV",
+   "vertigo",
+   "room spinning",
+   "inner ear crystals"
+  ]
+ },
+ "originalidad": "Bedtime vertigo shown inside the ear: three fluid loops and the loose crystals that tumble when you lie down.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "You lie down. The room doesn't stop.",
+   "Your bed is still. Your brain says it isn't."
+  ]
+ },
+ "escenas": [
+  {
+   "texto": {
+    "en": "What if the room spun every time you lay down in bed?"
+   }
+  },
+  {
+   "texto": {
+    "en": "It's bedtime, and you lie back on your pillow."
+   }
+  },
+  {
+   "texto": {
+    "en": "Suddenly, the whole room starts spinning, even though you're still."
+   }
+  },
+  {
+   "texto": {
+    "en": "Let's look inside your ear."
+   }
+  },
+  {
+   "texto": {
+    "en": "Deep in your ear are three loops full of fluid."
+   }
+  },
+  {
+   "texto": {
+    "en": "When your head turns, the fluid swirls and bends tiny hairs."
+   }
+  },
+  {
+   "texto": {
+    "en": "That's how your brain knows you're spinning."
+   }
+  },
+  {
+   "texto": {
+    "en": "Nearby, tiny crystals sit glued in place, sensing gravity."
+   }
+  },
+  {
+   "texto": {
+    "en": "Sometimes, a few break loose and drift into a loop."
+   }
+  },
+  {
+   "texto": {
+    "en": "When you lie down, they tumble through the fluid and keep it moving."
+   }
+  },
+  {
+   "texto": {
+    "en": "Your head has stopped, but your brain thinks it's still spinning."
+   }
+  },
+  {
+   "texto": {
+    "en": "It's called positional vertigo, or BPPV."
+   }
+  },
+  {
+   "texto": {
+    "en": "Each spell usually lasts under a minute, and it isn't dangerous."
+   }
+  },
+  {
+   "texto": {
+    "en": "A doctor can roll the crystals back with a few head moves."
+   }
+  }
+ ]
+}
