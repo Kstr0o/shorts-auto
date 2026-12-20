@@ -1,0 +1,104 @@
+{
+ "serie": "ysi",
+ "idiomas": [
+  "en"
+ ],
+ "labmotor": {
+  "escena": "ysi282"
+ },
+ "titulo": {
+  "en": "What if touching cool and warm bars together felt like burning? 🔥"
+ },
+ "descripcion": {
+  "en": "The thermal grill illusion: cool and warm bars side by side can feel painfully hot. Scientists think the warm bars weaken the cold signal that normally keeps a pain alarm quiet, so your brain reads the mix as burning. First shown in 1896, and harmless.\n\n#Shorts #science #brain"
+ },
+ "tags": {
+  "en": [
+   "thermal grill illusion",
+   "illusion",
+   "pain",
+   "brain trick"
+  ]
+ },
+ "originalidad": "The thermal grill illusion shown as sensors in the skin, where the cold signal is a brake on a pain alarm.",
+ "gancho": {
+  "formula": "pregunta",
+  "nota": 0,
+  "descartados": [
+   "Cool plus warm should not equal fire.",
+   "Nothing here is hot. So why does it burn?"
+  ]
+ },
+ "escenas": [
+  {
+   "texto": {
+    "en": "What if touching cool and warm bars together felt like burning?"
+   }
+  },
+  {
+   "texto": {
+    "en": "In class, the teacher asks you to rest your hand on a row of metal bars."
+   }
+  },
+  {
+   "texto": {
+    "en": "Some are cool, some are warm, but suddenly, it feels like fire."
+   }
+  },
+  {
+   "texto": {
+    "en": "Let's look inside your skin."
+   }
+  },
+  {
+   "texto": {
+    "en": "Your skin has separate sensors for cold, for warmth, and for pain."
+   }
+  },
+  {
+   "texto": {
+    "en": "The cool bars fire your cold sensors."
+   }
+  },
+  {
+   "texto": {
+    "en": "Scientists think that cold signal also keeps a pain alarm quiet."
+   }
+  },
+  {
+   "texto": {
+    "en": "But the warm bars next to them weaken the cold signal."
+   }
+  },
+  {
+   "texto": {
+    "en": "With that brake gone, the pain alarm switches on."
+   }
+  },
+  {
+   "texto": {
+    "en": "Your brain can't tell which bar is which."
+   }
+  },
+  {
+   "texto": {
+    "en": "So it blends everything into one message: burning."
+   }
+  },
+  {
+   "texto": {
+    "en": "It's called the thermal grill illusion."
+   }
+  },
+  {
+   "texto": {
+    "en": "It was first shown in eighteen ninety-six, and it's harmless."
+   }
+  },
+  {
+   "texto": {
+    "en": "Your hand is fine. Only your brain got fooled."
+   }
+  }
+ ]
+}
