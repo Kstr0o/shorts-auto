@@ -1,41 +1,40 @@
 # Originalidad 2026-12-20
 
-Busquedas en YouTube: 20 (unas 2020 unidades de cuota).
+Busquedas en YouTube: 15 (unas 1515 unidades de cuota).
 
 | id | veredicto | titulo | por que |
 |---|---|---|---|
-| ysi277 | cubierto | ¿Y si se te quedara la boca abierta después de bostezar? / What if your jaw got stuck open after a yawn? | es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 4 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ysi278 | unico | ¿Y si tosieras cada vez que te limpias el oído? / What if you coughed every time you cleaned your ear? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ysi279 | unico | ¿Y si te despertaras con una mano que no puedes levantar? / What if you woke up with a hand you could not lift? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ysi280 | unico | ¿Y si te rugieran las tripas tan fuerte que lo oyera toda la clase? / What if your stomach growled so loud the whole class heard it? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ysi281 | repetido | ¿Y si oyeras tu propia respiración dentro de los oídos todo el día? / What if you heard your own breathing inside your ears all day? | casi igual a nuestro YSI_ES/f6IubDQXmPQ (0.67) |
-| ysi282 | unico | ¿Y si tocar una reja fría y templada a la vez te pareciera quemar? / What if touching cool and warm bars together felt like burning? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ysi283 | unico | ¿Y si se te moviera el párpado solo durante una semana? / What if your eyelid twitched on its own for a whole week? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ysi284 | cubierto | ¿Y si tu brazo flotara solo después de empujar una pared? / What if your arm floated up by itself after you pushed on a wall? | es: 7 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 1 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ysi285 | unico | ¿Y si la habitación diera vueltas cada vez que te tumbas en la cama? / What if the room spun every time you lay down in bed? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ysi286 | cubierto | ¿Y si olieras a tostada quemada sin que haya ninguna? / What if you smelled burnt toast that was not there? | es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 8 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
-| ysi287 | unico | ¿Y si no pudieras parar de estornudar durante casi tres años? / What if you could not stop sneezing for almost three years? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi288 | cubierto | ¿Y si oyeras tu nombre en una sala llena de ruido sin estar escuchando? | ninguno nuestro igual y pocos o ningun video casi igual fuera; falta el titulo en en: sin el no se comprueba el otro canal |
+| ysi289 | cubierto | ¿Y si un calambre en el gemelo te despertara de madrugada? | es: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi290 | cubierto | ¿Y si se te durmieran los dedos cada vez que usas el móvil en la cama? | ninguno nuestro igual y pocos o ningun video casi igual fuera; falta el titulo en en: sin el no se comprueba el otro canal |
+| ysi291 | cubierto | ¿Y si buscaras tus gafas por toda la casa llevándolas puestas? | ninguno nuestro igual y pocos o ningun video casi igual fuera; falta el titulo en en: sin el no se comprueba el otro canal |
+| ysi292 | cubierto | ¿Y si te mordieras la lengua dormido todas las noches? | ninguno nuestro igual y pocos o ningun video casi igual fuera; falta el titulo en en: sin el no se comprueba el otro canal |
+| ysi293 | cubierto | ¿Y si te dormías tres segundos en clase sin darte cuenta? | ninguno nuestro igual y pocos o ningun video casi igual fuera; falta el titulo en en: sin el no se comprueba el otro canal |
+| ysi294 | cubierto | ¿Y si se te escapara un gallo en mitad de una exposición? | ninguno nuestro igual y pocos o ningun video casi igual fuera; falta el titulo en en: sin el no se comprueba el otro canal |
+| ysi295 | cubierto | ¿Y si el hueso de la risa te dejara la mano sin fuerza un minuto? | ninguno nuestro igual y pocos o ningun video casi igual fuera; falta el titulo en en: sin el no se comprueba el otro canal |
+| ysi296 | cubierto | What if your voice cracked in the middle of a class presentation? | ninguno nuestro igual y pocos o ningun video casi igual fuera; falta el titulo en es: sin el no se comprueba el otro canal |
+| ysi297 | cubierto | What if you jolted awake every night feeling like you fell off a cliff? | ninguno nuestro igual y pocos o ningun video casi igual fuera; falta el titulo en es: sin el no se comprueba el otro canal |
+| ysi298 | cubierto | What if every slushie gave you a headache behind your eyes for a minute? | ninguno nuestro igual y pocos o ningun video casi igual fuera; falta el titulo en es: sin el no se comprueba el otro canal |
+| ysi299 | cubierto | What if your fingers wrinkled in the bath because your nerves told them to? | ninguno nuestro igual y pocos o ningun video casi igual fuera; falta el titulo en es: sin el no se comprueba el otro canal |
+| ysi300 | cubierto | What if hitting your funny bone left your hand tingling for a whole minute? | en: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi301 | cubierto | What if your leg cramped so hard at night it woke you up screaming? | ninguno nuestro igual y pocos o ningun video casi igual fuera; falta el titulo en es: sin el no se comprueba el otro canal |
+| ysi302 | cubierto | What if you forgot why you walked into a room every single time? | ninguno nuestro igual y pocos o ningun video casi igual fuera; falta el titulo en es: sin el no se comprueba el otro canal |
 
 ## Lo que YouTube autocompleta (lo que la gente busca de verdad)
 Usalo para el titulo: mejor si contiene una de estas frases tal cual (sin cambiar el nicho).
 
-- ysi277 (es): bostezar | bostezar mucho
-- ysi277 (en): jaw stuck open after yawning | jaw locked open after yawning | mouth stuck open after yawn | mouth gets stuck open when yawning
-- ysi278 (es): tapón en el oído
-- ysi278 (en): cough when cleaning ears
-- ysi279 (es): rehabilitacion mano caida | descomprimir nervio radial | deslizamiento nervio radial | deslizamiento nervio cubital | deslizamiento nervio mediano
-- ysi279 (en): woke up with sore shoulder | woke up with shoulder pain can't lift arm | woke up with shoulder pain
-- ysi280 (es): tripas cuento | tripas rugiendo | tripas historia
-- ysi280 (en): stomach growls in class | pov your stomach growls in class | stomach growling in class asmr | girl stomach growling in class | when your stomach growls in class | stomach rumbling in class | stomach noises in class | hungry stomach growling in class | my stomach growling in class | when your stomach growls in class gacha life
-- ysi282 (es): agua fria y caliente sonido | fría y caliente
-- ysi282 (en): thermal grill illusion
-- ysi283 (es): movimiento en el parpado del ojo | porque mi parpado se mueve solo | porque se te mueve el parpado del ojo izquierdo | porque se mueven los parpados delos ojos
-- ysi283 (en): eyelid twitching for months
-- ysi284 (es): brazos de monitor | brazo de monitor doble | como salir del estancamiento en press banca
-- ysi284 (en): arm on the wall trick
-- ysi285 (es): habitacion gris | habitacion 10m2 | habitacion insonorizada locura
-- ysi285 (en): room spinning while lying down
-- ysi286 (es): olor a quemado | que significa oler a quemado | significado de oler a quemado
-- ysi286 (en): what does it mean when you smell burnt toast | i can smell burnt toast | smell burnt toast
-- ysi287 (es): estornudos internos perros | estornudos perros
-- ysi287 (en): sneezing for 977 days captive | sneezing for 977 days
+- ysi288 (es): sonido como si estuvieras en una fiesta
+- ysi289 (es): calambre gemelo durmiendo | calambre en la pantorrilla durmiendo | calambre gemelo
+- ysi290 (es): dedos dormidos de la mano derecha | dedo dormido de la mano | dedos adormecidos mano derecha
+- ysi291 (es): como sacarle los cristales a unas gafas | como quitarle los cristales a unas gafas | como se cambian los cristales de las gafas | que es antirreflejo en los lentes
+- ysi292 (es): morder la lengua dormido
+- ysi293 (es): mirar a los ojos experimento | los ojos abiertos | dormido con los ojos abiertos | gente dormida con los ojos abiertos
+- ysi294 (es): gallo en la voz
+- ysi295 (es): como curar un golpe en el codo
+- ysi296 (en): why does your voice crack | why does your voice crack during puberty | why does my voice crack when i sing | why does my voice crack when i talk | why does my voice crack | why does my voice crack so much | why are your voice cracking coryxkenshin | why your voice cracks
+- ysi297 (en): jerk when falling asleep
+- ysi298 (en): brain freeze headache
+- ysi299 (en): why do fingers wrinkle in water | why does your fingers wrinkle in water
+- ysi300 (en): why does hitting your funny bone hurt so much
+- ysi301 (en): why do leg cramps happen at night | why leg cramps happen at night
+- ysi302 (en): why do you forget why you walked into a room | when you forget why you walked into a room
