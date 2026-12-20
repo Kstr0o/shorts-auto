@@ -196,8 +196,9 @@
 >   36-42 s narrados (unas 110-130 palabras).
 > - **Escena** `labmotor/escenas/ysiNNN.py` con el contrato del README (`TX` con los textos de pantalla del idioma del video, `frame(t)`,
 >   `sonidos(...)`), dibujando LITERAL lo que dice cada frase como en pie y pomo: el personaje en su sitio, corte al interior con camara
->   que se acerca, rotulos-pildora que siguen al objeto. Fondos pintados solo de `labmotor/fondos/` (de momento `estallido.png`:
->   salon y neuronas; los nuevos se anaden alli) o `dark()`.
+>   que se acerca, rotulos-pildora que siguen al objeto. Fondos pintados de la biblioteca `labmotor/fondos/lab/` (260, ver
+>   `catalogo.json`): `fondo('<id>')` con un `escenario` que pegue con la pregunta y un `interior` que pegue con el mecanismo.
+>   Varia los fondos: que no se repita el mismo escenario dos dias seguidos en el mismo canal. `estallido.png` y `dark()` siguen valiendo.
 > - **Comprobar sin voz:** `python3 labmotor/montar.py ysiNNN_es /tmp/lab --seco` y MIRAR `/tmp/lab/ysiNNN_es/prev.jpg` (2 fotogramas por
 >   frase): que cada frase ensene lo que dice, que nada se corte ni se tape con los subtitulos. Si la escena falla, se arregla antes del commit.
 > - El lote hace la voz (clonada: `voz/qwen/es_voz.wav` en ES; `labmotor/voz/en_ref.wav` en EN, un 9 % mas lenta), 3 tomas con Whisper,

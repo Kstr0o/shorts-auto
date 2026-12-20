@@ -108,6 +108,17 @@ def painted(name, box):
     """recorte 9:16 de un fondo pintado (assets/fondos/<name>), escalado al lienzo"""
     return Image.open(ASSETS / name).convert('RGB').crop(box).resize((1080, 1920), Image.Resampling.LANCZOS)
 @lru_cache(None)
+def fondo(nombre, oscurecer=0.):
+    """fondo pintado de la biblioteca (fondos/lab/<nombre>.jpg, 1080x1920, ya en 9:16). Ver fondos/lab/catalogo.json.
+    'escenario': vida diaria, suelo libre en el tercio de abajo para el personaje. 'interior': oscuro, centro vacio para el mecanismo.
+    oscurecer 0..1 mezcla con el azul de fondo (p. ej. .45 para que resalten piezas encima)."""
+    im = Image.open(ASSETS / 'lab' / (nombre + '.jpg')).convert('RGB')
+    if im.size != (1080, 1920): im = im.resize((1080, 1920), Image.Resampling.LANCZOS)
+    return Image.blend(im, Image.new('RGB', im.size, K), oscurecer) if oscurecer else im
+def catalogo(tipo=None):
+    c = json.load(open(ASSETS / 'lab' / 'catalogo.json', encoding='utf8'))
+    return [f for f in c if tipo is None or f['tipo'] == tipo]
+@lru_cache(None)
 def dark(seed=0):
     im = Image.new('RGB', (1080, 1920), K); d = ImageDraw.Draw(im)
     for j in range(1920):
