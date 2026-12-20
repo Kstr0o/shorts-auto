@@ -204,6 +204,21 @@
 >   la hoja y el video en `labmotor.yml` (`lote/render_lab.json`). Si ninguna toma llega a 0,98 de parecido, ese video no sale y el resto sigue.
 >   Las hojas de revision quedan 14 dias como artefacto `hoja-<video>` de la ejecucion del lote.
 > - Originalidad, gancho y cuota igual que siempre. `literal.py` y `ritmo.py` no aplican a estos episodios (no tienen capas).
+> - **RESERVA HECHA POR ADELANTADO (20/12, pedido del dueno: "dejar hechas muchisimas escenas").** Puede haber Y si del LabMotor ya
+>   escritos, con originalidad "unico" comprobada, en la cola y sin planificar. ANTES de proponer temas, cuenta cuantos hay por idioma:
+>   ```
+>   python3 -c "import json,os;c=json.load(open('lote/cola_auto.json'));ya={v['video'].rsplit('_',1)[0] for v in json.load(open('lote/plan.json'))['videos']};r={'es':0,'en':0}
+>   for e in c:
+>    f='episodios/'+e+'.json'
+>    if e.startswith('ysi') and e not in ya and os.path.exists(f):
+>     d=json.load(open(f))
+>     if 'labmotor' in d: r[d['idiomas'][0]]+=1
+>   print(r)"
+>   ```
+>   y escribe SOLO los que falten hasta 14 ES + 14 EN (si ya hay 7 ES, escribe 7 ES). Los de la reserva no vuelven a pasar por la
+>   originalidad ni se reescriben. Reserva del 20/12: ES ysi251, 263, 265, 268, 278, 279, 280; EN ysi270, 273, 275, 282, 283, 285, 287.
+>   Quemados (cubiertos o repetidos, no reusar): ysi242-250, 252-262, 264, 266, 267, 269, 271, 272, 274, 276, 277, 281, 284, 286.
+>   Siguiente id libre: **ysi288**. Ninguno de la reserva lleva `"prueba": "lista"` (esa prueba la deciden los guiones del martes 22/12).
 >
 > **Y si (Laboratorio y Mad Maybe Lab):**
 > - Cada escena lleva `"dibujo"`: una linea con lo que se ve ("El prota apoya la mano en la sarten y luego se mira la ampolla").
