@@ -216,8 +216,10 @@
 >   print(r)"
 >   ```
 >   y escribe SOLO los que falten hasta 14 ES + 14 EN (si ya hay 7 ES, escribe 7 ES). Los de la reserva no vuelven a pasar por la
->   originalidad ni se reescriben. Reserva del 20/12: ES ysi251, 263, 265, 268, 278, 279, 280; EN ysi270, 273, 275, 282, 283, 285, 287.
->   Quemados (cubiertos o repetidos, no reusar): ysi242-250, 252-262, 264, 266, 267, 269, 271, 272, 274, 276, 277, 281, 284, 286.
+>   originalidad ni se reescriben. Reserva del 20/12: ES ysi251, 268, 278, 279, 280; EN ysi270, 273, 275, 282, 283, 285
+>   (ysi263, 265 y 287 quitados: repetian ysi190, ysi157 y ysi134 de nuestros canales; `originalidad.py` no lo vio porque solo
+>   compara titulos: antes de escribir, busca tambien el MECANISMO en `episodios/*.json`, en los dos idiomas).
+>   Quemados (cubiertos o repetidos, no reusar): ysi242-250, 252-267, 269, 271, 272, 274, 276, 277, 281, 284, 286, 287.
 >   Siguiente id libre: **ysi288**. Ninguno de la reserva lleva `"prueba": "lista"` (esa prueba la deciden los guiones del martes 22/12).
 >
 > **Y si (Laboratorio y Mad Maybe Lab):**
