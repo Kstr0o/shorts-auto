@@ -31,3 +31,10 @@ Estructura del guion (14 frases aprox.): 0 gancho-pregunta, 1-2 el personaje lo 
 1. La sesión semanal de guiones escribe por cada vídeo del Laboratorio: `guion.txt` ES y EN, y `escenas/<tema>.py` siguiendo este contrato.
 2. Actions: voz (Qwen ES/EN en CPU), Whisper (`palabras.py`) y elección de toma por fidelidad y pausas, `lab.py grid` para la hoja de revisión, render y subida como ahora.
 3. Si Whisper no da similitud 1.0 o una escena falla, ese vídeo no entra en el lote y queda avisado.
+
+## En la nube (shorts-auto)
+- `montar.py <ysiNNN_es> <salida>`: guion desde `escenas[].texto` del episodio, voz clonada en CPU (3 tomas del guion entero; EN con
+  `en_ref.wav` y frenada 9 %), `palabras.py`, `frases.json`, hoja (`<video>_hoja.jpg`), video y metadatos para la subida.
+  `--seco` hace solo la hoja con tiempos repartidos por letras, sin voz.
+- `.github/workflows/labmotor.yml`: un video por maquina; lo llama el lote con `lote/render_lab.json`. Para probar, poner ids en
+  `prueba.txt` y hacer push a una rama `claude/...`: deja mp4 y hoja en la rama `pruebas-lab`.

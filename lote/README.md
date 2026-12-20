@@ -185,6 +185,26 @@
 > `cara: sorpresa`). "Te muerdes la lengua desayunando y sigues masticando" = prota comiendo (`brazo: boca`, `lleva: "🥪"`, `herida: lengua`).
 > "Andas con un tobillo roto" = prota caminando (`x` animada) con `herida: tobillo`. Muestra completa: `muestras/lit045.json`.
 >
+> **Y SI CON EL LABMOTOR, FORMATO DEL PIE Y EL POMO (decision del dueno 20/12: "que los videos de los canales de laboratorio sean todos asi"):**
+> TODOS los Y si de los dos Laboratorios (los 14 ES y los 14 EN) se hacen con el LabMotor (`labmotor/`, lee su `README.md` entero antes de
+> escribir el primero). Para los Y si, este bloque manda sobre los de abajo (2D, motor 3D de los largos y Blender): ya no se escriben
+> `largos3d/ysiNNN.json` ni `"blender"` para ellos. Ejemplos aprobados: `labmotor/ejemplos/pie.json` + `labmotor/escenas/pie.py` y `pomo`.
+> - **Episodio** `episodios/ysiNNN.json`: `serie`, `idiomas` (`["es"]` o `["en"]`), `titulo`, `descripcion`, `tags`, `originalidad`, `gancho`
+>   y `"labmotor": {"escena": "ysiNNN"}`. Cada entrada de `escenas` es UNA frase del guion (`{"texto": {"es": "..."}}`), unas 14
+>   (estructura del README del LabMotor: 0 pregunta-gancho, 1-2 el personaje lo vive, 3 corte al interior, 4-10 el mecanismo paso a paso
+>   con rotulos, 11 nombre tecnico, 12-13 vuelta tranquila y cierre). Sin `capas`. Numeros escritos con letras, como se dicen.
+>   36-42 s narrados (unas 110-130 palabras).
+> - **Escena** `labmotor/escenas/ysiNNN.py` con el contrato del README (`TX` con los textos de pantalla del idioma del video, `frame(t)`,
+>   `sonidos(...)`), dibujando LITERAL lo que dice cada frase como en pie y pomo: el personaje en su sitio, corte al interior con camara
+>   que se acerca, rotulos-pildora que siguen al objeto. Fondos pintados solo de `labmotor/fondos/` (de momento `estallido.png`:
+>   salon y neuronas; los nuevos se anaden alli) o `dark()`.
+> - **Comprobar sin voz:** `python3 labmotor/montar.py ysiNNN_es /tmp/lab --seco` y MIRAR `/tmp/lab/ysiNNN_es/prev.jpg` (2 fotogramas por
+>   frase): que cada frase ensene lo que dice, que nada se corte ni se tape con los subtitulos. Si la escena falla, se arregla antes del commit.
+> - El lote hace la voz (clonada: `voz/qwen/es_voz.wav` en ES; `labmotor/voz/en_ref.wav` en EN, un 9 % mas lenta), 3 tomas con Whisper,
+>   la hoja y el video en `labmotor.yml` (`lote/render_lab.json`). Si ninguna toma llega a 0,98 de parecido, ese video no sale y el resto sigue.
+>   Las hojas de revision quedan 14 dias como artefacto `hoja-<video>` de la ejecucion del lote.
+> - Originalidad, gancho y cuota igual que siempre. `literal.py` y `ritmo.py` no aplican a estos episodios (no tienen capas).
+>
 > **Y si (Laboratorio y Mad Maybe Lab):**
 > - Cada escena lleva `"dibujo"`: una linea con lo que se ve ("El prota apoya la mano en la sarten y luego se mira la ampolla").
 >   Primero se escribe el dibujo de la frase y despues las capas que lo hacen.
