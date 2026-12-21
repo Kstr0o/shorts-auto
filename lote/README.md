@@ -34,7 +34,7 @@
 > | Toni "Day N" (`epNNN`, solo en) | **14** | Broke Toons | `episodios/` + `lote/cola_auto.json` |
 > | Largos del Laboratorio (`labNNN_es`) | **2** (lunes y viernes 18:00) con **3 anzuelos** cada uno | Laboratorio | `largos/` + `lote/cola_largos.json` |
 > | Largos de Historias Sin Blanca (`hisNNN_en`) | **4** (lunes, miercoles, viernes y domingo 17:00) en **4 partes** cada uno + 2 anzuelos de reserva | Historias Sin Blanca | `historias/` + `lote/cola_largos.json` |
-> | Shorts de ingenieria en Blender (`cutNNN`, solo en) | **14** (2 al dia, de sabado a viernes) | A Deeper Look Into Engineering | `episodios/` + `lote/cola_auto.json` |
+> | Shorts de ingenieria (`cutNNN`) | **0 en este lote** (ver INGENIERIA CON MAQUETAS REALISTAS DEL PC) | A Deeper Look Into Engineering e Ingenieria a Fondo | se hacen en el PC del dueno, fuera del lote |
 >
 > - Los Shorts de Historias Sin Blanca son SOLO las partes de sus largos: 4 por largo = 16 por semana = 2-3 al dia, en las 4 horas de
 >   `lote/config.json` (`largos.his.anzuelos`). Si un largo sale con menos partes, ese hueco lo ocupa uno de sus anzuelos de reserva
@@ -292,6 +292,12 @@
 >   del 3D los rotulos (`cartel`, `chip`, `contador`, `texto`), asi que la pregunta para comentar y los datos siguen en `cartel`/`contador`.
 > - **Comprobar:** `python3 motor/blender/validar.py episodios/ysiNNN.json` sin errores, ademas de `literal.py` y `ritmo.py`.
 >   `motor/lote.py plan` los manda solos a `blender3d.yml`; si alguno falla, sale en 2D con sus capas y el lote sigue.
+>
+> **INGENIERIA CON MAQUETAS REALISTAS DEL PC (decision del dueno 21/12, manda sobre todo lo de ingenieria de abajo, desde el lote del 22/12).**
+> Los Shorts de los dos canales de ingenieria se hacen con las maquetas realistas renderizadas en el PC del dueno (Blender Cycles, RTX 5070),
+> no con three.js rayos X ni con la tanda de Blender de Actions. Por eso el martes **no se escribe ningun `cutNNN`**, ni en ingles ni en espanol,
+> no se gasta originalidad en temas de ingenieria y no se anade nada de ingenieria a `lote/cola_auto.json`. Lo ya programado no se toca.
+> Esos videos se suben aparte con `cut_subir.yml` y solo con el OK escrito del dueno. Las reglas de abajo quedan como referencia del formato antiguo.
 >
 > **CANAL DE INGENIERIA EN EL LOTE (decision del dueno 11/12):** A Deeper Look Into Engineering (@DeeperLookEngineering, el antiguo canal de
 > podcasts; token cifrado en la rama `podcasts-nube`) publica Shorts "como funciona X por dentro", pintados en Blender. Cada martes, **14**:
