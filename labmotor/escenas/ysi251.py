@@ -11,8 +11,8 @@ TX = {
         card1='¿Has bostezado viendo esto?', card2='Tu espejo funciona de maravilla'),
 }[LANG]
 
-ROOM = painted('estallido.png', (40, 768, 472, 1536))            # aula con pupitres y reloj
-INT = Image.blend(painted('estallido.png', (552, 768, 984, 1536)), Image.new('RGB', (1080, 1920), K), .45)   # neuronas
+ROOM = fondo('22-aula')                                          # aula con pupitres y reloj
+INT = fondo('45-interior-neuronas', .3)                          # neuronas
 
 NAME_T = wt(11, -1) - .05
 ROOMCAM = (270, 600, 1.25)
