@@ -11,8 +11,8 @@ TX = {
         card1="Friend startles hard?", card2="Never sneak up on them"),
 }[LANG]
 
-ROOM = painted('estallido.png', (552, 0, 984, 768))
-INT = Image.blend(painted('estallido.png', (552, 768, 984, 1536)), Image.new('RGB', (1080, 1920), K), .45)
+ROOM = fondo('02-salon-noche')
+INT = fondo('245-interior-nervio', .45)
 
 NAME_T = wt(11, -1) - .05
 DROP_T = wt(1, 7)                 # "drops"

@@ -11,9 +11,9 @@ TX = {
         heart='Corazón', brain='Cerebro', full='Llena', card1='Truco: levántate despacio', card2='Y de noche, siéntate'),
 }[LANG]
 
-ROOM = painted('estallido.png', (40, 0, 472, 768))
-HALL = painted('estallido.png', (552, 0, 984, 768))               # pasillo con la puerta del baño
-INT = dark()
+ROOM = fondo('65-dormitorio-madrugada')
+HALL = fondo('75-pasillo-noche')               # pasillo con la puerta del baño
+INT = fondo('46-interior-sangre', .45)
 
 NAME_T = wt(11, -1) - .05
 BLACK_T = wt(2, -3)               # "todo se vuelve negro"

@@ -11,8 +11,8 @@ TX = {
         ok='Ojos: bien', card1='Al bajar la fiebre', card2='tu cuarto vuelve a su tamaño'),
 }[LANG]
 
-ROOM = painted('estallido.png', (40, 0, 472, 768))
-INT = dark()
+ROOM = fondo('61-cuarto-infantil')
+INT = fondo('242-interior-cerebro', .45)
 
 NAME_T = wt(11, -1) - .05
 

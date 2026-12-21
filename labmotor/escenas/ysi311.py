@@ -11,8 +11,8 @@ TX = {
         stop='Stop?', card1='Try it now: 30 s', card2='against a door frame'),
 }[LANG]
 
-ROOM = painted('estallido.png', (552, 0, 984, 768))
-INT = dark()
+ROOM = fondo('25-gimnasio')
+INT = fondo('246-interior-musculo', .45)
 
 NAME_T = wt(11, -1) - .05
 STEP_T = wt(2, 1)                 # "step"

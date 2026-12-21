@@ -11,8 +11,8 @@ TX = {
         splint='Férula', card1='Y tu lengua', card2='por fin descansa'),
 }[LANG]
 
-ROOM = painted('estallido.png', (40, 0, 472, 768))
-INT = dark()
+ROOM = fondo('03-dormitorio-noche')
+INT = fondo('255-sinapsis', .45)
 
 ROOMCAM = (270, 480, 1.)
 

@@ -11,8 +11,8 @@ TX = {
         food='Con comida', time='1 h 30', card1='Truco: desayuna antes del examen', card2='y harán menos ruido'),
 }[LANG]
 
-ROOM = painted('estallido.png', (40, 768, 472, 1536))
-INT = dark()
+ROOM = fondo('22-aula')
+INT = fondo('247-interior-intestino', .45)
 
 NAME_T = wt(11, -1) - .05
 GROWL_T = wt(2, 3)                # "suena"

@@ -10,8 +10,8 @@ TX = {
         tickle='Tickle', breath='Breath in', eyes='Eyes shut', blast='Blast!', card1='Next time it happens', card2='you know which wires crossed'),
 }[LANG]
 
-ROOM = painted('estallido.png', (552, 0, 984, 768))
-INT = dark()
+ROOM = fondo('01-salon-dia')
+INT = fondo('245-interior-nervio', .45)
 
 NAME_T = wt(11, -2) - .05
 SNEEZE_T = wt(2, -1)              # "sneeze"

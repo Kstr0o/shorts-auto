@@ -10,8 +10,8 @@ TX = {
         caffeine='Caffeine', stress='Stress', days='Days or weeks', card1='Sleep more, cut the coffee', card2="If it lasts, see a doctor"),
 }[LANG]
 
-ROOM = painted('estallido.png', (40, 0, 472, 768))
-INT = dark()
+ROOM = fondo('62-cuarto-adolescente')
+INT = fondo('246-interior-musculo', .45)
 
 NAME_T = wt(11, -1) - .05
 ROOMCAM = (290, 580, 1.2)

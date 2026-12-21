@@ -10,8 +10,8 @@ TX = {
         crumb='Miga', card1='Ojo: los médicos no aconsejan', card2='meter bastoncillos en el oído'),
 }[LANG]
 
-ROOM = painted('estallido.png', (552, 0, 984, 768))
-INT = dark()
+ROOM = fondo('68-salon-chimenea')
+INT = fondo('244-interior-oido', .45)
 
 NAME_T = wt(11, -1) - .05
 COUGH_T = wt(2, -2)               # "la tos"
