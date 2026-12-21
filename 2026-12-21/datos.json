@@ -3,6 +3,20 @@
   "canal_id": "UCcL56SAkRs-TVzwWPrclX3Q",
   "suscriptores": "30",
   "videos": {
+   "C90TODt-o_Y": {
+    "titulo": "The Whole City Fell Asleep at Noon. You Have 7 Days Before It Wakes Up. (Part 2)",
+    "publicado": "2026-12-21T11:00:37Z",
+    "privacidad": "public",
+    "programado": null,
+    "duracion": "PT1M39S",
+    "vistas_publicas": 12,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
    "aQ_Xun8JMks": {
     "titulo": "The Whole City Fell Asleep at Noon. You Have 7 Days Before It Wakes Up. (Part 1)",
     "publicado": "2026-12-20T19:00:06Z",
@@ -37,7 +51,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT1M52S",
-    "vistas_publicas": 133,
+    "vistas_publicas": 132,
     "likes_publicos": 1,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -311,20 +325,6 @@
     "rechazo": null,
     "bloqueo_region": null
    },
-   "C90TODt-o_Y": {
-    "titulo": "The Whole City Fell Asleep at Noon. You Have 7 Days Before It Wakes Up. (Part 2)",
-    "publicado": "2026-12-16T19:04:08Z",
-    "privacidad": "private",
-    "programado": "2026-12-21T11:00:00Z",
-    "duracion": "PT1M39S",
-    "vistas_publicas": 0,
-    "likes_publicos": 0,
-    "comentarios_publicos": 0,
-    "restringido_edad": false,
-    "estado_subida": "processed",
-    "rechazo": null,
-    "bloqueo_region": null
-   },
    "r_bIpRERi1c": {
     "titulo": "Your New Apartment Came With 9 Rules. Rule 9 Is About You (Part 1)",
     "publicado": "2026-12-16T19:00:31Z",
@@ -513,7 +513,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT1M59S",
-    "vistas_publicas": 30,
+    "vistas_publicas": 31,
     "likes_publicos": 1,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -3486,7 +3486,35 @@
     "vistas": 1000
    },
    "TiF8IzW1PB0": {
-    "error": "<HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-21&metrics=audience"
+    "duracion": 38,
+    "inicio": 1.32,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 17.2,
+    "caidas": [
+     {
+      "seg": 37.2,
+      "pierde_pct": 6.7,
+      "se_decia": "escena 11: So how long has he been waiting? Part 3."
+     },
+     {
+      "seg": 4.9,
+      "pierde_pct": 5.6,
+      "se_decia": "escena 2: Maya follows his finger. Across the street. To a brick wall."
+     },
+     {
+      "seg": 5.3,
+      "pierde_pct": 4.4,
+      "se_decia": "escena 2: Maya follows his finger. Across the street. To a brick wall."
+     }
+    ],
+    "final_pct": 22.0,
+    "desliza_pct_por_punto": 0.65,
+    "vs_parecidos": 0.31,
+    "guion": "episodios/his002.json",
+    "gancho": "Day 9.",
+    "formula": "reloj",
+    "pct_visto": 59.03,
+    "vistas": 979
    },
    "82HlVI9tsqQ": {
     "duracion": 21,
@@ -3582,13 +3610,27 @@
   "canal_id": "UCDBfo3EB4ZaHoRhsdhoPQuw",
   "suscriptores": "16",
   "videos": {
+   "reWaqt2ml6Q": {
+    "titulo": "Day 67 of 100 to become a millionaire: an ICE RINK in his flooded kitchen ⛸️",
+    "publicado": "2026-12-21T14:00:00Z",
+    "privacidad": "public",
+    "programado": null,
+    "duracion": "PT22S",
+    "vistas_publicas": 6,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
    "AzOAhjhKgoc": {
     "titulo": "Day 66 of 100 to become a millionaire: a PHOTOGRAPHER with a broken camera 📷",
     "publicado": "2026-12-20T23:00:09Z",
     "privacidad": "public",
     "programado": null,
     "duracion": "PT25S",
-    "vistas_publicas": 26,
+    "vistas_publicas": 27,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -3602,7 +3644,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT23S",
-    "vistas_publicas": 81,
+    "vistas_publicas": 82,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -3812,20 +3854,6 @@
     "privacidad": "private",
     "programado": "2026-12-21T23:00:00Z",
     "duracion": "PT25S",
-    "vistas_publicas": 0,
-    "likes_publicos": 0,
-    "comentarios_publicos": 0,
-    "restringido_edad": false,
-    "estado_subida": "processed",
-    "rechazo": null,
-    "bloqueo_region": null
-   },
-   "reWaqt2ml6Q": {
-    "titulo": "Day 67 of 100 to become a millionaire: an ICE RINK in his flooded kitchen ⛸️",
-    "publicado": "2026-12-16T00:48:20Z",
-    "privacidad": "private",
-    "programado": "2026-12-21T14:00:00Z",
-    "duracion": "PT22S",
     "vistas_publicas": 0,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
@@ -6815,8 +6843,22 @@
  },
  "YSI_ES": {
   "canal_id": "UC-BTDvSsSyoAyBqH6SI9lCQ",
-  "suscriptores": "109",
+  "suscriptores": "112",
   "videos": {
+   "ff1szBFwuEo": {
+    "titulo": "¿Y si estornudaras cada vez que te llenas comiendo? 🤧",
+    "publicado": "2026-12-21T12:00:34Z",
+    "privacidad": "public",
+    "programado": null,
+    "duracion": "PT31S",
+    "vistas_publicas": 735,
+    "likes_publicos": 9,
+    "comentarios_publicos": 1,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
    "svxkvx9omns": {
     "titulo": "¿Y si te quedaras encerrado 41 horas en un ascensor? 🛗",
     "publicado": "2026-12-20T19:30:15Z",
@@ -6851,7 +6893,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT30S",
-    "vistas_publicas": 65,
+    "vistas_publicas": 66,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -6879,7 +6921,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT27S",
-    "vistas_publicas": 1077,
+    "vistas_publicas": 1078,
     "likes_publicos": 11,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -6999,20 +7041,6 @@
     "rechazo": null,
     "bloqueo_region": null
    },
-   "ff1szBFwuEo": {
-    "titulo": "¿Y si estornudaras cada vez que te llenas comiendo? 🤧",
-    "publicado": "2026-12-17T08:43:07Z",
-    "privacidad": "private",
-    "programado": "2026-12-21T12:00:00Z",
-    "duracion": "PT31S",
-    "vistas_publicas": 0,
-    "likes_publicos": 0,
-    "comentarios_publicos": 0,
-    "restringido_edad": false,
-    "estado_subida": "processed",
-    "rechazo": null,
-    "bloqueo_region": null
-   },
    "vneVBHJxW6w": {
     "titulo": "¿Y si tu pelo se volviera blanco en pocas semanas? 🤍",
     "publicado": "2026-12-16T19:30:07Z",
@@ -7061,7 +7089,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT34S",
-    "vistas_publicas": 1062,
+    "vistas_publicas": 1063,
     "likes_publicos": 22,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -9474,9 +9502,52 @@
      "views": 1085
     }
    ],
-   "origen_trafico": {
-    "error": "<HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-21&metrics=views&dimensions=insightTrafficSourceType&sort=-"
-   },
+   "origen_trafico": [
+    {
+     "insightTrafficSourceType": "SHORTS",
+     "views": 84280
+    },
+    {
+     "insightTrafficSourceType": "YT_SEARCH",
+     "views": 2667
+    },
+    {
+     "insightTrafficSourceType": "YT_CHANNEL",
+     "views": 266
+    },
+    {
+     "insightTrafficSourceType": "YT_OTHER_PAGE",
+     "views": 184
+    },
+    {
+     "insightTrafficSourceType": "SUBSCRIBER",
+     "views": 44
+    },
+    {
+     "insightTrafficSourceType": "NO_LINK_OTHER",
+     "views": 20
+    },
+    {
+     "insightTrafficSourceType": "EXT_URL",
+     "views": 13
+    },
+    {
+     "insightTrafficSourceType": "SOUND_PAGE",
+     "views": 5
+    },
+    {
+     "insightTrafficSourceType": "PLAYLIST",
+     "views": 4
+    },
+    {
+     "insightTrafficSourceType": "RELATED_VIDEO",
+     "views": 1
+    },
+    {
+     "insightTrafficSourceType": "HASHTAGS",
+     "views": 1
+    }
+   ],
    "suscritos_o_no": [
     {
      "subscribedStatus": "UNSUBSCRIBED",
@@ -9630,11 +9701,24 @@
     }
    }
   },
-  "comentarios_nuevos": [],
+  "comentarios_nuevos": [
+   {
+    "video": "ff1szBFwuEo",
+    "autor": "@LeonorPollos",
+    "texto": "Hola 👋 como estás",
+    "likes": 0,
+    "fecha": "2026-12-21T15:39:27Z",
+    "respuestas": 0
+   }
+  ],
   "comentarios_resumen": {
-   "total": 11,
-   "sin_responder": 3,
+   "total": 12,
+   "sin_responder": 4,
    "pendientes": [
+    {
+     "video": "ff1szBFwuEo",
+     "texto": "Hola 👋 como estás"
+    },
     {
      "video": "kwOhqBGXwVY",
      "texto": "Aaaaaaaaaaa"
@@ -9974,7 +10058,7 @@
   "senales": {
    "pct_suscritos": 0.5,
    "comentarios_por_mil": 0.2,
-   "pct_busqueda": null,
+   "pct_busqueda": 3.0,
    "terminos": [
     [
      "abejas",
@@ -10472,13 +10556,27 @@
   "canal_id": "UCCNBHsaC8T0TLnqKWOnqmlQ",
   "suscriptores": "24",
   "videos": {
+   "ethD270pReQ": {
+    "titulo": "What if doctors sewed your hand inside your belly to save it? ✋",
+    "publicado": "2026-12-21T14:00:10Z",
+    "privacidad": "public",
+    "programado": null,
+    "duracion": "PT32S",
+    "vistas_publicas": 787,
+    "likes_publicos": 10,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
    "HSVNxWOgD58": {
     "titulo": "What if your car door froze shut for a whole week? 🧊",
     "publicado": "2026-12-20T23:00:06Z",
     "privacidad": "public",
     "programado": null,
     "duracion": "PT31S",
-    "vistas_publicas": 1067,
+    "vistas_publicas": 1063,
     "likes_publicos": 7,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -10492,7 +10590,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT30S",
-    "vistas_publicas": 978,
+    "vistas_publicas": 981,
     "likes_publicos": 15,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -10506,7 +10604,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT35S",
-    "vistas_publicas": 983,
+    "vistas_publicas": 984,
     "likes_publicos": 5,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -10548,7 +10646,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT33S",
-    "vistas_publicas": 945,
+    "vistas_publicas": 947,
     "likes_publicos": 5,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -10646,22 +10744,8 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT30S",
-    "vistas_publicas": 1335,
+    "vistas_publicas": 1341,
     "likes_publicos": 14,
-    "comentarios_publicos": 0,
-    "restringido_edad": false,
-    "estado_subida": "processed",
-    "rechazo": null,
-    "bloqueo_region": null
-   },
-   "ethD270pReQ": {
-    "titulo": "What if doctors sewed your hand inside your belly to save it? ✋",
-    "publicado": "2026-12-17T08:43:08Z",
-    "privacidad": "private",
-    "programado": "2026-12-21T14:00:00Z",
-    "duracion": "PT32S",
-    "vistas_publicas": 0,
-    "likes_publicos": 0,
     "comentarios_publicos": 0,
     "restringido_edad": false,
     "estado_subida": "processed",
@@ -16315,7 +16399,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT36S",
-    "vistas_publicas": 3,
+    "vistas_publicas": 6,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -16511,7 +16595,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT43S",
-    "vistas_publicas": 7,
+    "vistas_publicas": 8,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -16525,7 +16609,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT37S",
-    "vistas_publicas": 16,
+    "vistas_publicas": 17,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -16693,7 +16777,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT1M41S",
-    "vistas_publicas": 1391,
+    "vistas_publicas": 1392,
     "likes_publicos": 32,
     "comentarios_publicos": 0,
     "restringido_edad": false,
