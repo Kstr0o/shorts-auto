@@ -157,3 +157,34 @@ Suscriptores: 168 (Laboratorio 99 +27, Historias Sin Blanca 29 +5, Mad Maybe 24 
 ### Monetizacion
 
 168 de 1.000 subs y unas 149.200 de 10 M vistas (20 M desde el 1/2/2027). Al ritmo de esta semana (+39 subs) faltan unas 21 semanas para los subs.
+
+## Semana 14-20/12/2026 (datos por API del 21/12)
+
+Suscriptores: 179 (Laboratorio 109 +10, Historias Sin Blanca 30 +1, Mad Maybe 24 +0, Broke Toons 16 +0), +11 en la semana (la anterior +39). Vistas de los videos de la semana: unas 23.200. Acumuladas: unas 171.800.
+
+| Tipo | Videos | Mediana 24 h | % visto | Likes/100 | Subs | Comentarios |
+| --- | --- | --- | --- | --- | --- | --- |
+| Lab Y si (14-18/12) | 10 | 1.141 | 64 | 1,3 | 13 | 6 |
+| Lab Y si (19-20/12) | 4 | 3-33 | sin dato | 0 | 0 | 0 |
+| MM temas propios EN (17-20/12) | 8 | 888 | 72 | 0,8 | 0 | 0 |
+| BT Dia N EN | 14 | 143 | 53 | 0,6 | 0 | 0 |
+| HSB partes de 87-135 s | 17 | 17 | 30 | 1,4 | 0 | 0 |
+| Largos HSB | 4 | 12-21 | 3-12 | | 0 | 0 |
+
+### Conclusiones
+
+- Laboratorio iba como siempre (~1.140) hasta el 18/12; los 4 del 19-20/12 se quedan en 0-63 vistas. Es un corte brusco y solo en este canal: revisar si hay aviso, restriccion o algo distinto en esos videos.
+- Mad Maybe con temas propios aguanta (~890), pero no publico del 14 al 16/12 y no gana subs.
+- Broke Toons algo mejor (mediana 143, Dia 48 797, Dia 63 709), pero 0 subs. Los Dia 47-48 salieron el 17/12, fuera de orden. La prueba "When you" sigue sin hacerse.
+- HSB sigue sacando partes de mas de 60 s pese al aviso del 14/12: 17 videos, mediana 17 y 30 % visto. Solo destacan 468 y 984 ("Countdown", "Whole City Fell Asleep").
+
+### Cambios propuestos
+
+1. HSB: parar las partes de mas de 60 s ya; Shorts de 25-35 s.
+2. Laboratorio: averiguar que paso el 19-20/12 antes de tocar nada mas.
+3. Broke Toons: hacer de verdad la prueba "When you" (3-4 videos); decidir el 28/12.
+4. Mad Maybe: seguir con temas propios y publicar todos los dias.
+
+### Monetizacion
+
+179 de 1.000 subs y unas 171.800 de 10 M vistas (20 M desde el 1/2/2027). Al ritmo de las dos ultimas semanas (~25 subs a la semana) faltan unas 33 semanas para los subs.
