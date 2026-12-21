@@ -15,7 +15,6 @@ Pierde en el gancho = % del publico inicial que se va en los 3 primeros segundos
 
 | video | dur | pierde en el gancho | mayor caida | final | vs parecidos | formula |
 |---|---|---|---|---|---|---|
-| Everyone on Earth froze. Except you. (Part 2) 🧊 | 38 s | 17.2% | -6.7% en el seg 37 (escena 11: So how long has he been waiting? Part 3.) | 22.0% | 0.31 | reloj |
 | You Wake Up in a Stranger's Body and Call Your Own | 24 s | 16.8% | -3.4% en el seg 4 | 31.9% | 0.57 | a-ti (titulo) |
 | Every screen on Earth shows a countdown. Except yo | 21 s | 16.3% | -3.3% en el seg 7 (escena 4: You climb down the fire escape. The street is silent.) | 27.0% | 0.53 | a-ti |
 | Every screen on Earth shows a countdown. Except yo | 22 s | 15.7% | -3.5% en el seg 4 (escena 2: You hide in an old cinema. The only building in the city with no screens.) | 36.9% | 0.66 | sin-formula |
@@ -31,7 +30,8 @@ Pierde en el gancho = % del publico inicial que se va en los 3 primeros segundos
 | Día 7 de 100 para ser millonario: vende la TELE 📺  | 39 s | 3.5% | -7.5% en el seg 38 (escena 8: ¿Qué negocio prueba mañana? Coméntalo, y Toni lo hace.) | 13.5% | 0.5 | reloj |
 | Apagón en el centro comercial con 2.000 personas ( | 40 s | 1.1% | -10.6% en el seg 4 (escena 1: Quedan cuarenta y ocho minutos de luces verdes. Marta se queda en la puerta. Tú subes.) | 14.9% | 0.58 | reloj |
 
-Por formula de gancho (menos perdida = mejor; con pocas muestras es solo una pista): reloj: 4 videos, pierde 6.5% en el gancho, 55.5% visto; sin-formula: 7 videos, pierde 11.1% en el gancho, 74.9% visto; a-ti: 4 videos, pierde 11.8% en el gancho, 76.5% visto
+Por formula de gancho (menos perdida = mejor; con pocas muestras es solo una pista): reloj: 3 videos, pierde 3.0% en el gancho, 54.3% visto; sin-formula: 7 videos, pierde 11.1% en el gancho, 74.9% visto; a-ti: 4 videos, pierde 11.8% en el gancho, 76.5% visto
+No se pudo leer la curva de 1 videos: <HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-21&metrics=audience
 
 % visto medio (ponderado por vistas): 65%. Objetivo Shorts: 80% o mas (lo ideal, mas de 100% = lo ven otra vez). Por debajo: 74 de 80 videos (marcados con *).
 El swipe rate (se quedan vs deslizan) solo sale en Studio, no en la API.
@@ -243,7 +243,7 @@ Suscriptores: 109. Videos: 94.
 - Impresiones (miniaturas, ultimos 7 dias): 2785, CTR medio 1.4%. Si suben sin que suban las vistas, YouTube esta probando el video: mejorar titulo y miniatura.
 - % de vistas de suscritos (la API no da "recurrentes"; es lo mas parecido): 0.5%
 - Comentarios por cada 1.000 vistas: 0.2
-- % de vistas desde la busqueda de YouTube: 3.0% | buscan: "abejas" (24), "fede vigevani" (21), "videos" (16), "volcanes" (16), "sexos sudor y calor" (15), "its timeee" (10), "aguantar la respiración" (9), "medusas" (9), "tiktoks 2026 nuevos" (8), "aguanta la respiración" (7)
+- % de vistas desde la busqueda de YouTube: None% | buscan: "abejas" (24), "fede vigevani" (21), "videos" (16), "volcanes" (16), "sexos sudor y calor" (15), "its timeee" (10), "aguantar la respiración" (9), "medusas" (9), "tiktoks 2026 nuevos" (8), "aguanta la respiración" (7)
 - Destacados (>= 3x la mediana de 1120 vistas): ninguno. Sacar pronto mas del mismo estilo (mismo nicho, formato, titulo y miniatura parecidos).
 
 ### Donde se va la gente (retencion por segundo, videos con 100 vistas o mas)
@@ -598,7 +598,7 @@ Comentarios de primer nivel: 0, sin responder: 0
 Comentarios nuevos: 0
 
 ## Stud Town Stories
-Suscriptores: 12. Videos: 5.
+Suscriptores: 11. Videos: 5.
 
 ### Senales de crecimiento
 - Impresiones (miniaturas, ultimos ? dias): sin datos. Si suben sin que suban las vistas, YouTube esta probando el video: mejorar titulo y miniatura.

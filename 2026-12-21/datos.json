@@ -513,7 +513,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT1M59S",
-    "vistas_publicas": 28,
+    "vistas_publicas": 30,
     "likes_publicos": 1,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -3486,35 +3486,7 @@
     "vistas": 1000
    },
    "TiF8IzW1PB0": {
-    "duracion": 38,
-    "inicio": 1.32,
-    "corte_gancho_s": 3.0,
-    "pierde_gancho_pct": 17.2,
-    "caidas": [
-     {
-      "seg": 37.2,
-      "pierde_pct": 6.7,
-      "se_decia": "escena 11: So how long has he been waiting? Part 3."
-     },
-     {
-      "seg": 4.9,
-      "pierde_pct": 5.6,
-      "se_decia": "escena 2: Maya follows his finger. Across the street. To a brick wall."
-     },
-     {
-      "seg": 5.3,
-      "pierde_pct": 4.4,
-      "se_decia": "escena 2: Maya follows his finger. Across the street. To a brick wall."
-     }
-    ],
-    "final_pct": 22.0,
-    "desliza_pct_por_punto": 0.65,
-    "vs_parecidos": 0.31,
-    "guion": "episodios/his002.json",
-    "gancho": "Day 9.",
-    "formula": "reloj",
-    "pct_visto": 59.03,
-    "vistas": 979
+    "error": "<HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-21&metrics=audience"
    },
    "82HlVI9tsqQ": {
     "duracion": 21,
@@ -3616,7 +3588,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT25S",
-    "vistas_publicas": 24,
+    "vistas_publicas": 26,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -3645,7 +3617,7 @@
     "programado": null,
     "duracion": "PT24S",
     "vistas_publicas": 169,
-    "likes_publicos": 0,
+    "likes_publicos": 1,
     "comentarios_publicos": 0,
     "restringido_edad": false,
     "estado_subida": "processed",
@@ -6879,7 +6851,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT30S",
-    "vistas_publicas": 61,
+    "vistas_publicas": 65,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -9502,52 +9474,9 @@
      "views": 1085
     }
    ],
-   "origen_trafico": [
-    {
-     "insightTrafficSourceType": "SHORTS",
-     "views": 84280
-    },
-    {
-     "insightTrafficSourceType": "YT_SEARCH",
-     "views": 2667
-    },
-    {
-     "insightTrafficSourceType": "YT_CHANNEL",
-     "views": 266
-    },
-    {
-     "insightTrafficSourceType": "YT_OTHER_PAGE",
-     "views": 184
-    },
-    {
-     "insightTrafficSourceType": "SUBSCRIBER",
-     "views": 44
-    },
-    {
-     "insightTrafficSourceType": "NO_LINK_OTHER",
-     "views": 20
-    },
-    {
-     "insightTrafficSourceType": "EXT_URL",
-     "views": 13
-    },
-    {
-     "insightTrafficSourceType": "SOUND_PAGE",
-     "views": 5
-    },
-    {
-     "insightTrafficSourceType": "PLAYLIST",
-     "views": 4
-    },
-    {
-     "insightTrafficSourceType": "RELATED_VIDEO",
-     "views": 1
-    },
-    {
-     "insightTrafficSourceType": "HASHTAGS",
-     "views": 1
-    }
-   ],
+   "origen_trafico": {
+    "error": "<HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-21&metrics=views&dimensions=insightTrafficSourceType&sort=-"
+   },
    "suscritos_o_no": [
     {
      "subscribedStatus": "UNSUBSCRIBED",
@@ -10045,7 +9974,7 @@
   "senales": {
    "pct_suscritos": 0.5,
    "comentarios_por_mil": 0.2,
-   "pct_busqueda": 3.0,
+   "pct_busqueda": null,
    "terminos": [
     [
      "abejas",
@@ -10549,7 +10478,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT31S",
-    "vistas_publicas": 1066,
+    "vistas_publicas": 1067,
     "likes_publicos": 7,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -10563,7 +10492,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT30S",
-    "vistas_publicas": 973,
+    "vistas_publicas": 978,
     "likes_publicos": 15,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -10577,7 +10506,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT35S",
-    "vistas_publicas": 938,
+    "vistas_publicas": 983,
     "likes_publicos": 5,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -10605,7 +10534,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT32S",
-    "vistas_publicas": 937,
+    "vistas_publicas": 1002,
     "likes_publicos": 6,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -10717,7 +10646,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT30S",
-    "vistas_publicas": 1333,
+    "vistas_publicas": 1335,
     "likes_publicos": 14,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -16742,7 +16671,7 @@
  },
  "ROBLOX": {
   "canal_id": "UC8OTRR9qpOneJ6ztlU7_MnQ",
-  "suscriptores": "12",
+  "suscriptores": "11",
   "videos": {
    "qh9cpjc88Bk": {
     "titulo": "Every Kid Gets a Dragon Egg. Mine Was a Rock 🐉",
