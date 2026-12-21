@@ -11,8 +11,8 @@ TX = {
         card1='La única cura de verdad', card2='es dormir más'),
 }[LANG]
 
-ROOM = painted('estallido.png', (40, 768, 472, 1536))
-INT = dark()
+ROOM = fondo('22-aula')
+INT = fondo('45-interior-neuronas', .45)
 
 NAME_T = wt(11, -1) - .05
 ROOMCAM = (300, 600, 1.3)

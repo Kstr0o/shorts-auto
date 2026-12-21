@@ -11,8 +11,8 @@ TX = {
         search='Búsqueda', phone='¿Móvil?', card1='Antes de volverte loco', card2='tócate la cara'),
 }[LANG]
 
-ROOM = painted('estallido.png', (552, 0, 984, 768))
-INT = dark()
+ROOM = fondo('01-salon-dia')
+INT = fondo('242-interior-cerebro', .45)
 
 NAME_T = wt(11, -1) - .05
 ROOMCAM = (270, 480, 1.)

@@ -11,8 +11,8 @@ TX = {
         card1='Turn off vibration for a while', card2='and watch it fade'),
 }[LANG]
 
-ROOM = painted('estallido.png', (40, 768, 472, 1536))
-INT = dark()
+ROOM = fondo('91-universidad')
+INT = fondo('242-interior-cerebro', .45)
 
 NAME_T = wt(11, -1) - .05
 BUZZ_T = wt(2, 3)                 # "buzz"

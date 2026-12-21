@@ -10,8 +10,8 @@ TX = {
         name2='Positional vertigo', card1='A doctor can roll them back', card2='with a few head moves'),
 }[LANG]
 
-ROOM = painted('estallido.png', (40, 0, 472, 768))
-INT = dark()
+ROOM = fondo('63-dormitorio-tormenta')
+INT = fondo('244-interior-oido', .45)
 
 NAME_T = wt(11, 2) - .05          # "positional"
 ROOMCAM = (290, 580, 1.2)

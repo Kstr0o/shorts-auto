@@ -11,8 +11,8 @@ TX = {
         card2='not the pillow'),
 }[LANG]
 
-ROOM = painted('estallido.png', (40, 0, 472, 768))
-INT = dark()
+ROOM = fondo('03-dormitorio-noche')
+INT = fondo('246-interior-musculo', .45)
 
 NAME_T = wt(11, -1) - .05
 CRAMP_T = wt(2, 3)                # "locks"

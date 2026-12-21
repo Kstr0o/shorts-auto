@@ -11,8 +11,8 @@ TX = {
         card1='Your hand is fine', card2='Only your brain got fooled'),
 }[LANG]
 
-ROOM = painted('estallido.png', (40, 768, 472, 1536))
-INT = dark()
+ROOM = fondo('83-laboratorio-fisica')
+INT = fondo('49-interior-piel', .45)
 
 NAME_T = wt(11, -1) - .05
 FIRE_T = wt(2, -1)                # "fire"

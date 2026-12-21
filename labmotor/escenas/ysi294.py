@@ -11,8 +11,8 @@ TX = {
         card1='Y si sale, ríete', card2='a todo el mundo le ha pasado'),
 }[LANG]
 
-ROOM = painted('estallido.png', (40, 768, 472, 1536))
-INT = dark()
+ROOM = fondo('96-auditorio')
+INT = fondo('248-interior-traquea', .45)
 
 NAME_T = wt(11, -1) - .05
 CRACK_T = wt(2, 9)                # "dispara"

@@ -11,8 +11,8 @@ TX = {
         card2='your brain is overreacting'),
 }[LANG]
 
-ROOM = painted('estallido.png', (40, 0, 472, 768))
-INT = dark()
+ROOM = fondo('67-litera')
+INT = fondo('245-interior-nervio', .45)
 
 NAME_T = wt(11, -1) - .05
 JERK_T = wt(2, 11)                 # "jerks"

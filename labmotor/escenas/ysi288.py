@@ -11,8 +11,8 @@ TX = {
         list3='3. Tu móvil', time='0,5 s', similar='¿...tu nom-?', card1='Tu cerebro nunca deja de escuchar', card2='aunque tú no lo hagas'),
 }[LANG]
 
-ROOM = painted('estallido.png', (552, 0, 984, 768))
-INT = dark()
+ROOM = fondo('122-cafeteria')
+INT = fondo('259-ondas-sonoras', .45)
 
 NAME_T = wt(11, -1) - .05
 CALL_T = wt(2, 5)                 # "nombre"

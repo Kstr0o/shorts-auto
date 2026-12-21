@@ -11,8 +11,8 @@ TX = {
         weeks='Semanas', card1='¿Te pasa?', card2='Que te vea un médico cuanto antes'),
 }[LANG]
 
-ROOM = painted('estallido.png', (40, 0, 472, 768))
-INT = Image.blend(painted('estallido.png', (552, 768, 984, 1536)), Image.new('RGB', (1080, 1920), K), .45)
+ROOM = fondo('04-dormitorio-manana')
+INT = fondo('245-interior-nervio', .45)
 
 NAME_T = wt(11, 3) - .05          # "sábado"
 ROOMCAM = (290, 580, 1.25)

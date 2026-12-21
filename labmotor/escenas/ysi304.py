@@ -11,8 +11,8 @@ TX = {
         vessel='Vaso', liquid='Líquido', hour='1 h', card1='Sécate rápido', card2='y abrígate antes de salir'),
 }[LANG]
 
-ROOM = painted('estallido.png', (40, 0, 472, 768))
-INT = dark()
+ROOM = fondo('64-dormitorio-invierno')
+INT = fondo('49-interior-piel', .45)
 
 NAME_T = wt(11, -1) - .05
 ROOMCAM = (270, 480, 1.)

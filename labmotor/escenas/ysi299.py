@@ -9,7 +9,7 @@ TX = {
         water='Water', nerve='Nerve', vessel='Vessels', cut='Cut', smooth='Smooth', grip='Grip!', card1='Your fingers', card2='put on rain tires'),
 }[LANG]
 
-INT = dark()
+INT = fondo('49-interior-piel', .45)
 
 NAME_T = wt(11, 0) - .05
 

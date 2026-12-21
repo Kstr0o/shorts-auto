@@ -11,7 +11,7 @@ TX = {
         card1='Your tooth is a tiny', card2='pressure gauge'),
 }[LANG]
 
-INT = dark()
+INT = fondo('250-interior-diente', .45)
 
 NAME_T = wt(11, -1) - .05
 PAIN_T = wt(2, 5)                 # "aching"

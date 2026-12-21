@@ -11,8 +11,8 @@ TX = {
         card1='Notice which spots', card2='your body linked'),
 }[LANG]
 
-ROOM = painted('estallido.png', (40, 0, 472, 768))
-INT = dark()
+ROOM = fondo('66-dormitorio-siesta')
+INT = fondo('245-interior-nervio', .45)
 
 NAME_T = wt(11, -1) - .05
 BACK_T = wt(2, 6)                 # "back"

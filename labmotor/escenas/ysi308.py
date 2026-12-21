@@ -11,8 +11,8 @@ TX = {
         water='Agua', coffee='Café', bread='Bocadillo', day='Día', card1='Pero igual miras los piñones', card2='dos veces antes de comerlos'),
 }[LANG]
 
-ROOM = painted('estallido.png', (552, 0, 984, 768))
-INT = dark()
+ROOM = fondo('11-comedor')
+INT = fondo('48-interior-estomago', .45)
 
 NAME_T = wt(11, -1) - .05
 ROOMCAM = (270, 520, 1.15)

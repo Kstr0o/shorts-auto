@@ -11,8 +11,8 @@ TX = {
         nerve='Nerve', here='"It\'s here!"', card1='Or just slow down', card2='on that slushie'),
 }[LANG]
 
-ROOM = painted('estallido.png', (552, 0, 984, 768))
-INT = dark()
+ROOM = fondo('124-heladeria')
+INT = fondo('256-capilares', .45)
 
 NAME_T = wt(11, -1) - .05
 PAIN_T = wt(2, 4)                 # "stabs"

@@ -11,8 +11,8 @@ TX = {
         card2='con cada chicle'),
 }[LANG]
 
-ROOM = painted('estallido.png', (552, 0, 984, 768))
-INT = dark()
+ROOM = fondo('69-salon-lluvia')
+INT = fondo('245-interior-nervio', .45)
 
 NAME_T = wt(11, -1) - .05
 ROOMCAM = (270, 520, 1.25)

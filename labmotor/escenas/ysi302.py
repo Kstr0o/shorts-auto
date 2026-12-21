@@ -11,8 +11,8 @@ TX = {
         scene='Scene', card1='Forgot? Walk back', card2='through the door'),
 }[LANG]
 
-ROOM = painted('estallido.png', (552, 0, 984, 768))
-INT = dark()
+ROOM = fondo('09-pasillo-puerta')
+INT = fondo('242-interior-cerebro', .45)
 
 NAME_T = wt(11, -1) - .05
 CROSS_T = wt(2, 2)                # "through"
