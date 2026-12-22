@@ -35,17 +35,25 @@
    "fondo": "banco",
    "personajes": [
     {
+     "n": "madre",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
      "n": "toni",
-     "expr": "chulo",
-     "pose": "arriba",
-     "x": 420
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 300,
+     "sudor": true
     }
    ],
    "objetos": [
     {
      "tipo": "pegatina",
      "texto": {
-      "en": "🎁➡️🧾"
+      "en": "🎁 😳"
      },
      "y": 650,
      "tam": 110,
@@ -53,12 +61,12 @@
     }
    ],
    "texto": {
-    "en": "Day 77. Nobody likes the returns line. Toni does it for you. Five dollars."
+    "en": "You're returning an ugly sweater. And the lady who bought it is right behind you. That's Toni, day 77. He returns gifts for five dollars."
    },
    "destacar": {
     "en": [
-     "returns",
-     "dollars."
+     "sweater.",
+     "behind"
     ]
    }
   },

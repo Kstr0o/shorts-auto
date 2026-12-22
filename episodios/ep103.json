@@ -36,16 +36,17 @@
    "personajes": [
     {
      "n": "toni",
-     "expr": "chulo",
-     "pose": "arriba",
-     "x": 420
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 420,
+     "sudor": true
     }
    ],
    "objetos": [
     {
      "tipo": "pegatina",
      "texto": {
-      "en": "🌦️ FORECAST"
+      "en": "👰📞 🪟"
      },
      "y": 650,
      "tam": 110,
@@ -53,11 +54,11 @@
     }
    ],
    "texto": {
-    "en": "Day 81. Toni sells the weather. One dollar. His equipment: a window."
+    "en": "A bride asks you about Saturday's weather. And all you have is a window. That's Toni, day 81. He sells the forecast. One dollar."
    },
    "destacar": {
     "en": [
-     "weather.",
+     "Saturday's",
      "window."
     ]
    }

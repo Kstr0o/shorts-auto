@@ -32,20 +32,28 @@
  },
  "escenas": [
   {
-   "fondo": "habitacion",
+   "fondo": "calle_dia",
    "personajes": [
     {
-     "n": "toni",
-     "expr": "chulo",
+     "n": "colega",
+     "expr": "enfadado",
      "pose": "señala",
-     "x": 420
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 300,
+     "sudor": true
     }
    ],
    "objetos": [
     {
      "tipo": "pegatina",
      "texto": {
-      "en": "✂️ BARBER"
+      "en": "🍄"
      },
      "y": 650,
      "tam": 110,
@@ -53,12 +61,12 @@
     }
    ],
    "texto": {
-    "en": "Day 84. Toni cuts hair. Ten dollars. He knows one haircut."
+    "en": "You asked for a fade. You look like a mushroom. That's Toni the barber, day 84. Ten dollars. He knows one haircut."
    },
    "destacar": {
     "en": [
-     "hair.",
-     "one"
+     "fade.",
+     "mushroom."
     ]
    }
   },

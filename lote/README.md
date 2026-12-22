@@ -4,6 +4,25 @@
 > Este README es la fuente de verdad del lote: cantidades, largos, originalidad y cuota. Si el prompt de la tarea dice otra cosa
 > (por ejemplo "maximo 7 ysi y 7 ep" o "los largos de HSB no van en este flujo"), vale lo de aqui.
 >
+> **LOS 4 CAMBIOS PARA TODOS LOS CANALES (pedido del dueno 22/12, manda sobre lo que diga mas abajo sobre arranque y final).**
+> 1. **El fotograma 0 es el problema YA pasando**, no el momento de antes ni el personaje posando. Se mira el fotograma 0 de cada video.
+> 2. **La primera frase mete al espectador dentro** ("You're returning an ugly sweater, and the lady who bought it is right behind you").
+>    Nunca un nombre que nadie conoce. El nombre y el dia van despues.
+> 3. **Nada quieto y nada que solo explique.** Cada frase tiene su plano con movimiento; si una frase solo aclara, aconseja o resume, se borra.
+>    **El video acaba cuando acaba la historia:** sin pregunta final, sin consejo, sin moraleja y sin "vuelta a la calma".
+> 4. **Un solo carril por canal.** En los Laboratorios: cosas que te pasan a ti, en tu cuerpo o en tu casa, que ya has vivido.
+>
+> | Canal | Como se aplica |
+> |---|---|
+> | Laboratorios (Y si) | `ARRANQUE` en la escena y final en el nombre o el ultimo golpe (ver `labmotor/README.md`). La pregunta "¿Y si...?" de tu a tu sigue siendo la primera frase: en nuestras curvas pierde 4-8 % y un dato, 12-20 %. El consejo de salud va en la descripcion, nunca se quita. |
+> | Broke Toons (Toni) | Escena 0 = el sitio, las caras y el objeto de la escena donde se tuerce, contada con "you". Despues "That's Toni, day N" y que vende hoy. Modelos: `ep104`, `ep105`, `ep106`. El fotograma 0 lleva ya el objeto. |
+> | Historias Sin Blanca | Igual que hasta ahora ("you" y peligro desde el fotograma 0). La ultima frase es el ultimo golpe de la historia, no una pregunta. En los largos y sus partes por capitulos siguen valiendo los cortes a medias. |
+> | Stud Town | `LOTE.md` de roblox-videos, apartado del 22/12. |
+> | Ingenieria (PC del dueno) | Fotograma 0 = la maqueta fallando o a punto; primera frase en segunda persona con el objeto que tienes en casa; acaba en el remate. |
+>
+> **Que mirar:** en Studio, "Vistos frente a deslizados" (el primer segundo; la API no lo da) y el % medio visto. No hay un % magico: en
+> nuestros Laboratorios pasar del 79 % no ha dado mas vistas. Comparar los Shorts desde el 24/12 con los de antes hacia el 7/1.
+>
 > **TEMAS DISTINTOS EN CADA LABORATORIO (decision del dueno 2/12, desde el lote del martes 8/12).** Ya no se escribe un ysi en es + en: cada
 > episodio ysi lleva `"idiomas": ["es"]` (solo El Laboratorio) o `"idiomas": ["en"]` (solo The Mad Maybe Lab), con solo ese idioma en
 > `titulo`, `descripcion`, `tags` y `texto` de las escenas, y `config.json` reparte cada idioma en su propio hueco (`series.ysi.por_idioma`).
@@ -190,10 +209,10 @@
 > escribir el primero). Para los Y si, este bloque manda sobre los de abajo (2D, motor 3D de los largos y Blender): ya no se escriben
 > `largos3d/ysiNNN.json` ni `"blender"` para ellos. Ejemplos aprobados: `labmotor/ejemplos/pie.json` + `labmotor/escenas/pie.py` y `pomo`.
 > - **Episodio** `episodios/ysiNNN.json`: `serie`, `idiomas` (`["es"]` o `["en"]`), `titulo`, `descripcion`, `tags`, `originalidad`, `gancho`
->   y `"labmotor": {"escena": "ysiNNN"}`. Cada entrada de `escenas` es UNA frase del guion (`{"texto": {"es": "..."}}`), unas 14
+>   y `"labmotor": {"escena": "ysiNNN"}`. Cada entrada de `escenas` es UNA frase del guion (`{"texto": {"es": "..."}}`), unas 12
 >   (estructura del README del LabMotor: 0 pregunta-gancho, 1-2 el personaje lo vive, 3 corte al interior, 4-10 el mecanismo paso a paso
->   con rotulos, 11 nombre tecnico, 12-13 vuelta tranquila y cierre). Sin `capas`. Numeros escritos con letras, como se dicen.
->   36-42 s narrados (unas 110-130 palabras).
+>   con rotulos, 11 nombre tecnico y ultimo golpe: ahi acaba; sin vuelta a la calma ni consejo). Sin `capas`. Numeros escritos con letras, como se dicen.
+>   30-36 s narrados (unas 90-110 palabras).
 > - **Escena** `labmotor/escenas/ysiNNN.py` con el contrato del README (`TX` con los textos de pantalla del idioma del video, `frame(t)`,
 >   `sonidos(...)`), dibujando LITERAL lo que dice cada frase como en pie y pomo: el personaje en su sitio, corte al interior con camara
 >   que se acerca, rotulos-pildora que siguen al objeto. Fondos pintados de la biblioteca `labmotor/fondos/lab/` (260, ver

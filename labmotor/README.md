@@ -31,8 +31,16 @@ def sonidos(note, zap, rng)                # efectos: note(inicio, dur, vol, f0,
 ```
 Fondos: `fondo('<id>')` de `fondos/lab/catalogo.json`. Elige un escenario que pegue con la pregunta y un interior que pegue con el mecanismo.
 `i, u, p = phase(t)` da la frase actual, el avance dentro de ella y la posición continua.
-Estructura del guion (14 frases aprox.): 0 gancho-pregunta, 1-2 el personaje lo vive, 3 corte al interior,
-4-10 mecanismo paso a paso con rótulos, 11 nombre técnico (aparece cuando se dice: `wt(11, -1)`), 12-13 vuelta tranquila y cierre/tarjeta.
+Estructura del guion (12 frases aprox., cambiada el 22/12): 0 gancho-pregunta, 1-2 el personaje lo vive, 3 corte al interior,
+4-10 mecanismo paso a paso con rótulos, 11 nombre técnico (aparece cuando se dice: `wt(11, -1)`) o el último golpe. Ahí acaba:
+nada de vuelta tranquila, resumen ni consejo (el de salud va en la descripción).
+
+**Fotograma 0 = el problema.** Si la escena empieza con el personaje sin que le pase nada, define `ARRANQUE`: un segundo dentro de la
+frase 2 en el que ya se ve el problema (`ARRANQUE = at(2, .5)`). Mientras se dice el gancho, el vídeo enseña la frase 2 desde ese
+momento con el texto del gancho encima (`TX['hook']`). La primera casilla de la hoja es el fotograma 0: míralo.
+
+**Quitar una frase sin tocar la escena:** pon su texto a `""` en el episodio. No se dice ni se ve y las demás conservan su número.
+La frase 0 no se puede quitar.
 
 ## Plan para el lote semanal (shorts-auto)
 1. La sesión semanal de guiones escribe por cada vídeo del Laboratorio: `guion.txt` ES y EN, y `escenas/<tema>.py` siguiendo este contrato.

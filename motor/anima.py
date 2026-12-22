@@ -175,7 +175,7 @@ def _mov_obj(c, tl, k):
     j= c['j']
     t0= (0.0 if k == 0 else 0.22) + 0.15 * j
     u= (tl - t0) / 0.28
-    if u <= 0:
+    if u < 0 or (u == 0 and k):  # en la primera escena el objeto ya esta en el fotograma 0
         return None
     s= (0.7 + 0.3 * _rebote(u)) if k == 0 else _rebote(u)
     dy= 0.0

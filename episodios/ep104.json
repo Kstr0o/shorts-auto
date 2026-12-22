@@ -35,17 +35,24 @@
    "fondo": "calle_dia",
    "personajes": [
     {
+     "n": "banquero",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    },
+    {
      "n": "toni",
-     "expr": "chulo",
+     "expr": "feliz",
      "pose": "arriba",
-     "x": 420
+     "x": 300
     }
    ],
    "objetos": [
     {
      "tipo": "pegatina",
      "texto": {
-      "en": "🚲 TAXI"
+      "en": "⛰️⛰️"
      },
      "y": 650,
      "tam": 110,
@@ -53,12 +60,12 @@
     }
    ],
    "texto": {
-    "en": "Day 82. Toni opens a taxi. It's a bike with two seats."
+    "en": "You took a taxi. And now you're pedaling it uphill. That's Toni's taxi, day 82. It's a bike with two seats."
    },
    "destacar": {
     "en": [
-     "taxi.",
-     "two"
+     "pedaling",
+     "uphill."
     ]
    }
   },

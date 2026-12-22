@@ -32,20 +32,28 @@
  },
  "escenas": [
   {
-   "fondo": "rayos",
+   "fondo": "habitacion_noche",
    "personajes": [
     {
-     "n": "toni",
-     "expr": "chulo",
+     "n": "madre",
+     "expr": "sorpresa",
      "pose": "arriba",
-     "x": 420
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "señala",
+     "x": 300,
+     "sudor": true
     }
    ],
    "objetos": [
     {
      "tipo": "pegatina",
      "texto": {
-      "en": "🛏️💤"
+      "en": "🛏️😴❓"
      },
      "y": 650,
      "tam": 110,
@@ -53,12 +61,12 @@
     }
    ],
    "texto": {
-    "en": "Day 79. A store pays Toni to sleep in the window. Forty dollars."
+    "en": "You fell asleep at work. And you wake up in a stranger's bedroom. That's Toni, day 79. A store pays him forty dollars to sleep in the window."
    },
    "destacar": {
     "en": [
-     "sleep",
-     "dollars."
+     "asleep",
+     "stranger's"
     ]
    }
   },

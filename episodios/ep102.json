@@ -32,20 +32,21 @@
  },
  "escenas": [
   {
-   "fondo": "rayos",
+   "fondo": "rayos_rojo",
    "personajes": [
     {
      "n": "toni",
-     "expr": "chulo",
+     "expr": "sorpresa",
      "pose": "arriba",
-     "x": 420
+     "x": 420,
+     "sudor": true
     }
    ],
    "objetos": [
     {
      "tipo": "pegatina",
      "texto": {
-      "en": "🎬 EXTRA"
+      "en": "HIC!"
      },
      "y": 650,
      "tam": 110,
@@ -53,12 +54,12 @@
     }
    ],
    "texto": {
-    "en": "Day 80. Toni is in a movie. His role: a man on the floor. Asleep."
+    "en": "You have one job. Play dead. And you have the hiccups. That's Toni, day 80. He's in a movie. A man on the floor."
    },
    "destacar": {
     "en": [
-     "movie.",
-     "floor."
+     "dead.",
+     "hiccups."
     ]
    }
   },

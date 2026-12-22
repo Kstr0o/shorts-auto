@@ -35,30 +35,38 @@
    "fondo": "calle_noche",
    "personajes": [
     {
+     "n": "banquero",
+     "expr": "preocupado",
+     "pose": "movil",
+     "x": 790,
+     "girar": true
+    },
+    {
      "n": "toni",
-     "expr": "chulo",
-     "pose": "arriba",
-     "x": 420
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 300,
+     "sudor": true
     }
    ],
    "objetos": [
     {
      "tipo": "pegatina",
      "texto": {
-      "en": "⏰ 3... 2... 1..."
+      "en": "📱 23:00"
      },
      "y": 650,
-     "tam": 84,
+     "tam": 110,
      "color": "#ffffff"
     }
    ],
    "texto": {
-    "en": "Day 88. Toni builds a giant New Year's clock. Everything he has. Five hundred dollars."
+    "en": "You just made the whole street yell Happy New Year. It's eleven o'clock. That's Toni, day 88. His clock. His last five hundred dollars."
    },
    "destacar": {
     "en": [
-     "clock.",
-     "dollars."
+     "eleven",
+     "clock."
     ]
    }
   },
