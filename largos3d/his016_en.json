@@ -377,15 +377,7 @@
      "e": "miedo"
     }
    ],
-   "trafico": false,
-   "planos": [
-    {
-     "cam": "general"
-    },
-    {
-     "cam": "cara:YOU"
-    }
-   ]
+   "trafico": false
   },
   {
    "sitio": "calle",
@@ -784,14 +776,6 @@
    "sfx": "golpe",
    "etiquetas": [
     "Footprints"
-   ],
-   "planos": [
-    {
-     "cam": "general"
-    },
-    {
-     "cam": "cara:YOU"
-    }
    ]
   },
   {
@@ -1690,15 +1674,7 @@
    ],
    "trafico": false,
    "simbolo": "!",
-   "sfx": "golpe",
-   "planos": [
-    {
-     "cam": "general"
-    },
-    {
-     "cam": "cara:YOU"
-    }
-   ]
+   "sfx": "golpe"
   },
   {
    "sitio": "cafeteria",
@@ -2133,15 +2109,7 @@
      "e": "miedo"
     }
    ],
-   "clima": "hojas",
-   "planos": [
-    {
-     "cam": "general"
-    },
-    {
-     "cam": "cara:YOU"
-    }
-   ]
+   "clima": "hojas"
   },
   {
    "sitio": "calle",

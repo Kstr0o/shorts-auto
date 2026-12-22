@@ -614,14 +614,6 @@
      "objeto": "papel"
     }
    ],
-   "planos": [
-    {
-     "cam": "general"
-    },
-    {
-     "cam": "medio:YOU"
-    }
-   ],
    "capitulo": "The town that was going to drown"
   },
   {
@@ -1095,15 +1087,7 @@
      "e": "miedo"
     }
    ],
-   "anillo": true,
-   "planos": [
-    {
-     "cam": "general"
-    },
-    {
-     "cam": "medio:YOU"
-    }
-   ]
+   "anillo": true
   },
   {
    "sitio": "pasillo",
