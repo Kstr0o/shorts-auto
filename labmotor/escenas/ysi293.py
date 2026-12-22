@@ -17,6 +17,7 @@ INT = fondo('45-interior-neuronas', .45)
 NAME_T = wt(11, -1) - .05
 ROOMCAM = (300, 600, 1.3)
 
+ARRANQUE = at(2, .55)   # fotograma 0: el problema ya pasando
 def room_frame(t, i, u):
     camset(*ROOMCAM)
     im = background(ROOM); canvas(im)

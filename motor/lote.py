@@ -77,7 +77,8 @@ def valido(ep_json):
             return f'faltan titulo/descripcion/tags en {idi}'
     for i, e in enumerate(d['escenas']):
         t = e['texto']
-        if any(not t.get(idi) for idi in idiomas):
+        # en LabMotor "" es una frase quitada (ver labmotor/README.md); la del gancho nunca puede faltar
+        if any(not t.get(idi) and not ('labmotor' in d and i and t.get(idi) == '') for idi in idiomas):
             return f'escena {i}: falta texto'
         if len(idiomas) == 2 and t['en'] == t['es'] and len(t['en']) > 25:
             return f'escena {i}: texto en ingles igual al espanol'

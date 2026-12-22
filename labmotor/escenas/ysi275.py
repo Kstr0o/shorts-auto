@@ -29,6 +29,7 @@ def sneeze_fx(x, y, a, t):
         ang = -.5 + rng.random() * 1.0 + pi; r = 30 + 90 * a * rng.random()
         dot(x + r * cos(ang), y + r * sin(ang) * .6, 3 + 3 * rng.random(), col(W_, .8 * (1 - a * .5)))
 
+ARRANQUE = SNEEZE_T + .15   # fotograma 0: el problema ya pasando
 def room_frame(t, i, u):
     if i == 2: camset(*mix(ROOMCAM, (270, 560, 1.6), e(u / .4)))
     else: camset(*ROOMCAM)

@@ -28,6 +28,7 @@ def coughs(x, y, a, t):
         ph = (t * 1.6 + j / 2) % 1
         stxt(*screen(x - 30 * j - 30 * ph, y - 50 * ph - 25 * j), TX['cough'], 26, col(W_, (1 - ph) * a), 3)
 
+ARRANQUE = COUGH_T + .1   # fotograma 0: el problema ya pasando
 def room_frame(t, i, u):
     if i == 2: camset(*mix(ROOMCAM, (240, 560, 1.6), e(u / .4)))
     else: camset(*ROOMCAM)

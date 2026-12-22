@@ -4,6 +4,7 @@
 #                                                                           sirve para revisar una escena nueva sin Qwen ni Whisper)
 # El episodio es un json normal de la serie ysi (titulo, descripcion, tags, escenas[].texto, "idiomas") con
 # "labmotor": {"escena": "<tema>"} -> labmotor/escenas/<tema>.py. Cada escena del json es una frase del guion.
+# Una frase con texto "" esta quitada: no se dice ni se ve, y las demas conservan su numero (asi la escena no se toca).
 # Voz: el guion ENTERO de una vez, 3 tomas (semillas 11+97*t, como en el PC). Se queda la que Whisper oye mejor; a igualdad,
 # la que tiene todas las pausas entre frases de 0,1 a 0,5 s y, si siguen empatadas, la mas lenta (como se eligieron pie y pomo).
 # Si ninguna llega a 0,98 de parecido, el video no sale (falla el job y el lote sigue con los demas).
@@ -63,14 +64,22 @@ def oir(d, wav, idi):
             float(re.search(r' dur ([\d.]+)', r.stdout).group(1)))
 
 
-def frases_json(d, n, dur):
+def frases_json(d, frases, dur):
     P = json.load(open(d / 'palabras.json', encoding='utf8'))
-    F = [{'ini': min(w[2] for w in P if w[0] == i), 'fin': max(w[3] for w in P if w[0] == i)} for i in range(n)]
+    dichas = [i for i, f in enumerate(frases) if f]      # palabras.py numera solo las dichas
+    P = [[dichas[w[0]], *w[1:]] for w in P]
+    json.dump(P, open(d / 'palabras.json', 'w', encoding='utf8'), ensure_ascii=False)
+    F = []
+    for i in range(len(frases)):
+        w = [w for w in P if w[0] == i]
+        if w: F.append({'ini': min(x[2] for x in w), 'fin': max(x[3] for x in w)})
+        else: F.append({'ini': 2 * dur - F[-1]['fin'], 'fin': dur} if i > dichas[-1] else {'ini': F[-1]['fin'], 'fin': F[-1]['fin']})
     json.dump({'duracion': round(dur, 3), 'frases': F}, open(d / 'frases.json', 'w', encoding='utf8'))
 
 
 def seco(d, frases):
     """tiempos falsos por letras (3,4 palabras/s) para ver la escena sin voz"""
+    frases_todas, frases = frases, [f for f in frases if f]
     G = [[i, w] for i, f in enumerate(frases) for w in f.split()]
     t, P = 0.3, []
     for i, w in G:
@@ -78,7 +87,7 @@ def seco(d, frases):
         P.append([i, w, round(t, 3), round(t + dw, 3)]); t += dw + (0.3 if w == frases[i].split()[-1] else 0.02)
     json.dump(P, open(d / 'palabras.json', 'w', encoding='utf8'), ensure_ascii=False)
     sf.write(d / 'voz.wav', np.zeros(int((t + 0.5) * 24000), np.float32), 24000)
-    frases_json(d, len(frases), t + 0.5)
+    frases_json(d, frases_todas, t + 0.5)
 
 
 def main():
@@ -89,7 +98,7 @@ def main():
     escena = AQUI / 'escenas' / (ep.get('labmotor', {}).get('escena', ep_id) + '.py')
     d = salida / vid
     d.mkdir(parents=True, exist_ok=True)
-    (d / 'guion.txt').write_text('\n'.join(frases) + '\n', encoding='utf-8')
+    (d / 'guion.txt').write_text('\n'.join(f for f in frases if f) + '\n', encoding='utf-8')
     lab = [sys.executable, AQUI / 'lab.py', escena, d, idi]
     if '--seco' in sys.argv:
         seco(d, frases)
@@ -97,7 +106,7 @@ def main():
         print('hoja:', d / 'prev.jpg')
         return
     mejor = None
-    for t, p in tomas(' '.join(frases), idi, d):
+    for t, p in tomas(' '.join(f for f in frases if f), idi, d):
         nota = oir(d, p, idi)
         print(f'toma {t}: parecido {nota[0]}, pausas bien {nota[1]}, {nota[2]} s', flush=True)
         if mejor is None or nota > mejor[0]:
@@ -108,7 +117,7 @@ def main():
         sys.exit(f'{vid}: ninguna toma llega a {MINIMO} (mejor {parecido}): no sale')
     shutil.copy(p, d / 'voz.wav'); shutil.move(d / 'palabras_mejor.json', d / 'palabras.json')
     a, sr = sf.read(d / 'voz.wav')
-    frases_json(d, len(frases), len(a) / sr)
+    frases_json(d, frases, len(a) / sr)
     sp.run(lab + ['grid'], check=True)
     sp.run(lab, check=True)
     mp4 = salida / f'{vid}.mp4'

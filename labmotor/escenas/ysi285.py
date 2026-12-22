@@ -22,6 +22,7 @@ def rotated(fn, pivot, deg, im):
     layer = layer.rotate(deg, Image.Resampling.BICUBIC, center=(px * S, py * S))
     im.paste(layer, (0, 0), layer); canvas(im)
 
+ARRANQUE = at(2, .5)   # fotograma 0: el problema ya pasando
 def room_frame(t, i, u):
     camset(*ROOMCAM)
     im = background(ROOM); canvas(im)
