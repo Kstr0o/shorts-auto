@@ -6122,13 +6122,13 @@
  },
  "his016": {
   "id": "his016",
-  "fecha": "2026-11-28",
+  "fecha": "2026-12-22",
   "titulo": "You Paused Time Three Years Ago. Today Something Else Moved.",
-  "angulo": "living alone in frozen time for years until another thing moves",
+  "angulo": "alone in frozen time for three years until a cup moves",
   "propios": [],
   "fuera": {
    "en": {
-    "q": "paused time for years story",
+    "q": "pause time story",
     "resultados": 25,
     "casi_iguales": 0,
     "grandes_ultimo_ano": 0,
@@ -6140,8 +6140,8 @@
   ],
   "autocompletar": {
    "en": [
-    "time to stop time",
-    "time is going by faster"
+    "stop time story",
+    "time freeze story"
    ]
   },
   "veredicto": "unico",
@@ -6429,13 +6429,13 @@
  },
  "his023": {
   "id": "his023",
-  "fecha": "2026-11-28",
+  "fecha": "2026-12-22",
   "titulo": "You Get Paid $1 Million to Live Alone in an Empty Town for 30 Days.",
-  "angulo": "challenge in an empty town with odd rules, the town is not empty",
+  "angulo": "the town is a rehearsal of your own missing week",
   "propios": [],
   "fuera": {
    "en": {
-    "q": "paid to live alone in empty town",
+    "q": "alone in empty town 30 days story",
     "resultados": 25,
     "casi_iguales": 0,
     "grandes_ultimo_ano": 0,
@@ -6447,8 +6447,8 @@
   ],
   "autocompletar": {
    "en": [
-    "living alone in a city",
-    "living alone in abandoned ghost town"
+    "alone in an empty world",
+    "alone in a cave"
    ]
   },
   "veredicto": "unico",
@@ -18307,9 +18307,9 @@
  },
  "ep093": {
   "id": "ep093",
-  "fecha": "2026-12-15",
-  "titulo": "Day 76 of 100 to become a millionaire: a GIFT RETURN line runner 🧾",
-  "angulo": "Toni Day N comedy: returns gifts, gets store credit only",
+  "fecha": "2026-12-22",
+  "titulo": "Day 77 of 100 to become a millionaire: a GIFT RETURN line runner 🧾",
+  "angulo": "returns the gifts nobody wanted, including one from the client standing behind him",
   "propios": [
    {
     "video": "TONI_EN/wdQXm2vMxdM",
@@ -18339,7 +18339,7 @@
   ],
   "fuera": {
    "en": {
-    "q": "returning gifts for people service",
+    "q": "returning christmas gifts funny",
     "resultados": 25,
     "casi_iguales": 0,
     "grandes_ultimo_ano": 0,
@@ -18351,13 +18351,13 @@
   ],
   "autocompletar": {
    "en": [
-    "returning gifts for people services"
+    "surprising family with the best christmas presents ever"
    ]
   },
   "veredicto": "unico",
   "firma": [
    "100",
-   "76",
+   "77",
    "become",
    "gift",
    "line",
@@ -18556,9 +18556,9 @@
  },
  "ep097": {
   "id": "ep097",
-  "fecha": "2026-12-15",
-  "titulo": "Day 80 of 100 to become a millionaire: a NEW YEAR'S countdown clock that's always wrong ⏰",
-  "angulo": "Toni Day N comedy: sells countdowns, the clock is 5 minutes late",
+  "fecha": "2026-12-22",
+  "titulo": "Day 88 of 100 to become a millionaire: a NEW YEAR'S countdown clock that's always wrong ⏰",
+  "angulo": "his clock is one hour early so the street celebrates twice",
   "propios": [
    {
     "video": "TONI_EN/Mub_iCRP8XY",
@@ -18573,18 +18573,11 @@
   ],
   "fuera": {
    "en": {
-    "q": "new year countdown wrong time",
+    "q": "new year countdown fail",
     "resultados": 25,
-    "casi_iguales": 1,
+    "casi_iguales": 0,
     "grandes_ultimo_ano": 0,
-    "ejemplos": [
-     {
-      "titulo": "★ LiveLeak || New Years countdown goes wrong.",
-      "vistas": 458,
-      "fecha": "2018-01-01",
-      "canal": "Live Leak"
-     }
-    ]
+    "ejemplos": []
    }
   },
   "motivos": [
@@ -18592,15 +18585,17 @@
   ],
   "autocompletar": {
    "en": [
-    "new year countdown wrong time",
-    "new year countdown wrong time lyrics",
-    "new year countdown wrong time zone"
+    "new year countdown fails",
+    "new year countdown remake",
+    "new year countdown 2006",
+    "new year countdown 2007",
+    "new year countdown meme"
    ]
   },
   "veredicto": "unico",
   "firma": [
    "100",
-   "80",
+   "88",
    "alway",
    "become",
    "clock",
@@ -26394,6 +26389,1078 @@
    "smelled",
    "sweated",
    "time"
+  ]
+ },
+ "ep098": {
+  "id": "ep098",
+  "fecha": "2026-12-22",
+  "titulo": "Day 75 of 100 to become a millionaire: a TOY ASSEMBLER who throws away the instructions 🧸",
+  "angulo": "builds every kid's present on Christmas with no instructions and always has one screw left",
+  "propios": [
+   {
+    "video": "TONI_EN/bzpTrB2bttQ",
+    "titulo": "Day 62 of 100 to become a millionaire: a professional QUEUE STANDER outside the toy store 🧸",
+    "parecido": 0.42
+   },
+   {
+    "video": "ep079",
+    "titulo": "Day 62 of 100 to become a millionaire: a professional QUEUE STANDER outside the toy store 🧸",
+    "parecido": 0.42
+   },
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.4
+   },
+   {
+    "video": "TONI_EN/m6JbAo-FT-4",
+    "titulo": "Day 21 of 100 to become a millionaire: a GYM with no weights 🏋️",
+    "parecido": 0.4
+   },
+   {
+    "video": "TONI_EN/9cMlFFTpmhA",
+    "titulo": "Day 20 of 100 to become a millionaire: his SNORES as ASMR 😴",
+    "parecido": 0.4
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "assembling christmas toys funny",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "christmas toys christmas toys",
+    "christmas toys for kids",
+    "assembled toys",
+    "christmas toy shop"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "75",
+   "assembler",
+   "away",
+   "become",
+   "instruction",
+   "millionaire",
+   "throw",
+   "toy"
+  ]
+ },
+ "ep099": {
+  "id": "ep099",
+  "fecha": "2026-12-22",
+  "titulo": "Day 76 of 100 to become a millionaire: a RESTAURANT that only serves CHRISTMAS LEFTOVERS 🍗",
+  "angulo": "buys the whole street's leftovers and sells each neighbor their own dinner back",
+  "propios": [
+   {
+    "video": "TONI_EN/xhfG5Jn8xo0",
+    "titulo": "Day 11 of 100 to become a millionaire: a RESTAURANT 🍝 #shorts",
+    "parecido": 0.53
+   },
+   {
+    "video": "TONI_EN/siQHQjdznSc",
+    "titulo": "Day 72 of 100 to become a millionaire: wrapping CARS as Christmas presents 🎀",
+    "parecido": 0.47
+   },
+   {
+    "video": "TONI_EN/73u-PB9wdiQ",
+    "titulo": "Day 61 of 100 to become a millionaire: a CHRISTMAS TREE delivery on a bicycle 🎄",
+    "parecido": 0.47
+   },
+   {
+    "video": "TONI_EN/wEV3XdN6Dl0",
+    "titulo": "Day 35 of 100 to become a millionaire: a PET DETECTIVE (the only lost pet is his) 🐈",
+    "parecido": 0.47
+   },
+   {
+    "video": "ep067",
+    "titulo": "Day 50 of 100 to become a millionaire: RENT-A-GRANDSON for Christmas dinner 🦃",
+    "parecido": 0.47
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "christmas leftovers funny",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "christmas leftovers",
+    "christmas family dinner",
+    "christmas puns",
+    "christmas vine",
+    "christmas laughing"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "76",
+   "become",
+   "christma",
+   "leftover",
+   "millionaire",
+   "only",
+   "restaurant",
+   "serv"
+  ]
+ },
+ "ep100": {
+  "id": "ep100",
+  "fecha": "2026-12-22",
+  "titulo": "Day 78 of 100 to become a millionaire: a MOTIVATIONAL SPEAKER with stage fright 🎤",
+  "angulo": "faints on stage and gets a standing ovation for authenticity",
+  "propios": [
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/m6JbAo-FT-4",
+    "titulo": "Day 21 of 100 to become a millionaire: a GYM with no weights 🏋️",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/9cMlFFTpmhA",
+    "titulo": "Day 20 of 100 to become a millionaire: his SNORES as ASMR 😴",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/3w_P336AlDI",
+    "titulo": "Day 15 of 100 to become a millionaire: BABYSITTING 👶 #shorts",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/xhfG5Jn8xo0",
+    "titulo": "Day 11 of 100 to become a millionaire: a RESTAURANT 🍝 #shorts",
+    "parecido": 0.43
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "motivational speaker funny",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "motivational speaker funny",
+    "motivational speaker funny video",
+    "motivational speaker funny animation",
+    "indian motivational speaker funny",
+    "african motivational speaker funny",
+    "me as motivational speaker funny",
+    "motivational speaker comedy"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "78",
+   "become",
+   "fright",
+   "millionaire",
+   "motivational",
+   "speaker",
+   "stage"
+  ]
+ },
+ "ep101": {
+  "id": "ep101",
+  "fecha": "2026-12-22",
+  "titulo": "Day 79 of 100 to become a millionaire: a MATTRESS TESTER who won't wake up 🛏️",
+  "angulo": "paid to nap in a shop window, gets sold with the bed",
+  "propios": [
+   {
+    "video": "TONI_EN/-VwDhePYW2Q",
+    "titulo": "Day 60 of 100 to become a millionaire: TASTE TESTER for the bakery 🥐",
+    "parecido": 0.53
+   },
+   {
+    "video": "ep077",
+    "titulo": "Day 60 of 100 to become a millionaire: TASTE TESTER for the bakery 🥐",
+    "parecido": 0.53
+   },
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/m6JbAo-FT-4",
+    "titulo": "Day 21 of 100 to become a millionaire: a GYM with no weights 🏋️",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/9cMlFFTpmhA",
+    "titulo": "Day 20 of 100 to become a millionaire: his SNORES as ASMR 😴",
+    "parecido": 0.43
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "mattress tester job funny",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "mattress tester job",
+    "mattress checking funny video"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "79",
+   "become",
+   "mattres",
+   "millionaire",
+   "tester",
+   "wake",
+   "won"
+  ]
+ },
+ "ep102": {
+  "id": "ep102",
+  "fecha": "2026-12-22",
+  "titulo": "Day 80 of 100 to become a millionaire: a MOVIE EXTRA who ruins every scene 🎬",
+  "angulo": "plays a dead body with the hiccups",
+  "propios": [
+   {
+    "video": "TONI_EN/EssqgUT0e44",
+    "titulo": "Day 51 of 100 to become a millionaire: a SECRET SANTA where he is every Santa 🎅",
+    "parecido": 0.47
+   },
+   {
+    "video": "ep068",
+    "titulo": "Day 51 of 100 to become a millionaire: a SECRET SANTA where he is every Santa 🎅",
+    "parecido": 0.47
+   },
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.4
+   },
+   {
+    "video": "TONI_EN/m6JbAo-FT-4",
+    "titulo": "Day 21 of 100 to become a millionaire: a GYM with no weights 🏋️",
+    "parecido": 0.4
+   },
+   {
+    "video": "TONI_EN/9cMlFFTpmhA",
+    "titulo": "Day 20 of 100 to become a millionaire: his SNORES as ASMR 😴",
+    "parecido": 0.4
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "movie extra ruins scene funny",
+    "resultados": 25,
+    "casi_iguales": 1,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "When Movie Extras RUIN the Scene! 😡",
+      "vistas": 44637,
+      "fecha": "2022-07-26",
+      "canal": "JustKiddingNews"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": []
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "80",
+   "become",
+   "every",
+   "extra",
+   "millionaire",
+   "movie",
+   "ruin",
+   "scene"
+  ]
+ },
+ "ep103": {
+  "id": "ep103",
+  "fecha": "2026-12-22",
+  "titulo": "Day 81 of 100 to become a millionaire: a WEATHERMAN with no forecast, just a window 🌦️",
+  "angulo": "predicts the weather by looking out of the window ten seconds before",
+  "propios": [
+   {
+    "video": "TONI_EN/Sc8-NbTV-kA",
+    "titulo": "Day 46 of 100 to become a millionaire: a RADIO STATION from his window 📻",
+    "parecido": 0.57
+   },
+   {
+    "video": "ep061",
+    "titulo": "Day 46 of 100 to become a millionaire: a RADIO STATION from his window 📻",
+    "parecido": 0.57
+   },
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.46
+   },
+   {
+    "video": "TONI_EN/m6JbAo-FT-4",
+    "titulo": "Day 21 of 100 to become a millionaire: a GYM with no weights 🏋️",
+    "parecido": 0.46
+   },
+   {
+    "video": "TONI_EN/9cMlFFTpmhA",
+    "titulo": "Day 20 of 100 to become a millionaire: his SNORES as ASMR 😴",
+    "parecido": 0.46
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "weatherman funny",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "weatherman funny moments",
+    "weatherman funny",
+    "weatherman funny clip",
+    "weatherman funny forecast",
+    "weatherman snow funny",
+    "weatherman in hurricane funny",
+    "funny weatherman videos",
+    "funny weatherman laughing",
+    "irish weatherman funny",
+    "hurricane helene weatherman funny"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "81",
+   "become",
+   "forecast",
+   "millionaire",
+   "weatherman",
+   "window"
+  ]
+ },
+ "ep104": {
+  "id": "ep104",
+  "fecha": "2026-12-22",
+  "titulo": "Day 82 of 100 to become a millionaire: a TAXI on a tandem bike 🚲",
+  "angulo": "the passengers pedal and he charges them for it",
+  "propios": [
+   {
+    "video": "TONI_EN/TSiwagHdukY",
+    "titulo": "Day 5 of 100 to become a millionaire: DELIVERY guy with no bike 🍕 #shorts",
+    "parecido": 0.53
+   },
+   {
+    "video": "ep013",
+    "titulo": "Day 5 of 100 to become a millionaire: DELIVERY guy with no bike 🍕 #shorts",
+    "parecido": 0.53
+   },
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.46
+   },
+   {
+    "video": "TONI_EN/m6JbAo-FT-4",
+    "titulo": "Day 21 of 100 to become a millionaire: a GYM with no weights 🏋️",
+    "parecido": 0.46
+   },
+   {
+    "video": "TONI_EN/9cMlFFTpmhA",
+    "titulo": "Day 20 of 100 to become a millionaire: his SNORES as ASMR 😴",
+    "parecido": 0.46
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "bike taxi funny",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "bike taxi funny",
+    "bike taxi funny video",
+    "motorbike taxi funny moments",
+    "rapido bike taxi funny",
+    "funny bike taxi sketch",
+    "funny bike taxi driver",
+    "motorcycle taxi funny moments",
+    "bike taxi ride",
+    "bike taxi rider",
+    "bike taxi"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "82",
+   "become",
+   "bike",
+   "millionaire",
+   "tandem",
+   "taxi"
+  ]
+ },
+ "ep105": {
+  "id": "ep105",
+  "fecha": "2026-12-22",
+  "titulo": "Day 83 of 100 to become a millionaire: a BODYGUARD for a sandwich 🥪",
+  "angulo": "protects one kid's lunch from a seagull and loses to the seagull",
+  "propios": [
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.5
+   },
+   {
+    "video": "TONI_EN/m6JbAo-FT-4",
+    "titulo": "Day 21 of 100 to become a millionaire: a GYM with no weights 🏋️",
+    "parecido": 0.5
+   },
+   {
+    "video": "TONI_EN/9cMlFFTpmhA",
+    "titulo": "Day 20 of 100 to become a millionaire: his SNORES as ASMR 😴",
+    "parecido": 0.5
+   },
+   {
+    "video": "TONI_EN/3w_P336AlDI",
+    "titulo": "Day 15 of 100 to become a millionaire: BABYSITTING 👶 #shorts",
+    "parecido": 0.5
+   },
+   {
+    "video": "TONI_EN/xhfG5Jn8xo0",
+    "titulo": "Day 11 of 100 to become a millionaire: a RESTAURANT 🍝 #shorts",
+    "parecido": 0.5
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "seagull steals sandwich funny",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "seagull steals sandwich",
+    "seagulls stealing food",
+    "seagull steals hot dog"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "83",
+   "become",
+   "bodyguard",
+   "millionaire",
+   "sandwich"
+  ]
+ },
+ "ep106": {
+  "id": "ep106",
+  "fecha": "2026-12-22",
+  "titulo": "Day 84 of 100 to become a millionaire: a BARBER who knows ONE haircut ✂️",
+  "angulo": "gives the whole block the same terrible bowl cut and it becomes a trend",
+  "propios": [
+   {
+    "video": "TONI_EN/xFdfGg-TkeQ",
+    "titulo": "Day 59 of 100 to become a millionaire: a CHRISTMAS CAROL singer who knows one line 🎶",
+    "parecido": 0.56
+   },
+   {
+    "video": "ep076",
+    "titulo": "Day 59 of 100 to become a millionaire: a CHRISTMAS CAROL singer who knows one line 🎶",
+    "parecido": 0.56
+   },
+   {
+    "video": "TONI_EN/T1V4RZN6QHY",
+    "titulo": "Day 71 of 100 to become a millionaire: a WEDDING DJ with one song 💿",
+    "parecido": 0.53
+   },
+   {
+    "video": "ep092",
+    "titulo": "Day 71 of 100 to become a millionaire: a WEDDING DJ with one song 💿",
+    "parecido": 0.53
+   },
+   {
+    "video": "TONI_EN/HYmX_zCeN7M",
+    "titulo": "Day 38 of 100 to become a millionaire: a FORTUNE TELLER with one cookie 🥠",
+    "parecido": 0.5
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "bad barber funny",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "bad haircut funny",
+    "bad haircut funny comments"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "84",
+   "barber",
+   "become",
+   "haircut",
+   "know",
+   "millionaire",
+   "one"
+  ]
+ },
+ "ep107": {
+  "id": "ep107",
+  "fecha": "2026-12-22",
+  "titulo": "Day 85 of 100 to become a millionaire: a TRANSLATOR who speaks one language 🗣️",
+  "angulo": "invents a translation between two businessmen and closes the deal",
+  "propios": [
+   {
+    "video": "TONI_EN/T1V4RZN6QHY",
+    "titulo": "Day 71 of 100 to become a millionaire: a WEDDING DJ with one song 💿",
+    "parecido": 0.53
+   },
+   {
+    "video": "ep092",
+    "titulo": "Day 71 of 100 to become a millionaire: a WEDDING DJ with one song 💿",
+    "parecido": 0.53
+   },
+   {
+    "video": "TONI_EN/HYmX_zCeN7M",
+    "titulo": "Day 38 of 100 to become a millionaire: a FORTUNE TELLER with one cookie 🥠",
+    "parecido": 0.5
+   },
+   {
+    "video": "ep053",
+    "titulo": "Day 38 of 100 to become a millionaire: a FORTUNE TELLER with one cookie 🥠",
+    "parecido": 0.5
+   },
+   {
+    "video": "TONI_EN/PPjyB1JRuJQ",
+    "titulo": "Day 63 of 100 to become a millionaire: a DOG WALKER with nine dogs and one leash 🐕",
+    "parecido": 0.47
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "fake translator funny",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "fake translator funny",
+    "fake translator comedy",
+    "fake translator"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "85",
+   "become",
+   "language",
+   "millionaire",
+   "one",
+   "speak",
+   "translator"
+  ]
+ },
+ "ep108": {
+  "id": "ep108",
+  "fecha": "2026-12-22",
+  "titulo": "Day 86 of 100 to become a millionaire: a HUMAN STATUE with an itchy nose 🗿",
+  "angulo": "holds still until a pigeon moves in",
+  "propios": [
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/m6JbAo-FT-4",
+    "titulo": "Day 21 of 100 to become a millionaire: a GYM with no weights 🏋️",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/9cMlFFTpmhA",
+    "titulo": "Day 20 of 100 to become a millionaire: his SNORES as ASMR 😴",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/3w_P336AlDI",
+    "titulo": "Day 15 of 100 to become a millionaire: BABYSITTING 👶 #shorts",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/xhfG5Jn8xo0",
+    "titulo": "Day 11 of 100 to become a millionaire: a RESTAURANT 🍝 #shorts",
+    "parecido": 0.43
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "human statue street performer funny",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "human statue street performer"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "86",
+   "become",
+   "human",
+   "itchy",
+   "millionaire",
+   "nose",
+   "statue"
+  ]
+ },
+ "ep109": {
+  "id": "ep109",
+  "fecha": "2026-12-22",
+  "titulo": "Day 87 of 100 to become a millionaire: renting himself as a LUCKY CHARM 🍀",
+  "angulo": "the unluckiest man in town is rented to the opposing team",
+  "propios": [
+   {
+    "video": "TONI_EN/k_zHxzBur-4",
+    "titulo": "Day 30 of 100 to become a millionaire: renting his WIFI password 📶",
+    "parecido": 0.53
+   },
+   {
+    "video": "TONI_EN/b0IbVW3xQVk",
+    "titulo": "Day 4 of 100 to become a millionaire: renting out his ROOM 🛏️ #shorts",
+    "parecido": 0.53
+   },
+   {
+    "video": "ep043",
+    "titulo": "Day 30 of 100 to become a millionaire: renting his WIFI password 📶",
+    "parecido": 0.53
+   },
+   {
+    "video": "ep012",
+    "titulo": "Day 4 of 100 to become a millionaire: renting out his ROOM 🛏️ #shorts",
+    "parecido": 0.53
+   },
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.43
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "lucky charm funny",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "lucky charms funny",
+    "lucky charm boys"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "87",
+   "become",
+   "charm",
+   "himself",
+   "lucky",
+   "millionaire",
+   "renting"
+  ]
+ },
+ "ep110": {
+  "id": "ep110",
+  "fecha": "2026-12-22",
+  "titulo": "Day 88 of 100 to become a millionaire: a HIDE AND SEEK champion for hire 🙈",
+  "angulo": "nobody finds him, not even to pay him",
+  "propios": [
+   {
+    "video": "TONI_EN/0ZmLRDJOmgI",
+    "titulo": "Day 68 of 100 to become a millionaire: a GINGERBREAD HOUSE builder for hire 🏠",
+    "parecido": 0.5
+   },
+   {
+    "video": "TONI_EN/Nq8XqnRb6sA",
+    "titulo": "Day 65 of 100 to become a millionaire: a SNOWBALL FIGHT mercenary for hire ☃️",
+    "parecido": 0.5
+   },
+   {
+    "video": "ep083",
+    "titulo": "Day 65 of 100 to become a millionaire: a SNOWBALL FIGHT mercenary for hire ☃️",
+    "parecido": 0.5
+   },
+   {
+    "video": "ep086",
+    "titulo": "Day 68 of 100 to become a millionaire: a GINGERBREAD HOUSE builder for hire 🏠",
+    "parecido": 0.5
+   },
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.43
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "hide and seek funny",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "hide and seek funny",
+    "hide and seek funny moments",
+    "hide and seek funnymike",
+    "hide and seek funny video",
+    "hide and seek funny game",
+    "hide and seek funny skit",
+    "hide and seek funny song",
+    "hide and seek funny moments roblox",
+    "hide and seek funny moments ink game",
+    "hide and seek funny moments real life"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "88",
+   "become",
+   "champion",
+   "hide",
+   "hire",
+   "millionaire",
+   "seek"
+  ]
+ },
+ "ep111": {
+  "id": "ep111",
+  "fecha": "2026-12-22",
+  "titulo": "Day 88 of 100 to become a millionaire: a TOOTH FAIRY assistant with bad knees 🦷",
+  "angulo": "takes the wrong tooth jar",
+  "propios": [
+   {
+    "video": "TONI_EN/JXa0A__S6XY",
+    "titulo": "Day 64 of 100 to become a millionaire: selling SNOW from the park in jars ❄️",
+    "parecido": 0.4
+   },
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.4
+   },
+   {
+    "video": "TONI_EN/m6JbAo-FT-4",
+    "titulo": "Day 21 of 100 to become a millionaire: a GYM with no weights 🏋️",
+    "parecido": 0.4
+   },
+   {
+    "video": "TONI_EN/9cMlFFTpmhA",
+    "titulo": "Day 20 of 100 to become a millionaire: his SNORES as ASMR 😴",
+    "parecido": 0.4
+   },
+   {
+    "video": "TONI_EN/3w_P336AlDI",
+    "titulo": "Day 15 of 100 to become a millionaire: BABYSITTING 👶 #shorts",
+    "parecido": 0.4
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "tooth fairy funny",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "tooth fairy funny",
+    "tooth fairy funny scene",
+    "tooth fairy funny moments",
+    "tooth fairy meme",
+    "funny tooth fairy videos",
+    "tooth fairy movie funny scenes",
+    "tooth fairy 2 funny scenes",
+    "peppa pig tooth fairy funny"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "88",
+   "assistant",
+   "bad",
+   "become",
+   "fairy",
+   "kne",
+   "millionaire",
+   "tooth"
+  ]
+ },
+ "his034": {
+  "id": "his034",
+  "fecha": "2026-12-22",
+  "titulo": "You Woke Up in Your Dad's Body. He Hasn't Spoken to You in Six Years.",
+  "angulo": "you live his days and find why he went silent",
+  "propios": [
+   {
+    "video": "TONI_ES/kvV2ELQEqfc",
+    "titulo": "My Dad Hasn't Said My Name in 12 Years. He Said It Every Night 🌉",
+    "parecido": 0.4
+   },
+   {
+    "video": "his012_s6_en",
+    "titulo": "My Dad Hasn't Said My Name in 12 Years. He Said It Every Night 🌉",
+    "parecido": 0.4
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "swapped bodies with my dad story",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "i swapped bodies with my dad"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "body",
+   "dad",
+   "hasn",
+   "six",
+   "spoken",
+   "woke",
+   "year"
+  ]
+ },
+ "his035": {
+  "id": "his035",
+  "fecha": "2026-12-22",
+  "titulo": "Every Phone on Earth Rang at 3:07 AM. Yours Was the Only One Calling.",
+  "angulo": "the call that woke the world came from your number",
+  "propios": [
+   {
+    "video": "TONI_ES/OOsqQ_-ERFo",
+    "titulo": "Every Night at 3:07 AM the World Resets. Only You Remember.",
+    "parecido": 0.44
+   },
+   {
+    "video": "his007_en",
+    "titulo": "Every Night at 3:07 AM the World Resets. Only You Remember.",
+    "parecido": 0.44
+   },
+   {
+    "video": "TONI_ES/NmnLqGUJpzo",
+    "titulo": "Every screen on Earth shows a countdown. Except yours (Part 3) ⏳",
+    "parecido": 0.42
+   },
+   {
+    "video": "his006",
+    "titulo": "Every screen on Earth shows a countdown. Except yours (Part 3) ⏳",
+    "parecido": 0.42
+   },
+   {
+    "video": "his006",
+    "titulo": "Every screen on Earth shows a countdown. Except yours (Part 3) ⏳",
+    "parecido": 0.42
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "every phone rang at the same time story",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": []
+  },
+  "veredicto": "unico",
+  "firma": [
+   "07",
+   "3",
+   "calling",
+   "earth",
+   "every",
+   "one",
+   "only",
+   "phone",
+   "rang",
+   "your"
+  ]
+ },
+ "his036": {
+  "id": "his036",
+  "fecha": "2026-12-22",
+  "titulo": "Every Door in the City Opened at Midnight. Yours Locked.",
+  "angulo": "the city is let out, you are kept in",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "every door opened at midnight story",
+    "resultados": 25,
+    "casi_iguales": 13,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "At Midnight, Every Prison Door Opened",
+      "vistas": 1901,
+      "fecha": "2026-12-13",
+      "canal": "Word0flifemedia"
+     },
+     {
+      "titulo": "At Midnight, Every Cell Door Opened—But Nobody Ran",
+      "vistas": 1866,
+      "fecha": "2026-12-16",
+      "canal": "All judged the same"
+     },
+     {
+      "titulo": "At Midnight, Every Prison Door Opened—But Nobody Escaped",
+      "vistas": 1559,
+      "fecha": "2026-12-17",
+      "canal": "Marvin Turner"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "en: 13 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "en": [
+    "every door entity"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "city",
+   "door",
+   "every",
+   "locked",
+   "midnight",
+   "opened",
+   "your"
   ]
  }
 }
