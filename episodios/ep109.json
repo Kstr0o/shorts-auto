@@ -1,0 +1,304 @@
+{
+ "n": 109,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "animado",
+ "titulo_fijo": {
+  "en": "DAY 87: HUMAN LUCKY CHARM"
+ },
+ "titulo": {
+  "en": "Day 87 of 100 to become a millionaire: renting himself as a LUCKY CHARM 🍀"
+ },
+ "descripcion": {
+  "en": "Toni is up $478. Day 87: he rents himself as a lucky charm. He is the unluckiest man in the city.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "lucky charm",
+   "bad luck"
+  ]
+ },
+ "originalidad": "He brings such bad luck to one team that the other team pays him to stay where he is.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 60
+ },
+ "escenas": [
+  {
+   "fondo": "rayos",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🍀 LUCKY"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 87. Toni rents himself as a lucky charm. Fifty dollars a game."
+   },
+   "destacar": {
+    "en": [
+     "lucky",
+     "game."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$50"
+     },
+     "etiqueta": {
+      "en": "TEAM RED"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Team Red pays him. They've won nine in a row. He sits on their bench."
+   },
+   "destacar": {
+    "en": [
+     "nine",
+     "bench."
+    ]
+   }
+  },
+  {
+   "fondo": "rayos_rojo",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "arriba",
+     "x": 300,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "0 - 6"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Minute ten. They're losing six to zero. The goalkeeper trips on Toni."
+   },
+   "destacar": {
+    "en": [
+     "six",
+     "trips"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 300,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🍀❌"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "Team Red wants him out. Toni gives the money back."
+   },
+   "destacar": {
+    "en": [
+     "out.",
+     "back."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "💵➡️🍀"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Then Team Blue walks over. \"We'll pay double. Stay there.\""
+   },
+   "destacar": {
+    "en": [
+     "Blue",
+     "Stay"
+    ]
+   }
+  },
+  {
+   "fondo": "rayos",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$50"
+     },
+     "etiqueta": {
+      "en": "DEAL MADE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "They settle on fifty. Final score: fourteen to zero."
+   },
+   "destacar": {
+    "en": [
+     "fifty.",
+     "fourteen"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$528"
+     },
+     "etiqueta": {
+      "en": "DAY 87 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Toni is up five hundred twenty eight. He finally feels lucky."
+   },
+   "destacar": {
+    "en": [
+     "twenty",
+     "lucky."
+    ]
+   }
+  }
+ ]
+}

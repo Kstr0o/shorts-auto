@@ -1,0 +1,282 @@
+{
+ "n": 108,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "calma",
+ "titulo_fijo": {
+  "en": "DAY 86: STATUE WITH AN ITCHY NOSE"
+ },
+ "titulo": {
+  "en": "Day 86 of 100 to become a millionaire: a HUMAN STATUE with an itchy nose 🗿"
+ },
+ "descripcion": {
+  "en": "Toni is up $456. Day 86: silver paint, a hat for coins, and the itchiest nose in the city.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "human statue",
+   "street performer"
+  ]
+ },
+ "originalidad": "A pigeon builds a nest on him and he becomes the most famous statue on the square.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 60
+ },
+ "escenas": [
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "cruzado",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🗿🎩"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 86. Toni paints himself silver. He is a statue. Tips in the hat."
+   },
+   "destacar": {
+    "en": [
+     "silver.",
+     "statue."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🗿 = 🧍"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "The rule is simple. Don't move. People put coins if you don't move."
+   },
+   "destacar": {
+    "en": [
+     "simple.",
+     "move."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "cruzado",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "👃🔥"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Minute one. His nose itches. Not a little. Biblically."
+   },
+   "destacar": {
+    "en": [
+     "itches.",
+     "Biblically."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "cruzado",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🐦➡️🗿"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "Then a pigeon lands on his head. It looks around. It likes it."
+   },
+   "destacar": {
+    "en": [
+     "pigeon",
+     "around."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "sorpresa",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "cruzado",
+     "x": 300,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🐦🪹🥚"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Hour three. It brought sticks. It's building a house."
+   },
+   "destacar": {
+    "en": [
+     "sticks.",
+     "house."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "cruzado",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$22"
+     },
+     "etiqueta": {
+      "en": "IN THE HAT"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "A crowd takes photos. The hat fills up. The pigeon takes a coin."
+   },
+   "destacar": {
+    "en": [
+     "photos.",
+     "coin."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "cruzado",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$478"
+     },
+     "etiqueta": {
+      "en": "DAY 86 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Toni is up four hundred seventy eight. He goes home slowly. There's an egg."
+   },
+   "destacar": {
+    "en": [
+     "seventy",
+     "slowly."
+    ]
+   }
+  }
+ ]
+}

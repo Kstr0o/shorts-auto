@@ -1,0 +1,2485 @@
+{
+ "id": "his034_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "partes": true,
+ "reparto": {
+  "DAD": {
+   "color": "#4a6a8a",
+   "halo": "#7fc8ff",
+   "pelo": "corto",
+   "peloColor": "#9a9aa0",
+   "barba": "#9a9aa0",
+   "k": 1.08
+  },
+  "ROBIN": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e",
+   "pelo": "corto",
+   "peloColor": "#3a2418"
+  },
+  "LIN": {
+   "color": "#f0f0f4",
+   "halo": "#7dffb0",
+   "pelo": "coleta",
+   "peloColor": "#1a1a22",
+   "gafas": "#2a2a30"
+  },
+  "ROSA": {
+   "color": "#c0506a",
+   "halo": "#ffc7a6",
+   "pelo": "mono",
+   "peloColor": "#c8c8cc",
+   "delantal": "#e8d8b0"
+  },
+  "MAN": {
+   "color": "#6a5a4a",
+   "halo": "#ffffff",
+   "pelo": "gorra",
+   "peloColor": "#2a4a8a"
+  },
+  "KID": {
+   "color": "#37c8b4",
+   "halo": "#ffd27a",
+   "pelo": "rizos",
+   "peloColor": "#3a2418",
+   "k": 0.72
+  }
+ },
+ "titulo": "You Woke Up in Your Dad's Body. He Hasn't Spoken to You in Six Years.",
+ "descripcion": "You wake up in the body of the father who went silent six years ago. By the second day, you find out it was never silence.\n\nAn original animated story in 4 parts. Fiction.\n\n#story #animation",
+ "tags": [
+  "body swap story",
+  "dad story",
+  "animated story",
+  "story time",
+  "emotional story"
+ ],
+ "paquete": {
+  "titulo": "You Woke Up in Your Dad's Body. He Hasn't Spoken to You in Six Years.",
+  "miniatura": "an old man at a mirror with your face as the reflection, phone at 1%; text: 6 YEARS OF SILENCE"
+ },
+ "promesa": "By the end of this, you'll know why he stopped talking to you, and what he was trying to say every Sunday for six years.",
+ "originalidad": "A body swap where the punishment is not the old body but its broken speech, and an open phone call works as the countdown.",
+ "gancho": {
+  "formula": "a-ti",
+  "nota": 0,
+  "descartados": [
+   "Your father calls you every Sunday and never says a word.",
+   "The spam number that never talks is your dad."
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "It's three minutes to midnight, and you are standing in your father's kitchen. In your father's body.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "puerta",
+     "pose": "telefono",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "11:57 p.m."
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:DAD"
+    }
+   ],
+   "capitulo": "The open call"
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "On the phone, your own voice is crying.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "puerta",
+     "pose": "telefono",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:DAD"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "The battery is at one percent. You have to say one thing before it dies. And your mouth does not work.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "miedo",
+     "objeto": "movil"
+    }
+   ],
+   "etiquetas": [
+    "Battery 1%"
+   ],
+   "simbolo": "!",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:DAD"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "amanecer",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Two days earlier, you open your eyes in the wrong bed.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "transicion": "rebobinar",
+   "panel": {
+    "titulo": "NIGHT",
+    "de": 3,
+    "a": 1,
+    "insignia": "Two days earlier"
+   }
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "amanecer",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "The ceiling is wrong. The blanket smells of machine oil. And your hands are old.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "simbolo": "?"
+  },
+  {
+   "sitio": "bano",
+   "hora": "amanecer",
+   "animo": "terror",
+   "dia": 1,
+   "texto": "You run to the mirror. And your father looks back at you.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "lavabo",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "espejo"
+    }
+   ]
+  },
+  {
+   "sitio": "bano",
+   "hora": "amanecer",
+   "animo": "terror",
+   "dia": 1,
+   "texto": "Your father. The man who hasn't said one word to you in six years.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "espejo",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "6 years of silence"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "bano",
+   "hora": "amanecer",
+   "animo": "terror",
+   "dia": 1,
+   "texto": "You try to scream. And what comes out is: Tuesday.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "lavabo",
+     "pose": "arriba",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "espejo"
+    }
+   ]
+  },
+  {
+   "sitio": "bano",
+   "hora": "amanecer",
+   "animo": "terror",
+   "dia": 1,
+   "texto": "Just that. Tuesday. You try your own name. Tuesday.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "lavabo",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "simbolo": "?",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "empeno",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 1,
+   "texto": "You know why he went quiet. You were there. He had a repair shop, and he wanted you to keep it.",
+   "quien": [
+    {
+     "id": "ROBIN",
+     "en": "cliente",
+     "pose": "senalar",
+     "e": "serio"
+    },
+    {
+     "id": "DAD",
+     "en": "dueno",
+     "pose": "cruzado",
+     "e": "serio"
+    }
+   ],
+   "transicion": "barrido",
+   "etiquetas": [
+    "Six years ago"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:ROBIN"
+    }
+   ]
+  },
+  {
+   "sitio": "empeno",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 1,
+   "texto": "You wanted the city. You both shouted. And at the door you said: don't ever call me again.",
+   "quien": [
+    {
+     "id": "ROBIN",
+     "en": "cliente",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "DAD",
+     "en": "dueno",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:ROBIN"
+    }
+   ]
+  },
+  {
+   "sitio": "empeno",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 1,
+   "texto": "And he never did.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "dueno",
+     "pose": "quieto",
+     "e": "triste",
+     "objeto": "telefono"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "So you walk through his house, in his slippers. And there are labels on everything. Door. Cup. Lamp.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "transicion": "barrido",
+   "etiquetas": [
+    "DOOR",
+    "CUP",
+    "LAMP"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:DAD"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "He's losing his mind, you think. He's alone in here, losing his mind, and nobody told you.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "silla1",
+     "pose": "pensar",
+     "e": "miedo",
+     "objeto": "papel"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:DAD"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Then you see the calendar. Every single Sunday has a red circle. And inside each circle, your name.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "silla1",
+     "pose": "senalar",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Every Sunday: ROBIN"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "Then you hear it. Something is buzzing downstairs, in the workshop.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "escalera",
+     "pose": "quieto",
+     "e": "preocupado",
+     "objeto": "linterna"
+    }
+   ],
+   "luz": "parpadeo"
+  },
+  {
+   "sitio": "sotano",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "His phone is on the floor. The screen is lit. There's a call open.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo",
+     "objeto": "movil"
+    }
+   ],
+   "sfx": "ding",
+   "anillo": true
+  },
+  {
+   "sitio": "sotano",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "It's been connected for fourteen hours. And the name on the screen is yours.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "movil",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Connected: 14 hours",
+    "ROBIN"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "Last night. Sunday, six o'clock. That unknown number that calls you every week and never says a word.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "cajas",
+     "pose": "pensar",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "idea",
+   "planos": [
+    {
+     "cam": "cajas"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "You always hang up. But last night you'd had enough. You said: say something, or never call me again.",
+   "quien": [
+    {
+     "id": "ROBIN",
+     "en": "mesa",
+     "pose": "telefono",
+     "e": "serio"
+    }
+   ],
+   "transicion": "flash",
+   "etiquetas": [
+    "Sunday 6:00 p.m."
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:ROBIN"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "And you heard somebody breathe in. And then you woke up here.",
+   "quien": [
+    {
+     "id": "ROBIN",
+     "en": "mesa",
+     "pose": "quieto",
+     "e": "miedo",
+     "objeto": "movil"
+    }
+   ],
+   "silencio": true,
+   "luz": "relampago"
+  },
+  {
+   "sitio": "sotano",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "You press the red button. Nothing. You plug it in. It doesn't charge.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "movil",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Hang up: no",
+    "Charge: no"
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "Seventy-one percent. And going down.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo",
+     "objeto": "movil"
+    }
+   ],
+   "panel": {
+    "titulo": "BATTERY",
+    "de": 100,
+    "a": 71,
+    "insignia": "Going down"
+   }
+  },
+  {
+   "sitio": "sotano",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "You put it to your ear. Far away, you can hear a room. Your room. Somebody is walking around in it.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "telefono",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cajas"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "alerta",
+   "dia": 1,
+   "texto": "And then the doorbell rings.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "puerta",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "simbolo": "!"
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "alerta",
+   "dia": 1,
+   "texto": "It's a woman with a folder. Good morning, Frank, she says. New week.",
+   "quien": [
+    {
+     "id": "LIN",
+     "en": "puerta",
+     "pose": "saludar",
+     "e": "feliz",
+     "objeto": "bolsa"
+    },
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "alerta",
+   "dia": 1,
+   "texto": "Shall we try to say Robin again today?",
+   "quien": [
+    {
+     "id": "LIN",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:LIN"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ]
+  },
+  {
+   "sitio": "consulta",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "You're in your father's body, and a stranger is teaching you to say your own name.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "paciente",
+     "pose": "sentado",
+     "e": "preocupado"
+    },
+    {
+     "id": "LIN",
+     "en": "medico",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ],
+   "capitulo": "Two million people"
+  },
+  {
+   "sitio": "consulta",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "She holds up a picture of a cup. You know it's a cup. You've known for thirty years.",
+   "quien": [
+    {
+     "id": "LIN",
+     "en": "medico",
+     "pose": "senalar",
+     "e": "normal",
+     "objeto": "tarjeta"
+    },
+    {
+     "id": "DAD",
+     "en": "paciente",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "CUP"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "consulta",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "You open your mouth. Tuesday, you say.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "paciente",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:DAD"
+    }
+   ]
+  },
+  {
+   "sitio": "consulta",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "It's in there, Frank, she says. It's all in there. It's just the door that's stuck.",
+   "quien": [
+    {
+     "id": "LIN",
+     "en": "medico",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "DAD",
+     "en": "paciente",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:LIN"
+    }
+   ]
+  },
+  {
+   "sitio": "consulta",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Then she gives you a card from his own wallet. It says: I have aphasia. I know what I want to say. Please give me time.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "paciente",
+     "pose": "sentado",
+     "e": "preocupado",
+     "objeto": "tarjeta"
+    }
+   ],
+   "etiquetas": [
+    "I HAVE APHASIA"
+   ],
+   "anillo": true,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "frio",
+   "dia": 1,
+   "texto": "It's real. Around two million Americans live with it. Most often it comes after a stroke. It takes your words, and it leaves you behind them.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "cama",
+     "pose": "caido",
+     "e": "triste"
+    }
+   ],
+   "transicion": "barrido",
+   "etiquetas": [
+    "2 million in the U.S."
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:DAD"
+    }
+   ]
+  },
+  {
+   "sitio": "consulta",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 1,
+   "texto": "A stroke. Nobody told you he'd had a stroke.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "paciente",
+     "pose": "sentado",
+     "e": "miedo"
+    },
+    {
+     "id": "LIN",
+     "en": "medico",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "supermercado",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "So on day two, you live his day. You go to buy bread. The cashier asks if you want a bag.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "carro",
+     "pose": "quieto",
+     "e": "preocupado"
+    },
+    {
+     "id": "MAN",
+     "en": "cajera",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ]
+  },
+  {
+   "sitio": "supermercado",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "You want to say no, thank you. You say Tuesday. Behind you, somebody laughs.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "caja",
+     "pose": "arriba",
+     "e": "preocupado"
+    },
+    {
+     "id": "MAN",
+     "en": "cajera",
+     "pose": "cruzado",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Tuesday"
+   ]
+  },
+  {
+   "sitio": "supermercado",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "He says it again, louder. As if you were deaf. Then slower. As if you were a child.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "cajera",
+     "pose": "senalar",
+     "e": "serio"
+    },
+    {
+     "id": "DAD",
+     "en": "caja",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:MAN"
+    }
+   ]
+  },
+  {
+   "sitio": "autobus",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 2,
+   "texto": "On the bus, a man asks you for the time. You show him your watch. He thinks you're being rude.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "asiento",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "MAN",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "clima": "tormenta",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:DAD"
+    }
+   ]
+  },
+  {
+   "sitio": "parque",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 2,
+   "texto": "By five in the afternoon, people have finished your sentence twenty-three times. They got it right once.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "banco",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "panel": {
+    "titulo": "INTERRUPTED",
+    "de": 0,
+    "a": 23,
+    "insignia": "In one day"
+   },
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:DAD"
+    }
+   ]
+  },
+  {
+   "sitio": "parque",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 2,
+   "texto": "You've done this for one day. He's done it for six years. By himself.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "banco",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "simbolo": "corazon",
+   "planos": [
+    {
+     "cam": "cara:DAD"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "That night, you look for the hospital papers. They're in a drawer, under the batteries.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "serio",
+     "objeto": "carta"
+    }
+   ],
+   "transicion": "barrido",
+   "luz": "velas"
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "And you read the date. The ninth of March.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "silla1",
+     "pose": "quieto",
+     "e": "miedo",
+     "objeto": "carta"
+    }
+   ],
+   "etiquetas": [
+    "March 9"
+   ]
+  },
+  {
+   "sitio": "empeno",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 2,
+   "texto": "The ninth of March is the night you slammed the door.",
+   "quien": [
+    {
+     "id": "ROBIN",
+     "en": "cliente",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "DAD",
+     "en": "dueno",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "transicion": "flash"
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "frio",
+   "dia": 2,
+   "texto": "In a stroke like his, the brain loses almost two million neurons every minute. The paper says he was found after four hours.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "luz": "sirena",
+   "etiquetas": [
+    "1.9 million neurons a minute"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "Four hours. Where was his phone? Why didn't he call anybody?",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "silla1",
+     "pose": "pensar",
+     "e": "miedo",
+     "objeto": "movil"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "You look at the screen. Forty-eight percent. And behind the open call, you can still scroll his history.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "silla1",
+     "pose": "movil",
+     "e": "miedo"
+    }
+   ],
+   "panel": {
+    "titulo": "BATTERY",
+    "de": 71,
+    "a": 48,
+    "insignia": "Second night"
+   },
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:DAD"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "You go back. Six years back. The ninth of March. Nine forty-two at night.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "silla1",
+     "pose": "movil",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "March 9 - 9:42 p.m."
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "He did call somebody.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "silla1",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 2,
+   "texto": "You remember it. You were on the platform. You saw his name on the screen.",
+   "quien": [
+    {
+     "id": "ROBIN",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "serio",
+     "objeto": "movil"
+    }
+   ],
+   "transicion": "flash",
+   "etiquetas": [
+    "Declined"
+   ]
+  },
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 2,
+   "texto": "And you pressed decline.",
+   "quien": [
+    {
+     "id": "ROBIN",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 2,
+   "texto": "You're in your father's body, and you've just found out what the last thing he ever tried to say was.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "luz": "foco",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:DAD"
+    }
+   ],
+   "capitulo": "Three hundred and twelve"
+  },
+  {
+   "sitio": "cocina",
+   "hora": "amanecer",
+   "animo": "calido",
+   "dia": 3,
+   "texto": "On day three, the neighbor comes in with soup. Rosa. She has a key. She has had one for six years.",
+   "quien": [
+    {
+     "id": "ROSA",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "preocupado",
+     "objeto": "taza"
+    },
+    {
+     "id": "DAD",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:ROSA"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "amanecer",
+   "animo": "calido",
+   "dia": 3,
+   "texto": "I found you on that floor, Frank, she says. And I still think about it. You had the phone in your hand.",
+   "quien": [
+    {
+     "id": "ROSA",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "DAD",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:ROSA"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "amanecer",
+   "animo": "calido",
+   "dia": 3,
+   "texto": "I told you to let me call your kid. And you grabbed my arm. And you said no. It's the only word you had. No.",
+   "quien": [
+    {
+     "id": "ROSA",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "serio"
+    },
+    {
+     "id": "DAD",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:ROSA"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "amanecer",
+   "animo": "calido",
+   "dia": 3,
+   "texto": "Why? Why would he say no?",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "silla1",
+     "pose": "pensar",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "He said no"
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "amanecer",
+   "animo": "calido",
+   "dia": 3,
+   "texto": "You wrote it down for me, remember? It took you all morning. She points at the fridge.",
+   "quien": [
+    {
+     "id": "ROSA",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "DAD",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "mesa"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "amanecer",
+   "animo": "calido",
+   "dia": 3,
+   "texto": "There's a yellow note there. In crooked letters. I want to say it myself.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "triste",
+     "objeto": "papel"
+    }
+   ],
+   "anillo": true,
+   "etiquetas": [
+    "I WANT TO SAY IT MYSELF"
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 3,
+   "texto": "Under his workbench there's a box. It's full of cassette tapes. And every tape has a date.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "cajas",
+     "pose": "llevar",
+     "e": "preocupado",
+     "objeto": "caja"
+    }
+   ],
+   "transicion": "barrido",
+   "clima": "polvo",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 3,
+   "texto": "You press play. It's his voice. Ruh, it says. Ruh. Ruh. Then a long breath. Then again.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "luz": "velas",
+   "sfx": "ding",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:DAD"
+    }
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 3,
+   "texto": "Tape forty. Rob. Tape ninety. Robber. He laughs at that one. Then he tries again.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "panel": {
+    "titulo": "TAPES",
+    "de": 1,
+    "a": 140,
+    "insignia": "Six years of practice"
+   }
+  },
+  {
+   "sitio": "sotano",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 3,
+   "texto": "Six years. Every night. One word. Yours.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "simbolo": "corazon",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "And then you do the math on those red circles. Fifty-two Sundays. Six years.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "tele",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "52 Sundays x 6"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "Three hundred and twelve calls. The spam number that never talks. That was him, trying.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "miedo",
+     "objeto": "telefono"
+    }
+   ],
+   "panel": {
+    "titulo": "SUNDAY CALLS",
+    "de": 0,
+    "a": 312,
+    "insignia": "Never a word"
+   }
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "Who is this? you used to say. Then you'd hang up. And he'd wait until next Sunday.",
+   "quien": [
+    {
+     "id": "ROBIN",
+     "en": "mesa1",
+     "pose": "telefono",
+     "e": "serio"
+    }
+   ],
+   "transicion": "flash",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:ROBIN"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "epico",
+   "dia": 3,
+   "texto": "You have to tell him you know. You put on his coat, and you go to the city. To your own apartment.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "acera",
+     "pose": "correr",
+     "e": "serio"
+    }
+   ],
+   "transicion": "barrido",
+   "sfx": "whoosh",
+   "trafico": false,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ]
+  },
+  {
+   "sitio": "autobus",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "Four hours by bus. Twenty percent.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "asiento",
+     "pose": "sentado",
+     "e": "preocupado",
+     "objeto": "movil"
+    }
+   ],
+   "panel": {
+    "titulo": "BATTERY",
+    "de": 48,
+    "a": 20,
+    "insignia": "Four hours by bus"
+   }
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "You knock on your own door. Your roommate opens. And looks at an old man in a wet coat.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "taquilla",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:DAD"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "Robin? he says. Robin's gone. It's been weird, honestly. Robin has not stopped talking for three days.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "fondo",
+     "pose": "quieto",
+     "e": "preocupado"
+    },
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "arriba",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Tuesday"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:MAN"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 3,
+   "texto": "To the waiter. To the mailman. To the plants. Good morning, how are you, what a beautiful word, umbrella.",
+   "quien": [
+    {
+     "id": "ROBIN",
+     "en": "barra",
+     "pose": "saludar",
+     "e": "feliz"
+    },
+    {
+     "id": "MAN",
+     "en": "camarero",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "flash",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:ROBIN"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "Your father has a voice again. And for three days, he's been using all of it.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "fondo",
+     "pose": "quieto",
+     "e": "normal"
+    },
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:DAD"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "And where is he now? The roommate points at the stairs. Took a bus this afternoon. Said: I have to go home and say it myself.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "fondo",
+     "pose": "senalar",
+     "e": "normal"
+    },
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "simbolo": "!",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:MAN"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "You're in your father's body, four hours away from him, and he's gone to find you at the same time.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "correr",
+     "e": "miedo"
+    }
+   ],
+   "clima": "lluvia",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:DAD"
+    }
+   ],
+   "capitulo": "One percent"
+  },
+  {
+   "sitio": "autobus",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "You catch the last bus back. Six percent. Nobody knows what happens when that call ends.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "asiento",
+     "pose": "sentado",
+     "e": "miedo",
+     "objeto": "movil"
+    }
+   ],
+   "panel": {
+    "titulo": "BATTERY",
+    "de": 20,
+    "a": 6,
+    "insignia": "Last bus"
+   },
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ]
+  },
+  {
+   "sitio": "autobus",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "Maybe you go back. Maybe you stay like this. Maybe one of you doesn't wake up.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "asiento",
+     "pose": "pensar",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "?",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:DAD"
+    }
+   ]
+  },
+  {
+   "sitio": "autobus",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "So you practice, all the way, with your forehead on the glass. I'm sorry. Tuesday. I'm sorry. Tuesday.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "asiento",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "ventana"
+    }
+   ],
+   "etiquetas": [
+    "Try to say it"
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "You get to the house at five to midnight. The kitchen is empty. He isn't here.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "puerta",
+     "pose": "correr",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "11:55 p.m."
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:DAD"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "And then, out of the phone, very close, somebody says: Robin?",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "miedo",
+     "objeto": "movil"
+    }
+   ],
+   "silencio": true,
+   "sfx": "ding"
+  },
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "It's your voice. He's at the bus station. His bus broke down. He's sitting there with your phone against your ear.",
+   "quien": [
+    {
+     "id": "ROBIN",
+     "en": "borde",
+     "pose": "telefono",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "11:56 p.m."
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:ROBIN"
+    }
+   ]
+  },
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "I don't know if you can hear me, he says. I had this all prepared. I practiced it for six years.",
+   "quien": [
+    {
+     "id": "ROBIN",
+     "en": "borde",
+     "pose": "telefono",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:ROBIN"
+    }
+   ]
+  },
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "I wasn't angry. I never stopped talking to you, Robin. I just stopped being able to.",
+   "quien": [
+    {
+     "id": "ROBIN",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "simbolo": "corazon",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:ROBIN"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "You press the phone so hard that it hurts.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "puerta",
+     "pose": "telefono",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:DAD"
+    }
+   ]
+  },
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "That night my arm went numb, and I knew something was wrong. I had one call. And I didn't want a doctor. I wanted to hear you.",
+   "quien": [
+    {
+     "id": "ROBIN",
+     "en": "borde",
+     "pose": "telefono",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "March 9 - 9:42 p.m."
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:ROBIN"
+    }
+   ]
+  },
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 3,
+   "texto": "And it's not your fault that you didn't pick up. That's what I needed to say. That's the whole thing. It's not your fault.",
+   "quien": [
+    {
+     "id": "ROBIN",
+     "en": "borde",
+     "pose": "telefono",
+     "e": "triste"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:ROBIN"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "One percent. You open your mouth. Tuesday, you say. Tuesday. Tuesday.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "miedo",
+     "objeto": "movil"
+    }
+   ],
+   "panel": {
+    "titulo": "BATTERY",
+    "de": 6,
+    "a": 1,
+    "insignia": "11:57 p.m."
+   }
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "He's going to think nobody was there. He's going to think you hung up again.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "silla1",
+     "pose": "caido",
+     "e": "triste"
+    }
+   ],
+   "luz": "parpadeo"
+  },
+  {
+   "sitio": "consulta",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 3,
+   "texto": "And then you remember the therapist, on the first day. When the words won't come, Frank, don't push the door. Use the window.",
+   "quien": [
+    {
+     "id": "LIN",
+     "en": "medico",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "DAD",
+     "en": "paciente",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "transicion": "flash",
+   "simbolo": "idea",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ]
+  },
+  {
+   "sitio": "clase",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 3,
+   "texto": "It's true. Many people who can't say a sentence can still sing it. Music takes another road through the brain.",
+   "quien": [
+    {
+     "id": "LIN",
+     "en": "profe",
+     "pose": "arriba",
+     "e": "feliz"
+    },
+    {
+     "id": "DAD",
+     "en": "pupitre",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Speech: left side",
+    "Melody: mostly right"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:LIN"
+    }
+   ]
+  },
+  {
+   "sitio": "empeno",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 3,
+   "texto": "And there was a song. He made it up, when you were five, while he was fixing radios.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "dueno",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "KID",
+     "en": "cliente",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "flash",
+   "luz": "velas",
+   "simbolo": "musica",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 3,
+   "texto": "So you don't say it. You sing it. Turn it low. Turn it slow.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "puerta",
+     "pose": "telefono",
+     "e": "triste"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:DAD"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 3,
+   "texto": "Every word. Every word comes out. Somebody's home on the radio.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "puerta",
+     "pose": "telefono",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Turn it low",
+    "Turn it slow"
+   ],
+   "simbolo": "musica"
+  },
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 3,
+   "texto": "On the other end, your own voice stops breathing. And then, very quietly, it sings the next line.",
+   "quien": [
+    {
+     "id": "ROBIN",
+     "en": "borde",
+     "pose": "susto",
+     "e": "feliz"
+    }
+   ],
+   "anillo": true,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:ROBIN"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "frio",
+   "dia": 3,
+   "texto": "And the phone dies.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "triste",
+     "objeto": "movil"
+    }
+   ],
+   "panel": {
+    "titulo": "BATTERY",
+    "de": 1,
+    "a": 0,
+    "insignia": "Midnight"
+   },
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "metro",
+   "hora": "madrugada",
+   "animo": "sueno",
+   "dia": 4,
+   "texto": "You open your eyes on a cold bench. You look at your hands. They're yours.",
+   "quien": [
+    {
+     "id": "ROBIN",
+     "en": "borde",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "negro"
+  },
+  {
+   "sitio": "metro",
+   "hora": "madrugada",
+   "animo": "sueno",
+   "dia": 4,
+   "texto": "I'm sorry, you say, out loud, to nobody. And it works.",
+   "quien": [
+    {
+     "id": "ROBIN",
+     "en": "borde",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "amanecer",
+   "animo": "epico",
+   "dia": 4,
+   "texto": "It's nine miles to the house. You don't wait for a bus.",
+   "quien": [
+    {
+     "id": "ROBIN",
+     "en": "acera",
+     "pose": "correr",
+     "e": "feliz"
+    }
+   ],
+   "trafico": false,
+   "etiquetas": [
+    "9 miles"
+   ]
+  },
+  {
+   "sitio": "granja",
+   "hora": "amanecer",
+   "animo": "calido",
+   "dia": 4,
+   "texto": "You run through the fields with the sun coming up, and you're so out of breath you can't even think of what to say.",
+   "quien": [
+    {
+     "id": "ROBIN",
+     "en": "camino",
+     "pose": "correr",
+     "e": "feliz"
+    }
+   ],
+   "clima": "niebla",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:ROBIN"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "amanecer",
+   "animo": "calido",
+   "dia": 4,
+   "texto": "He opens the door. He looks at you. He opens his mouth.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "ROBIN",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "silencio": true,
+   "transicion": "barrido"
+  },
+  {
+   "sitio": "salon",
+   "hora": "amanecer",
+   "animo": "calido",
+   "dia": 4,
+   "texto": "And nothing comes out.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "ROBIN",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "amanecer",
+   "animo": "calido",
+   "dia": 4,
+   "texto": "So you start the song. And he finishes it.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "ROBIN",
+     "en": "puerta",
+     "pose": "abrazo",
+     "e": "feliz"
+    }
+   ],
+   "simbolo": "musica"
+  },
+  {
+   "sitio": "oficina",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 4,
+   "texto": "Now the phone rings every Sunday at six. You always pick up. And nobody says a word.",
+   "quien": [
+    {
+     "id": "ROBIN",
+     "en": "mesa",
+     "pose": "telefono",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Sunday 6:00 p.m."
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:ROBIN"
+    }
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 4,
+   "texto": "Your father still hasn't spoken to you in six years. He sings.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "telefono",
+     "e": "feliz"
+    }
+   ],
+   "luz": "velas",
+   "planos": [
+    {
+     "cam": "cara:DAD"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "id": "his035_s1_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "NIGHT",
+ "formato": "vertical",
+ "titulo": "Every Phone on Earth Rang. It Was My Voice 📱",
+ "descripcion": "You slept through the call that woke the whole planet. You made it.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "every phone rang story",
+  "mystery story",
+  "animated story"
+ ],
+ "originalidad": "The call log shows one outgoing call to everyone.",
+ "gancho": {
+  "formula": "a-ti",
+  "nota": 0
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#3aa0e8",
+   "halo": "#ff7a2e",
+   "pelo": "corto",
+   "peloColor": "#2a1c18"
+  },
+  "ANA": {
+   "color": "#e85a7a",
+   "halo": "#ffc7a6",
+   "pelo": "rizos",
+   "peloColor": "#2a1c18"
+  },
+  "RUTH": {
+   "color": "#7a5a9a",
+   "halo": "#c7a6ff",
+   "pelo": "mono",
+   "peloColor": "#e8e8ec",
+   "gafas": "#5a3a2a"
+  },
+  "AGENT": {
+   "color": "#23262e",
+   "halo": "#ff3d2e",
+   "pelo": "corto",
+   "peloColor": "#111116",
+   "corbata": "#8a1f1f",
+   "k": 1.08
+  },
+  "NURSE": {
+   "color": "#5ac0b0",
+   "halo": "#ffffff",
+   "pelo": "coleta",
+   "peloColor": "#8a4a20"
+  },
+  "MAN": {
+   "color": "#8a7a4a",
+   "halo": "#ffffff",
+   "pelo": "gorra",
+   "peloColor": "#3a5a3a"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Every phone on Earth rang last night. Except yours.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "sfx": "ding",
+   "simbolo": "!",
+   "anillo": true
+  },
+  {
+   "sitio": "tienda",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Phones that were off. Phones with no battery. Even a toy phone.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "caja",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "No battery",
+    "No line"
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "madrugada",
+   "animo": "calido",
+   "dia": 1,
+   "texto": "And everybody heard the same voice, telling them the one thing they needed to hear.",
+   "quien": [
+    {
+     "id": "NURSE",
+     "en": "silla",
+     "pose": "telefono",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "11 seconds"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "call_center",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "You get to work and you say good morning. And everybody turns around.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pasillo",
+     "pose": "quieto",
+     "e": "preocupado"
+    },
+    {
+     "id": "NURSE",
+     "en": "puesto2",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "bano",
+   "hora": "dia",
+   "animo": "terror",
+   "dia": 1,
+   "texto": "You check your phone. One outgoing call. Eleven seconds.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "lavabo",
+     "pose": "movil",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Outgoing: 4:12 a.m."
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "bano",
+   "hora": "dia",
+   "animo": "terror",
+   "dia": 1,
+   "texto": "And where the number should be, it says: everyone.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "espejo",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "espejo"
+    }
+   ]
+  }
+ ]
+}

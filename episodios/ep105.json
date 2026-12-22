@@ -1,0 +1,282 @@
+{
+ "n": 105,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "tension",
+ "titulo_fijo": {
+  "en": "DAY 83: SANDWICH BODYGUARD"
+ },
+ "titulo": {
+  "en": "Day 83 of 100 to become a millionaire: a BODYGUARD for a sandwich 🥪"
+ },
+ "descripcion": {
+  "en": "Toni is up $291. Day 83: a seagull keeps stealing a kid's lunch. Toni wears a suit for this.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "bodyguard",
+   "seagull"
+  ]
+ },
+ "originalidad": "A serious bodyguard story where the client is a sandwich and the enemy is one seagull.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 60
+ },
+ "escenas": [
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "cruzado",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🥪🕶️"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 83. Toni is a bodyguard. He protects a sandwich."
+   },
+   "destacar": {
+    "en": [
+     "bodyguard.",
+     "sandwich."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "triste",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$5"
+     },
+     "etiqueta": {
+      "en": "PER LUNCH"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "A kid pays him five dollars. A seagull steals his lunch. Every day."
+   },
+   "destacar": {
+    "en": [
+     "seagull",
+     "day."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "👀⬆️"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Toni checks the roof. He checks the trees. He talks into his sleeve."
+   },
+   "destacar": {
+    "en": [
+     "trees.",
+     "sleeve."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "señala",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🐦"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "Then he sees it. One seagull. It's looking right at him."
+   },
+   "destacar": {
+    "en": [
+     "seagull.",
+     "him."
+    ]
+   }
+  },
+  {
+   "fondo": "rayos_rojo",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "enfadado",
+     "pose": "arriba",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🐦💥🕶️"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "It takes his sunglasses. Then his shoe. Then the sandwich."
+   },
+   "destacar": {
+    "en": [
+     "sunglasses.",
+     "sandwich."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "enfadado",
+     "pose": "cruzado",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$5"
+     },
+     "etiqueta": {
+      "en": "REFUND"
+     },
+     "color": "#e63946",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "The kid wants a refund. The seagull wants dessert."
+   },
+   "destacar": {
+    "en": [
+     "refund.",
+     "dessert."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$286"
+     },
+     "etiqueta": {
+      "en": "DAY 83 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Toni is up two hundred eighty six. Tomorrow he hires the seagull."
+   },
+   "destacar": {
+    "en": [
+     "eighty",
+     "seagull."
+    ]
+   }
+  }
+ ]
+}

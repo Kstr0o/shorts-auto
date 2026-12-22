@@ -98,6 +98,15 @@ def stag(x, y, s, c=A, n=23):
 def tag(wx, wy, s, c=A, n=23, dx=0, dy=0): x, y = screen(wx, wy); stag(x + dx, y + dy, s, c, n)
 def title(s, yellow=False, big=False): stxt(270, 89, s, 44 if big else 39, Y if yellow else W_, 3)
 def hook(s): stxt(270, 95, s, 46, Y, 4)
+def lista(items, t):
+    """prueba "lista que se completa": casillas vacias desde el principio; items = [(frase en que se marca, texto)]"""
+    w = 500 / len(items)
+    _D[0].rounded_rectangle([v * S for v in (14, 118, 526, 194)], 18 * S, col(K, .88))
+    for k, (i, s) in enumerate(items):
+        x = 20 + w * (k + .5); on = t >= at(i, .5)
+        _D[0].rounded_rectangle([v * S for v in (x - 15, 128, x + 15, 158)], 7 * S, '#7cd992' if on else '#1d2a4a', W_, 3 * S)
+        if on: _D[0].line([v * S for v in (x - 8, 143, x - 2, 150, x + 9, 136)], K, 4 * S, joint='curve')
+        stxt(x, 176, s if on else '?', 22, W_ if on else '#9db0ea', 2)
 def card(a, b):
     _D[0].rounded_rectangle(tuple(v * S for v in (30, 52, 510, 162)), 26 * S, K)
     stxt(270, 86, a, 28, W_, 0, 452); stxt(270, 128, b, 30, Y, 0, 452)

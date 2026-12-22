@@ -1,0 +1,180 @@
+{
+ "id": "his034_s2_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "formato": "vertical",
+ "titulo": "This Spam Number Called Me 312 Times. It Was My Dad. ☎️",
+ "descripcion": "Every Sunday, an unknown number calls and never says a word.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "body swap story",
+  "dad story",
+  "animated story"
+ ],
+ "originalidad": "A silent spam call turns out to be a father who lost his speech.",
+ "gancho": {
+  "formula": "a-ti",
+  "nota": 0
+ },
+ "reparto": {
+  "DAD": {
+   "color": "#4a6a8a",
+   "halo": "#7fc8ff",
+   "pelo": "corto",
+   "peloColor": "#9a9aa0",
+   "barba": "#9a9aa0",
+   "k": 1.08
+  },
+  "ROBIN": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e",
+   "pelo": "corto",
+   "peloColor": "#3a2418"
+  },
+  "LIN": {
+   "color": "#f0f0f4",
+   "halo": "#7dffb0",
+   "pelo": "coleta",
+   "peloColor": "#1a1a22",
+   "gafas": "#2a2a30"
+  },
+  "ROSA": {
+   "color": "#c0506a",
+   "halo": "#ffc7a6",
+   "pelo": "mono",
+   "peloColor": "#c8c8cc",
+   "delantal": "#e8d8b0"
+  },
+  "MAN": {
+   "color": "#6a5a4a",
+   "halo": "#ffffff",
+   "pelo": "gorra",
+   "peloColor": "#2a4a8a"
+  },
+  "KID": {
+   "color": "#37c8b4",
+   "halo": "#ffd27a",
+   "pelo": "rizos",
+   "peloColor": "#3a2418",
+   "k": 0.72
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "oficina",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "The same number calls you every Sunday at six, and it never says a word.",
+   "quien": [
+    {
+     "id": "ROBIN",
+     "en": "mesa",
+     "pose": "telefono",
+     "e": "serio"
+    }
+   ],
+   "sfx": "ding",
+   "simbolo": "!",
+   "anillo": true
+  },
+  {
+   "sitio": "oficina",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "Three hundred and twelve times. You always hang up.",
+   "quien": [
+    {
+     "id": "ROBIN",
+     "en": "mesa",
+     "pose": "quieto",
+     "e": "serio",
+     "objeto": "movil"
+    }
+   ],
+   "panel": {
+    "titulo": "CALLS",
+    "de": 0,
+    "a": 312,
+    "insignia": "Six years"
+   }
+  },
+  {
+   "sitio": "oficina",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "So one day you say: say something, or never call me again.",
+   "quien": [
+    {
+     "id": "ROBIN",
+     "en": "mesa",
+     "pose": "telefono",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "And you hear somebody take a breath. And try.",
+   "quien": [
+    {
+     "id": "ROBIN",
+     "en": "mesa",
+     "pose": "quieto",
+     "e": "preocupado",
+     "objeto": "movil"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:ROBIN"
+    }
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 1,
+   "texto": "It's your dad. He lost his words the night you stopped talking to him.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "telefono",
+     "e": "triste"
+    }
+   ],
+   "luz": "velas",
+   "etiquetas": [
+    "140 tapes"
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 1,
+   "texto": "And he's been practicing your name ever since. He's almost got it.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "telefono",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:DAD"
+    }
+   ]
+  }
+ ]
+}

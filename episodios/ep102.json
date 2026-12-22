@@ -1,0 +1,288 @@
+{
+ "n": 102,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "jugueton",
+ "titulo_fijo": {
+  "en": "DAY 80: WORST MOVIE EXTRA"
+ },
+ "titulo": {
+  "en": "Day 80 of 100 to become a millionaire: a MOVIE EXTRA who ruins every scene 🎬"
+ },
+ "descripcion": {
+  "en": "Toni is up $258. Day 80: a movie needs someone to lie on the floor and do nothing. He can't.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "movie extra",
+   "hiccups"
+  ]
+ },
+ "originalidad": "He plays someone knocked out cold, with the hiccups, and turns a drama into a comedy.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 60
+ },
+ "escenas": [
+  {
+   "fondo": "rayos",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🎬 EXTRA"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 80. Toni is in a movie. His role: a man on the floor. Asleep."
+   },
+   "destacar": {
+    "en": [
+     "movie.",
+     "floor."
+    ]
+   }
+  },
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$25"
+     },
+     "etiqueta": {
+      "en": "ONE DAY"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "The director says: don't move. Don't talk. Easy."
+   },
+   "destacar": {
+    "en": [
+     "move.",
+     "Easy."
+    ]
+   }
+  },
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🥤🥤"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Toni had two sodas for breakfast. Action."
+   },
+   "destacar": {
+    "en": [
+     "sodas",
+     "Action."
+    ]
+   }
+  },
+  {
+   "fondo": "rayos_rojo",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "arriba",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "HIC!"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "The actress cries over him. \"He's gone.\" And Toni goes: hic."
+   },
+   "destacar": {
+    "en": [
+     "gone.\"",
+     "hic."
+    ]
+   }
+  },
+  {
+   "fondo": "rayos_rojo",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 300,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🎬 TAKE 31"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Take two. Hic. Take nine. Hic. Take thirty one. Hic."
+   },
+   "destacar": {
+    "en": [
+     "Hic.",
+     "thirty"
+    ]
+   }
+  },
+  {
+   "fondo": "rayos",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "😂🏆"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "The director gives up. He calls it a comedy. Everybody laughs."
+   },
+   "destacar": {
+    "en": [
+     "comedy.",
+     "laughs."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$283"
+     },
+     "etiqueta": {
+      "en": "DAY 80 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Toni is up two hundred eighty three. His name is in the credits: man on floor."
+   },
+   "destacar": {
+    "en": [
+     "eighty",
+     "floor."
+    ]
+   }
+  }
+ ]
+}

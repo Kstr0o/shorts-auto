@@ -1,0 +1,171 @@
+{
+ "id": "his023_s1_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "estilo": "plano",
+ "formato": "vertical",
+ "titulo": "I Live Alone in an Empty Town. Who Made This Toast? 🍞",
+ "descripcion": "A million dollars to live alone, and every morning there's a warm plate.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "empty town story",
+  "alone for 30 days",
+  "animated story"
+ ],
+ "originalidad": "The threat in the empty town is breakfast.",
+ "gancho": {
+  "formula": "a-ti",
+  "nota": 0
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#e0a030",
+   "halo": "#ff7a2e",
+   "pelo": "corto",
+   "peloColor": "#5a3420",
+   "mochila": "#3a5a4a"
+  },
+  "MOM": {
+   "color": "#7a4a8a",
+   "halo": "#c7a6ff",
+   "pelo": "largo",
+   "peloColor": "#b8b8be"
+  },
+  "MAN": {
+   "color": "#2a3040",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#1a1a1a",
+   "corbata": "#b03030",
+   "gafas": "#1a1a1a"
+  },
+  "KID": {
+   "color": "#e0a030",
+   "halo": "#ffd27a",
+   "pelo": "rizos",
+   "peloColor": "#5a3420",
+   "k": 0.7
+  },
+  "DRIVER": {
+   "color": "#4a7a5a",
+   "halo": "#ffffff",
+   "pelo": "gorra",
+   "peloColor": "#c0392b",
+   "barba": "#5a3a2a"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "cocina",
+   "hora": "amanecer",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "You're the only person in this town. And somebody just made you breakfast.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "!",
+   "anillo": true
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "You get a million dollars to live here alone for thirty days.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "andar",
+     "e": "normal"
+    }
+   ],
+   "trafico": false,
+   "etiquetas": [
+    "30 days",
+    "1 million dollars"
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "amanecer",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "But every morning there's cinnamon toast on the table. Still warm.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla1",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "panel": {
+    "titulo": "PLATES",
+    "de": 1,
+    "a": 14,
+    "insignia": "Every morning"
+   }
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "So you hang tin cans across the door. And at five, they fall.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "callejon",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "There's a woman in the alley, holding a plate.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "fondo",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "clima": "niebla",
+   "planos": [
+    {
+     "cam": "medio:MOM"
+    }
+   ]
+  },
+  {
+   "sitio": "clase",
+   "hora": "dia",
+   "animo": "terror",
+   "dia": 2,
+   "texto": "And in the old school photo, she's standing right behind you.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pizarra",
+     "pose": "quieto",
+     "e": "miedo",
+     "objeto": "papel"
+    }
+   ],
+   "silencio": true
+  }
+ ]
+}

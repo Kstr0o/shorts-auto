@@ -1,0 +1,295 @@
+{
+ "n": 104,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "jugueton",
+ "titulo_fijo": {
+  "en": "DAY 82: TANDEM TAXI"
+ },
+ "titulo": {
+  "en": "Day 82 of 100 to become a millionaire: a TAXI on a tandem bike 🚲"
+ },
+ "descripcion": {
+  "en": "Toni is up $303. Day 82: no car, no license, one bike with two seats. It's a taxi.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "taxi",
+   "tandem bike"
+  ]
+ },
+ "originalidad": "The customer does all the pedaling and still pays the fare.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 60
+ },
+ "escenas": [
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🚲 TAXI"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 82. Toni opens a taxi. It's a bike with two seats."
+   },
+   "destacar": {
+    "en": [
+     "taxi.",
+     "two"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$30"
+     },
+     "etiqueta": {
+      "en": "BIKE RENTAL"
+     },
+     "color": "#e63946",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "The bike costs thirty a day. He sits in front. The customer sits behind."
+   },
+   "destacar": {
+    "en": [
+     "thirty",
+     "front."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🏢 DOWNTOWN"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "First customer: the banker. \"Downtown. I'm late.\""
+   },
+   "destacar": {
+    "en": [
+     "banker.",
+     "late.\""
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "preocupado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🦵💨"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "The banker starts pedaling. Toni puts his feet up."
+   },
+   "destacar": {
+    "en": [
+     "pedaling.",
+     "feet"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "⛰️⛰️"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "There is a hill. A big one. Toni says: \"Faster, please.\""
+   },
+   "destacar": {
+    "en": [
+     "big",
+     "Faster,"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$18"
+     },
+     "etiqueta": {
+      "en": "THE FARE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "They arrive. The banker can't breathe. Toni charges eighteen. Extra for the hill."
+   },
+   "destacar": {
+    "en": [
+     "breathe.",
+     "eighteen."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$291"
+     },
+     "etiqueta": {
+      "en": "DAY 82 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Toni is up two hundred ninety one. The banker wants a ride home."
+   },
+   "destacar": {
+    "en": [
+     "ninety",
+     "home."
+    ]
+   }
+  }
+ ]
+}

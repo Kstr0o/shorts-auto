@@ -1,0 +1,282 @@
+{
+ "n": 101,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "calma",
+ "titulo_fijo": {
+  "en": "DAY 79: MATTRESS TESTER"
+ },
+ "titulo": {
+  "en": "Day 79 of 100 to become a millionaire: a MATTRESS TESTER who won't wake up 🛏️"
+ },
+ "descripcion": {
+  "en": "Toni is up $218. Day 79: a store pays him to nap in the window. He is very good at it.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "mattress tester",
+   "nap job"
+  ]
+ },
+ "originalidad": "He sleeps so well in the shop window that a customer buys the bed with him in it.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 60
+ },
+ "escenas": [
+  {
+   "fondo": "rayos",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🛏️💤"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 79. A store pays Toni to sleep in the window. Forty dollars."
+   },
+   "destacar": {
+    "en": [
+     "sleep",
+     "dollars."
+    ]
+   }
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$40"
+     },
+     "etiqueta": {
+      "en": "PER NAP"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "The boss says: look comfortable. One hour. Then get up."
+   },
+   "destacar": {
+    "en": [
+     "One",
+     "up."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "💤💤💤"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Toni lies down. He's out in four seconds. A professional."
+   },
+   "destacar": {
+    "en": [
+     "seconds.",
+     "professional."
+    ]
+   }
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "⏰ HOUR 9"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "Hour nine. They ring a bell. They call a trumpet. Nothing."
+   },
+   "destacar": {
+    "en": [
+     "trumpet.",
+     "Nothing."
+    ]
+   }
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "👉🛏️"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "A lady points at the window. \"If he sleeps like that, I want that one.\""
+   },
+   "destacar": {
+    "en": [
+     "that,",
+     "that"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "sorpresa",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "señala",
+     "x": 300,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🚚🛏️😴"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "They deliver it the same night. Toni wakes up in her bedroom."
+   },
+   "destacar": {
+    "en": [
+     "wakes",
+     "bedroom."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$258"
+     },
+     "etiqueta": {
+      "en": "DAY 79 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Toni is up two hundred fifty eight. He walks home in pajamas. Great mattress."
+   },
+   "destacar": {
+    "en": [
+     "fifty",
+     "pajamas."
+    ]
+   }
+  }
+ ]
+}

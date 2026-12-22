@@ -1,0 +1,2448 @@
+{
+ "id": "his016_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "estilo": "plano",
+ "partes": true,
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "SAM": {
+   "color": "#e8a33a",
+   "halo": "#ffd27a",
+   "pelo": "gorra",
+   "peloColor": "#c0392b",
+   "k": 0.8
+  },
+  "NORA": {
+   "color": "#8a4fd8",
+   "halo": "#c7a6ff",
+   "pelo": "largo",
+   "peloColor": "#2a1a2a"
+  },
+  "DAD": {
+   "color": "#4a6a8a",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#8a8a90",
+   "barba": "#8a8a90",
+   "k": 1.1
+  },
+  "MAN": {
+   "color": "#7a5a4a",
+   "halo": "#ffffff",
+   "pelo": "sombrero"
+  },
+  "GIRL": {
+   "color": "#d86a7a",
+   "halo": "#ffffff",
+   "pelo": "coleta",
+   "peloColor": "#6a3a1a"
+  }
+ },
+ "titulo": "You Paused Time Three Years Ago. Today Something Else Moved.",
+ "descripcion": "One second before a car hits your little brother, you stop time. Three years later you're still alone in that second. Then your coffee cup moves.\n\nAn original animated story in 4 parts. Fiction.\n\n#story #animation",
+ "tags": [
+  "time stopped story",
+  "paused time",
+  "animated story",
+  "story time",
+  "mystery story"
+ ],
+ "paquete": {
+  "titulo": "You Paused Time Three Years Ago. Today Something Else Moved.",
+  "miniatura": "you alone in a frozen street, a coffee cup with steam; text: WHO MOVED IT?"
+ },
+ "promesa": "By the end of this, you'll know who else is awake in here, and why they've been hiding from you since the first day.",
+ "originalidad": "Two strangers stop the same second for the two sides of the same accident, and each one can only move the person the other loves.",
+ "gancho": {
+  "formula": "a-ti",
+  "nota": 0,
+  "descartados": [
+   "The only cup in the world that is still warm.",
+   "You stopped time for three years."
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 1096,
+   "texto": "This is the worst second of your life, and you have been standing inside it for three years.",
+   "quien": [
+    {
+     "id": "SAM",
+     "en": "paso",
+     "pose": "caido",
+     "e": "miedo"
+    },
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "correr",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "flash",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "alta"
+    }
+   ],
+   "capitulo": "The coffee cup"
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 1096,
+   "texto": "You stopped time on this street. No wind. No sound. Every person on Earth, frozen. Except you.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "8:17 a.m.",
+    "Paused"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 1096,
+   "texto": "And today, behind you, a door just closed.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "!"
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 1096,
+   "texto": "By the end of this, you'll know who else is awake in here, and why they've been hiding from you since the first day.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 1096,
+   "texto": "Let's rewind to day one. It's a normal Tuesday. You're walking your little brother Sam to school.",
+   "quien": [
+    {
+     "id": "SAM",
+     "en": "paso",
+     "pose": "andar",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "movil",
+     "e": "normal",
+     "objeto": "movil"
+    }
+   ],
+   "transicion": "rebobinar",
+   "panel": {
+    "titulo": "Day",
+    "de": 1096,
+    "a": 1,
+    "insignia": "Rewind"
+   }
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "You look at your phone for one second. Sam steps into the road to pick up his cap.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "movil",
+     "e": "normal",
+     "objeto": "movil"
+    },
+    {
+     "id": "SAM",
+     "en": "paso",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:YOU"
+    },
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "alerta",
+   "dia": 1,
+   "texto": "And a blue car comes around the corner. It isn't braking.",
+   "quien": [
+    {
+     "id": "SAM",
+     "en": "paso",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "etiquetas": [
+    "Blue car",
+    "31 mph"
+   ],
+   "trafico": false
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "alerta",
+   "dia": 1,
+   "texto": "You run. You're fifteen steps away. You need three seconds. You have one.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "correr",
+     "e": "miedo"
+    }
+   ],
+   "trafico": false
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 1,
+   "texto": "In your pocket is your grandfather's old stopwatch. He gave it to you with one strange piece of advice.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "feliz",
+     "objeto": "regalo"
+    }
+   ],
+   "etiquetas": [
+    "Grandpa's stopwatch"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 1,
+   "texto": "Only press it once, he said. And only for somebody else.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "burbuja": "Only press it once"
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "alerta",
+   "dia": 1,
+   "texto": "You press it.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "arriba",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "trafico": false,
+   "anillo": true
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "And everything stops.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "SAM",
+     "en": "paso",
+     "pose": "caido",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "trafico": false,
+   "etiquetas": [
+    "8:17 a.m."
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "The car is four steps from Sam. There's dust hanging in the air like snow that forgot to fall.",
+   "quien": [
+    {
+     "id": "SAM",
+     "en": "paso",
+     "pose": "caido",
+     "e": "miedo"
+    }
+   ],
+   "trafico": false,
+   "clima": "polvo"
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "You grab your brother to pull him out of the way. He doesn't move. Not one inch.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "paso",
+     "pose": "llevar",
+     "e": "miedo"
+    },
+    {
+     "id": "SAM",
+     "en": "parada",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "trafico": false,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "You push the car. Nothing. It's like pushing a mountain.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "paso",
+     "pose": "senalar",
+     "e": "preocupado"
+    }
+   ],
+   "trafico": false,
+   "simbolo": "x"
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "You test it everywhere. You can move cups. You can open doors. You can even move strangers. But you can't move Sam.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "mesa1",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Cups: yes",
+    "Doors: yes",
+    "Sam: no"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:MAN"
+    }
+   ]
+  },
+  {
+   "sitio": "parque",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 1,
+   "texto": "It takes you weeks to work out the rule. The person you stopped time for is the only one you can't touch.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "banco",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "Too heavy"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "parque",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 1,
+   "texto": "And if you press the button again, the second continues. With Sam still in it.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "banco",
+     "pose": "pensar",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 1,
+   "texto": "Here's the part that's real. A driver needs about one second to react. At that speed, the car moves forty six feet before a foot even touches the brake.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "GIRL",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "etiquetas": [
+    "Reaction: 1 second",
+    "46 feet"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 1,
+   "texto": "You don't have forty six feet. You have eight.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "pensar",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 1,
+   "texto": "So you wait. A week. A year. Three years, alone, in a city that never reaches 8:18.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "transicion": "avance",
+   "panel": {
+    "titulo": "Day",
+    "de": 1,
+    "a": 1095,
+    "insignia": "Three years"
+   },
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1096,
+   "texto": "Every day you sit at the same café table. Every day, the same cup, in front of the same frozen man.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sola",
+     "pose": "sentado",
+     "e": "serio",
+     "objeto": "taza"
+    }
+   ],
+   "etiquetas": [
+    "Every day",
+    "Same table"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1096,
+   "texto": "Today the cup is on the other side of the table.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sola",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "!",
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1096,
+   "texto": "And it's warm.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sola",
+     "pose": "quieto",
+     "e": "miedo",
+     "objeto": "taza"
+    }
+   ],
+   "luz": "foco"
+  },
+  {
+   "sitio": "callejon",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1096,
+   "texto": "Three years alone in a frozen world, and somebody just drank your coffee.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "andar",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Day 1096"
+   ],
+   "capitulo": "The other one"
+  },
+  {
+   "sitio": "callejon",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1096,
+   "texto": "You tell yourself you moved it. You forgot. People who live alone forget things.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pared",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1096,
+   "texto": "This is real. In 1962 a man named Michel Siffre lived in a dark cave for two months, with no clock.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "centro",
+     "pose": "sentado",
+     "e": "preocupado",
+     "objeto": "linterna"
+    }
+   ],
+   "luz": "velas",
+   "etiquetas": [
+    "Michel Siffre",
+    "1962"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:MAN"
+    }
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1096,
+   "texto": "When they came to get him, he thought he still had twenty five days left. His own mind had lost almost a month.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "centro",
+     "pose": "susto",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "He was wrong by 25 days"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:MAN"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1096,
+   "texto": "So maybe you've lost more than that. You decide to run a test.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "tienda",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1096,
+   "texto": "You take ten bags of flour from the store, and you cover the floor of the café.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pasillo",
+     "pose": "llevar",
+     "e": "serio",
+     "objeto": "caja"
+    }
+   ],
+   "etiquetas": [
+    "Flour on the floor"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1096,
+   "texto": "Then you go away, and you sleep, and you come back.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "camarero",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "transicion": "avance"
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1096,
+   "texto": "There are footprints. Small ones. They go to your table, and they stop there for a long time.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "!",
+   "sfx": "golpe",
+   "etiquetas": [
+    "Footprints"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1096,
+   "texto": "You follow them out. Down the street. Into the school. Sam's school.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "andar",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1096,
+   "texto": "They stop at Sam's locker. Somebody has left something on the door. A note.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "taquilla",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Sam's locker"
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1096,
+   "texto": "It says: I am so sorry about your brother.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "taquilla",
+     "pose": "quieto",
+     "e": "miedo",
+     "objeto": "papel"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "clase",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1096,
+   "texto": "Not \"sorry I drank your coffee.\" Sorry about your brother. How does a stranger know about Sam?",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pupitre",
+     "pose": "sentado",
+     "e": "serio",
+     "objeto": "papel"
+    }
+   ],
+   "simbolo": "?",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "clase",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1096,
+   "texto": "You write three words on the blackboard, as big as you can. Who are you?",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pizarra",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "WHO ARE YOU?"
+   ]
+  },
+  {
+   "sitio": "clase",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1099,
+   "texto": "Three days later there's an answer under it. Please don't look for me.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "susto",
+     "e": "preocupado"
+    }
+   ],
+   "transicion": "barrido",
+   "etiquetas": [
+    "Don't look for me"
+   ]
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1099,
+   "texto": "So of course you look for her. The library. The station. Every roof and every room.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pasillo",
+     "pose": "correr",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "metro",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1099,
+   "texto": "In the subway you find a mattress, a lamp, and a wall of books. Somebody has been living here for years.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "MAN",
+     "en": "banco",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "tren": "parado",
+   "etiquetas": [
+    "2 plates"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "metro",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1099,
+   "texto": "On the wall there are lines, one for every day. You count them. One thousand and ninety six.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "columna",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "1096 marks"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "metro",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1099,
+   "texto": "The same number as yours. She didn't arrive later. She has been here since the first second.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "columna",
+     "pose": "pensar",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "!",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "metro",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1099,
+   "texto": "And next to the last line, there's a drawing of a blue car.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "anillo": true
+  },
+  {
+   "sitio": "azotea",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 1099,
+   "texto": "You turn around. And there she is.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "azotea",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1099,
+   "texto": "A woman, about your age, holding a stopwatch exactly like yours.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:NORA,YOU"
+    },
+    {
+     "cam": "cara:NORA"
+    }
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1099,
+   "texto": "I know what you're going to ask me, she says. And I know you're going to hate me.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:NORA"
+    }
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1099,
+   "texto": "Because I know who's driving that car.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "medio:NORA"
+    }
+   ]
+  },
+  {
+   "sitio": "coche",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1099,
+   "texto": "You stopped time to save your brother. She stopped it, in the very same second, to save the man who was about to hit him.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "conductor",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "parado": true,
+   "luz": "foco",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "capitulo": "The driver"
+  },
+  {
+   "sitio": "coche",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1099,
+   "texto": "His name is Walter. He's sixty one. He's her dad.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "conductor",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "parado": true,
+   "etiquetas": [
+    "Her dad"
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 1099,
+   "texto": "Her name is Nora. She was sitting next to him. She was the passenger.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "coche",
+   "hora": "tarde",
+   "animo": "alerta",
+   "dia": 1099,
+   "texto": "His eyes closed on the corner. His foot went down. She saw a boy in the road, and she pressed her watch.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "conductor",
+     "pose": "caido",
+     "e": "normal"
+    },
+    {
+     "id": "NORA",
+     "en": "copiloto",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "parado": true,
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:DAD"
+    }
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1099,
+   "texto": "So he fell asleep, you say. Your brother is in the road because your dad fell asleep.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "senalar",
+     "e": "serio"
+    },
+    {
+     "id": "NORA",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1099,
+   "texto": "No, she says. Come and look at him.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "sofa",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1099,
+   "texto": "In three years you never looked at the driver. You couldn't. You were too angry.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "paso",
+     "pose": "andar",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "andar",
+     "e": "serio"
+    }
+   ],
+   "trafico": false
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1099,
+   "texto": "Now you do. His left hand isn't on the wheel. It's on his chest.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "paso",
+     "pose": "senalar",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "trafico": false,
+   "etiquetas": [
+    "Left hand",
+    "On his chest"
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 1099,
+   "texto": "He isn't asleep. He's having a heart attack. If time starts again, he hits Sam. And then he dies too.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "triste",
+     "objeto": "libro"
+    },
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "Heart attack"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:NORA"
+    }
+   ]
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 1099,
+   "texto": "Nora has spent three years reading every medical book in the city. She knows how to save him. She only needs him out of that car.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "mesa",
+     "pose": "sentado",
+     "e": "serio",
+     "objeto": "libro"
+    }
+   ],
+   "etiquetas": [
+    "3 years",
+    "214 medical books"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:NORA"
+    }
+   ]
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 1099,
+   "texto": "But she can't move him. Not one inch. It's like pulling a mountain.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "mesa",
+     "pose": "pensar",
+     "e": "triste"
+    }
+   ],
+   "simbolo": "x"
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 1099,
+   "texto": "You know that sentence. You've been saying it for three years.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "frente",
+     "pose": "susto",
+     "e": "preocupado"
+    },
+    {
+     "id": "NORA",
+     "en": "mesa",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "simbolo": "!"
+  },
+  {
+   "sitio": "clase",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 1099,
+   "texto": "You draw it on the blackboard. You can't move the person you stopped time for. Neither can she.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pizarra",
+     "pose": "senalar",
+     "e": "serio"
+    },
+    {
+     "id": "NORA",
+     "en": "pupitre",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "You: not Sam",
+    "Her: not Walter"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "clase",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 1099,
+   "texto": "But you never stopped time for her dad. And she never stopped it for Sam.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pizarra",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "NORA",
+     "en": "pupitre",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "simbolo": "idea"
+  },
+  {
+   "sitio": "clase",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 1099,
+   "texto": "You can move him. And she can move your brother.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "pupitre",
+     "pose": "arriba",
+     "e": "miedo"
+    },
+    {
+     "id": "YOU",
+     "en": "pizarra",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "parque",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 1099,
+   "texto": "You sit there for a long time without talking. Three years. Both of you had the answer to the other one's life.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "banco",
+     "pose": "sentado",
+     "e": "serio"
+    },
+    {
+     "id": "NORA",
+     "en": "banco2",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "parque",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 1099,
+   "texto": "Why did you hide from me? you ask her.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "banco",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "burbuja": "Why did you hide?"
+  },
+  {
+   "sitio": "parque",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 1099,
+   "texto": "I watched you on the first day, she says. You sat next to him and you told him you were sorry. For nine hours.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "banco2",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "parque",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 1099,
+   "texto": "I couldn't tell you it was us.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "banco2",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 1099,
+   "texto": "So you make a plan. She carries Sam to the sidewalk. You pull Walter out. And somebody has to put a foot on that brake.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "delante",
+     "pose": "senalar",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "pantalla": "#ff5a3a",
+   "etiquetas": [
+    "1. Sam",
+    "2. Walter",
+    "3. Brake"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:NORA"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 1099,
+   "texto": "Then you both press the button. At the same time. Together, or it doesn't work.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "epico",
+   "dia": 1099,
+   "texto": "And it works. She puts her arms around your brother, and she lifts him like he weighs nothing.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "paso",
+     "pose": "llevar",
+     "e": "feliz"
+    },
+    {
+     "id": "SAM",
+     "en": "parada",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "arriba",
+     "e": "triste"
+    }
+   ],
+   "trafico": false,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:NORA"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "epico",
+   "dia": 1099,
+   "texto": "For the first time in three years, Sam isn't in the road.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "SAM",
+     "en": "parada",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "trafico": false,
+   "silencio": true
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "epico",
+   "dia": 1099,
+   "texto": "That's when you both hear it. From the café. A cup, being put down on a table.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "susto",
+     "e": "miedo"
+    },
+    {
+     "id": "NORA",
+     "en": "paso",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "trafico": false,
+   "simbolo": "!",
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "terror",
+   "dia": 1099,
+   "texto": "Two people stopped the same second. And now, in a frozen city, a third one is drinking coffee.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "NORA",
+     "en": "camarero",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ],
+   "capitulo": "Number three"
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "terror",
+   "dia": 1099,
+   "texto": "It wasn't you, you say. The warm cup. The first day.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "senalar",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "?"
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "terror",
+   "dia": 1099,
+   "texto": "I left the note, she says. I left the footprints. I never touched your coffee.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "camarero",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:NORA"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "terror",
+   "dia": 1099,
+   "texto": "And the frozen man at your table, the one you've had breakfast with for three years, blinks.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "mesa1",
+     "pose": "sentado",
+     "e": "normal",
+     "objeto": "taza"
+    },
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "luz": "foco",
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:MAN"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "terror",
+   "dia": 1099,
+   "texto": "You took your time, he says.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "mesa1",
+     "pose": "sentado",
+     "e": "feliz",
+     "objeto": "taza"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:MAN"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "terror",
+   "dia": 1099,
+   "texto": "He puts a stopwatch on the table. The same one. Older. The glass is broken.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "mesa1",
+     "pose": "sentado",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "sola",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Same watch"
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "terror",
+   "dia": 1099,
+   "texto": "I pressed mine for my wife, he says. I found nobody. So I waited, and I pressed it again.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "mesa1",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:MAN"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 1099,
+   "texto": "You can't save the person you love by yourself. That's the trick in these things. You can only save each other's.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "farola",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "clima": "lluvia",
+   "etiquetas": [
+    "He was alone"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:MAN"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 1099,
+   "texto": "Your grandfather knew it, he says. He was the one who came for me. Too late, but he came.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "mesa1",
+     "pose": "sentado",
+     "e": "serio",
+     "objeto": "taza"
+    },
+    {
+     "id": "NORA",
+     "en": "camarero",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:MAN"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 1099,
+   "texto": "Only press it for somebody else. He wasn't telling you to save Sam. He was telling you who else you'd have to save.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sola",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "For somebody else"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 1099,
+   "texto": "So listen. You need a third pair of hands. Somebody has to hold that brake.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "mesa1",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "simbolo": "idea"
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 1099,
+   "texto": "You open the blue door. You pull Walter out, and you lay him on the sidewalk.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "paso",
+     "pose": "llevar",
+     "e": "serio"
+    },
+    {
+     "id": "DAD",
+     "en": "parada",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "trafico": false,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 1099,
+   "texto": "Nora kneels next to him with her hands on his chest. She's practiced on a pillow for three years.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "DAD",
+     "en": "parada",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "trafico": false,
+   "etiquetas": [
+    "100 pushes a minute"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:NORA"
+    }
+   ]
+  },
+  {
+   "sitio": "coche",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 1099,
+   "texto": "And the man with the hat sits down in the driver's seat, and puts his foot on the brake.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "conductor",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "parado": true,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:MAN"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "epico",
+   "dia": 1099,
+   "texto": "You hold your watch. She holds hers. You look at each other.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "NORA",
+     "en": "paso",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "trafico": false,
+   "anillo": true
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "epico",
+   "dia": 1099,
+   "texto": "Three. Two. One.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "arriba",
+     "e": "miedo"
+    }
+   ],
+   "trafico": false,
+   "etiquetas": [
+    "3... 2... 1..."
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "alerta",
+   "dia": 1099,
+   "texto": "And the world screams.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "transicion": "flash",
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "alerta",
+   "dia": 1099,
+   "texto": "Wind. Horns. Birds. Tires. The blue car slides, and slides, and stops. Exactly where your brother was.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "correr",
+     "e": "miedo"
+    },
+    {
+     "id": "SAM",
+     "en": "parada",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "clima": "hojas",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "alerta",
+   "dia": 1099,
+   "texto": "And Sam is on the sidewalk, holding his cap.",
+   "quien": [
+    {
+     "id": "SAM",
+     "en": "parada",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "correr",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "8:18 a.m."
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "alerta",
+   "dia": 1099,
+   "texto": "He looks at you. He frowns. Why do you look so old? he says.",
+   "quien": [
+    {
+     "id": "SAM",
+     "en": "parada",
+     "pose": "quieto",
+     "e": "preocupado"
+    },
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "abrazo",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:SAM,YOU"
+    },
+    {
+     "cam": "cara:SAM"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "alerta",
+   "dia": 1099,
+   "texto": "You can't answer. You just hold him. He's so heavy. He's the right kind of heavy.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "abrazo",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "tarde",
+   "animo": "alerta",
+   "dia": 1099,
+   "texto": "The ambulance takes six minutes. Nora doesn't stop for one of them.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    },
+    {
+     "id": "NORA",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "luz": "sirena",
+   "etiquetas": [
+    "Ambulance: 6 minutes"
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "amanecer",
+   "animo": "calido",
+   "dia": 1099,
+   "texto": "And the next morning Walter opens his eyes, and asks why his daughter looks three years older.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "NORA",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:DAD"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1099,
+   "texto": "But when you went back to the blue car, the driver's seat was empty. No man. No hat.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "NORA",
+     "en": "parada",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "trafico": false,
+   "simbolo": "?",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 1099,
+   "texto": "On your table in the café, you found his stopwatch. And under it, a note.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sola",
+     "pose": "sentado",
+     "e": "serio"
+    },
+    {
+     "id": "NORA",
+     "en": "mesa1",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "A broken watch"
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 1099,
+   "texto": "It says: there's always somebody else stuck in the same second as you. Go and look.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sola",
+     "pose": "quieto",
+     "e": "miedo",
+     "objeto": "papel"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 1099,
+   "texto": "That night you put your watch in a drawer, and you listen to your brother snoring through the wall.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "11:59 p.m."
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 1099,
+   "texto": "And the snoring stops. And the rain on the window stops. In the middle of the air.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "!",
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 1099,
+   "texto": "You didn't press anything. Somewhere, somebody just had the worst second of their life.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "serio",
+     "objeto": "linterna"
+    }
+   ],
+   "transicion": "zoom"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 1099,
+   "texto": "And this time, you're not going to let them wait three years.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "andar",
+     "e": "serio",
+     "objeto": "linterna"
+    }
+   ],
+   "silencio": true
+  }
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "id": "his034_s1_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "formato": "vertical",
+ "titulo": "I Woke Up as My Dad and My Mouth Only Says Tuesday 📞",
+ "descripcion": "You're in your father's body, and every word comes out as Tuesday.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "body swap story",
+  "dad story",
+  "animated story"
+ ],
+ "originalidad": "Seeing aphasia from the inside with a single wrong word.",
+ "gancho": {
+  "formula": "a-ti",
+  "nota": 0
+ },
+ "reparto": {
+  "DAD": {
+   "color": "#4a6a8a",
+   "halo": "#7fc8ff",
+   "pelo": "corto",
+   "peloColor": "#9a9aa0",
+   "barba": "#9a9aa0",
+   "k": 1.08
+  },
+  "ROBIN": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e",
+   "pelo": "corto",
+   "peloColor": "#3a2418"
+  },
+  "LIN": {
+   "color": "#f0f0f4",
+   "halo": "#7dffb0",
+   "pelo": "coleta",
+   "peloColor": "#1a1a22",
+   "gafas": "#2a2a30"
+  },
+  "ROSA": {
+   "color": "#c0506a",
+   "halo": "#ffc7a6",
+   "pelo": "mono",
+   "peloColor": "#c8c8cc",
+   "delantal": "#e8d8b0"
+  },
+  "MAN": {
+   "color": "#6a5a4a",
+   "halo": "#ffffff",
+   "pelo": "gorra",
+   "peloColor": "#2a4a8a"
+  },
+  "KID": {
+   "color": "#37c8b4",
+   "halo": "#ffd27a",
+   "pelo": "rizos",
+   "peloColor": "#3a2418",
+   "k": 0.72
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "bano",
+   "hora": "amanecer",
+   "animo": "terror",
+   "dia": 1,
+   "texto": "You wake up in your dad's body, and the only word you can say is Tuesday.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "lavabo",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "simbolo": "!",
+   "sfx": "golpe",
+   "anillo": true,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "espejo"
+    }
+   ]
+  },
+  {
+   "sitio": "supermercado",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "You go to buy bread. Do you want a bag? Tuesday.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "caja",
+     "pose": "arriba",
+     "e": "preocupado"
+    },
+    {
+     "id": "MAN",
+     "en": "cajera",
+     "pose": "cruzado",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Tuesday"
+   ]
+  },
+  {
+   "sitio": "supermercado",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "He says it again, louder. As if you were deaf.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "cajera",
+     "pose": "senalar",
+     "e": "serio"
+    },
+    {
+     "id": "DAD",
+     "en": "caja",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:MAN"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Then you find a card in his wallet. I know what I want to say. Please give me time.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "silla1",
+     "pose": "quieto",
+     "e": "miedo",
+     "objeto": "tarjeta"
+    }
+   ],
+   "etiquetas": [
+    "PLEASE GIVE ME TIME"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:DAD"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "He hasn't talked to you in six years. You thought he was angry.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:DAD"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "He's been trying to say your name every single night.",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "silla1",
+     "pose": "pensar",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true
+  }
+ ]
+}

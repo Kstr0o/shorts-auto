@@ -1,0 +1,174 @@
+{
+ "id": "his016_s2_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "estilo": "plano",
+ "formato": "vertical",
+ "titulo": "Time Is Frozen. So Why Is This Coffee Warm? ☕",
+ "descripcion": "Three years alone in a frozen city, and somebody drank your coffee.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "time stopped story",
+  "paused time",
+  "animated story"
+ ],
+ "originalidad": "A frozen-world mystery with one warm cup as the only clue.",
+ "gancho": {
+  "formula": "a-ti",
+  "nota": 0
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "SAM": {
+   "color": "#e8a33a",
+   "halo": "#ffd27a",
+   "pelo": "gorra",
+   "peloColor": "#c0392b",
+   "k": 0.8
+  },
+  "NORA": {
+   "color": "#8a4fd8",
+   "halo": "#c7a6ff",
+   "pelo": "largo",
+   "peloColor": "#2a1a2a"
+  },
+  "DAD": {
+   "color": "#4a6a8a",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#8a8a90",
+   "barba": "#8a8a90",
+   "k": 1.1
+  },
+  "MAN": {
+   "color": "#7a5a4a",
+   "halo": "#ffffff",
+   "pelo": "sombrero"
+  },
+  "GIRL": {
+   "color": "#d86a7a",
+   "halo": "#ffffff",
+   "pelo": "coleta",
+   "peloColor": "#6a3a1a"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1096,
+   "texto": "Time has been frozen for three years. And this coffee is warm.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sola",
+     "pose": "sentado",
+     "e": "miedo",
+     "objeto": "taza"
+    },
+    {
+     "id": "MAN",
+     "en": "mesa1",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "simbolo": "!",
+   "anillo": true
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1096,
+   "texto": "You're the only person awake on Earth. You checked every street.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sola",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "1096 days alone"
+   ]
+  },
+  {
+   "sitio": "tienda",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1096,
+   "texto": "So you cover the café floor with flour, and you go to sleep.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pasillo",
+     "pose": "llevar",
+     "e": "serio",
+     "objeto": "caja"
+    }
+   ],
+   "etiquetas": [
+    "Flour"
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1096,
+   "texto": "In the morning there are footprints. But they stop before the cup.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "etiquetas": [
+    "Footprints"
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1096,
+   "texto": "Then the frozen man at your table blinks.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "mesa1",
+     "pose": "sentado",
+     "e": "feliz",
+     "objeto": "taza"
+    }
+   ],
+   "luz": "foco"
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1096,
+   "texto": "You took your time, he says. My coffee was getting cold.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "mesa1",
+     "pose": "sentado",
+     "e": "serio",
+     "objeto": "taza"
+    }
+   ],
+   "silencio": true
+  }
+ ]
+}

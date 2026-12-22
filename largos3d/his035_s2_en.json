@@ -1,0 +1,199 @@
+{
+ "id": "his035_s2_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "NIGHT",
+ "formato": "vertical",
+ "titulo": "The Call Gets Twice as Long Every Night ⏳",
+ "descripcion": "Every night at 4:12 all phones ring, and it doubles. By night nine nobody can call an ambulance.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "every phone rang story",
+  "mystery story",
+  "animated story"
+ ],
+ "originalidad": "A doubling phone call as the ticking clock.",
+ "gancho": {
+  "formula": "a-ti",
+  "nota": 0
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#3aa0e8",
+   "halo": "#ff7a2e",
+   "pelo": "corto",
+   "peloColor": "#2a1c18"
+  },
+  "ANA": {
+   "color": "#e85a7a",
+   "halo": "#ffc7a6",
+   "pelo": "rizos",
+   "peloColor": "#2a1c18"
+  },
+  "RUTH": {
+   "color": "#7a5a9a",
+   "halo": "#c7a6ff",
+   "pelo": "mono",
+   "peloColor": "#e8e8ec",
+   "gafas": "#5a3a2a"
+  },
+  "AGENT": {
+   "color": "#23262e",
+   "halo": "#ff3d2e",
+   "pelo": "corto",
+   "peloColor": "#111116",
+   "corbata": "#8a1f1f",
+   "k": 1.08
+  },
+  "NURSE": {
+   "color": "#5ac0b0",
+   "halo": "#ffffff",
+   "pelo": "coleta",
+   "peloColor": "#8a4a20"
+  },
+  "MAN": {
+   "color": "#8a7a4a",
+   "halo": "#ffffff",
+   "pelo": "gorra",
+   "peloColor": "#3a5a3a"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "ciudad",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "Every night at four twelve, every phone on Earth rings. And every night it lasts twice as long.",
+   "quien": [],
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "ventana"
+    }
+   ],
+   "sfx": "ding",
+   "etiquetas": [
+    "4:12 a.m."
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "Eleven seconds. Then twenty-two. Then forty-four.",
+   "quien": [
+    {
+     "id": "AGENT",
+     "en": "pantalla",
+     "pose": "senalar",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "pantalla": "#ff7a2e",
+   "panel": {
+    "titulo": "SECONDS",
+    "de": 11,
+    "a": 44,
+    "insignia": "Night three"
+   }
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 3,
+   "texto": "By night nine, nobody on the planet can call an ambulance for forty-seven minutes.",
+   "quien": [
+    {
+     "id": "NURSE",
+     "en": "pie",
+     "pose": "telefono",
+     "e": "miedo"
+    },
+    {
+     "id": "MAN",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "luz": "sirena",
+   "etiquetas": [
+    "Night 9: 47 minutes"
+   ]
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "And they all hear the same voice. Yours.",
+   "quien": [
+    {
+     "id": "AGENT",
+     "en": "frente",
+     "pose": "sentado",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "almacen",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 3,
+   "texto": "Then an old operator tells you the truth. You're not the one who's talking.",
+   "quien": [
+    {
+     "id": "RUTH",
+     "en": "cajas",
+     "pose": "quieto",
+     "e": "serio",
+     "objeto": "linterna"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:RUTH"
+    }
+   ],
+   "clima": "polvo"
+  },
+  {
+   "sitio": "almacen",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 3,
+   "texto": "You're just the line. And it's full.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pasillo",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true
+  }
+ ]
+}

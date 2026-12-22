@@ -1,0 +1,302 @@
+{
+ "n": 97,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "animado",
+ "titulo_fijo": {
+  "en": "DAY 88: COUNTDOWN CLOCK (WRONG)"
+ },
+ "titulo": {
+  "en": "Day 88 of 100 to become a millionaire: a NEW YEAR'S countdown clock that's always wrong ⏰"
+ },
+ "descripcion": {
+  "en": "Toni is up $528. Day 88: he builds the biggest New Year's clock on the street. It is not on time.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "new year",
+   "countdown clock"
+  ]
+ },
+ "originalidad": "His clock is one hour early, the street celebrates twice, and he pays for both.",
+ "gancho": {
+  "formula": "reloj",
+  "nota": 60
+ },
+ "escenas": [
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "⏰ 3... 2... 1..."
+     },
+     "y": 650,
+     "tam": 84,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Day 88. Toni builds a giant New Year's clock. Everything he has. Five hundred dollars."
+   },
+   "destacar": {
+    "en": [
+     "clock.",
+     "dollars."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$500"
+     },
+     "etiqueta": {
+      "en": "ONE BIG CLOCK"
+     },
+     "color": "#e63946",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "The whole street comes. Two dollars a ticket. They pay at midnight."
+   },
+   "destacar": {
+    "en": [
+     "ticket.",
+     "midnight."
+    ]
+   }
+  },
+  {
+   "fondo": "rayos_verde",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🎆🎉"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Three. Two. One. Happy New Year! Everybody hugs. Everybody cries."
+   },
+   "destacar": {
+    "en": [
+     "Happy",
+     "cries."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "preocupado",
+     "pose": "movil",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 300,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "📱 23:00"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "Then the banker looks at his phone. It's eleven."
+   },
+   "destacar": {
+    "en": [
+     "phone.",
+     "eleven."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 300,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "⏰ +1H"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "The clock is one hour fast. Nobody pays for a fake midnight."
+   },
+   "destacar": {
+    "en": [
+     "fast.",
+     "fake"
+    ]
+   }
+  },
+  {
+   "fondo": "rayos_verde",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🎆🎆"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "So they wait. And at midnight they do it again. It's the best party in years."
+   },
+   "destacar": {
+    "en": [
+     "again.",
+     "years."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$28"
+     },
+     "etiqueta": {
+      "en": "DAY 88 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Toni is up twenty eight. Everyone forgot to pay. His clock says it's already tomorrow."
+   },
+   "destacar": {
+    "en": [
+     "twenty",
+     "tomorrow."
+    ]
+   }
+  }
+ ]
+}

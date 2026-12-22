@@ -1,0 +1,177 @@
+{
+ "id": "his023_s2_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "estilo": "plano",
+ "formato": "vertical",
+ "titulo": "Rule 3: Don't Answer the Phone at 9 PM ☎️",
+ "descripcion": "Every phone in the empty town rings at nine. You pick one up.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "empty town story",
+  "alone for 30 days",
+  "animated story"
+ ],
+ "originalidad": "A phone rule whose answer is a children's game.",
+ "gancho": {
+  "formula": "a-ti",
+  "nota": 0
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#e0a030",
+   "halo": "#ff7a2e",
+   "pelo": "corto",
+   "peloColor": "#5a3420",
+   "mochila": "#3a5a4a"
+  },
+  "MOM": {
+   "color": "#7a4a8a",
+   "halo": "#c7a6ff",
+   "pelo": "largo",
+   "peloColor": "#b8b8be"
+  },
+  "MAN": {
+   "color": "#2a3040",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#1a1a1a",
+   "corbata": "#b03030",
+   "gafas": "#1a1a1a"
+  },
+  "KID": {
+   "color": "#e0a030",
+   "halo": "#ffd27a",
+   "pelo": "rizos",
+   "peloColor": "#5a3420",
+   "k": 0.7
+  },
+  "DRIVER": {
+   "color": "#4a7a5a",
+   "halo": "#ffffff",
+   "pelo": "gorra",
+   "peloColor": "#c0392b",
+   "barba": "#5a3a2a"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 14,
+   "texto": "Every night at nine, every phone in this empty town rings at once.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "ding",
+   "simbolo": "!",
+   "anillo": true
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 14,
+   "texto": "They pay you a million dollars, and they give you one rule. Don't answer.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "frente",
+     "pose": "senalar",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Rule 3"
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 14,
+   "texto": "On night fourteen, you pick it up.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "telefono",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Night 14"
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 14,
+   "texto": "It's a woman. She's counting. One, two, three, all the way to a hundred.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "telefono",
+     "e": "miedo"
+    }
+   ],
+   "panel": {
+    "titulo": "COUNT",
+    "de": 1,
+    "a": 100,
+    "insignia": "She keeps going"
+   }
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 14,
+   "texto": "And then she says: ready or not, here I come.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "telefono",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 14,
+   "texto": "And before you can think, you're already hiding. Like you've done it before.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cajas",
+     "pose": "caido",
+     "e": "miedo"
+    }
+   ],
+   "luz": "parpadeo",
+   "silencio": true
+  }
+ ]
+}

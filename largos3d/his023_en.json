@@ -1,0 +1,2261 @@
+{
+ "id": "his023_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "estilo": "plano",
+ "partes": true,
+ "reparto": {
+  "YOU": {
+   "color": "#e0a030",
+   "halo": "#ff7a2e",
+   "pelo": "corto",
+   "peloColor": "#5a3420",
+   "mochila": "#3a5a4a"
+  },
+  "MOM": {
+   "color": "#7a4a8a",
+   "halo": "#c7a6ff",
+   "pelo": "largo",
+   "peloColor": "#b8b8be"
+  },
+  "MAN": {
+   "color": "#2a3040",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#1a1a1a",
+   "corbata": "#b03030",
+   "gafas": "#1a1a1a"
+  },
+  "KID": {
+   "color": "#e0a030",
+   "halo": "#ffd27a",
+   "pelo": "rizos",
+   "peloColor": "#5a3420",
+   "k": 0.7
+  },
+  "DRIVER": {
+   "color": "#4a7a5a",
+   "halo": "#ffffff",
+   "pelo": "gorra",
+   "peloColor": "#c0392b",
+   "barba": "#5a3a2a"
+  }
+ },
+ "titulo": "You Get Paid $1 Million to Live Alone in an Empty Town for 30 Days.",
+ "descripcion": "Thirty days alone in an empty town, three rules, one million dollars. On the third day you find your own face in the school photo.\n\nAn original animated story in 4 parts. Fiction.\n\n#story #animation",
+ "tags": [
+  "empty town story",
+  "alone for 30 days",
+  "animated story",
+  "story time",
+  "mystery story"
+ ],
+ "paquete": {
+  "titulo": "You Get Paid $1 Million to Live Alone in an Empty Town for 30 Days.",
+  "miniatura": "you alone on an empty street with every phone ringing; text: DON'T ANSWER"
+ },
+ "promesa": "By the end of this, you'll know who makes the toast, who keeps calling at nine, and why somebody would pay a million dollars for you.",
+ "originalidad": "The million is not a salary but a twenty-year-old reward, and the missing child is the person who took the job.",
+ "gancho": {
+  "formula": "a-ti",
+  "nota": 0,
+  "descartados": [
+   "Every phone in the empty town rings at nine.",
+   "Somebody makes you breakfast in a town where nobody lives."
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 29,
+   "texto": "It's night twenty-nine. You're hiding under a staircase, in a town where nobody lives. And upstairs, a woman is counting.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cajas",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "luz": "parpadeo",
+   "etiquetas": [
+    "Night 29"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ],
+   "capitulo": "The ninth ring"
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 29,
+   "texto": "Ninety-seven. Ninety-eight. Ninety-nine.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cajas",
+     "pose": "caido",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 29,
+   "texto": "You didn't decide to hide. Your body did it by itself. As if it had done this before.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cajas",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "simbolo": "!",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "coche",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Twenty-eight days earlier, a man in a gray suit drives you into a town called Marlow.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "copiloto",
+     "pose": "sentado",
+     "e": "preocupado"
+    },
+    {
+     "id": "MAN",
+     "en": "conductor",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "transicion": "rebobinar",
+   "panel": {
+    "titulo": "NIGHT",
+    "de": 29,
+    "a": 1,
+    "insignia": "The first day"
+   },
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "coche",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "The job is easy, he says. Live here for thirty days. Alone. And you get one million dollars.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "conductor",
+     "pose": "sentado",
+     "e": "serio",
+     "objeto": "papel"
+    },
+    {
+     "id": "YOU",
+     "en": "copiloto",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "1 million dollars"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:MAN"
+    }
+   ]
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "There are three rules. Don't leave. Don't open the locked house on Mill Street.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "frente",
+     "pose": "sentado",
+     "e": "serio",
+     "objeto": "papel"
+    },
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "transicion": "barrido",
+   "etiquetas": [
+    "1. Don't leave",
+    "2. Not the house on Mill Street"
+   ]
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "And at nine every night, a phone will ring. Don't answer it.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "frente",
+     "pose": "senalar",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "3. Don't answer"
+   ],
+   "simbolo": "?"
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "You should ask why. But you owe eleven thousand dollars, and you have nobody to call.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "You grew up in other people's houses. You were found when you were four. That's all anybody ever told you.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "No parents",
+    "No baby photos"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "So he leaves. And you walk down the middle of the street, because you can.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "andar",
+     "e": "normal"
+    }
+   ],
+   "trafico": false,
+   "transicion": "barrido"
+  },
+  {
+   "sitio": "tienda",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 1,
+   "texto": "It's kind of great, actually. The store is full. Everything's free. You eat ice cream for lunch.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pasillo",
+     "pose": "quieto",
+     "e": "feliz",
+     "objeto": "bolsa"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "gimnasio",
+   "hora": "tarde",
+   "animo": "alegre",
+   "dia": 1,
+   "texto": "The power works. The gym works. Somebody even cut the grass.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cinta",
+     "pose": "correr",
+     "e": "feliz"
+    }
+   ],
+   "musica": "neutro"
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "But every clock in town has stopped. And they've all stopped at nine.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "frente",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "9:00",
+    "9:00",
+    "9:00"
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "You pick a house. Blue door, soft couch. You don't know why you picked that one.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "feliz",
+     "objeto": "taza"
+    }
+   ],
+   "transicion": "barrido",
+   "luz": "tele",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "And at nine, the phone rings.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "ding",
+   "etiquetas": [
+    "9:00 p.m."
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "It isn't one phone. It's every phone in town. All at once.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "luz": "parpadeo"
+  },
+  {
+   "sitio": "azotea",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "You go up to the roof, and you listen to a whole empty town, ringing. Nine rings. Then it stops.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "clima": "niebla",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "amanecer",
+   "animo": "calido",
+   "dia": 2,
+   "texto": "And in the morning, there's a plate on your kitchen table.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "transicion": "barrido"
+  },
+  {
+   "sitio": "cocina",
+   "hora": "amanecer",
+   "animo": "calido",
+   "dia": 2,
+   "texto": "Toast. With butter, sugar and cinnamon. It's still warm.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Still warm",
+    "Cinnamon"
+   ],
+   "simbolo": "!"
+  },
+  {
+   "sitio": "cocina",
+   "hora": "amanecer",
+   "animo": "calido",
+   "dia": 2,
+   "texto": "You're supposed to be the only person within thirty miles.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla1",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ]
+  },
+  {
+   "sitio": "bano",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "You check every room. Every closet. Behind the shower curtain. There's nobody.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "miedo",
+     "objeto": "linterna"
+    }
+   ]
+  },
+  {
+   "sitio": "clase",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 2,
+   "texto": "On day three you walk into the school. There's still chalk on the board. And a photo on the wall.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "fondo",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "transicion": "barrido",
+   "clima": "polvo",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "clase",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 3,
+   "texto": "Nineteen little kids, squinting at the sun. You look at them one by one.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pizarra",
+     "pose": "quieto",
+     "e": "preocupado",
+     "objeto": "papel"
+    }
+   ],
+   "etiquetas": [
+    "Class of 20 years ago"
+   ]
+  },
+  {
+   "sitio": "clase",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 3,
+   "texto": "Third from the left, in an orange shirt. That one is you.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pizarra",
+     "pose": "susto",
+     "e": "miedo",
+     "objeto": "papel"
+    }
+   ],
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "clase",
+   "hora": "dia",
+   "animo": "terror",
+   "dia": 3,
+   "texto": "You've never been in this town in your life. And your face is on the wall of its school.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "profe",
+     "pose": "quieto",
+     "e": "miedo",
+     "objeto": "papel"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ],
+   "capitulo": "The town that was going to drown"
+  },
+  {
+   "sitio": "clase",
+   "hora": "dia",
+   "animo": "terror",
+   "dia": 3,
+   "texto": "Under the photo there are names. Third from the left: Jamie Marsh. That isn't your name.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pupitre",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Jamie Marsh"
+   ],
+   "simbolo": "?",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 5,
+   "texto": "So you go to the library, and you read old newspapers until your eyes hurt.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "sentado",
+     "e": "preocupado",
+     "objeto": "libro"
+    }
+   ],
+   "transicion": "barrido",
+   "clima": "polvo"
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 5,
+   "texto": "Twenty years ago, they were going to build a dam. And this whole valley was going to be a lake.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "sentado",
+     "e": "preocupado",
+     "objeto": "libro"
+    }
+   ],
+   "etiquetas": [
+    "Marlow to be flooded"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 5,
+   "texto": "It happens. In Nevada there was a town called St. Thomas. In nineteen thirty-eight, Lake Mead swallowed the whole place.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "St. Thomas - Nevada",
+    "Under Lake Mead"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 5,
+   "texto": "And when the lake dried up, decades later, the front steps were still there.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "farola",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "clima": "polvo"
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 5,
+   "texto": "Marlow had to leave in a single night. Six hundred people, in trucks, in the dark. And when the sun came up, they counted.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "sentado",
+     "e": "miedo",
+     "objeto": "libro"
+    }
+   ],
+   "luz": "velas",
+   "etiquetas": [
+    "One night to leave"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 5,
+   "texto": "One was missing. Jamie Marsh. Four years old.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "parque",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 5,
+   "texto": "They looked for eleven weeks. They searched the river. They never opened the dam.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "camino",
+     "pose": "quieto",
+     "e": "preocupado",
+     "objeto": "linterna"
+    }
+   ],
+   "transicion": "flash",
+   "clima": "niebla"
+  },
+  {
+   "sitio": "parque",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 5,
+   "texto": "They couldn't put water on a town where a child might still be hiding. So the town stayed. Dry, and empty.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "fuente",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "The dam: cancelled"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:MAN"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 5,
+   "texto": "The phones ring at nine. You stand there with your hands over your ears. Nine rings.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "pensar",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "barrido",
+   "sfx": "ding",
+   "etiquetas": [
+    "9:00 p.m."
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "amanecer",
+   "animo": "misterio",
+   "dia": 9,
+   "texto": "And every morning, there's cinnamon toast. Nine plates. You've stopped being scared of it. That scares you.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "panel": {
+    "titulo": "PLATES",
+    "de": 1,
+    "a": 9,
+    "insignia": "Every morning"
+   },
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "amanecer",
+   "animo": "misterio",
+   "dia": 9,
+   "texto": "Because the smell does something. It opens something. A yellow lamp. Somebody humming.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla1",
+     "pose": "pensar",
+     "e": "triste"
+    }
+   ],
+   "simbolo": "idea"
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 9,
+   "texto": "Most adults remember almost nothing from before they were three. The memories don't stick. But a smell can still pull up a piece.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "First memories: age 3 or so"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "tienda",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 14,
+   "texto": "On night fourteen you set a trap. Tin cans on a string, across the kitchen door.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "estante",
+     "pose": "llevar",
+     "e": "serio",
+     "objeto": "caja"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "terror",
+   "dia": 14,
+   "texto": "At five in the morning, the cans fall.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "simbolo": "!"
+  },
+  {
+   "sitio": "callejon",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 14,
+   "texto": "You run outside. There's somebody at the end of the alley. In a long coat. Carrying a plate.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "correr",
+     "e": "miedo",
+     "objeto": "linterna"
+    }
+   ],
+   "clima": "niebla",
+   "sfx": "whoosh",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "callejon",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 14,
+   "texto": "She looks at you for one second. And she runs.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "fondo",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:MOM"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "calle",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 14,
+   "texto": "You follow her. Left, right, past the bakery. To Mill Street. To the house you're not allowed to open.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "paso",
+     "pose": "correr",
+     "e": "serio",
+     "objeto": "linterna"
+    }
+   ],
+   "trafico": false,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 14,
+   "texto": "And tonight, the door isn't locked.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "fondo",
+     "pose": "quieto",
+     "e": "miedo",
+     "objeto": "linterna"
+    }
+   ],
+   "etiquetas": [
+    "Rule 2: broken"
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 14,
+   "texto": "Inside, on the door frame, there are pencil lines. A child's height. Age two. Age three. Age four.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "taquilla",
+     "pose": "quieto",
+     "e": "preocupado",
+     "objeto": "linterna"
+    }
+   ],
+   "luz": "foco"
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 14,
+   "texto": "There's no age five. You put your back against the wood, and you don't know why.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "taquilla",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "anillo": true,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 14,
+   "texto": "And beside each line, a name. Then, in the dark, right next to your hand, a phone starts to ring.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "ding",
+   "etiquetas": [
+    "Jamie",
+    "Jamie",
+    "Jamie"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "madrugada",
+   "animo": "terror",
+   "dia": 14,
+   "texto": "There's one rule left in this town. Don't answer the phone. And you pick it up.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "telefono",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ],
+   "capitulo": "Don't answer"
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "madrugada",
+   "animo": "terror",
+   "dia": 14,
+   "texto": "At first there's only breathing. Then a woman's voice, very soft. One, she says. Two. Three.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "telefono",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "madrugada",
+   "animo": "terror",
+   "dia": 14,
+   "texto": "She counts all the way to a hundred. And then she says: ready or not, here I come.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "telefono",
+     "e": "miedo"
+    }
+   ],
+   "panel": {
+    "titulo": "COUNT",
+    "de": 1,
+    "a": 100,
+    "insignia": "She never stops"
+   },
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "madrugada",
+   "animo": "terror",
+   "dia": 14,
+   "texto": "And she hangs up. And you're crying. And you have no idea why.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "triste",
+     "objeto": "telefono"
+    }
+   ],
+   "silencio": true,
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 20,
+   "texto": "On day twenty, you find a phone line that goes out of town. You call the man in the suit.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "telefono",
+     "e": "serio"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 20,
+   "texto": "You weren't supposed to pick up yet, he says. The doctor said to go slow.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "despacho",
+     "pose": "telefono",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:MAN"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 20,
+   "texto": "What doctor? you say. Who is paying for this? Where does a million dollars come from?",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "telefono",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "aeropuerto",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 20,
+   "texto": "It isn't a salary, he says. It's a reward. Six hundred neighbors put it together, twenty years ago. For whoever found Jamie.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "asiento",
+     "pose": "sentado",
+     "e": "triste",
+     "objeto": "maleta"
+    }
+   ],
+   "transicion": "flash",
+   "etiquetas": [
+    "Reward"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:MAN"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 20,
+   "texto": "And did somebody find them?",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "telefono",
+     "e": "miedo"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 20,
+   "texto": "Last Christmas you did one of those DNA tests, he says. To see where you came from. Do you remember?",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "despacho",
+     "pose": "telefono",
+     "e": "serio"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 20,
+   "texto": "You found Jamie. You did it by yourself. You just didn't open the email.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "quieto",
+     "e": "miedo",
+     "objeto": "telefono"
+    }
+   ],
+   "etiquetas": [
+    "Match: 100%"
+   ],
+   "sfx": "golpe"
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 20,
+   "texto": "There was one match on the list. It said: parent.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "pantalla",
+     "pose": "senalar",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "pantalla": "#37c8b4",
+   "etiquetas": [
+    "Parent / child"
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 20,
+   "texto": "You sit on the roof until the sun goes down. You were never thrown away. You were lost.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 20,
+   "texto": "But lost how? A four-year-old doesn't walk out of a valley alone.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "simbolo": "?"
+  },
+  {
+   "sitio": "cocina",
+   "hora": "amanecer",
+   "animo": "calido",
+   "dia": 24,
+   "texto": "And on day twenty-four you close your eyes, you take a bite of the toast, and this time you let it come.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "transicion": "barrido",
+   "luz": "velas",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "fiesta",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 24,
+   "texto": "The night they all left. Music on somebody's truck. Everyone is trying not to cry. And you're bored.",
+   "quien": [
+    {
+     "id": "KID",
+     "en": "pista",
+     "pose": "arriba",
+     "e": "feliz"
+    },
+    {
+     "id": "MOM",
+     "en": "pista2",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "flash",
+   "clima": "polvo",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:KID"
+    }
+   ]
+  },
+  {
+   "sitio": "callejon",
+   "hora": "noche",
+   "animo": "alegre",
+   "dia": 24,
+   "texto": "One more game, you say. Just one. And your mom puts her hands over her eyes, and she starts to count.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "pared",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "KID",
+     "en": "centro",
+     "pose": "correr",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "One... two... three..."
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:MOM"
+    }
+   ]
+  },
+  {
+   "sitio": "callejon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 24,
+   "texto": "You need the best place in the world. And there's a truck, with blankets, and a door that's open.",
+   "quien": [
+    {
+     "id": "KID",
+     "en": "contenedor",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:KID"
+    }
+   ]
+  },
+  {
+   "sitio": "coche",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 24,
+   "texto": "It was warm in there. You fell asleep. And the truck was one of the first to leave.",
+   "quien": [
+    {
+     "id": "DRIVER",
+     "en": "conductor",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "etiquetas": [
+    "900 miles"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:DRIVER"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "madrugada",
+   "animo": "frio",
+   "dia": 24,
+   "texto": "He found you nine hundred miles away, two days later. He'd made six stops. He didn't know which town was yours.",
+   "quien": [
+    {
+     "id": "DRIVER",
+     "en": "farola",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "KID",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:DRIVER"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 24,
+   "texto": "They asked your name. They asked for days. And you wouldn't say a word.",
+   "quien": [
+    {
+     "id": "KID",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "serio"
+    },
+    {
+     "id": "DRIVER",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "Name: unknown"
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 24,
+   "texto": "You only said one thing. You said it to everybody. Shh. I'm hiding.",
+   "quien": [
+    {
+     "id": "KID",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "azotea",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 24,
+   "texto": "You've been winning a game of hide-and-seek for twenty years. And tonight, you know who's still looking.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ],
+   "capitulo": "Ready or not"
+  },
+  {
+   "sitio": "azotea",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 24,
+   "texto": "Everybody else left Marlow. She didn't. She said: if Jamie comes back, somebody has to be home.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "7300 nights"
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 24,
+   "texto": "She cut the grass. She fixed the lights. She made toast every morning, in case you woke up hungry.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "transicion": "flash",
+   "luz": "velas",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:MOM"
+    }
+   ]
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 24,
+   "texto": "And every night at nine, the time you went to hide, she rang every phone in town. And she counted. So you'd know the game wasn't over.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "centro",
+     "pose": "telefono",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "9:00 p.m."
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:MOM"
+    }
+   ]
+  },
+  {
+   "sitio": "parque",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 24,
+   "texto": "Then the email came. And she was so scared, she hired a lawyer to invent a job.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "banco",
+     "pose": "sentado",
+     "e": "serio"
+    },
+    {
+     "id": "MOM",
+     "en": "banco2",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "transicion": "flash",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:MAN"
+    }
+   ]
+  },
+  {
+   "sitio": "parque",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 24,
+   "texto": "What if Jamie hates me? she said. What if I open the door and it's just a stranger? Let them come home first. Then let them decide.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "banco2",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:MOM"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 28,
+   "texto": "On day twenty-eight, the lawyer sends you a message. You can leave tonight. The money is yours either way.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "preocupado",
+     "objeto": "movil"
+    }
+   ],
+   "trafico": false,
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 28,
+   "texto": "One million dollars. An open road. And a woman who's too afraid to knock.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "paso",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "simbolo": "?"
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 29,
+   "texto": "So on night twenty-nine, you go back to the house on Mill Street. And you wait for nine o'clock.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "fondo",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Mill Street"
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 29,
+   "texto": "The phone rings. You pick it up on the first ring. One, she says. Two. Three.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "telefono",
+     "e": "serio"
+    }
+   ],
+   "sfx": "ding",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 29,
+   "texto": "And then you hear it twice. In the phone, and through the ceiling. She's here. She's upstairs.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "simbolo": "!",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 29,
+   "texto": "And your legs just go. Down the stairs, behind the boxes, knees against your chest.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "escalera",
+     "pose": "correr",
+     "e": "miedo"
+    }
+   ],
+   "luz": "parpadeo",
+   "sfx": "whoosh"
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 29,
+   "texto": "Ninety-seven. Ninety-eight. Ninety-nine.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cajas",
+     "pose": "caido",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "97... 98... 99..."
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 29,
+   "texto": "One hundred. Ready or not. And then her voice breaks, and she can't say the rest.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cajas",
+     "pose": "caido",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 29,
+   "texto": "You hear her on the stairs. One step. Then another. And she stops halfway down.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "escalera",
+     "pose": "quieto",
+     "e": "triste",
+     "objeto": "linterna"
+    }
+   ],
+   "luz": "foco"
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 29,
+   "texto": "I give up, she says, to the dark. I give up, honey. You win. You can come out now.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "escalera",
+     "pose": "quieto",
+     "e": "triste",
+     "objeto": "linterna"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:MOM"
+    }
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 29,
+   "texto": "Nobody had ever told you that. In twenty years, nobody told you that you could come out.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cajas",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 29,
+   "texto": "So you stand up. You're a head taller than her. There's dust in your hair.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "MOM",
+     "en": "escalera",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "luz": "velas",
+   "anillo": true
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 29,
+   "texto": "And she looks at you, the way you look at the sun. And she puts one hand on your head.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "MOM",
+     "en": "escalera",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:MOM"
+    },
+    {
+     "cam": "dos:YOU,MOM"
+    }
+   ]
+  },
+  {
+   "sitio": "sotano",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 29,
+   "texto": "Found you, she says.",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "escalera",
+     "pose": "abrazo",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "abrazo",
+     "e": "feliz"
+    }
+   ],
+   "simbolo": "corazon"
+  },
+  {
+   "sitio": "cocina",
+   "hora": "amanecer",
+   "animo": "alegre",
+   "dia": 31,
+   "texto": "On day thirty-one there are two plates on the table. And you ask what Jamie was like. And she talks until lunch.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "MOM",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "feliz",
+     "objeto": "taza"
+    }
+   ],
+   "transicion": "barrido",
+   "etiquetas": [
+    "Two plates"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 31,
+   "texto": "She gets a pencil. You put your back against the door frame. And she has to stand on a chair.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "taquilla",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "MOM",
+     "en": "taquilla2",
+     "pose": "senalar",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Age 24"
+   ],
+   "sfx": "ding",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "epico",
+   "dia": 31,
+   "texto": "You spent the million on the bus line, the bakery, and the school. Forty families have come back so far.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "MAN",
+     "en": "parada",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "MOM",
+     "en": "escaparate",
+     "pose": "saludar",
+     "e": "feliz"
+    }
+   ],
+   "trafico": true,
+   "clima": "hojas",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "parque",
+   "hora": "noche",
+   "animo": "alegre",
+   "dia": 31,
+   "texto": "And at nine o'clock, the phones don't ring anymore. There are kids in the street, playing hide-and-seek.",
+   "quien": [
+    {
+     "id": "KID",
+     "en": "camino",
+     "pose": "correr",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "arbol",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "luz": "fiesta",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:KID"
+    }
+   ]
+  },
+  {
+   "sitio": "parque",
+   "hora": "noche",
+   "animo": "alegre",
+   "dia": 31,
+   "texto": "You let them hide. And you always, always tell them when the game is over.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "arbol",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    }
+   ],
+   "silencio": true
+  }
+ ]
+}

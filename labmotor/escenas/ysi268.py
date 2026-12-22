@@ -15,6 +15,7 @@ ROOM = fondo('65-dormitorio-madrugada')
 HALL = fondo('75-pasillo-noche')               # pasillo con la puerta del baño
 INT = fondo('46-interior-sangre', .45)
 
+PASOS = [(5, 'Piernas'), (6, 'Tensión'), (7, 'Vago'), (8, 'Corazón'), (9, 'Cerebro')]   # prueba "lista"
 NAME_T = wt(11, -1) - .05
 BLACK_T = wt(2, -3)               # "todo se vuelve negro"
 ROOMCAM = (300, 560, 1.15)
@@ -22,7 +23,7 @@ ROOMCAM = (300, 560, 1.15)
 def blanket():
     body([(110, 650), (250, 625), (420, 640), (520, 680), (540, 980), (90, 980)], '#4f9a86', '#7cc4ad', 4)
 def wc_door():
-    rect(235, 250, 70, 40, W_, 6, 3); stxt(*screen(270, 270), TX['wc'], 22, K, 0)
+    rect(235, 330, 70, 40, W_, 6, 3); stxt(*screen(270, 350), TX['wc'], 22, K, 0)
 
 def room_frame(t, i, u):
     camset(*ROOMCAM)
@@ -109,7 +110,7 @@ def inside_frame(t, i, u, p):
     # rótulos
     if i == 4: tag(*R(HEART), TX['blood'], '#ff8c95', dy=-90)
     if i == 5: tag(*R((0, 280)), TX['legs'], '#ff8c95', dx=140); arrow(R((90, -60)), R((90, 200)), '#ff8c95', 5)
-    if i == 6: gauge(450, 250, .28, t, TX['pressure']); tag(450, 250, TX['night'], '#9db0ea', dy=-90)
+    if i == 6: gauge(450, 310, .28, t, TX['pressure']); tag(450, 310, TX['night'], '#9db0ea', dy=-90)
     if i == 7: tag(*R(BLAD), TX['bladder'], '#f2d35a', dx=-150)
     if i == 8:
         tag(*R(HEART), TX['heart'], '#ff8c95', dx=-150)
@@ -128,8 +129,9 @@ def frame(t):
     if 3 <= i <= 10:
         im = inside_frame(t, i, u, p)
         if i == 3 and u < .14: im = Image.blend(room_frame(t, 2, 1.), im, e(u / .14))
-        return im
-    return room_frame(t, i, u)
+    else: im = room_frame(t, i, u)
+    if i < N - 1: canvas(im); lista(PASOS, t)
+    return im
 
 def sonidos(note, zap, rng):
     for k in range(int((marks[2] - marks[1]) / .5)): note(marks[1] + .3 + .5 * k, .15, .008, 0, decay=4, noise=30)   # pasos

@@ -14,6 +14,7 @@ TX = {
 ROOM = fondo('03-dormitorio-noche')
 INT = fondo('246-interior-musculo', .45)
 
+PASOS = [(6, 'Short'), (7, 'No brake'), (8, 'Nerve'), (9, 'Locked')]   # prueba "lista"
 NAME_T = wt(11, -1) - .05
 CRAMP_T = wt(2, 3)                # "locks"
 
@@ -77,7 +78,7 @@ def inside_frame(t, i, u, p):
         dot(*sensor, 12, col(A, .25 + .75 * brake_on), 3)
         if brake_on:
             for j in range(2): q = mix(sensor, (160, 200), (t * .8 + j / 2) % 1); dot(*q, 6, A)
-    if i == 4: tag(150, 150, TX['nerve'], Y, dx=-70, dy=40); tag(230, 400, TX['calf'], '#ff8a7a', dx=-130)
+    if i == 4: tag(150, 150, TX['nerve'], Y, dx=-70, dy=80); tag(230, 400, TX['calf'], '#ff8a7a', dx=-130)
     if i == 5: tag(*sensor, TX['brake'], A, dx=-110); ring(*sensor, 30, t, A)
     if i == 7: tag(*sensor, TX['brake'] + ': zzz', '#6d8fa6', dx=-130)
     if i == 10: ring(230, 380, 90, t, '#ff6b6b'); tag(230, 380, TX['knot'], '#ff6b6b', dx=150)
@@ -90,8 +91,9 @@ def frame(t):
     if 3 <= i <= 10:
         im = inside_frame(t, i, u, p)
         if i == 3 and u < .14: im = Image.blend(room_frame(t, 2, 1.), im, e(u / .14))
-        return im
-    return room_frame(t, i, u)
+    else: im = room_frame(t, i, u)
+    if i < N - 1: canvas(im); lista(PASOS, t)
+    return im
 
 def sonidos(note, zap, rng):
     note(CRAMP_T, .5, .04, 300, 900)

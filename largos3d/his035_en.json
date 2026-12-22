@@ -1,0 +1,2149 @@
+{
+ "id": "his035_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "NIGHT",
+ "partes": true,
+ "reparto": {
+  "YOU": {
+   "color": "#3aa0e8",
+   "halo": "#ff7a2e",
+   "pelo": "corto",
+   "peloColor": "#2a1c18"
+  },
+  "ANA": {
+   "color": "#e85a7a",
+   "halo": "#ffc7a6",
+   "pelo": "rizos",
+   "peloColor": "#2a1c18"
+  },
+  "RUTH": {
+   "color": "#7a5a9a",
+   "halo": "#c7a6ff",
+   "pelo": "mono",
+   "peloColor": "#e8e8ec",
+   "gafas": "#5a3a2a"
+  },
+  "AGENT": {
+   "color": "#23262e",
+   "halo": "#ff3d2e",
+   "pelo": "corto",
+   "peloColor": "#111116",
+   "corbata": "#8a1f1f",
+   "k": 1.08
+  },
+  "NURSE": {
+   "color": "#5ac0b0",
+   "halo": "#ffffff",
+   "pelo": "coleta",
+   "peloColor": "#8a4a20"
+  },
+  "MAN": {
+   "color": "#8a7a4a",
+   "halo": "#ffffff",
+   "pelo": "gorra",
+   "peloColor": "#3a5a3a"
+  }
+ },
+ "titulo": "Every Phone on Earth Rang at 4:12 AM. Yours Was the Only One Calling.",
+ "descripcion": "At 4:12 in the morning every phone on Earth rings, and everyone hears your voice for eleven seconds. You were asleep.\n\nAn original animated story in 4 parts. Fiction.\n\n#story #animation",
+ "tags": [
+  "every phone rang story",
+  "mystery story",
+  "animated story",
+  "story time",
+  "scary story"
+ ],
+ "paquete": {
+  "titulo": "Every Phone on Earth Rang at 4:12 AM. Yours Was the Only One Calling.",
+  "miniatura": "you on a rooftop with a phone, thousands of lit phones below; text: IT WAS YOUR VOICE"
+ },
+ "promesa": "By the end of this, you'll know who was really talking, and why your phone was the only one that stayed silent.",
+ "originalidad": "The voice that called the whole world was only an operator, carrying every message people never dared to send.",
+ "gancho": {
+  "formula": "a-ti",
+  "nota": 0,
+  "descartados": [
+   "Eight billion people heard your voice last night. You were asleep.",
+   "One outgoing call: everyone."
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "azotea",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 9,
+   "texto": "Every phone on Earth is about to ring. And the whole world is outside your building, begging you to stop it. Or begging you not to.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "miedo",
+     "objeto": "movil"
+    }
+   ],
+   "luz": "sirena",
+   "etiquetas": [
+    "4:09 a.m."
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ],
+   "capitulo": "Eleven seconds"
+  },
+  {
+   "sitio": "azotea",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 9,
+   "texto": "In three minutes, eight billion people are going to hear your voice. Again.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "miedo",
+     "objeto": "movil"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 9,
+   "texto": "And you still don't know what you're going to say to them.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "pensar",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "simbolo": "?"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Eight nights earlier, at four twelve in the morning, you're asleep.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "transicion": "rebobinar",
+   "panel": {
+    "titulo": "NIGHT",
+    "de": 9,
+    "a": 1,
+    "insignia": "Eight nights earlier"
+   }
+  },
+  {
+   "sitio": "ciudad",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "And every phone on Earth rings. At the same second.",
+   "quien": [],
+   "planos": [
+    {
+     "cam": "aerea"
+    }
+   ],
+   "sfx": "ding",
+   "etiquetas": [
+    "4:12 a.m."
+   ]
+  },
+  {
+   "sitio": "tienda",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Phones that are off. Phones with no battery. A plastic phone in a toy store.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "caja",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "ding",
+   "etiquetas": [
+    "No battery",
+    "No line"
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "A nurse on the night shift picks up. And a stranger's voice says: it wasn't your fault. You did everything right.",
+   "quien": [
+    {
+     "id": "NURSE",
+     "en": "silla",
+     "pose": "telefono",
+     "e": "preocupado"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "Nobody knows what she's been carrying since Tuesday. Nobody. And she sits down and cries.",
+   "quien": [
+    {
+     "id": "NURSE",
+     "en": "silla",
+     "pose": "quieto",
+     "e": "triste",
+     "objeto": "telefono"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:NURSE"
+    }
+   ]
+  },
+  {
+   "sitio": "puerto",
+   "hora": "madrugada",
+   "animo": "calido",
+   "dia": 1,
+   "texto": "A fisherman hears: he forgave you years ago. He just didn't know how to tell you.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "muelle",
+     "pose": "telefono",
+     "e": "triste"
+    }
+   ],
+   "clima": "niebla",
+   "etiquetas": [
+    "11 seconds"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:MAN"
+    }
+   ]
+  },
+  {
+   "sitio": "espacio",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 1,
+   "texto": "Eleven seconds each. A different message for every person alive. And always the same voice.",
+   "quien": [],
+   "planos": [
+    {
+     "cam": "planeta"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "etiquetas": [
+    "11 seconds",
+    "8 billion people"
+   ]
+  },
+  {
+   "sitio": "cocina_rest",
+   "hora": "madrugada",
+   "animo": "asombro",
+   "dia": 1,
+   "texto": "A cook in Naples hears it in Italian. A grandmother in Cardiff hears it in Welsh. Nobody has to ask twice.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "fogon",
+     "pose": "telefono",
+     "e": "preocupado"
+    }
+   ],
+   "sfx": "ding",
+   "etiquetas": [
+    "7000 languages"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "pase"
+    }
+   ]
+  },
+  {
+   "sitio": "clase",
+   "hora": "amanecer",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "And only eight people, out of eight billion, get no message at all. They pick up, and there's just somebody breathing.",
+   "quien": [
+    {
+     "id": "NURSE",
+     "en": "profe",
+     "pose": "quieto",
+     "e": "preocupado",
+     "objeto": "papel"
+    }
+   ],
+   "transicion": "barrido",
+   "etiquetas": [
+    "8 people heard nothing"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:NURSE"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "amanecer",
+   "animo": "calido",
+   "dia": 1,
+   "texto": "You slept through the whole thing. Yours is the only phone on Earth that didn't ring.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "call_center",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "You don't even check the news. You go to work. You answer phones for an airline. You say sorry for a living, about eight hundred times a week.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "puesto",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "NURSE",
+     "en": "puesto2",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "847 apologies a week"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "call_center",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "But today, nobody's calling. The whole floor is quiet.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "puesto",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "call_center",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "You say good morning. And the woman at the next desk drops her cup.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "puesto",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "NURSE",
+     "en": "puesto2",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "simbolo": "!"
+  },
+  {
+   "sitio": "call_center",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Say that again, she says.",
+   "quien": [
+    {
+     "id": "NURSE",
+     "en": "puesto2",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "YOU",
+     "en": "puesto",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:NURSE"
+    }
+   ]
+  },
+  {
+   "sitio": "call_center",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "Good morning? And forty people stand up, one by one, and look at you.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pasillo",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "AGENT",
+     "en": "jefe",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "bano",
+   "hora": "dia",
+   "animo": "terror",
+   "dia": 1,
+   "texto": "You lock yourself in the bathroom, and you take out your phone. Zero missed calls.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "lavabo",
+     "pose": "quieto",
+     "e": "miedo",
+     "objeto": "movil"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "bano",
+   "hora": "dia",
+   "animo": "terror",
+   "dia": 1,
+   "texto": "But there's one outgoing call. Four twelve a.m. Eleven seconds.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "lavabo",
+     "pose": "movil",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Outgoing: 4:12 a.m."
+   ],
+   "planos": [
+    {
+     "cam": "espejo"
+    }
+   ]
+  },
+  {
+   "sitio": "bano",
+   "hora": "dia",
+   "animo": "terror",
+   "dia": 1,
+   "texto": "And where the number should be, it says: everyone.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "espejo",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "Every phone on Earth rang with your voice. And by five in the afternoon, the world has found out it's yours.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "correr",
+     "e": "miedo"
+    },
+    {
+     "id": "MAN",
+     "en": "parada",
+     "pose": "senalar",
+     "e": "preocupado"
+    }
+   ],
+   "trafico": false,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ],
+   "capitulo": "What did you tell me?"
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "It's on every channel. Somebody at work recorded you saying good morning.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "tele",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "barrido",
+   "luz": "tele"
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "And that night, you're in a room with no windows. How did you do it? says the woman across the table.",
+   "quien": [
+    {
+     "id": "AGENT",
+     "en": "frente",
+     "pose": "sentado",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:AGENT"
+    }
+   ]
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "I was asleep, you say. I don't even call my own family.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 1,
+   "texto": "She does the math. Eight billion people, eleven seconds each. That's almost two thousand eight hundred years of talking.",
+   "quien": [
+    {
+     "id": "AGENT",
+     "en": "pantalla",
+     "pose": "senalar",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "pantalla": "#ff7a2e",
+   "panel": {
+    "titulo": "YEARS OF TALKING",
+    "de": 0,
+    "a": 2800,
+    "insignia": "In eleven seconds"
+   },
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:AGENT"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 1,
+   "texto": "You'd have to have started before Rome existed, she says. And you did it all in one breath.",
+   "quien": [
+    {
+     "id": "AGENT",
+     "en": "pantalla",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:AGENT"
+    }
+   ]
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 1,
+   "texto": "And what did I tell you? you ask her. She turns off the recorder.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "pensar",
+     "e": "preocupado"
+    },
+    {
+     "id": "AGENT",
+     "en": "pantalla",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "simbolo": "?"
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 1,
+   "texto": "You told me my brother kept my seat at the table, she says. I haven't been home in ten years.",
+   "quien": [
+    {
+     "id": "AGENT",
+     "en": "pantalla",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:AGENT"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 2,
+   "texto": "And the next night, at four twelve, it happens again. You're standing up. You're wide awake. Your mouth is closed.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "miedo",
+     "objeto": "movil"
+    }
+   ],
+   "etiquetas": [
+    "4:12 a.m."
+   ],
+   "transicion": "barrido",
+   "sfx": "ding",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "ciudad",
+   "hora": "madrugada",
+   "animo": "epico",
+   "dia": 2,
+   "texto": "Eight billion phones. But this time it isn't eleven seconds. It's twenty-two.",
+   "quien": [],
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "ventana"
+    }
+   ],
+   "etiquetas": [
+    "22 seconds"
+   ]
+  },
+  {
+   "sitio": "plato_tv",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "The third night, forty-four. It's doubling. And while it rings, nothing else can get through.",
+   "quien": [
+    {
+     "id": "AGENT",
+     "en": "presentador",
+     "pose": "senalar",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "publico",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "barrido",
+   "panel": {
+    "titulo": "SECONDS",
+    "de": 22,
+    "a": 44,
+    "insignia": "It doubles every night"
+   }
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "terror",
+   "dia": 3,
+   "texto": "Not an ambulance. Not a fire truck. By night nine, the world won't be able to call for help for forty-seven minutes.",
+   "quien": [
+    {
+     "id": "NURSE",
+     "en": "pie",
+     "pose": "telefono",
+     "e": "miedo"
+    },
+    {
+     "id": "MAN",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "luz": "sirena",
+   "etiquetas": [
+    "Night 9: 47 minutes"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:NURSE"
+    }
+   ]
+  },
+  {
+   "sitio": "jefe",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "And after that, an hour and a half. And after that, three. Do you see the problem? she says.",
+   "quien": [
+    {
+     "id": "AGENT",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "ventana",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "jefe"
+    }
+   ]
+  },
+  {
+   "sitio": "jefe",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 3,
+   "texto": "You see it. But you look down at the street, and you see something worse.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "ventana",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 5,
+   "texto": "Nobody's talking to anybody. They're all sitting there with their phones on the table. Waiting for four twelve.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "mesa1",
+     "pose": "sentado",
+     "e": "triste",
+     "objeto": "movil"
+    },
+    {
+     "id": "NURSE",
+     "en": "mesa2",
+     "pose": "sentado",
+     "e": "triste",
+     "objeto": "movil"
+    }
+   ],
+   "transicion": "barrido",
+   "etiquetas": [
+    "Waiting"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:MAN"
+    }
+   ]
+  },
+  {
+   "sitio": "restaurante",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 5,
+   "texto": "Husbands and wives. Not one word. Why say anything, when the voice is going to say it for you?",
+   "quien": [
+    {
+     "id": "NURSE",
+     "en": "mesa",
+     "pose": "sentado",
+     "e": "normal",
+     "objeto": "movil"
+    },
+    {
+     "id": "MAN",
+     "en": "mesa2",
+     "pose": "sentado",
+     "e": "normal",
+     "objeto": "movil"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:NURSE"
+    }
+   ]
+  },
+  {
+   "sitio": "feria",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 6,
+   "texto": "And they follow you everywhere. Tell me again, they say. Please. Just tell me one more thing.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "MAN",
+     "en": "caseta",
+     "pose": "senalar",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "barrido",
+   "etiquetas": [
+    "Tell me again"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "callejon",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 6,
+   "texto": "So you run. Down an alley, over a fence, into the first door that opens.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "correr",
+     "e": "miedo"
+    }
+   ],
+   "clima": "lluvia",
+   "sfx": "whoosh"
+  },
+  {
+   "sitio": "almacen",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 6,
+   "texto": "It's an old telephone building. Thousands of cables. And an old woman with a flashlight, who isn't surprised at all.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pasillo",
+     "pose": "quieto",
+     "e": "preocupado"
+    },
+    {
+     "id": "RUTH",
+     "en": "cajas",
+     "pose": "quieto",
+     "e": "normal",
+     "objeto": "linterna"
+    }
+   ],
+   "luz": "foco",
+   "clima": "polvo",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "almacen",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 6,
+   "texto": "It took you long enough, she says. You're not the one who's talking, honey. You're the operator.",
+   "quien": [
+    {
+     "id": "RUTH",
+     "en": "cajas",
+     "pose": "quieto",
+     "e": "serio",
+     "objeto": "linterna"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:RUTH"
+    }
+   ]
+  },
+  {
+   "sitio": "almacen",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 6,
+   "texto": "Every phone on Earth rang with your voice. But the old woman says that not one of those words was yours.",
+   "quien": [
+    {
+     "id": "RUTH",
+     "en": "cajas",
+     "pose": "senalar",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "pasillo",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:RUTH"
+    }
+   ],
+   "capitulo": "The operator"
+  },
+  {
+   "sitio": "almacen",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 6,
+   "texto": "Her name is Ruth. She connected calls in this building for forty-one years. By hand. With a plug.",
+   "quien": [
+    {
+     "id": "RUTH",
+     "en": "cajas",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "Ruth - 41 years on the line"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:RUTH"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 6,
+   "texto": "The first woman to do it was Emma Nutt. Eighteen seventy-eight, in Boston. They say she remembered every number in the book.",
+   "quien": [
+    {
+     "id": "RUTH",
+     "en": "mesa",
+     "pose": "telefono",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "flash",
+   "etiquetas": [
+    "Emma Nutt - 1878"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:RUTH"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 6,
+   "texto": "And back then nobody even knew what to say. Bell wanted people to answer with ahoy. It was Edison who pushed for hello.",
+   "quien": [
+    {
+     "id": "RUTH",
+     "en": "mesa",
+     "pose": "telefono",
+     "e": "normal"
+    }
+   ],
+   "etiquetas": [
+    "Ahoy"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:RUTH"
+    }
+   ]
+  },
+  {
+   "sitio": "almacen",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 6,
+   "texto": "An operator doesn't have an opinion, Ruth says. She takes a voice from here, and she puts it there.",
+   "quien": [
+    {
+     "id": "RUTH",
+     "en": "cajas",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "pasillo",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:RUTH"
+    }
+   ]
+  },
+  {
+   "sitio": "almacen",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 6,
+   "texto": "So think. Who told that nurse it wasn't her fault?",
+   "quien": [
+    {
+     "id": "RUTH",
+     "en": "cajas",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "simbolo": "idea",
+   "planos": [
+    {
+     "cam": "cara:RUTH"
+    }
+   ]
+  },
+  {
+   "sitio": "hospital",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 7,
+   "texto": "So you go and ask. You find the nurse. And you find the family of the man she lost on Tuesday.",
+   "quien": [
+    {
+     "id": "NURSE",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "preocupado"
+    },
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 7,
+   "texto": "I wanted to tell her, says his son. That it wasn't her fault. I had her number and everything. I just never called.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "taquilla",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:MAN"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 7,
+   "texto": "And there it is. That's what it was. All of it.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "anillo": true,
+   "sfx": "golpe",
+   "etiquetas": [
+    "He never called"
+   ]
+  },
+  {
+   "sitio": "fondo_mar",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 7,
+   "texto": "Every message somebody wrote and deleted. Every call with the number typed in and the thumb in the air. They had to go somewhere.",
+   "quien": [],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "arrecife"
+    }
+   ],
+   "etiquetas": [
+    "Unsent",
+    "Unsent",
+    "Unsent"
+   ]
+  },
+  {
+   "sitio": "almacen",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 7,
+   "texto": "The line is full, says Ruth. It's been filling up for a hundred years. And it's coming out through you.",
+   "quien": [
+    {
+     "id": "RUTH",
+     "en": "cajas",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "pasillo",
+     "pose": "pensar",
+     "e": "preocupado"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:RUTH"
+    }
+   ]
+  },
+  {
+   "sitio": "almacen",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 7,
+   "texto": "Why me? you say. And she looks at you for a while.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pasillo",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "simbolo": "?"
+  },
+  {
+   "sitio": "almacen",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 7,
+   "texto": "You say sorry eight hundred times a week, honey. When was the last time you called somebody of yours?",
+   "quien": [
+    {
+     "id": "RUTH",
+     "en": "cajas",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:RUTH"
+    }
+   ]
+  },
+  {
+   "sitio": "parque",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 7,
+   "texto": "You had a sister. You have a sister. Ana. You stopped talking over a borrowed car, and then it had been four years.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "banco",
+     "pose": "sentado",
+     "e": "triste",
+     "objeto": "movil"
+    }
+   ],
+   "transicion": "barrido",
+   "etiquetas": [
+    "ANA - 4 years"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 8,
+   "texto": "Night eight. Twenty-three minutes. In Lisbon, a house burns down, because nobody can call the fire station.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "farola",
+     "pose": "quieto",
+     "e": "miedo",
+     "objeto": "movil"
+    }
+   ],
+   "panel": {
+    "titulo": "SECONDS",
+    "de": 44,
+    "a": 1408,
+    "insignia": "Night eight"
+   },
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 8,
+   "texto": "We're going to turn off every network on the planet, says the agent. It won't work, you say. It rang on a toy.",
+   "quien": [
+    {
+     "id": "AGENT",
+     "en": "frente",
+     "pose": "sentado",
+     "e": "preocupado"
+    },
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:AGENT"
+    }
+   ]
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 8,
+   "texto": "You can't cut the line. You have to empty it. Everybody has to make the call. The real one. Before four twelve.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "serio"
+    },
+    {
+     "id": "AGENT",
+     "en": "frente",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "espejo"
+    }
+   ]
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 8,
+   "texto": "Eight billion people, she says. In fourteen hours. And who's going to convince them?",
+   "quien": [
+    {
+     "id": "AGENT",
+     "en": "frente",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:AGENT"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "interrogatorio",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 8,
+   "texto": "And she puts a microphone on the table. And you realize there's only one voice they'll all listen to.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "zoom",
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "espejo"
+    }
+   ]
+  },
+  {
+   "sitio": "plato_tv",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 8,
+   "texto": "Every phone on Earth is going to ring in five hours. And you're standing in front of a camera with your hands shaking.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "atril",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "AGENT",
+     "en": "publico",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "luz": "foco",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ],
+   "capitulo": "Hang up and call"
+  },
+  {
+   "sitio": "plato_tv",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 8,
+   "texto": "Hello, you say. And three billion people stop breathing.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "atril",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "plato_tv",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 8,
+   "texto": "I don't have a message for you. I never did. Somebody you know does. And they've been too scared to call.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "atril",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ]
+  },
+  {
+   "sitio": "plato_tv",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 8,
+   "texto": "And you've got one for somebody too. You already know who. You thought of them just now.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "atril",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "You have theirs"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "plato_tv",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 8,
+   "texto": "So hang up on me. And call them.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "atril",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "ciudad",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 8,
+   "texto": "For one whole minute, nothing happens.",
+   "quien": [],
+   "transicion": "barrido"
+  },
+  {
+   "sitio": "granja",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 8,
+   "texto": "And then, on a farm in Ohio, a phone rings. Dad? It's me. Don't hang up.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "granero",
+     "pose": "telefono",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "ding",
+   "luz": "velas",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:MAN"
+    }
+   ]
+  },
+  {
+   "sitio": "mansion",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 8,
+   "texto": "And another one, in Seoul. And one in Lagos. I kept your letters. I was wrong. I miss your terrible singing.",
+   "quien": [
+    {
+     "id": "NURSE",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "triste"
+    }
+   ],
+   "sfx": "ding",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:NURSE"
+    }
+   ]
+  },
+  {
+   "sitio": "carcel",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 8,
+   "texto": "It isn't magic. When scientists had kids talk to their moms on the phone after a scare, their stress dropped almost as much as with a hug.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "barrotes",
+     "pose": "telefono",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "It really works this way"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:MAN"
+    }
+   ]
+  },
+  {
+   "sitio": "espacio",
+   "hora": "noche",
+   "animo": "epico",
+   "dia": 8,
+   "texto": "A million calls. A hundred million. Four billion. From up there, you'd have seen it light up.",
+   "quien": [],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "planeta"
+    }
+   ],
+   "panel": {
+    "titulo": "MILLIONS OF CALLS",
+    "de": 0,
+    "a": 4000,
+    "insignia": "Tonight"
+   }
+  },
+  {
+   "sitio": "oficina",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 8,
+   "texto": "The agent goes into the hallway, and she dials her brother. Is my chair still there? she says.",
+   "quien": [
+    {
+     "id": "AGENT",
+     "en": "despacho",
+     "pose": "telefono",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:AGENT"
+    }
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 9,
+   "texto": "Four oh nine in the morning. You're on the roof. The street is full of people, and they're all on the phone. And nobody's looking up.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "miedo",
+     "objeto": "movil"
+    }
+   ],
+   "luz": "sirena",
+   "etiquetas": [
+    "4:09 a.m."
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 9,
+   "texto": "Four eleven. You close your mouth. You close your eyes.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "miedo",
+     "objeto": "movil"
+    }
+   ],
+   "etiquetas": [
+    "4:11 a.m."
+   ]
+  },
+  {
+   "sitio": "ciudad",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 9,
+   "texto": "Four twelve.",
+   "quien": [],
+   "planos": [
+    {
+     "cam": "ventana"
+    }
+   ],
+   "etiquetas": [
+    "4:12 a.m."
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "azotea",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 9,
+   "texto": "Nothing.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "azotea",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 9,
+   "texto": "Nothing! The line is empty. And down in the street, people start to scream and hug each other.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "sfx": "golpe",
+   "simbolo": "estrella",
+   "musica": "alegre"
+  },
+  {
+   "sitio": "azotea",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 9,
+   "texto": "And you sit down on an old couch, by yourself. You just told the whole world to make a call. And you didn't make yours.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "luz": "velas",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 9,
+   "texto": "And at four thirteen, one single phone rings. It's yours.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "ding",
+   "etiquetas": [
+    "4:13 a.m."
+   ],
+   "anillo": true
+  },
+  {
+   "sitio": "azotea",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 9,
+   "texto": "Hello? you say.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true
+  },
+  {
+   "sitio": "caravana",
+   "hora": "madrugada",
+   "animo": "triste",
+   "dia": 9,
+   "texto": "I was one of the eight people who heard nothing, says Ana. Did you know that? Everybody got a message. And I got eleven seconds of you, breathing.",
+   "quien": [
+    {
+     "id": "ANA",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "triste"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:ANA"
+    }
+   ]
+  },
+  {
+   "sitio": "caravana",
+   "hora": "madrugada",
+   "animo": "triste",
+   "dia": 9,
+   "texto": "So I figured mine had to come from you. And I got tired of waiting.",
+   "quien": [
+    {
+     "id": "ANA",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "triste"
+    }
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "madrugada",
+   "animo": "triste",
+   "dia": 9,
+   "texto": "You've said sorry eight hundred times a week, for years, to strangers. And now you can't find it.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "madrugada",
+   "animo": "triste",
+   "dia": 9,
+   "texto": "Ahoy, you say. And on the other end, your sister starts to laugh.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "triste"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 40,
+   "texto": "She still says the car was hers. You still say it wasn't. You argue about it every Sunday, for hours.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "ANA",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "feliz",
+     "objeto": "taza"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "almacen",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 40,
+   "texto": "And Ruth keeps one old phone on her table, plugged into nothing. Just in case.",
+   "quien": [
+    {
+     "id": "RUTH",
+     "en": "cajas",
+     "pose": "sentado",
+     "e": "feliz",
+     "objeto": "telefono"
+    },
+    {
+     "id": "YOU",
+     "en": "pasillo",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "clima": "polvo"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "calido",
+   "dia": 40,
+   "texto": "Every phone on Earth is quiet tonight. If yours rings, pick it up. It's probably somebody who took years to dare.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "caido",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "ventana"
+    }
+   ],
+   "silencio": true,
+   "etiquetas": [
+    "4:12 a.m."
+   ]
+  }
+ ]
+}

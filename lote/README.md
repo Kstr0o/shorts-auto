@@ -223,7 +223,7 @@
 >   compara titulos: antes de escribir, busca tambien el MECANISMO en `episodios/*.json`, en los dos idiomas).
 >   Quemados (propuestos y no escritos, no reusar): ysi242-250, 252-267, 269, 271, 272, 274, 276, 277, 281, 284, 286, 287,
 >   289, 290, 295, 296, 300, 305, 307, 309, 310, 312, 313, 316, 317.
->   Siguiente id libre: **ysi318**. Ninguno de la reserva lleva `"prueba": "lista"` (esa prueba la deciden los guiones del martes 22/12).
+>   Siguiente id libre: **ysi318**. La prueba `"prueba": "lista"` va en ysi268 (ES) y ysi301 (EN), lote del 22/12 (casillas: `lista()` en `labmotor/base.py`).
 >
 > **Y si (Laboratorio y Mad Maybe Lab):**
 > - Cada escena lleva `"dibujo"`: una linea con lo que se ve ("El prota apoya la mano en la sarten y luego se mira la ampolla").
