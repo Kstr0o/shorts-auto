@@ -243,7 +243,7 @@ def load(folder, lang):
                 chunks.append((max(marks[j], cur[0][2] - .03), ' '.join(x[1] for x in cur))); cur = []
 def phase(t):
     """(frase i, avance u 0..1, p = i+u)"""
-    i = max(n for n in range(N) if t >= marks[n]); u = clamp((t - marks[i]) / (marks[i + 1] - marks[i])); return i, u, i + u
+    i = max(n for n in range(N) if t >= marks[n]); u = clamp((t - marks[i]) / max(marks[i + 1] - marks[i], 1e-6)); return i, u, i + u   # una frase quitada dura 0
 def wt(j, k): return [w for w in words if w[0] == j][k][2]
 def at(i, u): return lerp(marks[i], marks[i + 1], u)
 def subtitles(im, t):
