@@ -27,6 +27,7 @@ def phone_icon(x, y, s=1., buzz=0, t=0, screen_on=False):
                 xx = x + side * (28 + 10 * k) * s
                 line([(xx, y - 14 * s), (xx + 4 * side * s, y - 4 * s), (xx, y + 6 * s), (xx + 4 * side * s, y + 16 * s)], col(Y, buzz), 3)
 
+ARRANQUE = at(2, .5)   # fotograma 0: el problema ya pasando
 def room_frame(t, i, u):
     if i == 2: camset(*mix(ROOMCAM, (330, 620, 1.55), e(u / .4)))
     else: camset(*ROOMCAM)

@@ -32,12 +32,12 @@
  },
  "escenas": [
   {
-   "fondo": "calle_dia",
+   "fondo": "rayos_rojo",
    "personajes": [
     {
      "n": "toni",
-     "expr": "chulo",
-     "pose": "cruzado",
+     "expr": "enfadado",
+     "pose": "arriba",
      "x": 420
     }
    ],
@@ -45,7 +45,7 @@
     {
      "tipo": "pegatina",
      "texto": {
-      "en": "🥪🕶️"
+      "en": "🐦💥🕶️"
      },
      "y": 650,
      "tam": 110,
@@ -53,12 +53,12 @@
     }
    ],
    "texto": {
-    "en": "Day 83. Toni is a bodyguard. He protects a sandwich."
+    "en": "A seagull just stole your sunglasses. And you're the bodyguard. That's Toni, day 83. He protects a sandwich."
    },
    "destacar": {
     "en": [
-     "bodyguard.",
-     "sandwich."
+     "stole",
+     "bodyguard."
     ]
    }
   },

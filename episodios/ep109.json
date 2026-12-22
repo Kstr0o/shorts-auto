@@ -32,20 +32,28 @@
  },
  "escenas": [
   {
-   "fondo": "rayos",
+   "fondo": "rayos_rojo",
    "personajes": [
     {
+     "n": "colega",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    },
+    {
      "n": "toni",
-     "expr": "chulo",
+     "expr": "sorpresa",
      "pose": "arriba",
-     "x": 420
+     "x": 300,
+     "sudor": true
     }
    ],
    "objetos": [
     {
      "tipo": "pegatina",
      "texto": {
-      "en": "🍀 LUCKY"
+      "en": "0 - 6"
      },
      "y": 650,
      "tam": 110,
@@ -53,12 +61,12 @@
     }
    ],
    "texto": {
-    "en": "Day 87. Toni rents himself as a lucky charm. Fifty dollars a game."
+    "en": "Your team is losing six to zero, and you're the lucky charm. That's Toni, day 87. Fifty dollars a game."
    },
    "destacar": {
     "en": [
-     "lucky",
-     "game."
+     "six",
+     "lucky"
     ]
    }
   },

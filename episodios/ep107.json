@@ -35,17 +35,25 @@
    "fondo": "banco",
    "personajes": [
     {
+     "n": "banquero",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
      "n": "toni",
-     "expr": "chulo",
-     "pose": "cruzado",
-     "x": 420
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 300,
+     "sudor": true
     }
    ],
    "objetos": [
     {
      "tipo": "pegatina",
      "texto": {
-      "en": "🗣️ TRANSLATOR"
+      "en": "😡 ???"
      },
      "y": 650,
      "tam": 110,
@@ -53,12 +61,12 @@
     }
    ],
    "texto": {
-    "en": "Day 85. Toni is a translator. One hundred dollars. He speaks one language."
+    "en": "A man is yelling at you in a language you don't speak. And you're the translator. That's Toni, day 85. He speaks one language."
    },
    "destacar": {
     "en": [
-     "translator.",
-     "one"
+     "yelling",
+     "translator."
     ]
    }
   },

@@ -36,16 +36,17 @@
    "personajes": [
     {
      "n": "toni",
-     "expr": "chulo",
-     "pose": "arriba",
-     "x": 420
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 420,
+     "sudor": true
     }
    ],
    "objetos": [
     {
      "tipo": "pegatina",
      "texto": {
-      "en": "🎤 SUCCESS"
+      "en": "👀👀👀"
      },
      "y": 650,
      "tam": 110,
@@ -53,12 +54,12 @@
     }
    ],
    "texto": {
-    "en": "Day 78. Toni gives a talk about success. Sixty dollars. He has stage fright."
+    "en": "Three hundred people are staring at you. And you forgot your speech. That's Toni, day 78. A talk about success. Sixty dollars."
    },
    "destacar": {
     "en": [
-     "success.",
-     "stage"
+     "staring",
+     "forgot"
     ]
    }
   },

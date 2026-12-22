@@ -36,16 +36,17 @@
    "personajes": [
     {
      "n": "toni",
-     "expr": "chulo",
+     "expr": "sorpresa",
      "pose": "arriba",
-     "x": 420
+     "x": 420,
+     "sudor": true
     }
    ],
    "objetos": [
     {
      "tipo": "pegatina",
      "texto": {
-      "en": "🧸🔧"
+      "en": "🔩🔩🔩"
      },
      "y": 650,
      "tam": 110,
@@ -53,12 +54,12 @@
     }
    ],
    "texto": {
-    "en": "Day 75. Christmas morning. Toni builds toys for parents. Fifteen dollars each. No instructions."
+    "en": "You just built a kid's bike. And there are forty screws left. That's Toni, day 75. Christmas morning. Fifteen dollars a toy. No instructions."
    },
    "destacar": {
     "en": [
-     "parents.",
-     "instructions."
+     "forty",
+     "screws"
     ]
    }
   },

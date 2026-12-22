@@ -7,8 +7,15 @@ import base
 escena, carpeta, lang = sys.argv[1], sys.argv[2], sys.argv[3]
 base.load(carpeta, lang)
 spec = importlib.util.spec_from_file_location('escena', escena); mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+frame = mod.frame
+if hasattr(mod, 'ARRANQUE'):   # segundo de la frase 2 en el que se ve el problema: el fotograma 0 del video es ese, y sigue desde ahi en bucle
+    ini, fin = base.marks[2], base.marks[3]
+    def frame(t):
+        if t >= base.marks[1]: return mod.frame(t)
+        im = mod.frame(ini + (mod.ARRANQUE - ini + t) % (fin - ini))
+        base.canvas(im); base.hook(mod.TX['hook']); return im
 if len(sys.argv) > 4:
     ts = None if sys.argv[4] == 'grid' else [float(x) for x in sys.argv[4].split(',')]
-    print('prev', base.preview(mod.frame, ts))
+    print('prev', base.preview(frame, ts))
 else:
-    print('ok', base.render(mod.frame, mod.sonidos, Path(escena).stem.capitalize() + '-' + lang.upper()))
+    print('ok', base.render(frame, mod.sonidos, Path(escena).stem.capitalize() + '-' + lang.upper()))

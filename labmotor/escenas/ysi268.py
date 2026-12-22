@@ -25,6 +25,7 @@ def blanket():
 def wc_door():
     rect(235, 330, 70, 40, W_, 6, 3); stxt(*screen(270, 350), TX['wc'], 22, K, 0)
 
+ARRANQUE = BLACK_T + .28   # fotograma 0: el problema ya pasando
 def room_frame(t, i, u):
     camset(*ROOMCAM)
     im = background(HALL if i in (0, 2, 11) else ROOM); canvas(im)

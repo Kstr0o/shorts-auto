@@ -35,17 +35,25 @@
    "fondo": "restaurante",
    "personajes": [
     {
+     "n": "banquero",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
      "n": "toni",
-     "expr": "chulo",
-     "pose": "arriba",
-     "x": 420
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 300,
+     "sudor": true
     }
    ],
    "objetos": [
     {
      "tipo": "pegatina",
      "texto": {
-      "en": "🍗 LEFTOVERS"
+      "en": "🤢"
      },
      "y": 650,
      "tam": 110,
@@ -53,11 +61,11 @@
     }
    ],
    "texto": {
-    "en": "Day 76. Toni opens a restaurant. The menu: everyone's Christmas leftovers."
+    "en": "Your customer hates the food. And you didn't even cook it. That's Toni, day 76. His restaurant sells everyone's Christmas leftovers."
    },
    "destacar": {
     "en": [
-     "restaurant.",
+     "hates",
      "leftovers."
     ]
    }

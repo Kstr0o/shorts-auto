@@ -24,6 +24,7 @@ def lid(x, y, m, up):
     rect(ex - 26 * m, ey - 30 * m, 52 * m, 30 * m - 22 * m + h, SKIN, 10 * m)
     line([(ex - 24 * m, ey - 22 * m + h), (ex + 24 * m, ey - 22 * m + h)], K, 3 * m)
 
+ARRANQUE = at(2, .5)   # fotograma 0: el problema ya pasando
 def room_frame(t, i, u):
     camset(*ROOMCAM)
     im = background(ROOM); canvas(im)

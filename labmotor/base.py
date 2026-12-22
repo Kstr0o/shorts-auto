@@ -288,7 +288,7 @@ def render(frame, sonidos, name):
     out.unlink(); return final
 def preview(frame, ts=None, path=None):
     if ts is None:
-        ts = []
+        ts = [0]  # lo primero que se ve al deslizar
         for k in range(N): ts += [at(k, .3), at(k, .8)]
     cols = 7; rows = math.ceil(len(ts) / cols)
     grid = Image.new('RGB', (cols * 216, rows * 384))

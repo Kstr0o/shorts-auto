@@ -36,16 +36,17 @@
    "personajes": [
     {
      "n": "toni",
-     "expr": "chulo",
+     "expr": "preocupado",
      "pose": "cruzado",
-     "x": 420
+     "x": 420,
+     "sudor": true
     }
    ],
    "objetos": [
     {
      "tipo": "pegatina",
      "texto": {
-      "en": "🗿🎩"
+      "en": "👃🔥"
      },
      "y": 650,
      "tam": 110,
@@ -53,11 +54,11 @@
     }
    ],
    "texto": {
-    "en": "Day 86. Toni paints himself silver. He is a statue. Tips in the hat."
+    "en": "Your nose itches and you can't move. Because you're a statue. That's Toni, day 86. Painted silver, for tips."
    },
    "destacar": {
     "en": [
-     "silver.",
+     "itches",
      "statue."
     ]
    }
@@ -84,11 +85,11 @@
     }
    ],
    "texto": {
-    "en": "The rule is simple. Don't move. People put coins if you don't move."
+    "en": "People put coins in the hat. But only if he doesn't move."
    },
    "destacar": {
     "en": [
-     "simple.",
+     "coins",
      "move."
     ]
    }

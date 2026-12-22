@@ -23,6 +23,7 @@ def glasses(x, y, m, look=0, a=1.):
     for s in (-1, 1): dot(x + (37 * s + 7 * look) * m, y + 6 * m, 28 * m, None, 5 * m, c)
     line([(x + (-9 + 7 * look) * m, y + 2 * m), (x + (9 + 7 * look) * m, y + 2 * m)], c, 5 * m)
 
+ARRANQUE = at(2, .92)   # fotograma 0: el problema ya pasando
 def room_frame(t, i, u):
     camset(*ROOMCAM)
     im = background(ROOM); canvas(im)

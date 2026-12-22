@@ -25,6 +25,7 @@ def yawn_amount(t0, t1, t):
     if t1 <= t0: return 0
     u = clamp((t - t0) / (t1 - t0)); return e(u / .35) * (1 - e((u - .7) / .3))
 
+ARRANQUE = at(2, .75)   # fotograma 0: el problema ya pasando
 def room_frame(t, i, u):
     if i == 2: camset(*mix(ROOMCAM, (330, 560, 1.5), e((u - .55) / .3)))
     elif i == 11: camset(330, 560, 1.5)

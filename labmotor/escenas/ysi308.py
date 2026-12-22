@@ -21,6 +21,7 @@ def bowl(x, y):
     oval(x, y, 50, 18, '#c98f4f', 3)
     for k in range(7): oval(x - 30 + 10 * k, y - 10 - 4 * (k % 2), 6, 9, '#f2e2b8', 1.5)
 
+ARRANQUE = at(2, .5)   # fotograma 0: el problema ya pasando
 def room_frame(t, i, u):
     camset(*ROOMCAM)
     im = background(ROOM); canvas(im)
