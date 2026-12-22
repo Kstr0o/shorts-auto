@@ -130,12 +130,7 @@
      "objeto": "movil"
     }
    ],
-   "silencio": true,
-   "planos": [
-    {
-     "cam": "cara:ROBIN"
-    }
-   ]
+   "silencio": true
   },
   {
    "sitio": "sotano",
@@ -168,11 +163,6 @@
      "en": "centro",
      "pose": "telefono",
      "e": "triste"
-    }
-   ],
-   "planos": [
-    {
-     "cam": "cara:DAD"
     }
    ]
   }
