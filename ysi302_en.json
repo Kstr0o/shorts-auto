@@ -1,21 +1,15 @@
 {
  "formato": "labmotor",
- "titulo": {
-  "en": "What if you forgot why you walked into a room every single time? 🚪"
- },
- "descripcion": {
-  "en": "Your memory cuts your day into scenes, and a doorway is one of the strongest cuts. Crossing it closes the old scene, where your plan was saved, so it's harder to find. Going back often brings it back. It's the doorway effect.\n\n#Shorts #science #body"
- },
+ "titulo": "What if you forgot why you walked into a room every single time? 🚪",
+ "descripcion": "Your memory cuts your day into scenes, and a doorway is one of the strongest cuts. Crossing it closes the old scene, where your plan was saved, so it's harder to find. Going back often brings it back. It's the doorway effect.\n\n#Shorts #science #body",
  "idea_de": null,
  "comentario_canal": "",
- "tags": {
-  "en": [
-   "doorway effect",
-   "forgetting",
-   "memory",
-   "walked into a room"
-  ]
- },
+ "tags": [
+  "doorway effect",
+  "forgetting",
+  "memory",
+  "walked into a room"
+ ],
  "sintetico": false,
  "idioma": "en",
  "voz": "qwen clonada (toma 2, parecido 1.0)",

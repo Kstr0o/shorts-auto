@@ -1,21 +1,15 @@
 {
  "formato": "labmotor",
- "titulo": {
-  "es": "¿Y si te salieran ronchas cada vez que sales de la ducha al frío? 🥶"
- },
- "descripcion": {
-  "es": "Los mastocitos de la piel guardan histamina, una sustancia de alarma. En algunas personas el frío la dispara por error: abre los vasos, deja salir líquido y la piel se llena de ronchas que pican. Es la urticaria por frío. Quien la tiene no debe tirarse de golpe al agua helada.\n\n#Shorts #curiosidades #cuerpohumano"
- },
+ "titulo": "¿Y si te salieran ronchas cada vez que sales de la ducha al frío? 🥶",
+ "descripcion": "Los mastocitos de la piel guardan histamina, una sustancia de alarma. En algunas personas el frío la dispara por error: abre los vasos, deja salir líquido y la piel se llena de ronchas que pican. Es la urticaria por frío. Quien la tiene no debe tirarse de golpe al agua helada.\n\n#Shorts #curiosidades #cuerpohumano",
  "idea_de": null,
  "comentario_canal": "",
- "tags": {
-  "es": [
-   "urticaria por frío",
-   "ronchas",
-   "histamina",
-   "ducha"
-  ]
- },
+ "tags": [
+  "urticaria por frío",
+  "ronchas",
+  "histamina",
+  "ducha"
+ ],
  "sintetico": false,
  "idioma": "es",
  "voz": "qwen clonada (toma 2, parecido 1.0)",
