@@ -198,7 +198,15 @@
      "e": "miedo"
     }
    ],
-   "sfx": "golpe"
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "espejo"
+    },
+    {
+     "cam": "medio:DAD"
+    }
+   ]
   },
   {
    "sitio": "bano",
@@ -232,7 +240,15 @@
      "e": "miedo"
     }
    ],
-   "silencio": true
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "espejo"
+    },
+    {
+     "cam": "medio:DAD"
+    }
+   ]
   },
   {
    "sitio": "bano",

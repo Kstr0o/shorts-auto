@@ -491,6 +491,14 @@
    ],
    "etiquetas": [
     "Outgoing: 4:12 a.m."
+   ],
+   "planos": [
+    {
+     "cam": "espejo"
+    },
+    {
+     "cam": "medio:YOU"
+    }
    ]
   },
   {
@@ -1507,7 +1515,15 @@
     }
    ],
    "transicion": "zoom",
-   "sfx": "golpe"
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "espejo"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
   },
   {
    "sitio": "plato_tv",
