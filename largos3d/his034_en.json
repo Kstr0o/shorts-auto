@@ -198,12 +198,7 @@
      "e": "miedo"
     }
    ],
-   "sfx": "golpe",
-   "planos": [
-    {
-     "cam": "espejo"
-    }
-   ]
+   "sfx": "golpe"
   },
   {
    "sitio": "bano",
@@ -221,11 +216,6 @@
    ],
    "etiquetas": [
     "6 years of silence"
-   ],
-   "planos": [
-    {
-     "cam": "general"
-    }
    ]
   },
   {
@@ -242,12 +232,7 @@
      "e": "miedo"
     }
    ],
-   "silencio": true,
-   "planos": [
-    {
-     "cam": "espejo"
-    }
-   ]
+   "silencio": true
   },
   {
    "sitio": "bano",
@@ -263,12 +248,7 @@
      "e": "preocupado"
     }
    ],
-   "simbolo": "?",
-   "planos": [
-    {
-     "cam": "general"
-    }
-   ]
+   "simbolo": "?"
   },
   {
    "sitio": "empeno",
@@ -480,11 +460,6 @@
    "etiquetas": [
     "Connected: 14 hours",
     "ROBIN"
-   ],
-   "planos": [
-    {
-     "cam": "general"
-    }
    ]
   },
   {
@@ -678,14 +653,6 @@
      "pose": "quieto",
      "e": "miedo"
     }
-   ],
-   "planos": [
-    {
-     "cam": "cara:LIN"
-    },
-    {
-     "cam": "cara:DAD"
-    }
    ]
   },
   {
@@ -818,15 +785,7 @@
    "etiquetas": [
     "I HAVE APHASIA"
    ],
-   "anillo": true,
-   "planos": [
-    {
-     "cam": "general"
-    },
-    {
-     "cam": "mesa"
-    }
-   ]
+   "anillo": true
   },
   {
    "sitio": "hospital",
@@ -845,14 +804,6 @@
    "transicion": "barrido",
    "etiquetas": [
     "2 million in the U.S."
-   ],
-   "planos": [
-    {
-     "cam": "general"
-    },
-    {
-     "cam": "medio:DAD"
-    }
    ]
   },
   {
@@ -955,14 +906,6 @@
      "pose": "quieto",
      "e": "triste"
     }
-   ],
-   "planos": [
-    {
-     "cam": "general"
-    },
-    {
-     "cam": "cara:MAN"
-    }
    ]
   },
   {
@@ -1038,12 +981,7 @@
      "e": "preocupado"
     }
    ],
-   "simbolo": "corazon",
-   "planos": [
-    {
-     "cam": "cara:DAD"
-    }
-   ]
+   "simbolo": "corazon"
   },
   {
    "sitio": "cocina",
@@ -1200,12 +1138,7 @@
      "e": "miedo"
     }
    ],
-   "sfx": "golpe",
-   "planos": [
-    {
-     "cam": "general"
-    }
-   ]
+   "sfx": "golpe"
   },
   {
    "sitio": "metro",
@@ -1346,14 +1279,6 @@
      "en": "silla1",
      "pose": "sentado",
      "e": "miedo"
-    }
-   ],
-   "planos": [
-    {
-     "cam": "general"
-    },
-    {
-     "cam": "cara:ROSA"
     }
    ]
   },
@@ -1510,12 +1435,7 @@
      "e": "triste"
     }
    ],
-   "simbolo": "corazon",
-   "planos": [
-    {
-     "cam": "general"
-    }
-   ]
+   "simbolo": "corazon"
   },
   {
    "sitio": "salon",
@@ -1733,11 +1653,6 @@
      "pose": "quieto",
      "e": "triste"
     }
-   ],
-   "planos": [
-    {
-     "cam": "cara:DAD"
-    }
    ]
   },
   {
@@ -1761,15 +1676,7 @@
     }
    ],
    "sfx": "golpe",
-   "simbolo": "!",
-   "planos": [
-    {
-     "cam": "general"
-    },
-    {
-     "cam": "medio:MAN"
-    }
-   ]
+   "simbolo": "!"
   },
   {
    "sitio": "puente",
@@ -2030,14 +1937,6 @@
    ],
    "etiquetas": [
     "March 9 - 9:42 p.m."
-   ],
-   "planos": [
-    {
-     "cam": "general"
-    },
-    {
-     "cam": "medio:ROBIN"
-    }
    ]
   },
   {
@@ -2054,15 +1953,7 @@
      "e": "triste"
     }
    ],
-   "silencio": true,
-   "planos": [
-    {
-     "cam": "general"
-    },
-    {
-     "cam": "cara:ROBIN"
-    }
-   ]
+   "silencio": true
   },
   {
    "sitio": "cocina",
@@ -2212,12 +2103,7 @@
      "e": "triste"
     }
    ],
-   "silencio": true,
-   "planos": [
-    {
-     "cam": "cara:DAD"
-    }
-   ]
+   "silencio": true
   },
   {
    "sitio": "cocina",
@@ -2466,12 +2352,7 @@
      "e": "feliz"
     }
    ],
-   "luz": "velas",
-   "planos": [
-    {
-     "cam": "cara:DAD"
-    }
-   ]
+   "luz": "velas"
   }
  ]
 }

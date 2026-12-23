@@ -274,11 +274,6 @@
      "pose": "pensar",
      "e": "preocupado"
     }
-   ],
-   "planos": [
-    {
-     "cam": "cara:YOU"
-    }
    ]
   },
   {
@@ -298,14 +293,6 @@
    "etiquetas": [
     "No parents",
     "No baby photos"
-   ],
-   "planos": [
-    {
-     "cam": "general"
-    },
-    {
-     "cam": "medio:YOU"
-    }
    ]
   },
   {
@@ -678,14 +665,6 @@
    ],
    "etiquetas": [
     "Marlow to be flooded"
-   ],
-   "planos": [
-    {
-     "cam": "general"
-    },
-    {
-     "cam": "cara:YOU"
-    }
    ]
   },
   {
@@ -814,14 +793,6 @@
    ],
    "etiquetas": [
     "The dam: cancelled"
-   ],
-   "planos": [
-    {
-     "cam": "general"
-    },
-    {
-     "cam": "cara:MAN"
-    }
    ]
   },
   {
@@ -1108,14 +1079,6 @@
     "Jamie",
     "Jamie",
     "Jamie"
-   ],
-   "planos": [
-    {
-     "cam": "general"
-    },
-    {
-     "cam": "cara:YOU"
-    }
    ]
   },
   {
@@ -1156,11 +1119,6 @@
      "pose": "telefono",
      "e": "miedo"
     }
-   ],
-   "planos": [
-    {
-     "cam": "cara:YOU"
-    }
    ]
   },
   {
@@ -1182,15 +1140,7 @@
     "de": 1,
     "a": 100,
     "insignia": "She never stops"
-   },
-   "planos": [
-    {
-     "cam": "general"
-    },
-    {
-     "cam": "medio:YOU"
-    }
-   ]
+   }
   },
   {
    "sitio": "pasillo",
@@ -1247,11 +1197,6 @@
      "pose": "telefono",
      "e": "preocupado"
     }
-   ],
-   "planos": [
-    {
-     "cam": "cara:MAN"
-    }
    ]
   },
   {
@@ -1266,14 +1211,6 @@
      "en": "mesa",
      "pose": "telefono",
      "e": "serio"
-    }
-   ],
-   "planos": [
-    {
-     "cam": "general"
-    },
-    {
-     "cam": "medio:YOU"
     }
    ]
   },
@@ -1710,14 +1647,6 @@
    ],
    "etiquetas": [
     "9:00 p.m."
-   ],
-   "planos": [
-    {
-     "cam": "general"
-    },
-    {
-     "cam": "cara:MOM"
-    }
    ]
   },
   {
@@ -1762,14 +1691,6 @@
      "en": "banco2",
      "pose": "sentado",
      "e": "preocupado"
-    }
-   ],
-   "planos": [
-    {
-     "cam": "general"
-    },
-    {
-     "cam": "cara:MOM"
     }
    ]
   },
@@ -1940,11 +1861,6 @@
      "e": "miedo"
     }
    ],
-   "planos": [
-    {
-     "cam": "cara:YOU"
-    }
-   ],
    "silencio": true
   },
   {
@@ -1977,14 +1893,6 @@
      "pose": "quieto",
      "e": "triste",
      "objeto": "linterna"
-    }
-   ],
-   "planos": [
-    {
-     "cam": "general"
-    },
-    {
-     "cam": "cara:MOM"
     }
    ]
   },
@@ -2232,11 +2140,6 @@
      "en": "arbol",
      "pose": "quieto",
      "e": "feliz"
-    }
-   ],
-   "planos": [
-    {
-     "cam": "cara:YOU"
     }
    ],
    "silencio": true

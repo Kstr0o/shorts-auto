@@ -88,14 +88,6 @@
    "etiquetas": [
     "4:09 a.m."
    ],
-   "planos": [
-    {
-     "cam": "general"
-    },
-    {
-     "cam": "medio:YOU"
-    }
-   ],
    "capitulo": "Eleven seconds"
   },
   {
@@ -111,11 +103,6 @@
      "pose": "quieto",
      "e": "miedo",
      "objeto": "movil"
-    }
-   ],
-   "planos": [
-    {
-     "cam": "cara:YOU"
     }
    ]
   },
@@ -232,11 +219,6 @@
      "pose": "quieto",
      "e": "triste",
      "objeto": "telefono"
-    }
-   ],
-   "planos": [
-    {
-     "cam": "cara:NURSE"
     }
    ]
   },
@@ -388,14 +370,6 @@
    ],
    "etiquetas": [
     "847 apologies a week"
-   ],
-   "planos": [
-    {
-     "cam": "general"
-    },
-    {
-     "cam": "medio:YOU"
-    }
    ]
   },
   {
@@ -499,12 +473,7 @@
      "objeto": "movil"
     }
    ],
-   "transicion": "barrido",
-   "planos": [
-    {
-     "cam": "general"
-    }
-   ]
+   "transicion": "barrido"
   },
   {
    "sitio": "bano",
@@ -522,11 +491,6 @@
    ],
    "etiquetas": [
     "Outgoing: 4:12 a.m."
-   ],
-   "planos": [
-    {
-     "cam": "espejo"
-    }
    ]
   },
   {
@@ -544,12 +508,7 @@
     }
    ],
    "silencio": true,
-   "sfx": "golpe",
-   "planos": [
-    {
-     "cam": "general"
-    }
-   ]
+   "sfx": "golpe"
   },
   {
    "sitio": "calle",
@@ -641,11 +600,6 @@
      "en": "silla",
      "pose": "sentado",
      "e": "preocupado"
-    }
-   ],
-   "planos": [
-    {
-     "cam": "general"
     }
    ]
   },
@@ -750,15 +704,7 @@
      "e": "triste"
     }
    ],
-   "silencio": true,
-   "planos": [
-    {
-     "cam": "general"
-    },
-    {
-     "cam": "cara:AGENT"
-    }
-   ]
+   "silencio": true
   },
   {
    "sitio": "dormitorio",
@@ -910,11 +856,6 @@
      "en": "ventana",
      "pose": "quieto",
      "e": "triste"
-    }
-   ],
-   "planos": [
-    {
-     "cam": "general"
     }
    ]
   },
@@ -1549,11 +1490,6 @@
      "e": "serio"
     }
    ],
-   "planos": [
-    {
-     "cam": "cara:AGENT"
-    }
-   ],
    "silencio": true
   },
   {
@@ -1571,15 +1507,7 @@
     }
    ],
    "transicion": "zoom",
-   "sfx": "golpe",
-   "planos": [
-    {
-     "cam": "general"
-    },
-    {
-     "cam": "espejo"
-    }
-   ]
+   "sfx": "golpe"
   },
   {
    "sitio": "plato_tv",
@@ -1759,14 +1687,6 @@
    ],
    "etiquetas": [
     "It really works this way"
-   ],
-   "planos": [
-    {
-     "cam": "general"
-    },
-    {
-     "cam": "medio:MAN"
-    }
    ]
   },
   {
@@ -1833,14 +1753,6 @@
    "luz": "sirena",
    "etiquetas": [
     "4:09 a.m."
-   ],
-   "planos": [
-    {
-     "cam": "general"
-    },
-    {
-     "cam": "cara:YOU"
-    }
    ]
   },
   {
@@ -1927,15 +1839,7 @@
      "e": "triste"
     }
    ],
-   "luz": "velas",
-   "planos": [
-    {
-     "cam": "general"
-    },
-    {
-     "cam": "medio:YOU"
-    }
-   ]
+   "luz": "velas"
   },
   {
    "sitio": "azotea",
@@ -1987,15 +1891,7 @@
      "e": "triste"
     }
    ],
-   "transicion": "barrido",
-   "planos": [
-    {
-     "cam": "general"
-    },
-    {
-     "cam": "cara:ANA"
-    }
-   ]
+   "transicion": "barrido"
   },
   {
    "sitio": "caravana",
@@ -2049,12 +1945,7 @@
      "e": "triste"
     }
    ],
-   "silencio": true,
-   "planos": [
-    {
-     "cam": "cara:YOU"
-    }
-   ]
+   "silencio": true
   },
   {
    "sitio": "cocina",
