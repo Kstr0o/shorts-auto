@@ -37,7 +37,7 @@ def room_frame(t, i, u):
         wc_door()
         person(x, 470 + 110 * dark_, .9, t, eyes=eyes * (1 - dark_), step=1 - dark_, sit=dark_, tilt=.25 * dark_, scare=.2 * dark_, lap=.6 * dark_)
         if dark_ > 0:
-            im2 = Image.new('RGB', im.size, (0, 0, 0)); im = Image.blend(im, im2, .85 * dark_); canvas(im)
+            im2 = Image.new('RGB', im.size, (0, 0, 0)); im = Image.blend(im, im2, .6 * dark_); canvas(im)
             if dark_ > .5: ring(x, 620, 60, t)
     elif i == 1:
         rise = e((u - .45) / .4)
