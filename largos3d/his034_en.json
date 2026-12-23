@@ -204,7 +204,7 @@
      "cam": "espejo"
     },
     {
-     "cam": "medio:DAD"
+     "cam": "general"
     }
    ]
   },
@@ -224,6 +224,14 @@
    ],
    "etiquetas": [
     "6 years of silence"
+   ],
+   "planos": [
+    {
+     "cam": "espejo"
+    },
+    {
+     "cam": "cara:DAD"
+    }
    ]
   },
   {
@@ -246,7 +254,7 @@
      "cam": "espejo"
     },
     {
-     "cam": "medio:DAD"
+     "cam": "general"
     }
    ]
   },
@@ -264,7 +272,15 @@
      "e": "preocupado"
     }
    ],
-   "simbolo": "?"
+   "simbolo": "?",
+   "planos": [
+    {
+     "cam": "espejo"
+    },
+    {
+     "cam": "general"
+    }
+   ]
   },
   {
    "sitio": "empeno",
@@ -820,6 +836,17 @@
    "transicion": "barrido",
    "etiquetas": [
     "2 million in the U.S."
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    },
+    {
+     "cam": "puerta"
+    }
    ]
   },
   {
@@ -1081,7 +1108,7 @@
      "cam": "general"
     },
     {
-     "cam": "cara:DAD"
+     "cam": "cama"
     }
    ]
   },
@@ -1244,7 +1271,7 @@
      "cam": "general"
     },
     {
-     "cam": "cara:ROSA"
+     "cam": "mesa"
     }
    ]
   },
@@ -1387,7 +1414,7 @@
      "cam": "general"
     },
     {
-     "cam": "cara:DAD"
+     "cam": "cajas"
     }
    ]
   },
@@ -1646,7 +1673,7 @@
      "cam": "general"
     },
     {
-     "cam": "cara:ROBIN"
+     "cam": "barra"
     }
    ]
   },
