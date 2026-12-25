@@ -1,0 +1,119 @@
+{
+ "serie": "ysi",
+ "idiomas": [
+  "es",
+  "en"
+ ],
+ "_nota": "Prueba de duracion (25/12): el guion del pie alargado, para comprobar voz y Whisper con videos de mas de un minuto. No va en la cola.",
+ "labmotor": {
+  "escena": "pie"
+ },
+ "titulo": {
+  "es": "¿Por qué se te duerme el pie al cruzar las piernas? 🦶",
+  "en": "Why does your foot fall asleep when you cross your legs? 🦶"
+ },
+ "descripcion": {
+  "es": "Un nervio aplastado contra el hueso deja al cerebro sin noticias del pie. Al soltarlo, despierta enviando mensajes desordenados: el hormigueo se llama parestesia.\n\n#Shorts #curiosidades #ciencia",
+  "en": "A nerve squeezed against the bone leaves your brain with no news from your foot. When it is released it wakes up firing scrambled messages: that tingling is called paresthesia.\n\n#Shorts #science #facts"
+ },
+ "tags": {
+  "es": [
+   "pie dormido",
+   "parestesia",
+   "nervio",
+   "hormigueo"
+  ],
+  "en": [
+   "foot asleep",
+   "paresthesia",
+   "nerve",
+   "pins and needles"
+  ]
+ },
+ "escenas": [
+  {
+   "texto": {
+    "es": "¿Por qué se te duerme el pie al cruzar las piernas?",
+    "en": "Why does your foot fall asleep when you cross your legs?"
+   }
+  },
+  {
+   "texto": {
+    "es": "Llevas casi una hora en el sofá viendo una serie, con una pierna encima de la otra, y no te has movido ni para coger el mando.",
+    "en": "You've been on the couch for almost an hour, watching a show, one leg over the other, and you haven't moved, not even to reach for the remote."
+   }
+  },
+  {
+   "texto": {
+    "es": "Llaman a la puerta. Te levantas de golpe, apoyas el pie en el suelo y, de repente, no lo sientes. Es como pisar con una pierna de otro.",
+    "en": "The doorbell rings. You jump up, you put your foot on the floor and, suddenly, you can't feel it. It's like walking on somebody else's leg."
+   }
+  },
+  {
+   "texto": {
+    "es": "Mira lo que está pasando por dentro.",
+    "en": "Look at what's happening inside."
+   }
+  },
+  {
+   "texto": {
+    "es": "Por detrás de la rodilla baja un nervio, como un cable lleno de mensajes que van y vienen del pie a la cabeza.",
+    "en": "Behind your knee, a nerve runs down like a cable full of messages, and those messages travel from your foot to your head and back again, all day long."
+   }
+  },
+  {
+   "texto": {
+    "es": "Al cruzar las piernas, todo el peso de una cae sobre la otra y aplasta ese cable contra el hueso.",
+    "en": "When you cross your legs, the whole weight of one leg lands on the other, and it squeezes that cable against the bone."
+   }
+  },
+  {
+   "texto": {
+    "es": "Al principio los mensajes pasan despacio. Luego pasan a trozos. Y al final casi no puede pasar ninguno.",
+    "en": "At first the messages get through slowly. Then they get through in pieces. And in the end, almost nothing gets through at all."
+   }
+  },
+  {
+   "texto": {
+    "es": "Encima, los vasos de sangre más finos, los que alimentan el nervio, también se quedan aplastados, y el cable empieza a quedarse sin energía.",
+    "en": "On top of that, the tiniest blood vessels, the ones that feed the nerve, get squeezed too, so the cable starts running out of energy."
+   }
+  },
+  {
+   "texto": {
+    "es": "El cerebro pregunta por el pie, pero nadie contesta. Así que hace lo único que puede hacer: lo borra del mapa.",
+    "en": "Your brain keeps asking about your foot, but nobody answers. So it does the only thing it can do. It wipes your foot off the map."
+   }
+  },
+  {
+   "texto": {
+    "es": "Entonces te pones de pie. El peso desaparece, el nervio se libera y la sangre vuelve a entrar de golpe.",
+    "en": "Then you stand up. The weight is gone, the nerve is released, and the blood comes rushing back in all at once."
+   }
+  },
+  {
+   "texto": {
+    "es": "Y ahora viene lo peor. El nervio despierta desordenado y dispara miles de mensajes a la vez, sin que nada te esté tocando.",
+    "en": "And here comes the worst part. The nerve wakes up confused, and it fires thousands of messages at the same time, even though nothing is touching you."
+   }
+  },
+  {
+   "texto": {
+    "es": "Tu cerebro no entiende ninguno, y los convierte en agujas. Ese hormigueo tiene nombre: parestesia.",
+    "en": "Your brain can't read a single one of them, so it turns them all into needles. That tingling has a name: paresthesia."
+   }
+  },
+  {
+   "texto": {
+    "es": "",
+    "en": ""
+   }
+  },
+  {
+   "texto": {
+    "es": "",
+    "en": ""
+   }
+  }
+ ]
+}
