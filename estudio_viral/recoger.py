@@ -2,7 +2,7 @@
 
 Uso (lo lanza estudio_viral.yml al cambiar peticion.json): python3 estudio_viral/recoger.py
 peticion.json: {"salida": "nombre", "buscar": [{"nicho","q","idioma","desde","region"}], "canales": {"nicho": ["UC..." o "@handle"]},
-                "por_canal": 200, "populares": 50}
+                "info": ["UC..."], "por_canal": 200, "populares": 50}
 - buscar: search.list ordenado por vistas (cubo aparte de 100 llamadas al dia) -> videos y canales candidatos.
 - canales: Shorts mas recientes (lista UUSH) y mas vistos (lista UUPS) de cada canal, con vistas, likes, comentarios y fecha.
 Deja estudio_viral/datos/<salida>.json.gz
@@ -14,10 +14,12 @@ import re
 import urllib.error
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 CLAVE = os.environ['YT_API_KEY']
 gasto = {'search': 0, 'resto': 0}
+HILOS = ThreadPoolExecutor(8)
 
 
 def api(recurso, **p):
@@ -27,8 +29,8 @@ def api(recurso, **p):
         return json.load(urllib.request.urlopen(url, timeout=30))
     except urllib.error.HTTPError as e:
         motivo = json.loads(e.read() or b'{}').get('error', {}).get('errors', [{}])[0].get('reason', str(e.code))
-        if motivo in ('quotaExceeded', 'rateLimitExceeded'):
-            raise SystemExit(f'cuota agotada en {recurso}') if recurso != 'search' else RuntimeError('cuota de busqueda')
+        if motivo == 'quotaExceeded':
+            gasto['agotada_' + recurso] = True
         return {'items': [], 'error': motivo}
 
 
@@ -41,8 +43,8 @@ def segundos(iso):
 def videos(ids):
     sal = {}
     ids = list(dict.fromkeys(ids))
-    for k in range(0, len(ids), 50):
-        r = api('videos', part='snippet,statistics,contentDetails', id=','.join(ids[k:k + 50]), maxResults=50)
+    lotes = [','.join(ids[k:k + 50]) for k in range(0, len(ids), 50)]
+    for r in HILOS.map(lambda x: api('videos', part='snippet,statistics,contentDetails', id=x, maxResults=50), lotes):
         for v in r.get('items', []):
             s, st = v['snippet'], v.get('statistics', {})
             sal[v['id']] = {'t': s['title'], 'c': s['channelId'], 'cn': s['channelTitle'], 'f': s['publishedAt'], 'd': segundos(v['contentDetails'].get('duration')),
@@ -57,8 +59,7 @@ def canales(ids):
     ids = list(dict.fromkeys(ids))
     por_id = [i for i in ids if i.startswith('UC')]
     lotes = [('id', ','.join(por_id[k:k + 50])) for k in range(0, len(por_id), 50)] + [('forHandle', h) for h in ids if h.startswith('@')]
-    for campo, valor in lotes:
-        r = api('channels', part='snippet,statistics', **{campo: valor}, maxResults=50)
+    for (campo, valor), r in zip(lotes, HILOS.map(lambda x: api('channels', part='snippet,statistics', **{x[0]: x[1]}, maxResults=50), lotes)):
         for c in r.get('items', []):
             st = c.get('statistics', {})
             sal[c['id']] = {'n': c['snippet']['title'], 'h': c['snippet'].get('customUrl'), 'pais': c['snippet'].get('country'), 'alta': c['snippet']['publishedAt'][:10],
@@ -89,11 +90,7 @@ def main():
              'publishedAfter': b.get('desde', '2026-09-01') + 'T00:00:00Z', 'relevanceLanguage': b['idioma']}
         if b.get('region'):
             p['regionCode'] = b['region']
-        try:
-            r = api('search', **p)
-        except RuntimeError as e:
-            print(e, 'en', b['q'])
-            break
+        r = api('search', **p)
         sal['busquedas'].append({**b, 'ids': [i['id']['videoId'] for i in r.get('items', [])], 'error': r.get('error')})
     sal['videos'].update(videos([i for b in sal['busquedas'] for i in b['ids']]))
     sal['canales'].update(canales([v['c'] for v in sal['videos'].values()]))
@@ -101,14 +98,13 @@ def main():
     info = canales([c for cs in pedidos.values() for c in cs])
     sal['canales'].update(info)
     por_pedido = {v['pedido']: k for k, v in info.items()}
-    for n, cs in pedidos.items():
-        for c in cs:
-            cid = por_pedido.get(c)
-            if not cid or cid in sal['listas']:
-                continue
-            rec = lista('UUSH' + cid[2:], pet.get('por_canal', 200))
-            pop = lista('UUPS' + cid[2:], pet.get('populares', 50))
-            sal['listas'][cid] = {'nicho': n, 'recientes': rec, 'populares': pop}
+    if pet.get('info'):
+        sal['canales'].update(canales(pet['info']))
+    faenas = list({por_pedido[c]: n for n, cs in pedidos.items() for c in cs if c in por_pedido}.items())
+    rec = HILOS.map(lambda f: lista('UUSH' + f[0][2:], pet.get('por_canal', 200)), faenas)
+    pop = HILOS.map(lambda f: lista('UUPS' + f[0][2:], pet.get('populares', 50)), faenas)
+    for (cid, n), r, p in zip(faenas, rec, pop):
+        sal['listas'][cid] = {'nicho': n, 'recientes': r, 'populares': p}
     sal['videos'].update(videos([i for l in sal['listas'].values() for i in l['recientes'] + l['populares'] if i not in sal['videos']]))
     sal['gasto'] = gasto
     os.makedirs(os.path.join(AQUI, 'datos'), exist_ok=True)
