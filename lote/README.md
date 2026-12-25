@@ -29,9 +29,9 @@
 >
 > | Canal | La idea de todos los guiones | Duracion | Dejar de hacer |
 > |---|---|---|---|
-> | El Laboratorio (es) | Que pasa dentro de TI con algo que ya te ha pasado (el chicle que te tragaste, la astilla que nunca salio, un chichon) | **10 de los 14 en 60-75 s** (185-225 palabras, 20-24 frases); los otros 4, en 30-36 s como hasta ahora | paises, clima, ciudades, aparatos electronicos, cerebro y dormir |
-> | The Mad Maybe Lab (en) | Como hace su trabajo un aparato que usas cada dia, resuelto CON el espectador: solucion obvia, por que falla, arreglo, lo que rompe ese arreglo... y la solucion de verdad al final (como nota una maquina que tu moneda es falsa, por que se bloquean los carros del super) | **10 de los 14 en 75-120 s** (225-330 palabras, 24-32 frases); los otros 4, en 30-36 s | traducir temas del Laboratorio, geografia, cerebro y dormir |
-> | Historias Sin Blanca (en) | "I" ve u oye algo que nadie mas puede, y le toca a su familia (cuantas cenas te quedan con tu madre, una luz que se apaga con cada mentira de tu padre) | **75-100 s, historia ENTERA** (195-260 palabras) | las partes de los largos |
+> | El Laboratorio (es) | Que pasa dentro de TI con algo que ya te ha pasado (el chicle que te tragaste, la astilla que nunca salio, un chichon) | **10 de los 14 en 60-75 s** (220-265 palabras, 20-24 escenas); los otros 4, en 30-36 s como hasta ahora | paises, clima, ciudades, aparatos electronicos, cerebro y dormir |
+> | The Mad Maybe Lab (en) | Como hace su trabajo un aparato que usas cada dia, resuelto CON el espectador: solucion obvia, por que falla, arreglo, lo que rompe ese arreglo... y la solucion de verdad al final (como nota una maquina que tu moneda es falsa, por que se bloquean los carros del super) | **10 de los 14 en 75-120 s** (270-400 palabras, 24-32 escenas); los otros 4, en 30-36 s | traducir temas del Laboratorio, geografia, cerebro y dormir |
+> | Historias Sin Blanca (en) | "I" ve u oye algo que nadie mas puede, y le toca a su familia (cuantas cenas te quedan con tu madre, una luz que se apaga con cada mentira de tu padre) | **75-100 s, historia ENTERA** (220-290 palabras) | las partes de los largos |
 > | Broke Toons (en) | Toni en un trabajo o una entrevista, con una logica absurda que encaja; dos personajes y frases muy cortas | 30-45 s, nunca mas | empezar el titulo por "Day N of 100"; Navidad, Halloween y demas temporada |
 > | Stud Town | `LOTE.md` de roblox-videos, apartado del 25/12 | | |
 > | Ingenieria (PC del dueno) | Alguien quiere evitar un problema en su casa y cada arreglo rompe otra cosa (te roban los paquetes de la puerta, un armario que se convierte en cuarto secreto) | 75-100 s | datos tecnicos sin nadie a quien le pase algo |
@@ -39,6 +39,8 @@
 > - **Los 4 Shorts cortos de cada Laboratorio llevan la MISMA idea** que los largos: asi se compara solo la duracion. En el json,
 >   `"formula": "larga"` o `"formula": "corta"`. Reparte los cortos por la semana, no todos juntos.
 >   En el lote del 29/12 cuentan como cortos los que ya estaban escritos y sin planificar (ysi306 y ysi308 en ES, ysi314 y ysi315 en EN).
+> - **Voz larga probada el 25/12** (run 51843457971): 237 palabras en ES salen en 64 s y 267 en EN en 72 s, con parecido 1,0 y 0,996 y 27-39 min de
+>   maquina por video. Con 14 escenas, como en los cortos, cada dibujo se queda parado demasiado: por eso los largos llevan mas escenas.
 > - **Alargar no es rellenar:** un solo problema que empeora. Cada frase o cambia la situacion o se borra; los datos, uno por escalon.
 >   La respuesta de la primera frase no llega hasta el ultimo cuarto.
 > - **Historias Sin Blanca, como se escribe:** los 4 largos siguen igual, pero **SIN `"partes": true`**. Cada largo lleva **4 Shorts**
