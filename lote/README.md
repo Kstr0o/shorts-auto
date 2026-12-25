@@ -23,6 +23,9 @@
 > **Que mirar:** en Studio, "Vistos frente a deslizados" (el primer segundo; la API no lo da) y el % medio visto. No hay un % magico: en
 > nuestros Laboratorios pasar del 79 % no ha dado mas vistas. Comparar los Shorts desde el 24/12 con los de antes hacia el 7/1.
 >
+> **TITULOS CON PLANTILLA (pedido del dueno 25/12, desde el lote del 29/12).** Todos los titulos nuevos salen de una plantilla de
+> la tabla de "Titulo y cartel" (mas abajo). Lo ya programado no se cambia.
+>
 > **TEMAS DISTINTOS EN CADA LABORATORIO (decision del dueno 2/12, desde el lote del martes 8/12).** Ya no se escribe un ysi en es + en: cada
 > episodio ysi lleva `"idiomas": ["es"]` (solo El Laboratorio) o `"idiomas": ["en"]` (solo The Mad Maybe Lab), con solo ese idioma en
 > `titulo`, `descripcion`, `tags` y `texto` de las escenas, y `config.json` reparte cada idioma en su propio hueco (`series.ysi.por_idioma`).
@@ -378,7 +381,7 @@
 > - **Descripcion larga (decision del dueno 13/12):** 2-4 frases que explican el mecanismo con sus cifras, y al final 4-5 hashtags:
 >   `#Shorts #Engineering #HowItWorks` + 2 del tema. **SIN ENLACES (decision del dueno 14/12, los dos canales):** nada de `Sources:` ni `http...`
 >   (cree que YouTube ensena menos los Shorts con links); por si acaso, `motor/subir.py` los quita al subir en los canales de ingenieria.
-> - **Titulo con un dato, una pieza o el reto**, sin el nombre (que no destripe la revelacion) y nunca "How X works" (sale "cubierto": el formato tiene mucha competencia). Ejemplos que
+> - **Titulo con un dato, una pieza o el reto**, sin el nombre (que no destripe la revelacion) o una plantilla de ingenieria de "Titulo y cartel" ("How X ACTUALLY Works" vale desde el 25/12). Ejemplos que
 >   pasaron: ver `lote/originalidad.md`. El campo `originalidad` del json y el `angulo` de la propuesta dicen la pieza o el dato.
 > - **Comprobar:** `validar.py` y `motor/blender/voz_pantalla.py` sin avisos, y que cada `llamada` caiga en pantalla: `MOTOR3D=cycles HOJA=<segundos> pintar.py` en local
 >   (con `pip install bpy==5.3.1`) deja `pos.json`; si una pieza sale de la pantalla en esa accion, cambia de pieza o quita la llamada.
@@ -462,6 +465,27 @@ nombre o fecha, 2 palabras en mayusculas como mucho, el cartel NO repite palabra
 1-2 hashtags (sin contar #shorts) y las palabras de la busqueda en el titulo o en las 2 primeras lineas de la descripcion
 (son lo unico que se lee). Con el guion ya escrito: `python3 motor/titulos.py guion episodios/xxx.json --busqueda "..."`.
 Tags: pocos (hasta 15) y solo para desambiguar (grafias, nombres); nada de muros de tags.
+
+### Plantillas de titulo por canal (desde el lote del 29/12)
+
+Salen de una lista de 100 titulos de videos con mas de 1M de vistas (canales gigantes: son una forma probada, no una garantia).
+Los 10 titulos de cada guion se escriben con las plantillas de su canal y se elige como siempre con `titulos.py`.
+
+| Canal | Plantillas |
+|---|---|
+| El Laboratorio (es) | "¿Que pasa si [desastre]?", "¿Y si [lo impensable]?", "¿Puedes [accion normal] en [sitio raro]?", "Como sobrevivir a [algo mortal]", "Pasa algo raro cuando [haces X]", "Por que siempre [problema tuyo]", "Lo que todos creen mal sobre [X]" |
+| The Mad Maybe Lab (en) | "What Happens If [disaster]?", "What If [the unthinkable]?", "Can You [normal action] In [weird thing]?", "How To Survive [deadly thing]", "Something Weird Happens When You [do X]", "Why You're Always [problem]", "What Everyone Gets Wrong About [X]" |
+| Historias Sin Blanca (en) | "I Survived [time] In [place]", "I Spent [time] In [place]", "[Time] Stranded [in the middle of nowhere]", "I Got Hunted By [someone powerful]", "[$ amount] Every Day You Survive [place]", "Would You [scary thing] For [$ amount]?", "The [thing] Only Some People Can [see]". El largo se cuenta con "you": ahi "You Survived...", "You Spent..."; los anzuelos, con "I" |
+| Broke Toons (en) | Sigue "Day N of 100 to become a millionaire: ..."; lo de despues de los dos puntos puede usar "[boring action] 1,000 times", "selling the world's [superlative] [thing]" o "[$ crazy price] [cheap thing]" |
+| Ingenieria (PC del dueno) | "How [X] ACTUALLY Works", "Most People Don't Know How [X] Works", "Why Are [huge number] [objects] In [odd place]?", "The Hidden [detail] On [ordinary thing]", "This [thing] Shouldn't Exist (But It Does)"; en espanol, traducidas |
+
+- **Repartir:** en los 14 de cada Laboratorio, "¿Y si...?" / "What If...?" en 7 como mucho y cualquier otra en 4 como mucho. En los
+  4 largos de HSB, 4 plantillas distintas.
+- **El video cumple el titulo:** el tiempo, el dinero o el sitio del titulo salen de verdad en el guion. En Laboratorios e ingenieria las
+  cifras son reales. Si para encajar la plantilla hay que exagerar o mentir, se usa otra.
+- La plantilla se elige ANTES de `originalidad.yml` (cambiar el titulo despues obliga a comprobarlo otra vez). La primera frase
+  hablada sigue sus reglas de siempre; si el titulo es una pregunta, es esa pregunta.
+- No valen las de probar o comprar cosas de verdad ("I Bought...", "I Tested...", "I Have Proof"): nuestros videos son animados.
 
 ## Anzuelos y Shorts sacados de un largo (desde el 24/11)
 
