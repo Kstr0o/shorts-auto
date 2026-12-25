@@ -16,12 +16,42 @@
 > |---|---|
 > | Laboratorios (Y si) | `ARRANQUE` en la escena y final en el nombre o el ultimo golpe (ver `labmotor/README.md`). La pregunta "¿Y si...?" de tu a tu sigue siendo la primera frase: en nuestras curvas pierde 4-8 % y un dato, 12-20 %. El consejo de salud va en la descripcion, nunca se quita. |
 > | Broke Toons (Toni) | Escena 0 = el sitio, las caras y el objeto de la escena donde se tuerce, contada con "you". Despues "That's Toni, day N" y que vende hoy. Modelos: `ep104`, `ep105`, `ep106`. El fotograma 0 lleva ya el objeto. |
-> | Historias Sin Blanca | Igual que hasta ahora ("you" y peligro desde el fotograma 0). La ultima frase es el ultimo golpe de la historia, no una pregunta. En los largos y sus partes por capitulos siguen valiendo los cortes a medias. |
+> | Historias Sin Blanca | Igual que hasta ahora ("you" y peligro desde el fotograma 0). La ultima frase es el ultimo golpe de la historia, no una pregunta. En los capitulos de los largos siguen valiendo los cortes a medias. |
 > | Stud Town | `LOTE.md` de roblox-videos, apartado del 22/12. |
 > | Ingenieria (PC del dueno) | Fotograma 0 = la maqueta fallando o a punto; primera frase en segunda persona con el objeto que tienes en casa; acaba en el remate. |
 >
 > **Que mirar:** en Studio, "Vistos frente a deslizados" (el primer segundo; la API no lo da) y el % medio visto. No hay un % magico: en
 > nuestros Laboratorios pasar del 79 % no ha dado mas vistas. Comparar los Shorts desde el 24/12 con los de antes hacia el 7/1.
+>
+> **UNA FORMULA POR CANAL (OK del dueno 25/12, desde el lote del 29/12; manda sobre lo de mas abajo cuando choque).**
+> Sale de comparar 52.751 Shorts de 515 canales virales, cada uno con los de su propio canal: los que multiplican por 10 sus vistas y se
+> quedan arriba repiten UNA idea con variaciones y hacen los videos mas largos. Cambia la situacion en cada video, no la idea.
+>
+> | Canal | La idea de todos los guiones | Duracion | Dejar de hacer |
+> |---|---|---|---|
+> | El Laboratorio (es) | Que pasa dentro de TI con algo que ya te ha pasado (el chicle que te tragaste, la astilla que nunca salio, un chichon) | **10 de los 14 en 60-75 s** (185-225 palabras, 20-24 frases); los otros 4, en 30-36 s como hasta ahora | paises, clima, ciudades, aparatos electronicos, cerebro y dormir |
+> | The Mad Maybe Lab (en) | Como hace su trabajo un aparato que usas cada dia, resuelto CON el espectador: solucion obvia, por que falla, arreglo, lo que rompe ese arreglo... y la solucion de verdad al final (como nota una maquina que tu moneda es falsa, por que se bloquean los carros del super) | **10 de los 14 en 75-120 s** (225-330 palabras, 24-32 frases); los otros 4, en 30-36 s | traducir temas del Laboratorio, geografia, cerebro y dormir |
+> | Historias Sin Blanca (en) | "I" ve u oye algo que nadie mas puede, y le toca a su familia (cuantas cenas te quedan con tu madre, una luz que se apaga con cada mentira de tu padre) | **75-100 s, historia ENTERA** (195-260 palabras) | las partes de los largos |
+> | Broke Toons (en) | Toni en un trabajo o una entrevista, con una logica absurda que encaja; dos personajes y frases muy cortas | 30-45 s, nunca mas | empezar el titulo por "Day N of 100"; Navidad, Halloween y demas temporada |
+> | Stud Town | `LOTE.md` de roblox-videos, apartado del 25/12 | | |
+> | Ingenieria (PC del dueno) | Alguien quiere evitar un problema en su casa y cada arreglo rompe otra cosa (te roban los paquetes de la puerta, un armario que se convierte en cuarto secreto) | 75-100 s | datos tecnicos sin nadie a quien le pase algo |
+>
+> - **Los 4 Shorts cortos de cada Laboratorio llevan la MISMA idea** que los largos: asi se compara solo la duracion. En el json,
+>   `"formula": "larga"` o `"formula": "corta"`. Reparte los cortos por la semana, no todos juntos.
+>   En el lote del 29/12 cuentan como cortos los que ya estaban escritos y sin planificar (ysi306 y ysi308 en ES, ysi314 y ysi315 en EN).
+> - **Alargar no es rellenar:** un solo problema que empeora. Cada frase o cambia la situacion o se borra; los datos, uno por escalon.
+>   La respuesta de la primera frase no llega hasta el ultimo cuarto.
+> - **Historias Sin Blanca, como se escribe:** los 4 largos siguen igual, pero **SIN `"partes": true`**. Cada largo lleva **4 Shorts**
+>   `hisNNN_s1_en` ... `_s4_en` (`"formato": "vertical"`, el mismo `"estilo"` que su largo, sin "Part N"), que ocupan las 4 horas de siempre. Cada uno
+>   es una historia completa con la idea de la tabla: UNA regla, alguien de la familia en juego, giro y final cerrado. **No hace falta que salgan de la trama del largo**;
+>   pueden reusar sus sitios y su reparto. Ya no hay anzuelos de reserva: los 4 se publican.
+>   `his035` ya estaba escrito con partes: quitarle `"partes": true` y cambiar sus 2 anzuelos por 4 Shorts de estos antes de planificarlo.
+> - **Broke Toons, titulo:** primero la situacion y el dia al final, entre parentesis: "He Wants a Refund for the Sandwich He Ate (Day 112)".
+>   En el video, "That's Toni, day N" se queda donde estaba.
+> - **Titulos del Mad Maybe Lab:** valen tambien "How a [thing] Knows [X]", "Why [thing] [does X]" y "Where Do [things] Go?".
+> - **No repetirse sigue mandando:** misma idea no es mismo tema. Antes de escribir, buscar el mecanismo en `episodios/*.json`.
+> - **Cuando se juzga:** con los 10 primeros juntos, nunca con uno. Si alguno pasa de 5.000 vistas o la mediana del canal se triplica, 10 variaciones mas
+>   de esa premisa. Si todo sigue igual, se cambia la idea dentro del mismo nicho.
 >
 > **TITULOS CON PLANTILLA (pedido del dueno 25/12, desde el lote del 29/12).** Todos los titulos nuevos salen de una plantilla de
 > la tabla de "Titulo y cartel" (mas abajo). Lo ya programado no se cambia.
@@ -55,12 +85,11 @@
 > | Y si en ingles (`ysiNNN`, `"idiomas": ["en"]`) | **14** | The Mad Maybe Lab (en), con temas DISTINTOS a los del Laboratorio | `episodios/` + `lote/cola_auto.json` |
 > | Toni "Day N" (`epNNN`, solo en) | **14** | Broke Toons | `episodios/` + `lote/cola_auto.json` |
 > | Largos del Laboratorio (`labNNN_es`) | **2** (lunes y viernes 18:00) con **3 anzuelos** cada uno | Laboratorio | `largos/` + `lote/cola_largos.json` |
-> | Largos de Historias Sin Blanca (`hisNNN_en`) | **4** (lunes, miercoles, viernes y domingo 17:00) en **4 partes** cada uno + 2 anzuelos de reserva | Historias Sin Blanca | `historias/` + `lote/cola_largos.json` |
+> | Largos de Historias Sin Blanca (`hisNNN_en`) | **4** (lunes, miercoles, viernes y domingo 17:00) con **4 Shorts de historia entera** cada uno (`_s1_` a `_s4_`), sin partes | Historias Sin Blanca | `historias/` + `lote/cola_largos.json` |
 > | Shorts de ingenieria (`cutNNN`) | **0 en este lote** (ver INGENIERIA CON MAQUETAS REALISTAS DEL PC) | A Deeper Look Into Engineering e Ingenieria a Fondo | se hacen en el PC del dueno, fuera del lote |
 >
-> - Los Shorts de Historias Sin Blanca son SOLO las partes de sus largos: 4 por largo = 16 por semana = 2-3 al dia, en las 4 horas de
->   `lote/config.json` (`largos.his.anzuelos`). Si un largo sale con menos partes, ese hueco lo ocupa uno de sus anzuelos de reserva
->   (historias cerradas de 20-30 s, ver mas abajo) para no perder el ritmo diario.
+> - Los Shorts de Historias Sin Blanca son los 4 `_sN_` de cada largo (historias enteras, ver UNA FORMULA POR CANAL) = 16 por semana = 2-3 al dia,
+>   en las 4 horas de `lote/config.json` (`largos.his.anzuelos`).
 > - El Laboratorio recibe 14 Y si + 6 anzuelos de sus largos (algun dia sale un tercero: esta bien).
 > - Antes de elegir ids, mira la rama `listos` (`gh api repos/Kstr0o/shorts-auto/git/trees/listos`): ahi hay ids que no estan en `episodios/`.
 >   La deuda y el dia de Toni siguen al ultimo `epNNN_en.json` de `listos`.
@@ -96,7 +125,8 @@
 > **HISTORIAS SIN BLANCA: FORMATO DE SERIE POR PARTES Y MUCHA MAS VARIEDAD (OBLIGATORIO desde el lote del 8/12, decision del dueno 6/12).**
 > El dueno estudio una serie de TikTok que le engancho entera (formato, no historia: nunca copiar tramas ni personajes de nadie y todo
 > pasa por originalidad). Se aplica a los CUATRO largos de HSB de cada semana (3D, `largos3d/`):
-> 1. **Partes en TODOS los largos HSB (decision del dueno 6/12 22:24; 4 largos por semana desde las 22:26):** los CUATRO largos HSB llevan `"partes": true` y
+> 1. **ANULADO desde el lote del 29/12 (OK del dueno 25/12: las partes se quedan en 17 vistas): los largos van sin `"partes": true`; siguen los 4 capitulos.**
+>    Antes: **Partes en TODOS los largos HSB (decision del dueno 6/12 22:24; 4 largos por semana desde las 22:26):** los CUATRO largos HSB llevan `"partes": true` y
 >    el lote corta cada largo en Shorts verticales `hisNNN_pN_en` (titulo arriba, el video en una ventana, "Part N" y la palabra dicha
 >    en grande debajo) y los programa en las 4 horas de los anzuelos. Por eso cada largo tiene **exactamente 4 capitulos**
 >    de ~2:15-2:45 (9-11 min en total, ~1.450-1.700 palabras). Ademas lleva **2 anzuelos de reserva** (`_s1_` y `_s2_`, autoconclusivos como siempre): solo se
@@ -190,7 +220,7 @@
 >   en la segunda. Abrir con un dato ("There is a 660 ton ball...", "30 days in total darkness...") pierde el 17-20 % en el gancho;
 >   abrir con la pregunta, el 4-8 %. 30-35 s. Cierre en bucle.
 > - **Historias Sin Blanca:** historias CERRADAS en un solo Short de **20-25 s** (premisa, giro y final que enlaza con el inicio).
->   Prohibido "Part N", "Parte N" y series por partes en Shorts, salvo las partes de los largos HSB de arriba (las Part 1 se quedaron en 3-8 vistas y las ultimas partes en 31-37 % visto).
+>   (Desde el 29/12, 75-100 s: ver UNA FORMULA POR CANAL.) Prohibido "Part N", "Parte N" y series por partes en Shorts (las Part 1 se quedaron en 3-8 vistas y las ultimas partes en 31-37 % visto).
 >   Bucles temporales, cuentas atras y poderes funcionan (938-1.143 vistas, 80-87 % visto los de 22-33 s).
 >   Los anzuelos de los largos tambien son autoconclusivos (20-30 s) y mantienen su plano `outro` FULL STORY, que dura poco.
 >   Los de HSB se cuentan por escenas como el largo (1-3 sitios con `rotulo`, `marcador` que cambia, un `inserto` o `cartel`); los del
@@ -215,7 +245,7 @@
 >   y `"labmotor": {"escena": "ysiNNN"}`. Cada entrada de `escenas` es UNA frase del guion (`{"texto": {"es": "..."}}`), unas 12
 >   (estructura del README del LabMotor: 0 pregunta-gancho, 1-2 el personaje lo vive, 3 corte al interior, 4-10 el mecanismo paso a paso
 >   con rotulos, 11 nombre tecnico y ultimo golpe: ahi acaba; sin vuelta a la calma ni consejo). Sin `capas`. Numeros escritos con letras, como se dicen.
->   30-36 s narrados (unas 90-110 palabras).
+>   30-36 s narrados (unas 90-110 palabras) en los `"formula": "corta"`; los `"larga"`, con las frases y palabras de UNA FORMULA POR CANAL.
 > - **Escena** `labmotor/escenas/ysiNNN.py` con el contrato del README (`TX` con los textos de pantalla del idioma del video, `frame(t)`,
 >   `sonidos(...)`), dibujando LITERAL lo que dice cada frase como en pie y pomo: el personaje en su sitio, corte al interior con camara
 >   que se acerca, rotulos-pildora que siguen al objeto. Fondos pintados de la biblioteca `labmotor/fondos/lab/` (260, ver
@@ -415,14 +445,14 @@
 > (`largos/labNNN_es.json`, 1.850-2.100 palabras, 14-16 min) cada uno con sus **3 Shorts anzuelo** (`largos/labNNN_s1_es.json`, `_s2_`, `_s3_`)
 > siguiendo `largos/LEEME.md`, valida con `python3 motor/largo_mapas.py --validar largos/labNNN_*.json` si puedes ejecutar python,
 > y anade los dos ids (`"labNNN"`) a `lote/cola_largos.json`. Es parte de la tarea, no opcional.
-> Igual con **CUATRO largos de Historias Sin Blanca** (ingles, ~1.450-1.700 palabras, 9-11 min) en **4 capitulos** con `"partes": true` y **2 anzuelos de reserva** (`_s1_` y `_s2_`) (ver el bloque de partes de arriba) y, si hace falta, planos nuevos:
+> Igual con **CUATRO largos de Historias Sin Blanca** (ingles, ~1.450-1.700 palabras, 9-11 min) en **4 capitulos**, sin `"partes"`, y con **4 Shorts de historia entera** (`_s1_` a `_s4_`, ver UNA FORMULA POR CANAL) y, si hace falta, planos nuevos:
 > `historias/hisNNN_en.json`, `historias/hisNNN_s1_en.json`... y `historias/hisNNN.js`, siguiendo `historias/LEEME.md`;
 > valida con `python3 motor/historia.py historias/hisNNN_*.json` y anade los cuatro ids a `lote/cola_largos.json`.
 >
 > **ESTILO PLANO EN HSB (decision del dueno 15/12, desde el lote del 23/12; guiones del martes 22/12):** de los CUATRO largos HSB de cada
 > semana, el 1.º y el 3.º que anadas a `lote/cola_largos.json` llevan `"estilo": "plano"` (dibujo 2D hecho con codigo, `motor/tres/plano/`);
-> el 2.º y el 4.º siguen en 3D. Asi se alternan en el canal y se compara cual funciona mejor (vistas, % visto). Sus 2 anzuelos de reserva
-> llevan el MISMO `"estilo"` que su largo, y las partes salen solas del largo. Un largo plano usa SOLO los sitios de la tabla
+> el 2.º y el 4.º siguen en 3D. Asi se alternan en el canal y se compara cual funciona mejor (vistas, % visto). Sus 4 Shorts
+> llevan el MISMO `"estilo"` que su largo. Un largo plano usa SOLO los sitios de la tabla
 > "Estilo plano" de `motor/tres/LEEME.md`, sin `largos3d/hisNNN.js` propio ni `tropas`; el resto del guion (reparto, marcas, camaras,
 > poses, caras, objetos, luz, clima, panel, etiquetas, simbolos...) es igual que en 3D. Valida igual que los demas (`render3d.js ... validar`).
 
@@ -476,7 +506,7 @@ Los 10 titulos de cada guion se escriben con las plantillas de su canal y se eli
 | El Laboratorio (es) | "¿Que pasa si [desastre]?", "¿Y si [lo impensable]?", "¿Puedes [accion normal] en [sitio raro]?", "Como sobrevivir a [algo mortal]", "Pasa algo raro cuando [haces X]", "Por que siempre [problema tuyo]", "Lo que todos creen mal sobre [X]" |
 | The Mad Maybe Lab (en) | "What Happens If [disaster]?", "What If [the unthinkable]?", "Can You [normal action] In [weird thing]?", "How To Survive [deadly thing]", "Something Weird Happens When You [do X]", "Why You're Always [problem]", "What Everyone Gets Wrong About [X]" |
 | Historias Sin Blanca (en) | "I Survived [time] In [place]", "I Spent [time] In [place]", "[Time] Stranded [in the middle of nowhere]", "I Got Hunted By [someone powerful]", "[$ amount] Every Day You Survive [place]", "Would You [scary thing] For [$ amount]?", "The [thing] Only Some People Can [see]". El largo se cuenta con "you": ahi "You Survived...", "You Spent..."; los anzuelos, con "I" |
-| Broke Toons (en) | Sigue "Day N of 100 to become a millionaire: ..."; lo de despues de los dos puntos puede usar "[boring action] 1,000 times", "selling the world's [superlative] [thing]" o "[$ crazy price] [cheap thing]" |
+| Broke Toons (en) | "[situacion] (Day N)", con el dia al final (25/12, UNA FORMULA POR CANAL); la situacion puede usar "[boring action] 1,000 times", "selling the world's [superlative] [thing]" o "[$ crazy price] [cheap thing]" |
 | Ingenieria (PC del dueno) | "How [X] ACTUALLY Works", "Most People Don't Know How [X] Works", "Why Are [huge number] [objects] In [odd place]?", "The Hidden [detail] On [ordinary thing]", "This [thing] Shouldn't Exist (But It Does)"; en espanol, traducidas |
 
 - **Repartir:** en los 14 de cada Laboratorio, "¿Y si...?" / "What If...?" en 7 como mucho y cualquier otra en 4 como mucho. En los
