@@ -134,11 +134,10 @@ Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados, i
 - Nine Names in Her Drawer. Mine Is the Only One Not Crossed Out 📝 [2026-12-05T18:00]: 2 vistas, 99% visto, 0 likes, 0 compartidos, +0 subs
 - * Your Elevator Has a Floor 13. It Remembers Everyone Who Got Off. [2026-12-21T16:00]: 1 vistas, 8% visto, 0 likes, 0 compartidos, +0 subs, 197 impresiones, CTR 0.5%
 - * My Boss Planned to Fire Me Friday. I Heard Every Word 💼 [2026-12-01T18:00]: 1 vistas, 0% visto, 0 likes, 0 compartidos, +0 subs
-No pude leer los comentarios de 2 videos: <HttpError 400 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&videoId=qp0RXcd6SSU&maxResults=100&order=time&tex
 
 Moderacion: 0 videos con restriccion de edad, rechazo o bloqueo
 
-Programados: 11 (del 2026-12-27T11:00 al 2026-12-30T11:00 UTC)
+Programados: 10 (del 2026-12-27T16:00 al 2026-12-30T11:00 UTC)
 Comentarios de primer nivel: 2, sin responder: 1
 
 Comentarios nuevos: 0
@@ -293,7 +292,7 @@ Pierde en el gancho = % del publico inicial que se va en los 3 primeros segundos
 | ¿Qué pasa si dejas de beber agua? 💧 #shorts | 45 s | 7.2% | -4.7% en el seg 43 (escena 10: Y sígueme para el próximo ¿y si?) | 25.2% | 0.57 | pregunta |
 | ¿Y si caes por un agujero que atraviesa la Tierra? | 40 s | 7.1% | -4.6% en el seg 39 (escena 9: Mejor coge un avión. Y sígueme para el próximo ¿y si?) | 31.1% | 0.63 | pregunta |
 | ¿Cuánto puedes aguantar sin respirar? 😮‍💨 #shorts | 41 s | 7.1% | -3.2% en el seg 40 (escena 10: Ya puedes respirar. Y sígueme para el próximo ¿y si?) | 21.8% | 0.43 | pregunta |
-| ¿Por qué bostezas cuando ves bostezar a alguien en | 40 s | 6.0% | -3.9% en el seg 5 | 22.7% | 0.51 | pregunta (titulo) |
+| ¿Por qué bostezas cuando ves bostezar a alguien en | 40 s | 6.0% | -3.9% en el seg 5 (escena 2: Estás en clase, atento a la pizarra.) | 22.7% | 0.51 | pregunta |
 | ¿Y si no parpadearas en todo un día? 👁️ | 40 s | 5.4% | -16.0% en el seg 40 (escena 8: Acabas de parpadear. ¿Y si no parpadearas en todo un día?) | 19.9% | 0.56 | pregunta |
 | ¿Y si la gravedad desapareciera 5 segundos? 🎈 #sho | 45 s | 4.5% | -5.0% en el seg 42 (escena 9: Vota el siguiente en comentarios. Y sígueme para el próximo ¿y si?) | 22.3% | 0.54 | pregunta |
 
@@ -401,7 +400,7 @@ Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados, i
 
 Moderacion: 0 videos con restriccion de edad, rechazo o bloqueo
 
-Programados: 6 (del 2026-12-27T12:00 al 2026-12-29T19:30 UTC)
+Programados: 5 (del 2026-12-27T19:30 al 2026-12-29T19:30 UTC)
 Comentarios de primer nivel: 15, sin responder: 6
 
 Comentarios nuevos: 2
