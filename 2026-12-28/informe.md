@@ -642,7 +642,6 @@ Suscriptores: 0. Videos: 25.
 - % de vistas desde la busqueda de YouTube: ?%
 - Destacados (>= 3x la mediana de ? vistas): ninguno. Sacar pronto mas del mismo estilo (mismo nicho, formato, titulo y miniatura parecidos).
 Aun no hay analitica (YouTube tarda 1-2 dias en dar datos).
-No pude leer los comentarios de 2 videos: <HttpError 400 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&videoId=xp0hfydPQNc&maxResults=100&order=time&tex
 
 Moderacion: 0 videos con restriccion de edad, rechazo o bloqueo
 
@@ -661,7 +660,6 @@ Suscriptores: 12. Videos: 27.
 - % de vistas desde la busqueda de YouTube: ?%
 - Destacados (>= 3x la mediana de ? vistas): ninguno. Sacar pronto mas del mismo estilo (mismo nicho, formato, titulo y miniatura parecidos).
 Aun no hay analitica (YouTube tarda 1-2 dias en dar datos).
-No pude leer los comentarios de 1 videos: <HttpError 400 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&videoId=IrpzWaOroaE&maxResults=100&order=time&tex
 
 Moderacion: 0 videos con restriccion de edad, rechazo o bloqueo
 

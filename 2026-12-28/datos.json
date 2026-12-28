@@ -275,7 +275,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT6M14S",
-    "vistas_publicas": 16,
+    "vistas_publicas": 13,
     "likes_publicos": 1,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -7818,7 +7818,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT40S",
-    "vistas_publicas": 1275,
+    "vistas_publicas": 1276,
     "likes_publicos": 25,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -7916,7 +7916,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT33S",
-    "vistas_publicas": 1203,
+    "vistas_publicas": 1201,
     "likes_publicos": 17,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -11828,7 +11828,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT37S",
-    "vistas_publicas": 667,
+    "vistas_publicas": 666,
     "likes_publicos": 7,
     "comentarios_publicos": 1,
     "restringido_edad": false,
@@ -11870,7 +11870,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT34S",
-    "vistas_publicas": 185,
+    "vistas_publicas": 207,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -18522,16 +18522,7 @@
   },
   "analitica": {},
   "publico": true,
-  "comentarios_nuevos": [
-   {
-    "video": "xp0hfydPQNc",
-    "error": "<HttpError 400 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&videoId=xp0hfydPQNc&maxResults=100&order=time&tex"
-   },
-   {
-    "video": "Wpo24nQQHaI",
-    "error": "<HttpError 400 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&videoId=Wpo24nQQHaI&maxResults=100&order=time&tex"
-   }
-  ],
+  "comentarios_nuevos": [],
   "comentarios_resumen": {
    "total": 0,
    "sin_responder": 0,
@@ -18548,7 +18539,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT43S",
-    "vistas_publicas": 1610,
+    "vistas_publicas": 1580,
     "likes_publicos": 8,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -18562,7 +18553,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT48S",
-    "vistas_publicas": 992,
+    "vistas_publicas": 991,
     "likes_publicos": 12,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -18576,7 +18567,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT49S",
-    "vistas_publicas": 1293,
+    "vistas_publicas": 1292,
     "likes_publicos": 20,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -18604,7 +18595,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT39S",
-    "vistas_publicas": 1639,
+    "vistas_publicas": 1638,
     "likes_publicos": 19,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -18618,7 +18609,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT49S",
-    "vistas_publicas": 1724,
+    "vistas_publicas": 1721,
     "likes_publicos": 20,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -18923,12 +18914,7 @@
   },
   "analitica": {},
   "publico": true,
-  "comentarios_nuevos": [
-   {
-    "video": "IrpzWaOroaE",
-    "error": "<HttpError 400 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&videoId=IrpzWaOroaE&maxResults=100&order=time&tex"
-   }
-  ],
+  "comentarios_nuevos": [],
   "comentarios_resumen": {
    "total": 0,
    "sin_responder": 0,
