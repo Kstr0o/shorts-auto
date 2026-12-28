@@ -108,6 +108,9 @@ def analitica(ya, hoy):
     salida= {}
     consultas= {
         'por_video': dict(metrics=METRICAS, dimensions='video', sort='-views', maxResults=200),
+        # 28/12: "se quedaron viendo" de Studio = engagedViews / views (engagedViews cuenta las vistas que pasan del primer fotograma).
+        # Va en su propia consulta: si la API no admite la combinacion, solo falla esta y el resto sigue igual.
+        'por_video_enganchados': dict(metrics='views,engagedViews', dimensions='video', sort='-views', maxResults=200),
         'por_dia': dict(metrics='views,subscribersGained,estimatedMinutesWatched', dimensions='day', sort='day'),
         'edad_genero': dict(metrics='viewerPercentage', dimensions='ageGroup,gender'),
         'paises': dict(metrics='views', dimensions='country', sort='-views', maxResults=15),
@@ -448,7 +451,14 @@ def informe_md(hoy, todo):
             bajos= sum(1 for f in filas if f['averageViewPercentage'] < OBJETIVO_PCT_VISTO)
             l+= ['', f'% visto medio (ponderado por vistas): {media:.0f}%. Objetivo Shorts: {OBJETIVO_PCT_VISTO}% o mas '
                      f'(lo ideal, mas de 100% = lo ven otra vez). Por debajo: {bajos} de {len(filas)} videos (marcados con *).',
-                 'El swipe rate (se quedan vs deslizan) solo sale en Studio, no en la API.']
+                 ]
+            eng= d['analitica'].get('por_video_enganchados')
+            if isinstance(eng, list) and eng:
+                tv, te= sum(f['views'] for f in eng), sum(f['engagedViews'] for f in eng)
+                l.append(f'Se quedaron viendo (engagedViews / vistas, como en Studio): {100 * te / tv:.0f}% de media ponderada. Objetivo: 75% o mas. '
+                         f'Por video, "se quedan X%" al final de cada linea de abajo.' if tv else 'Sin vistas para calcular "se quedaron viendo".')
+            else:
+                l.append('"Se quedaron viendo" no disponible por API: ' + str((eng or {}).get('error', 'sin datos') if isinstance(eng, dict) else 'sin datos'))
             l+= ['', 'Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados, '
                      'impresiones y CTR si hay, % busqueda en los mas vistos):']
             tpv= d['analitica'].get('trafico_por_video') or {}
@@ -459,6 +469,9 @@ def informe_md(hoy, todo):
                     extra+= f', {imp[f["video"]]["impresiones"]} impresiones, CTR {imp[f["video"]]["ctr"]}%'
                 if f['video'] in tpv and sum(tpv[f['video']].values()):
                     extra+= f', {100 * tpv[f["video"]].get("YT_SEARCH", 0) / sum(tpv[f["video"]].values()):.0f}% busqueda'
+                ev= next((e for e in (d['analitica'].get('por_video_enganchados') if isinstance(d['analitica'].get('por_video_enganchados'), list) else []) if e['video'] == f['video']), None)
+                if ev and ev['views']:
+                    extra+= f', se quedan {100 * ev["engagedViews"] / ev["views"]:.0f}%'
                 l.append(f'- {"* " if f["averageViewPercentage"] < OBJETIVO_PCT_VISTO else ""}{v.get("titulo", f["video"])} [{v.get("publicado", "")[:16]}]: {f["views"]} vistas, '
                          f'{f["averageViewPercentage"]:.0f}% visto, {f["likes"]} likes, {f["shares"]} compartidos, '
                          f'+{f["subscribersGained"]} subs{extra}')
