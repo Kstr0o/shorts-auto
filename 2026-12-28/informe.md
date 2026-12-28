@@ -410,10 +410,7 @@ Moderacion: 0 videos con restriccion de edad, rechazo o bloqueo
 Programados: 3 (del 2026-12-28T19:30 al 2026-12-29T19:30 UTC)
 Comentarios de primer nivel: 15, sin responder: 6
 
-Comentarios nuevos: 2
-Triaje: preguntas 0, correcciones 0, cebo 0, elogios 2 (preguntas = contestar y apuntar como temas; correcciones = si tienen razon, reconocerlo; cebo = no contestar)
-- (¿Y si te despertaras con una mano que no puedes levantar? ✋) 'Muy buen video' [0 likes]
-- (¿Y si te despertaras con una mano que no puedes levantar? ✋) 'Muy buen video' [0 likes]
+Comentarios nuevos: 0
 
 ## The Mad Maybe Lab
 Suscriptores: 25. Videos: 83.
