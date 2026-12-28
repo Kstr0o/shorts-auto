@@ -46,6 +46,15 @@ def loc(v, idioma):
     return v
 
 
+def meme(nombre, t):
+    """Fotograma de un meme de sonido.MEMES en el segundo t: entra con un bote."""
+    with Image.open(os.path.join(sonido.DIR, 'memes', nombre + '.webp')) as im:
+        im.seek(int(t * 12) % getattr(im, 'n_frames', 1))
+        im= im.convert('RGBA')
+    k= (1.0 if nombre.startswith('gato') else 1.5) * (1.0 - 0.25 * max(0.0, 1 - t / 0.12))
+    return im.resize((int(im.width * k), int(im.height * k)), Image.BILINEAR)
+
+
 def _objeto(o):
     if o['tipo'] in doodle.OBJETOS:
         return doodle.OBJETOS[o['tipo']](**{k: v for k, v in o.items() if k != 'tipo'})
@@ -321,8 +330,9 @@ def render(ruta_ep, dir_salida, idioma):
     if ep.get('musica', True) is not False and os.environ.get('SHORT_SONIDO', '1') != '0':
         try:
             animo= ep.get('musica') if ep.get('musica') in sonido.ANIMOS else sonido.DE_TONO.get(ep.get('tono_voz'), 'curioso' if ep.get('serie') == 'ysi' else 'jugueton')
-            audio= sonido.mezclar_short(audio.astype(np.float32), sr, [e['ini'] for e in escenas[1:]], base, animo)
-            print(f'SONIDO {base}: {animo}', flush=True)
+            audio= sonido.mezclar_short(audio.astype(np.float32), sr, [e['ini'] for e in escenas[1:]], base, animo,
+                                        [(e['ini'] + e['subs'][-1]['fin'], e['esc']['sfx']) for e in escenas if e['esc'].get('sfx')], sube_db=3)   # 28/12: al nivel del Y si que aprobo el dueno
+            print(f'SONIDO {base}: {animo} {sonido.USADAS}', flush=True)
         except Exception as ex:
             print('sonido: fallo, sigue solo con la voz:', ex, flush=True)
     wav_total= os.path.join(tmp, 'audio.wav')
@@ -380,6 +390,13 @@ def render(ruta_ep, dir_salida, idioma):
                 tj= tj.copy()
                 tj.putalpha(tj.getchannel('A').point(lambda v: int(v * (1 - sale))))
             fr.paste(tj, (int(W / 2 - tj.width / 2), int(y_idea - (tj.height - idea.height) / 2 - 120 * sale * sale)), tj)
+        if e['esc'].get('meme') and sonido.CATALOGO:
+            # reaccion del dueno sobre la escena oscurecida, desde la ultima frase del remate (1 s como minimo) hasta el corte
+            t_meme= max(0.0, min(e['subs'][-1]['ini'], dur - 1.0))
+            if tl >= t_meme:
+                fr= Image.blend(fr, Image.new('RGB', fr.size), 0.55)
+                mm= meme(e['esc']['meme'], tl - t_meme)
+                fr.paste(mm, ((W - mm.width) // 2, H - mm.height if e['esc']['meme'].startswith('gato') else 1020 - mm.height // 2), mm)
         # subtitulo activo
         for g in e['subs']:
             if g['ini'] <= tl < g['fin']:
@@ -403,7 +420,7 @@ def render(ruta_ep, dir_salida, idioma):
         ep['comentario_canal']= {'es': f'Este vídeo sale de la idea de {u} 🙌 ¿Cuál hacemos después? Deja la tuya.',
                                  'en': f'This one was {u}\'s idea 🙌 What should we do next? Drop yours.'}.get(idioma, '')
     meta= {'formato': ep.get('formato', ''), 'titulo': ep['titulo'], 'descripcion': descripcion, 'idea_de': ep.get('idea_de'), 'comentario_canal': ep.get('comentario_canal', ''), 'tags': ep.get('tags', []), 'sintetico': ep.get('serie') != 'cut', 'idioma': idioma, 'voz': f'{motor} {voz_edge or ""}'.strip(),
-           'duracion': round(t0, 1), 'archivo': os.path.basename(mp4)}
+           'musica': list(sonido.USADAS), 'duracion': round(t0, 1), 'archivo': os.path.basename(mp4)}
     json.dump(meta, open(os.path.join(dir_salida, base + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(f'{mp4}  {t0:.1f}s')
     return mp4

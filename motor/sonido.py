@@ -1,6 +1,7 @@
 """Biblioteca de sonido del canal (28/11): musica de fondo por animo y efectos, todo sintetizado aqui con numpy.
 
-No hay ni una muestra ni una pista de terceros: cada sonido sale de las formulas de este archivo, asi que es nuestro al 100 %
+28/12: si MUSICA_DIR apunta a las canciones del dueno (repo privado estudio-animacion, carpeta material), la musica sale de ellas;
+sin esa carpeta suena la sintetizada de aqui. Lo demas no lleva ni una muestra ni una pista de terceros: cada sonido sale de las formulas de este archivo, asi que es nuestro al 100 %
 (sin licencias que anotar, sin Content ID y sin archivos de audio que engorden el repo). El catalogo esta en lote/sonido.md.
 
   python3 motor/sonido.py                      lista de animos y versiones
@@ -10,7 +11,10 @@ Variedad sin estado: la version de cada tramo sale de un numero del video (su id
 mas las veces que ese animo ha salido ya. Dos videos seguidos empiezan en otra version, dos tramos del mismo animo dentro de un
 video no repiten, y volver a renderizar el mismo guion da exactamente el mismo sonido.
 """
+import json
+import os
 import re
+import subprocess
 import sys
 
 import numpy as np
@@ -130,6 +134,7 @@ VERSIONES= {
 # colores del Laboratorio (campo "ambiente" del guion) -> animo de la musica
 DE_AMBIENTE= {'noche': 'curioso', 'alegre': 'jugueton', 'calido': 'calido', 'fiesta': 'animado', 'fresco': 'calma',
               'misterio': 'misterio', 'tension': 'tension'}
+VERSIONES['siniestro']= VERSIONES['misterio']   # cancion antigua con voz que da mal rollo: solo escenas de terror con poca locucion
 ANIMOS= list(VERSIONES)
 TRANSPORTE= [0, -2, 2, -3, 3, 5]
 
@@ -267,12 +272,62 @@ def _tramo(mood, dur, sr, sem, version, transporte=0):
     return out
 
 
+# ---------------------------------------------------------------- canciones y efectos del dueno (28/12)
+DIR= os.environ.get('MUSICA_DIR', '')
+CATALOGO= json.load(open(os.path.join(DIR, 'catalogo.json'), encoding='utf-8'))['musica'] if os.path.exists(os.path.join(DIR, 'catalogo.json')) else {}
+EFECTOS_DUENO= ('bruh', 'caja', 'incomodo', 'fuera', 'nivel', 'foto')
+MEMES= ('gato_triste', 'gato_habla', 'gato_agobiado', 'gato_pop', 'gato_mira', 'emo_risa', 'emo_facepalm', 'emo_sospecha', 'emo_trauma')
+USADAS= []      # canciones del ultimo video (ids del catalogo privado), para saber cual quitar si YouTube reclama
+
+
+def _leer(ruta, sr):
+    r= subprocess.run(['ffmpeg', '-v', 'error', '-i', ruta, '-ac', '1', '-ar', str(sr), '-f', 'f32le', '-'], capture_output=True, check=True)
+    return np.frombuffer(r.stdout, dtype=np.float32)
+
+
+def _cancion(mood, dur, sr, sem, k):
+    """Trozo de `dur` segundos de una cancion de ese animo (None = no hay). Con "baja": true en el catalogo no se usa."""
+    ids= [i for i, c in CATALOGO.items() if mood in c['animos'] and not c.get('baja')]
+    if not ids:
+        return None
+    ident= ids[(sem // 8 + sem % 8 + k) % len(ids)]
+    if USADAS[-1:] == [ident]:                          # dos animos seguidos que caen en la misma cancion
+        ident= ids[(ids.index(ident) + 1) % len(ids)]
+    y= _leer(os.path.join(DIR, 'musica', ident + '.opus'), sr)
+    USADAS.append(ident)
+    n, f= int(dur * sr), int(sr)
+    out= np.zeros(n, dtype=np.float32)
+    bucle= y.copy()
+    bucle[:f]*= np.linspace(0, 1, f)
+    bucle[-f:]*= np.linspace(1, 0, f)
+    for i0 in range(0, n, len(y) - f):                  # si el tramo es mas largo que la cancion, vuelve a empezar fundida
+        _pon(out, bucle if i0 else np.concatenate([y[:f], bucle[f:]]), i0)
+    return out
+
+
+def _sin_popurri(tramos, total):
+    """Con canciones de verdad: un video de menos de 3 min lleva una sola y un largo cambia como mucho cada minuto.
+    Cada bloque lleva el animo que mas dura dentro de el."""
+    bloques, dura, t0= [], {}, 0.0
+    for (t, m), fin in zip(tramos, [t for t, _ in tramos[1:]] + [total]):
+        dura[m]= dura.get(m, 0) + fin - t
+        if fin == total or (total >= 180 and fin - t0 >= 60):
+            m= max(dura, key=dura.get)
+            if not bloques or bloques[-1][1] != m:
+                bloques.append((t0, m))
+            dura, t0= {}, fin
+    return bloques
+
+
 def musica(total, sr, tramos, sem=0):
     """Musica de todo el video. tramos: [(segundo donde empieza, animo)]; se funden entre si durante 1,5 s."""
     n= int(total * sr)
     out= np.zeros(n, dtype=np.float32)
     tramos= sorted((max(0.0, float(t)), m) for t, m in tramos if t < total) or [(0.0, 'curioso')]
     tramos[0]= (0.0, tramos[0][1])
+    USADAS.clear()
+    if CATALOGO:
+        tramos= _sin_popurri(tramos, total)
     veces= {}
     for i, (t0, mood) in enumerate(tramos):
         t1= tramos[i + 1][0] if i + 1 < len(tramos) else total
@@ -282,7 +337,9 @@ def musica(total, sr, tramos, sem=0):
             mood= 'curioso'
         k= veces.get(mood, 0)
         veces[mood]= k + 1
-        y= _tramo(mood, t1 - t0 + 1.5, sr, sem * 131 + i, sem + k, TRANSPORTE[(sem // 3 + i) % len(TRANSPORTE)])
+        y= _cancion(mood, t1 - t0 + 1.5, sr, sem, k)
+        if y is None:
+            y= _tramo(mood, t1 - t0 + 1.5, sr, sem * 131 + i, sem + k, TRANSPORTE[(sem // 3 + i) % len(TRANSPORTE)])
         y= y[:int((t1 - t0 + 1.5) * sr)]
         f= min(len(y) // 2, int(1.5 * sr))
         f0= f if i else int(0.2 * sr)                       # el video arranca con la musica ya arriba (gancho), sin subida lenta
@@ -295,7 +352,8 @@ def musica(total, sr, tramos, sem=0):
     fr= np.fft.rfftfreq(len(out), 1 / sr)
     esp[(fr > 1200) & (fr < 3500)]*= 0.56
     out= np.fft.irfft(esp, len(out)).astype(np.float32)
-    out*= 0.2 / (np.sqrt(np.mean(out ** 2)) or 1)        # volumen medio fijo (la mezcla la baja y la aparta de la voz)
+    # volumen medio fijo (la mezcla la baja y la aparta de la voz); las canciones del dueno, 5 dB mas: quedan ~15 dB bajo la voz y se oyen
+    out*= (0.36 if USADAS else 0.2) / (np.sqrt(np.mean(out ** 2)) or 1)
     return np.clip(out, -1.5, 1.5)
 
 
@@ -422,10 +480,11 @@ def efectos(total, sr, cortes, capitulos, sem=1, pops=(), suaves=()):
 DE_TONO= {'misterio': 'misterio', 'humor': 'jugueton', 'energia': 'animado', 'drama': 'tension'}   # campo "tono_voz" del episodio
 
 
-def mezclar_short(voz, sr, cortes, ident, animo='curioso'):
+def mezclar_short(voz, sr, cortes, ident, animo='curioso', golpes=(), sube_db=0):
     """Voz de un Short + cama de musica + barridos flojos en los cambios de escena. Devuelve el audio mezclado.
     La voz manda: musica 20 dB por debajo mientras se habla. A partir del 55 % del video entra otra version del mismo animo
-    (un Short de 40-60 s con un solo bucle se hace plano). cortes: segundos donde empieza cada escena (sin la primera)."""
+    (un Short de 40-60 s con un solo bucle se hace plano). cortes: segundos donde empieza cada escena (sin la primera).
+    golpes: [(segundo, nombre)] de EFECTOS_DUENO. sube_db: dB de mas para las canciones del dueno."""
     n= len(voz)
     total= n / sr
     sem= semilla(ident)
@@ -435,6 +494,8 @@ def mezclar_short(voz, sr, cortes, ident, animo='curioso'):
         tramos.append((medio[0], animo))
     mus= musica(total, sr, tramos, sem)[:n]
     mus= np.pad(mus, (0, n - len(mus)))
+    if USADAS:
+        mus*= 10 ** (sube_db / 20)
     v= np.abs(voz)
     k= int(0.3 * sr)
     ven= np.convolve(v, np.ones(k) / k, mode='same')
@@ -443,6 +504,10 @@ def mezclar_short(voz, sr, cortes, ident, animo='curioso'):
     nivel= float(np.sqrt(np.mean(hablada ** 2))) if len(hablada) > sr else 0.1
     fx= efectos(total, sr, [], [], sem + 1, (), cortes)[:n]
     fx= np.pad(fx, (0, n - len(fx)))
+    for t, nombre in golpes:
+        if CATALOGO:
+            y= _leer(os.path.join(DIR, 'efectos', nombre + '.opus'), sr)
+            _pon(fx, y / (np.abs(y).max() or 1), int(t * sr), 2.5)
     f= min(n, int(0.5 * sr))
     mus[n - f:]*= np.linspace(1, 0, f)
     mezcla= voz + nivel * 10 ** (-20 / 20) / 0.2 * 2.2 * mus * duck + nivel * 0.9 * fx

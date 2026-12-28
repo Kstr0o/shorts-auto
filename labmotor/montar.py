@@ -119,7 +119,8 @@ def main():
     a, sr = sf.read(d / 'voz.wav')
     frases_json(d, frases, len(a) / sr)
     sp.run(lab + ['grid'], check=True)
-    sp.run(lab, check=True)
+    animo = ep.get('musica', 'curioso')     # "musica": false lo deja solo con la voz y los efectos
+    sp.run(lab, check=True, env={**os.environ, 'LAB_MUSICA': f'{vid} {animo}' if animo else ''})
     mp4 = salida / f'{vid}.mp4'
     shutil.move(next(d.glob('*-final.mp4')), mp4)
     shutil.copy(d / 'prev.jpg', salida / f'{vid}_hoja.jpg')
@@ -127,6 +128,7 @@ def main():
     meta = {'formato': 'labmotor', 'titulo': ep['titulo'][idi], 'descripcion': ep['descripcion'][idi], 'idea_de': ep.get('idea_de'), 'comentario_canal': '',
             'tags': ep['tags'][idi], 'sintetico': False,  # sin etiqueta de IA (pedido del dueno 20/12)
             'idioma': idi, 'voz': f'qwen clonada (toma {t}, parecido {parecido})',
+            'musica': json.loads((d / 'musica.json').read_text()) if (d / 'musica.json').exists() else [],
             'duracion': round(dur, 1), 'archivo': mp4.name}
     json.dump(meta, open(salida / f'{vid}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(f'{mp4}  {dur:.1f}s  toma {t}  parecido {parecido}')

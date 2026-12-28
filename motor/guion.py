@@ -11,6 +11,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ganchos import palabras, primera_frase  # noqa: E402
+import sonido  # noqa: E402
 
 MAX_GANCHO = 16
 MIN_DESCARTADOS = 9
@@ -48,6 +49,13 @@ def revisar(clase, fr, d):
     av += [f'frase muerta: {f}' for f in fr if MUERTAS.search(f)]
     if fr[-1].endswith('?') or PIDE.search(fr[-1]):
         av.append(f'acaba en pregunta o peticion, no en golpe: {fr[-1]}')
+    if clase == 'ep':
+        memes, fx = [e['meme'] for e in d['escenas'] if e.get('meme')], [e['sfx'] for e in d['escenas'] if e.get('sfx')]
+        av += [f'no existe: {x}' for x in memes if x not in sonido.MEMES] + [f'no existe: {x}' for x in fx if x not in sonido.EFECTOS_DUENO]
+        if len(memes) > 1 or len(fx) > 2:
+            av.append(f'{len(memes)} memes y {len(fx)} efectos: 1 y 2 como mucho')
+    if d.get('musica') and d['musica'] not in sonido.ANIMOS:
+        av.append(f'musica desconocida: {d["musica"]}')
     lo, hi = LARGO[clase]
     total = len(' '.join(fr).split())
     if not lo <= total <= hi:

@@ -188,6 +188,13 @@ jobs:
         id: ${{ fromJSON(needs.lista.outputs.ids) }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/checkout@v4   # canciones, efectos y memes del dueno (repo privado); si falla, suena la musica sintetizada
+        continue-on-error: true
+        with:
+          repository: Kstr0o/estudio-animacion
+          token: ${{ secrets.ESTUDIO_TOKEN }}
+          path: estudio
+          sparse-checkout: material
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
       - name: Dependencias
@@ -208,6 +215,7 @@ jobs:
           merge-multiple: true
       - name: Montar (si falla, render 2D de siempre)
         env:
+          MUSICA_DIR: ${{ github.workspace }}/estudio/material
           MOTOR_VOZ: edge_tts
           VOZ_SUPERTONIC: M5
           VOZ_ES: qwen

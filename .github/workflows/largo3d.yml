@@ -51,6 +51,13 @@ jobs:
         id: ${{ fromJSON(needs.lista.outputs.ids) }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/checkout@v4   # canciones, efectos y memes del dueno (repo privado); si falla, suena la musica sintetizada
+        continue-on-error: true
+        with:
+          repository: Kstr0o/estudio-animacion
+          token: ${{ secrets.ESTUDIO_TOKEN }}
+          path: estudio
+          sparse-checkout: material
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
       - uses: actions/setup-node@v4
@@ -63,6 +70,7 @@ jobs:
           cd motor/tres && npm i --no-audit --no-fund && npm i --no-save --no-audit --no-fund playwright@1.49.1 && npx playwright install --with-deps chromium
       - name: Voz y tiempos
         env:
+          MUSICA_DIR: ${{ github.workspace }}/estudio/material
           VOZ_SUPERTONIC: M5
           VOZ_ES: qwen
         run: python3 motor/tres/montar3d.py voz ${{ matrix.id }}

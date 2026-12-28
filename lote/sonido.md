@@ -11,7 +11,17 @@ ni una muestra, bucle ni pista descargada o de terceros: no existen archivos de 
 - Content ID: no puede haber coincidencias, porque ninguna pista existe fuera de nuestros vídeos.
 - Monetización: sin restricciones. Peso en el repo: 0 MB (solo código).
 
-Si algún día se añade un audio externo, tiene que ser CC0 o dominio público y apuntarse aquí con su enlace y su licencia.
+Excepción (28/12, decisión del dueño): sus canciones, efectos y memes. Son de otros autores, así que **no se suben nunca a este repo**.
+
+## Canciones, efectos y memes del dueño (28/12)
+
+Viven en el repo privado `estudio-animacion`, carpeta `material/` (`catalogo.json` dice qué canción es cada número y en qué ánimos entra).
+Los workflows la leen con `ESTUDIO_TOKEN` y la pasan en `MUSICA_DIR`; sin ella suena la música sintetizada de siempre.
+
+- Cada ánimo tiene varias canciones (casi todos 3 o 4) y rotan con el número del vídeo. Una por Short; en un largo, bloques de 1 minuto o más.
+- El `.json` que acompaña a cada vídeo lleva `"musica": ["m05"]`. Si YouTube reclama una, `"baja": true` en el catálogo y no vuelve a sonar.
+- Ojo: un Short de más de 1 minuto con una reclamación activa se bloquea en todo el mundo
+  (https://support.google.com/youtube/answer/15424877). El dueño lo sabe y ha elegido usarlas todas y mirar qué pasa.
 
 ## Cómo se elige (sin repetir)
 
