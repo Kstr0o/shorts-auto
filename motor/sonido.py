@@ -352,7 +352,8 @@ def musica(total, sr, tramos, sem=0):
     fr= np.fft.rfftfreq(len(out), 1 / sr)
     esp[(fr > 1200) & (fr < 3500)]*= 0.56
     out= np.fft.irfft(esp, len(out)).astype(np.float32)
-    out*= 0.2 / (np.sqrt(np.mean(out ** 2)) or 1)        # volumen medio fijo (la mezcla la baja y la aparta de la voz)
+    # volumen medio fijo (la mezcla la baja y la aparta de la voz); las canciones del dueno, 5 dB mas: quedan ~15 dB bajo la voz y se oyen
+    out*= (0.36 if USADAS else 0.2) / (np.sqrt(np.mean(out ** 2)) or 1)
     return np.clip(out, -1.5, 1.5)
 
 
