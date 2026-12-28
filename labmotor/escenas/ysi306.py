@@ -1,17 +1,17 @@
-# Escena: "¿Y si al despertarte con fiebre tu cuarto pareciera diminuto?" (14 frases)
+# Escena: "¿Y si te despertaras con la mano más grande que la puerta?" (14 frases)
 # 0-2 dormitorio de noche con fiebre (el cuarto se aleja, como de juguete) · 3-10 el cerebro calcula tamaños y se equivoca
-# 11-13 vuelta: nombre, niños y migraña, el cuarto vuelve a su tamaño
+# 11-13 vuelta: nombre y último golpe (mide la mano con la puerta)
 from base import *
 
 TX = {
- 'es': dict(hook='¿Mi cuarto… encoge?', inside='Dentro de tu cerebro', titles={4: 'Los ojos ven formas', 5: 'La calculadora de atrás',
-        6: 'Fiebre alta', 7: 'Cuentas mal', 8: 'Paredes lejos, manos enormes', 9: 'El error es del cerebro', 10: 'Unos minutos',
+ 'es': dict(hook='¿Esa mano es MÍA?', inside='Dentro de tu cerebro', titles={4: 'Los ojos ven formas', 5: 'La calculadora de atrás',
+        6: 'Fiebre alta', 7: 'Cuentas mal', 8: 'Paredes lejos, manos enormes', 9: 'El error es del cerebro', 10: 'Y de golpe, se va',
         11: 'Síndrome de Alicia', 12: 'Niños, fiebre o migraña'},
         fever='39,5 °C', eye='Ojo', zone='Calcula tamaños', see='Lo que ves', feel='Lo que sientes', real='Real', wrong='Calculado',
-        ok='Ojos: bien', card1='Al bajar la fiebre', card2='tu cuarto vuelve a su tamaño'),
+        ok='Ojos: bien', card1='Mano: 18 cm', card2='Puerta: 2 metros. Bien.'),
 }[LANG]
 
-ROOM = fondo('61-cuarto-infantil')
+ROOM = fondo('65-dormitorio-madrugada')
 INT = fondo('242-interior-cerebro', .45)
 
 NAME_T = wt(11, -1) - .05
@@ -19,20 +19,27 @@ NAME_T = wt(11, -1) - .05
 def thermo(x, y):
     rect(x - 8, y - 50, 16, 80, W_, 8, 3); dot(x, y + 34, 14, '#e0505a', 3); rect(x - 3, y - 30, 6, 60, '#e0505a', 3)
 
+def hand(x, y, s, t):                                             # la mano gigante, con el brazo que sale del personaje
+    w = .06 * sin(t * 3)
+    tube([(330, 575), (x, y + 60 * s)], '#2a9d9a', 44 * s, 4)
+    for a, l in [(-.42, 118), (-.14, 140), (.13, 134), (.40, 108)]:
+        tube([(x + 60 * s * sin(a * 1.5), y - 30 * s), (x + l * s * sin(a + w), y - l * s * cos(a + w))], SKIN, 30 * s, 4)
+    tube([(x - 30 * s, y + 25 * s), (x - 105 * s, y - 35 * s)], SKIN, 32 * s, 4)
+    oval(x, y + 10 * s, 58 * s, 62 * s, SKIN, 4)
+
 def room_frame(t, i, u):
     shrink = e(u / .6) if i == 2 else (1 if i == 0 else 0)
-    camset(270, 480, lerp(1., .55, shrink))
+    camset(270, 480, lerp(1., .62, shrink))
     im = background(ROOM); canvas(im)
     eyes = e(abs((t + .24) % 2.7 - 1.35) / .105)
     camset(270, 480, 1.)
     sick = i <= 2
-    person(290, 470, .8, t, eyes=eyes * (.7 if sick else 1), sit=1, scare=.4 * shrink, grimace=.3 * sick, smile=i == 13)
+    person(210, 470, .8, t, eyes=eyes * (.7 if sick else 1), sit=1, scare=.4 * shrink, grimace=.3 * sick, smile=i == 13)
     body([(60, 640), (250, 615), (440, 630), (540, 670), (540, 980), (40, 980)], '#4f9a86', '#7cc4ad', 4)
     if sick:
-        thermo(330, 530); stag(*screen(420, 470), TX['fever'], '#ff6b6b', 22)
-        for k in range(2): dot(230 + 120 * k, 430 + 6 * sin(t * 3 + k), 6, '#9fd8ef')
-    if shrink > .3:                                                 # manos enormes
-        for s in (-1, 1): dot(290 + 120 * s, 610, 50 * shrink, SKIN, 4)
+        thermo(60, 560); stag(*screen(90, 640), TX['fever'], '#ff6b6b', 22)
+        for k in range(2): dot(150 + 120 * k, 430 + 6 * sin(t * 3 + k), 6, '#9fd8ef')
+    if shrink > .1: hand(405, 420, 1.55 * shrink, t)
     if i == 0: hook(TX['hook'])
     if i == 11 and t >= NAME_T: stxt(270, 95, TX['titles'][11], 44, Y, 4)
     if i == 12: stxt(270, 95, TX['titles'][12], 38, W_, 3)

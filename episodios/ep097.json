@@ -10,7 +10,7 @@
   "en": "DAY 88: COUNTDOWN CLOCK (WRONG)"
  },
  "titulo": {
-  "en": "Day 88 of 100 to become a millionaire: a NEW YEAR'S countdown clock that's always wrong ⏰"
+  "en": "His New Year's Countdown Clock Is Wrong (Day 88) ⏰"
  },
  "descripcion": {
   "en": "Toni is up $528. Day 88: he builds the biggest New Year's clock on the street. It is not on time.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
@@ -27,8 +27,19 @@
  },
  "originalidad": "His clock is one hour early, the street celebrates twice, and he pays for both.",
  "gancho": {
-  "formula": "reloj",
-  "nota": 60
+  "formula": "te-esta-pasando",
+  "porque": "El espectador sabe algo que la calle entera no sabe, y va a explotar.",
+  "descartados": [
+   "You just made the whole street yell Happy New Year. It's eleven.",
+   "Three, two, one... wrong.",
+   "Everyone is kissing, and it's not midnight.",
+   "You sold two hundred tickets to the wrong midnight.",
+   "The fireworks went off. An hour early. That was you.",
+   "The whole street is hugging because of your mistake.",
+   "\"Why is it eleven?\" Nobody looks at the clock. They look at you.",
+   "You have one hour to explain this party.",
+   "Your clock is wrong, and everyone is crying."
+  ]
  },
  "escenas": [
   {
@@ -61,11 +72,11 @@
     }
    ],
    "texto": {
-    "en": "You just made the whole street yell Happy New Year. It's eleven o'clock. That's Toni, day 88. His clock. His last five hundred dollars."
+    "en": "The whole street is yelling Happy New Year, and you just saw the time. It's eleven. That's Toni, day 88. It's his clock."
    },
    "destacar": {
     "en": [
-     "eleven",
+     "eleven.",
      "clock."
     ]
    }
@@ -101,12 +112,12 @@
     }
    ],
    "texto": {
-    "en": "The whole street comes. Two dollars a ticket. They pay at midnight."
+    "en": "He spent his last five hundred on it. Two dollars a ticket. \"You pay at midnight,\" he told them."
    },
    "destacar": {
     "en": [
-     "ticket.",
-     "midnight."
+     "five",
+     "midnight,\""
     ]
    }
   },
@@ -131,7 +142,7 @@
     {
      "tipo": "pegatina",
      "texto": {
-      "en": "🎆🎉"
+      "en": "🎆📞💔"
      },
      "y": 650,
      "tam": 110,
@@ -139,12 +150,12 @@
     }
    ],
    "texto": {
-    "en": "Three. Two. One. Happy New Year! Everybody hugs. Everybody cries."
+    "en": "Everybody hugs. Everybody cries. A woman calls her ex and forgives him."
    },
    "destacar": {
     "en": [
-     "Happy",
-     "cries."
+     "cries.",
+     "ex"
     ]
    }
   },
@@ -187,12 +198,12 @@
     }
    ],
    "texto": {
-    "en": "Then the banker looks at his phone. It's eleven."
+    "en": "Then the banker looks at his phone. \"Why is it eleven?\""
    },
    "destacar": {
     "en": [
-     "phone.",
-     "eleven."
+     "banker",
+     "eleven?\""
     ]
    }
   },
@@ -226,12 +237,12 @@
     }
    ],
    "texto": {
-    "en": "The clock is one hour fast. Nobody pays for a fake midnight."
+    "en": "Nobody breathes. \"That one,\" says Toni, \"was the rehearsal.\""
    },
    "destacar": {
     "en": [
-     "fast.",
-     "fake"
+     "breathes.",
+     "rehearsal.\""
     ]
    }
   },
@@ -264,12 +275,12 @@
     }
    ],
    "texto": {
-    "en": "So they wait. And at midnight they do it again. It's the best party in years."
+    "en": "So at midnight they do it again. Louder. The woman takes it all back. Best party in years."
    },
    "destacar": {
     "en": [
      "again.",
-     "years."
+     "back."
     ]
    }
   },
@@ -297,11 +308,11 @@
     }
    ],
    "texto": {
-    "en": "Toni is up twenty eight. Everyone forgot to pay. His clock says it's already tomorrow."
+    "en": "Toni is up twenty eight. Everybody forgot to pay. And his clock says it's already tomorrow."
    },
    "destacar": {
     "en": [
-     "twenty",
+     "forgot",
      "tomorrow."
     ]
    }

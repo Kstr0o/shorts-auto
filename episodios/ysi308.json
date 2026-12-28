@@ -7,7 +7,7 @@
   "escena": "ysi308"
  },
  "titulo": {
-  "es": "¿Y si todo te supiera a metal durante días después de comer piñones? 🌰"
+  "es": "¿Y si el agua te supiera a metal durante días por comer piñones? 🌰"
  },
  "descripcion": {
   "es": "Algunos piñones alteran el receptor del sabor amargo de la lengua, que se queda encendido: todo sabe a metal. Empieza uno o dos días después y puede durar hasta dos semanas. Es el síndrome de la boca de piñón: no es peligroso y se va solo.\n\n#Shorts #curiosidades #cuerpohumano"
@@ -22,72 +22,79 @@
  },
  "originalidad": "El sabor a metal que llega días después de los piñones, contado con el receptor del amargo que se queda encendido.",
  "gancho": {
-  "formula": "pregunta",
-  "nota": 0,
+  "formula": "imposible",
+  "porque": "El agua no sabe a nada, así que \"el agua sabe a moneda\" se nota en la boca al oírlo; los piñones se guardan para la segunda frase.",
   "descartados": [
-   "Comes piñones. Dos días después, todo sabe a metal.",
-   "Tu lengua se ha quedado en modo amargo."
+   "Muerdes el bocadillo y sabe a llave.",
+   "Todo lo que comes hoy te va a saber a moneda.",
+   "¿Y si ayer comiste algo que te estropea la comida dos semanas?",
+   "Tu lengua se ha quedado encendida.",
+   "Llevas tres días chupando una moneda que no existe.",
+   "Bebes agua y sabe a barandilla.",
+   "Le devuelves el café al camarero, y el café está bien.",
+   "Comiste piñones el lunes. Hoy el agua sabe a metal.",
+   "¿Y si un puñado de piñones te rompiera la lengua?"
   ]
  },
  "escenas": [
   {
    "texto": {
-    "es": "¿Y si todo te supiera a metal durante días después de comer piñones?"
+    "es": "¿Y si el agua te supiera a moneda durante dos semanas?"
    }
   },
   {
    "texto": {
-    "es": "Te comes un puñado de piñones y no notas nada raro."
+    "es": "Todo empezó con un puñado de piñones, y estaban buenísimos."
    }
   },
   {
    "texto": {
-    "es": "Pero al día siguiente, todo lo que comes sabe amargo, como a metal."
+    "es": "Pero dos días después muerdes el bocadillo, y es como chupar una llave."
    }
   },
   {
    "texto": {
-    "es": "Mira lo que pasa en tu boca."
+    "es": "El bocadillo está bien. Lo roto está en tu lengua."
    }
   },
   {
    "texto": {
-    "es": "Tu lengua tiene receptores para cada sabor: dulce, salado, amargo..."
+    "es": "Hay un interruptor para cada sabor, y todos se apagan cuando tragas."
    }
   },
   {
    "texto": {
-    "es": "Algunos piñones tienen algo que altera el receptor del amargo."
+    "es": "Menos uno. Algo de esos piñones ha tocado el del amargo."
    }
   },
   {
    "texto": {
-    "es": "Todavía no se sabe del todo qué es."
+    "es": "Llevan años buscando qué es, y nadie lo ha encontrado."
    }
   },
   {
    "texto": {
-    "es": "Ese receptor se queda encendido, aunque no comas nada amargo."
+    "es": "Y el interruptor sigue encendido, con la boca vacía."
    }
   },
   {
    "texto": {
-    "es": "Así que el agua, el café o un bocadillo saben a metal."
+    "es": "Bebes agua: metal. Café: metal. Otro bocadillo: metal."
    }
   },
   {
    "texto": {
-    "es": "Lo raro es que empieza uno o dos días después de comerlos."
+    "es": "Y como tardó dos días, le echas la culpa a todo menos a los piñones."
    }
   },
   {
    "texto": {
-    "es": "Y puede durar hasta dos semanas."
+    "es": "Así un día, y otro, hasta dos semanas."
    }
   },
   {
    "texto": {
-    "es": "Se llama síndrome de la boca de piñón."
+    "es": "Y tiene un nombre ridículo: boca de piñón."
    }
   },
   {
@@ -97,8 +104,9 @@
   },
   {
    "texto": {
-    "es": "Pero igual miras esos piñones dos veces antes de comerlos."
+    "es": "Por fin te sabe bien la comida. Y en la ensalada... hay piñones."
    }
   }
- ]
+ ],
+ "formula": "corta"
 }

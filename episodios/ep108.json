@@ -10,7 +10,7 @@
   "en": "DAY 86: STATUE WITH AN ITCHY NOSE"
  },
  "titulo": {
-  "en": "Day 86 of 100 to become a millionaire: a HUMAN STATUE with an itchy nose 🗿"
+  "en": "Human Statue With an Itchy Nose (Day 86) 🗿"
  },
  "descripcion": {
   "en": "Toni is up $456. Day 86: silver paint, a hat for coins, and the itchiest nose in the city.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
@@ -27,8 +27,19 @@
  },
  "originalidad": "A pigeon builds a nest on him and he becomes the most famous statue on the square.",
  "gancho": {
-  "formula": "reloj",
-  "nota": 60
+  "formula": "te-esta-pasando",
+  "porque": "Todo el mundo ha notado ese picor; prohibido rascarse es la tensión entera del vídeo.",
+  "descartados": [
+   "There's a pigeon on your head and you can't move.",
+   "You haven't blinked in four hours.",
+   "\"Mom, that statue is sweating.\" The statue is you.",
+   "You're a statue, and you need to sneeze.",
+   "A bird is building a house on you.",
+   "If you scratch your nose, you lose twenty dollars.",
+   "You get paid to do nothing, and you're bad at it.",
+   "Everyone is taking photos of you. Don't breathe.",
+   "Your job is to stand still. Your nose disagrees."
+  ]
  },
  "escenas": [
   {
@@ -54,11 +65,11 @@
     }
    ],
    "texto": {
-    "en": "Your nose itches and you can't move. Because you're a statue. That's Toni, day 86. Painted silver, for tips."
+    "en": "Your nose itches, and if you move, nobody pays you. You're a statue. That's Toni, day 86. Painted silver."
    },
    "destacar": {
     "en": [
-     "itches",
+     "itches,",
      "statue."
     ]
    }
@@ -67,17 +78,25 @@
    "fondo": "calle_dia",
    "personajes": [
     {
+     "n": "madre",
+     "expr": "sorpresa",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
      "n": "toni",
-     "expr": "chulo",
-     "pose": "normal",
-     "x": 420
+     "expr": "preocupado",
+     "pose": "cruzado",
+     "x": 300,
+     "sudor": true
     }
    ],
    "objetos": [
     {
      "tipo": "pegatina",
      "texto": {
-      "en": "🗿 = 🧍"
+      "en": "💧🗿"
      },
      "y": 650,
      "tam": 110,
@@ -85,12 +104,12 @@
     }
    ],
    "texto": {
-    "en": "People put coins in the hat. But only if he doesn't move."
+    "en": "A woman leans in. \"This one's sweating.\" Toni does not blink. Toni hasn't blinked since ten."
    },
    "destacar": {
     "en": [
-     "coins",
-     "move."
+     "sweating.\"",
+     "blinked"
     ]
    }
   },
@@ -109,7 +128,7 @@
     {
      "tipo": "pegatina",
      "texto": {
-      "en": "👃🔥"
+      "en": "🐦🏠?"
      },
      "y": 650,
      "tam": 110,
@@ -117,12 +136,12 @@
     }
    ],
    "texto": {
-    "en": "Minute one. His nose itches. Not a little. Biblically."
+    "en": "Then a pigeon lands on his head. It looks around. It likes the area."
    },
    "destacar": {
     "en": [
-     "itches.",
-     "Biblically."
+     "pigeon",
+     "area."
     ]
    }
   },
@@ -158,12 +177,12 @@
     }
    ],
    "texto": {
-    "en": "Then a pigeon lands on his head. It looks around. It likes it."
+    "en": "It comes back with a stick. \"No,\" says Toni, without moving his lips. It comes back with another stick."
    },
    "destacar": {
     "en": [
-     "pigeon",
-     "around."
+     "stick.",
+     "\"No,\""
     ]
    }
   },
@@ -197,12 +216,12 @@
     }
    ],
    "texto": {
-    "en": "Hour three. It brought sticks. It's building a house."
+    "en": "Now there's a crowd. The nest has two floors. And his nose is on fire."
    },
    "destacar": {
     "en": [
-     "sticks.",
-     "house."
+     "floors.",
+     "fire."
     ]
    }
   },
@@ -211,15 +230,15 @@
    "personajes": [
     {
      "n": "colega",
-     "expr": "feliz",
+     "expr": "sorpresa",
      "pose": "arriba",
      "x": 790,
      "girar": true
     },
     {
      "n": "toni",
-     "expr": "preocupado",
-     "pose": "cruzado",
+     "expr": "sorpresa",
+     "pose": "señala",
      "x": 300
     }
    ],
@@ -237,12 +256,12 @@
     }
    ],
    "texto": {
-    "en": "A crowd takes photos. The hat fills up. The pigeon takes a coin."
+    "en": "Toni breaks. One finger. One scratch. \"THE STATUE IS ALIVE!\" Everybody runs. The hat stays."
    },
    "destacar": {
     "en": [
-     "photos.",
-     "coin."
+     "scratch.",
+     "ALIVE!\""
     ]
    }
   },
@@ -270,12 +289,12 @@
     }
    ],
    "texto": {
-    "en": "Toni is up four hundred seventy eight. He goes home slowly. There's an egg."
+    "en": "Toni is up four hundred seventy eight. He walks home very, very slowly. There's an egg."
    },
    "destacar": {
     "en": [
-     "seventy",
-     "slowly."
+     "slowly.",
+     "egg."
     ]
    }
   }

@@ -1,14 +1,14 @@
-# Escena: "¿Y si todo te supiera a metal durante días después de comer piñones?" (14 frases)
-# 0-2 salón (piñones, al día siguiente todo amargo) · 3-10 la lengua: receptores, el del amargo se queda encendido, calendario
-# 11-13 vuelta: nombre, no es peligroso, mirar los piñones dos veces
+# Escena: "¿Y si el agua te supiera a moneda durante dos semanas?" (14 frases)
+# 0-2 salón (piñones, dos días después todo a metal) · 3-10 la lengua: receptores, el del amargo se queda encendido, calendario
+# 11-13 vuelta: nombre y último golpe (la ensalada lleva piñones)
 from base import *
 
 TX = {
- 'es': dict(hook='¿Por qué sabe a metal?', inside='Dentro de tu boca', titles={4: 'Un receptor por sabor', 5: 'Algo en los piñones',
+ 'es': dict(hook='¿¿Es una moneda??', inside='Dentro de tu boca', titles={4: 'Un receptor por sabor', 5: 'Algo en los piñones',
         6: 'Aún es un misterio', 7: 'Amargo: encendido', 8: 'Todo sabe a metal', 9: 'Empieza días después', 10: 'Hasta 2 semanas',
         11: 'Boca de piñón', 12: 'No es peligroso'},
-        nuts='Piñones', day2='Día siguiente', metal='¡Metal!', sweet='Dulce', salty='Salado', bitter='Amargo', sour='Ácido',
-        water='Agua', coffee='Café', bread='Bocadillo', day='Día', card1='Pero igual miras los piñones', card2='dos veces antes de comerlos'),
+        nuts='Piñones', day2='2 días después', metal='¡Metal!', sweet='Dulce', salty='Salado', bitter='Amargo', sour='Ácido',
+        water='Agua', coffee='Café', bread='Bocadillo', day='Día', card1='Ensalada del domingo', card2='ingrediente secreto: piñones'),
 }[LANG]
 
 ROOM = fondo('11-comedor')
@@ -21,7 +21,6 @@ def bowl(x, y):
     oval(x, y, 50, 18, '#c98f4f', 3)
     for k in range(7): oval(x - 30 + 10 * k, y - 10 - 4 * (k % 2), 6, 9, '#f2e2b8', 1.5)
 
-ARRANQUE = at(2, .5)   # fotograma 0: el problema ya pasando
 def room_frame(t, i, u):
     camset(*ROOMCAM)
     im = background(ROOM); canvas(im)
@@ -33,7 +32,11 @@ def room_frame(t, i, u):
     rect(160, 650, 280, 22, '#9a6534', 6, 3)
     if i in (1, 12, 13): bowl(200, 640)
     if i in (0, 2):
-        rect(170, 610, 70, 34, '#e7c27d', 10, 3)                      # bocadillo
+        if i == 0:                                                    # vaso de agua que sabe a moneda
+            poly([(150, 530), (240, 530), (230, 648), (160, 648)], '#e8f6fd'); poly([(153, 560), (237, 560), (230, 648), (160, 648)], '#6fc3ee')
+            line([(150, 530), (160, 648), (230, 648), (240, 530)], K, 4)
+            oval(195, 610 + 4 * sin(t * 3), 24, 24, '#e9b949', 4); oval(195, 610 + 4 * sin(t * 3), 14, 14, '#ffd97a', 2)
+        else: rect(170, 610, 70, 34, '#e7c27d', 10, 3)                # bocadillo
         if bitter: stag(*screen(430, 420), TX['metal'], '#b9c2cc', 24)
     if i == 2: stag(*screen(140, 400), TX['day2'], Y, 22)
     if i == 1: tag(200, 640, TX['nuts'], '#f2e2b8', dy=-60)
