@@ -82,7 +82,7 @@ while t < d['p12']: late('p12', t, -7, 1.); t += g; g = max(.36, g * .9)
 # 13 el puno
 soplo('p13', .05, .5, 250, 900, -6); ev('p13', .45, 'irongolem_damage1', -6, .5); ev('p13', .3, 'villager_no1', -9, 1.4, -.4); [late('p13', .5 + .34 * k, -5, 1.1) for k in range(int((d['p13'] - .6) / .34))]; ev('p13', max(0, d['p13'] - 1.62), 'warden_sonic_charge1', -10, .9)
 # 14 senala
-soplo('p14', .12, .5, 900, 250, -7); grave('p14', .62, 55, 30, 1.2, -7); ev('p14', .6, 'irongolem_hit4', -13, .5); ev('p14', .8, 'cave_cave6', -9, .8)
+soplo('p14', .12, .5, 900, 250, -7); grave('p14', 1.08, 55, 30, .7, -7); ev('p14', .6, 'irongolem_hit4', -13, .5); ev('p14', 1.05, 'cave_cave6', -9, .8)
 # 15 16 17 el vacio
 ev('p15', 0, 'end_portal_endportal', -7, .8, sale=1.); ev('p15', 0, 'wither_spawn', -17, .6, sale=1.); grave('p15', 0, 50, 24, 2.2, -4)
 [ev('p15', .2 + .16 * k, ('dig_grass%d' if k % 2 else 'dig_gravel%d') % (1 + k % 3), -14, rng.uniform(.6, 1.), rng.uniform(-.7, .7)) for k in range(int(d['p15'] / .16) - 1)]
