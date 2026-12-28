@@ -1,7 +1,7 @@
 # Motor común de los shorts del Laboratorio (dibujo 2D, 9:16, 30 fps).
 # Mundo de 540x960 con cámara; el personaje es el de los cortos de referencia.
 # Una escena (escenas/<tema>.py) hace `from base import *` y define TX, frame(t) y sonidos().
-import json, math, os, glob, shutil, subprocess as sp, textwrap
+import json, math, os, glob, shutil, subprocess as sp, sys, textwrap
 from math import sin, cos, pi, atan2, hypot
 from functools import lru_cache
 from pathlib import Path
@@ -9,6 +9,8 @@ import numpy as np, soundfile as sf
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = Path(__file__).parent
+sys.path.insert(0, str(HERE.resolve().parent / 'motor'))
+import sonido
 ASSETS = Path(os.environ.get('LAB_ASSETS', HERE / 'fondos'))
 S = 2
 K = '#161831'; W_ = '#fff5d9'; Y = '#ffcf55'; A = '#70ebee'; SKIN = '#ffa772'; HAIR = '#34223a'; SOCK = '#f3ead8'; GOLD = '#e9b949'
@@ -272,7 +274,11 @@ def soundtrack(sonidos):
         for k in range(5): note(t0 + .012 * k, .03, vol * .6, 2600 + 500 * k)
     sonidos(note, zap, rng)
     if np.std(fx) > 0: fx *= min(1, .25 * np.std(voice) / np.std(fx))
-    y = voice + fx; y *= .87 / max(abs(y))
+    y = voice + fx
+    if sonido.CATALOGO and os.environ.get('LAB_MUSICA'):   # musica del dueno (28/12): "ysi306_es misterio"
+        y = sonido.mezclar_short(y.astype(np.float32), s, [], *os.environ['LAB_MUSICA'].split())
+        (root / 'musica.json').write_text(json.dumps(sonido.USADAS))
+    y *= .87 / max(abs(y))
     sf.write(root / 'mezcla.wav', y, s)
 def render(frame, sonidos, name):
     soundtrack(sonidos)

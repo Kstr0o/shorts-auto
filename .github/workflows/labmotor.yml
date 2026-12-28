@@ -50,6 +50,13 @@ jobs:
         id: ${{ fromJSON(needs.lista.outputs.ids) }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/checkout@v4   # canciones, efectos y memes del dueno (repo privado); si falla, suena la musica sintetizada
+        continue-on-error: true
+        with:
+          repository: Kstr0o/estudio-animacion
+          token: ${{ secrets.ESTUDIO_TOKEN }}
+          path: estudio
+          sparse-checkout: material
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
       - name: Dependencias
@@ -57,6 +64,8 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-liberation
           pip install -q --extra-index-url https://download.pytorch.org/whl/cpu qwen-tts faster-whisper soundfile pillow numpy
       - name: Voz, Whisper, hoja y video
+        env:
+          MUSICA_DIR: ${{ github.workspace }}/estudio/material
         run: python3 labmotor/montar.py ${{ matrix.id }} salida
       - uses: actions/upload-artifact@v4
         with:

@@ -1,0 +1,30 @@
+name: Prueba musica (temporal)
+on:
+  push:
+    branches: ['claude/project-thread-x3i1yk']
+    paths: ['.github/workflows/prueba_musica.yml']
+permissions: {contents: write}
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy: {fail-fast: false, matrix: {id: [ep107_en, ysi306_es]}}
+    env: {MUSICA_DIR: '${{ github.workspace }}/estudio/material'}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: {repository: Kstr0o/estudio-animacion, ref: claude/project-thread-x3i1yk, token: '${{ secrets.ESTUDIO_TOKEN }}', path: estudio, sparse-checkout: material}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2 fonts-noto-color-emoji fonts-liberation
+          pip install -q -r requirements.txt supertonic==1.3.1 soundfile
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu qwen-tts faster-whisper
+          mkdir -p ~/.fonts && cp assets/fuentes/*.ttf ~/.fonts/ && fc-cache -f
+      - env: {MOTOR_VOZ: edge_tts, VOZ_SUPERTONIC: M5, VOZ_ES: qwen}
+        run: |
+          case ${{ matrix.id }} in ep*) python3 motor/render.py episodios/ep107.json salida en;; *) python3 labmotor/montar.py ${{ matrix.id }} salida;; esac
+          mkdir s && cp salida/${{ matrix.id }}.mp4 s/musica_${{ matrix.id }}.mp4 && cp salida/${{ matrix.id }}.json s/musica_${{ matrix.id }}.json
+      - run: |
+          git init -q r && cd r && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+          for k in 1 2 3; do git fetch -q --depth 1 origin pruebas-lab && git checkout -q FETCH_HEAD && cp ../s/* . && git add -A && git -c user.name=shorts-bot -c user.email=shorts-bot@users.noreply.github.com commit -qm "Prueba musica" && git push -q origin HEAD:pruebas-lab && break; sleep 5; done

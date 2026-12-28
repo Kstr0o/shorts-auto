@@ -160,6 +160,8 @@ def cmd_unir(salida):
         g = json.load(f)
     if g.get('titulo'):   # lo que necesita motor/subir.py
         meta = {k: g[k] for k in ('titulo', 'descripcion', 'tags', 'formato', 'miniatura') if k in g}
+        with open(os.path.join(TRABAJO, 'musica.json')) as f:
+            meta['musica'] = json.load(f)
         with open(salida[:-4] + '.json', 'w', encoding='utf-8') as f:
             json.dump({**meta, 'idioma': g.get('idioma', 'en'), 'voz': 'motor 3D'}, f, ensure_ascii=False, indent=1)
     if g.get('partes'):   # serie por partes (prueba HSB): Shorts verticales <id>_pN_<idioma> al lado del largo

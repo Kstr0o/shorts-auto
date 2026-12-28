@@ -68,6 +68,8 @@ def mezclar(trabajo):
     sem = sonido.semilla(g.get('id', ''))
     mus = sonido.musica(total, sr, p['tramos'], sem)[:n]
     mus = np.pad(mus, (0, n - len(mus)))
+    with open(os.path.join(trabajo, 'musica.json'), 'w') as f:
+        json.dump(sonido.USADAS, f)
     ancho = int(0.3 * sr)
     ven = np.convolve(np.abs(voz), np.ones(ancho) / ancho, mode='same')
     duck = 1.0 - 0.55 * np.clip(ven / (ven.max() or 1) * 4, 0, 1)
@@ -85,5 +87,5 @@ def mezclar(trabajo):
         w.setsampwidth(2)
         w.setframerate(sr)
         w.writeframes((mezcla * 32767).astype(np.int16).tobytes())
-    print('sonido:', f'{total:.1f} s', {k: v for k, v in p.items() if k != 'total'}, flush=True)
+    print('sonido:', f'{total:.1f} s', {k: v for k, v in p.items() if k != 'total'}, sonido.USADAS, flush=True)
     return p
