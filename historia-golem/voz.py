@@ -1,7 +1,7 @@
 # Voz del narrador, por bloques de frases seguidas para que la entonacion tenga contexto. Tres pasos:
 #   python voz.py tomas carpeta 8      Qwen3-TTS en la grafica (QWEN_DIR; REF_VOZ = wav de referencia con su .txt al lado)
 #   python voz.py oye carpeta          transcribe cada toma con Whisper y mide ritmo, huecos y entonacion (voz.json)
-#   python voz.py monta carpeta 1.18 [4:2,7:0]   mejor toma de cada bloque (o la pedida), con las pausas del guion: voz.wav, tiempos.json, palabras.json
+#   python voz.py monta carpeta 1.08 [4:2,7:0]   mejor toma de cada bloque (o la pedida), con las pausas del guion: voz.wav, tiempos.json, palabras.json
 import sys, os, ast, json, re, glob, difflib, subprocess, time, threading, numpy as np, soundfile as sf
 paso, D = sys.argv[1], sys.argv[2]; AQ = os.path.dirname(os.path.abspath(__file__)); os.makedirs(D, exist_ok=True)
 C = {n.targets[0].id: ast.literal_eval(n.value) for n in ast.parse(open(AQ + '/planos.py', encoding='utf-8').read()).body if isinstance(n, ast.Assign) and getattr(n.targets[0], 'id', '') in ('FRASES', 'PAUSA')}; F = C['FRASES']
@@ -72,7 +72,7 @@ def monta(vel, elige):
         for n, j in enumerate(range(i0, f_ + 1)):
             c0 = 0. if n == 0 else corte(Q[n - 1]['fin'] - .05, Q[n]['ini'] + .12); c1 = len(a) / sr if j == f_ else corte(Q[n]['fin'] - .05, Q[n + 1]['ini'] + .12)
             s = a[int(c0 * sr):int(c1 * sr)].copy(); v = np.where(abs(s) > .012)[0]; k0 = max(0, v[0] - int(.03 * sr)); s = s[k0:v[-1] + int(.08 * sr)]; k = int(.012 * sr); s[:k] *= np.linspace(0, 1, k); k = int(.05 * sr); s[-k:] *= np.linspace(1, 0, k)
-            s = np.frombuffer(subprocess.run([FF, '-v', 'error', '-f', 'f32le', '-ar', str(sr), '-ac', '1', '-i', '-', '-af', 'aresample=48000,asetrate=49920,aresample=48000,atempo=%.4f' % (vel / 1.04), '-f', 'f32le', '-'], input=s.tobytes(), capture_output=True, check=True).stdout, '<f4').copy()
+            s = np.frombuffer(subprocess.run([FF, '-v', 'error', '-f', 'f32le', '-ar', str(sr), '-ac', '1', '-i', '-', '-af', 'aresample=48000,atempo=%.4f' % vel, '-f', 'f32le', '-'], input=s.tobytes(), capture_output=True, check=True).stdout, '<f4').copy()
             s *= .09 / np.sqrt((s[abs(s) > .02] ** 2).mean()); S.append((t, s)); u = c0 + k0 / sr; pal = Q[n]['pal']; x = F[j].split()
             for w, z in enumerate(pal):       # palabra que Whisper no separo: se reparte el hueco
                 if z is None: i = max([q[1] for q in pal[:w] if q] or [Q[n]['ini']]); g = min([q[0] for q in pal[w + 1:] if q] or [Q[n]['fin']]); pal[w] = z = (i, max(g, i + .1))
