@@ -10,7 +10,7 @@ FRASES = ["Your own golem is pushing your house off a cliff.", "Every house. One
           "Three blocks left.", "They chain him to the bell.", "He takes the bell with him.", "Two blocks left.", "And every night, he cracks a little more.", "One block left.", "So tonight, you stand in his way.",
           "He lifts his fist.", "And he points behind him.", "The forest is gone.", "Something is eating the world. One block. Every single night.", "He wasn't pushing you off the cliff.", "He was pushing you away from that.",
           "But tonight, there's no land left.", "Golems can't swim.", "But they can walk.", "So he carries you.", "Every house. One block. Every single night."]
-PAUSA = [.25, .3, .3, .35, .9, .25, .35, .7, .25, .7, .2, .5, .75, .6, .7, .5, .25, .7, 2.6, .9, 1.2, .5, 0]
+PAUSA = [.25, .3, .5, .35, .9, .25, .35, .7, .25, .7, .2, .5, .75, .6, .7, .5, .25, .7, 2.6, .9, 1.2, .5, 0]
 FRASE_PLANO = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20, 21, 22]       # frase con la que entra cada plano
 
 
@@ -194,11 +194,11 @@ def m02(E, t, d):
 
 def p03(E): base(E, 'alba', ('suelo', 'mar', 'nubes', 'cama'), gente=('n',))
 def m03(E, t, d):
-    x = -.2; c = E.casa['tu']; s0 = .42; q = t - s0; in_ = .05 * en(t, 0, s0); c.location = (x, 0, 0); c.rotation_euler = (0, in_, 0)
+    x = -.2; c = E.casa['tu']; s0 = .42; q = t - s0; ag = min(s0 + 1.72, d - .5); cae = (13.9 - .2 * (ag - s0)) / (ag - s0) ** 2; in_ = .05 * en(t, 0, s0); c.location = (x, 0, 0); c.rotation_euler = (0, in_, 0)
     if q < 0: E.cama.location = (x + 1.0 + 1.5 * (t / s0) ** 2, -.55, 1.02); E.cama.rotation_euler = (0, .16 * (t / s0) ** 3, .06 * t / s0)
-    else: E.cama.location = (x + 2.5 + 2.2 * q, -.55 - .25 * q, max(MAR - 2., 1.02 - .2 * q - 4.4 * q * q)); E.cama.rotation_euler = (.5 * q, .16 + 1.9 * q, .06 + .9 * q)
+    else: E.cama.location = (x + 2.5 + 3.8 * q / (ag - s0), -.55 - .25 * q, max(MAR - 2., 1.02 - .2 * q - cae * q * q)); E.cama.rotation_euler = (.5 * q, .16 + 1.9 * q, .06 + .9 * q)
     n = E.n; a = en(t, s0 - .1, s0 + .3); n.en(x + me(.9, 1.95, a), .85, 1.02, 0); n.pose(braI=(me(70, 24, a), me(10, 75, a)), braD=(me(95, 70, a), me(6, 16, a) + 5 * math.sin(t * 18)), tor=(me(16, 26 + 4 * math.sin(t * 9), a), 0), cab=(me(0, 30, a), -10), musI=10, musD=-10); n.cara(susto=1, boca=.9)
-    ag = s0 + 1.72; E.chap.c.o.location = (x + 6.4, -1., MAR); E.chap.en(t - ag); E.espuma.s.o.scale = (.42, .13, .42); E.espuma.s.o.location = (x + 7.2, -1., MAR * .58); E.espuma.en(E.cam, t - ag); E.mmar['t'].outputs[0].default_value = t * .4
+    E.chap.c.o.location = (x + 6.4, -1., MAR); E.chap.en(t - ag); E.espuma.s.o.scale = (.42, .13, .42); E.espuma.s.o.location = (x + 7.2, -1., MAR * .58); E.espuma.en(E.cam, t - ag); E.mmar['t'].outputs[0].default_value = t * .4
     foco(E.k1, (x - .6, -1.2, 3.2), (x + 2, 0, 1), 50, (255, 224, 190), 1); s = temblor(t, .02 + .05 * golpe(t, s0, .3) + .05 * golpe(t, ag, .3)); k = en(t, s0 - .1, s0 + 1.); E.mira(Vector((x + me(-1.5, 3.0, k), me(-.1, .3, k), me(2.9, 3.5, k))) + s, Vector((x + me(3.2, 4.9, k), me(-.35, -.6, k), me(.3, -9, k))) + s, 11.5, me(-4, 10, k))
 
 

@@ -59,7 +59,7 @@ empujon('p01', 1.98, 1, .9); arrastre('p01', 1.7, d['p01'] - 1.7, -10, .8, 6.); 
 # 2 tres noches
 for k, b in enumerate((0., d['p02'] * .31, d['p02'] * .60)): empujon('p02', b + .16, 0, 1 + .06 * k); soplo('p02', b - .05, .2, 900, 3000, -20)
 # 3 la cama
-arrastre('p03', 0, .5, -9, 1.1, 5.); ev('p03', .4, 'dig_wood2', -5, .7); ev('p03', .45, 'random_break', -10, .8); ev('p03', .75, 'villager_no1', -6, 1.4, -.3); soplo('p03', .5, 1.6, 700, 200, -13); ev('p03', 2.2, 'liquid_heavy_splash', -6, .9)
+arrastre('p03', 0, .5, -9, 1.1, 5.); ev('p03', .4, 'dig_wood2', -5, .7); ev('p03', .45, 'random_break', -10, .8); ev('p03', .75, 'villager_no1', -6, 1.4, -.3); soplo('p03', .5, 1.6, 700, 200, -13); ev('p03', min(2.14, d['p03'] - .5), 'liquid_heavy_splash', -5, .9)
 # 4 muro
 for i in range(15): ev('p04', .05 + (d['p04'] - .55) * i / 14 + .11, 'dig_stone%d' % (1 + i % 3), -6, rng.uniform(.75, .9), rng.uniform(-.4, .4))
 pasos('p04', 6.2, d['p04'], -7); [ev('p04', t, n, -15, q, pp) for t, n, q, pp in ((.3, 'villager_haggle1', 1, .3), (1., 'villager_no2', 1.1, -.4), (1.6, 'villager_haggle2', .95, .4))]
