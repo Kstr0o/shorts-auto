@@ -188,3 +188,44 @@ Suscriptores: 179 (Laboratorio 109 +10, Historias Sin Blanca 30 +1, Mad Maybe 24
 ### Monetizacion
 
 179 de 1.000 subs y unas 171.800 de 10 M vistas (20 M desde el 1/2/2027). Al ritmo de las dos ultimas semanas (~25 subs a la semana) faltan unas 33 semanas para los subs.
+
+## Semana 21-27/12 (revision 28/12, API)
+
+Subs: Laboratorio 129 (+20), HSB 30 (+0), Mad Maybe 25 (+1), Broke Toons 17 (+1). Total 201 (+22).
+
+| Tipo | Videos | Vistas 24 h (mediana) | Vistas 48 h (mediana) | % visto medio | Likes/100 vistas | Subs | Coment. |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Lab Y si / Por que (28-40 s) | 14 | 1.154 | 1.167 | 72 | 1,3 | 23 | 5 |
+| MM temas propios EN (30-41 s) | 15 | 245 | 972 | 83 | 1,1 | 2 | 3 |
+| BT Dia N EN (22-36 s) | 15 | 66 | 71 | 58 | 0,6 | 1 | 0 |
+| HSB Short de 18 s | 1 | 535 | 589 | 79 | 0,2 | 0 | 0 |
+| HSB partes de 70-157 s | 15 | 8 | 10 | 55 | 0 | 0 | 0 |
+| Largos HSB (6-8 min) | 4 | 7 | 10 | 10 | | 0 | 0 |
+
+| Franja (Madrid) | Canal | Videos | Vistas 48 h (mediana) | % visto |
+| --- | --- | --- | --- | --- |
+| 13:00 | Lab | 7 | 1.088 | 78 |
+| 20:30 | Lab | 7 | 1.174 | 67 |
+| 15:00 | MM | 7 | 972 | 95 |
+| 00:00 | MM | 8 | 675 | 73 |
+| 15:00 | BT | 7 | 71 | 65 |
+| 00:00 | BT | 8 | 82 | 53 |
+
+### Conclusiones
+
+- Laboratorio se recupera del bajon del 19-20/12: los 14 videos entre 1.024 y 1.840, ninguno hundido. Mejor: "Por que bostezas cuando ves bostezar" (1.840, 3 subs). Las dos franjas valen igual.
+- Mad Maybe va en dos bloques: 9 de 15 pasan de 950 y el resto se queda en 67-344. 15:00 algo mejor que 00:00.
+- Broke Toons Dia N sigue flojo (mediana 71), con picos (Dia 77 regalo 941, Dia 73 centro comercial 495). Va por el Dia 80.
+- HSB: tercera semana de partes de mas de 60 s y siguen en 1-70 vistas. El unico Short de 18 s ("I Can Call Myself at 15...") hizo 589 vistas y 79 % visto: confirma que corto funciona.
+- Ningun comentario trae ideas de video ni votos.
+
+### Cambios propuestos
+
+1. HSB: Shorts de 15-30 s como el de 18 s; parar las partes de 70-157 s (tercer aviso).
+2. Broke Toons: terminar Dia N hasta el 100 (faltan unos 10 dias) y luego pasar a "When you" con 3-4 de prueba. Asi no se corta la serie a medias.
+3. Laboratorio: seguir igual; meter algun "Por que" mas, que fue el mejor.
+4. Mad Maybe: seguir con temas propios; preferir las 15:00.
+
+### Monetizacion
+
+201 de 1.000 subs y unas 195.000 vistas en los ultimos 55 dias (de 10 M, 20 M desde el 1/2/2027). Al ritmo actual (~22 subs a la semana) faltan unas 36 semanas para los subs.
