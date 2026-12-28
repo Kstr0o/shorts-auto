@@ -31,9 +31,10 @@ def sonidos(note, zap, rng)                # efectos: note(inicio, dur, vol, f0,
 ```
 Fondos: `fondo('<id>')` de `fondos/lab/catalogo.json`. Elige un escenario que pegue con la pregunta y un interior que pegue con el mecanismo.
 `i, u, p = phase(t)` da la frase actual, el avance dentro de ella y la posición continua.
-Estructura del guion (12 frases aprox., cambiada el 22/12): 0 gancho-pregunta, 1-2 el personaje lo vive, 3 corte al interior,
-4-10 mecanismo paso a paso con rótulos, 11 nombre técnico (aparece cuando se dice: `wt(11, -1)`) o el último golpe. Ahí acaba:
-nada de vuelta tranquila, resumen ni consejo (el de salud va en la descripción).
+Estructura del guion: la de `lote/GUION.md` (desde el 28/12 no hay plantilla fija de 12 frases). Primero el guion entero; después la escena
+que lo dibuja frase a frase, entrando y saliendo del cuerpo cuando la historia lo pida. El nombre técnico, si sale, aparece cuando se dice
+(`wt(n, -1)`) y antes del último golpe. Nada de vuelta tranquila, resumen ni consejo (el de salud va en la descripción).
+El dibujo de la frase 0 enseña LO QUE DICE el gancho, grande y raro (la mano gigante de `ysi306`, la moneda en el agua de `ysi308`).
 
 **Fotograma 0 = el problema.** Si la escena empieza con el personaje sin que le pase nada, define `ARRANQUE`: un segundo dentro de la
 frase 2 en el que ya se ve el problema (`ARRANQUE = at(2, .5)`). Mientras se dice el gancho, el vídeo enseña la frase 2 desde ese

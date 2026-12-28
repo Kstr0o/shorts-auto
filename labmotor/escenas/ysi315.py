@@ -1,6 +1,6 @@
-# Scene: "What if your teeth hurt every time a plane took off?" (14 sentences)
+# Scene: "What if a plane took off, and your tooth started screaming?" (14 sentences)
 # 0-2 plane cabin (climbing, a tooth aches) · 3-10 inside the tooth: pulp and nerve, air under a filling, pressure drops, the pocket swells
-# 11-13 back: name, divers and pilots, a tiny pressure gauge
+# 11-13 back: name and last hit (at the dentist it doesn't hurt)
 from base import *
 
 TX = {
@@ -8,7 +8,7 @@ TX = {
         6: 'On the ground', 7: 'Cabin pressure drops', 8: 'The air expands', 9: 'It presses the nerve', 10: 'Landing: it shrinks',
         11: 'Barodontalgia', 12: 'See a dentist'},
         ow='OW!', pulp='Pulp', nerve='Nerves', filling='Old filling', air='Air', pressure='Pressure', up='Climbing',
-        card1='Your tooth is a tiny', card2='pressure gauge'),
+        card1='At the dentist:', card2='it never hurts'),
 }[LANG]
 
 INT = fondo('250-interior-diente', .45)

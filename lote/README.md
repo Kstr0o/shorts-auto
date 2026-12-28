@@ -4,6 +4,11 @@
 > Este README es la fuente de verdad del lote: cantidades, largos, originalidad y cuota. Si el prompt de la tarea dice otra cosa
 > (por ejemplo "maximo 7 ysi y 7 ep" o "los largos de HSB no van en este flujo"), vale lo de aqui.
 >
+> **COMO SE ESCRIBE: `lote/GUION.md` (pedido del dueno 28/12: "que sean buenos guiones y que priorice el gancho lo maximo posible, da igual
+> el uso y da igual el tiempo").** Leelo entero antes de la primera propuesta. Manda sobre cualquier regla de este archivo sobre ganchos,
+> estructura de frases y cierres. Orden de prioridades: gancho, historia, y muy por detras la originalidad (solo no repetirnos).
+> Sin topes de uso ni de tiempo: si hay que elegir entre acabar antes o reescribir, se reescribe.
+>
 > **LOS 4 CAMBIOS PARA TODOS LOS CANALES (pedido del dueno 22/12, manda sobre lo que diga mas abajo sobre arranque y final).**
 > 1. **El fotograma 0 es el problema YA pasando**, no el momento de antes ni el personaje posando. Se mira el fotograma 0 de cada video.
 > 2. **La primera frase mete al espectador dentro** ("You're returning an ugly sweater, and the lady who bought it is right behind you").
@@ -14,7 +19,7 @@
 >
 > | Canal | Como se aplica |
 > |---|---|
-> | Laboratorios (Y si) | `ARRANQUE` en la escena y final en el nombre o el ultimo golpe (ver `labmotor/README.md`). La pregunta "¿Y si...?" de tu a tu sigue siendo la primera frase: en nuestras curvas pierde 4-8 % y un dato, 12-20 %. El consejo de salud va en la descripcion, nunca se quita. |
+> | Laboratorios (Y si) | `ARRANQUE` en la escena y final en el nombre o el ultimo golpe (ver `labmotor/README.md`). La primera frase es algo que te pasa a TI (en nuestras curvas pierde 2-9 %), nunca un dato (13-20 %); "¿Y si...?" en la mitad como mucho (`GUION.md`). El consejo de salud va en la descripcion, nunca se quita. |
 > | Broke Toons (Toni) | Escena 0 = el sitio, las caras y el objeto de la escena donde se tuerce, contada con "you". Despues "That's Toni, day N" y que vende hoy. Modelos: `ep104`, `ep105`, `ep106`. El fotograma 0 lleva ya el objeto. |
 > | Historias Sin Blanca | Igual que hasta ahora ("you" y peligro desde el fotograma 0). La ultima frase es el ultimo golpe de la historia, no una pregunta. En los capitulos de los largos siguen valiendo los cortes a medias. |
 > | Stud Town | `LOTE.md` de roblox-videos, apartado del 22/12. |
@@ -109,7 +114,8 @@
 > - Minutos de Actions: el repo es publico (no gastan); aun asi, una sola ejecucion extra de `lote_semanal.yml` como mucho.
 >
 > **Prompt de la tarea programada (lo cambia el dueno):** "Sigue lote/README.md como fuente de verdad (seccion LOTE COMPLETO CADA MARTES):
-> cantidades, largos del Laboratorio y de Historias Sin Blanca, originalidad y cuota. Sin topes propios."
+> cantidades, largos de Historias Sin Blanca, originalidad y cuota. Los guiones se escriben con lote/GUION.md: el gancho es lo primero.
+> Sin topes propios de uso ni de tiempo."
 
 > **TEMAS DE LOS LARGOS (OBLIGATORIO desde el lote del martes 1/12, decision del dueno 29/11).**
 > Los temas de los largos ya estan elegidos y comprobados: estan en `lote/temas_largos.json`. No se proponen temas nuevos de largos
@@ -218,8 +224,7 @@
 >
 > **Por canal:**
 > - **El Laboratorio del Y Si:** 30-35 s (unas 80-95 palabras). Cierre en bucle, sin "vota/sigueme".
-> - **The Mad Maybe Lab:** la PRIMERA frase es la pregunta del titulo dicha tal cual ("Why do...?", "What if...?") y el dato va
->   en la segunda. Abrir con un dato ("There is a 660 ton ball...", "30 days in total darkness...") pierde el 17-20 % en el gancho;
+> - **The Mad Maybe Lab:** (la primera frase, desde el 28/12, segun `GUION.md`.) Abrir con un dato ("There is a 660 ton ball...", "30 days in total darkness...") pierde el 17-20 % en el gancho;
 >   abrir con la pregunta, el 4-8 %. 30-35 s. Cierre en bucle.
 > - **Historias Sin Blanca:** historias CERRADAS en un solo Short de **20-25 s** (premisa, giro y final que enlaza con el inicio).
 >   (Desde el 29/12, 75-100 s: ver UNA FORMULA POR CANAL.) Prohibido "Part N", "Parte N" y series por partes en Shorts (las Part 1 se quedaron en 3-8 vistas y las ultimas partes en 31-37 % visto).
@@ -244,10 +249,9 @@
 > escribir el primero). Para los Y si, este bloque manda sobre los de abajo (2D, motor 3D de los largos y Blender): ya no se escriben
 > `largos3d/ysiNNN.json` ni `"blender"` para ellos. Ejemplos aprobados: `labmotor/ejemplos/pie.json` + `labmotor/escenas/pie.py` y `pomo`.
 > - **Episodio** `episodios/ysiNNN.json`: `serie`, `idiomas` (`["es"]` o `["en"]`), `titulo`, `descripcion`, `tags`, `originalidad`, `gancho`
->   y `"labmotor": {"escena": "ysiNNN"}`. Cada entrada de `escenas` es UNA frase del guion (`{"texto": {"es": "..."}}`), unas 12
->   (estructura del README del LabMotor: 0 pregunta-gancho, 1-2 el personaje lo vive, 3 corte al interior, 4-10 el mecanismo paso a paso
->   con rotulos, 11 nombre tecnico y ultimo golpe: ahi acaba; sin vuelta a la calma ni consejo). Sin `capas`. Numeros escritos con letras, como se dicen.
->   30-36 s narrados (unas 90-110 palabras) en los `"formula": "corta"`; los `"larga"`, con las frases y palabras de UNA FORMULA POR CANAL.
+>   y `"labmotor": {"escena": "ysiNNN"}`. Cada entrada de `escenas` es UNA frase del guion (`{"texto": {"es": "..."}}`), escrita
+>   segun `GUION.md` (primero el guion entero, despues la escena que lo dibuja; ya no hay plantilla fija de frases). Sin `capas`. Numeros escritos con letras, como se dicen.
+>   30-38 s narrados (90-140 palabras) en los `"formula": "corta"`; los `"larga"`, con las frases y palabras de UNA FORMULA POR CANAL.
 > - **Escena** `labmotor/escenas/ysiNNN.py` con el contrato del README (`TX` con los textos de pantalla del idioma del video, `frame(t)`,
 >   `sonidos(...)`), dibujando LITERAL lo que dice cada frase como en pie y pomo: el personaje en su sitio, corte al interior con camara
 >   que se acerca, rotulos-pildora que siguen al objeto. Fondos pintados de la biblioteca `labmotor/fondos/lab/` (260, ver
@@ -271,7 +275,7 @@
 >   print(r)"
 >   ```
 >   y escribe SOLO los que falten hasta 14 ES + 14 EN (si ya hay 7 ES, escribe 7 ES). Los de la reserva no vuelven a pasar por la
->   originalidad ni se reescriben. Reserva del 20/12 (completa, 14 + 14): ES ysi251, 268, 278, 279, 280, 288, 291, 292, 293, 294,
+>   originalidad. Los que quedaban (ysi306, 308, 314 y 315) se reescribieron el 28/12 con `GUION.md`, igual que ep097, ep107, ep108 y ep109: salen tal cual. Reserva del 20/12 (completa, 14 + 14): ES ysi251, 268, 278, 279, 280, 288, 291, 292, 293, 294,
 >   303, 304, 306, 308; EN ysi270, 273, 275, 282, 283, 285, 297, 298, 299, 301, 302, 311, 314, 315
 >   (ysi263, 265 y 287 quitados: repetian ysi190, ysi157 y ysi134 de nuestros canales; `originalidad.py` no lo vio porque solo
 >   compara titulos: antes de escribir, busca tambien el MECANISMO en `episodios/*.json`, en los dos idiomas).
@@ -474,19 +478,10 @@ Leelo (`gh api "repos/Kstr0o/shorts-auto/contents/lote/nicho.md" -H "Accept: app
 las 2-3 formulas y duraciones que mas se repiten en cada canal. Se copia la FORMA, nunca el tema (los temas pasan por originalidad).
 Las busquedas de cada canal estan en `lote/nicho.json` y siempre son de su mismo nicho.
 
-## Ganchos: 5 opciones puntuadas antes del guion (obligatorio desde el 24/11)
+## Ganchos y guion
 
-Para cada guion (Short, largo, historia o anzuelo), antes de escribir el resto:
-1. Escribe **5 ganchos** (la primera frase, 10 palabras como mucho en Shorts) con **formulas distintas** de `motor/ganchos.json`
-   (21 formulas con ejemplo y "falla si"; `python3 motor/ganchos.py formulas`). Prioriza las que salen en `lote/nicho.md`
-   y las que mejor retienen en nuestro informe (apartado "Donde se va la gente", linea "Por formula de gancho").
-2. Puntualos: `python3 motor/ganchos.py puntuar ganchos.txt` (una opcion por linea; `--largo` para largos e historias).
-   Si no puedes ejecutar python, aplica a ojo sus 4 criterios: concreto (numero/nombre), conflicto (tu o algo en juego),
-   curiosidad (pregunta abierta) y brevedad.
-3. Usa el de mas nota salvo que otro encaje claramente mejor con el titulo (el gancho confirma el titulo). Nada de "vamos a ver".
-4. Apunta en el json del guion: `"gancho": {"formula": "<id>", "nota": N, "descartados": ["...", "..."]}`.
-   Asi el informe diario cruza formula con retencion real y en unas semanas sabremos cuales funcionan en cada canal.
-La nota es orientativa (mira la forma de la frase, no el video): manda la retencion real.
+Todo en `lote/GUION.md` (desde el 28/12): 15 ganchos por guion, como se elige, que va despues, frases prohibidas, pasada de critico y modelos
+completos. Antes de dar el lote por escrito, `python3 motor/guion.py` con todos los guiones a la vez hasta 0 avisos.
 
 ## Titulo y cartel: 10 opciones, se quedan 2 (desde el 24/11)
 
@@ -516,13 +511,13 @@ Los 10 titulos de cada guion se escriben con las plantillas de su canal y se eli
 - **El video cumple el titulo:** el tiempo, el dinero o el sitio del titulo salen de verdad en el guion. En Laboratorios e ingenieria las
   cifras son reales. Si para encajar la plantilla hay que exagerar o mentir, se usa otra.
 - La plantilla se elige ANTES de `originalidad.yml` (cambiar el titulo despues obliga a comprobarlo otra vez). La primera frase
-  hablada sigue sus reglas de siempre; si el titulo es una pregunta, es esa pregunta.
+  hablada sigue `GUION.md`: cumple lo que promete el titulo sin tener que repetirlo.
 - No valen las de probar o comprar cosas de verdad ("I Bought...", "I Tested...", "I Have Proof"): nuestros videos son animados.
 
 ## Anzuelos y Shorts sacados de un largo (desde el 24/11)
 
 Un anzuelo no es "el mejor momento": es un tramo que se entiende sin el resto del largo. Cada `_sN_` debe:
-1. empezar con una frase completa NUEVA (la del largo da por sabido el contexto), puntuada con `ganchos.py`;
+1. empezar con una frase completa NUEVA (la del largo da por sabido el contexto), elegida como en `GUION.md`;
 2. tener un giro dentro (una afirmacion y algo que la complica o la demuestra) y acabar en una frase, no a medias;
 3. llevar un cartel de los 2 primeros segundos con palabras distintas a las que se dicen;
 4. cerrar en bucle: la ultima frase prepara la primera.

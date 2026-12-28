@@ -80,10 +80,7 @@ igual), asi que esto solo se decide a oido:
   de estadisticas marca con * los que quedan por debajo; al escribir el lote, mirar que tienen en comun.
 - Cifras con numeros (`28`, `4 €`, `50 %`): el motor las lee en letra y el subtitulo las ensena en cifra.
 - Antes de anadir anglicismos o nombres raros, mira si estan en el diccionario y si no, anadelos.
-- **Ganchos (24/11):** 5 opciones con formulas distintas de `motor/ganchos.json`, puntuadas con
-  `python3 motor/ganchos.py puntuar ganchos.txt`, y en el json `"gancho": {"formula": id, "nota": N}`
-  (detalle en `lote/README.md`). Antes, mira `lote/nicho.md` (lo que despega en el nicho) y el apartado
-  "Donde se va la gente" del informe diario (retencion por segundo y por formula). Todo en la nube, sin IA.
+- **Guion y ganchos (28/12):** se escriben con `lote/GUION.md` (15 ganchos, pasada de critico, modelos) y se revisan con `python3 motor/guion.py`.
 - **Titulo + cartel (24/11):** 10 titulos por guion con `python3 motor/titulos.py` (cartel distinto del titulo,
   60/40 caracteres, 1-2 hashtags, prueba de busqueda). Anzuelos de largos y revision semanal: ver `lote/README.md`.
   Los capitulos de los largos del Laboratorio se validan solos (0:00, al menos 3, 10 s cada uno).

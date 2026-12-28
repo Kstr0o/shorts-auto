@@ -10,7 +10,7 @@ Cuatro propiedades de 0 a 100 (concreto, conflicto = a ti o riesgo, curiosidad, 
 peor: un gancho con una propiedad muerta se escapa por ahi aunque las demas sean buenas. Idea de la puntuacion y de las
 21 formulas: youtube-agent-skill (MIT, Jake Schincariol); aqui reescrito para espanol e ingles y para Shorts (el gancho
 de un Short es la primera frase, 10 palabras como mucho, ver formula de retencion del 14/11).
-LIMITES: mira la forma de la frase, no el video. Una nota baja es motivo para mirarlo otra vez; una alta no promete nada.
+LIMITES: ya NO se usa para elegir ganchos (28/12: suspende a ganchos con millones de vistas; ver lote/GUION.md). Mira la forma de la frase, no el video. Una nota baja es motivo para mirarlo otra vez; una alta no promete nada.
 Lo que manda es la retencion real (estadisticas.py, apartado "Donde se va la gente", agrupa por formula).
 """
 import json

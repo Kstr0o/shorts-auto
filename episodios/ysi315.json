@@ -22,72 +22,79 @@
  },
  "originalidad": "Toothache at takeoff shown as a tiny air balloon inside the tooth that grows as cabin pressure drops.",
  "gancho": {
-  "formula": "pregunta",
-  "nota": 0,
+  "formula": "te-esta-pasando",
+  "porque": "El avión y el diente se ven a la vez y la causa queda abierta; \"screaming\" se entiende a la primera.",
   "descartados": [
-   "The plane climbs. Your tooth screams.",
-   "Your tooth is a pressure gauge."
+   "The plane goes up, and your tooth wants out.",
+   "Your tooth hurts, but only above the clouds.",
+   "Seat 14A. Your tooth is about to explode.",
+   "Your dentist left something inside your tooth: air.",
+   "What if your tooth could feel the plane climbing?",
+   "You packed everything. You forgot the bubble in your tooth.",
+   "The seat belt sign goes off, and you're holding your face.",
+   "What if your filling worked fine until 10,000 feet?",
+   "Everyone on this plane is asleep except your tooth."
   ]
  },
  "escenas": [
   {
    "texto": {
-    "en": "What if your teeth hurt every time a plane took off?"
+    "en": "What if a plane took off, and your tooth started screaming?"
    }
   },
   {
    "texto": {
-    "en": "You're on a plane, and it's climbing after takeoff."
+    "en": "Your dentist fixed that tooth years ago. Then the wheels leave the ground."
    }
   },
   {
    "texto": {
-    "en": "Suddenly one of your teeth starts aching sharply."
+    "en": "And something inside it starts stabbing."
    }
   },
   {
    "texto": {
-    "en": "Let's look inside your tooth."
+    "en": "So go in, right through the filling."
    }
   },
   {
    "texto": {
-    "en": "Inside each tooth there's soft pulp, full of nerves."
+    "en": "Under it is the soft part of the tooth, and it's packed with nerves."
    }
   },
   {
    "texto": {
-    "en": "Sometimes a tiny pocket of air gets trapped, under an old filling or in a cavity."
+    "en": "And right above them, trapped, there's a bubble of air."
    }
   },
   {
    "texto": {
-    "en": "On the ground, that air is squeezed by normal pressure."
+    "en": "On the ground it behaves, because the air outside squeezes it."
    }
   },
   {
    "texto": {
-    "en": "As the plane climbs, the cabin pressure drops."
+    "en": "But as you climb, the cabin lets go."
    }
   },
   {
    "texto": {
-    "en": "So the trapped air expands, like a balloon."
+    "en": "And the bubble does what a bag of chips does on a plane. It swells."
    }
   },
   {
    "texto": {
-    "en": "It presses on the nerve inside the tooth."
+    "en": "Except your chips aren't sitting on a nerve."
    }
   },
   {
    "texto": {
-    "en": "When the plane lands, the air shrinks, and the pain goes away."
+    "en": "You land, it shrinks, and the pain is gone before you find your suitcase."
    }
   },
   {
    "texto": {
-    "en": "It's called barodontalgia."
+    "en": "World War Two air crews knew it well: barodontalgia."
    }
   },
   {
@@ -97,8 +104,9 @@
   },
   {
    "texto": {
-    "en": "Your tooth is basically a tiny pressure gauge."
+    "en": "And when you show your dentist, it doesn't hurt. You're on the ground."
    }
   }
- ]
+ ],
+ "formula": "corta"
 }

@@ -1,6 +1,6 @@
-# Scene: "What if scratching your leg made a spot on your back itch?" (14 sentences)
+# Scene: "What if you scratched your leg, and your back felt it?" (14 sentences)
 # 0-2 bedroom (scratch the leg, the back itches) · 3-10 inside: itch wires to the spinal cord, addresses, close wires, the spillover
-# 11-13 back: name, harmless, notice your pairs
+# 11-13 back: name and last hit (something on you itches)
 from base import *
 
 TX = {
@@ -8,7 +8,7 @@ TX = {
         6: 'Wires side by side', 7: 'Scratch = big burst', 8: 'It spills next door', 9: 'Wrong address', 10: 'Your own pairs',
         11: 'Referred itch', 12: 'Harmless and common'},
         leg='Leg', back='Back', cord='Spinal cord', brain='Brain', itch='"Back itch!"', scratch='scratch scratch',
-        card1='Notice which spots', card2='your body linked'),
+        card1='Right about now…', card2='something on you itches'),
 }[LANG]
 
 ROOM = fondo('66-dormitorio-siesta')

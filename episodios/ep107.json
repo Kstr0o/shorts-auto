@@ -10,7 +10,7 @@
   "en": "DAY 85: FAKE TRANSLATOR"
  },
  "titulo": {
-  "en": "Day 85 of 100 to become a millionaire: a TRANSLATOR who speaks one language 🗣️"
+  "en": "He's the Translator. He Speaks One Language (Day 85) 🗣️"
  },
  "descripcion": {
   "en": "Toni is up $356. Day 85: two businessmen need a translator. Toni speaks one language. Barely.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
@@ -27,8 +27,19 @@
  },
  "originalidad": "He invents the whole conversation between two rich men and they become friends.",
  "gancho": {
-  "formula": "reloj",
-  "nota": 60
+  "formula": "frase-fuera-de-sitio",
+  "porque": "Conflicto a gritos y \"tú\" en el peor puesto posible; la pregunta es qué va a decir.",
+  "descartados": [
+   "You told them you were fluent. You're not.",
+   "A man is yelling at you in a language you don't speak.",
+   "\"Tell him I'll destroy him.\" You heard: lunch.",
+   "You're the only person here who understands nobody.",
+   "Two lawyers, two millionaires, and you made up the last ten minutes.",
+   "\"What did he say?\" You have no idea.",
+   "This deal is worth ten million, and you're guessing.",
+   "You lied on your resume. Now translate.",
+   "He says one word. Everyone turns to you."
+  ]
  },
  "escenas": [
   {
@@ -61,52 +72,12 @@
     }
    ],
    "texto": {
-    "en": "A man is yelling at you in a language you don't speak. And you're the translator. That's Toni, day 85. He speaks one language."
+    "en": "Two millionaires are screaming at each other, and you're the translator. You don't speak either language. That's Toni, day 85."
    },
    "destacar": {
     "en": [
-     "yelling",
+     "screaming",
      "translator."
-    ]
-   }
-  },
-  {
-   "fondo": "banco",
-   "personajes": [
-    {
-     "n": "banquero",
-     "expr": "feliz",
-     "pose": "normal",
-     "x": 790,
-     "girar": true
-    },
-    {
-     "n": "toni",
-     "expr": "chulo",
-     "pose": "normal",
-     "x": 300
-    }
-   ],
-   "objetos": [
-    {
-     "tipo": "contador",
-     "valor": {
-      "en": "+$100"
-     },
-     "etiqueta": {
-      "en": "ONE MEETING"
-     },
-     "color": "#2a9d8f",
-     "y": 380
-    }
-   ],
-   "texto": {
-    "en": "Two businessmen. They don't understand each other. They don't understand Toni either."
-   },
-   "destacar": {
-    "en": [
-     "businessmen.",
-     "Toni"
     ]
    }
   },
@@ -132,19 +103,30 @@
     {
      "tipo": "pegatina",
      "texto": {
-      "en": "😡 ???"
+      "en": "👔❤️"
      },
      "y": 650,
      "tam": 110,
      "color": "#ffffff"
+    },
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$100"
+     },
+     "etiqueta": {
+      "en": "ONE MEETING"
+     },
+     "color": "#2a9d8f",
+     "y": 380
     }
    ],
    "texto": {
-    "en": "The first one shouts for a minute. Toni says: \"He likes your tie.\""
+    "en": "The first one slams the table. Everybody looks at Toni. Toni says: \"He loves your tie.\""
    },
    "destacar": {
     "en": [
-     "minute.",
+     "Toni.",
      "tie.\""
     ]
    }
@@ -154,7 +136,45 @@
    "personajes": [
     {
      "n": "banquero",
-     "expr": "preocupado",
+     "expr": "enfadado",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "📝 🍝?"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "The other one yells for a full minute. Toni nods. He takes notes. \"Lunch?\""
+   },
+   "destacar": {
+    "en": [
+     "minute.",
+     "\"Lunch?\""
+    ]
+   }
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "enfadado",
      "pose": "normal",
      "x": 790,
      "girar": true
@@ -171,7 +191,7 @@
     {
      "tipo": "pegatina",
      "texto": {
-      "en": "🤔"
+      "en": "💒😭"
      },
      "y": 650,
      "tam": 110,
@@ -188,12 +208,12 @@
     }
    ],
    "texto": {
-    "en": "The second one answers. Angry. Toni says: \"He's inviting you to lunch.\""
+    "en": "Silence. Then one word, very slowly. Toni says: \"He cries at weddings.\""
    },
    "destacar": {
     "en": [
-     "Angry.",
-     "lunch.\""
+     "Silence.",
+     "weddings.\""
     ]
    }
   },
@@ -226,12 +246,12 @@
     }
    ],
    "texto": {
-    "en": "Silence. Then they hug. They were about to sue each other."
+    "en": "The other one stands up. Walks around the table. And hugs him. He cries at weddings too."
    },
    "destacar": {
     "en": [
-     "hug.",
-     "sue"
+     "hugs",
+     "too."
     ]
    }
   },
@@ -264,12 +284,12 @@
     }
    ],
    "texto": {
-    "en": "They sign the deal at lunch. Toni orders for everyone. Wrong."
+    "en": "By dessert they've merged two companies. The lawyers are still in the parking lot."
    },
    "destacar": {
     "en": [
-     "deal",
-     "everyone."
+     "merged",
+     "lawyers"
     ]
    }
   },
@@ -297,12 +317,12 @@
     }
    ],
    "texto": {
-    "en": "Toni is up four hundred fifty six. He still speaks one language."
+    "en": "Toni is up four hundred fifty six. They gave him a contract too. He signed it. He has no idea what it says."
    },
    "destacar": {
     "en": [
-     "fifty",
-     "language."
+     "contract",
+     "idea"
     ]
    }
   }
