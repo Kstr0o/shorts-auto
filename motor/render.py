@@ -331,7 +331,7 @@ def render(ruta_ep, dir_salida, idioma):
         try:
             animo= ep.get('musica') if ep.get('musica') in sonido.ANIMOS else sonido.DE_TONO.get(ep.get('tono_voz'), 'curioso' if ep.get('serie') == 'ysi' else 'jugueton')
             audio= sonido.mezclar_short(audio.astype(np.float32), sr, [e['ini'] for e in escenas[1:]], base, animo,
-                                        [(e['ini'] + e['subs'][-1]['fin'], e['esc']['sfx']) for e in escenas if e['esc'].get('sfx')])
+                                        [(e['ini'] + e['subs'][-1]['fin'], e['esc']['sfx']) for e in escenas if e['esc'].get('sfx')], sube_db=3)   # 28/12: al nivel del Y si que aprobo el dueno
             print(f'SONIDO {base}: {animo} {sonido.USADAS}', flush=True)
         except Exception as ex:
             print('sonido: fallo, sigue solo con la voz:', ex, flush=True)

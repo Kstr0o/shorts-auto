@@ -480,11 +480,11 @@ def efectos(total, sr, cortes, capitulos, sem=1, pops=(), suaves=()):
 DE_TONO= {'misterio': 'misterio', 'humor': 'jugueton', 'energia': 'animado', 'drama': 'tension'}   # campo "tono_voz" del episodio
 
 
-def mezclar_short(voz, sr, cortes, ident, animo='curioso', golpes=()):
+def mezclar_short(voz, sr, cortes, ident, animo='curioso', golpes=(), sube_db=0):
     """Voz de un Short + cama de musica + barridos flojos en los cambios de escena. Devuelve el audio mezclado.
     La voz manda: musica 20 dB por debajo mientras se habla. A partir del 55 % del video entra otra version del mismo animo
     (un Short de 40-60 s con un solo bucle se hace plano). cortes: segundos donde empieza cada escena (sin la primera).
-    golpes: [(segundo, nombre)] de EFECTOS_DUENO."""
+    golpes: [(segundo, nombre)] de EFECTOS_DUENO. sube_db: dB de mas para las canciones del dueno."""
     n= len(voz)
     total= n / sr
     sem= semilla(ident)
@@ -494,6 +494,8 @@ def mezclar_short(voz, sr, cortes, ident, animo='curioso', golpes=()):
         tramos.append((medio[0], animo))
     mus= musica(total, sr, tramos, sem)[:n]
     mus= np.pad(mus, (0, n - len(mus)))
+    if USADAS:
+        mus*= 10 ** (sube_db / 20)
     v= np.abs(voz)
     k= int(0.3 * sr)
     ven= np.convolve(v, np.ones(k) / k, mode='same')
