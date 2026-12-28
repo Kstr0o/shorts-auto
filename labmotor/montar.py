@@ -17,7 +17,7 @@ RAIZ = AQUI.parent
 REF = {'es': (RAIZ / 'voz' / 'qwen' / 'es_voz.wav', RAIZ / 'voz' / 'qwen' / 'es_voz.txt'),
        'en': (AQUI / 'voz' / 'en_ref.wav', AQUI / 'voz' / 'en_ref.txt')}
 LENTO_EN = 1.09   # ingles un 9 % mas lento sin cambiar el tono (atempo=1/1.09, pedido del dueno 20/12); el espanol nunca se estira
-MINIMO = 0.98
+MINIMO = 0.85   # solo en esta rama: Whisper escribe los numeros en cifras; se revisa a mano
 
 
 def episodio(ep):
@@ -123,6 +123,7 @@ def main():
     mp4 = salida / f'{vid}.mp4'
     shutil.move(next(d.glob('*-final.mp4')), mp4)
     shutil.copy(d / 'prev.jpg', salida / f'{vid}_hoja.jpg')
+    for n in ('palabras', 'frases'): shutil.copy(d / f'{n}.json', salida / f'{vid}_{n}.json')
     dur = float(sp.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', mp4], capture_output=True, text=True).stdout)
     meta = {'formato': 'labmotor', 'titulo': ep['titulo'][idi], 'descripcion': ep['descripcion'][idi], 'idea_de': ep.get('idea_de'), 'comentario_canal': '',
             'tags': ep['tags'][idi], 'sintetico': False,  # sin etiqueta de IA (pedido del dueno 20/12)

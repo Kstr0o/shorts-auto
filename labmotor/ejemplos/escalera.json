@@ -1,0 +1,44 @@
+{
+ "titulo": {
+  "es": "Prueba escalera"
+ },
+ "descripcion": {
+  "es": "Prueba, no publicar"
+ },
+ "tags": {
+  "es": []
+ },
+ "idiomas": [
+  "es"
+ ],
+ "labmotor": {
+  "escena": "escalera"
+ },
+ "escenas": [
+  {
+   "texto": {
+    "es": "Estas tres picaduras van de la más suave a la peor."
+   }
+  },
+  {
+   "texto": {
+    "es": "Nivel uno, la abeja del sudor. Apenas una chispita en el brazo."
+   }
+  },
+  {
+   "texto": {
+    "es": "Nivel dos, la abeja de la miel. Quema, y dura unos diez minutos."
+   }
+  },
+  {
+   "texto": {
+    "es": "Y el máximo, nivel cuatro: la hormiga bala."
+   }
+  },
+  {
+   "texto": {
+    "es": "Un solo picotazo puede doler veinticuatro horas."
+   }
+  }
+ ]
+}
