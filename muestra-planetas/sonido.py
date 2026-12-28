@@ -51,6 +51,10 @@ def eco(x, seg=2.2, mez=.3, lo=180, hi=5200):
     return x * (1 - mez * .3) + o * mez
 
 
+def pip(f=880, d=.09): t = np.arange(int(d * SR)) / SR; return np.sign(np.sin(2 * np.pi * f * t)) * np.exp(-t / (d * .4)) * .5 + np.sin(2 * np.pi * f * 2 * t) * np.exp(-t / (d * .3)) * .3   # aviso corto de los paneles
+def clic(): return np.concatenate([pip(420, .05), np.zeros(int(.03 * SR)), pip(1260, .16)])
+
+
 # --- ambiente por plano ---
 ESP, NOC, COS = ('p03', 'p07'), ('p12', 'p13', 'p14', 'p15', 'p16'), ('p11', 'p15', 'p16')
 for n, (t0, t1) in P.items():
@@ -72,7 +76,7 @@ for q in np.linspace(.5, 2.2, 15): pon('fx', t0 + q + r.uniform(-.03, .03), cruj
 pon('fx', t0 + .5, tela(1.9), .22, -.1); pon('fx', t0 + 1.7, tela(1.3), .08, .4); pon('fx', t0 + 2.4, llamada(1.6, 176, .4, .1), .06, .45)
 t0, t1 = P['p06']
 for q in np.arange(.3, t1 - t0 - .3, .62): pon('fx', t0 + q, tela(.22), .05, -.1); pon('fx', t0 + q + .2, crujido(), .025, -.1)
-t0, t1 = P['p07']; pon('fx', t0 + .45, golpe(34, 2.8, .35), 1.); pon('fx', t0 + .5, grave(t1 - t0 + .6, 31), .9); pon('fx', t0 + .5, riser(t1 - t0 - .4, 40, 120), .22)
+t0, t1 = P['p07']; bo = t0 + 1.15; pon('fx', bo, clic(), .55); pon('fx', bo + .02, golpe(34, 2.8, .35), 1.); pon('fx', bo + .05, grave(t1 - bo + .6, 31), .9); pon('fx', bo + .05, riser(t1 - bo + .1, 40, 120), .22)
 t0, t1 = P['p08']; tc = T(8); pon('fx', t0, riser(tc - t0, 48, 130), .20); pon('fx', tc - .06, golpe(30, 3., .1), .9); pon('fx', tc + .5, llamada(1.2, 190, .5, .1), .13, .35)
 t0, t1 = P['p09'][0], P['p10'][1]
 for i in range(26):                                                            # la estampida: cada animal, cuatro golpes por zancada
@@ -93,6 +97,12 @@ t0 = P['p16'][0]
 for q in np.sort(r.uniform(.4, 4., 34)): pon('fx', t0 + q, casco(1.4), r.uniform(.03, .08), r.uniform(-.8, .8))
 for q in np.sort(r.uniform(2.2, 5., 9)): pon('fx', t0 + q, tela(r.uniform(.7, 1.3)), .10, r.uniform(-.8, .8))
 pon('fx', t0 + 4.4, llamada(2.8, 84, .3), .20, -.3); pon('fx', t0 + 5.6, llamada(2.4, 62, .2, .5), .13, .5)
+
+# --- avisos de los paneles, en los mismos instantes que hud.py ---
+a, b = P['p03']; [pon('fx', a + k * (b - a), pip(q), .10, -.4) for k, q in zip((.04, *G['cortes3']), (660, 880, 520))]
+[pon('fx', P[n][0] + q, pip(f), .08, -.4) for n, q, f in (('p01', .5, 880), ('p04', .4, 740), ('p05', .5, 990), ('p06', .05, 660), ('p11', .8, 330), ('p14', .6, 1175))]
+[pon('fx', P['p12'][0] + .67 + k * .667, pip(392, .16), .13) for k in range(int((P['p12'][1] - P['p12'][0] - .67) / .667))]
+a, b = P['p15']; pon('fx', a + (b - a) * .85, pip(1175, .16), .16, -.3); a = P['p16'][0]; [pon('fx', a + .9 + 4.2 * k ** .6, pip(700 + 500 * k, .045), .035, -.4) for k in np.linspace(.03, 1, 26)]
 
 # --- musica propia ---
 def lee(f):

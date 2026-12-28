@@ -74,7 +74,7 @@ class Animal:
         v, f, i, w = s.L[lod]; T = np.einsum('vk,vkab->vab', w, M[i]) if len(v) < 60000 else sum(w[:, k, None, None] * M[i[:, k]] for k in range(4)); return np.einsum('vab,vb->va', T[:, :, :3], v) + T[:, :, 3]
 
     # ---------- abanico ----------
-    RAY, COL, FIL = 17, 5, 16
+    RAY, COL, FIL = 13, 2, 6
     def abanico(s, M, plie=0., t=0., viento=.4, tam=1., abre=1.):
         """Tela (malla con uv) y varillas (tubos). plie 0 abierto, 1 plegado hacia atras."""
         nc = (s.RAY - 1) * s.COL + 1; a = np.linspace(-1, 1, nc)[:, None]; r = np.linspace(0, 1, s.FIL)[None]; fr = np.linspace(-1, 1, nc) * (s.RAY - 1) / 2 + (s.RAY - 1) / 2; entre = np.sin(PI * (fr % 1.))[:, None] ** 2
@@ -84,16 +84,16 @@ class Animal:
         x = -np.sin(al) * L - .11 * entre * r ** .7 * (1 - .4 * plie) + .10 * np.sin(PI * r) * L * .3; y = np.cos(al) * np.sin(fi) * L + .2 * np.sin(fi) * (1 - .5 * plie) + cola * .4; z = np.cos(al) * np.cos(fi) * L * (1 - .1 * plie) + .1 * np.cos(fi) + plie * .12 * (1 - a ** 2)
         P = np.stack([x + 0 * a, y, z], -1).reshape(-1, 3) + s.J['M'] + V(.12, 0, .36); T = M[1]; P = P @ T[:, :3].T + T[:, 3]
         i = np.arange(nc - 1)[:, None] * s.FIL + np.arange(s.FIL - 1)[None]; F = np.stack([i, i + s.FIL, i + s.FIL + 1, i + 1], -1).reshape(-1, 4); uv = np.stack(np.broadcast_arrays((a + 1) / 2, r), -1).reshape(-1, 2)
-        G = P.reshape(nc, s.FIL, 3)[::s.COL]; tv = []; tf = []; n = 0; th = np.arange(6) * PI / 3
+        G = P.reshape(nc, s.FIL, 3)[::s.COL]; tv = []; tf = []; n = 0; th = np.arange(4) * PI / 2
         for g in G:
-            d = np.gradient(g, axis=0); d /= np.linalg.norm(d, axis=1, keepdims=True) + 1e-9; e1 = np.cross(d, V(1, 0, 0) + 1e-3); e1 /= np.linalg.norm(e1, axis=1, keepdims=True); e2 = np.cross(d, e1); ra = np.linspace(.05, .007, s.FIL)[:, None, None] * tam
-            c = g[:, None] + ra * (np.cos(th)[None, :, None] * e1[:, None] + np.sin(th)[None, :, None] * e2[:, None]); tv.append(c.reshape(-1, 3)); k = np.arange(s.FIL - 1)[:, None] * 6; j = np.arange(6)[None]; j2 = (j + 1) % 6; tf.append(n + np.stack([k + j, k + j2, k + 6 + j2, k + 6 + j], -1).reshape(-1, 4)); n += s.FIL * 6
+            d = np.gradient(g, axis=0); d /= np.linalg.norm(d, axis=1, keepdims=True) + 1e-9; e1 = np.cross(d, V(1, 0, 0) + 1e-3); e1 /= np.linalg.norm(e1, axis=1, keepdims=True); e2 = np.cross(d, e1); ra = np.linspace(.06, .022, s.FIL)[:, None, None] * tam
+            c = g[:, None] + ra * (np.cos(th)[None, :, None] * e1[:, None] + np.sin(th)[None, :, None] * e2[:, None]); tv.append(c.reshape(-1, 3)); k = np.arange(s.FIL - 1)[:, None] * 4; j = np.arange(4)[None]; j2 = (j + 1) % 4; tf.append(n + np.stack([k + j, k + j2, k + 4 + j2, k + 4 + j], -1).reshape(-1, 4)); n += s.FIL * 4
         return P, F, uv, np.concatenate(tv), np.concatenate(tf)
 
     # ---------- farol ----------
     def farol(s, M, t=0., tam=1.):
         """Globo de gajos en el lomo, con luz dentro."""
-        nu, nv = 60, 26; u = np.linspace(0, 2 * PI, nu, endpoint=False)[:, None]; v = np.linspace(0, 1, nv)[None]; g = 1 - .13 * np.abs(np.cos(u * 5)) ** .7 * np.sin(PI * v) ** .5; la = 1 + .025 * np.sin(t * 1.7)
+        nu, nv = 10, 7; u = np.linspace(0, 2 * PI, nu, endpoint=False)[:, None]; v = np.linspace(0, 1, nv)[None]; g = 1.; la = 1 + .025 * np.sin(t * 1.7)
         ra = .66 * tam * la * np.sin(PI * (.06 + .9 * v)) ** .8 * g; z = 1.42 * tam * v + .05; x = ra * np.cos(u) - .12 * v + .03 * np.sin(t * 1.1) * v; y = ra * np.sin(u) + .04 * np.sin(t * .8) * v
         P = np.stack(np.broadcast_arrays(x, y, z + 0 * u), -1).reshape(-1, 3) + s.J['M'] + V(.1, 0, .42); T = M[1]; P = P @ T[:, :3].T + T[:, 3]
         i = np.arange(nu)[:, None]; j = np.arange(nv - 1)[None]; a = i * nv + j; b = (i + 1) % nu * nv + j; F = np.stack([a, b, b + 1, a + 1], -1).reshape(-1, 4); uv = np.stack(np.broadcast_arrays(u / 2 / PI, v), -1).reshape(-1, 2)

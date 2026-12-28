@@ -6,11 +6,11 @@ from escena import *
 FRASES = [
     "Every animal on this planet is staring at the sun.",
     "And I'm about to take it away.",
-    "I built a world that doesn't spin. One half burns. The other half has been dark for a billion years.",
+    "I simulated a world that doesn't spin. One half burns. The other half has been dark for a billion years.",
     "So life only fits on the line between them, where the sun never moves.",
-    "The sail on their back eats light, so they never turn away from it.",
+    "This is Moth. The sail on her back eats light, so she never turns away from it.",
     "Not to eat. Not to sleep.",
-    "Then I made the planet turn.",
+    "Then I pressed the button, and the planet started to turn.",
     "The sun touched the ground, and nobody moved. They thought it would stop.",
     "It didn't.",
     "So they did the only thing they could. They ran after it.",
@@ -20,7 +20,7 @@ FRASES = [
     "It came from the half that never had a sun.",
     "So it grew its own.",
     "The herd only ever had one rule. Face the light.",
-    "And for the first time in a billion years, they turned around."]
+    "And in the dark, Moth did what no animal here had ever done. She turned around."]
 PAUSA = [.35, .5, .45, .45, .3, .55, .8, .45, .7, .35, .5, 2.2, .45, .35, .8, .6, 0]
 FINAL = 4.2
 
@@ -63,12 +63,12 @@ def una(E, nom, f):
 
 # ---------------- decorados ----------------
 def d_llano(E):
-    x = np.unique(np.r_[np.linspace(-120, 260, 260), np.geomspace(260, 5200, 90), -np.geomspace(120, 3000, 40)]); y = np.unique(np.r_[np.linspace(-160, 160, 220), np.geomspace(160, 4200, 60), -np.geomspace(160, 4200, 60)]); X, Y = np.meshgrid(x, y, indexing='ij'); v = np.stack([X, Y, zl(X, Y)], -1).reshape(-1, 3); m = len(y); i = np.arange(len(x) - 1)[:, None] * m; a = i + np.arange(m - 1)[None]
-    E.obj(E.malla('llano', v, [np.stack([a, a + m, a + m + 1, a + 1], -1).reshape(-1, 4)], ['suelo']), 'llano')
+    x = np.unique(np.r_[np.linspace(-120, 260, 170), np.geomspace(263, 5200, 40), -np.geomspace(123, 3000, 26)]); y = np.unique(np.r_[np.linspace(-160, 160, 145), np.geomspace(163, 4200, 36), -np.geomspace(163, 4200, 36)]); X, Y = np.meshgrid(x, y, indexing='ij'); v = np.stack([X, Y, zl(X, Y)], -1).reshape(-1, 3); m = len(y); i = np.arange(len(x) - 1)[:, None] * m; a = i + np.arange(m - 1)[None]
+    v[:, 2] += R.normal(0, .035, len(v)); E.obj(E.facetas('llano', v, np.stack([a, a + m, a + m + 1, a + 1], -1).reshape(-1, 4), ['suelo']), 'llano')
 def d_montes(E):
     h = np.load(os.path.join(DAT, 'valle.npz'))['h'] / 65535.; n = h.shape[0]; p = 15.; eje = np.argmin(np.array([np.convolve(f, np.ones(61) / 61, 'same')[60:-60] for f in h]), 1) + 60; eje = np.convolve(np.pad(eje, 60, 'edge'), np.ones(121) / 121, 'valid'); sue = np.percentile(np.take_along_axis(h, np.clip(eje[:, None] + np.arange(-25, 26), 0, n - 1).astype(int), 1), 70, axis=1); sue = np.convolve(np.pad(sue, 60, 'edge'), np.ones(121) / 121, 'valid'); jj = np.arange(n)[None] + (eje - n / 2)[:, None]; j0 = np.clip(jj.astype(int), 0, n - 2); fr = np.clip(jj - j0, 0, 1); h = np.take_along_axis(h, j0, 1) * (1 - fr) + np.take_along_axis(h, j0 + 1, 1) * fr
-    c = (np.abs(np.arange(n) - n / 2) * p)[None]; z = np.maximum((h - sue[:, None]) * 1700. - 10., -30.); z = np.minimum(z, np.clip((c - 420.) * .9, -14, 5000)); E.relieve('montes', z, -2600., -n * p / 2, p, 'monte')
-    s = np.load(os.path.join(DAT, 'sierra.npz'))['h'][::2, ::2] / 65535.; E.relieve('sierra', (s - np.percentile(s, 40)) * 2000., -19000., -7000., 30., 'monte')
+    c = (np.abs(np.arange(n) - n / 2) * p)[None]; z = np.maximum((h - sue[:, None]) * 1700. - 10., -30.); z = np.minimum(z, np.clip((c - 420.) * .9, -14, 5000)); E.relieve('montes', z, -2600., -n * p / 2, p, 'monte', 5)
+    s = np.load(os.path.join(DAT, 'sierra.npz'))['h'][::2, ::2] / 65535.; E.relieve('sierra', (s - np.percentile(s, 40)) * 2000., -19000., -7000., 30., 'monte', 6)
 def plantas(nom, cx, cy, radio, dens, lejos=420., flores=500, arb=70, sem=2, vacio=0.):
     def f(E):
         r = np.random.default_rng(sem); n = int(radio * radio * 4 * dens); q = r.random((n, 2)) * 2 - 1; q = q * np.abs(q) ** .55 * radio; P = np.c_[cx + q[:, 0], cy + q[:, 1]]; z = zl(P[:, 0], P[:, 1]); ma = [E.mata(46, a, b, i) for i, (a, b) in enumerate(((.62, .30), (.85, .34), (.42, .30), (1.05, .26)))]
@@ -85,6 +85,7 @@ class Manada:
         s.E, s.W, s.z, s.lod = E, modelo or E.W, z, lod; r = np.random.default_rng(sem); n = len(P); s.P = np.asarray(P, float); s.g = sentido + r.normal(0, giro, n); s.t = r.uniform(*tam, n); s.f = r.random(n); s.v = min(vivos, n); s.cab = r.normal(0, 1, n); s.o = []; s.r = r
         k = [s.W.malla(s.W.A.postura(giro=g, cuello=c, cabeza=h, cola=q), lod, plie=plie, t=i * 2.3) for i, (g, c, h, q) in enumerate(((0, 0, 0, 0), (.12, .1, 0, .5), (-.1, -.12, .05, -.4), (.05, .22, -.05, .2), (-.18, .05, .1, .7)))] if n > s.v else []
         for i in range(n): m = s.W.malla(s.W.A.postura(), lod) if i < s.v else k[i % len(k)]; s.o.append(E.obj(m, 'a%d' % i)); s.pon(i)
+    def sigue(s, i, t, r=1.9): e = s.t[i]; s.E.moth = (s.o[i], 5.2); s.aro = getattr(s, 'aro', None) or Aro(s.E, s.z); o = s.o[i]; s.aro.pon(o.location.x, o.location.y, r * e, t, .75 if s.z is zl else .07)
     def pon(s, i, x=None, y=None, g=None): o = s.o[i]; x = s.P[i, 0] if x is None else x; y = s.P[i, 1] if y is None else y; e = s.t[i]; o.location = (x, y, float(s.z(x, y))); o.rotation_euler = (0, 0, s.g[i] if g is None else g); o.scale = (e, e, e)
     def quietos(s, t, plie=0., viento=.5, giro=None, cuello=None, extra=None):
         """Respiran, mueven las orejas del abanico y la cabeza muy despacio."""
@@ -95,18 +96,14 @@ class Manada:
 
 
 class Polvo:
-    """Nubes de polvo: laminas que miran a la camara, crecen y se deshacen."""
-    def __init__(s, E): s.E = E; s.m = bpy.data.meshes.new('polvo'); s.m.materials.append(E.mats['polvo']); s.o = E.obj(s.m, 'polvo')
+    """Nubes de polvo: bolitas de pocas caras que crecen y se encogen hasta desaparecer."""
+    def __init__(s, E): s.E = E; s.m = bpy.data.meshes.new('polvo'); s.m.materials.append(E.mats['polvo']); s.o = E.obj(s.m, 'polvo'); s.ico = icosfera(1); s.o.visible_shadow = False
     def pon(s, p, tam, op, k):
-        """p centros (n,3), tam medio lado, op opacidad 0-1, k semilla."""
-        q = op > .01; p, tam, op, k = p[q], tam[q], op[q], k[q]; n = len(p); s.m.clear_geometry()
+        """p centros (n,3), tam medio lado, op fuerza 0-1 (aqui cambia el tamano), k semilla."""
+        q = op > .02; p, tam, op, k = p[q], tam[q], op[q], k[q]; n = len(p); s.m.clear_geometry()
         if n == 0: return
-        M = s.E.cam.rotation_quaternion.to_matrix(); a, b = np.array(M.col[0]), np.array(M.col[1]); gi = k * 6.28; V = np.zeros((n, 4, 3)); C = np.zeros((n, 4, 3))
-        for j, (x, y) in enumerate(((-1, -1), (1, -1), (1, 1), (-1, 1))): u, v = x * np.cos(gi) - y * np.sin(gi), x * np.sin(gi) + y * np.cos(gi); V[:, j] = p + (u * tam)[:, None] * a + (v * tam)[:, None] * b; C[:, j] = np.c_[np.full(n, x), np.full(n, y), k]
-        s.m.vertices.add(n * 4); s.m.vertices.foreach_set('co', V.astype(np.float32).ravel()); s.m.loops.add(n * 4); s.m.loops.foreach_set('vertex_index', np.arange(n * 4, dtype=np.int32)); s.m.polygons.add(n); s.m.polygons.foreach_set('loop_start', np.arange(n, dtype=np.int32) * 4)
-        for nom in ('rep', 'fue'):
-            if nom not in s.m.attributes: s.m.attributes.new(nom, 'FLOAT_VECTOR', 'POINT')
-        s.m.attributes['rep'].data.foreach_set('vector', C.astype(np.float32).ravel()); s.m.attributes['fue'].data.foreach_set('vector', np.repeat(np.c_[op, op, op], 4, 0).astype(np.float32).ravel()); s.m.update(calc_edges=True)
+        v, f = s.ico; g = k * 6.28; c, d = np.cos(g)[:, None], np.sin(g)[:, None]; w = np.stack([v[None, :, 0] * c - v[None, :, 1] * d, v[None, :, 0] * d + v[None, :, 1] * c, np.broadcast_to(v[None, :, 2] * .8, (n, len(v)))], -1) * (tam * .52 * np.minimum(1, op * 2.4))[:, None, None] + p[:, None]; F = (f[None] + np.arange(n)[:, None, None] * len(v)).reshape(-1, 3)
+        s.m.vertices.add(n * len(v)); s.m.vertices.foreach_set('co', w.astype(np.float32).ravel()); s.m.loops.add(F.size); s.m.loops.foreach_set('vertex_index', F.astype(np.int32).ravel()); s.m.polygons.add(len(F)); s.m.polygons.foreach_set('loop_start', np.arange(len(F), dtype=np.int32) * 3); s.m.polygons.foreach_set('use_smooth', np.zeros(len(F), bool)); s.m.update(calc_edges=True)
 
 
 # ---------------- p01: la manada entera mira al sol ----------------
@@ -123,27 +120,40 @@ def p02_pre(E):
     def m(E): E.h2 = E.obj(E.W.malla(E.W.A.postura(), 0), 'cara'); E.m2 = Manada(E, [(-9, -6), (-14, 3), (-20, -13), (-26, -2), (-31, 9), (-38, -20), (-45, 2), (-52, -10)], vivos=0)
     una(E, 'man2', m); E.ver('llano', 'montes', 'pl1', 'man2')
 def p02(E, t, d):
-    E.pon_cielo(TARDE, 4.5, az=27, L=1100, luz=1.25); par = 0; E.W.mueve(E.h2.data, E.W.A.postura(giro=.03 * math.sin(t * .9), cuello=.03 * math.sin(t * .7), cabeza=.02 * math.sin(t * 1.4), resp=t * 1.6), 0, t=t); E.h2.location = (0, 0, float(zl(0, 0))); k = t / d; E.camara((me(3.95, 3.80, k), me(2.75, 2.45, k), 4.86 + Z0), (me(3.32, 3.26, k), .15, 4.70 + Z0), 82, foco=me(2.66, 2.37, k), f=2.0)
+    E.pon_cielo(TARDE, 4.5, az=27, L=1100, luz=1.25); E.v['parp'].default_value = max(0., 1 - abs(t - 1.75) / .13); E.W.mueve(E.h2.data, E.W.A.postura(giro=.03 * math.sin(t * .9), cuello=.03 * math.sin(t * .7), cabeza=.02 * math.sin(t * 1.4), resp=t * 1.6), 0, t=t); E.h2.location = (0, 0, float(zl(0, 0))); k = t / d; E.camara((me(3.95, 3.80, k), me(2.75, 2.45, k), 4.86 + Z0), (me(3.32, 3.26, k), .15, 4.70 + Z0), 82, foco=me(2.66, 2.37, k), f=2.0)
 
 
 # ---------------- espacio ----------------
 def d_planeta(E):
-    def esf(r, nu=256, nv=128): u = np.linspace(0, 2 * np.pi, nu + 1)[:, None]; v = np.linspace(0, np.pi, nv + 1)[None]; P = np.stack([np.sin(v) * np.cos(u), np.sin(v) * np.sin(u), np.cos(v) + 0 * u], -1).reshape(-1, 3) * r; i = np.arange(nu)[:, None] * (nv + 1); a = i + np.arange(nv)[None]; return P, np.stack([a, a + 1, a + nv + 2, a + nv + 1], -1).reshape(-1, 4)
-    def img(f, col=False): im = bpy.data.images.load(os.path.join(DAT, f)); im.colorspace_settings.name = 'sRGB' if col else 'Non-Color'; return im
-    def tex(g, f, col=False):
-        x, y, z = S(g, g.n('ShaderNodeTexCoord').outputs['Object'], True).norm().xyz; u = (y.f('ARCTAN2', x) / 6.28318530718).frac(); v = z.f('ARCSINE') / math.pi + .5; n = g.n('ShaderNodeTexImage', {0: g.xyz(u, v, 0.)}, interpolation='Cubic'); n.image = img(f, col); return S(g, n.outputs[0], col)
-    def tierra(g):
-        c, h, m = tex(g, 'planeta_color.jpg', True), tex(g, 'planeta_altura.jpg'), tex(g, 'planeta_mar.jpg'); p = S(g, g.n('ShaderNodeTexCoord').outputs['Object'], True); n = g.ruido(p, .55, 9, .65); c = c * (.72 + n * .56); som = tex(g, 'planeta_nubes.jpg'); c = c * (1. - som * .35); return g.prin(c, g.mz(.9, .34, m).xyz[0], g.bump(h + n * .06, 1., 1.1), Specular_IOR_Level=.35)
-    def nubes(g): n = tex(g, 'planeta_nubes.jpg'); p = S(g, g.n('ShaderNodeTexCoord').outputs['Object'], True); d = g.ruido(p, 2.6, 10, .78); a = (n * 1.15 + (d - .5) * .95 * n.su(0, .25)).su(.10, .95); return g.mezcla(a, g.transp(), g.mezcla(.25, g.dif((.86, .86, .88), g.bump(n + d * .12, 1., .9)), g.tras((.8, .8, .8))))
+    """Planeta de caras planas: mitad quemada (+X), franja viva y mitad helada. El color de cada cara va calculado."""
+    from mathutils import noise
+    v, f = icosfera(6); no = lambda e, o, d=0.: np.array([noise.fractal(Vector((q[0] * e + d, q[1] * e, q[2] * e)), 1., 2., o) for q in v]); h, n1, n2 = no(1.5, 6), no(2.3, 3, 9.), no(3.6, 4, 31.); tierra_ = h > -.10; P = v * (100. + np.where(tierra_, 1.1 + 5.5 * np.clip(h, 0, 1), 0.))[:, None]
+    m = lambda w: w[f].mean(1); X, H, N1, N2 = m(v[:, 0]), m(h), m(n1), m(n2); a = R.random(len(f)); q = X + N1 * .16 + (a - .5) * .05; C = np.zeros((len(f), 3)); hum = H > -.09
+    def pinta(k, *c): C[k] = c
+    pinta(q > -9, .62, .80, 1.); pinta(hum & (N2 > .15), .86, .94, 1.); pinta(~hum, .36, .58, .92); k = q > -.32; pinta(k & hum, .42, .30, .58); pinta(k & ~hum, .10, .34, .66); k = q > -.17; pinta(k & ~hum, .02, .42, .60); pinta(k & hum, .84, .17, .32); pinta(k & hum & (N2 > .12), .08, .62, .48); pinta(k & hum & (H > .42), .98, .88, .80); k = q > .14; pinta(k & hum, .96, .52, .20); pinta(k & ~hum, .90, .70, .42); k = q > .34; pinta(k, .58, .17, .10); pinta(k & (H > .25), .78, .30, .13); pinta(k & (N2 < -.25), .34, .08, .09)
+    la = (q > .42) & (np.abs(N1 - .02) < .045); C *= (.88 + .22 * a)[:, None]; o = np.argsort(la, kind='stable'); f, C = f[o], C[o]; na = int((~la).sum()); w, _, _ = suelta(P, f); t = np.arange(len(w)).reshape(-1, 3)
+    E.material('tierra', lambda g: g.dif(g.atr('rep')), aire=False); E.material('lava', lambda g: g.emi((1., .36, .05), 1.4), aire=False); E.material('nubes', lambda g: g.mezcla(.25, g.dif((1., .98, 1.)), g.emi((.70, .74, 1.), .35)), aire=False); E.pla = E.obj(E.malla('planeta', w, [t[:na], t[na:]], ['tierra', 'lava'], [0, 1], np.repeat(C, 3, 0)), 'planeta')
+    r = np.random.default_rng(12); V, F, n = [], [], 0
+    for i in range(110):                                                       # nubes: grupos de piedras blancas aplastadas
+        x = r.normal(0, .22) if i < 80 else r.uniform(-.9, .5); g = r.uniform(0, 6.28); s_ = math.sqrt(max(0, 1 - x * x)); d = np.array([x, s_ * math.cos(g), s_ * math.sin(g)]); e1 = np.cross(d, [.2, .9, .3]); e1 /= np.linalg.norm(e1); e2 = np.cross(d, e1)
+        for j in range(r.integers(4, 9)): u, z = r.normal(0, 5.), r.normal(0, 1.3); c = d * 100 + e1 * u + e2 * z; c = c / np.linalg.norm(c) * 105.5; e = r.uniform(1.0, 2.8); b = ICO[0] * (1 + r.normal(0, .10, (len(ICO[0]), 1))); V.append(c + e * (b[:, :1] * e1 * 1.3 + b[:, 1:2] * e2 + b[:, 2:] * d * .30)); F.append(ICO[1] + n); n += len(b)
+    E.nub = E.obj(E.malla('nubes', np.concatenate(V), [np.concatenate(F)], ['nubes']), 'nubes')
     def aire(g):
-        N = g.geo('Position').norm(); I = g.geo('Incoming'); sx = g.n('ShaderNodeCombineXYZ'); E.v['desp'] = sx; L = S(g, sx.outputs[0], True); mu = N.dot(I).abs(); luz = N.dot(L).su(-.22, .30); t = 1. - mu; lim = (t ** 5.) * mu.su(.0, .16); c = g.mz((1., .26, .06), (.22, .48, 1.), N.dot(L).su(-.10, .28)); return g.mezcla((lim * .85 + (t ** 1.8) * .05) * luz, g.transp(), g.emi(c, luz * 1.5))
-    P, F = esf(100.); E.pla = E.obj(E.malla('planeta', P, [F], [E.material('tierra', tierra, aire=False)]), 'planeta'); E.nub = E.obj(E.malla('nubes', *[P * 1.0035, [F]], [E.material('nubes', nubes, aire=False)]), 'nubes'); E.atm = E.obj(E.malla('atm', *[P * 1.022, [F]], [E.material('atm', aire, aire=False)]), 'atm'); E.atm.visible_shadow = False; l = bpy.data.lights.new('noche', 'SUN'); l.energy = .035; l.color = (.45, .65, 1.); l.angle = 1.; o = E.obj(l, 'noche'); o.rotation_euler = Vector((-1, -.7, .5)).to_track_quat('Z', 'Y').to_euler()
+        N = g.geo('Position').norm(); I = g.geo('Incoming'); sx = g.n('ShaderNodeCombineXYZ'); E.v['desp'] = sx; L = S(g, sx.outputs[0], True); mu = N.dot(I).abs(); luz = N.dot(L).su(-.25, .35); k = mu.su(.0, .10) * mu.su(.52, .12); k = (k * 4.).f('CEIL') / 4.; c = g.mz((.95, .30, .30), (.45, .72, 1.), N.dot(L).su(-.15, .25)); return g.mezcla(k * luz * .55, g.transp(), g.emi(c, 1.))
+    vv, ff = icosfera(7); E.atm = E.obj(E.malla('atm', vv * 109., [ff], [E.material('atm', aire, aire=False)], suave=True), 'atm'); E.atm.visible_shadow = False; l = bpy.data.lights.new('noche', 'SUN'); l.energy = .75; l.color = (.62, .70, 1.); l.angle = 1.; o = E.obj(l, 'noche'); o.rotation_euler = Vector((-1, -.7, .5)).to_track_quat('Z', 'Y').to_euler(); E.lnoche = l
+    # puntitos de luz en la cara a oscuras: nadie los explica hasta que salen los animales de los faroles
+    r = np.random.default_rng(5); n = 26; g, e = -2.62 + r.normal(0, .16, n), .10 + r.normal(0, .10, n); d = np.stack([np.cos(e) * np.cos(g), np.cos(e) * np.sin(g), np.sin(e)], 1); V = np.concatenate([p * 103.4 + ICO[0] * s_ for p, s_ in zip(d, r.uniform(.40, .85, n))])
+    E.brasas = E.obj(E.malla('brasas', V, [np.concatenate([ICO[1] + len(ICO[0]) * i for i in range(n)])], [E.material('brasa', lambda g: g.emi((1., .52, .12), 2.2), aire=False)]), 'brasas')
 VACIO = dict(Hw=(0, 0, 0), Hc=(0, 0, 0), Mw=(0, 0, 0), Mc=(0, 0, 0), Z=(0, 0, 0), G=(0, 0, 0), Nw=(0, 0, 0), Nc=(0, 0, 0), sol=0., est=.55, sl=6.0)
 def espacio(E, giro):
-    E.pon_cielo(VACIO, 0., az=0., nub=0., esp=1., rs=.4); E.sol.data.color = (1., .80, .60); [setattr(E.v['desp'].inputs[i], 'default_value', float(E.dsol[i])) for i in range(3)]; E.pla.rotation_euler = (0, 0, giro); E.nub.rotation_euler = (0, 0, giro * 1.0)
+    E.pon_cielo(VACIO, 0., az=0., nub=0., esp=1., rs=.4); E.sol.data.color = (1., .93, .82); E.sol.data.energy = 3.4; [setattr(E.v['desp'].inputs[i], 'default_value', float(E.dsol[i])) for i in range(3)]; E.pla.rotation_euler = (0, 0, giro); E.nub.rotation_euler = (0, 0, giro * 1.0)
 def p03_pre(E): una(E, 'planeta', d_planeta); E.ver('planeta')
-def p03(E, t, d): espacio(E, 0.); a = me(-1.80, -1.50, t / d); D = me(400, 350, su1(t / d)); E.camara((D * math.cos(a), D * math.sin(a), 62), (0, 0, 0), 50)
-def p07(E, t, d): k = max(0., t - .5); espacio(E, -.17 * k * min(1., k / 1.4)); a = -1.42 + .03 * t; E.camara((178 * math.cos(a), 178 * math.sin(a), 46), (14, 0, 16), 38)
+CORTES3 = (.37, .55)                                             # "One half burns" y "The other half..."
+def p03(E, t, d):
+    """Tres cortes con la frase: el planeta entero, la cara quemada y la cara a oscuras."""
+    espacio(E, 0.); f = t / d; u, v = CORTES3; n = (f >= u) + (f >= v); k = (f / u, (f - u) / (v - u), (f - v) / (1 - v))[n]; E.lnoche.energy = .75 if n < 2 else .22; E.brasas.hide_render = n < 2
+    a, D, z, l = ((me(-1.66, -1.46, k), me(470, 425, k), 90, 50), (me(-.78, -.62, k), me(265, 235, k), me(60, 48, k), 44), (me(-2.50, -2.78, k), me(330, 372, k), me(75, 95, k), 46))[n]; E.camara((D * math.cos(a), D * math.sin(a), z), (0, 0, 0), l)
+def p07(E, t, d): E.lnoche.energy = .75; E.brasas.hide_render = True; k = max(0., t - 1.15); espacio(E, -.17 * k * min(1., k / 1.4)); a = -1.42 + .02 * t; E.camara((400 * math.cos(a), 400 * math.sin(a), 90), (0, 0, -6), 50)
 
 
 # ---------------- p04: vuelo sobre la franja viva ----------------
@@ -152,17 +162,17 @@ def d_rio(E):
     r = np.random.default_rng(4); m = 9000; X = r.uniform(-300, 5200, m); Y = np.where(r.random(m) < .55, np.interp(X, x, y) + r.choice([-1, 1], m) * (34 + np.abs(r.normal(0, 60, m))), r.uniform(-900, 1500, m)); q = np.abs(Y - np.interp(X, x, y)) > 32; X, Y = X[q], Y[q]; E.reparte('bosque', [E.arbol(10 + i, 9., 420) for i in range(3)], np.c_[X, Y, zl(X, Y) - .2], r.uniform(.6, 1.5, len(X)), r.uniform(0, 6.28, len(X)), r)
     P = np.c_[r.normal(620, 230, 420), r.normal(130, 70, 420)]; E.m4 = Manada(E, P, vivos=0, lod=1)
 def p04_pre(E): una(E, 'llano', d_llano); una(E, 'montes', d_montes); una(E, 'rio', d_rio); E.ver('llano', 'montes', 'rio')
-def p04(E, t, d): E.pon_cielo(TARDE, 3.4, L=9500, Hz=420, tn=.002 * t); k = t / d; E.camara((me(60, 190, k), me(40, 62, k), me(96, 78, k)), (me(900, 1050, k), me(235, 225, k), 0), 30, giro=me(.03, -.02, k))
+def p04(E, t, d): E.pon_cielo(TARDE, 3.4, L=9500, Hz=420, tn=.002 * t); k = t / d; E.camara((me(120, 400, k), me(20, 70, k), me(44, 21, k)), (me(760, 1040, k), me(150, 170, k), me(4, 10, k)), 30, giro=me(.05, -.03, k))
 
 
 # ---------------- p05: el abanico se abre ----------------
 def p05_pre(E):
     una(E, 'llano', d_llano); una(E, 'montes', d_montes); una(E, 'pl1', plantas('p', 0, 0, 34, 5.5))
-    def m(E): E.h5 = E.obj(E.W.malla(E.W.A.postura(), 0), 'madre'); E.c5 = E.obj(E.W.malla(E.W.A.postura(), 1), 'cria'); f = [(0, 0), (3.2, 3.4)]; E.m5 = Manada(E, np.r_[[(-13, -9), (-17, 7), (-24, -3)], dispersa(60, -170, -20, -75, 60, 8.5, 5, f)], vivos=3)
+    def m(E): E.h5 = E.obj(E.W.malla(E.W.A.postura(), 0), 'madre'); E.c5 = E.obj(E.W.malla(E.W.A.postura(), 0), 'cria'); E.a5 = Aro(E, zl); f = [(0, 0), (3.2, 3.4)]; E.m5 = Manada(E, np.r_[[(-13, -9), (-17, 7), (-24, -3)], dispersa(60, -170, -20, -75, 60, 8.5, 5, f)], vivos=3)
     una(E, 'man5', m); E.ver('llano', 'montes', 'pl1', 'man5')
 def p05(E, t, d):
     E.pon_cielo(TARDE, 5.0, L=1100, luz=1.1, tn=.3); ab = 1 - en(t, .5, 2.3); ab2 = 1 - en(t, 1.6, 3.2); A = E.W.A; E.W.mueve(E.h5.data, A.postura(cuello=me(.22, -.05, en(t, .4, 2.2)), giro=.12 * math.sin(t * .6), cabeza=.03, resp=t * 1.6, cola=.5 * math.sin(t)), 0, plie=.82 * ab, t=t, viento=.4 + ab * .6); E.h5.location = (0, 0, float(zl(0, 0)))
-    E.W.mueve(E.c5.data, A.postura(cuello=.12 - .1 * en(t, 1.5, 3), giro=-.25 * math.sin(t * .8), resp=t * 2), 1, plie=.85 * ab2, t=t + 3, tam=.9); E.c5.location = (3.0, 3.3, float(zl(3., 3.3))); E.c5.scale = (.52,) * 3; E.m5.quietos(t); k = t / d; E.camara((me(13.6, 12.6, k), me(-6.2, -5.0, k), me(1.6, 2.1, k) + Z0), (.6, .9, 3.05 + Z0), 38, foco=14, f=2.4)
+    E.W.mueve(E.c5.data, A.postura(cuello=.12 - .1 * en(t, 1.5, 3), giro=-.25 * math.sin(t * .8), resp=t * 2), 0, plie=.85 * ab2, t=t + 3, tam=.9); E.a5.pon(3.0, 3.3, 1.25 * en(t, .2, .7) + .01, t); E.moth = (E.c5, 5.2); E.c5.location = (3.0, 3.3, float(zl(3., 3.3))); E.c5.scale = (.52,) * 3; E.m5.quietos(t); k = t / d; E.camara((me(13.6, 12.6, k), me(-6.2, -5.0, k), me(1.6, 2.1, k) + Z0), (.6, .9, 3.05 + Z0), 38, foco=14, f=2.4)
 
 
 # ---------------- p06: ni para comer, ni para dormir ----------------
@@ -187,7 +197,7 @@ def p08_pre(E):
     una(E, 'man8', m); E.ver('llano', 'montes', 'pl1', 'man8')
 def p08(E, t, d):
     fin = E.T[8][0] - (E.T[7][0] - .3) + .35; k = max(0, min(1, t / fin)); c = entre(TARDE, BAJO, su1(k)) if k < 1 else entre(BAJO, OCASO, .45 * en(t, fin, fin + .9)); h = me(1.0, 8.2, k ** .9); E.pon_cielo(c, 3.0, L=1000, rs=1.1, luz=1.35 * (1 - .92 * en(t, fin - .2, fin + .2))); e = math.radians(3.0); E.tapa.location.z = 70 * math.tan(e) + h - 16 - .8 + Z0
-    E.m8.quietos(t, extra=lambda i, t, q: dict(giro=.9 * en(t, fin * .45, fin * .75) - .5 * en(t, fin * .9, fin + .5)) if i == 6 else None); a = t / d; E.camara((me(14.8, 13.4, a), me(-1.6, -1.2, a), me(1.75, 1.95, a) + Z0), (-1, .5, 3.35 + Z0), 40, foco=14.5, f=2.4)
+    E.m8.quietos(t, extra=lambda i, t, q: dict(giro=.9 * en(t, fin * .45, fin * .75) - .5 * en(t, fin * .9, fin + .5)) if i == 6 else None); E.m8.sigue(6, t); a = t / d; E.camara((me(14.8, 13.4, a), me(-1.6, -1.2, a), me(1.75, 1.95, a) + Z0), (-1, 1.5, 3.2 + Z0), 40, foco=14.5, f=2.4)
 
 
 # ---------------- p09 y p10: corren detras del sol ----------------
@@ -221,19 +231,19 @@ def mueve_cam(E, fn, t):
     E.sc.render.use_motion_blur = True; E.sc.render.motion_blur_shutter = .5; E.sc.frame_set(f)
 def p09_pre(E):
     una(E, 'llano', d_llano); una(E, 'montes', d_montes); una(E, 'pl9', plantas('r', 40, -4, 52, 3.4, sem=12, flores=300, arb=50))
-    def m(E): f = [(0, 0), (-7.5, 3.4), (5.5, 7.5), (-14, 9)]; E.e9 = Estampida(E, np.r_[f, dispersa(46, -55, 45, 11, 75, 7.5, 9, f)], 2)
+    def m(E): f = [(0, 0), (-7.5, 3.4), (5.5, 7.5), (-14, 9), (5.6, -2.4)]; E.e9 = Estampida(E, np.r_[f, dispersa(46, -55, 45, 11, 75, 7.5, 9, f)], 2); E.e9.e[4] = .5; E.e9.dv[4] = .1; E.a9 = Aro(E, zl)
     una(E, 'est9', m); E.ver('llano', 'montes', 'pl9', 'est9')
 def p09(E, t, d):
     E.pon_cielo(BAJO, 1.2, L=700, luz=1.3, disco=7.); v = E.e9.v
-    def c(t): E.camara((v * t - 9.5 + .5 * t, -13.5, 1.5 + .05 * math.sin(t * 9)), (v * t + 2.6 + .5 * t, 1.5, 3.0), 32, foco=16.5, f=2.8)
-    mueve_cam(E, c, t); E.e9.pon(t, 7, .42)
+    def c(t): E.camara((v * t - 9.5 + .5 * t, -14.5, 3.0 + .05 * math.sin(t * 9)), (v * t + 2.0 + .5 * t, 1.5, 2.75), 32, foco=16.5, f=4.)
+    mueve_cam(E, c, t); E.e9.pon(t, 7, .42); E.moth = (E.e9.o[4], 4.6); E.a9.pon(E.e9.x(4, t), E.e9.P[4, 1], .95, t)
 def p10_pre(E):
     una(E, 'llano', d_llano); una(E, 'montes', d_montes); una(E, 'pl10', plantas('t', 60, 0, 70, 2.2, sem=15, flores=200, arb=40))
     una(E, 'est10', lambda E: setattr(E, 'e10', Estampida(E, dispersa(340, -20, 520, -95, 95, 7.6, 10), 3))); E.ver('llano', 'montes', 'pl10', 'est10')
 def p10(E, t, d):
     E.pon_cielo(BAJO, 1.5, L=850, luz=1.3, disco=7., tn=.8); v = E.e10.v
     def c(t): k = t / d; E.camara((v * t - 38, me(16, 9, k), me(8.5, 13, k)), (v * t + 90, 0, 2.), 38)
-    mueve_cam(E, c, t); E.e10.pon(t, 3, .34, 1.5)
+    mueve_cam(E, c, t); E.e10.pon(t, 4, .30, .95)
 
 
 # ---------------- costa ----------------
@@ -242,7 +252,7 @@ class Mar:
     """Oleaje por suma de ondas (FFT) mas olas que rompen en la orilla."""
     def __init__(s, E, N=256, lado=90., viento=8.5, sem=4):
         r = np.random.default_rng(sem); k = np.fft.fftfreq(N, lado / N) * 2 * np.pi; s.kx, s.ky = np.meshgrid(k, k, indexing='ij'); q = np.hypot(s.kx, s.ky); q[0, 0] = 1e-6; Lv = viento ** 2 / 9.81; P = np.exp(-1 / (q * Lv) ** 2) / q ** 4 * ((s.kx * -.93 + s.ky * .36) / q) ** 2 * np.exp(-(q * .12) ** 2); P[0, 0] = 0; s.h0 = np.sqrt(P / 2) * (r.standard_normal((N, N)) + 1j * r.standard_normal((N, N))); s.w = np.sqrt(9.81 * q); s.q = q; s.N, s.lado = N, lado; h = np.fft.ifft2(s.h0).real; s.h0 *= .17 / h.std()
-        x = np.r_[np.linspace(-26, 90, 330), np.geomspace(90.6, 9000, 190)]; y = np.r_[-np.geomspace(9000, 70.5, 120), np.linspace(-70, 70, 330), np.geomspace(70.5, 9000, 120)]; s.X, s.Y = np.meshgrid(x, y, indexing='ij'); m = len(y); a = np.arange(len(x) - 1)[:, None] * m + np.arange(m - 1)[None]
+        x = np.r_[np.linspace(-26, 90, 125), np.geomspace(91., 9000, 90)]; y = np.r_[-np.geomspace(9000, 71., 60), np.linspace(-70, 70, 150), np.geomspace(71., 9000, 60)]; s.X, s.Y = np.meshgrid(x, y, indexing='ij'); m = len(y); a = np.arange(len(x) - 1)[:, None] * m + np.arange(m - 1)[None]
         s.m = E.malla('mar', np.stack([s.X, s.Y, 0 * s.X], -1).reshape(-1, 3), [np.stack([a, a + m, a + m + 1, a + 1], -1).reshape(-1, 4)], ['agua']); s.m.attributes.new('esp', 'FLOAT_VECTOR', 'POINT'); E.obj(s.m, 'mar')
     def pon(s, t):
         e = np.exp(1j * s.w * t); H = s.h0 * e + np.conj(np.roll(s.h0[::-1, ::-1], 1, (0, 1))) * np.conj(e); z = np.fft.ifft2(H).real; dx, dy = np.fft.ifft2(-1j * s.kx / s.q * H).real, np.fft.ifft2(-1j * s.ky / s.q * H).real; N = s.N; u, v = (s.X / s.lado * N) % N, (s.Y / s.lado * N) % N; i, j = u.astype(int) % N, v.astype(int) % N; p, q = u - np.floor(u), v - np.floor(v); i1, j1 = (i + 1) % N, (j + 1) % N; b = lambda A: A[i, j] * (1 - p) * (1 - q) + A[i1, j] * p * (1 - q) + A[i, j1] * (1 - p) * q + A[i1, j1] * p * q
@@ -251,14 +261,14 @@ class Mar:
             f = (t / 7.5 + n / 3 + .06 * np.sin(s.Y / 23 + n * 2)) % 1; c = 34 * (1 - f) ** 1.25 - 9 * f ** 3 + 1.2 * np.sin(s.Y / 9 + n) + .5 * np.sin(s.Y / 3.1 + 2 * n); al = .55 * np.sin(np.pi * min(1, 1)) + .55 * np.clip(np.sin(np.pi * np.clip(f * 1.15, 0, 1)), 0, 1); g = s.X - c; Z += al * np.where(g < 0, np.exp(-(g / .8) ** 2), np.exp(-(g / 3.2) ** 2)) * np.clip((s.X + 12) / 14, .12, 1); ro = np.clip((f - .42) / .15, 0, 1) * np.clip((1 - f) / .12, 0, 1); esp = np.maximum(esp, ro * np.where(g < 0, np.exp(-(g / .7) ** 2), np.exp(-g / 4.5)))
         Z = np.maximum(Z + .02, np.where(s.X < 1, zc(s.X, s.Y) - .06, -99)) if False else Z + .02; s.m.vertices.foreach_set('co', np.stack([X, Y, Z], -1).astype(np.float32).ravel()); s.m.attributes['esp'].data.foreach_set('vector', np.stack([esp] * 3, -1).astype(np.float32).ravel()); s.m.update()
 def d_costa(E):
-    x = np.unique(np.r_[np.linspace(-130, 40, 260), np.geomspace(40.5, 400, 20), -np.geomspace(131, 2500, 40)]); y = np.unique(np.r_[np.linspace(-110, 110, 260), np.geomspace(111, 5000, 40), -np.geomspace(111, 5000, 40)]); X, Y = np.meshgrid(x, y, indexing='ij'); m = len(y); a = np.arange(len(x) - 1)[:, None] * m + np.arange(m - 1)[None]; E.obj(E.malla('playa', np.stack([X, Y, zc(X, Y)], -1).reshape(-1, 3), [np.stack([a, a + m, a + m + 1, a + 1], -1).reshape(-1, 4)], ['arena']), 'playa'); E.mar = Mar(E)
+    x = np.unique(np.r_[np.linspace(-130, 40, 150), np.geomspace(40.5, 400, 20), -np.geomspace(131, 2500, 40)]); y = np.unique(np.r_[np.linspace(-110, 110, 170), np.geomspace(111, 5000, 40), -np.geomspace(111, 5000, 40)]); X, Y = np.meshgrid(x, y, indexing='ij'); m = len(y); a = np.arange(len(x) - 1)[:, None] * m + np.arange(m - 1)[None]; E.obj(E.facetas('playa', np.stack([X, Y, zc(X, Y) + R.normal(0, .02, X.shape)], -1).reshape(-1, 3), np.stack([a, a + m, a + m + 1, a + 1], -1).reshape(-1, 4), ['arena']), 'playa'); E.mar = Mar(E)
     r = np.random.default_rng(3); n = 9000; P = np.c_[-r.uniform(48, 190, n), r.uniform(-120, 120, n)]; E.reparte('dun', [E.mata(40, .8, .4, 30 + i) for i in range(3)], np.c_[P, zc(P[:, 0], P[:, 1]) - .02], r.uniform(.5, 1.1, n), r.uniform(0, 6.28, n), r)
 FILA = [(-11.5, -5.2), (-10, 8.2), (-7.5, -12.5), (-13.5, 14.5), (-15.5, -19), (-8.5, 22), (-9.2, -1.2)]
 def m_costa(E):
     P = dispersa(75, -46, -6, -95, 95, 7.4, 12, FILA); P = np.r_[FILA, [(-5.5, -10.5), (-4.6, 4.6), (-6.4, 13.2), (-5.2, -17), (-4.8, 18.5)], P[~((P[:, 0] < -15) & (np.abs(P[:, 1]) < 15))]]; E.mc = Manada(E, P, vivos=7, z=zc, tam=(.88, 1.1), plie=.55); E.mc.t[6] = .5; E.mc.pon(6)
 def p11_pre(E): una(E, 'costa', d_costa); una(E, 'mcosta', m_costa); E.ver('costa', 'mcosta')
 def p11(E, t, d):
-    fin = E.T[12][0] - .35 - (E.T[11][0] - .3); k = min(1, t / (fin - .9)); c = entre(BAJO, OCASO, su1(max(0, k * 1.5 - .5))); e = me(1.5, -1.9, k); E.pon_cielo(c, e, L=2600, disco=7., rs=1.9, luz=(1 - su1(k)) * .9); E.mar.pon(t + 10); E.mc.quietos(t, plie=lambda i, t: .25 + .5 * en(t, fin * .55 + .15 * (i % 4), fin * .8 + .15 * (i % 4)))
+    fin = E.T[12][0] - .35 - (E.T[11][0] - .3); k = min(1, t / (fin - .9)); c = entre(BAJO, OCASO, su1(max(0, k * 1.5 - .5))); e = me(1.5, -1.9, k); E.pon_cielo(c, e, L=2600, disco=7., rs=1.9, luz=(1 - su1(k)) * .9); E.mar.pon(t + 10); E.mc.quietos(t, plie=lambda i, t: .25 + .5 * en(t, fin * .55 + .15 * (i % 4), fin * .8 + .15 * (i % 4))); E.mc.sigue(6, t)
     a = t / d; E.camara((me(-31, -29.5, a), me(3.2, 2.6, a), me(3.4, 3.7, a)), (10, 1.6, 3.6), 36, foco=19, f=2.8)
 
 
@@ -284,12 +294,12 @@ def p12_pre(E):
 def p12(E, t, d):
     E.pon_cielo(NOCHE, -8, L=170, Hz=60, nub=.0); n = len(E.f12.o); en_ = lambda i: 1.
     for i, o in enumerate(E.f12.o): o.hide_render = i > 0 and t < .75 + 2.1 * (i / n) ** .55
-    E.f12.pon(t, 1500., 2.4); [setattr(l, 'hide_render', E.f12.o[i].hide_render) for i, l in enumerate(E.f12.l)]; k = t / d; E.camara((me(0, 1.2, k), 0, 1.75), (60, 2.2, 8.8), 52, foco=55, f=2.)
+    E.f12.pon(t, 1500., 2.4); [setattr(l, 'hide_render', E.f12.o[i].hide_render) for i, l in enumerate(E.f12.l)]; k = t / d; E.camara((me(0, 3.0, k), 0, 1.75), (60, me(4.2, 3.0, k), 6.6), 74, foco=55, f=2.8)
 def p13_pre(E):
     una(E, 'llano', d_llano); una(E, 'pl1', plantas('p', 0, 0, 34, 5.5))
     def m(E): E.f13 = Faroles(E, np.r_[[(-3.6, 0), (-13, 4.6), (-20, -5)], dispersa(40, -140, -28, -10, 90, 9, 15)], 3, vivos=3, luces=10, z=zl, lod=0)
     una(E, 'far13', m); E.ver('llano', 'pl1', 'far13')
-def p13(E, t, d): E.pon_cielo(NOCHE, -8, L=150, Hz=60, nub=.0); E.f13.pon(t, 520., 1.7); k = t / d; E.camara((me(6.2, 6.6, k), me(-7.6, -7.0, k), me(1.35, 1.5, k)), (me(-.4, 1.7, k), .3, me(2.55, 2.7, k)), 36, foco=8.6, f=1.8)
+def p13(E, t, d): E.pon_cielo(NOCHE, -8, L=150, Hz=60, nub=.0); E.f13.pon(t, 520., 1.7); k = t / d; E.camara((me(6.2, 6.6, k), me(-7.6, -7.0, k), me(2.1, 2.2, k)), (me(-.4, 1.7, k), .3, me(2.45, 2.6, k)), 36, foco=8.6, f=1.8)
 def p14(E, t, d): E.pon_cielo(NOCHE, -8, L=150, Hz=60, nub=.0); E.f13.pon(t + 2.6, 420., 1.5); v = velocidad(PASO) * E.f13.e[0]; x = -3.6 + v * (t + 2.6); k = su1(t / d); E.camara((x + me(3.9, 2.6, k), me(-5.0, -4.6, k), me(3.0, 4.3, k)), (x + me(2.0, .2, k), 0, me(3.0, 4.45, k)), 40, foco=me(5.2, 5.0, k), f=1.6)
 
 
@@ -301,7 +311,7 @@ def m_vuelta(E):
     def x(E): r = np.random.default_rng(21); P = dispersa(17, -27, -14.5, -30, 30, 6.8, 22, FILA); E.mx = Manada(E, P, vivos=5, z=zc, tam=(.88, 1.1), plie=.75); E.mx.quietos(0, plie=.75)
     una(E, 'mextra', x); E.ver('costa', 'mcosta', 'mextra', 'far16')
 def p15(E, t, d):
-    E.pon_cielo(NOCHE, -8, L=260, Hz=70, nub=.0); E.mar.pon(t + 30); E.f16.pon(t, 6200., 1.7, vel=lambda q: velocidad(PASO) * (8 + q)); E.mx.quietos(t, plie=.75); E.mc.quietos(t, plie=.75, extra=lambda i, t, k: dict(giro=2.0 * en(t, d * .52, d * .85), cuello=-.05) if i == 6 else None)
+    E.pon_cielo(NOCHE, -8, L=260, Hz=70, nub=.0); E.mar.pon(t + 30); E.f16.pon(t, 6200., 1.7, vel=lambda q: velocidad(PASO) * (8 + q)); E.mx.quietos(t, plie=.75); E.mc.quietos(t, plie=.75, extra=lambda i, t, k: dict(giro=2.0 * en(t, d * .52, d * .85), cuello=-.05) if i == 6 else None); E.mc.sigue(6, t)
     k = t / d; E.camara((me(-1.9, -2.7, k), me(1.6, 1.2, k), me(1.25, 1.4, k)), (-9.4, -.9, me(2.25, 2.35, k)), 40, foco=me(7.9, 7.1, k), f=2.)
 def p16(E, t, d):
     E.pon_cielo(NOCHE, -8, L=300, Hz=70, nub=.0); E.mar.pon(t + 40); v = velocidad(PASO); E.f16.pon(t, 6200., 1.7, vel=lambda q: v * (13.5 + q * .7)); A = E.W.A
@@ -314,7 +324,7 @@ def p16(E, t, d):
             a, b = M.gi[i], M.gi[i] + 2.1; s_ = M.sg[i]; M.pon(i, g=M.g[i] + s_ * math.pi * en(t, a, b))
             if i < M.v: x = t - a; mz = math.sin(math.pi * max(0, min(1, x / 2.1))); c = .1 * math.sin(t * .5 + i); E.W.mueve(M.o[i].data, A.postura(PASO, (x / 1.5) % 1, mezcla=.8 * mz, giro=s_ * (1.3 * mz) + c, cuello=c, resp=t + i), M.lod, plie=.75 * (1 - en(t, b - .5, b + 1.5)), t=t + i, viento=.5)
             else: M.o[i].data = E.vuel[int(29 * max(0, min(1, (t - a) / 3.6)))]
-    k = su1(t / d); E.camara((me(-1., 4.5, k), me(.5, 0, k), me(2.2, 5.4, k)), (-40, 0, me(3.4, 3.6, k)), me(32, 30, k), foco=me(12, 20, k), f=2.8)
+    E.mc.sigue(6, t); k = su1(t / d); E.camara((me(-1., 4.5, k), me(.5, 0, k), me(2.2, 5.4, k)), (-40, 0, me(3.4, 3.6, k)), me(32, 30, k), foco=me(12, 20, k), f=2.8)
 
 
 PLANOS = {'p01': (p01_pre, p01), 'p02': (p02_pre, p02), 'p03': (p03_pre, p03), 'p04': (p04_pre, p04), 'p05': (p05_pre, p05), 'p06': (p06_pre, p06), 'p07': (p03_pre, p07), 'p08': (p08_pre, p08), 'p09': (p09_pre, p09), 'p10': (p10_pre, p10), 'p11': (p11_pre, p11), 'p12': (p12_pre, p12), 'p13': (p13_pre, p13), 'p14': (p13_pre, p14), 'p15': (m_vuelta, p15), 'p16': (m_vuelta, p16)}
