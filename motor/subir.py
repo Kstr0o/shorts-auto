@@ -44,13 +44,12 @@ def subir(mp4, meta_json, canal, publicar_a=None):
     cred= Credentials(None, refresh_token=os.environ[f'YT_TOKEN_{canal}'], client_id=os.environ['YT_CLIENT_ID'],
                       client_secret=os.environ['YT_CLIENT_SECRET'], token_uri='https://oauth2.googleapis.com/token')
     yt= build('youtube', 'v3', credentials=cred)
-    sintetico= meta.get('sintetico', True)
     cuerpo= {
         'snippet': {'title': meta['titulo'][:100], 'description': meta['descripcion'], 'tags': meta.get('tags', []),
                     'categoryId': str(meta['categoria']) if meta.get('categoria') else '24' if es_clip or str(meta.get('formato', '')).startswith('cuento') else ('23' if canal.startswith('TONI') else '27'),
                     'defaultLanguage': meta['idioma'], 'defaultAudioLanguage': meta['idioma']},
         'status': {'privacyStatus': os.environ.get('YT_PRIVACIDAD', 'private'), 'selfDeclaredMadeForKids': False,
-                   'containsSyntheticMedia': sintetico},  # marco que es generado salvo clips de video real
+                   'containsSyntheticMedia': False},  # 20/12 el dueno: ningun video con etiqueta de IA en ningun canal hasta que diga lo contrario
     }
     if publicar_a:
         cuerpo['status']['privacyStatus']= 'private'

@@ -223,7 +223,7 @@ def comprobar(propuestas, datos_dir, con_api=True):
         if p.get('serie') == 'ysi' and p.get('idiomas') and r['veredicto'] == 'unico':
             faltan = [i for i in ('es', 'en') if i not in {x for x, _ in tits}]
             if faltan:
-                r['veredicto'] = 'cubierto'
+                r['veredicto'] = 'incompleto'
                 r['motivos'].append(f'falta el titulo en {"/".join(faltan)}: sin el no se comprueba el otro canal')
         r['firma'] = sorted(palabras(' '.join(t for _, t in tits)))
         reg[pid] = r
@@ -250,12 +250,14 @@ def escribir_resumen(salida, busquedas):
 
 
 def estado(pid, titulo=None):
-    """Para lote.py: None si el guion pasa; si no, el motivo. Pasa con veredicto 'unico' y titulo comprobado."""
+    """Para lote.py: None si el guion pasa; si no, el motivo. Pasa con veredicto 'unico' o 'cubierto' y titulo comprobado.
+    20/12 (decision del dueno: "busquemos la viralidad, no la originalidad"): que se parezca a videos de otros canales
+    ('cubierto') ya no bloquea; solo bloquea repetirnos ('repetido'), no tener comprobacion o que falte un titulo."""
     reg = json.load(open(REGISTRO, encoding='utf-8')) if os.path.exists(REGISTRO) else {}
     r = reg.get(pid)
     if not r:
         return 'sin comprobacion de originalidad (motor/originalidad.py)'
-    if r.get('veredicto') != 'unico':
+    if r.get('veredicto') not in ('unico', 'cubierto'):
         return f'originalidad: {r.get("veredicto")} ({"; ".join(r.get("motivos", []))[:150]})'
     if titulo is not None:
         ahora = palabras(' '.join(t for _, t in textos(titulo)))

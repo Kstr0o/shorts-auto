@@ -26,7 +26,7 @@ Genera y publica Shorts de dibujos de forma automatica, en español e ingles.
 5. Pedir a Google la auditoria de la API. Hasta que la aprueben los videos suben en privado.
    Cuando la aprueben, crear la variable `YT_PRIVACIDAD` = `public`.
 
-Todos los videos se suben marcados como contenido sintetico (generado).
+Ningun video se sube con la casilla de contenido sintetico ni aviso de IA en la descripcion (decision del dueno, 20/12).
 
 ## Cadencia y cuota
 

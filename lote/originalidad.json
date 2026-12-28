@@ -6122,13 +6122,13 @@
  },
  "his016": {
   "id": "his016",
-  "fecha": "2026-11-28",
+  "fecha": "2026-12-22",
   "titulo": "You Paused Time Three Years Ago. Today Something Else Moved.",
-  "angulo": "living alone in frozen time for years until another thing moves",
+  "angulo": "alone in frozen time for three years until a cup moves",
   "propios": [],
   "fuera": {
    "en": {
-    "q": "paused time for years story",
+    "q": "pause time story",
     "resultados": 25,
     "casi_iguales": 0,
     "grandes_ultimo_ano": 0,
@@ -6140,8 +6140,8 @@
   ],
   "autocompletar": {
    "en": [
-    "time to stop time",
-    "time is going by faster"
+    "stop time story",
+    "time freeze story"
    ]
   },
   "veredicto": "unico",
@@ -6429,13 +6429,13 @@
  },
  "his023": {
   "id": "his023",
-  "fecha": "2026-11-28",
+  "fecha": "2026-12-22",
   "titulo": "You Get Paid $1 Million to Live Alone in an Empty Town for 30 Days.",
-  "angulo": "challenge in an empty town with odd rules, the town is not empty",
+  "angulo": "the town is a rehearsal of your own missing week",
   "propios": [],
   "fuera": {
    "en": {
-    "q": "paid to live alone in empty town",
+    "q": "alone in empty town 30 days story",
     "resultados": 25,
     "casi_iguales": 0,
     "grandes_ultimo_ano": 0,
@@ -6447,8 +6447,8 @@
   ],
   "autocompletar": {
    "en": [
-    "living alone in a city",
-    "living alone in abandoned ghost town"
+    "alone in an empty world",
+    "alone in a cave"
    ]
   },
   "veredicto": "unico",
@@ -18307,9 +18307,9 @@
  },
  "ep093": {
   "id": "ep093",
-  "fecha": "2026-12-15",
-  "titulo": "Day 76 of 100 to become a millionaire: a GIFT RETURN line runner 🧾",
-  "angulo": "Toni Day N comedy: returns gifts, gets store credit only",
+  "fecha": "2026-12-22",
+  "titulo": "Day 77 of 100 to become a millionaire: a GIFT RETURN line runner 🧾",
+  "angulo": "returns the gifts nobody wanted, including one from the client standing behind him",
   "propios": [
    {
     "video": "TONI_EN/wdQXm2vMxdM",
@@ -18339,7 +18339,7 @@
   ],
   "fuera": {
    "en": {
-    "q": "returning gifts for people service",
+    "q": "returning christmas gifts funny",
     "resultados": 25,
     "casi_iguales": 0,
     "grandes_ultimo_ano": 0,
@@ -18351,13 +18351,13 @@
   ],
   "autocompletar": {
    "en": [
-    "returning gifts for people services"
+    "surprising family with the best christmas presents ever"
    ]
   },
   "veredicto": "unico",
   "firma": [
    "100",
-   "76",
+   "77",
    "become",
    "gift",
    "line",
@@ -18556,9 +18556,9 @@
  },
  "ep097": {
   "id": "ep097",
-  "fecha": "2026-12-15",
-  "titulo": "Day 80 of 100 to become a millionaire: a NEW YEAR'S countdown clock that's always wrong ⏰",
-  "angulo": "Toni Day N comedy: sells countdowns, the clock is 5 minutes late",
+  "fecha": "2026-12-22",
+  "titulo": "Day 88 of 100 to become a millionaire: a NEW YEAR'S countdown clock that's always wrong ⏰",
+  "angulo": "his clock is one hour early so the street celebrates twice",
   "propios": [
    {
     "video": "TONI_EN/Mub_iCRP8XY",
@@ -18573,18 +18573,11 @@
   ],
   "fuera": {
    "en": {
-    "q": "new year countdown wrong time",
+    "q": "new year countdown fail",
     "resultados": 25,
-    "casi_iguales": 1,
+    "casi_iguales": 0,
     "grandes_ultimo_ano": 0,
-    "ejemplos": [
-     {
-      "titulo": "★ LiveLeak || New Years countdown goes wrong.",
-      "vistas": 458,
-      "fecha": "2018-01-01",
-      "canal": "Live Leak"
-     }
-    ]
+    "ejemplos": []
    }
   },
   "motivos": [
@@ -18592,15 +18585,17 @@
   ],
   "autocompletar": {
    "en": [
-    "new year countdown wrong time",
-    "new year countdown wrong time lyrics",
-    "new year countdown wrong time zone"
+    "new year countdown fails",
+    "new year countdown remake",
+    "new year countdown 2006",
+    "new year countdown 2007",
+    "new year countdown meme"
    ]
   },
   "veredicto": "unico",
   "firma": [
    "100",
-   "80",
+   "88",
    "alway",
    "become",
    "clock",
@@ -22183,6 +22178,5289 @@
    "rio",
    "sola",
    "subir"
+  ]
+ },
+ "ysi242": {
+  "id": "ysi242",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Por qué das un salto justo cuando te estás quedando dormido?",
+   "en": "Why do you jolt awake just as you fall asleep?"
+  },
+  "angulo": "el cerebro confunde los musculos que se relajan con una caida y tira de todo el cuerpo (sacudida hipnica)",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "por que das un salto al dormirte",
+    "resultados": 25,
+    "casi_iguales": 3,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "¿Por qué das un salto justo al dormirte? 😱 #shorts #curiosidades",
+      "vistas": 1351,
+      "fecha": "2026-12-12",
+      "canal": "Así funciona"
+     },
+     {
+      "titulo": "Por qué das un salto justo al dormirte 😴",
+      "vistas": 1042,
+      "fecha": "2026-12-02",
+      "canal": "37Billones"
+     },
+     {
+      "titulo": "por que das un salto cuando te estás quedando dormido #curiosidades #sueño",
+      "vistas": 1020,
+      "fecha": "2026-11-20",
+      "canal": "biocurioso"
+     }
+    ]
+   },
+   "en": {
+    "q": "why do you jolt when falling asleep",
+    "resultados": 25,
+    "casi_iguales": 15,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Why You Jerk Awake When Falling Asleep 😳",
+      "vistas": 7403,
+      "fecha": "2026-12-18",
+      "canal": "Cutaway"
+     },
+     {
+      "titulo": "Why Do You Jolt Awake When Falling Asleep? 😳",
+      "vistas": 5477,
+      "fecha": "2026-11-20",
+      "canal": "Cogsplain"
+     },
+     {
+      "titulo": "Why Do You Jolt Awake? | How it Works",
+      "vistas": 2756,
+      "fecha": "2026-11-27",
+      "canal": "How.it.Works."
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "es: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "en: 15 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [
+    "porque salto al dormir"
+   ],
+   "en": [
+    "why do we twitch when you fall asleep",
+    "why do you jump before falling asleep",
+    "why you twitch when falling asleep",
+    "sleep jerks when falling asleep",
+    "jolting awake when trying to fall asleep"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "asleep",
+   "awake",
+   "das",
+   "dormido",
+   "esta",
+   "fall",
+   "jolt",
+   "justo",
+   "quedando",
+   "salto"
+  ]
+ },
+ "ysi243": {
+  "id": "ysi243",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Por qué se te olvida a qué ibas justo al cruzar una puerta?",
+   "en": "Why do you forget what you came for the moment you walk through a door?"
+  },
+  "angulo": "el cerebro cierra el capitulo al cruzar la puerta (efecto puerta, Radvansky 2011)",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "olvidar a que ibas al cruzar puerta",
+    "resultados": 25,
+    "casi_iguales": 25,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "¿Por qué olvidas a qué ibas al cruzar una puerta?",
+      "vistas": 2973,
+      "fecha": "2026-12-03",
+      "canal": "BorreVerso"
+     },
+     {
+      "titulo": "¿Por qué olvidas a qué ibas al cruzar una puerta? 🚪",
+      "vistas": 1552,
+      "fecha": "2026-11-26",
+      "canal": "Eritrocito"
+     },
+     {
+      "titulo": "¿Por qué olvidas a qué ibas al cruzar una puerta?",
+      "vistas": 1523,
+      "fecha": "2026-11-17",
+      "canal": "CHOCAPLOX"
+     }
+    ]
+   },
+   "en": {
+    "q": "forget why you walked into a room",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "es: 25 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "en: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [
+    "olvidar a una ex",
+    "como olvidar un viejo amor",
+    "olvidar definitivamente a alguien",
+    "olvidar a alguien"
+   ],
+   "en": [
+    "when you forget why you walked into a room",
+    "have you ever walked into a room and forget why"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "came",
+   "cruzar",
+   "door",
+   "forget",
+   "iba",
+   "justo",
+   "moment",
+   "olvida",
+   "puerta",
+   "through",
+   "walk"
+  ]
+ },
+ "ysi244": {
+  "id": "ysi244",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Por qué te quedas en blanco en un examen aunque te lo sepas?",
+   "en": "Why does your mind go blank in an exam even when you know it?"
+  },
+  "angulo": "el estres manda cortisol y la amigdala corta el paso a la memoria del hipocampo",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "por que me quedo en blanco examen",
+    "resultados": 25,
+    "casi_iguales": 16,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "La mente queda en blanco en los exámenes #humor #examen #meme #babyyoda",
+      "vistas": 578052,
+      "fecha": "2024-02-04",
+      "canal": "Yodabeibi"
+     },
+     {
+      "titulo": "Por qué te quedas en blanco en un examen",
+      "vistas": 3541,
+      "fecha": "2026-06-27",
+      "canal": "Ciencia en Crudo"
+     },
+     {
+      "titulo": "¿Te quedas en blanco en un EXAMEN ORAL? Haz esto",
+      "vistas": 2548,
+      "fecha": "2025-02-16",
+      "canal": "Mariano Castagneto"
+     }
+    ]
+   },
+   "en": {
+    "q": "why mind goes blank in exam",
+    "resultados": 25,
+    "casi_iguales": 15,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Why Your Mind Goes Blank During Exams 🤯🔥",
+      "vistas": 21065,
+      "fecha": "2026-06-13",
+      "canal": "Dr. Parth Goyal"
+     },
+     {
+      "titulo": "What to do if you get a mind blank in an exam!?",
+      "vistas": 5735,
+      "fecha": "2020-08-18",
+      "canal": "ArtofSmartTV"
+     },
+     {
+      "titulo": "Mind goes blank in exams?",
+      "vistas": 1361,
+      "fecha": "2026-10-18",
+      "canal": "Know Your Body"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "es: 16 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "en: 15 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [],
+   "en": [
+    "why mind goes blank in exams"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "aunque",
+   "blanco",
+   "blank",
+   "even",
+   "exam",
+   "examen",
+   "know",
+   "mind",
+   "queda",
+   "sepa"
+  ]
+ },
+ "ysi245": {
+  "id": "ysi245",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Por qué chirría la tiza en la pizarra?",
+   "en": "Why does chalk screech on a blackboard?"
+  },
+  "angulo": "la tiza se pega y se suelta cientos de veces por segundo (stick-slip) y eso es el chirrido",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "por que chirria la tiza pizarra",
+    "resultados": 25,
+    "casi_iguales": 8,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "¿Por qué nos molesta el chirrido de la tiza en la pizarra?",
+      "vistas": 18034,
+      "fecha": "2016-03-02",
+      "canal": "CienciaXplora"
+     },
+     {
+      "titulo": "tiza sobre pizarra",
+      "vistas": 14671,
+      "fecha": "2012-02-21",
+      "canal": "droidproducciones"
+     },
+     {
+      "titulo": "Dibujando con tiza en una pizarra. ASMR",
+      "vistas": 7590,
+      "fecha": "2024-08-19",
+      "canal": "Laia y Chloe ASMR"
+     }
+    ]
+   },
+   "en": {
+    "q": "why does chalk screech blackboard",
+    "resultados": 25,
+    "casi_iguales": 5,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Why Does Chalk Squeak When You Write on a Blackboard?",
+      "vistas": 543,
+      "fecha": "2026-09-07",
+      "canal": "HiddenDesign"
+     },
+     {
+      "titulo": "Why Does Chalk Squeal on a Blackboard?",
+      "vistas": 464,
+      "fecha": "2026-11-28",
+      "canal": "Everyday Eureka"
+     },
+     {
+      "titulo": "Why Chalk Squeaks on a Blackboard",
+      "vistas": 404,
+      "fecha": "2026-12-04",
+      "canal": "Mind Mechanic 3D"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "es: 8 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "en: 5 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [
+    "ruido tiza pizarra"
+   ],
+   "en": [
+    "chalk on a blackboard",
+    "chalk on a chalkboard"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "blackboard",
+   "chalk",
+   "chirria",
+   "pizarra",
+   "screech",
+   "tiza"
+  ]
+ },
+ "ysi246": {
+  "id": "ysi246",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Por qué ves estrellitas al levantarte de golpe del sofá?",
+   "en": "Why do you see stars when you stand up too fast from the couch?"
+  },
+  "angulo": "la sangre baja a las piernas y el cerebro se queda corto un segundo hasta que el corazon reacciona (hipotension ortostatica)",
+  "propios": [
+   {
+    "video": "YSI_ES/vCozPabN2jU",
+    "titulo": "¿Y si sintieras en tu piel cada golpe que ves? 🤕",
+    "parecido": 0.44
+   },
+   {
+    "video": "ysi230",
+    "titulo": "¿Y si sintieras en tu piel cada golpe que ves? 🤕",
+    "parecido": 0.44
+   }
+  ],
+  "fuera": {
+   "es": {
+    "q": "ver estrellitas al levantarse rapido",
+    "resultados": 25,
+    "casi_iguales": 2,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "¿Por qué ves estrellitas al levantarte rápido?",
+      "vistas": 1260,
+      "fecha": "2026-12-18",
+      "canal": "Mix&Match"
+     },
+     {
+      "titulo": "¿Por qué ves estrellitas al levantarte rápido? ✨😵 #shorts",
+      "vistas": 1022,
+      "fecha": "2026-12-20",
+      "canal": "ElMomentoRandom"
+     }
+    ]
+   },
+   "en": {
+    "q": "why see stars when standing up fast",
+    "resultados": 25,
+    "casi_iguales": 16,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Why do you see STARS when you STAND UP??",
+      "vistas": 1782,
+      "fecha": "2026-12-20",
+      "canal": "znfo"
+     },
+     {
+      "titulo": "Why You See Stars When You Stand Up ✨",
+      "vistas": 1288,
+      "fecha": "2026-12-18",
+      "canal": "Body User Guide"
+     },
+     {
+      "titulo": "Why Do You See Stars Standing Up Fast? #shorts",
+      "vistas": 1238,
+      "fecha": "2026-12-18",
+      "canal": "Pip's Pixel Science"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "es: 2 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "en: 16 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [
+    "ver estrellitas en los ojos",
+    "ver estrellitas"
+   ],
+   "en": [
+    "why see stars when standing up fast"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "couch",
+   "estrellita",
+   "fast",
+   "golpe",
+   "levantarte",
+   "see",
+   "sofa",
+   "stand",
+   "star",
+   "too",
+   "ves"
+  ]
+ },
+ "ysi247": {
+  "id": "ysi247",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Por qué se te tapa solo un lado de la nariz por la noche?",
+   "en": "Why is only one side of your nose blocked at night?"
+  },
+  "angulo": "ciclo nasal: cada fosa se hincha por turnos cada pocas horas y tumbado se nota",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "se tapa un lado de la nariz noche",
+    "resultados": 20,
+    "casi_iguales": 4,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "¿Por qué se nos tapa SÓLO UN LADO de la nariz? 👃 #Datazo",
+      "vistas": 199709,
+      "fecha": "2024-06-08",
+      "canal": "Pablo Molinari"
+     },
+     {
+      "titulo": "POR QUÉ SE TAPA UN LADO DE LA NARIZ? | CICLO NASAL",
+      "vistas": 120745,
+      "fecha": "2021-08-03",
+      "canal": "Filii Asclepius"
+     },
+     {
+      "titulo": "¿Por Qué Un Lado de la Nariz Se Tapa?",
+      "vistas": 7828,
+      "fecha": "2022-07-13",
+      "canal": "Epistimi en Español"
+     }
+    ]
+   },
+   "en": {
+    "q": "why only one nostril blocked at night",
+    "resultados": 25,
+    "casi_iguales": 5,
+    "grandes_ultimo_ano": 2,
+    "ejemplos": [
+     {
+      "titulo": "Why is only ONE side of your nose blocked??",
+      "vistas": 25542739,
+      "fecha": "2026-03-23",
+      "canal": "Godfrey Twins"
+     },
+     {
+      "titulo": "Why Does One Side of Your Nose Get Blocked? The Real Reason Explained",
+      "vistas": 107160,
+      "fecha": "2026-08-24",
+      "canal": "Health Education TV"
+     },
+     {
+      "titulo": "Does your nose often get blocked at night?",
+      "vistas": 25617,
+      "fecha": "2025-08-15",
+      "canal": "Surgeon Commander Dr. Karthik Madesh R "
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "es: 4 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "en: 5 casi iguales en el top 25, 2 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [],
+   "en": [
+    "why only one nostril blocked at night"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "blocked",
+   "lado",
+   "nariz",
+   "night",
+   "noche",
+   "nose",
+   "one",
+   "only",
+   "side",
+   "solo",
+   "tapa"
+  ]
+ },
+ "ysi248": {
+  "id": "ysi248",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Por qué te pitan los oídos cuando tu cuarto está en silencio?",
+   "en": "Why do your ears ring when your room is silent?"
+  },
+  "angulo": "sin ruido de fuera el cerebro sube el volumen y oye su propio ruido de fondo",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "pitido oidos en silencio por que",
+    "resultados": 20,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   },
+   "en": {
+    "q": "why ears ring in silent room",
+    "resultados": 25,
+    "casi_iguales": 16,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Why do your ears ring in a totally silent room?",
+      "vistas": 1227,
+      "fecha": "2026-11-23",
+      "canal": "Noble World 🕊️"
+     },
+     {
+      "titulo": "Why Your Ears Ring in Silence 🔇",
+      "vistas": 1107,
+      "fecha": "2026-12-14",
+      "canal": "CutAway"
+     },
+     {
+      "titulo": "Why Your Ears Ring In A Silent Room",
+      "vistas": 1016,
+      "fecha": "2026-12-05",
+      "canal": "The Body Files"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "en: 16 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [
+    "pitido de oidos sonido",
+    "ruido de silencio en los oídos",
+    "pitido de los oidos"
+   ],
+   "en": [
+    "why ears ring in silent room"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "cuarto",
+   "ear",
+   "oido",
+   "pitan",
+   "ring",
+   "room",
+   "silencio",
+   "silent"
+  ]
+ },
+ "ysi249": {
+  "id": "ysi249",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Por qué te despiertas un minuto antes de que suene la alarma?",
+   "en": "Why do you wake up a minute before your alarm goes off?"
+  },
+  "angulo": "el cuerpo prepara el despertar con hormona (ACTH/cortisol) a la hora de siempre (Born 1999)",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "despertar antes de la alarma por que",
+    "resultados": 25,
+    "casi_iguales": 24,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Te despiertas antes de la alarma: ¿por qué?",
+      "vistas": 22058,
+      "fecha": "2026-11-23",
+      "canal": "Secretos de la mente"
+     },
+     {
+      "titulo": "¿Por qué te despiertas justo antes de la alarma? ⏰",
+      "vistas": 20020,
+      "fecha": "2026-10-30",
+      "canal": "Dsubidacientific"
+     },
+     {
+      "titulo": "¿Por qué te despertás justo antes de que suene la alarma? ⏰",
+      "vistas": 12249,
+      "fecha": "2026-12-09",
+      "canal": "La Realidad Tiene Secretos"
+     }
+    ]
+   },
+   "en": {
+    "q": "why wake up right before alarm",
+    "resultados": 25,
+    "casi_iguales": 23,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "How to wake up as soon as your alarm goes off",
+      "vistas": 104890,
+      "fecha": "2025-06-24",
+      "canal": "Tom Bidgood"
+     },
+     {
+      "titulo": "Why You Wake Up Seconds Before Your Alarm ⏰ #3danimation",
+      "vistas": 50424,
+      "fecha": "2025-06-30",
+      "canal": "3D Garage"
+     },
+     {
+      "titulo": "Why You Wake Up Right Before Your Alarm #shorts",
+      "vistas": 5179,
+      "fecha": "2026-11-06",
+      "canal": "The Forgotten Why"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "es: 24 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "en: 23 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [
+    "porque me despierto antes de la alarma",
+    "para alarmas de despertar"
+   ],
+   "en": [
+    "why you wake up right before your alarm",
+    "waking up early vs late",
+    "wake up before alarm"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "alarm",
+   "alarma",
+   "ant",
+   "before",
+   "despierta",
+   "goe",
+   "minute",
+   "minuto",
+   "off",
+   "suene",
+   "wake"
+  ]
+ },
+ "ysi250": {
+  "id": "ysi250",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Por qué se te pone la piel de gallina con una canción?",
+   "en": "Why do some songs give you goosebumps?"
+  },
+  "angulo": "el cerebro anticipa el momento cumbre, suelta dopamina y activa el reflejo de frio (frisson)",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "piel de gallina con musica por que",
+    "resultados": 21,
+    "casi_iguales": 17,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "SI SIENTES LA PIEL DE GALLINA - QUE SE ERIZA LA PIEL - ES POR ESTO",
+      "vistas": 33392,
+      "fecha": "2025-01-26",
+      "canal": "Ivan Donalson"
+     },
+     {
+      "titulo": "¿Por qué se te pone la piel de gallina con ciertas canciones? 🎵",
+      "vistas": 15159,
+      "fecha": "2026-11-28",
+      "canal": "Cerebro Curioso"
+     },
+     {
+      "titulo": "Por qué una canción te pone la piel de gallina",
+      "vistas": 3098,
+      "fecha": "2026-12-05",
+      "canal": "Quinta Pata Logic"
+     }
+    ]
+   },
+   "en": {
+    "q": "why music gives you goosebumps",
+    "resultados": 25,
+    "casi_iguales": 3,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Songs That Give Goosebumps...",
+      "vistas": 452024,
+      "fecha": "2023-01-25",
+      "canal": "Michael Pirro"
+     },
+     {
+      "titulo": "Songs That Give You Chills",
+      "vistas": 167627,
+      "fecha": "2025-10-03",
+      "canal": "blustre"
+     },
+     {
+      "titulo": "Why Does Music Give You Goosebumps?",
+      "vistas": 23,
+      "fecha": "2026-12-09",
+      "canal": "CYBER STICK 007"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "es: 17 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "en: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [
+    "musica piel de gallina",
+    "piel de gallina cancion"
+   ],
+   "en": [
+    "why music gives you goosebumps",
+    "why does music give you chills"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "cancion",
+   "gallina",
+   "give",
+   "goosebump",
+   "piel",
+   "pone",
+   "some",
+   "song"
+  ]
+ },
+ "ysi251": {
+  "id": "ysi251",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Por qué bostezas cuando ves bostezar a alguien en clase?",
+   "en": "Why do you yawn when someone in class yawns?"
+  },
+  "angulo": "contagio del bostezo en el aula: el cerebro copia lo que ve, y pasa mas con gente cercana",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "por que se contagia el bostezo",
+    "resultados": 20,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   },
+   "en": {
+    "q": "why are yawns contagious",
+    "resultados": 25,
+    "casi_iguales": 1,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Why Do We Yawn?",
+      "vistas": 4668914,
+      "fecha": "2014-03-12",
+      "canal": "AsapSCIENCE"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "es": [
+    "porque se contagia el bostezo"
+   ],
+   "en": [
+    "why are yawns contagious",
+    "why is yawning contagious ted ed",
+    "why is yawning contagious vsauce"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "alguien",
+   "bosteza",
+   "bostezar",
+   "clas",
+   "clase",
+   "someone",
+   "ves",
+   "yawn"
+  ]
+ },
+ "ysi252": {
+  "id": "ysi252",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Por qué el segundero del reloj parece pararse cuando lo miras?",
+   "en": "Why does the clock's second hand freeze when you first look at it?"
+  },
+  "angulo": "chronostasis: the brain fills the blur of your eye jump with the first image, so that second feels longer",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "segundero parece pararse al mirarlo",
+    "resultados": 8,
+    "casi_iguales": 4,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "¿Por qué el reloj parece pararse al mirarlo? ⏱️ #shorts #cerebro #curiosidades",
+      "vistas": 1657,
+      "fecha": "2026-12-15",
+      "canal": "CROWN Explica"
+     },
+     {
+      "titulo": "¿Por qué el SEGUNDERO parece PARARSE al mirarlo? ⏱️😳",
+      "vistas": 1206,
+      "fecha": "2026-11-20",
+      "canal": "Historias No Tan Obvias"
+     },
+     {
+      "titulo": "¿Por qué el segundero del reloj parece pararse al mirarlo? #shorts",
+      "vistas": 581,
+      "fecha": "2026-12-17",
+      "canal": "GANCHO Psicología"
+     }
+    ]
+   },
+   "en": {
+    "q": "second hand freezes when you look",
+    "resultados": 25,
+    "casi_iguales": 23,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Why a Clock&#39;s Second Hand Freezes When You Look at It ⏱️🧠",
+      "vistas": 6233,
+      "fecha": "2026-12-05",
+      "canal": "How It Works 3D "
+     },
+     {
+      "titulo": "Why The Second Hand Seem to Freeze When You Look at a Clock 🕙 #shorts",
+      "vistas": 1431,
+      "fecha": "2026-11-22",
+      "canal": "Niko Clips"
+     },
+     {
+      "titulo": "Your clock&#39;s second hand freezes the moment you look at it. And no, it&#39;s not broken.",
+      "vistas": 1338,
+      "fecha": "2026-12-11",
+      "canal": "Interesting fact coming"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "es: 4 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "en: 23 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [
+    "como poner 30 segundos en el reloj"
+   ],
+   "en": [
+    "second hand freezes when you look at their instagram",
+    "second hand freezes when you look at someone",
+    "second hand freezes when you look at me"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "clock",
+   "first",
+   "freeze",
+   "hand",
+   "look",
+   "mira",
+   "pararse",
+   "parece",
+   "reloj",
+   "second",
+   "segundero"
+  ]
+ },
+ "ysi253": {
+  "id": "ysi253",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Por qué la cámara del móvil ve la luz del mando de la tele?",
+   "en": "Why can your phone camera see your TV remote's light?"
+  },
+  "angulo": "the remote flashes infrared your eyes cannot detect but the camera sensor can",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "camara movil ve luz mando",
+    "resultados": 24,
+    "casi_iguales": 6,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Tu mando dispara luz y la cámara del móvil la ve",
+      "vistas": 1411,
+      "fecha": "2026-11-27",
+      "canal": "Cosas por dentro 3D"
+     },
+     {
+      "titulo": "¿Tu mando brilla? Apúntalo a la cámara del móvil 📱✨",
+      "vistas": 1395,
+      "fecha": "2026-12-13",
+      "canal": "No Me Cuadra"
+     },
+     {
+      "titulo": "Tu mando tiene una luz invisible… y tu móvil la ve #shorts",
+      "vistas": 1220,
+      "fecha": "2026-12-15",
+      "canal": "VIRALFY | Curiosidades y mucho más"
+     }
+    ]
+   },
+   "en": {
+    "q": "phone camera see tv remote light",
+    "resultados": 25,
+    "casi_iguales": 18,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "bluetooth camera remote",
+      "vistas": 5438922,
+      "fecha": "2025-06-16",
+      "canal": "TECHi LOUNGE "
+     },
+     {
+      "titulo": "Try This TV Remote Trick With Your Phone Camera! 🔦📱 #shorts",
+      "vistas": 1275,
+      "fecha": "2026-12-13",
+      "canal": "Visual Tech Lab"
+     },
+     {
+      "titulo": "Why Can Your Phone Camera See Your TV Remote?",
+      "vistas": 1267,
+      "fecha": "2026-12-19",
+      "canal": "Qurio"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "es: 6 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "en: 18 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [
+    "camara oscura iphone",
+    "camara parpadea",
+    "camara movil"
+   ],
+   "en": [
+    "phone infrared remote control",
+    "infrared sensor for tv remote",
+    "tv remote using my phone"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "camara",
+   "camera",
+   "light",
+   "luz",
+   "mando",
+   "movil",
+   "phone",
+   "remote",
+   "see",
+   "tele"
+  ]
+ },
+ "ysi254": {
+  "id": "ysi254",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Por qué se apagan las estrellas fosforescentes del techo antes de que amanezca?",
+   "en": "Why do glow-in-the-dark stars on your ceiling fade before morning?"
+  },
+  "angulo": "phosphorescence: light energy gets trapped and leaks out slowly, so the glow runs out in a few hours",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "estrellas fosforescentes se apagan",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   },
+   "en": {
+    "q": "why glow in the dark stars fade",
+    "resultados": 25,
+    "casi_iguales": 5,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "glow in the dark stars 2020",
+      "vistas": 192994,
+      "fecha": "2019-07-09",
+      "canal": "Santo Tube"
+     },
+     {
+      "titulo": "How to Remove Glow in the Dark Stars off a Ceiling without damaging the Ceiling",
+      "vistas": 4892,
+      "fecha": "2024-09-30",
+      "canal": "Lurgs How To Guides"
+     },
+     {
+      "titulo": "Why Glow-in-the-Dark Stars Fade So Fast (Worked Example)",
+      "vistas": 1782,
+      "fecha": "2026-09-14",
+      "canal": "Taylor Sparks"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "en: 5 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [
+    "estrellas fosforescentes",
+    "estrellas fosforescentes para el techo",
+    "estrellas fluorescentes en el techo",
+    "estrellas fluorescentes",
+    "estrellas luces"
+   ],
+   "en": [
+    "why glow in the dark stars fade"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "amanezca",
+   "ant",
+   "apagan",
+   "before",
+   "ceiling",
+   "dark",
+   "estrella",
+   "fade",
+   "fosforescent",
+   "glow",
+   "morning",
+   "star",
+   "techo"
+  ]
+ },
+ "ysi255": {
+  "id": "ysi255",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Por qué olvidas el sueño a los pocos segundos de despertar?",
+   "en": "Why do you forget your dream seconds after waking up?"
+  },
+  "angulo": "during REM the memory-saving chemical noradrenaline is almost off, so the dream never gets written down",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "olvidar sueños al despertar por que",
+    "resultados": 25,
+    "casi_iguales": 14,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "¿Por qué olvidas tus sueños al despertar? 🌙 #shorts",
+      "vistas": 1985,
+      "fecha": "2026-11-29",
+      "canal": "Nilan Clips"
+     },
+     {
+      "titulo": "Por qué olvidas los sueños al despertar 💭",
+      "vistas": 1716,
+      "fecha": "2026-11-27",
+      "canal": "¿Y eso por qué?"
+     },
+     {
+      "titulo": "¿Por qué olvidas tus sueños al despertar? 😴 #shorts #sueños #cerebro #neurociencia #curiosidades",
+      "vistas": 1442,
+      "fecha": "2026-11-21",
+      "canal": "GoodButWhy?_ESP"
+     }
+    ]
+   },
+   "en": {
+    "q": "why forget dreams after waking",
+    "resultados": 25,
+    "casi_iguales": 5,
+    "grandes_ultimo_ano": 1,
+    "ejemplos": [
+     {
+      "titulo": "Why Do We Forget Our Dreams?",
+      "vistas": 2811511,
+      "fecha": "2016-01-04",
+      "canal": "Life Noggin"
+     },
+     {
+      "titulo": "Why do we forget our dreams?🧠",
+      "vistas": 258688,
+      "fecha": "2026-08-31",
+      "canal": "StarTalk"
+     },
+     {
+      "titulo": "Why Do We Forget Our Dreams?",
+      "vistas": 22542,
+      "fecha": "2026-06-09",
+      "canal": "Verge"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "es: 14 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "en: 5 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [
+    "recordar los sueños al despertar",
+    "como olvidar un sueño"
+   ],
+   "en": []
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "after",
+   "despertar",
+   "dream",
+   "forget",
+   "olvida",
+   "poco",
+   "second",
+   "segundo",
+   "sueno",
+   "waking"
+  ]
+ },
+ "ysi256": {
+  "id": "ysi256",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Por qué la pantalla del móvil no te hace caso con guantes?",
+   "en": "Why does your phone screen ignore you when you wear gloves?"
+  },
+  "angulo": "capacitive screen feels the tiny charge your finger steals; wool blocks it",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "pantalla movil no funciona con guantes",
+    "resultados": 19,
+    "casi_iguales": 3,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "¿Por qué el móvil NO funciona con guantes?",
+      "vistas": 3983,
+      "fecha": "2026-10-23",
+      "canal": "Caja Negra"
+     },
+     {
+      "titulo": "Por qué la pantalla del móvil no funciona con guantes",
+      "vistas": 1413,
+      "fecha": "2026-11-30",
+      "canal": "El porqué de"
+     },
+     {
+      "titulo": "¿Por qué tu pantalla no funciona con guantes?",
+      "vistas": 999,
+      "fecha": "2026-12-13",
+      "canal": "Punto Ciego Curiosidades"
+     }
+    ]
+   },
+   "en": {
+    "q": "why touchscreen doesnt work with gloves",
+    "resultados": 25,
+    "casi_iguales": 1,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Why Does My Touchscreen Ignore Gloves?",
+      "vistas": 234,
+      "fecha": "2026-12-14",
+      "canal": "The Wonky Circuit"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "es: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "en: 1 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [
+    "como conectar un movil con la pantalla rota a pc",
+    "como manejar celular con tactil roto",
+    "como usar telefono con tactil dañado en pc"
+   ],
+   "en": [
+    "why is touch screen not working",
+    "how to fix non responding touch screen",
+    "touchscreen doesn't work"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "caso",
+   "glov",
+   "guant",
+   "hace",
+   "ignore",
+   "movil",
+   "pantalla",
+   "phone",
+   "screen",
+   "wear"
+  ]
+ },
+ "ysi262": {
+  "id": "ysi262",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si tuvieras hipo durante 68 años sin parar?",
+   "en": "What if you had hiccups for 68 years straight?"
+  },
+  "angulo": "Charles Osborne, hipo de 1922 a 1990: el nervio frenico tira del diafragma y la glotis se cierra de golpe (el \"hip\")",
+  "propios": [
+   {
+    "video": "YSI_ES/b2AvuaZU3IM",
+    "titulo": "¿Y si estornudaras sin parar durante dos años y medio? 🤧",
+    "parecido": 0.5
+   },
+   {
+    "video": "ysi134",
+    "titulo": "¿Y si estornudaras sin parar durante dos años y medio? 🤧",
+    "parecido": 0.5
+   },
+   {
+    "video": "YSI_EN/cwPsHNY0wlI",
+    "titulo": "What if you had hiccups forever? 😖",
+    "parecido": 0.5
+   },
+   {
+    "video": "ysi057",
+    "titulo": "What if you had hiccups forever? 😖",
+    "parecido": 0.5
+   }
+  ],
+  "fuera": {
+   "es": {
+    "q": "hipo durante 68 años",
+    "resultados": 19,
+    "casi_iguales": 19,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "¿Qué pasaría si tuvieras hipo… durante 68 años? 😮🐷",
+      "vistas": 5446,
+      "fecha": "2026-12-15",
+      "canal": "Iris Animations"
+     },
+     {
+      "titulo": "El hombre que tuvo hipo durante 68 años 😱 Una historia increíble",
+      "vistas": 3821,
+      "fecha": "2026-12-11",
+      "canal": "Minuto Insólito"
+     },
+     {
+      "titulo": "Tuvo hipo durante 68 años 😳 #Shorts",
+      "vistas": 3661,
+      "fecha": "2026-12-15",
+      "canal": "Asombratopía"
+     }
+    ]
+   },
+   "en": {
+    "q": "man hiccups for 68 years",
+    "resultados": 25,
+    "casi_iguales": 16,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "He hiccupped for 68 years",
+      "vistas": 56398,
+      "fecha": "2026-09-24",
+      "canal": "Botched Rants"
+     },
+     {
+      "titulo": "He Hiccuped For 68 Years Straight",
+      "vistas": 41896,
+      "fecha": "2025-06-14",
+      "canal": "Ali Koca"
+     },
+     {
+      "titulo": "The Man Who Had Hiccups for 68 Years Straight",
+      "vistas": 29474,
+      "fecha": "2023-05-26",
+      "canal": "BRIGHT SIDE"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "es: 19 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "en: 16 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [
+    "hipo repentino",
+    "hipo constante",
+    "hipo causas"
+   ],
+   "en": [
+    "man hiccups for 68 years",
+    "man who had hiccups for 68 years",
+    "man with hiccups for years",
+    "man hiccups"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "68",
+   "ano",
+   "durante",
+   "had",
+   "hiccup",
+   "hipo",
+   "parar",
+   "straight",
+   "tuviera",
+   "year"
+  ]
+ },
+ "ysi263": {
+  "id": "ysi263",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si oyeras una explosión dentro de tu cabeza al quedarte dormido?",
+   "en": "What if you heard an explosion inside your head every time you fell asleep?"
+  },
+  "angulo": "sindrome de la cabeza explosiva: las neuronas del oido no se apagan a la vez y disparan juntas; no duele",
+  "propios": [
+   {
+    "video": "YSI_ES/MNDok-PSP3Y",
+    "titulo": "¿Y si oyeras una explosión cada vez que te duermes? 💥",
+    "parecido": 0.4
+   },
+   {
+    "video": "YSI_ES/f6IubDQXmPQ",
+    "titulo": "¿Y si oyeras tu corazón dentro del oído todo el día? 👂",
+    "parecido": 0.4
+   },
+   {
+    "video": "YSI_ES/FAbplSKX5BU",
+    "titulo": "¿Y si oyeras tu corazón dentro del oído todo el día? 👂",
+    "parecido": 0.4
+   },
+   {
+    "video": "ysi167",
+    "titulo": "¿Y si oyeras tu corazón dentro del oído todo el día? 👂",
+    "parecido": 0.4
+   },
+   {
+    "video": "ysi190",
+    "titulo": "¿Y si oyeras una explosión cada vez que te duermes? 💥",
+    "parecido": 0.4
+   }
+  ],
+  "fuera": {
+   "es": {
+    "q": "oir explosion al quedarse dormido",
+    "resultados": 0,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   },
+   "en": {
+    "q": "hear explosion when falling asleep",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "es": [
+    "8 horas de silencio absoluto",
+    "10h de silencio absoluto",
+    "no puedo dormir en silencio porque el silencio hace demasiado ruido"
+   ],
+   "en": []
+  },
+  "veredicto": "unico",
+  "firma": [
+   "asleep",
+   "cabeza",
+   "dentro",
+   "dormido",
+   "every",
+   "explosion",
+   "fell",
+   "head",
+   "heard",
+   "inside",
+   "oyera",
+   "quedarte",
+   "time"
+  ]
+ },
+ "ysi264": {
+  "id": "ysi264",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si te lloraran los ojos cada vez que comes?",
+   "en": "What if your eyes watered every single time you ate?"
+  },
+  "angulo": "sindrome de lagrimas de cocodrilo: tras una paralisis facial el nervio de la saliva se reconecta a la glandula de las lagrimas",
+  "propios": [
+   {
+    "video": "YSI_ES/ZrXEzj86sZM",
+    "titulo": "¿Y si te lloraran los ojos cada vez que comes? 😢",
+    "parecido": 1.0
+   },
+   {
+    "video": "ysi187",
+    "titulo": "¿Y si te lloraran los ojos cada vez que comes? 😢",
+    "parecido": 1.0
+   }
+  ],
+  "fuera": {},
+  "motivos": [
+   "casi igual a nuestro YSI_ES/ZrXEzj86sZM (1.0)"
+  ],
+  "veredicto": "repetido",
+  "firma": [
+   "ate",
+   "com",
+   "every",
+   "eye",
+   "lloraran",
+   "ojo",
+   "single",
+   "time",
+   "vez",
+   "watered"
+  ]
+ },
+ "ysi265": {
+  "id": "ysi265",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si al reírte se te doblaran las piernas?",
+   "en": "What if laughing made your legs give out?"
+  },
+  "angulo": "cataplexia: la risa dispara el interruptor del sueno REM que apaga los musculos estando despierto (falta de orexina)",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "reirse y caerse cataplexia",
+    "resultados": 2,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   },
+   "en": {
+    "q": "laughing makes legs collapse",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "es": [
+    "reirse sin sonreir",
+    "reirse en momentos serios"
+   ],
+   "en": [
+    "leg memes",
+    "laughing at pain"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "doblaran",
+   "give",
+   "laughing",
+   "leg",
+   "made",
+   "pierna",
+   "reirte"
+  ]
+ },
+ "ysi266": {
+  "id": "ysi266",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si tus dedos se volvieran blancos como la tiza con el frío?",
+   "en": "What if your fingers turned white as chalk in the cold?"
+  },
+  "angulo": "fenomeno de Raynaud: las arterias de los dedos se cierran de mas con el frio; blanco, azul y rojo al volver la sangre",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "dedos blancos con frio",
+    "resultados": 17,
+    "casi_iguales": 9,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "¿Por qué tus dedos se ponen blancos con el frío?",
+      "vistas": 28665,
+      "fecha": "2025-11-01",
+      "canal": "Vortex Entretenimiento"
+     },
+     {
+      "titulo": "Dedos blancos, morados y rojos con el frío: es RAYNAUD",
+      "vistas": 1601,
+      "fecha": "2026-11-25",
+      "canal": "Dr. Óscar Merino | Cirujano Vascular"
+     },
+     {
+      "titulo": "Dedos blancos con el frío: ¿mala circulación o RAYNAUD?",
+      "vistas": 1130,
+      "fecha": "2026-11-24",
+      "canal": "Dr. Óscar Merino | Cirujano Vascular"
+     }
+    ]
+   },
+   "en": {
+    "q": "fingers turn white in cold",
+    "resultados": 25,
+    "casi_iguales": 15,
+    "grandes_ultimo_ano": 1,
+    "ejemplos": [
+     {
+      "titulo": "Why Do Your Fingers Turn White in the Cold?",
+      "vistas": 6177223,
+      "fecha": "2025-05-19",
+      "canal": "Daily Wisdom"
+     },
+     {
+      "titulo": "Why Your Fingers Turn White in the Cold",
+      "vistas": 1671843,
+      "fecha": "2026-04-15",
+      "canal": "Rongsur Official"
+     },
+     {
+      "titulo": "Why Your Fingers Turn White in the Cold",
+      "vistas": 7714,
+      "fecha": "2026-03-24",
+      "canal": "Viz Medical"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "es: 9 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "en: 15 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [
+    "dedos blancos"
+   ],
+   "en": [
+    "fingers turn white and numb when cold",
+    "finger cold",
+    "white fingers in the cold"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "blanco",
+   "chalk",
+   "cold",
+   "dedo",
+   "finger",
+   "frio",
+   "tiza",
+   "turned",
+   "volvieran",
+   "white"
+  ]
+ },
+ "ysi267": {
+  "id": "ysi267",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si pudieras hacer rugir tus oídos cuando quisieras?",
+   "en": "What if you could make your ears rumble whenever you wanted?"
+  },
+  "angulo": "musculo tensor del timpano: algunas personas lo tensan a voluntad y oyen un rugido grave",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "hacer rugir los oidos a voluntad",
+    "resultados": 25,
+    "casi_iguales": 1,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "¿Puedes hacer rugir tu oído?",
+      "vistas": 883,
+      "fecha": "2026-11-01",
+      "canal": "composermp3"
+     }
+    ]
+   },
+   "en": {
+    "q": "make ears rumble on command",
+    "resultados": 25,
+    "casi_iguales": 9,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "The rumble some people can make in their ears",
+      "vistas": 1365,
+      "fecha": "2026-05-28",
+      "canal": "The Ear Lab"
+     },
+     {
+      "titulo": "Some People Can Make Their Own Ear Rumble on Command",
+      "vistas": 1092,
+      "fecha": "2026-11-18",
+      "canal": "Unbelievium"
+     },
+     {
+      "titulo": "Can You Make Your Ears Rumble on Command? 👂",
+      "vistas": 1063,
+      "fecha": "2026-12-08",
+      "canal": "Odd Synapse"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "es: 1 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "en: 9 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [
+    "como sonar la oreja",
+    "como hacer sonar la oreja"
+   ],
+   "en": [
+    "how to make ears move",
+    "how to move ears tutorial"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "ear",
+   "hacer",
+   "make",
+   "oido",
+   "pudiera",
+   "quisiera",
+   "rugir",
+   "rumble",
+   "wanted",
+   "whenever"
+  ]
+ },
+ "ysi268": {
+  "id": "ysi268",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si te desmayaras al levantarte por la noche a hacer pis?",
+   "en": "What if you fainted every time you got up at night to pee?"
+  },
+  "angulo": "sincope miccional: tumbado, de pie de golpe y el nervio vago frena el corazon a la vez; casi siempre de madrugada",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "desmayo al orinar de noche",
+    "resultados": 17,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   },
+   "en": {
+    "q": "fainting while peeing at night",
+    "resultados": 25,
+    "casi_iguales": 1,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "He Got Up at Night to Pee. Then He Fainted🚽",
+      "vistas": 1869,
+      "fecha": "2026-12-18",
+      "canal": "Small Bang"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "es": [
+    "dolor en la vejiga despues de orinar",
+    "sensacion de dolor al orinar",
+    "dolor al terminar de orinar",
+    "me duele la vejiga despues de orinar"
+   ],
+   "en": []
+  },
+  "veredicto": "unico",
+  "firma": [
+   "desmayara",
+   "every",
+   "fainted",
+   "got",
+   "hacer",
+   "levantarte",
+   "night",
+   "noche",
+   "pee",
+   "pis",
+   "time"
+  ]
+ },
+ "ysi269": {
+  "id": "ysi269",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si pudieras oír cómo se mueven tus ojos?",
+   "en": "What if you could hear your own eyeballs move?"
+  },
+  "angulo": "superior canal dehiscence: a tiny hole in the bone over the inner ear lets body sounds leak straight in",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "oir como se mueven los ojos",
+    "resultados": 25,
+    "casi_iguales": 3,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "¿Y si pudieras oír cómo se mueven tus ojos? 👀🔊",
+      "vistas": 1328,
+      "fecha": "2026-11-25",
+      "canal": "fratoniB"
+     },
+     {
+      "titulo": "¿Qué pasaría si pudieras oír moverse tus propios ojos? 👀 #shorts",
+      "vistas": 91,
+      "fecha": "2026-12-07",
+      "canal": "Marckoy | ¿Qué pasaría si?"
+     },
+     {
+      "titulo": "¿Puedes oír el movimiento de tus ojos?",
+      "vistas": 60,
+      "fecha": "2026-10-25",
+      "canal": "Sorprenda"
+     }
+    ]
+   },
+   "en": {
+    "q": "hear your eyeballs move",
+    "resultados": 25,
+    "casi_iguales": 23,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "You can hear your eyeballs move.",
+      "vistas": 17227,
+      "fecha": "2024-12-29",
+      "canal": "Turboauto"
+     },
+     {
+      "titulo": "Do you hear your eyes move?",
+      "vistas": 5527,
+      "fecha": "2015-09-16",
+      "canal": "My UP Now"
+     },
+     {
+      "titulo": "Can You Hear Your Own Eyeballs Move?",
+      "vistas": 1584,
+      "fecha": "2025-11-21",
+      "canal": "User Error: Human"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "es: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "en: 23 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [
+    "como se produce la vision en el ojo",
+    "como se forman las imagenes en el ojo"
+   ],
+   "en": [
+    "hear your eyeballs move when we sleep",
+    "hear your eyeballs move"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "eyeball",
+   "hear",
+   "move",
+   "mueven",
+   "oir",
+   "ojo",
+   "own",
+   "pudiera"
+  ]
+ },
+ "ysi270": {
+  "id": "ysi270",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si un ruido fuerte te dejara tieso como una tabla?",
+   "en": "What if a sudden noise made you fall over stiff as a board?"
+  },
+  "angulo": "hyperekplexia: the brake on the startle reflex (glycine) is missing, so every muscle locks at once",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "ruido te deja rigido y caes",
+    "resultados": 21,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   },
+   "en": {
+    "q": "loud noise makes you fall stiff",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "es": [],
+   "en": [
+    "loud sounds that hurt your ears",
+    "loud noise that hurt your ears"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "board",
+   "dejara",
+   "fall",
+   "fuerte",
+   "made",
+   "noise",
+   "ruido",
+   "stiff",
+   "sudden",
+   "tabla",
+   "tieso"
+  ]
+ },
+ "ysi271": {
+  "id": "ysi271",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si después de operarte los ojos pudieras ver la luz ultravioleta?",
+   "en": "What if eye surgery let you see ultraviolet light?"
+  },
+  "angulo": "aphakia: the lens filters UV; without it people (Claude Monet) see UV as blue-violet",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "ver luz ultravioleta tras operacion",
+    "resultados": 24,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   },
+   "en": {
+    "q": "see ultraviolet after cataract surgery",
+    "resultados": 25,
+    "casi_iguales": 3,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Cataract Surgery Can Let You See UV Light! 👀",
+      "vistas": 1726,
+      "fecha": "2023-08-31",
+      "canal": "Vision Vibes"
+     },
+     {
+      "titulo": "Surgery That Lets You See UV Light - Part 2",
+      "vistas": 1333,
+      "fecha": "2024-05-24",
+      "canal": "Vision Vibes"
+     },
+     {
+      "titulo": "Did Monet See Ultraviolet After Eye Surgery? #shorts",
+      "vistas": 22,
+      "fecha": "2026-11-19",
+      "canal": "Odd What Ifs"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "en: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [
+    "luz ultravioleta que es",
+    "como ver luz ultravioleta",
+    "luz ultravioleta para ver manchas"
+   ],
+   "en": [
+    "blurriness after cataract surgery",
+    "eye procedure after cataract surgery",
+    "what to expect from cataract surgery",
+    "side effects after cataract surgery"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "despu",
+   "eye",
+   "let",
+   "light",
+   "luz",
+   "ojo",
+   "operarte",
+   "pudiera",
+   "see",
+   "surgery",
+   "ultraviolet",
+   "ultravioleta",
+   "ver"
+  ]
+ },
+ "ysi272": {
+  "id": "ysi272",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si pudieras ver con la lengua?",
+   "en": "What if you could see with your tongue?"
+  },
+  "angulo": "BrainPort: a camera turns images into tingles on the tongue and the visual brain learns to read them",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "ver con la lengua ciegos",
+    "resultados": 25,
+    "casi_iguales": 2,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "El ciego que aprendió a ver con la lengua",
+      "vistas": 3295988,
+      "fecha": "2025-05-24",
+      "canal": "CdeCiencia"
+     },
+     {
+      "titulo": "el ciego que supo ver video de lengua",
+      "vistas": 43,
+      "fecha": "2013-02-18",
+      "canal": "Paloma Díaz"
+     }
+    ]
+   },
+   "en": {
+    "q": "see with your tongue device",
+    "resultados": 25,
+    "casi_iguales": 10,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "You Can Learn To See With Your Tongue",
+      "vistas": 1202064,
+      "fecha": "2025-10-06",
+      "canal": "magnify"
+     },
+     {
+      "titulo": "Blind Learn To See With Tongue",
+      "vistas": 368626,
+      "fecha": "2007-01-19",
+      "canal": "CBS"
+     },
+     {
+      "titulo": "Seeing with your tongue",
+      "vistas": 50819,
+      "fecha": "2015-07-07",
+      "canal": "TMJ4 News"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "es: 2 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "en: 10 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [
+    "la lengua del ciego",
+    "video de la lengua",
+    "lenguaje de ciegos",
+    "ojo con la lengua con la lengua"
+   ],
+   "en": [
+    "seeing with your tongue"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "lengua",
+   "pudiera",
+   "see",
+   "tongue",
+   "ver"
+  ]
+ },
+ "ysi273": {
+  "id": "ysi273",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si notaras vibrar el móvil en el bolsillo sin que vibre?",
+   "en": "What if you felt your phone buzz in your pocket when it never did?"
+  },
+  "angulo": "phantom vibration: the brain lowers its alarm threshold and reads a twitch of the trouser as a call",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "notar vibrar el movil sin que vibre",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   },
+   "en": {
+    "q": "feel phone vibrate when it doesnt",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "es": [
+    "como hacer que tu telefono no vibre",
+    "hacer que vibre el movil"
+   ],
+   "en": [
+    "this vibrates your phone",
+    "this will make your phone vibrate"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "bolsillo",
+   "buzz",
+   "felt",
+   "movil",
+   "never",
+   "notara",
+   "phone",
+   "pocket",
+   "vibrar",
+   "vibre"
+  ]
+ },
+ "ysi274": {
+  "id": "ysi274",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si tu corazón diera un vuelco cada vez que tragas agua fría?",
+   "en": "What if your heart skipped every time you swallowed cold water?"
+  },
+  "angulo": "cold water in the gullet nudges the vagus nerve right behind the heart and it skips a beat",
+  "propios": [
+   {
+    "video": "YSI_EN/ejyiBiAxcHo",
+    "titulo": "What if your heart stopped every time you swallowed? 💓",
+    "parecido": 0.67
+   },
+   {
+    "video": "ysi209",
+    "titulo": "What if your heart stopped every time you swallowed? 💓",
+    "parecido": 0.67
+   }
+  ],
+  "fuera": {},
+  "motivos": [
+   "casi igual a nuestro YSI_EN/ejyiBiAxcHo (0.67)"
+  ],
+  "veredicto": "repetido",
+  "firma": [
+   "agua",
+   "cold",
+   "corazon",
+   "diera",
+   "every",
+   "fria",
+   "heart",
+   "skipped",
+   "swallowed",
+   "time",
+   "traga",
+   "vez",
+   "vuelco",
+   "water"
+  ]
+ },
+ "ysi275": {
+  "id": "ysi275",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si estornudaras cada vez que te arrancas una ceja?",
+   "en": "What if you sneezed every time you plucked an eyebrow?"
+  },
+  "angulo": "the eyebrow and the inside of the nose share the trigeminal nerve; the tug crosses wires into the sneeze centre",
+  "propios": [
+   {
+    "video": "YSI_ES/ff1szBFwuEo",
+    "titulo": "¿Y si estornudaras cada vez que te llenas comiendo? 🤧",
+    "parecido": 0.5
+   },
+   {
+    "video": "ysi225",
+    "titulo": "¿Y si estornudaras cada vez que te llenas comiendo? 🤧",
+    "parecido": 0.5
+   },
+   {
+    "video": "YSI_EN/4rMCZDoNal4",
+    "titulo": "What if every flight changed the time on your watch? ⏱️",
+    "parecido": 0.4
+   },
+   {
+    "video": "YSI_EN/ejyiBiAxcHo",
+    "titulo": "What if your heart stopped every time you swallowed? 💓",
+    "parecido": 0.4
+   },
+   {
+    "video": "ysi209",
+    "titulo": "What if your heart stopped every time you swallowed? 💓",
+    "parecido": 0.4
+   }
+  ],
+  "fuera": {
+   "es": {
+    "q": "estornudar al depilarse las cejas",
+    "resultados": 23,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   },
+   "en": {
+    "q": "sneeze when plucking eyebrows",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "es": [
+    "que hacer si te depilas mal las cejas"
+   ],
+   "en": [
+    "sneezing while plucking eyebrows",
+    "sneeze eyebrows"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "arranca",
+   "ceja",
+   "estornudara",
+   "every",
+   "eyebrow",
+   "plucked",
+   "sneezed",
+   "time",
+   "vez"
+  ]
+ },
+ "ysi276": {
+  "id": "ysi276",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si la parte de tu cerebro que ve se encendiera con un ruido?",
+   "en": "What if a sudden sound made you see a flash of light?"
+  },
+  "angulo": "auditory-visual synesthesia after optic nerve damage: sound reaches the idle visual cortex (Jacobs 1981 case)",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "ver destellos con los ruidos",
+    "resultados": 23,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   },
+   "en": {
+    "q": "see flashes of light when hearing sounds",
+    "resultados": 25,
+    "casi_iguales": 3,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "How Sound Changes Sight - How Many Flashes Do You See?",
+      "vistas": 137833,
+      "fecha": "2012-10-23",
+      "canal": "Live Science"
+     },
+     {
+      "titulo": "Why Do Some Sounds Make You See Flashes?",
+      "vistas": 124,
+      "fecha": "2026-03-02",
+      "canal": "Gertrude Da Best"
+     },
+     {
+      "titulo": "FACT: Some sounds can actually make people see flashes of light.",
+      "vistas": 0,
+      "fecha": "2026-02-02",
+      "canal": "FactTastic"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "en: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [
+    "ver luces como destellos",
+    "ver destellos de luz espiritualidad"
+   ],
+   "en": [
+    "seeing flashes of light when eyes are closed",
+    "why do i see flashes of light",
+    "seeing flashes of light"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "cerebro",
+   "encendiera",
+   "flash",
+   "light",
+   "made",
+   "parte",
+   "ruido",
+   "see",
+   "sound",
+   "sudden"
+  ]
+ },
+ "ysi277": {
+  "id": "ysi277",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si se te quedara la boca abierta después de bostezar?",
+   "en": "What if your jaw got stuck open after a yawn?"
+  },
+  "angulo": "luxacion de mandibula: el condilo salta por delante del tuberculo articular y los musculos lo bloquean",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "boca abierta despues de bostezar",
+    "resultados": 19,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   },
+   "en": {
+    "q": "jaw stuck open after yawning",
+    "resultados": 25,
+    "casi_iguales": 4,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Her Jaw Was STUCK Open, Here&#39;s Why! 😭🦷",
+      "vistas": 1903028,
+      "fecha": "2024-05-09",
+      "canal": "The Bentist"
+     },
+     {
+      "titulo": "Woman’s Jaw Stuck Wide Open After Yawning",
+      "vistas": 869657,
+      "fecha": "2024-05-10",
+      "canal": "Inside Edition"
+     },
+     {
+      "titulo": "Why Your Jaw Can Get Stuck Open After Yawning #whatif #animation #funny #facts",
+      "vistas": 28424,
+      "fecha": "2026-12-04",
+      "canal": "Earth Unmapped"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "en: 4 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [
+    "bostezar",
+    "bostezar mucho"
+   ],
+   "en": [
+    "jaw stuck open after yawning",
+    "jaw locked open after yawning",
+    "mouth stuck open after yawn",
+    "mouth gets stuck open when yawning"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "abierta",
+   "after",
+   "boca",
+   "bostezar",
+   "despu",
+   "got",
+   "jaw",
+   "open",
+   "quedara",
+   "stuck",
+   "yawn"
+  ]
+ },
+ "ysi278": {
+  "id": "ysi278",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si tosieras cada vez que te limpias el oído?",
+   "en": "What if you coughed every time you cleaned your ear?"
+  },
+  "angulo": "reflejo de Arnold: una rama del nervio vago llega al canal del oido y el bastoncillo dispara la tos",
+  "propios": [
+   {
+    "video": "YSI_EN/4rMCZDoNal4",
+    "titulo": "What if every flight changed the time on your watch? ⏱️",
+    "parecido": 0.4
+   },
+   {
+    "video": "YSI_EN/ejyiBiAxcHo",
+    "titulo": "What if your heart stopped every time you swallowed? 💓",
+    "parecido": 0.4
+   },
+   {
+    "video": "ysi209",
+    "titulo": "What if your heart stopped every time you swallowed? 💓",
+    "parecido": 0.4
+   },
+   {
+    "video": "ysi233",
+    "titulo": "What if every flight changed the time on your watch? ⏱️",
+    "parecido": 0.4
+   }
+  ],
+  "fuera": {
+   "es": {
+    "q": "toser al limpiarse el oido",
+    "resultados": 19,
+    "casi_iguales": 2,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "¿Por qué toses cuando te limpias el oído? #shorts",
+      "vistas": 1254,
+      "fecha": "2026-12-19",
+      "canal": "HumanizAIte"
+     },
+     {
+      "titulo": "👂 ¿Por qué te da TOS cuando te LIMPIAS los OÍDOS?",
+      "vistas": 76,
+      "fecha": "2026-12-18",
+      "canal": "Salud en un Minuto"
+     }
+    ]
+   },
+   "en": {
+    "q": "cough when cleaning ear",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "es": [
+    "tapón en el oído"
+   ],
+   "en": [
+    "cough when cleaning ears"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "cleaned",
+   "coughed",
+   "ear",
+   "every",
+   "limpia",
+   "oido",
+   "time",
+   "tosiera",
+   "vez"
+  ]
+ },
+ "ysi279": {
+  "id": "ysi279",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si te despertaras con una mano que no puedes levantar?",
+   "en": "What if you woke up with a hand you could not lift?"
+  },
+  "angulo": "paralisis del sabado noche: dormir con el brazo colgando aplasta el nervio radial contra el humero",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "despertar mano caida no levanta",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   },
+   "en": {
+    "q": "woke up cant lift hand",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "es": [
+    "rehabilitacion mano caida",
+    "descomprimir nervio radial",
+    "deslizamiento nervio radial",
+    "deslizamiento nervio cubital",
+    "deslizamiento nervio mediano"
+   ],
+   "en": [
+    "woke up with sore shoulder",
+    "woke up with shoulder pain can't lift arm",
+    "woke up with shoulder pain"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "despertara",
+   "hand",
+   "levantar",
+   "lift",
+   "mano",
+   "pued",
+   "woke"
+  ]
+ },
+ "ysi280": {
+  "id": "ysi280",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si te rugieran las tripas tan fuerte que lo oyera toda la clase?",
+   "en": "What if your stomach growled so loud the whole class heard it?"
+  },
+  "angulo": "el intestino vacio lanza cada hora una ola de limpieza que empuja aire y jugos (complejo motor migratorio)",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "tripas rugen en clase",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   },
+   "en": {
+    "q": "stomach growls in class",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "es": [
+    "tripas cuento",
+    "tripas rugiendo",
+    "tripas historia"
+   ],
+   "en": [
+    "stomach growls in class",
+    "pov your stomach growls in class",
+    "stomach growling in class asmr",
+    "girl stomach growling in class",
+    "when your stomach growls in class",
+    "stomach rumbling in class",
+    "stomach noises in class",
+    "hungry stomach growling in class",
+    "my stomach growling in class",
+    "when your stomach growls in class gacha life"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "clas",
+   "clase",
+   "fuerte",
+   "growled",
+   "heard",
+   "loud",
+   "oyera",
+   "rugieran",
+   "stomach",
+   "tan",
+   "tripa",
+   "whole"
+  ]
+ },
+ "ysi281": {
+  "id": "ysi281",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si oyeras tu propia respiración dentro de los oídos todo el día?",
+   "en": "What if you heard your own breathing inside your ears all day?"
+  },
+  "angulo": "trompa de Eustaquio que no se cierra: el aire de la nariz sube directo al oido medio",
+  "propios": [
+   {
+    "video": "YSI_ES/f6IubDQXmPQ",
+    "titulo": "¿Y si oyeras tu corazón dentro del oído todo el día? 👂",
+    "parecido": 0.67
+   },
+   {
+    "video": "YSI_ES/FAbplSKX5BU",
+    "titulo": "¿Y si oyeras tu corazón dentro del oído todo el día? 👂",
+    "parecido": 0.67
+   },
+   {
+    "video": "ysi167",
+    "titulo": "¿Y si oyeras tu corazón dentro del oído todo el día? 👂",
+    "parecido": 0.67
+   }
+  ],
+  "fuera": {},
+  "motivos": [
+   "casi igual a nuestro YSI_ES/f6IubDQXmPQ (0.67)"
+  ],
+  "veredicto": "repetido",
+  "firma": [
+   "all",
+   "breathing",
+   "dentro",
+   "ear",
+   "heard",
+   "inside",
+   "oido",
+   "own",
+   "oyera",
+   "propia",
+   "respiracion"
+  ]
+ },
+ "ysi282": {
+  "id": "ysi282",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si tocar una reja fría y templada a la vez te pareciera quemar?",
+   "en": "What if touching cool and warm bars together felt like burning?"
+  },
+  "angulo": "thermal grill illusion: warm and cool signals together unmask the pain pathway (Thunberg 1896)",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "reja fria y caliente quema ilusion",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   },
+   "en": {
+    "q": "thermal grill illusion feels burning",
+    "resultados": 25,
+    "casi_iguales": 1,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Warm + Cool Bars Can Feel Like Burning (It&#39;s an Illusion)",
+      "vistas": 712,
+      "fecha": "2026-12-19",
+      "canal": "Back Story"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "es": [
+    "agua fria y caliente sonido",
+    "fría y caliente"
+   ],
+   "en": [
+    "thermal grill illusion"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "bar",
+   "burning",
+   "cool",
+   "felt",
+   "fria",
+   "like",
+   "pareciera",
+   "quemar",
+   "reja",
+   "templada",
+   "tocar",
+   "together",
+   "touching",
+   "vez",
+   "warm"
+  ]
+ },
+ "ysi283": {
+  "id": "ysi283",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si se te moviera el párpado solo durante una semana?",
+   "en": "What if your eyelid twitched on its own for a whole week?"
+  },
+  "angulo": "myokymia: tired, over-caffeinated nerve ends of the eyelid muscle fire by themselves",
+  "propios": [
+   {
+    "video": "YSI_ES/kwOhqBGXwVY",
+    "titulo": "¿Y si comieras solo azúcar durante treinta días? 🍬",
+    "parecido": 0.4
+   }
+  ],
+  "fuera": {
+   "es": {
+    "q": "parpado se mueve solo una semana",
+    "resultados": 21,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   },
+   "en": {
+    "q": "eyelid twitching for a week",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "es": [
+    "movimiento en el parpado del ojo",
+    "porque mi parpado se mueve solo",
+    "porque se te mueve el parpado del ojo izquierdo",
+    "porque se mueven los parpados delos ojos"
+   ],
+   "en": [
+    "eyelid twitching for months"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "durante",
+   "eyelid",
+   "moviera",
+   "own",
+   "parpado",
+   "semana",
+   "solo",
+   "twitched",
+   "week",
+   "whole"
+  ]
+ },
+ "ysi284": {
+  "id": "ysi284",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si tu brazo flotara solo después de empujar una pared?",
+   "en": "What if your arm floated up by itself after you pushed on a wall?"
+  },
+  "angulo": "Kohnstamm phenomenon: the brain keeps the push command running after you stop",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "brazo sube solo despues de empujar",
+    "resultados": 23,
+    "casi_iguales": 7,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "¿Por Qué Tus Brazos Suben Solos Tras Empujar una Puerta?",
+      "vistas": 2254,
+      "fecha": "2026-10-15",
+      "canal": "La Máquina Humana"
+     },
+     {
+      "titulo": "¿Por qué tu brazo sube solo después de empujar una pared? 🎈",
+      "vistas": 2058,
+      "fecha": "2026-11-18",
+      "canal": "Una Hora Extra"
+     },
+     {
+      "titulo": "¿Por qué el brazo sube solo después de empujar? 🪶 #shorts",
+      "vistas": 1234,
+      "fecha": "2026-12-14",
+      "canal": "Sótano y Desván"
+     }
+    ]
+   },
+   "en": {
+    "q": "arm floats up after pushing wall",
+    "resultados": 25,
+    "casi_iguales": 1,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Why does your arm float up after you push a wall? 💪",
+      "vistas": 1071,
+      "fecha": "2026-11-30",
+      "canal": "Specs Lab"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "es: 7 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "en: 1 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [
+    "brazos de monitor",
+    "brazo de monitor doble",
+    "como salir del estancamiento en press banca"
+   ],
+   "en": [
+    "arm on the wall trick"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "after",
+   "arm",
+   "brazo",
+   "despu",
+   "empujar",
+   "floated",
+   "flotara",
+   "itself",
+   "pared",
+   "pushed",
+   "solo",
+   "wall"
+  ]
+ },
+ "ysi285": {
+  "id": "ysi285",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si la habitación diera vueltas cada vez que te tumbas en la cama?",
+   "en": "What if the room spun every time you lay down in bed?"
+  },
+  "angulo": "BPPV: tiny calcium crystals slip from the ear into the balance canal and keep the fluid moving",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "habitacion da vueltas al tumbarse",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   },
+   "en": {
+    "q": "room spins when lying down",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "es": [
+    "habitacion gris",
+    "habitacion 10m2",
+    "habitacion insonorizada locura"
+   ],
+   "en": [
+    "room spinning while lying down"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "bed",
+   "cama",
+   "diera",
+   "every",
+   "habitacion",
+   "lay",
+   "room",
+   "spun",
+   "time",
+   "tumba",
+   "vez",
+   "vuelta"
+  ]
+ },
+ "ysi286": {
+  "id": "ysi286",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si olieras a tostada quemada sin que haya ninguna?",
+   "en": "What if you smelled burnt toast that was not there?"
+  },
+  "angulo": "phantosmia: smell nerve cells misfire and the brain files the noise as a smell",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "oler a quemado sin que haya nada",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   },
+   "en": {
+    "q": "smell burnt toast that isnt there",
+    "resultados": 25,
+    "casi_iguales": 8,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "WHAT HAPPENS WHEN YOU SMELL BURNT TOAST..",
+      "vistas": 993463,
+      "fecha": "2024-05-03",
+      "canal": "Jenn Melon"
+     },
+     {
+      "titulo": "SMELLING BURNT TOAST? 🚨 It Might Be a WARNING!",
+      "vistas": 2497,
+      "fecha": "2025-03-02",
+      "canal": "Kryzola"
+     },
+     {
+      "titulo": "I smell burnt toast!",
+      "vistas": 994,
+      "fecha": "2024-05-28",
+      "canal": "Burp meister"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "en: 8 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [
+    "olor a quemado",
+    "que significa oler a quemado",
+    "significado de oler a quemado"
+   ],
+   "en": [
+    "what does it mean when you smell burnt toast",
+    "i can smell burnt toast",
+    "smell burnt toast"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "burnt",
+   "haya",
+   "ninguna",
+   "oliera",
+   "quemada",
+   "smelled",
+   "toast",
+   "tostada"
+  ]
+ },
+ "ysi287": {
+  "id": "ysi287",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si no pudieras parar de estornudar durante casi tres años?",
+   "en": "What if you could not stop sneezing for almost three years?"
+  },
+  "angulo": "Donna Griffiths 1981-1983: 977 days of sneezing; the sneeze reflex loop got stuck on",
+  "propios": [
+   {
+    "video": "YSI_ES/b2AvuaZU3IM",
+    "titulo": "¿Y si estornudaras sin parar durante dos años y medio? 🤧",
+    "parecido": 0.46
+   },
+   {
+    "video": "ysi134",
+    "titulo": "¿Y si estornudaras sin parar durante dos años y medio? 🤧",
+    "parecido": 0.46
+   }
+  ],
+  "fuera": {
+   "es": {
+    "q": "estornudar casi tres años sin parar",
+    "resultados": 18,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   },
+   "en": {
+    "q": "sneezing for 977 days",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "es": [
+    "estornudos internos perros",
+    "estornudos perros"
+   ],
+   "en": [
+    "sneezing for 977 days captive",
+    "sneezing for 977 days"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "almost",
+   "ano",
+   "casi",
+   "durante",
+   "estornudar",
+   "parar",
+   "pudiera",
+   "sneezing",
+   "stop",
+   "three",
+   "tre",
+   "year"
+  ]
+ },
+ "ysi288": {
+  "id": "ysi288",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si oyeras tu nombre en una sala llena de ruido sin estar escuchando?",
+   "en": "What if you heard your name across a noisy room without listening?"
+  },
+  "angulo": "el cerebro vigila tu nombre aunque no prestes atencion (efecto fiesta)",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "oir tu nombre entre el ruido efecto fiesta",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   },
+   "en": {
+    "q": "hear your name in a noisy room without listening",
+    "resultados": 25,
+    "casi_iguales": 11,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Heard your name in a noisy room? You weren&#39;t even listening (cocktail party effect)",
+      "vistas": 1163,
+      "fecha": "2026-11-18",
+      "canal": "Qalevia | Mind & Manifestation"
+     },
+     {
+      "titulo": "Why You Hear Your Name in a Noisy Room #shorts",
+      "vistas": 1117,
+      "fecha": "2026-12-18",
+      "canal": "Story_Voss"
+     },
+     {
+      "titulo": "Why do you hear your NAME across a noisy room? 👂 #shorts",
+      "vistas": 1045,
+      "fecha": "2026-12-19",
+      "canal": "Fun Fact's Fictions"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano",
+   "en: 11 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [
+    "sonido como si estuvieras en una fiesta"
+   ],
+   "en": [
+    "i can only hear your name",
+    "i hear sounds in the hallway"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "acros",
+   "escuchando",
+   "estar",
+   "heard",
+   "listening",
+   "llena",
+   "name",
+   "noisy",
+   "nombre",
+   "oyera",
+   "room",
+   "ruido",
+   "sala",
+   "without"
+  ]
+ },
+ "ysi289": {
+  "id": "ysi289",
+  "fecha": "2026-12-20",
+  "titulo": "¿Y si un calambre en el gemelo te despertara de madrugada?",
+  "angulo": "el musculo se queda encendido por un nervio cansado, dibujado por dentro",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "calambre gemelo de noche por que pasa",
+    "resultados": 20,
+    "casi_iguales": 3,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "¿Por qué te da un calambre en el gemelo por la noche?",
+      "vistas": 1884,
+      "fecha": "2026-10-22",
+      "canal": "Doctor Clawd"
+     },
+     {
+      "titulo": "¿Por qué da CALAMBRE en el gemelo de noche? 🦵",
+      "vistas": 1558,
+      "fecha": "2026-11-29",
+      "canal": "Mr Fitness y Salud"
+     },
+     {
+      "titulo": "¿Por qué te da un CALAMBRE en el GEMELO por la NOCHE?",
+      "vistas": 1283,
+      "fecha": "2026-12-14",
+      "canal": "Escenario Hipotético"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "es: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "es": [
+    "calambre gemelo durmiendo",
+    "calambre en la pantorrilla durmiendo",
+    "calambre gemelo"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "calambre",
+   "despertara",
+   "gemelo",
+   "madrugada"
+  ]
+ },
+ "ysi290": {
+  "id": "ysi290",
+  "fecha": "2026-12-20",
+  "titulo": "¿Y si se te durmieran los dedos cada vez que usas el móvil en la cama?",
+  "angulo": "codo doblado aprieta el nervio cubital: el codo de movil",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "dedos dormidos movil codo doblado",
+    "resultados": 21,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
+   "falta el titulo en en: sin el no se comprueba el otro canal"
+  ],
+  "autocompletar": {
+   "es": [
+    "dedos dormidos de la mano derecha",
+    "dedo dormido de la mano",
+    "dedos adormecidos mano derecha"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "cama",
+   "dedo",
+   "durmieran",
+   "movil",
+   "usa",
+   "vez"
+  ]
+ },
+ "ysi291": {
+  "id": "ysi291",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si buscaras tus gafas por toda la casa llevándolas puestas?",
+   "en": "What if you searched the whole house for glasses you were wearing?"
+  },
+  "angulo": "el cerebro deja de notar lo que no cambia y la busqueda falla",
+  "propios": [],
+  "fuera": {
+   "es": null,
+   "en": null
+  },
+  "motivos": [
+   "busqueda es fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=buscar+las+gafas+llevando",
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=searching+for+glasses+you",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "buscara",
+   "casa",
+   "gafa",
+   "glass",
+   "house",
+   "llevandola",
+   "puesta",
+   "searched",
+   "wearing",
+   "whole"
+  ]
+ },
+ "ysi292": {
+  "id": "ysi292",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si te mordieras la lengua dormido todas las noches?",
+   "en": "What if you bit your tongue in your sleep every night?"
+  },
+  "angulo": "mandibula que se mueve sola en el sueño y la lengua en medio",
+  "propios": [
+   {
+    "video": "YSI_EN/sV2VLboTvNo",
+    "titulo": "Why is every day a tiny bit longer than it used to be? 🌍",
+    "parecido": 0.4
+   },
+   {
+    "video": "ysi123",
+    "titulo": "Why is every day a tiny bit longer than it used to be? 🌍",
+    "parecido": 0.4
+   }
+  ],
+  "fuera": {
+   "es": null,
+   "en": null
+  },
+  "motivos": [
+   "busqueda es fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=morderse+la+lengua+dormid",
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=biting+tongue+in+sleep+wh",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "bit",
+   "dormido",
+   "every",
+   "lengua",
+   "mordiera",
+   "night",
+   "noch",
+   "sleep",
+   "tongue"
+  ]
+ },
+ "ysi293": {
+  "id": "ysi293",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si te dormías tres segundos en clase sin darte cuenta?",
+   "en": "What if you fell asleep for three seconds in class without noticing?"
+  },
+  "angulo": "microsueño: zonas del cerebro se apagan con los ojos abiertos",
+  "propios": [],
+  "fuera": {
+   "es": null,
+   "en": null
+  },
+  "motivos": [
+   "busqueda es fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=microsue%C3%B1o+en+clase+",
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=microsleep+in+class+eyes+",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "asleep",
+   "clas",
+   "clase",
+   "cuenta",
+   "darte",
+   "dormia",
+   "fell",
+   "noticing",
+   "second",
+   "segundo",
+   "three",
+   "tre",
+   "without"
+  ]
+ },
+ "ysi294": {
+  "id": "ysi294",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si se te escapara un gallo en mitad de una exposición?",
+   "en": "What if your voice cracked in the middle of a class presentation?"
+  },
+  "angulo": "las cuerdas vocales cambian de modo de golpe",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "gallo en la voz por que pasa",
+    "resultados": 21,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   },
+   "en": null
+  },
+  "motivos": [
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=why+does+your+voice+crack",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "autocompletar": {
+   "es": [
+    "gallo en la voz"
+   ]
+  },
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "clas",
+   "cracked",
+   "escapara",
+   "exposicion",
+   "gallo",
+   "middle",
+   "mitad",
+   "presentation",
+   "voice"
+  ]
+ },
+ "ysi295": {
+  "id": "ysi295",
+  "fecha": "2026-12-20",
+  "titulo": "¿Y si el hueso de la risa te dejara la mano sin fuerza un minuto?",
+  "angulo": "golpe en el nervio cubital, no en un hueso",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "golpe en el codo hueso de la risa por que duele",
+    "resultados": 18,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
+   "falta el titulo en en: sin el no se comprueba el otro canal"
+  ],
+  "autocompletar": {
+   "es": [
+    "como curar un golpe en el codo"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "dejara",
+   "fuerza",
+   "hueso",
+   "mano",
+   "minuto",
+   "risa"
+  ]
+ },
+ "ysi296": {
+  "id": "ysi296",
+  "fecha": "2026-12-20",
+  "titulo": "What if your voice cracked in the middle of a class presentation?",
+  "angulo": "vocal cords flip between two modes under stress",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "why does your voice crack",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
+   "falta el titulo en es: sin el no se comprueba el otro canal"
+  ],
+  "autocompletar": {
+   "en": [
+    "why does your voice crack",
+    "why does your voice crack during puberty",
+    "why does my voice crack when i sing",
+    "why does my voice crack when i talk",
+    "why does my voice crack",
+    "why does my voice crack so much",
+    "why are your voice cracking coryxkenshin",
+    "why your voice cracks"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "clas",
+   "cracked",
+   "middle",
+   "presentation",
+   "voice"
+  ]
+ },
+ "ysi297": {
+  "id": "ysi297",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si te despertaras de golpe cada noche sintiendo que caes?",
+   "en": "What if you jolted awake every night feeling like you fell off a cliff?"
+  },
+  "angulo": "hypnic jerk: the brain misreads relaxing muscles as falling",
+  "propios": [],
+  "fuera": {
+   "es": null,
+   "en": null
+  },
+  "motivos": [
+   "busqueda es fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=sacudida+al+dormirse+sens",
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=why+do+you+jerk+awake+fal",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "awake",
+   "cae",
+   "cliff",
+   "despertara",
+   "every",
+   "feeling",
+   "fell",
+   "golpe",
+   "jolted",
+   "like",
+   "night",
+   "noche",
+   "off",
+   "sintiendo"
+  ]
+ },
+ "ysi298": {
+  "id": "ysi298",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si cada granizado te diera un dolor detrás de los ojos?",
+   "en": "What if every slushie gave you a headache behind your eyes for a minute?"
+  },
+  "angulo": "cold palate, a widening artery, and referred pain",
+  "propios": [],
+  "fuera": {
+   "es": null,
+   "en": null
+  },
+  "motivos": [
+   "busqueda es fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=dolor+de+cabeza+por+grani",
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=brain+freeze+why+slushie+",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "behind",
+   "detra",
+   "diera",
+   "dolor",
+   "every",
+   "eye",
+   "gave",
+   "granizado",
+   "headache",
+   "minute",
+   "ojo",
+   "slushie"
+  ]
+ },
+ "ysi299": {
+  "id": "ysi299",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si tus dedos se arrugaran en el baño porque tus nervios lo ordenan?",
+   "en": "What if your fingers wrinkled in the bath because your nerves told them to?"
+  },
+  "angulo": "prune fingers are a nerve reflex, not water soaking in",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "por que se arrugan los dedos en el agua nervios",
+    "resultados": 24,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   },
+   "en": null
+  },
+  "motivos": [
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=why+do+fingers+wrinkle+in",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "autocompletar": {
+   "es": [
+    "porque se te arrugan los dedos en el agua"
+   ]
+  },
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "arrugaran",
+   "bano",
+   "bath",
+   "because",
+   "dedo",
+   "finger",
+   "nerv",
+   "nervio",
+   "ordenan",
+   "porque",
+   "them",
+   "told",
+   "wrinkled"
+  ]
+ },
+ "ysi300": {
+  "id": "ysi300",
+  "fecha": "2026-12-20",
+  "titulo": "What if hitting your funny bone left your hand tingling for a whole minute?",
+  "angulo": "it's the ulnar nerve right under the skin, not a bone",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "why does hitting your funny bone hurt",
+    "resultados": 25,
+    "casi_iguales": 3,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Why Hitting Your Funny Bone Hurts 😬",
+      "vistas": 8595361,
+      "fecha": "2025-07-05",
+      "canal": "Zack D. Films"
+     },
+     {
+      "titulo": "Why Does Hitting Your Funny Bone Hurt?",
+      "vistas": 1194,
+      "fecha": "2026-11-08",
+      "canal": "Dave Wonders Why"
+     },
+     {
+      "titulo": "Why Does Hitting Your Funny Bone Hurt?",
+      "vistas": 234,
+      "fecha": "2026-12-12",
+      "canal": "The Inside Story"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "en: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "en": [
+    "why does hitting your funny bone hurt so much"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "bone",
+   "funny",
+   "hand",
+   "hitting",
+   "left",
+   "minute",
+   "tingling",
+   "whole"
+  ]
+ },
+ "ysi301": {
+  "id": "ysi301",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si un calambre en la pierna te despertara gritando de noche?",
+   "en": "What if your leg cramped so hard at night it woke you up screaming?"
+  },
+  "angulo": "a tired nerve keeps the calf muscle switched on",
+  "propios": [],
+  "fuera": {
+   "es": null,
+   "en": null
+  },
+  "motivos": [
+   "busqueda es fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=calambre+en+la+pierna+de+",
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=why+do+night+leg+cramps+h",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "calambre",
+   "cramped",
+   "despertara",
+   "gritando",
+   "hard",
+   "leg",
+   "night",
+   "noche",
+   "pierna",
+   "screaming",
+   "woke"
+  ]
+ },
+ "ysi302": {
+  "id": "ysi302",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si olvidaras a qué entraste cada vez que cruzas una puerta?",
+   "en": "What if you forgot why you walked into a room every single time?"
+  },
+  "angulo": "doorways split memories into separate events",
+  "propios": [
+   {
+    "video": "ysi285",
+    "titulo": "What if the room spun every time you lay down in bed? 😵‍💫",
+    "parecido": 0.5
+   }
+  ],
+  "fuera": {
+   "es": null,
+   "en": null
+  },
+  "motivos": [
+   "busqueda es fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=olvidar+a+que+entraste+en",
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=why+do+you+forget+why+you",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "cruza",
+   "entraste",
+   "every",
+   "forgot",
+   "olvidara",
+   "puerta",
+   "room",
+   "single",
+   "time",
+   "vez",
+   "walked"
+  ]
+ },
+ "ysi303": {
+  "id": "ysi303",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si tu párpado subiera solo cada vez que masticas chicle?",
+   "en": "What if your eyelid lifted every time you chewed gum?"
+  },
+  "angulo": "síndrome de Marcus Gunn: dos nervios cruzados desde que naces",
+  "propios": [],
+  "fuera": {
+   "es": null,
+   "en": null
+  },
+  "motivos": [
+   "busqueda es fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=parpado+se+levanta+al+mas",
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=eyelid+lifts+when+chewing",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "chewed",
+   "chicle",
+   "every",
+   "eyelid",
+   "gum",
+   "lifted",
+   "mastica",
+   "parpado",
+   "solo",
+   "subiera",
+   "time",
+   "vez"
+  ]
+ },
+ "ysi304": {
+  "id": "ysi304",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si te salieran ronchas cada vez que sales de la ducha al frío?",
+   "en": "What if you broke out in hives every time you left a warm shower?"
+  },
+  "angulo": "urticaria por frío: la piel suelta histamina con el cambio de temperatura",
+  "propios": [],
+  "fuera": {
+   "es": null,
+   "en": null
+  },
+  "motivos": [
+   "busqueda es fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=urticaria+por+frio+al+sal",
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=cold+urticaria+hives+afte",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "broke",
+   "ducha",
+   "every",
+   "frio",
+   "hiv",
+   "left",
+   "roncha",
+   "sal",
+   "salieran",
+   "shower",
+   "time",
+   "vez",
+   "warm"
+  ]
+ },
+ "ysi305": {
+  "id": "ysi305",
+  "fecha": "2026-12-20",
+  "titulo": "¿Y si la piña te dejara la boca dormida y picando?",
+  "angulo": "la piña lleva una enzima que digiere tu propia boca mientras la comes",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "por que pica la boca al comer piña bromelina",
+    "resultados": 25,
+    "casi_iguales": 2,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "¿Por qué la PIÑA te pica en la boca? 🍍",
+      "vistas": 1281,
+      "fecha": "2026-11-28",
+      "canal": "El Porqué de Todo"
+     },
+     {
+      "titulo": "¿Por qué la piña pica en la boca?",
+      "vistas": 1069,
+      "fecha": "2026-12-13",
+      "canal": "Cuchara Curiosa"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
+   "falta el titulo en en: sin el no se comprueba el otro canal"
+  ],
+  "autocompletar": {
+   "es": [
+    "porque cuando como piña me pica la boca",
+    "porque pica la lengua cuando comes piña",
+    "que hacer cuando comes piña y te pica la lengua"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "boca",
+   "dejara",
+   "dormida",
+   "picando",
+   "pina"
+  ]
+ },
+ "ysi306": {
+  "id": "ysi306",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si al despertarte con fiebre tu cuarto pareciera diminuto?",
+   "en": "What if your bedroom looked tiny when you woke up with a fever?"
+  },
+  "angulo": "síndrome de Alicia: el cerebro calcula mal los tamaños",
+  "propios": [],
+  "fuera": {
+   "es": null,
+   "en": null
+  },
+  "motivos": [
+   "busqueda es fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=sindrome+de+alicia+en+el+",
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=alice+in+wonderland+syndr",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "bedroom",
+   "cuarto",
+   "despertarte",
+   "diminuto",
+   "fever",
+   "fiebre",
+   "looked",
+   "pareciera",
+   "tiny",
+   "woke"
+  ]
+ },
+ "ysi307": {
+  "id": "ysi307",
+  "fecha": "2026-12-20",
+  "titulo": "¿Y si oyeras tu propia voz retumbar dentro de la cabeza?",
+  "angulo": "trompa de Eustaquio que se queda abierta: autofonía",
+  "propios": [
+   {
+    "video": "ysi263",
+    "titulo": "¿Y si oyeras una explosión dentro de tu cabeza al quedarte dormido? 💥",
+    "parecido": 0.5
+   },
+   {
+    "video": "YSI_ES/f6IubDQXmPQ",
+    "titulo": "¿Y si oyeras tu corazón dentro del oído todo el día? 👂",
+    "parecido": 0.4
+   },
+   {
+    "video": "YSI_ES/FAbplSKX5BU",
+    "titulo": "¿Y si oyeras tu corazón dentro del oído todo el día? 👂",
+    "parecido": 0.4
+   },
+   {
+    "video": "ysi167",
+    "titulo": "¿Y si oyeras tu corazón dentro del oído todo el día? 👂",
+    "parecido": 0.4
+   }
+  ],
+  "fuera": {
+   "es": {
+    "q": "oir tu propia voz retumbar trompa de eustaquio abierta",
+    "resultados": 0,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
+   "falta el titulo en en: sin el no se comprueba el otro canal"
+  ],
+  "autocompletar": {
+   "es": [
+    "oido trompa de eustaquio",
+    "trompa de eustaquio tapada"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "cabeza",
+   "dentro",
+   "oyera",
+   "propia",
+   "retumbar",
+   "voz"
+  ]
+ },
+ "ysi308": {
+  "id": "ysi308",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si todo te supiera a metal durante días después de comer piñones?",
+   "en": "What if everything tasted like metal for days after eating pine nuts?"
+  },
+  "angulo": "síndrome de la boca de piñón: un sabor amargo que tarda en salir",
+  "propios": [],
+  "fuera": {
+   "es": null,
+   "en": null
+  },
+  "motivos": [
+   "busqueda es fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=sabor+a+metal+despues+de+",
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=pine+mouth+metallic+taste",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "after",
+   "comer",
+   "despu",
+   "durante",
+   "eating",
+   "everything",
+   "like",
+   "metal",
+   "nut",
+   "pine",
+   "pinon",
+   "supiera",
+   "tasted"
+  ]
+ },
+ "ysi309": {
+  "id": "ysi309",
+  "fecha": "2026-12-20",
+  "titulo": "¿Y si un zumo de lima al sol te dejara ampollas en la mano?",
+  "angulo": "fitofotodermatitis: la lima vuelve la piel sensible a la luz",
+  "propios": [],
+  "fuera": {
+   "es": null
+  },
+  "motivos": [
+   "busqueda es fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=ampollas+por+lima+y+sol+f",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)",
+   "falta el titulo en en: sin el no se comprueba el otro canal"
+  ],
+  "veredicto": "cubierto",
+  "parcial": true,
+  "firma": [
+   "ampolla",
+   "dejara",
+   "lima",
+   "mano",
+   "sol",
+   "zumo"
+  ]
+ },
+ "ysi310": {
+  "id": "ysi310",
+  "fecha": "2026-12-20",
+  "titulo": "¿Y si tu pis saliera rosa después de comer remolacha?",
+  "angulo": "beeturia: solo a algunos les pasa y depende del estómago",
+  "propios": [],
+  "fuera": {
+   "es": {
+    "q": "orina rosa despues de comer remolacha",
+    "resultados": 25,
+    "casi_iguales": 2,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "¿ORINAS ROSA DESPUÉS DE COMER BETABEL/ REMOLACHA? #betabel #remolacha #beetroot #orina #intestino",
+      "vistas": 2468,
+      "fecha": "2024-02-05",
+      "canal": "Dra. Marisela Granito"
+     },
+     {
+      "titulo": "¿Pis rosa después de comer remolacha? Por qué pasa 💗 #shorts",
+      "vistas": 997,
+      "fecha": "2026-12-08",
+      "canal": "Ponyatno"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera",
+   "falta el titulo en en: sin el no se comprueba el otro canal"
+  ],
+  "autocompletar": {
+   "es": []
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "comer",
+   "despu",
+   "pis",
+   "remolacha",
+   "rosa",
+   "saliera"
+  ]
+ },
+ "ysi311": {
+  "id": "ysi311",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si tu brazo flotara solo después de empujar una pared?",
+   "en": "What if your arm floated up on its own after you pushed against a wall?"
+  },
+  "angulo": "Kohnstamm phenomenon: the muscle keeps getting the push signal",
+  "propios": [],
+  "fuera": {
+   "es": null,
+   "en": null
+  },
+  "motivos": [
+   "busqueda es fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=brazo+flota+solo+despues+",
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=arm+floats+up+after+pushi",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "after",
+   "against",
+   "arm",
+   "brazo",
+   "despu",
+   "empujar",
+   "floated",
+   "flotara",
+   "own",
+   "pared",
+   "pushed",
+   "solo",
+   "wall"
+  ]
+ },
+ "ysi312": {
+  "id": "ysi312",
+  "fecha": "2026-12-20",
+  "titulo": "What if you could hear your own eyeballs moving?",
+  "angulo": "a missing sliver of bone over the inner ear turns it into a microphone",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "hear your eyeballs move superior canal dehiscence",
+    "resultados": 25,
+    "casi_iguales": 9,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "Man Hears His Eyeball Moving",
+      "vistas": 3013,
+      "fecha": "2011-08-30",
+      "canal": "InsidersHealth"
+     },
+     {
+      "titulo": "What If You Could HEAR Your Eyeballs Move? 👀 #shorts",
+      "vistas": 1409,
+      "fecha": "2026-11-06",
+      "canal": "Press X To Know"
+     },
+     {
+      "titulo": "Why you can hear your own eyeballs in your ear #medical #anatomy #hearing",
+      "vistas": 1020,
+      "fecha": "2026-11-21",
+      "canal": "Little Big Medicine"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "en: 9 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "en": [
+    "hear your eyeballs move superior canal dehiscence",
+    "hear your eyeballs move superior canal dehiscence syndrome",
+    "hear your eyeballs move superior canal dehiscence surgery"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "eyeball",
+   "hear",
+   "moving",
+   "own"
+  ]
+ },
+ "ysi313": {
+  "id": "ysi313",
+  "fecha": "2026-12-20",
+  "titulo": "What if writing on your skin with a fingernail left raised letters?",
+  "angulo": "dermatographism: scratches release histamine in a line",
+  "propios": [],
+  "fuera": {
+   "en": null
+  },
+  "motivos": [
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=skin+writing+raised+welts",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)",
+   "falta el titulo en es: sin el no se comprueba el otro canal"
+  ],
+  "veredicto": "cubierto",
+  "parcial": true,
+  "firma": [
+   "fingernail",
+   "left",
+   "letter",
+   "raised",
+   "skin",
+   "writing"
+  ]
+ },
+ "ysi314": {
+  "id": "ysi314",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si rascarte la pierna te diera picor en la espalda?",
+   "en": "What if scratching your leg made a spot on your back itch?"
+  },
+  "angulo": "referred itch: the spinal cord mixes up two addresses",
+  "propios": [],
+  "fuera": {
+   "es": null,
+   "en": null
+  },
+  "motivos": [
+   "busqueda es fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=rascarse+un+sitio+y+pica+",
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=scratching+one+spot+itche",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "back",
+   "diera",
+   "espalda",
+   "itch",
+   "leg",
+   "made",
+   "picor",
+   "pierna",
+   "rascarte",
+   "scratching",
+   "spot"
+  ]
+ },
+ "ysi315": {
+  "id": "ysi315",
+  "fecha": "2026-12-20",
+  "titulo": {
+   "es": "¿Y si te dolieran las muelas cada vez que despega un avión?",
+   "en": "What if your teeth hurt every time a plane took off?"
+  },
+  "angulo": "trapped air under a filling grows as cabin pressure drops",
+  "propios": [],
+  "fuera": {
+   "es": null,
+   "en": null
+  },
+  "motivos": [
+   "busqueda es fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=dolor+de+muelas+en+el+avi",
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=tooth+pain+on+airplane+ba",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "avion",
+   "despega",
+   "dolieran",
+   "every",
+   "hurt",
+   "muela",
+   "off",
+   "plane",
+   "teeth",
+   "time",
+   "took",
+   "vez"
+  ]
+ },
+ "ysi316": {
+  "id": "ysi316",
+  "fecha": "2026-12-20",
+  "titulo": "What if taking your ponytail out made your whole scalp ache?",
+  "angulo": "hair follicle nerves stay switched on after hours of pulling",
+  "propios": [],
+  "fuera": {
+   "en": null
+  },
+  "motivos": [
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=why+does+your+scalp+hurt+",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)",
+   "falta el titulo en es: sin el no se comprueba el otro canal"
+  ],
+  "veredicto": "cubierto",
+  "parcial": true,
+  "firma": [
+   "ache",
+   "made",
+   "ponytail",
+   "scalp",
+   "taking",
+   "whole"
+  ]
+ },
+ "ysi317": {
+  "id": "ysi317",
+  "fecha": "2026-12-20",
+  "titulo": "What if your cheek sweated every time you smelled food?",
+  "angulo": "Frey syndrome: saliva nerves rewired to sweat glands",
+  "propios": [],
+  "fuera": {
+   "en": null
+  },
+  "motivos": [
+   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=cheek+sweating+when+eatin",
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)",
+   "falta el titulo en es: sin el no se comprueba el otro canal"
+  ],
+  "veredicto": "cubierto",
+  "parcial": true,
+  "firma": [
+   "cheek",
+   "every",
+   "food",
+   "smelled",
+   "sweated",
+   "time"
+  ]
+ },
+ "ep098": {
+  "id": "ep098",
+  "fecha": "2026-12-22",
+  "titulo": "Day 75 of 100 to become a millionaire: a TOY ASSEMBLER who throws away the instructions 🧸",
+  "angulo": "builds every kid's present on Christmas with no instructions and always has one screw left",
+  "propios": [
+   {
+    "video": "TONI_EN/bzpTrB2bttQ",
+    "titulo": "Day 62 of 100 to become a millionaire: a professional QUEUE STANDER outside the toy store 🧸",
+    "parecido": 0.42
+   },
+   {
+    "video": "ep079",
+    "titulo": "Day 62 of 100 to become a millionaire: a professional QUEUE STANDER outside the toy store 🧸",
+    "parecido": 0.42
+   },
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.4
+   },
+   {
+    "video": "TONI_EN/m6JbAo-FT-4",
+    "titulo": "Day 21 of 100 to become a millionaire: a GYM with no weights 🏋️",
+    "parecido": 0.4
+   },
+   {
+    "video": "TONI_EN/9cMlFFTpmhA",
+    "titulo": "Day 20 of 100 to become a millionaire: his SNORES as ASMR 😴",
+    "parecido": 0.4
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "assembling christmas toys funny",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "christmas toys christmas toys",
+    "christmas toys for kids",
+    "assembled toys",
+    "christmas toy shop"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "75",
+   "assembler",
+   "away",
+   "become",
+   "instruction",
+   "millionaire",
+   "throw",
+   "toy"
+  ]
+ },
+ "ep099": {
+  "id": "ep099",
+  "fecha": "2026-12-22",
+  "titulo": "Day 76 of 100 to become a millionaire: a RESTAURANT that only serves CHRISTMAS LEFTOVERS 🍗",
+  "angulo": "buys the whole street's leftovers and sells each neighbor their own dinner back",
+  "propios": [
+   {
+    "video": "TONI_EN/xhfG5Jn8xo0",
+    "titulo": "Day 11 of 100 to become a millionaire: a RESTAURANT 🍝 #shorts",
+    "parecido": 0.53
+   },
+   {
+    "video": "TONI_EN/siQHQjdznSc",
+    "titulo": "Day 72 of 100 to become a millionaire: wrapping CARS as Christmas presents 🎀",
+    "parecido": 0.47
+   },
+   {
+    "video": "TONI_EN/73u-PB9wdiQ",
+    "titulo": "Day 61 of 100 to become a millionaire: a CHRISTMAS TREE delivery on a bicycle 🎄",
+    "parecido": 0.47
+   },
+   {
+    "video": "TONI_EN/wEV3XdN6Dl0",
+    "titulo": "Day 35 of 100 to become a millionaire: a PET DETECTIVE (the only lost pet is his) 🐈",
+    "parecido": 0.47
+   },
+   {
+    "video": "ep067",
+    "titulo": "Day 50 of 100 to become a millionaire: RENT-A-GRANDSON for Christmas dinner 🦃",
+    "parecido": 0.47
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "christmas leftovers funny",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "christmas leftovers",
+    "christmas family dinner",
+    "christmas puns",
+    "christmas vine",
+    "christmas laughing"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "76",
+   "become",
+   "christma",
+   "leftover",
+   "millionaire",
+   "only",
+   "restaurant",
+   "serv"
+  ]
+ },
+ "ep100": {
+  "id": "ep100",
+  "fecha": "2026-12-22",
+  "titulo": "Day 78 of 100 to become a millionaire: a MOTIVATIONAL SPEAKER with stage fright 🎤",
+  "angulo": "faints on stage and gets a standing ovation for authenticity",
+  "propios": [
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/m6JbAo-FT-4",
+    "titulo": "Day 21 of 100 to become a millionaire: a GYM with no weights 🏋️",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/9cMlFFTpmhA",
+    "titulo": "Day 20 of 100 to become a millionaire: his SNORES as ASMR 😴",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/3w_P336AlDI",
+    "titulo": "Day 15 of 100 to become a millionaire: BABYSITTING 👶 #shorts",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/xhfG5Jn8xo0",
+    "titulo": "Day 11 of 100 to become a millionaire: a RESTAURANT 🍝 #shorts",
+    "parecido": 0.43
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "motivational speaker funny",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "motivational speaker funny",
+    "motivational speaker funny video",
+    "motivational speaker funny animation",
+    "indian motivational speaker funny",
+    "african motivational speaker funny",
+    "me as motivational speaker funny",
+    "motivational speaker comedy"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "78",
+   "become",
+   "fright",
+   "millionaire",
+   "motivational",
+   "speaker",
+   "stage"
+  ]
+ },
+ "ep101": {
+  "id": "ep101",
+  "fecha": "2026-12-22",
+  "titulo": "Day 79 of 100 to become a millionaire: a MATTRESS TESTER who won't wake up 🛏️",
+  "angulo": "paid to nap in a shop window, gets sold with the bed",
+  "propios": [
+   {
+    "video": "TONI_EN/-VwDhePYW2Q",
+    "titulo": "Day 60 of 100 to become a millionaire: TASTE TESTER for the bakery 🥐",
+    "parecido": 0.53
+   },
+   {
+    "video": "ep077",
+    "titulo": "Day 60 of 100 to become a millionaire: TASTE TESTER for the bakery 🥐",
+    "parecido": 0.53
+   },
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/m6JbAo-FT-4",
+    "titulo": "Day 21 of 100 to become a millionaire: a GYM with no weights 🏋️",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/9cMlFFTpmhA",
+    "titulo": "Day 20 of 100 to become a millionaire: his SNORES as ASMR 😴",
+    "parecido": 0.43
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "mattress tester job funny",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "mattress tester job",
+    "mattress checking funny video"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "79",
+   "become",
+   "mattres",
+   "millionaire",
+   "tester",
+   "wake",
+   "won"
+  ]
+ },
+ "ep102": {
+  "id": "ep102",
+  "fecha": "2026-12-22",
+  "titulo": "Day 80 of 100 to become a millionaire: a MOVIE EXTRA who ruins every scene 🎬",
+  "angulo": "plays a dead body with the hiccups",
+  "propios": [
+   {
+    "video": "TONI_EN/EssqgUT0e44",
+    "titulo": "Day 51 of 100 to become a millionaire: a SECRET SANTA where he is every Santa 🎅",
+    "parecido": 0.47
+   },
+   {
+    "video": "ep068",
+    "titulo": "Day 51 of 100 to become a millionaire: a SECRET SANTA where he is every Santa 🎅",
+    "parecido": 0.47
+   },
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.4
+   },
+   {
+    "video": "TONI_EN/m6JbAo-FT-4",
+    "titulo": "Day 21 of 100 to become a millionaire: a GYM with no weights 🏋️",
+    "parecido": 0.4
+   },
+   {
+    "video": "TONI_EN/9cMlFFTpmhA",
+    "titulo": "Day 20 of 100 to become a millionaire: his SNORES as ASMR 😴",
+    "parecido": 0.4
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "movie extra ruins scene funny",
+    "resultados": 25,
+    "casi_iguales": 1,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "When Movie Extras RUIN the Scene! 😡",
+      "vistas": 44637,
+      "fecha": "2022-07-26",
+      "canal": "JustKiddingNews"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": []
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "80",
+   "become",
+   "every",
+   "extra",
+   "millionaire",
+   "movie",
+   "ruin",
+   "scene"
+  ]
+ },
+ "ep103": {
+  "id": "ep103",
+  "fecha": "2026-12-22",
+  "titulo": "Day 81 of 100 to become a millionaire: a WEATHERMAN with no forecast, just a window 🌦️",
+  "angulo": "predicts the weather by looking out of the window ten seconds before",
+  "propios": [
+   {
+    "video": "TONI_EN/Sc8-NbTV-kA",
+    "titulo": "Day 46 of 100 to become a millionaire: a RADIO STATION from his window 📻",
+    "parecido": 0.57
+   },
+   {
+    "video": "ep061",
+    "titulo": "Day 46 of 100 to become a millionaire: a RADIO STATION from his window 📻",
+    "parecido": 0.57
+   },
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.46
+   },
+   {
+    "video": "TONI_EN/m6JbAo-FT-4",
+    "titulo": "Day 21 of 100 to become a millionaire: a GYM with no weights 🏋️",
+    "parecido": 0.46
+   },
+   {
+    "video": "TONI_EN/9cMlFFTpmhA",
+    "titulo": "Day 20 of 100 to become a millionaire: his SNORES as ASMR 😴",
+    "parecido": 0.46
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "weatherman funny",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "weatherman funny moments",
+    "weatherman funny",
+    "weatherman funny clip",
+    "weatherman funny forecast",
+    "weatherman snow funny",
+    "weatherman in hurricane funny",
+    "funny weatherman videos",
+    "funny weatherman laughing",
+    "irish weatherman funny",
+    "hurricane helene weatherman funny"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "81",
+   "become",
+   "forecast",
+   "millionaire",
+   "weatherman",
+   "window"
+  ]
+ },
+ "ep104": {
+  "id": "ep104",
+  "fecha": "2026-12-22",
+  "titulo": "Day 82 of 100 to become a millionaire: a TAXI on a tandem bike 🚲",
+  "angulo": "the passengers pedal and he charges them for it",
+  "propios": [
+   {
+    "video": "TONI_EN/TSiwagHdukY",
+    "titulo": "Day 5 of 100 to become a millionaire: DELIVERY guy with no bike 🍕 #shorts",
+    "parecido": 0.53
+   },
+   {
+    "video": "ep013",
+    "titulo": "Day 5 of 100 to become a millionaire: DELIVERY guy with no bike 🍕 #shorts",
+    "parecido": 0.53
+   },
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.46
+   },
+   {
+    "video": "TONI_EN/m6JbAo-FT-4",
+    "titulo": "Day 21 of 100 to become a millionaire: a GYM with no weights 🏋️",
+    "parecido": 0.46
+   },
+   {
+    "video": "TONI_EN/9cMlFFTpmhA",
+    "titulo": "Day 20 of 100 to become a millionaire: his SNORES as ASMR 😴",
+    "parecido": 0.46
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "bike taxi funny",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "bike taxi funny",
+    "bike taxi funny video",
+    "motorbike taxi funny moments",
+    "rapido bike taxi funny",
+    "funny bike taxi sketch",
+    "funny bike taxi driver",
+    "motorcycle taxi funny moments",
+    "bike taxi ride",
+    "bike taxi rider",
+    "bike taxi"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "82",
+   "become",
+   "bike",
+   "millionaire",
+   "tandem",
+   "taxi"
+  ]
+ },
+ "ep105": {
+  "id": "ep105",
+  "fecha": "2026-12-22",
+  "titulo": "Day 83 of 100 to become a millionaire: a BODYGUARD for a sandwich 🥪",
+  "angulo": "protects one kid's lunch from a seagull and loses to the seagull",
+  "propios": [
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.5
+   },
+   {
+    "video": "TONI_EN/m6JbAo-FT-4",
+    "titulo": "Day 21 of 100 to become a millionaire: a GYM with no weights 🏋️",
+    "parecido": 0.5
+   },
+   {
+    "video": "TONI_EN/9cMlFFTpmhA",
+    "titulo": "Day 20 of 100 to become a millionaire: his SNORES as ASMR 😴",
+    "parecido": 0.5
+   },
+   {
+    "video": "TONI_EN/3w_P336AlDI",
+    "titulo": "Day 15 of 100 to become a millionaire: BABYSITTING 👶 #shorts",
+    "parecido": 0.5
+   },
+   {
+    "video": "TONI_EN/xhfG5Jn8xo0",
+    "titulo": "Day 11 of 100 to become a millionaire: a RESTAURANT 🍝 #shorts",
+    "parecido": 0.5
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "seagull steals sandwich funny",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "seagull steals sandwich",
+    "seagulls stealing food",
+    "seagull steals hot dog"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "83",
+   "become",
+   "bodyguard",
+   "millionaire",
+   "sandwich"
+  ]
+ },
+ "ep106": {
+  "id": "ep106",
+  "fecha": "2026-12-22",
+  "titulo": "Day 84 of 100 to become a millionaire: a BARBER who knows ONE haircut ✂️",
+  "angulo": "gives the whole block the same terrible bowl cut and it becomes a trend",
+  "propios": [
+   {
+    "video": "TONI_EN/xFdfGg-TkeQ",
+    "titulo": "Day 59 of 100 to become a millionaire: a CHRISTMAS CAROL singer who knows one line 🎶",
+    "parecido": 0.56
+   },
+   {
+    "video": "ep076",
+    "titulo": "Day 59 of 100 to become a millionaire: a CHRISTMAS CAROL singer who knows one line 🎶",
+    "parecido": 0.56
+   },
+   {
+    "video": "TONI_EN/T1V4RZN6QHY",
+    "titulo": "Day 71 of 100 to become a millionaire: a WEDDING DJ with one song 💿",
+    "parecido": 0.53
+   },
+   {
+    "video": "ep092",
+    "titulo": "Day 71 of 100 to become a millionaire: a WEDDING DJ with one song 💿",
+    "parecido": 0.53
+   },
+   {
+    "video": "TONI_EN/HYmX_zCeN7M",
+    "titulo": "Day 38 of 100 to become a millionaire: a FORTUNE TELLER with one cookie 🥠",
+    "parecido": 0.5
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "bad barber funny",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "bad haircut funny",
+    "bad haircut funny comments"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "84",
+   "barber",
+   "become",
+   "haircut",
+   "know",
+   "millionaire",
+   "one"
+  ]
+ },
+ "ep107": {
+  "id": "ep107",
+  "fecha": "2026-12-22",
+  "titulo": "Day 85 of 100 to become a millionaire: a TRANSLATOR who speaks one language 🗣️",
+  "angulo": "invents a translation between two businessmen and closes the deal",
+  "propios": [
+   {
+    "video": "TONI_EN/T1V4RZN6QHY",
+    "titulo": "Day 71 of 100 to become a millionaire: a WEDDING DJ with one song 💿",
+    "parecido": 0.53
+   },
+   {
+    "video": "ep092",
+    "titulo": "Day 71 of 100 to become a millionaire: a WEDDING DJ with one song 💿",
+    "parecido": 0.53
+   },
+   {
+    "video": "TONI_EN/HYmX_zCeN7M",
+    "titulo": "Day 38 of 100 to become a millionaire: a FORTUNE TELLER with one cookie 🥠",
+    "parecido": 0.5
+   },
+   {
+    "video": "ep053",
+    "titulo": "Day 38 of 100 to become a millionaire: a FORTUNE TELLER with one cookie 🥠",
+    "parecido": 0.5
+   },
+   {
+    "video": "TONI_EN/PPjyB1JRuJQ",
+    "titulo": "Day 63 of 100 to become a millionaire: a DOG WALKER with nine dogs and one leash 🐕",
+    "parecido": 0.47
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "fake translator funny",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "fake translator funny",
+    "fake translator comedy",
+    "fake translator"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "85",
+   "become",
+   "language",
+   "millionaire",
+   "one",
+   "speak",
+   "translator"
+  ]
+ },
+ "ep108": {
+  "id": "ep108",
+  "fecha": "2026-12-22",
+  "titulo": "Day 86 of 100 to become a millionaire: a HUMAN STATUE with an itchy nose 🗿",
+  "angulo": "holds still until a pigeon moves in",
+  "propios": [
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/m6JbAo-FT-4",
+    "titulo": "Day 21 of 100 to become a millionaire: a GYM with no weights 🏋️",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/9cMlFFTpmhA",
+    "titulo": "Day 20 of 100 to become a millionaire: his SNORES as ASMR 😴",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/3w_P336AlDI",
+    "titulo": "Day 15 of 100 to become a millionaire: BABYSITTING 👶 #shorts",
+    "parecido": 0.43
+   },
+   {
+    "video": "TONI_EN/xhfG5Jn8xo0",
+    "titulo": "Day 11 of 100 to become a millionaire: a RESTAURANT 🍝 #shorts",
+    "parecido": 0.43
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "human statue street performer funny",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "human statue street performer"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "86",
+   "become",
+   "human",
+   "itchy",
+   "millionaire",
+   "nose",
+   "statue"
+  ]
+ },
+ "ep109": {
+  "id": "ep109",
+  "fecha": "2026-12-22",
+  "titulo": "Day 87 of 100 to become a millionaire: renting himself as a LUCKY CHARM 🍀",
+  "angulo": "the unluckiest man in town is rented to the opposing team",
+  "propios": [
+   {
+    "video": "TONI_EN/k_zHxzBur-4",
+    "titulo": "Day 30 of 100 to become a millionaire: renting his WIFI password 📶",
+    "parecido": 0.53
+   },
+   {
+    "video": "TONI_EN/b0IbVW3xQVk",
+    "titulo": "Day 4 of 100 to become a millionaire: renting out his ROOM 🛏️ #shorts",
+    "parecido": 0.53
+   },
+   {
+    "video": "ep043",
+    "titulo": "Day 30 of 100 to become a millionaire: renting his WIFI password 📶",
+    "parecido": 0.53
+   },
+   {
+    "video": "ep012",
+    "titulo": "Day 4 of 100 to become a millionaire: renting out his ROOM 🛏️ #shorts",
+    "parecido": 0.53
+   },
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.43
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "lucky charm funny",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "lucky charms funny",
+    "lucky charm boys"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "87",
+   "become",
+   "charm",
+   "himself",
+   "lucky",
+   "millionaire",
+   "renting"
+  ]
+ },
+ "ep110": {
+  "id": "ep110",
+  "fecha": "2026-12-22",
+  "titulo": "Day 88 of 100 to become a millionaire: a HIDE AND SEEK champion for hire 🙈",
+  "angulo": "nobody finds him, not even to pay him",
+  "propios": [
+   {
+    "video": "TONI_EN/0ZmLRDJOmgI",
+    "titulo": "Day 68 of 100 to become a millionaire: a GINGERBREAD HOUSE builder for hire 🏠",
+    "parecido": 0.5
+   },
+   {
+    "video": "TONI_EN/Nq8XqnRb6sA",
+    "titulo": "Day 65 of 100 to become a millionaire: a SNOWBALL FIGHT mercenary for hire ☃️",
+    "parecido": 0.5
+   },
+   {
+    "video": "ep083",
+    "titulo": "Day 65 of 100 to become a millionaire: a SNOWBALL FIGHT mercenary for hire ☃️",
+    "parecido": 0.5
+   },
+   {
+    "video": "ep086",
+    "titulo": "Day 68 of 100 to become a millionaire: a GINGERBREAD HOUSE builder for hire 🏠",
+    "parecido": 0.5
+   },
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.43
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "hide and seek funny",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "hide and seek funny",
+    "hide and seek funny moments",
+    "hide and seek funnymike",
+    "hide and seek funny video",
+    "hide and seek funny game",
+    "hide and seek funny skit",
+    "hide and seek funny song",
+    "hide and seek funny moments roblox",
+    "hide and seek funny moments ink game",
+    "hide and seek funny moments real life"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "88",
+   "become",
+   "champion",
+   "hide",
+   "hire",
+   "millionaire",
+   "seek"
+  ]
+ },
+ "ep111": {
+  "id": "ep111",
+  "fecha": "2026-12-22",
+  "titulo": "Day 88 of 100 to become a millionaire: a TOOTH FAIRY assistant with bad knees 🦷",
+  "angulo": "takes the wrong tooth jar",
+  "propios": [
+   {
+    "video": "TONI_EN/JXa0A__S6XY",
+    "titulo": "Day 64 of 100 to become a millionaire: selling SNOW from the park in jars ❄️",
+    "parecido": 0.4
+   },
+   {
+    "video": "TONI_EN/-YWOEnZaU4Q",
+    "titulo": "Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴",
+    "parecido": 0.4
+   },
+   {
+    "video": "TONI_EN/m6JbAo-FT-4",
+    "titulo": "Day 21 of 100 to become a millionaire: a GYM with no weights 🏋️",
+    "parecido": 0.4
+   },
+   {
+    "video": "TONI_EN/9cMlFFTpmhA",
+    "titulo": "Day 20 of 100 to become a millionaire: his SNORES as ASMR 😴",
+    "parecido": 0.4
+   },
+   {
+    "video": "TONI_EN/3w_P336AlDI",
+    "titulo": "Day 15 of 100 to become a millionaire: BABYSITTING 👶 #shorts",
+    "parecido": 0.4
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "tooth fairy funny",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "tooth fairy funny",
+    "tooth fairy funny scene",
+    "tooth fairy funny moments",
+    "tooth fairy meme",
+    "funny tooth fairy videos",
+    "tooth fairy movie funny scenes",
+    "tooth fairy 2 funny scenes",
+    "peppa pig tooth fairy funny"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "100",
+   "88",
+   "assistant",
+   "bad",
+   "become",
+   "fairy",
+   "kne",
+   "millionaire",
+   "tooth"
+  ]
+ },
+ "his034": {
+  "id": "his034",
+  "fecha": "2026-12-22",
+  "titulo": "You Woke Up in Your Dad's Body. He Hasn't Spoken to You in Six Years.",
+  "angulo": "you live his days and find why he went silent",
+  "propios": [
+   {
+    "video": "TONI_ES/kvV2ELQEqfc",
+    "titulo": "My Dad Hasn't Said My Name in 12 Years. He Said It Every Night 🌉",
+    "parecido": 0.4
+   },
+   {
+    "video": "his012_s6_en",
+    "titulo": "My Dad Hasn't Said My Name in 12 Years. He Said It Every Night 🌉",
+    "parecido": 0.4
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "swapped bodies with my dad story",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": [
+    "i swapped bodies with my dad"
+   ]
+  },
+  "veredicto": "unico",
+  "firma": [
+   "body",
+   "dad",
+   "hasn",
+   "six",
+   "spoken",
+   "woke",
+   "year"
+  ]
+ },
+ "his035": {
+  "id": "his035",
+  "fecha": "2026-12-22",
+  "titulo": "Every Phone on Earth Rang at 3:07 AM. Yours Was the Only One Calling.",
+  "angulo": "the call that woke the world came from your number",
+  "propios": [
+   {
+    "video": "TONI_ES/OOsqQ_-ERFo",
+    "titulo": "Every Night at 3:07 AM the World Resets. Only You Remember.",
+    "parecido": 0.44
+   },
+   {
+    "video": "his007_en",
+    "titulo": "Every Night at 3:07 AM the World Resets. Only You Remember.",
+    "parecido": 0.44
+   },
+   {
+    "video": "TONI_ES/NmnLqGUJpzo",
+    "titulo": "Every screen on Earth shows a countdown. Except yours (Part 3) ⏳",
+    "parecido": 0.42
+   },
+   {
+    "video": "his006",
+    "titulo": "Every screen on Earth shows a countdown. Except yours (Part 3) ⏳",
+    "parecido": 0.42
+   },
+   {
+    "video": "his006",
+    "titulo": "Every screen on Earth shows a countdown. Except yours (Part 3) ⏳",
+    "parecido": 0.42
+   }
+  ],
+  "fuera": {
+   "en": {
+    "q": "every phone rang at the same time story",
+    "resultados": 25,
+    "casi_iguales": 0,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": []
+   }
+  },
+  "motivos": [
+   "ninguno nuestro igual y pocos o ningun video casi igual fuera"
+  ],
+  "autocompletar": {
+   "en": []
+  },
+  "veredicto": "unico",
+  "firma": [
+   "07",
+   "3",
+   "calling",
+   "earth",
+   "every",
+   "one",
+   "only",
+   "phone",
+   "rang",
+   "your"
+  ]
+ },
+ "his036": {
+  "id": "his036",
+  "fecha": "2026-12-22",
+  "titulo": "Every Door in the City Opened at Midnight. Yours Locked.",
+  "angulo": "the city is let out, you are kept in",
+  "propios": [],
+  "fuera": {
+   "en": {
+    "q": "every door opened at midnight story",
+    "resultados": 25,
+    "casi_iguales": 13,
+    "grandes_ultimo_ano": 0,
+    "ejemplos": [
+     {
+      "titulo": "At Midnight, Every Prison Door Opened",
+      "vistas": 1901,
+      "fecha": "2026-12-13",
+      "canal": "Word0flifemedia"
+     },
+     {
+      "titulo": "At Midnight, Every Cell Door Opened—But Nobody Ran",
+      "vistas": 1866,
+      "fecha": "2026-12-16",
+      "canal": "All judged the same"
+     },
+     {
+      "titulo": "At Midnight, Every Prison Door Opened—But Nobody Escaped",
+      "vistas": 1559,
+      "fecha": "2026-12-17",
+      "canal": "Marvin Turner"
+     }
+    ]
+   }
+  },
+  "motivos": [
+   "en: 13 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano"
+  ],
+  "autocompletar": {
+   "en": [
+    "every door entity"
+   ]
+  },
+  "veredicto": "cubierto",
+  "firma": [
+   "city",
+   "door",
+   "every",
+   "locked",
+   "midnight",
+   "opened",
+   "your"
   ]
  }
 }

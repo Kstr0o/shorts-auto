@@ -1,0 +1,321 @@
+{
+ "n": 97,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "animado",
+ "titulo_fijo": {
+  "en": "DAY 88: COUNTDOWN CLOCK (WRONG)"
+ },
+ "titulo": {
+  "en": "His New Year's Countdown Clock Is Wrong (Day 88) ⏰"
+ },
+ "descripcion": {
+  "en": "Toni is up $528. Day 88: he builds the biggest New Year's clock on the street. It is not on time.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "new year",
+   "countdown clock"
+  ]
+ },
+ "originalidad": "His clock is one hour early, the street celebrates twice, and he pays for both.",
+ "gancho": {
+  "formula": "te-esta-pasando",
+  "porque": "El espectador sabe algo que la calle entera no sabe, y va a explotar.",
+  "descartados": [
+   "You just made the whole street yell Happy New Year. It's eleven.",
+   "Three, two, one... wrong.",
+   "Everyone is kissing, and it's not midnight.",
+   "You sold two hundred tickets to the wrong midnight.",
+   "The fireworks went off. An hour early. That was you.",
+   "The whole street is hugging because of your mistake.",
+   "\"Why is it eleven?\" Nobody looks at the clock. They look at you.",
+   "You have one hour to explain this party.",
+   "Your clock is wrong, and everyone is crying."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "preocupado",
+     "pose": "movil",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 300,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "📱 23:00"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "The whole street is yelling Happy New Year, and you just saw the time. It's eleven. That's Toni, day 88. It's his clock."
+   },
+   "destacar": {
+    "en": [
+     "eleven.",
+     "clock."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$500"
+     },
+     "etiqueta": {
+      "en": "ONE BIG CLOCK"
+     },
+     "color": "#e63946",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "He spent his last five hundred on it. Two dollars a ticket. \"You pay at midnight,\" he told them."
+   },
+   "destacar": {
+    "en": [
+     "five",
+     "midnight,\""
+    ]
+   }
+  },
+  {
+   "fondo": "rayos_verde",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🎆📞💔"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Everybody hugs. Everybody cries. A woman calls her ex and forgives him."
+   },
+   "destacar": {
+    "en": [
+     "cries.",
+     "ex"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "preocupado",
+     "pose": "movil",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 300,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "📱 23:00"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "Then the banker looks at his phone. \"Why is it eleven?\""
+   },
+   "destacar": {
+    "en": [
+     "banker",
+     "eleven?\""
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 300,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "⏰ +1H"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Nobody breathes. \"That one,\" says Toni, \"was the rehearsal.\""
+   },
+   "destacar": {
+    "en": [
+     "breathes.",
+     "rehearsal.\""
+    ]
+   }
+  },
+  {
+   "fondo": "rayos_verde",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🎆🎆"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "So at midnight they do it again. Louder. The woman takes it all back. Best party in years."
+   },
+   "destacar": {
+    "en": [
+     "again.",
+     "back."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$28"
+     },
+     "etiqueta": {
+      "en": "DAY 88 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Toni is up twenty eight. Everybody forgot to pay. And his clock says it's already tomorrow."
+   },
+   "destacar": {
+    "en": [
+     "forgot",
+     "tomorrow."
+    ]
+   }
+  }
+ ]
+}

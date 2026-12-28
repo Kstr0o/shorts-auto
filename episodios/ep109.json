@@ -1,0 +1,323 @@
+{
+ "n": 109,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "animado",
+ "titulo_fijo": {
+  "en": "DAY 87: HUMAN LUCKY CHARM"
+ },
+ "titulo": {
+  "en": "He Rents Himself as a Lucky Charm. They're Losing 6-0 (Day 87) 🍀"
+ },
+ "descripcion": {
+  "en": "Toni is up $478. Day 87: he rents himself as a lucky charm. He is the unluckiest man in the city.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "lucky charm",
+   "bad luck"
+  ]
+ },
+ "originalidad": "He brings such bad luck to one team that the other team pays him to stay where he is.",
+ "gancho": {
+  "formula": "te-esta-pasando",
+  "porque": "Marcador, culpa y todas las miradas en la primera frase; el cargo absurdo llega justo después.",
+  "descartados": [
+   "They hired you for good luck. It's six to zero.",
+   "Your team wants you to stop breathing.",
+   "The other team is paying you to stay.",
+   "You're the reason the goalkeeper fell.",
+   "Nine wins in a row. Then you sat down.",
+   "\"Who brought him?\" Everyone points at you.",
+   "You touched the ball once. It exploded.",
+   "You're a lucky charm. For the other team.",
+   "They can't fire you. You're winning it for someone else."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "rayos_rojo",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "arriba",
+     "x": 300,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "0 - 6"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Your team is losing six to zero, and everybody is looking at you. You're the lucky charm. That's Toni, day 87."
+   },
+   "destacar": {
+    "en": [
+     "losing",
+     "charm."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$50"
+     },
+     "etiqueta": {
+      "en": "TEAM RED"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Before he sat down, they'd won nine in a row. \"It's the wind,\" says Toni. The bench breaks."
+   },
+   "destacar": {
+    "en": [
+     "nine",
+     "breaks."
+    ]
+   }
+  },
+  {
+   "fondo": "rayos_rojo",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "cruzado",
+     "x": 300,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "0 - 8"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Seven. Eight. The goalkeeper trips on nothing. He points at Toni. \"Stop breathing.\""
+   },
+   "destacar": {
+    "en": [
+     "nothing.",
+     "breathing.\""
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 300,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🍀❌"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "They take their money back. Toni walks away. And their striker can feel his leg again."
+   },
+   "destacar": {
+    "en": [
+     "back.",
+     "leg"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "💵➡️🍀"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Then the other coach comes running. \"Where are you going? Fifty dollars. Sit back down.\""
+   },
+   "destacar": {
+    "en": [
+     "running.",
+     "Fifty"
+    ]
+   }
+  },
+  {
+   "fondo": "rayos",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "arriba",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$50"
+     },
+     "etiqueta": {
+      "en": "DEAL MADE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Toni sits. Fourteen to zero. The scoreboard catches fire."
+   },
+   "destacar": {
+    "en": [
+     "Fourteen",
+     "fire."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$528"
+     },
+     "etiqueta": {
+      "en": "DAY 87 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Toni is up five hundred twenty eight. Both teams want him on Sunday. On the other bench."
+   },
+   "destacar": {
+    "en": [
+     "Both",
+     "other"
+    ]
+   }
+  }
+ ]
+}

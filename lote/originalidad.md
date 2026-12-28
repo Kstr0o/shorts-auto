@@ -1,20 +1,50 @@
-# Originalidad 2026-12-15
+# Originalidad 2026-12-22
 
-Busquedas en YouTube: 0 (unas 0 unidades de cuota).
+Busquedas en YouTube: 21 (unas 2121 unidades de cuota).
 
 | id | veredicto | titulo | por que |
 |---|---|---|---|
-| ysi223 | unico | ¿Y si tu pueblo no viera el sol durante 83 días al año? / What if your village got no sun for 83 days a year? | solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede) |
-| ysi224 | unico | ¿Y si te quedaras encerrado 41 horas en un ascensor? / What if you got stuck in an elevator for 41 hours? | solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede) |
-| ysi225 | unico | ¿Y si estornudaras cada vez que te llenas comiendo? / What if you sneezed every time your stomach got full? | solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede) |
-| ysi226 | unico | ¿Y si te pusieran el dedo gordo del pie en la mano? / What if surgeons moved your big toe onto your hand? | solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede) |
-| ysi227 | unico | ¿Y si vivieras con dos corazones latiendo a la vez? / What if you lived with two hearts beating at once? | solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede) |
-| ysi228 | unico | ¿Y si tu sudor saliera de color azul? / What if your sweat came out blue? | solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede) |
-| ysi229 | unico | ¿Y si vivieras dos meses enterrado en tu coche bajo la nieve? / What if you lived two months buried in your car under snow? | solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede) |
-| ysi230 | unico | ¿Y si sintieras en tu piel cada golpe que ves? / What if you felt on your skin every hit you see? | solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede) |
-| ysi231 | unico | ¿Y si te cosieran la mano dentro de la tripa para salvarla? / What if doctors sewed your hand inside your belly to save it? | solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede) |
-| ysi232 | unico | ¿Y si la carretera a tu casa desapareciera bajo el mar dos veces al día? / What if the road to your house vanished under the sea twice a day? | solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede) |
-| ysi233 | unico | ¿Y si cada vuelo en avión cambiara la hora de tu reloj? / What if every flight changed the time on your watch? | solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede) |
-| ysi234 | unico | ¿Y si toda tu ciudad oliera a huevo podrido cada día? / What if your whole city smelled of rotten eggs every day? | solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede) |
-| ysi235 | unico | ¿Y si una ola de espuma de mar se tragara tu calle? / What if a wave of sea foam swallowed your street? | solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede) |
-| ysi236 | unico | ¿Y si te hicieran crecer una oreja nueva dentro del brazo? / What if doctors grew you a new ear inside your arm? | solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede) |
+| ep098 | unico | Day 75 of 100 to become a millionaire: a TOY ASSEMBLER who throws away the instructions 🧸 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ep099 | unico | Day 76 of 100 to become a millionaire: a RESTAURANT that only serves CHRISTMAS LEFTOVERS 🍗 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ep093 | unico | Day 77 of 100 to become a millionaire: a GIFT RETURN line runner 🧾 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ep100 | unico | Day 78 of 100 to become a millionaire: a MOTIVATIONAL SPEAKER with stage fright 🎤 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ep101 | unico | Day 79 of 100 to become a millionaire: a MATTRESS TESTER who won't wake up 🛏️ | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ep102 | unico | Day 80 of 100 to become a millionaire: a MOVIE EXTRA who ruins every scene 🎬 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ep103 | unico | Day 81 of 100 to become a millionaire: a WEATHERMAN with no forecast, just a window 🌦️ | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ep104 | unico | Day 82 of 100 to become a millionaire: a TAXI on a tandem bike 🚲 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ep105 | unico | Day 83 of 100 to become a millionaire: a BODYGUARD for a sandwich 🥪 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ep106 | unico | Day 84 of 100 to become a millionaire: a BARBER who knows ONE haircut ✂️ | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ep107 | unico | Day 85 of 100 to become a millionaire: a TRANSLATOR who speaks one language 🗣️ | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ep108 | unico | Day 86 of 100 to become a millionaire: a HUMAN STATUE with an itchy nose 🗿 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ep109 | unico | Day 87 of 100 to become a millionaire: renting himself as a LUCKY CHARM 🍀 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ep097 | unico | Day 88 of 100 to become a millionaire: a NEW YEAR'S countdown clock that's always wrong ⏰ | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ep110 | unico | Day 88 of 100 to become a millionaire: a HIDE AND SEEK champion for hire 🙈 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ep111 | unico | Day 88 of 100 to become a millionaire: a TOOTH FAIRY assistant with bad knees 🦷 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| his016 | unico | You Paused Time Three Years Ago. Today Something Else Moved. | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| his023 | unico | You Get Paid $1 Million to Live Alone in an Empty Town for 30 Days. | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| his034 | unico | You Woke Up in Your Dad's Body. He Hasn't Spoken to You in Six Years. | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| his035 | unico | Every Phone on Earth Rang at 3:07 AM. Yours Was the Only One Calling. | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| his036 | cubierto | Every Door in the City Opened at Midnight. Yours Locked. | en: 13 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+
+## Lo que YouTube autocompleta (lo que la gente busca de verdad)
+Usalo para el titulo: mejor si contiene una de estas frases tal cual (sin cambiar el nicho).
+
+- ep098 (en): christmas toys christmas toys | christmas toys for kids | assembled toys | christmas toy shop
+- ep099 (en): christmas leftovers | christmas family dinner | christmas puns | christmas vine | christmas laughing
+- ep093 (en): surprising family with the best christmas presents ever
+- ep100 (en): motivational speaker funny | motivational speaker funny video | motivational speaker funny animation | indian motivational speaker funny | african motivational speaker funny | me as motivational speaker funny | motivational speaker comedy
+- ep101 (en): mattress tester job | mattress checking funny video
+- ep103 (en): weatherman funny moments | weatherman funny | weatherman funny clip | weatherman funny forecast | weatherman snow funny | weatherman in hurricane funny | funny weatherman videos | funny weatherman laughing | irish weatherman funny | hurricane helene weatherman funny
+- ep104 (en): bike taxi funny | bike taxi funny video | motorbike taxi funny moments | rapido bike taxi funny | funny bike taxi sketch | funny bike taxi driver | motorcycle taxi funny moments | bike taxi ride | bike taxi rider | bike taxi
+- ep105 (en): seagull steals sandwich | seagulls stealing food | seagull steals hot dog
+- ep106 (en): bad haircut funny | bad haircut funny comments
+- ep107 (en): fake translator funny | fake translator comedy | fake translator
+- ep108 (en): human statue street performer
+- ep109 (en): lucky charms funny | lucky charm boys
+- ep097 (en): new year countdown fails | new year countdown remake | new year countdown 2006 | new year countdown 2007 | new year countdown meme
+- ep110 (en): hide and seek funny | hide and seek funny moments | hide and seek funnymike | hide and seek funny video | hide and seek funny game | hide and seek funny skit | hide and seek funny song | hide and seek funny moments roblox | hide and seek funny moments ink game | hide and seek funny moments real life
+- ep111 (en): tooth fairy funny | tooth fairy funny scene | tooth fairy funny moments | tooth fairy meme | funny tooth fairy videos | tooth fairy movie funny scenes | tooth fairy 2 funny scenes | peppa pig tooth fairy funny
+- his016 (en): stop time story | time freeze story
+- his023 (en): alone in an empty world | alone in a cave
+- his034 (en): i swapped bodies with my dad
+- his036 (en): every door entity

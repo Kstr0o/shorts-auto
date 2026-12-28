@@ -1,5 +1,10 @@
 """Escenarios y objetos vectoriales (SVG) de 1080x1920."""
+import os
+import re
 
+from PIL import ImageFont
+
+ANTON= os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'assets', 'fuentes', 'Anton-Regular.ttf')
 L= '#1b1b1f'
 W, H= 1080, 1920
 SUELO= 1640  # linea de pies de los personajes
@@ -197,13 +202,34 @@ def _esc(t):
     return t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
 
 
+EMOJI= re.compile('([\U0001F000-\U0001FAFF\u2600-\u2604\u2607-\u27BF\u23E9-\u23FA\u2B05-\u2B55])')
+
+
+def _texto_emoji(texto, y, tam, tinta):
+    """El texto con cada emoji en su propia fuente: cairo no la cambia solo y Anton los pinta como cuadrados vacios. Devuelve (svg, ancho)."""
+    trozos= [t for t in EMOJI.split(texto.replace('\ufe0f', '')) if t]
+    anton= ImageFont.truetype(ANTON, tam)
+    anchos= [tam * 1.2 if EMOJI.match(t) else anton.getlength(t) for t in trozos]
+    x, g= -sum(anchos) / 2, ''
+    for t, an in zip(trozos, anchos):
+        fuente, dy= ('Noto Color Emoji', -tam * 0.03) if EMOJI.match(t) else ('Anton', 0)
+        g+= f'<text x="{x + an / 2:.1f}" y="{y + dy:.1f}" font-family="{fuente}" font-size="{tam}" text-anchor="middle" fill="{tinta}">{_esc(t)}</text>'
+        x+= an
+    return g, sum(anchos)
+
+
 def pegatina(texto, x=540, y=420, color='#ffd34d', tinta=L, rot=-3, tam=58):
-    w= max(160, int(len(texto) * tam * 0.52) + 60)
+    if EMOJI.search(texto):
+        letras, an= _texto_emoji(texto, tam * 0.36, tam, tinta)
+        w= max(160, int(an) + 60)
+    else:
+        letras= f'<text x="0" y="{tam*0.36}" font-family="Anton" font-size="{tam}" text-anchor="middle" fill="{tinta}">{_esc(texto)}</text>'
+        w= max(160, int(len(texto) * tam * 0.52) + 60)
     h= int(tam * 1.5)
     return (f'<g transform="translate({x},{y}) rotate({rot})">'
             f'<rect x="{-w/2+8}" y="{-h/2+10}" width="{w}" height="{h}" rx="12" fill="{L}"/>'
             f'<rect x="{-w/2}" y="{-h/2}" width="{w}" height="{h}" rx="12" fill="{color}" stroke="{L}" stroke-width="6"/>'
-            f'<text x="0" y="{tam*0.36}" font-family="Anton" font-size="{tam}" text-anchor="middle" fill="{tinta}">{_esc(texto)}</text></g>')
+            f'{letras}</g>')
 
 
 def cartel(lineas, x=540, y=760, w=600, color='#fffbe9', tachadas=()):

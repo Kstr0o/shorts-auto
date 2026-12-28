@@ -66,6 +66,7 @@ jobs:
       tres: ${{ steps.p.outputs.tres }}
       blender: ${{ steps.p.outputs.blender }}
       blender_cut: ${{ steps.p.outputs.blender_cut }}
+      lab: ${{ steps.p.outputs.lab }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -91,6 +92,7 @@ jobs:
           echo "largos=$(python3 -c "import json;print(json.dumps(json.load(open('lote/render_largos.json'))))")" >> "$GITHUB_OUTPUT"
           echo "historias=$(python3 -c "import json;print(json.dumps(json.load(open('lote/render_historias.json'))))")" >> "$GITHUB_OUTPUT"
           echo "tres=$(python3 -c "import json;print(' '.join(json.load(open('lote/render_3d.json'))))")" >> "$GITHUB_OUTPUT"
+          echo "lab=$(python3 -c "import json;print(' '.join(json.load(open('lote/render_lab.json'))))")" >> "$GITHUB_OUTPUT"
       - name: Guardar plan
         run: |
           git config user.name "shorts-bot" && git config user.email "shorts-bot@users.noreply.github.com"
@@ -269,6 +271,15 @@ jobs:
     with:
       ids: ${{ needs.plan.outputs.tres }}
 
+  render_lab:
+    # Y si con campo "labmotor" (labmotor/, formato del pie y el pomo, decision del dueno 20/12): voz clonada, Whisper y video. Ver labmotor.yml.
+    needs: plan
+    if: ${{ needs.plan.outputs.lab != '' && github.event.inputs.solo_plan != '1' }}
+    uses: ./.github/workflows/labmotor.yml
+    with:
+      ids: ${{ needs.plan.outputs.lab }}
+      lote: '1'
+
   render_blender:
     # Episodios con campo "blender" (motor/blender): voz, imagen de Blender repartida en varias maquinas y montaje. Ver blender3d.yml.
     needs: plan
@@ -291,8 +302,8 @@ jobs:
       publicar: true
 
   publicar:
-    needs: [plan, render, render_largos, render_historias, render_3d]
-    if: ${{ always() && (needs.render.result != 'skipped' || needs.render_largos.result != 'skipped' || needs.render_historias.result != 'skipped' || needs.render_3d.result != 'skipped') && github.event.inputs.solo_plan != '1' }}
+    needs: [plan, render, render_largos, render_historias, render_3d, render_lab]
+    if: ${{ always() && (needs.render.result != 'skipped' || needs.render_largos.result != 'skipped' || needs.render_historias.result != 'skipped' || needs.render_3d.result != 'skipped' || needs.render_lab.result != 'skipped') && github.event.inputs.solo_plan != '1' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

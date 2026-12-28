@@ -4,12 +4,71 @@
 > Este README es la fuente de verdad del lote: cantidades, largos, originalidad y cuota. Si el prompt de la tarea dice otra cosa
 > (por ejemplo "maximo 7 ysi y 7 ep" o "los largos de HSB no van en este flujo"), vale lo de aqui.
 >
+> **COMO SE ESCRIBE: `lote/GUION.md` (pedido del dueno 28/12: "que sean buenos guiones y que priorice el gancho lo maximo posible, da igual
+> el uso y da igual el tiempo").** Leelo entero antes de la primera propuesta. Manda sobre cualquier regla de este archivo sobre ganchos,
+> estructura de frases y cierres. Orden de prioridades: gancho, historia, y muy por detras la originalidad (solo no repetirnos).
+> Sin topes de uso ni de tiempo: si hay que elegir entre acabar antes o reescribir, se reescribe.
+>
+> **LOS 4 CAMBIOS PARA TODOS LOS CANALES (pedido del dueno 22/12, manda sobre lo que diga mas abajo sobre arranque y final).**
+> 1. **El fotograma 0 es el problema YA pasando**, no el momento de antes ni el personaje posando. Se mira el fotograma 0 de cada video.
+> 2. **La primera frase mete al espectador dentro** ("You're returning an ugly sweater, and the lady who bought it is right behind you").
+>    Nunca un nombre que nadie conoce. El nombre y el dia van despues.
+> 3. **Nada quieto y nada que solo explique.** Cada frase tiene su plano con movimiento; si una frase solo aclara, aconseja o resume, se borra.
+>    **El video acaba cuando acaba la historia:** sin pregunta final, sin consejo, sin moraleja y sin "vuelta a la calma".
+> 4. **Un solo carril por canal.** En los Laboratorios: cosas que te pasan a ti, en tu cuerpo o en tu casa, que ya has vivido.
+>
+> | Canal | Como se aplica |
+> |---|---|
+> | Laboratorios (Y si) | `ARRANQUE` en la escena y final en el nombre o el ultimo golpe (ver `labmotor/README.md`). La primera frase es algo que te pasa a TI (en nuestras curvas pierde 2-9 %), nunca un dato (13-20 %); "¿Y si...?" en la mitad como mucho (`GUION.md`). El consejo de salud va en la descripcion, nunca se quita. |
+> | Broke Toons (Toni) | Escena 0 = el sitio, las caras y el objeto de la escena donde se tuerce, contada con "you". Despues "That's Toni, day N" y que vende hoy. Modelos: `ep104`, `ep105`, `ep106`. El fotograma 0 lleva ya el objeto. |
+> | Historias Sin Blanca | Igual que hasta ahora ("you" y peligro desde el fotograma 0). La ultima frase es el ultimo golpe de la historia, no una pregunta. En los capitulos de los largos siguen valiendo los cortes a medias. |
+> | Stud Town | `LOTE.md` de roblox-videos, apartado del 22/12. |
+> | Ingenieria (PC del dueno) | Fotograma 0 = la maqueta fallando o a punto; primera frase en segunda persona con el objeto que tienes en casa; acaba en el remate. |
+>
+> **Que mirar:** en Studio, "Vistos frente a deslizados" (el primer segundo; la API no lo da) y el % medio visto. No hay un % magico: en
+> nuestros Laboratorios pasar del 79 % no ha dado mas vistas. Comparar los Shorts desde el 24/12 con los de antes hacia el 7/1.
+>
+> **UNA FORMULA POR CANAL (OK del dueno 25/12, desde el lote del 29/12; manda sobre lo de mas abajo cuando choque).**
+> Sale de comparar 52.751 Shorts de 515 canales virales, cada uno con los de su propio canal: los que multiplican por 10 sus vistas y se
+> quedan arriba repiten UNA idea con variaciones y hacen los videos mas largos. Cambia la situacion en cada video, no la idea.
+>
+> | Canal | La idea de todos los guiones | Duracion | Dejar de hacer |
+> |---|---|---|---|
+> | El Laboratorio (es) | Que pasa dentro de TI con algo que ya te ha pasado (el chicle que te tragaste, la astilla que nunca salio, un chichon) | **10 de los 14 en 60-75 s** (220-265 palabras, 20-24 escenas); los otros 4, en 30-36 s como hasta ahora | paises, clima, ciudades, aparatos electronicos, cerebro y dormir |
+> | The Mad Maybe Lab (en) | Como hace su trabajo un aparato que usas cada dia, resuelto CON el espectador: solucion obvia, por que falla, arreglo, lo que rompe ese arreglo... y la solucion de verdad al final (como nota una maquina que tu moneda es falsa, por que se bloquean los carros del super) | **10 de los 14 en 75-120 s** (270-400 palabras, 24-32 escenas); los otros 4, en 30-36 s | traducir temas del Laboratorio, geografia, cerebro y dormir |
+> | Historias Sin Blanca (en) | "I" ve u oye algo que nadie mas puede, y le toca a su familia (cuantas cenas te quedan con tu madre, una luz que se apaga con cada mentira de tu padre) | **75-100 s, historia ENTERA** (220-290 palabras) | las partes de los largos |
+> | Broke Toons (en) | Toni en un trabajo o una entrevista, con una logica absurda que encaja; dos personajes y frases muy cortas | 30-45 s, nunca mas | empezar el titulo por "Day N of 100"; Navidad, Halloween y demas temporada |
+> | Stud Town | `LOTE.md` de roblox-videos, apartado del 25/12 | | |
+> | Ingenieria (PC del dueno) | Alguien quiere evitar un problema en su casa y cada arreglo rompe otra cosa (te roban los paquetes de la puerta, un armario que se convierte en cuarto secreto) | 75-100 s | datos tecnicos sin nadie a quien le pase algo |
+>
+> - **Los 4 Shorts cortos de cada Laboratorio llevan la MISMA idea** que los largos: asi se compara solo la duracion. En el json,
+>   `"formula": "larga"` o `"formula": "corta"`. Reparte los cortos por la semana, no todos juntos.
+>   En el lote del 29/12 cuentan como cortos los que ya estaban escritos y sin planificar (ysi306 y ysi308 en ES, ysi314 y ysi315 en EN).
+> - **Voz larga probada el 25/12** (run 51843457971): 237 palabras en ES salen en 64 s y 267 en EN en 72 s, con parecido 1,0 y 0,996 y 27-39 min de
+>   maquina por video. Con 14 escenas, como en los cortos, cada dibujo se queda parado demasiado: por eso los largos llevan mas escenas.
+> - **Alargar no es rellenar:** un solo problema que empeora. Cada frase o cambia la situacion o se borra; los datos, uno por escalon.
+>   La respuesta de la primera frase no llega hasta el ultimo cuarto.
+> - **Historias Sin Blanca, como se escribe:** los 4 largos siguen igual, pero **SIN `"partes": true`**. Cada largo lleva **4 Shorts**
+>   `hisNNN_s1_en` ... `_s4_en` (`"formato": "vertical"`, el mismo `"estilo"` que su largo, sin "Part N"), que ocupan las 4 horas de siempre. Cada uno
+>   es una historia completa con la idea de la tabla: UNA regla, alguien de la familia en juego, giro y final cerrado. **No hace falta que salgan de la trama del largo**;
+>   pueden reusar sus sitios y su reparto. Ya no hay anzuelos de reserva: los 4 se publican.
+>   `his035` ya estaba escrito con partes: quitarle `"partes": true` y cambiar sus 2 anzuelos por 4 Shorts de estos antes de planificarlo.
+> - **Broke Toons, titulo:** primero la situacion y el dia al final, entre parentesis: "He Wants a Refund for the Sandwich He Ate (Day 112)".
+>   En el video, "That's Toni, day N" se queda donde estaba.
+> - **Titulos del Mad Maybe Lab:** valen tambien "How a [thing] Knows [X]", "Why [thing] [does X]" y "Where Do [things] Go?".
+> - **No repetirse sigue mandando:** misma idea no es mismo tema. Antes de escribir, buscar el mecanismo en `episodios/*.json`.
+> - **Cuando se juzga:** con los 10 primeros juntos, nunca con uno. Si alguno pasa de 5.000 vistas o la mediana del canal se triplica, 10 variaciones mas
+>   de esa premisa. Si todo sigue igual, se cambia la idea dentro del mismo nicho.
+>
+> **TITULOS CON PLANTILLA (pedido del dueno 25/12, desde el lote del 29/12).** Todos los titulos nuevos salen de una plantilla de
+> la tabla de "Titulo y cartel" (mas abajo). Lo ya programado no se cambia.
+>
 > **TEMAS DISTINTOS EN CADA LABORATORIO (decision del dueno 2/12, desde el lote del martes 8/12).** Ya no se escribe un ysi en es + en: cada
 > episodio ysi lleva `"idiomas": ["es"]` (solo El Laboratorio) o `"idiomas": ["en"]` (solo The Mad Maybe Lab), con solo ese idioma en
 > `titulo`, `descripcion`, `tags` y `texto` de las escenas, y `config.json` reparte cada idioma en su propio hueco (`series.ysi.por_idioma`).
 > Ningun tema compartido entre los dos canales: Mad Maybe Lab prioriza sus "Why...?" de ingenieria/objetos cotidianos y espacio.
 > En `propuestas.json` de cada ysi pon `"idiomas"` y el `titulo` en LOS DOS idiomas (el del otro canal es la traduccion del tema): la
-> comprobacion de originalidad lo compara tambien con los videos del otro canal y, si falta, lo deja en "cubierto". Los ysi sin `idiomas` (antiguos, es + en)
+> comprobacion de originalidad lo compara tambien con los videos del otro canal y, si falta, lo deja en "incompleto" (no entra). Los ysi sin `idiomas` (antiguos, es + en)
 > ya no entran en el plan. Lo ya subido no se toca.
 >
 > **ARRANQUE DEL LOTE (decision del dueno 16/12).** El lote ya no espera al cron del miercoles 06:00 (GitHub llego a retrasarlo casi 11 h).
@@ -33,12 +92,11 @@
 > | Y si en ingles (`ysiNNN`, `"idiomas": ["en"]`) | **14** | The Mad Maybe Lab (en), con temas DISTINTOS a los del Laboratorio | `episodios/` + `lote/cola_auto.json` |
 > | Toni "Day N" (`epNNN`, solo en) | **14** | Broke Toons | `episodios/` + `lote/cola_auto.json` |
 > | Largos del Laboratorio (`labNNN_es`) | **2** (lunes y viernes 18:00) con **3 anzuelos** cada uno | Laboratorio | `largos/` + `lote/cola_largos.json` |
-> | Largos de Historias Sin Blanca (`hisNNN_en`) | **4** (lunes, miercoles, viernes y domingo 17:00) en **4 partes** cada uno + 2 anzuelos de reserva | Historias Sin Blanca | `historias/` + `lote/cola_largos.json` |
-> | Shorts de ingenieria en Blender (`cutNNN`, solo en) | **14** (2 al dia, de sabado a viernes) | A Deeper Look Into Engineering | `episodios/` + `lote/cola_auto.json` |
+> | Largos de Historias Sin Blanca (`hisNNN_en`) | **4** (lunes, miercoles, viernes y domingo 17:00) con **4 Shorts de historia entera** cada uno (`_s1_` a `_s4_`), sin partes | Historias Sin Blanca | `historias/` + `lote/cola_largos.json` |
+> | Shorts de ingenieria (`cutNNN`) | **0 en este lote** (ver INGENIERIA CON MAQUETAS REALISTAS DEL PC) | A Deeper Look Into Engineering e Ingenieria a Fondo | se hacen en el PC del dueno, fuera del lote |
 >
-> - Los Shorts de Historias Sin Blanca son SOLO las partes de sus largos: 4 por largo = 16 por semana = 2-3 al dia, en las 4 horas de
->   `lote/config.json` (`largos.his.anzuelos`). Si un largo sale con menos partes, ese hueco lo ocupa uno de sus anzuelos de reserva
->   (historias cerradas de 20-30 s, ver mas abajo) para no perder el ritmo diario.
+> - Los Shorts de Historias Sin Blanca son los 4 `_sN_` de cada largo (historias enteras, ver UNA FORMULA POR CANAL) = 16 por semana = 2-3 al dia,
+>   en las 4 horas de `lote/config.json` (`largos.his.anzuelos`).
 > - El Laboratorio recibe 14 Y si + 6 anzuelos de sus largos (algun dia sale un tercero: esta bien).
 > - Antes de elegir ids, mira la rama `listos` (`gh api repos/Kstr0o/shorts-auto/git/trees/listos`): ahi hay ids que no estan en `episodios/`.
 >   La deuda y el dia de Toni siguen al ultimo `epNNN_en.json` de `listos`.
@@ -56,7 +114,8 @@
 > - Minutos de Actions: el repo es publico (no gastan); aun asi, una sola ejecucion extra de `lote_semanal.yml` como mucho.
 >
 > **Prompt de la tarea programada (lo cambia el dueno):** "Sigue lote/README.md como fuente de verdad (seccion LOTE COMPLETO CADA MARTES):
-> cantidades, largos del Laboratorio y de Historias Sin Blanca, originalidad y cuota. Sin topes propios."
+> cantidades, largos de Historias Sin Blanca, originalidad y cuota. Los guiones se escriben con lote/GUION.md: el gancho es lo primero.
+> Sin topes propios de uso ni de tiempo."
 
 > **TEMAS DE LOS LARGOS (OBLIGATORIO desde el lote del martes 1/12, decision del dueno 29/11).**
 > Los temas de los largos ya estan elegidos y comprobados: estan en `lote/temas_largos.json`. No se proponen temas nuevos de largos
@@ -74,7 +133,8 @@
 > **HISTORIAS SIN BLANCA: FORMATO DE SERIE POR PARTES Y MUCHA MAS VARIEDAD (OBLIGATORIO desde el lote del 8/12, decision del dueno 6/12).**
 > El dueno estudio una serie de TikTok que le engancho entera (formato, no historia: nunca copiar tramas ni personajes de nadie y todo
 > pasa por originalidad). Se aplica a los CUATRO largos de HSB de cada semana (3D, `largos3d/`):
-> 1. **Partes en TODOS los largos HSB (decision del dueno 6/12 22:24; 4 largos por semana desde las 22:26):** los CUATRO largos HSB llevan `"partes": true` y
+> 1. **ANULADO desde el lote del 29/12 (OK del dueno 25/12: las partes se quedan en 17 vistas): los largos van sin `"partes": true`; siguen los 4 capitulos.**
+>    Antes: **Partes en TODOS los largos HSB (decision del dueno 6/12 22:24; 4 largos por semana desde las 22:26):** los CUATRO largos HSB llevan `"partes": true` y
 >    el lote corta cada largo en Shorts verticales `hisNNN_pN_en` (titulo arriba, el video en una ventana, "Part N" y la palabra dicha
 >    en grande debajo) y los programa en las 4 horas de los anzuelos. Por eso cada largo tiene **exactamente 4 capitulos**
 >    de ~2:15-2:45 (9-11 min en total, ~1.450-1.700 palabras). Ademas lleva **2 anzuelos de reserva** (`_s1_` y `_s2_`, autoconclusivos como siempre): solo se
@@ -164,11 +224,10 @@
 >
 > **Por canal:**
 > - **El Laboratorio del Y Si:** 30-35 s (unas 80-95 palabras). Cierre en bucle, sin "vota/sigueme".
-> - **The Mad Maybe Lab:** la PRIMERA frase es la pregunta del titulo dicha tal cual ("Why do...?", "What if...?") y el dato va
->   en la segunda. Abrir con un dato ("There is a 660 ton ball...", "30 days in total darkness...") pierde el 17-20 % en el gancho;
+> - **The Mad Maybe Lab:** (la primera frase, desde el 28/12, segun `GUION.md`.) Abrir con un dato ("There is a 660 ton ball...", "30 days in total darkness...") pierde el 17-20 % en el gancho;
 >   abrir con la pregunta, el 4-8 %. 30-35 s. Cierre en bucle.
 > - **Historias Sin Blanca:** historias CERRADAS en un solo Short de **20-25 s** (premisa, giro y final que enlaza con el inicio).
->   Prohibido "Part N", "Parte N" y series por partes en Shorts, salvo las partes de los largos HSB de arriba (las Part 1 se quedaron en 3-8 vistas y las ultimas partes en 31-37 % visto).
+>   (Desde el 29/12, 75-100 s: ver UNA FORMULA POR CANAL.) Prohibido "Part N", "Parte N" y series por partes en Shorts (las Part 1 se quedaron en 3-8 vistas y las ultimas partes en 31-37 % visto).
 >   Bucles temporales, cuentas atras y poderes funcionan (938-1.143 vistas, 80-87 % visto los de 22-33 s).
 >   Los anzuelos de los largos tambien son autoconclusivos (20-30 s) y mantienen su plano `outro` FULL STORY, que dura poco.
 >   Los de HSB se cuentan por escenas como el largo (1-3 sitios con `rotulo`, `marcador` que cambia, un `inserto` o `cartel`); los del
@@ -184,6 +243,45 @@
 > al fuego (`cocina` + `prota` con `brazo: agarra`) y despues mirandose la mano quemada (`prota` con `brazo: mira_mano`, `herida: mano`,
 > `cara: sorpresa`). "Te muerdes la lengua desayunando y sigues masticando" = prota comiendo (`brazo: boca`, `lleva: "🥪"`, `herida: lengua`).
 > "Andas con un tobillo roto" = prota caminando (`x` animada) con `herida: tobillo`. Muestra completa: `muestras/lit045.json`.
+>
+> **Y SI CON EL LABMOTOR, FORMATO DEL PIE Y EL POMO (decision del dueno 20/12: "que los videos de los canales de laboratorio sean todos asi"):**
+> TODOS los Y si de los dos Laboratorios (los 14 ES y los 14 EN) se hacen con el LabMotor (`labmotor/`, lee su `README.md` entero antes de
+> escribir el primero). Para los Y si, este bloque manda sobre los de abajo (2D, motor 3D de los largos y Blender): ya no se escriben
+> `largos3d/ysiNNN.json` ni `"blender"` para ellos. Ejemplos aprobados: `labmotor/ejemplos/pie.json` + `labmotor/escenas/pie.py` y `pomo`.
+> - **Episodio** `episodios/ysiNNN.json`: `serie`, `idiomas` (`["es"]` o `["en"]`), `titulo`, `descripcion`, `tags`, `originalidad`, `gancho`
+>   y `"labmotor": {"escena": "ysiNNN"}`. Cada entrada de `escenas` es UNA frase del guion (`{"texto": {"es": "..."}}`), escrita
+>   segun `GUION.md` (primero el guion entero, despues la escena que lo dibuja; ya no hay plantilla fija de frases). Sin `capas`. Numeros escritos con letras, como se dicen.
+>   28-43 s narrados (90-140 palabras; el 28/12, 137-141 palabras salieron en 40-43 s) en los `"formula": "corta"`; los `"larga"`, con las frases y palabras de UNA FORMULA POR CANAL.
+> - **Escena** `labmotor/escenas/ysiNNN.py` con el contrato del README (`TX` con los textos de pantalla del idioma del video, `frame(t)`,
+>   `sonidos(...)`), dibujando LITERAL lo que dice cada frase como en pie y pomo: el personaje en su sitio, corte al interior con camara
+>   que se acerca, rotulos-pildora que siguen al objeto. Fondos pintados de la biblioteca `labmotor/fondos/lab/` (260, ver
+>   `catalogo.json`): `fondo('<id>')` con un `escenario` que pegue con la pregunta y un `interior` que pegue con el mecanismo.
+>   Varia los fondos: que no se repita el mismo escenario dos dias seguidos en el mismo canal. `estallido.png` y `dark()` siguen valiendo.
+> - **Comprobar sin voz:** `python3 labmotor/montar.py ysiNNN_es /tmp/lab --seco` y MIRAR `/tmp/lab/ysiNNN_es/prev.jpg` (2 fotogramas por
+>   frase): que cada frase ensene lo que dice, que nada se corte ni se tape con los subtitulos. Si la escena falla, se arregla antes del commit.
+> - El lote hace la voz (clonada: `voz/qwen/es_voz.wav` en ES; `labmotor/voz/en_ref.wav` en EN, un 9 % mas lenta), 3 tomas con Whisper,
+>   la hoja y el video en `labmotor.yml` (`lote/render_lab.json`). Si ninguna toma llega a 0,98 de parecido, ese video no sale y el resto sigue.
+>   Las hojas de revision quedan 14 dias como artefacto `hoja-<video>` de la ejecucion del lote.
+> - Originalidad, gancho y cuota igual que siempre. `literal.py` y `ritmo.py` no aplican a estos episodios (no tienen capas).
+> - **RESERVA HECHA POR ADELANTADO (20/12, pedido del dueno: "dejar hechas muchisimas escenas").** Puede haber Y si del LabMotor ya
+>   escritos, con la comprobacion hecha, en la cola y sin planificar. ANTES de proponer temas, cuenta cuantos hay por idioma:
+>   ```
+>   python3 -c "import json,os;c=json.load(open('lote/cola_auto.json'));ya={v['video'].rsplit('_',1)[0] for v in json.load(open('lote/plan.json'))['videos']};r={'es':0,'en':0}
+>   for e in c:
+>    f='episodios/'+e+'.json'
+>    if e.startswith('ysi') and e not in ya and os.path.exists(f):
+>     d=json.load(open(f))
+>     if 'labmotor' in d: r[d['idiomas'][0]]+=1
+>   print(r)"
+>   ```
+>   y escribe SOLO los que falten hasta 14 ES + 14 EN (si ya hay 7 ES, escribe 7 ES). Los de la reserva no vuelven a pasar por la
+>   originalidad. Los que quedaban (ysi306, 308, 314 y 315) se reescribieron el 28/12 con `GUION.md`, igual que ep097, ep107, ep108 y ep109: salen tal cual. Reserva del 20/12 (completa, 14 + 14): ES ysi251, 268, 278, 279, 280, 288, 291, 292, 293, 294,
+>   303, 304, 306, 308; EN ysi270, 273, 275, 282, 283, 285, 297, 298, 299, 301, 302, 311, 314, 315
+>   (ysi263, 265 y 287 quitados: repetian ysi190, ysi157 y ysi134 de nuestros canales; `originalidad.py` no lo vio porque solo
+>   compara titulos: antes de escribir, busca tambien el MECANISMO en `episodios/*.json`, en los dos idiomas).
+>   Quemados (propuestos y no escritos, no reusar): ysi242-250, 252-267, 269, 271, 272, 274, 276, 277, 281, 284, 286, 287,
+>   289, 290, 295, 296, 300, 305, 307, 309, 310, 312, 313, 316, 317.
+>   Siguiente id libre: **ysi318**. La prueba `"prueba": "lista"` va en ysi268 (ES) y ysi301 (EN), lote del 22/12 (casillas: `lista()` en `labmotor/base.py`).
 >
 > **Y si (Laboratorio y Mad Maybe Lab):**
 > - Cada escena lleva `"dibujo"`: una linea con lo que se ve ("El prota apoya la mano en la sarten y luego se mira la ampolla").
@@ -253,6 +351,12 @@
 > - **Comprobar:** `python3 motor/blender/validar.py episodios/ysiNNN.json` sin errores, ademas de `literal.py` y `ritmo.py`.
 >   `motor/lote.py plan` los manda solos a `blender3d.yml`; si alguno falla, sale en 2D con sus capas y el lote sigue.
 >
+> **INGENIERIA CON MAQUETAS REALISTAS DEL PC (decision del dueno 21/12, manda sobre todo lo de ingenieria de abajo, desde el lote del 22/12).**
+> Los Shorts de los dos canales de ingenieria se hacen con las maquetas realistas renderizadas en el PC del dueno (Blender Cycles, RTX 5070),
+> no con three.js rayos X ni con la tanda de Blender de Actions. Por eso el martes **no se escribe ningun `cutNNN`**, ni en ingles ni en espanol,
+> no se gasta originalidad en temas de ingenieria y no se anade nada de ingenieria a `lote/cola_auto.json`. Lo ya programado no se toca.
+> Esos videos se suben aparte con `cut_subir.yml` y solo con el OK escrito del dueno. Las reglas de abajo quedan como referencia del formato antiguo.
+>
 > **CANAL DE INGENIERIA EN EL LOTE (decision del dueno 11/12):** A Deeper Look Into Engineering (@DeeperLookEngineering, el antiguo canal de
 > podcasts; token cifrado en la rama `podcasts-nube`) publica Shorts "como funciona X por dentro", pintados en Blender. Cada martes, **14**:
 > - **Ids `cutNNN`** (sigue al ultimo de `episodios/`), `"serie": "cut"`, `"idiomas": ["en"]`, `"tono_voz": "misterio"`, `"musica": "calma"`,
@@ -313,7 +417,7 @@
 > - **Descripcion larga (decision del dueno 13/12):** 2-4 frases que explican el mecanismo con sus cifras, y al final 4-5 hashtags:
 >   `#Shorts #Engineering #HowItWorks` + 2 del tema. **SIN ENLACES (decision del dueno 14/12, los dos canales):** nada de `Sources:` ni `http...`
 >   (cree que YouTube ensena menos los Shorts con links); por si acaso, `motor/subir.py` los quita al subir en los canales de ingenieria.
-> - **Titulo con un dato, una pieza o el reto**, sin el nombre (que no destripe la revelacion) y nunca "How X works" (sale "cubierto": el formato tiene mucha competencia). Ejemplos que
+> - **Titulo con un dato, una pieza o el reto**, sin el nombre (que no destripe la revelacion) o una plantilla de ingenieria de "Titulo y cartel" ("How X ACTUALLY Works" vale desde el 25/12). Ejemplos que
 >   pasaron: ver `lote/originalidad.md`. El campo `originalidad` del json y el `angulo` de la propuesta dicen la pieza o el dato.
 > - **Comprobar:** `validar.py` y `motor/blender/voz_pantalla.py` sin avisos, y que cada `llamada` caiga en pantalla: `MOTOR3D=cycles HOJA=<segundos> pintar.py` en local
 >   (con `pip install bpy==5.3.1`) deja `pos.json`; si una pieza sale de la pantalla en esa accion, cambia de pieza o quita la llamada.
@@ -347,14 +451,14 @@
 > (`largos/labNNN_es.json`, 1.850-2.100 palabras, 14-16 min) cada uno con sus **3 Shorts anzuelo** (`largos/labNNN_s1_es.json`, `_s2_`, `_s3_`)
 > siguiendo `largos/LEEME.md`, valida con `python3 motor/largo_mapas.py --validar largos/labNNN_*.json` si puedes ejecutar python,
 > y anade los dos ids (`"labNNN"`) a `lote/cola_largos.json`. Es parte de la tarea, no opcional.
-> Igual con **CUATRO largos de Historias Sin Blanca** (ingles, ~1.450-1.700 palabras, 9-11 min) en **4 capitulos** con `"partes": true` y **2 anzuelos de reserva** (`_s1_` y `_s2_`) (ver el bloque de partes de arriba) y, si hace falta, planos nuevos:
+> Igual con **CUATRO largos de Historias Sin Blanca** (ingles, ~1.450-1.700 palabras, 9-11 min) en **4 capitulos**, sin `"partes"`, y con **4 Shorts de historia entera** (`_s1_` a `_s4_`, ver UNA FORMULA POR CANAL) y, si hace falta, planos nuevos:
 > `historias/hisNNN_en.json`, `historias/hisNNN_s1_en.json`... y `historias/hisNNN.js`, siguiendo `historias/LEEME.md`;
 > valida con `python3 motor/historia.py historias/hisNNN_*.json` y anade los cuatro ids a `lote/cola_largos.json`.
 >
 > **ESTILO PLANO EN HSB (decision del dueno 15/12, desde el lote del 23/12; guiones del martes 22/12):** de los CUATRO largos HSB de cada
 > semana, el 1.º y el 3.º que anadas a `lote/cola_largos.json` llevan `"estilo": "plano"` (dibujo 2D hecho con codigo, `motor/tres/plano/`);
-> el 2.º y el 4.º siguen en 3D. Asi se alternan en el canal y se compara cual funciona mejor (vistas, % visto). Sus 2 anzuelos de reserva
-> llevan el MISMO `"estilo"` que su largo, y las partes salen solas del largo. Un largo plano usa SOLO los sitios de la tabla
+> el 2.º y el 4.º siguen en 3D. Asi se alternan en el canal y se compara cual funciona mejor (vistas, % visto). Sus 4 Shorts
+> llevan el MISMO `"estilo"` que su largo. Un largo plano usa SOLO los sitios de la tabla
 > "Estilo plano" de `motor/tres/LEEME.md`, sin `largos3d/hisNNN.js` propio ni `tropas`; el resto del guion (reparto, marcas, camaras,
 > poses, caras, objetos, luz, clima, panel, etiquetas, simbolos...) es igual que en 3D. Valida igual que los demas (`render3d.js ... validar`).
 
@@ -374,19 +478,10 @@ Leelo (`gh api "repos/Kstr0o/shorts-auto/contents/lote/nicho.md" -H "Accept: app
 las 2-3 formulas y duraciones que mas se repiten en cada canal. Se copia la FORMA, nunca el tema (los temas pasan por originalidad).
 Las busquedas de cada canal estan en `lote/nicho.json` y siempre son de su mismo nicho.
 
-## Ganchos: 5 opciones puntuadas antes del guion (obligatorio desde el 24/11)
+## Ganchos y guion
 
-Para cada guion (Short, largo, historia o anzuelo), antes de escribir el resto:
-1. Escribe **5 ganchos** (la primera frase, 10 palabras como mucho en Shorts) con **formulas distintas** de `motor/ganchos.json`
-   (21 formulas con ejemplo y "falla si"; `python3 motor/ganchos.py formulas`). Prioriza las que salen en `lote/nicho.md`
-   y las que mejor retienen en nuestro informe (apartado "Donde se va la gente", linea "Por formula de gancho").
-2. Puntualos: `python3 motor/ganchos.py puntuar ganchos.txt` (una opcion por linea; `--largo` para largos e historias).
-   Si no puedes ejecutar python, aplica a ojo sus 4 criterios: concreto (numero/nombre), conflicto (tu o algo en juego),
-   curiosidad (pregunta abierta) y brevedad.
-3. Usa el de mas nota salvo que otro encaje claramente mejor con el titulo (el gancho confirma el titulo). Nada de "vamos a ver".
-4. Apunta en el json del guion: `"gancho": {"formula": "<id>", "nota": N, "descartados": ["...", "..."]}`.
-   Asi el informe diario cruza formula con retencion real y en unas semanas sabremos cuales funcionan en cada canal.
-La nota es orientativa (mira la forma de la frase, no el video): manda la retencion real.
+Todo en `lote/GUION.md` (desde el 28/12): 15 ganchos por guion, como se elige, que va despues, frases prohibidas, pasada de critico y modelos
+completos. Antes de dar el lote por escrito, `python3 motor/guion.py` con todos los guiones a la vez hasta 0 avisos.
 
 ## Titulo y cartel: 10 opciones, se quedan 2 (desde el 24/11)
 
@@ -398,10 +493,31 @@ nombre o fecha, 2 palabras en mayusculas como mucho, el cartel NO repite palabra
 (son lo unico que se lee). Con el guion ya escrito: `python3 motor/titulos.py guion episodios/xxx.json --busqueda "..."`.
 Tags: pocos (hasta 15) y solo para desambiguar (grafias, nombres); nada de muros de tags.
 
+### Plantillas de titulo por canal (desde el lote del 29/12)
+
+Salen de una lista de 100 titulos de videos con mas de 1M de vistas (canales gigantes: son una forma probada, no una garantia).
+Los 10 titulos de cada guion se escriben con las plantillas de su canal y se elige como siempre con `titulos.py`.
+
+| Canal | Plantillas |
+|---|---|
+| El Laboratorio (es) | "¿Que pasa si [desastre]?", "¿Y si [lo impensable]?", "¿Puedes [accion normal] en [sitio raro]?", "Como sobrevivir a [algo mortal]", "Pasa algo raro cuando [haces X]", "Por que siempre [problema tuyo]", "Lo que todos creen mal sobre [X]" |
+| The Mad Maybe Lab (en) | "What Happens If [disaster]?", "What If [the unthinkable]?", "Can You [normal action] In [weird thing]?", "How To Survive [deadly thing]", "Something Weird Happens When You [do X]", "Why You're Always [problem]", "What Everyone Gets Wrong About [X]" |
+| Historias Sin Blanca (en) | "I Survived [time] In [place]", "I Spent [time] In [place]", "[Time] Stranded [in the middle of nowhere]", "I Got Hunted By [someone powerful]", "[$ amount] Every Day You Survive [place]", "Would You [scary thing] For [$ amount]?", "The [thing] Only Some People Can [see]". El largo se cuenta con "you": ahi "You Survived...", "You Spent..."; los anzuelos, con "I" |
+| Broke Toons (en) | "[situacion] (Day N)", con el dia al final (25/12, UNA FORMULA POR CANAL); la situacion puede usar "[boring action] 1,000 times", "selling the world's [superlative] [thing]" o "[$ crazy price] [cheap thing]" |
+| Ingenieria (PC del dueno) | "How [X] ACTUALLY Works", "Most People Don't Know How [X] Works", "Why Are [huge number] [objects] In [odd place]?", "The Hidden [detail] On [ordinary thing]", "This [thing] Shouldn't Exist (But It Does)"; en espanol, traducidas |
+
+- **Repartir:** en los 14 de cada Laboratorio, "¿Y si...?" / "What If...?" en 7 como mucho y cualquier otra en 4 como mucho. En los
+  4 largos de HSB, 4 plantillas distintas.
+- **El video cumple el titulo:** el tiempo, el dinero o el sitio del titulo salen de verdad en el guion. En Laboratorios e ingenieria las
+  cifras son reales. Si para encajar la plantilla hay que exagerar o mentir, se usa otra.
+- La plantilla se elige ANTES de `originalidad.yml` (cambiar el titulo despues obliga a comprobarlo otra vez). La primera frase
+  hablada sigue `GUION.md`: cumple lo que promete el titulo sin tener que repetirlo.
+- No valen las de probar o comprar cosas de verdad ("I Bought...", "I Tested...", "I Have Proof"): nuestros videos son animados.
+
 ## Anzuelos y Shorts sacados de un largo (desde el 24/11)
 
 Un anzuelo no es "el mejor momento": es un tramo que se entiende sin el resto del largo. Cada `_sN_` debe:
-1. empezar con una frase completa NUEVA (la del largo da por sabido el contexto), puntuada con `ganchos.py`;
+1. empezar con una frase completa NUEVA (la del largo da por sabido el contexto), elegida como en `GUION.md`;
 2. tener un giro dentro (una afirmacion y algo que la complica o la demuestra) y acabar en una frase, no a medias;
 3. llevar un cartel de los 2 primeros segundos con palabras distintas a las que se dicen;
 4. cerrar en bucle: la ultima frase prepara la primera.
@@ -431,10 +547,15 @@ pon `"tono_voz"`: `misterio` (intriga, historias raras), `energia` (curiosidad, 
 o `drama` (emotivo, serio). Elige por el contenido, no por el canal. Si falta, se usa el de la serie (ep humor, how/ysi energia, his misterio).
 El espanol no cambia (Jorge).
 
-## Originalidad (obligatorio antes de escribir cualquier guion, pedido del dueno 22/11)
+## Originalidad -> VIRALIDAD (cambio del dueno 20/12: "busquemos la viralidad a partir de ahora, no la originalidad"; "eso si, sin repetirnos")
 
-Ningun episodio, largo ni historia entra en el plan si `lote/originalidad.json` no lo da por **"unico"** (lo exige `motor/lote.py`).
-Siempre dentro del mismo nicho de cada canal: se cambia el angulo, el dato o el formato, nunca el tipo de canal.
+Se eligen los temas que MAS PUEDEN VIRALIZAR, aunque haya videos parecidos en otros canales. Lo unico que no vale es repetirnos:
+ni un tema ya publicado en nuestros canales, ni uno que ya este en nuestra cola o en `episodios/` (en los dos idiomas: ES y EN siguen
+con temas distintos). La comprobacion se sigue lanzando igual (compara con lo nuestro y apunta el autocompletado), pero el veredicto
+**cubierto ya NO bloquea**: `motor/lote.py` deja entrar **unico** y **cubierto**, y para **repetido**, **incompleto** o sin comprobacion.
+Como `originalidad.py` solo compara titulos, busca ademas el MECANISMO del tema en `episodios/*.json` antes de escribir.
+Para la viralidad mira `datos` (historial.csv): en los Y si, los casos raros del dia a dia que te pueden pasar (en clase, en la cama,
+con el movil) retienen mas (decision del dueno 20/12 por tarjeta). Siempre dentro del mismo nicho de cada canal.
 
 1. Escribe `propuestas.json` con mas temas de los que necesitas (unos 1,5 por guion): por cada uno
    `{"id": "ysi015", "serie": "ysi", "titulo": {"es": "...", "en": "..."}, "angulo": "que lo hace distinto",
@@ -444,9 +565,8 @@ Siempre dentro del mismo nicho de cada canal: se cambia el angulo, el dato o el 
    `B=$(gzip -9c propuestas.json | base64 -w0)` y
    `gh api -X POST repos/Kstr0o/shorts-auto/actions/workflows/originalidad.yml/dispatches -f ref=main -f "inputs[propuestas]=$B"`.
    A los ~2 min lee `lote/originalidad.md` de main (`gh api "repos/Kstr0o/shorts-auto/contents/lote/originalidad.md" -H "Accept: application/vnd.github.raw"`).
-3. Veredictos: **unico** = escribelo. **cubierto** = ya hay 3 o mas videos casi iguales en el top 25 de YouTube o uno de mas de 100.000
-   vistas este ano: busca un angulo propio (dato concreto poco conocido, caso real, escala o personaje distinto, comparativa, serie por partes),
-   cambia titulo y busqueda y vuelve a comprobar (una segunda ronda como mucho). **repetido** = ya lo tenemos: descartalo.
+3. Veredictos: **unico** o **cubierto** = escribelo (cubierto solo dice que hay videos parecidos fuera; desde el 20/12 no importa).
+   **repetido** = ya lo tenemos: descartalo. **incompleto** = falta el titulo del otro idioma: anadelo y vuelve a comprobar.
    Si la busqueda en YouTube falla (API o cuota), lo que no se parece a nada nuestro sale **unico** con `"parcial": true`: relanza una vez
    y, si sigue fallando, haz 1 busqueda web por tema para descartar los trillados y escribelo igual (nunca nos quedamos sin videos por la API).
 4. No cambies mucho el titulo despues de comprobarlo (si cambia, `lote.py` pide comprobarlo otra vez).

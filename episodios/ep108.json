@@ -1,0 +1,302 @@
+{
+ "n": 108,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "calma",
+ "titulo_fijo": {
+  "en": "DAY 86: STATUE WITH AN ITCHY NOSE"
+ },
+ "titulo": {
+  "en": "Human Statue With an Itchy Nose (Day 86) 🗿"
+ },
+ "descripcion": {
+  "en": "Toni is up $456. Day 86: silver paint, a hat for coins, and the itchiest nose in the city.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "human statue",
+   "street performer"
+  ]
+ },
+ "originalidad": "A pigeon builds a nest on him and he becomes the most famous statue on the square.",
+ "gancho": {
+  "formula": "te-esta-pasando",
+  "porque": "Todo el mundo ha notado ese picor; prohibido rascarse es la tensión entera del vídeo.",
+  "descartados": [
+   "There's a pigeon on your head and you can't move.",
+   "You haven't blinked in four hours.",
+   "\"Mom, that statue is sweating.\" The statue is you.",
+   "You're a statue, and you need to sneeze.",
+   "A bird is building a house on you.",
+   "If you scratch your nose, you lose twenty dollars.",
+   "You get paid to do nothing, and you're bad at it.",
+   "Everyone is taking photos of you. Don't breathe.",
+   "Your job is to stand still. Your nose disagrees."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "cruzado",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "👃🔥"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Your nose itches, and if you move, nobody pays you. You're a statue. That's Toni, day 86. Painted silver."
+   },
+   "destacar": {
+    "en": [
+     "itches,",
+     "statue."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "sorpresa",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "cruzado",
+     "x": 300,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "💧🗿"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "A woman leans in. \"This one's sweating.\" Toni does not blink. Toni hasn't blinked since ten."
+   },
+   "destacar": {
+    "en": [
+     "sweating.\"",
+     "blinked"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "cruzado",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🐦🏠?"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Then a pigeon lands on his head. It looks around. It likes the area."
+   },
+   "destacar": {
+    "en": [
+     "pigeon",
+     "area."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "cruzado",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🐦➡️🗿"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "It comes back with a stick. \"No,\" says Toni, without moving his lips. It comes back with another stick."
+   },
+   "destacar": {
+    "en": [
+     "stick.",
+     "\"No,\""
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "sorpresa",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "cruzado",
+     "x": 300,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🐦🪹🥚"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Now there's a crowd. The nest has two floors. And his nose is on fire."
+   },
+   "destacar": {
+    "en": [
+     "floors.",
+     "fire."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "sorpresa",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "señala",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$22"
+     },
+     "etiqueta": {
+      "en": "IN THE HAT"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Toni breaks. One finger. One scratch. \"THE STATUE IS ALIVE!\" Everybody runs. The hat stays."
+   },
+   "destacar": {
+    "en": [
+     "scratch.",
+     "ALIVE!\""
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "cruzado",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$478"
+     },
+     "etiqueta": {
+      "en": "DAY 86 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Toni is up four hundred seventy eight. He walks home very, very slowly. There's an egg."
+   },
+   "destacar": {
+    "en": [
+     "slowly.",
+     "egg."
+    ]
+   }
+  }
+ ]
+}

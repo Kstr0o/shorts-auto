@@ -1,0 +1,211 @@
+{
+ "id": "his016_s1_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "estilo": "plano",
+ "formato": "vertical",
+ "titulo": "I Stopped Time to Save My Brother. I Can't Move Him ⏱️",
+ "descripcion": "Time is frozen. You can move anything in the world except him.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "time stopped story",
+  "paused time",
+  "animated story"
+ ],
+ "originalidad": "The rescue that can't be done alone, told in 25 seconds.",
+ "gancho": {
+  "formula": "a-ti",
+  "nota": 0
+ },
+ "reparto": {
+  "YOU": {
+   "color": "#37c8b4",
+   "halo": "#ff7a2e"
+  },
+  "SAM": {
+   "color": "#e8a33a",
+   "halo": "#ffd27a",
+   "pelo": "gorra",
+   "peloColor": "#c0392b",
+   "k": 0.8
+  },
+  "NORA": {
+   "color": "#8a4fd8",
+   "halo": "#c7a6ff",
+   "pelo": "largo",
+   "peloColor": "#2a1a2a"
+  },
+  "DAD": {
+   "color": "#4a6a8a",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#8a8a90",
+   "barba": "#8a8a90",
+   "k": 1.1
+  },
+  "MAN": {
+   "color": "#7a5a4a",
+   "halo": "#ffffff",
+   "pelo": "sombrero"
+  },
+  "GIRL": {
+   "color": "#d86a7a",
+   "halo": "#ffffff",
+   "pelo": "coleta",
+   "peloColor": "#6a3a1a"
+  }
+ },
+ "escenas": [
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "You stopped time one second before the car hits your brother.",
+   "quien": [
+    {
+     "id": "SAM",
+     "en": "paso",
+     "pose": "caido",
+     "e": "miedo"
+    },
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "correr",
+     "e": "miedo"
+    }
+   ],
+   "trafico": false,
+   "simbolo": "!",
+   "anillo": true
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "You try to pull him out. He won't move. Not one inch.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "paso",
+     "pose": "llevar",
+     "e": "miedo"
+    },
+    {
+     "id": "SAM",
+     "en": "parada",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "trafico": false,
+   "etiquetas": [
+    "Not one inch"
+   ]
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 1,
+   "texto": "You can move cups. You can move strangers. Just not him.",
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "mesa1",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Cups: yes",
+    "Strangers: yes",
+    "Sam: no"
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "Three years later you meet a woman with the same watch. She can't move her dad.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:NORA"
+    }
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "Her dad is the one driving the car.",
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "The driver"
+   ]
+  },
+  {
+   "sitio": "azotea",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 1,
+   "texto": "So you save hers, and she saves yours. In the same second you stopped.",
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "NORA",
+     "en": "puerta",
+     "pose": "arriba",
+     "e": "preocupado"
+    }
+   ],
+   "silencio": true
+  }
+ ]
+}

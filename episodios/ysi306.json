@@ -1,0 +1,112 @@
+{
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "labmotor": {
+  "escena": "ysi306"
+ },
+ "titulo": {
+  "es": "¿Y si al despertarte con fiebre tu cuarto pareciera diminuto? 🤒"
+ },
+ "descripcion": {
+  "es": "El tamaño de las cosas no lo ven los ojos: lo calcula una zona de atrás del cerebro. Con fiebre alta puede fallar un rato y las paredes parecen lejísimos y las manos enormes. Es el síndrome de Alicia en el País de las Maravillas, más común en niños.\n\n#Shorts #curiosidades #cuerpohumano"
+ },
+ "tags": {
+  "es": [
+   "síndrome de Alicia",
+   "fiebre",
+   "cerebro",
+   "tamaños"
+  ]
+ },
+ "originalidad": "El cuarto que se encoge con la fiebre, contado con la zona del cerebro que calcula los tamaños y se equivoca.",
+ "gancho": {
+  "formula": "imposible",
+  "porque": "Es la única que se puede pintar (una mano y una puerta) y la que más raro suena sin mentir; \"tu cuarto encoge\" no da miedo.",
+  "descartados": [
+   "Tienes fiebre y la pared se está yendo.",
+   "Tu madre entra en el cuarto y mide lo que un muñeco.",
+   "Te despiertas y tu cama es más grande que tu casa.",
+   "Tu cuarto se aleja y tú no te has movido.",
+   "¿Y si tu mano no parara de crecer mientras la miras?",
+   "Son las tres de la mañana y no llegas a la puerta de tu propio cuarto.",
+   "Enciendes la luz y todo está lejísimos.",
+   "Tus ojos están bien. Tu cuarto, no.",
+   "¿Y si tu cuarto encogiera cada vez que tienes fiebre?"
+  ]
+ },
+ "escenas": [
+  {
+   "texto": {
+    "es": "¿Y si te despertaras con la mano más grande que la puerta?"
+   }
+  },
+  {
+   "texto": {
+    "es": "Tienes fiebre, son las tres, y la pared se está alejando."
+   }
+  },
+  {
+   "texto": {
+    "es": "Levantas la mano para tocarla, y la mano no para de crecer."
+   }
+  },
+  {
+   "texto": {
+    "es": "Cierras los ojos, los abres... y sigue igual."
+   }
+  },
+  {
+   "texto": {
+    "es": "Y tus ojos no fallan: mandan la foto perfecta."
+   }
+  },
+  {
+   "texto": {
+    "es": "Pero en la foto no viene el tamaño. Ese lo calcula tu cerebro, aquí detrás."
+   }
+  },
+  {
+   "texto": {
+    "es": "Y con fiebre, se le van las cuentas."
+   }
+  },
+  {
+   "texto": {
+    "es": "Coge una puerta normal, y le sale de casa de muñecas."
+   }
+  },
+  {
+   "texto": {
+    "es": "Coge tu mano, y le sale de gigante."
+   }
+  },
+  {
+   "texto": {
+    "es": "Ves perfectamente, y no puedes fiarte de nada."
+   }
+  },
+  {
+   "texto": {
+    "es": "Y justo cuando vas a gritar, la pared vuelve de golpe a su sitio."
+   }
+  },
+  {
+   "texto": {
+    "es": "A un médico le recordó a un cuento: síndrome de Alicia."
+   }
+  },
+  {
+   "texto": {
+    "es": ""
+   }
+  },
+  {
+   "texto": {
+    "es": "Por la mañana, por si acaso, mides la mano con la puerta."
+   }
+  }
+ ],
+ "formula": "corta"
+}

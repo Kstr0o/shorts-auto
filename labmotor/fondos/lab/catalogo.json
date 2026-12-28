@@ -1,0 +1,1562 @@
+[
+{
+"id": "01-salon-dia",
+"tipo": "escenario",
+"tema": "salon dia",
+"luz": 131
+},
+{
+"id": "02-salon-noche",
+"tipo": "escenario",
+"tema": "salon noche",
+"luz": 76
+},
+{
+"id": "03-dormitorio-noche",
+"tipo": "escenario",
+"tema": "dormitorio noche",
+"luz": 94
+},
+{
+"id": "04-dormitorio-manana",
+"tipo": "escenario",
+"tema": "dormitorio manana",
+"luz": 131
+},
+{
+"id": "05-cocina",
+"tipo": "escenario",
+"tema": "cocina",
+"luz": 136
+},
+{
+"id": "06-cocina-noche",
+"tipo": "escenario",
+"tema": "cocina noche",
+"luz": 84
+},
+{
+"id": "07-bano",
+"tipo": "escenario",
+"tema": "bano",
+"luz": 134
+},
+{
+"id": "08-bano-vapor",
+"tipo": "escenario",
+"tema": "bano vapor",
+"luz": 116
+},
+{
+"id": "09-pasillo-puerta",
+"tipo": "escenario",
+"tema": "pasillo puerta",
+"luz": 112
+},
+{
+"id": "10-escritorio",
+"tipo": "escenario",
+"tema": "escritorio",
+"luz": 123
+},
+{
+"id": "11-comedor",
+"tipo": "escenario",
+"tema": "comedor",
+"luz": 119
+},
+{
+"id": "12-terraza-noche",
+"tipo": "escenario",
+"tema": "terraza noche",
+"luz": 92
+},
+{
+"id": "13-lavadero",
+"tipo": "escenario",
+"tema": "lavadero",
+"luz": 138
+},
+{
+"id": "14-garaje",
+"tipo": "escenario",
+"tema": "garaje",
+"luz": 131
+},
+{
+"id": "15-desvan",
+"tipo": "escenario",
+"tema": "desvan",
+"luz": 111
+},
+{
+"id": "16-sotano",
+"tipo": "escenario",
+"tema": "sotano",
+"luz": 119
+},
+{
+"id": "17-calle-dia",
+"tipo": "escenario",
+"tema": "calle dia",
+"luz": 133
+},
+{
+"id": "18-calle-noche-lluvia",
+"tipo": "escenario",
+"tema": "calle noche lluvia",
+"luz": 86
+},
+{
+"id": "19-parada-bus",
+"tipo": "escenario",
+"tema": "parada bus",
+"luz": 135
+},
+{
+"id": "20-metro-anden",
+"tipo": "escenario",
+"tema": "metro anden",
+"luz": 115
+},
+{
+"id": "21-supermercado",
+"tipo": "escenario",
+"tema": "supermercado",
+"luz": 135
+},
+{
+"id": "22-aula",
+"tipo": "escenario",
+"tema": "aula",
+"luz": 121
+},
+{
+"id": "23-patio-colegio",
+"tipo": "escenario",
+"tema": "patio colegio",
+"luz": 141
+},
+{
+"id": "24-hospital-consulta",
+"tipo": "escenario",
+"tema": "hospital consulta",
+"luz": 152
+},
+{
+"id": "25-gimnasio",
+"tipo": "escenario",
+"tema": "gimnasio",
+"luz": 123
+},
+{
+"id": "26-piscina-cubierta",
+"tipo": "escenario",
+"tema": "piscina cubierta",
+"luz": 148
+},
+{
+"id": "27-ascensor",
+"tipo": "escenario",
+"tema": "ascensor",
+"luz": 98
+},
+{
+"id": "28-avion-pasillo",
+"tipo": "escenario",
+"tema": "avion pasillo",
+"luz": 110
+},
+{
+"id": "29-parque-dia",
+"tipo": "escenario",
+"tema": "parque dia",
+"luz": 140
+},
+{
+"id": "30-playa-dia",
+"tipo": "escenario",
+"tema": "playa dia",
+"luz": 161
+},
+{
+"id": "31-playa-atardecer",
+"tipo": "escenario",
+"tema": "playa atardecer",
+"luz": 132
+},
+{
+"id": "32-bosque",
+"tipo": "escenario",
+"tema": "bosque",
+"luz": 124
+},
+{
+"id": "33-montana-cima",
+"tipo": "escenario",
+"tema": "montana cima",
+"luz": 140
+},
+{
+"id": "34-nieve",
+"tipo": "escenario",
+"tema": "nieve",
+"luz": 166
+},
+{
+"id": "35-lago-helado",
+"tipo": "escenario",
+"tema": "lago helado",
+"luz": 151
+},
+{
+"id": "36-desierto",
+"tipo": "escenario",
+"tema": "desierto",
+"luz": 170
+},
+{
+"id": "37-tormenta-campo",
+"tipo": "escenario",
+"tema": "tormenta campo",
+"luz": 101
+},
+{
+"id": "38-noche-estrellada",
+"tipo": "escenario",
+"tema": "noche estrellada",
+"luz": 72
+},
+{
+"id": "39-cueva",
+"tipo": "escenario",
+"tema": "cueva",
+"luz": 115
+},
+{
+"id": "40-barco-cubierta",
+"tipo": "escenario",
+"tema": "barco cubierta",
+"luz": 131
+},
+{
+"id": "41-huerto",
+"tipo": "escenario",
+"tema": "huerto",
+"luz": 142
+},
+{
+"id": "42-selva",
+"tipo": "escenario",
+"tema": "selva",
+"luz": 120
+},
+{
+"id": "43-volcan-lejos",
+"tipo": "escenario",
+"tema": "volcan lejos",
+"luz": 134
+},
+{
+"id": "44-azotea-cielo",
+"tipo": "escenario",
+"tema": "azotea cielo",
+"luz": 150
+},
+{
+"id": "45-interior-neuronas",
+"tipo": "interior",
+"tema": "interior neuronas",
+"luz": 18
+},
+{
+"id": "46-interior-sangre",
+"tipo": "interior",
+"tema": "interior sangre",
+"luz": 13
+},
+{
+"id": "47-interior-pulmon",
+"tipo": "interior",
+"tema": "interior pulmon",
+"luz": 22
+},
+{
+"id": "48-interior-estomago",
+"tipo": "interior",
+"tema": "interior estomago",
+"luz": 14
+},
+{
+"id": "49-interior-piel",
+"tipo": "interior",
+"tema": "interior piel",
+"luz": 11
+},
+{
+"id": "50-interior-hueso",
+"tipo": "interior",
+"tema": "interior hueso",
+"luz": 18
+},
+{
+"id": "51-atomos",
+"tipo": "interior",
+"tema": "atomos",
+"luz": 15
+},
+{
+"id": "52-moleculas-agua",
+"tipo": "interior",
+"tema": "moleculas agua",
+"luz": 18
+},
+{
+"id": "53-microscopio",
+"tipo": "interior",
+"tema": "microscopio",
+"luz": 7
+},
+{
+"id": "54-espacio-profundo",
+"tipo": "interior",
+"tema": "espacio profundo",
+"luz": 14
+},
+{
+"id": "55-bajo-tierra",
+"tipo": "interior",
+"tema": "bajo tierra",
+"luz": 22
+},
+{
+"id": "56-bajo-agua",
+"tipo": "interior",
+"tema": "bajo agua",
+"luz": 18
+},
+{
+"id": "57-dentro-maquina",
+"tipo": "interior",
+"tema": "dentro maquina",
+"luz": 18
+},
+{
+"id": "58-electricidad",
+"tipo": "interior",
+"tema": "electricidad",
+"luz": 11
+},
+{
+"id": "59-atmosfera-capas",
+"tipo": "interior",
+"tema": "atmosfera capas",
+"luz": 12
+},
+{
+"id": "60-corriente-aire",
+"tipo": "interior",
+"tema": "corriente aire",
+"luz": 14
+},
+{
+"id": "61-cuarto-infantil",
+"tipo": "escenario",
+"tema": "cuarto infantil",
+"luz": 127
+},
+{
+"id": "62-cuarto-adolescente",
+"tipo": "escenario",
+"tema": "cuarto adolescente",
+"luz": 131
+},
+{
+"id": "63-dormitorio-tormenta",
+"tipo": "escenario",
+"tema": "dormitorio tormenta",
+"luz": 95
+},
+{
+"id": "64-dormitorio-invierno",
+"tipo": "escenario",
+"tema": "dormitorio invierno",
+"luz": 116
+},
+{
+"id": "65-dormitorio-madrugada",
+"tipo": "escenario",
+"tema": "dormitorio madrugada",
+"luz": 101
+},
+{
+"id": "66-dormitorio-siesta",
+"tipo": "escenario",
+"tema": "dormitorio siesta",
+"luz": 119
+},
+{
+"id": "67-litera",
+"tipo": "escenario",
+"tema": "litera",
+"luz": 110
+},
+{
+"id": "68-salon-chimenea",
+"tipo": "escenario",
+"tema": "salon chimenea",
+"luz": 92
+},
+{
+"id": "69-salon-lluvia",
+"tipo": "escenario",
+"tema": "salon lluvia",
+"luz": 114
+},
+{
+"id": "70-salon-apagon",
+"tipo": "escenario",
+"tema": "salon apagon",
+"luz": 60
+},
+{
+"id": "71-cocina-amanecer",
+"tipo": "escenario",
+"tema": "cocina amanecer",
+"luz": 120
+},
+{
+"id": "72-despensa",
+"tipo": "escenario",
+"tema": "despensa",
+"luz": 131
+},
+{
+"id": "73-bano-noche",
+"tipo": "escenario",
+"tema": "bano noche",
+"luz": 83
+},
+{
+"id": "74-ducha",
+"tipo": "escenario",
+"tema": "ducha",
+"luz": 121
+},
+{
+"id": "75-pasillo-noche",
+"tipo": "escenario",
+"tema": "pasillo noche",
+"luz": 92
+},
+{
+"id": "76-escalera-casa",
+"tipo": "escenario",
+"tema": "escalera casa",
+"luz": 131
+},
+{
+"id": "77-patio-interior",
+"tipo": "escenario",
+"tema": "patio interior",
+"luz": 130
+},
+{
+"id": "78-balcon-amanecer",
+"tipo": "escenario",
+"tema": "balcon amanecer",
+"luz": 135
+},
+{
+"id": "79-jardin-casa",
+"tipo": "escenario",
+"tema": "jardin casa",
+"luz": 124
+},
+{
+"id": "80-trastero",
+"tipo": "escenario",
+"tema": "trastero",
+"luz": 123
+},
+{
+"id": "81-biblioteca",
+"tipo": "escenario",
+"tema": "biblioteca",
+"luz": 123
+},
+{
+"id": "82-laboratorio-quimica",
+"tipo": "escenario",
+"tema": "laboratorio quimica",
+"luz": 119
+},
+{
+"id": "83-laboratorio-fisica",
+"tipo": "escenario",
+"tema": "laboratorio fisica",
+"luz": 120
+},
+{
+"id": "84-laboratorio-biologia",
+"tipo": "escenario",
+"tema": "laboratorio biologia",
+"luz": 111
+},
+{
+"id": "85-observatorio",
+"tipo": "escenario",
+"tema": "observatorio",
+"luz": 123
+},
+{
+"id": "86-planetario",
+"tipo": "escenario",
+"tema": "planetario",
+"luz": 91
+},
+{
+"id": "87-museo-geologia",
+"tipo": "escenario",
+"tema": "museo geologia",
+"luz": 139
+},
+{
+"id": "88-museo-espacial",
+"tipo": "escenario",
+"tema": "museo espacial",
+"luz": 136
+},
+{
+"id": "89-invernadero-cientifico",
+"tipo": "escenario",
+"tema": "invernadero cientifico",
+"luz": 140
+},
+{
+"id": "90-sala-ordenadores",
+"tipo": "escenario",
+"tema": "sala ordenadores",
+"luz": 142
+},
+{
+"id": "91-universidad",
+"tipo": "escenario",
+"tema": "universidad",
+"luz": 129
+},
+{
+"id": "92-colegio-pasillo",
+"tipo": "escenario",
+"tema": "colegio pasillo",
+"luz": 133
+},
+{
+"id": "93-comedor-escolar",
+"tipo": "escenario",
+"tema": "comedor escolar",
+"luz": 138
+},
+{
+"id": "94-taller-tecnologia",
+"tipo": "escenario",
+"tema": "taller tecnologia",
+"luz": 124
+},
+{
+"id": "95-sala-musica",
+"tipo": "escenario",
+"tema": "sala musica",
+"luz": 123
+},
+{
+"id": "96-auditorio",
+"tipo": "escenario",
+"tema": "auditorio",
+"luz": 91
+},
+{
+"id": "97-estudio-radio",
+"tipo": "escenario",
+"tema": "estudio radio",
+"luz": 99
+},
+{
+"id": "98-estudio-fotografia",
+"tipo": "escenario",
+"tema": "estudio fotografia",
+"luz": 113
+},
+{
+"id": "99-archivo-antiguo",
+"tipo": "escenario",
+"tema": "archivo antiguo",
+"luz": 114
+},
+{
+"id": "100-estacion-meteorologica",
+"tipo": "escenario",
+"tema": "estacion meteorologica",
+"luz": 143
+},
+{
+"id": "101-urgencias-hospital",
+"tipo": "escenario",
+"tema": "urgencias hospital",
+"luz": 130
+},
+{
+"id": "102-pasillo-hospital",
+"tipo": "escenario",
+"tema": "pasillo hospital",
+"luz": 141
+},
+{
+"id": "103-habitacion-hospital",
+"tipo": "escenario",
+"tema": "habitacion hospital",
+"luz": 125
+},
+{
+"id": "104-habitacion-hospital-noche",
+"tipo": "escenario",
+"tema": "habitacion hospital noche",
+"luz": 93
+},
+{
+"id": "105-quirofano",
+"tipo": "escenario",
+"tema": "quirofano",
+"luz": 122
+},
+{
+"id": "106-sala-espera",
+"tipo": "escenario",
+"tema": "sala espera",
+"luz": 138
+},
+{
+"id": "107-radiologia",
+"tipo": "escenario",
+"tema": "radiologia",
+"luz": 142
+},
+{
+"id": "108-resonancia-magnetica",
+"tipo": "escenario",
+"tema": "resonancia magnetica",
+"luz": 125
+},
+{
+"id": "109-dentista",
+"tipo": "escenario",
+"tema": "dentista",
+"luz": 139
+},
+{
+"id": "110-oftalmologia",
+"tipo": "escenario",
+"tema": "oftalmologia",
+"luz": 131
+},
+{
+"id": "111-fisioterapia",
+"tipo": "escenario",
+"tema": "fisioterapia",
+"luz": 142
+},
+{
+"id": "112-farmacia",
+"tipo": "escenario",
+"tema": "farmacia",
+"luz": 127
+},
+{
+"id": "113-ambulancia-interior",
+"tipo": "escenario",
+"tema": "ambulancia interior",
+"luz": 117
+},
+{
+"id": "114-hospital-exterior",
+"tipo": "escenario",
+"tema": "hospital exterior",
+"luz": 148
+},
+{
+"id": "115-laboratorio-clinico",
+"tipo": "escenario",
+"tema": "laboratorio clinico",
+"luz": 126
+},
+{
+"id": "116-sala-suenos",
+"tipo": "escenario",
+"tema": "sala suenos",
+"luz": 128
+},
+{
+"id": "117-audiometria",
+"tipo": "escenario",
+"tema": "audiometria",
+"luz": 91
+},
+{
+"id": "118-consulta-cardiologia",
+"tipo": "escenario",
+"tema": "consulta cardiologia",
+"luz": 132
+},
+{
+"id": "119-rehabilitacion",
+"tipo": "escenario",
+"tema": "rehabilitacion",
+"luz": 149
+},
+{
+"id": "120-banco-sangre",
+"tipo": "escenario",
+"tema": "banco sangre",
+"luz": 111
+},
+{
+"id": "121-panaderia",
+"tipo": "escenario",
+"tema": "panaderia",
+"luz": 124
+},
+{
+"id": "122-cafeteria",
+"tipo": "escenario",
+"tema": "cafeteria",
+"luz": 137
+},
+{
+"id": "123-restaurante",
+"tipo": "escenario",
+"tema": "restaurante",
+"luz": 110
+},
+{
+"id": "124-heladeria",
+"tipo": "escenario",
+"tema": "heladeria",
+"luz": 134
+},
+{
+"id": "125-mercado-fruta",
+"tipo": "escenario",
+"tema": "mercado fruta",
+"luz": 147
+},
+{
+"id": "126-pescaderia",
+"tipo": "escenario",
+"tema": "pescaderia",
+"luz": 128
+},
+{
+"id": "127-tienda-ropa",
+"tipo": "escenario",
+"tema": "tienda ropa",
+"luz": 136
+},
+{
+"id": "128-zapateria",
+"tipo": "escenario",
+"tema": "zapateria",
+"luz": 110
+},
+{
+"id": "129-lavanderia",
+"tipo": "escenario",
+"tema": "lavanderia",
+"luz": 142
+},
+{
+"id": "130-peluqueria",
+"tipo": "escenario",
+"tema": "peluqueria",
+"luz": 143
+},
+{
+"id": "131-cine",
+"tipo": "escenario",
+"tema": "cine",
+"luz": 95
+},
+{
+"id": "132-teatro",
+"tipo": "escenario",
+"tema": "teatro",
+"luz": 87
+},
+{
+"id": "133-centro-comercial",
+"tipo": "escenario",
+"tema": "centro comercial",
+"luz": 166
+},
+{
+"id": "134-hotel-recepcion",
+"tipo": "escenario",
+"tema": "hotel recepcion",
+"luz": 124
+},
+{
+"id": "135-hotel-habitacion",
+"tipo": "escenario",
+"tema": "hotel habitacion",
+"luz": 115
+},
+{
+"id": "136-oficina",
+"tipo": "escenario",
+"tema": "oficina",
+"luz": 112
+},
+{
+"id": "137-oficina-noche",
+"tipo": "escenario",
+"tema": "oficina noche",
+"luz": 76
+},
+{
+"id": "138-banco-caja-fuerte",
+"tipo": "escenario",
+"tema": "banco caja fuerte",
+"luz": 109
+},
+{
+"id": "139-aparcamiento-subterraneo",
+"tipo": "escenario",
+"tema": "aparcamiento subterraneo",
+"luz": 102
+},
+{
+"id": "140-taller-mecanico",
+"tipo": "escenario",
+"tema": "taller mecanico",
+"luz": 124
+},
+{
+"id": "141-estacion-tren",
+"tipo": "escenario",
+"tema": "estacion tren",
+"luz": 131
+},
+{
+"id": "142-tren-interior",
+"tipo": "escenario",
+"tema": "tren interior",
+"luz": 98
+},
+{
+"id": "143-tren-nocturno",
+"tipo": "escenario",
+"tema": "tren nocturno",
+"luz": 67
+},
+{
+"id": "144-metro-interior",
+"tipo": "escenario",
+"tema": "metro interior",
+"luz": 108
+},
+{
+"id": "145-autobus-interior",
+"tipo": "escenario",
+"tema": "autobus interior",
+"luz": 114
+},
+{
+"id": "146-tranvia-calle",
+"tipo": "escenario",
+"tema": "tranvia calle",
+"luz": 146
+},
+{
+"id": "147-aeropuerto-terminal",
+"tipo": "escenario",
+"tema": "aeropuerto terminal",
+"luz": 155
+},
+{
+"id": "148-aeropuerto-pista",
+"tipo": "escenario",
+"tema": "aeropuerto pista",
+"luz": 151
+},
+{
+"id": "149-hangar",
+"tipo": "escenario",
+"tema": "hangar",
+"luz": 135
+},
+{
+"id": "150-puerto",
+"tipo": "escenario",
+"tema": "puerto",
+"luz": 151
+},
+{
+"id": "151-faro-acantilado",
+"tipo": "escenario",
+"tema": "faro acantilado",
+"luz": 139
+},
+{
+"id": "152-submarino-interior",
+"tipo": "escenario",
+"tema": "submarino interior",
+"luz": 94
+},
+{
+"id": "153-barco-puente-de-mando",
+"tipo": "escenario",
+"tema": "barco puente de mando",
+"luz": 104
+},
+{
+"id": "154-carretera-desierto",
+"tipo": "escenario",
+"tema": "carretera desierto",
+"luz": 98
+},
+{
+"id": "155-tunel-carretera",
+"tipo": "escenario",
+"tema": "tunel carretera",
+"luz": 97
+},
+{
+"id": "156-autopista-noche",
+"tipo": "escenario",
+"tema": "autopista noche",
+"luz": 75
+},
+{
+"id": "157-puente-colgante",
+"tipo": "escenario",
+"tema": "puente colgante",
+"luz": 138
+},
+{
+"id": "158-carril-bici",
+"tipo": "escenario",
+"tema": "carril bici",
+"luz": 127
+},
+{
+"id": "159-gasolinera",
+"tipo": "escenario",
+"tema": "gasolinera",
+"luz": 129
+},
+{
+"id": "160-teleferico-interior",
+"tipo": "escenario",
+"tema": "teleferico interior",
+"luz": 120
+},
+{
+"id": "161-cancha-baloncesto",
+"tipo": "escenario",
+"tema": "cancha baloncesto",
+"luz": 126
+},
+{
+"id": "162-campo-futbol",
+"tipo": "escenario",
+"tema": "campo futbol",
+"luz": 130
+},
+{
+"id": "163-pista-atletismo",
+"tipo": "escenario",
+"tema": "pista atletismo",
+"luz": 144
+},
+{
+"id": "164-pista-hielo",
+"tipo": "escenario",
+"tema": "pista hielo",
+"luz": 144
+},
+{
+"id": "165-piscina-exterior",
+"tipo": "escenario",
+"tema": "piscina exterior",
+"luz": 154
+},
+{
+"id": "166-vestuario",
+"tipo": "escenario",
+"tema": "vestuario",
+"luz": 110
+},
+{
+"id": "167-rocodromo",
+"tipo": "escenario",
+"tema": "rocodromo",
+"luz": 147
+},
+{
+"id": "168-pista-tenis",
+"tipo": "escenario",
+"tema": "pista tenis",
+"luz": 134
+},
+{
+"id": "169-skatepark",
+"tipo": "escenario",
+"tema": "skatepark",
+"luz": 152
+},
+{
+"id": "170-estadio-noche",
+"tipo": "escenario",
+"tema": "estadio noche",
+"luz": 86
+},
+{
+"id": "171-plaza-fuente",
+"tipo": "escenario",
+"tema": "plaza fuente",
+"luz": 149
+},
+{
+"id": "172-calle-niebla",
+"tipo": "escenario",
+"tema": "calle niebla",
+"luz": 139
+},
+{
+"id": "173-calle-nevada",
+"tipo": "escenario",
+"tema": "calle nevada",
+"luz": 144
+},
+{
+"id": "174-calle-verano",
+"tipo": "escenario",
+"tema": "calle verano",
+"luz": 147
+},
+{
+"id": "175-calle-amanecer",
+"tipo": "escenario",
+"tema": "calle amanecer",
+"luz": 136
+},
+{
+"id": "176-calle-apagon",
+"tipo": "escenario",
+"tema": "calle apagon",
+"luz": 88
+},
+{
+"id": "177-callejon-noche",
+"tipo": "escenario",
+"tema": "callejon noche",
+"luz": 87
+},
+{
+"id": "178-azotea-noche",
+"tipo": "escenario",
+"tema": "azotea noche",
+"luz": 92
+},
+{
+"id": "179-parque-otono",
+"tipo": "escenario",
+"tema": "parque otono",
+"luz": 137
+},
+{
+"id": "180-parque-noche",
+"tipo": "escenario",
+"tema": "parque noche",
+"luz": 95
+},
+{
+"id": "181-lago-alpino",
+"tipo": "escenario",
+"tema": "lago alpino",
+"luz": 141
+},
+{
+"id": "182-lago-noche",
+"tipo": "escenario",
+"tema": "lago noche",
+"luz": 104
+},
+{
+"id": "183-lago-hielo-agrietado",
+"tipo": "escenario",
+"tema": "lago hielo agrietado",
+"luz": 147
+},
+{
+"id": "184-rio-bosque",
+"tipo": "escenario",
+"tema": "rio bosque",
+"luz": 127
+},
+{
+"id": "185-cascada",
+"tipo": "escenario",
+"tema": "cascada",
+"luz": 148
+},
+{
+"id": "186-pantano-bruma",
+"tipo": "escenario",
+"tema": "pantano bruma",
+"luz": 129
+},
+{
+"id": "187-manglar",
+"tipo": "escenario",
+"tema": "manglar",
+"luz": 125
+},
+{
+"id": "188-playa-tormenta",
+"tipo": "escenario",
+"tema": "playa tormenta",
+"luz": 126
+},
+{
+"id": "189-playa-noche",
+"tipo": "escenario",
+"tema": "playa noche",
+"luz": 106
+},
+{
+"id": "190-costa-rocas",
+"tipo": "escenario",
+"tema": "costa rocas",
+"luz": 156
+},
+{
+"id": "191-arrecife-submarino",
+"tipo": "escenario",
+"tema": "arrecife submarino",
+"luz": 137
+},
+{
+"id": "192-fondo-oceano",
+"tipo": "escenario",
+"tema": "fondo oceano",
+"luz": 72
+},
+{
+"id": "193-cueva-submarina",
+"tipo": "escenario",
+"tema": "cueva submarina",
+"luz": 113
+},
+{
+"id": "194-bajo-hielo-lago",
+"tipo": "escenario",
+"tema": "bajo hielo lago",
+"luz": 128
+},
+{
+"id": "195-mar-abierto",
+"tipo": "escenario",
+"tema": "mar abierto",
+"luz": 141
+},
+{
+"id": "196-glaciar",
+"tipo": "escenario",
+"tema": "glaciar",
+"luz": 163
+},
+{
+"id": "197-iceberg",
+"tipo": "escenario",
+"tema": "iceberg",
+"luz": 173
+},
+{
+"id": "198-aurora-boreal",
+"tipo": "escenario",
+"tema": "aurora boreal",
+"luz": 105
+},
+{
+"id": "199-tundra",
+"tipo": "escenario",
+"tema": "tundra",
+"luz": 138
+},
+{
+"id": "200-geiser",
+"tipo": "escenario",
+"tema": "geiser",
+"luz": 152
+},
+{
+"id": "201-valle-primavera",
+"tipo": "escenario",
+"tema": "valle primavera",
+"luz": 156
+},
+{
+"id": "202-pradera-flores",
+"tipo": "escenario",
+"tema": "pradera flores",
+"luz": 141
+},
+{
+"id": "203-bosque-otono",
+"tipo": "escenario",
+"tema": "bosque otono",
+"luz": 139
+},
+{
+"id": "204-bosque-noche",
+"tipo": "escenario",
+"tema": "bosque noche",
+"luz": 84
+},
+{
+"id": "205-bosque-niebla",
+"tipo": "escenario",
+"tema": "bosque niebla",
+"luz": 131
+},
+{
+"id": "206-bosque-incendio",
+"tipo": "escenario",
+"tema": "bosque incendio",
+"luz": 109
+},
+{
+"id": "207-bambu-bosque",
+"tipo": "escenario",
+"tema": "bambu bosque",
+"luz": 138
+},
+{
+"id": "208-sabana",
+"tipo": "escenario",
+"tema": "sabana",
+"luz": 150
+},
+{
+"id": "209-oasis",
+"tipo": "escenario",
+"tema": "oasis",
+"luz": 154
+},
+{
+"id": "210-canon-rojo",
+"tipo": "escenario",
+"tema": "canon rojo",
+"luz": 147
+},
+{
+"id": "211-cueva-cristales",
+"tipo": "escenario",
+"tema": "cueva cristales",
+"luz": 132
+},
+{
+"id": "212-cueva-lava",
+"tipo": "escenario",
+"tema": "cueva lava",
+"luz": 101
+},
+{
+"id": "213-crater-volcan",
+"tipo": "escenario",
+"tema": "crater volcan",
+"luz": 116
+},
+{
+"id": "214-campo-tornado",
+"tipo": "escenario",
+"tema": "campo tornado",
+"luz": 129
+},
+{
+"id": "215-campo-rayos",
+"tipo": "escenario",
+"tema": "campo rayos",
+"luz": 127
+},
+{
+"id": "216-montana-ventisca",
+"tipo": "escenario",
+"tema": "montana ventisca",
+"luz": 150
+},
+{
+"id": "217-campamento",
+"tipo": "escenario",
+"tema": "campamento",
+"luz": 128
+},
+{
+"id": "218-granja",
+"tipo": "escenario",
+"tema": "granja",
+"luz": 128
+},
+{
+"id": "219-campo-trigo",
+"tipo": "escenario",
+"tema": "campo trigo",
+"luz": 153
+},
+{
+"id": "220-vinedo",
+"tipo": "escenario",
+"tema": "vinedo",
+"luz": 143
+},
+{
+"id": "221-luna-superficie",
+"tipo": "escenario",
+"tema": "luna superficie",
+"luz": 88
+},
+{
+"id": "222-marte-superficie",
+"tipo": "escenario",
+"tema": "marte superficie",
+"luz": 124
+},
+{
+"id": "223-estacion-espacial-interior",
+"tipo": "escenario",
+"tema": "estacion espacial interior",
+"luz": 121
+},
+{
+"id": "224-nave-cabina",
+"tipo": "escenario",
+"tema": "nave cabina",
+"luz": 85
+},
+{
+"id": "225-base-lunar",
+"tipo": "escenario",
+"tema": "base lunar",
+"luz": 109
+},
+{
+"id": "226-asteroide-superficie",
+"tipo": "escenario",
+"tema": "asteroide superficie",
+"luz": 107
+},
+{
+"id": "227-saturno-anillos",
+"tipo": "escenario",
+"tema": "saturno anillos",
+"luz": 124
+},
+{
+"id": "228-eclipse-solar",
+"tipo": "escenario",
+"tema": "eclipse solar",
+"luz": 120
+},
+{
+"id": "229-tierra-prehistorica",
+"tipo": "escenario",
+"tema": "tierra prehistorica",
+"luz": 143
+},
+{
+"id": "230-ciudad-futurista",
+"tipo": "escenario",
+"tema": "ciudad futurista",
+"luz": 147
+},
+{
+"id": "231-central-electrica",
+"tipo": "escenario",
+"tema": "central electrica",
+"luz": 112
+},
+{
+"id": "232-parque-eolico",
+"tipo": "escenario",
+"tema": "parque eolico",
+"luz": 146
+},
+{
+"id": "233-presa-hidraulica",
+"tipo": "escenario",
+"tema": "presa hidraulica",
+"luz": 151
+},
+{
+"id": "234-fabrica-robots",
+"tipo": "escenario",
+"tema": "fabrica robots",
+"luz": 138
+},
+{
+"id": "235-mina-subterranea",
+"tipo": "escenario",
+"tema": "mina subterranea",
+"luz": 103
+},
+{
+"id": "236-sala-servidores",
+"tipo": "escenario",
+"tema": "sala servidores",
+"luz": 102
+},
+{
+"id": "237-sala-motores",
+"tipo": "escenario",
+"tema": "sala motores",
+"luz": 116
+},
+{
+"id": "238-taller-relojeria",
+"tipo": "escenario",
+"tema": "taller relojeria",
+"luz": 130
+},
+{
+"id": "239-tunel-viento",
+"tipo": "escenario",
+"tema": "tunel viento",
+"luz": 117
+},
+{
+"id": "240-camara-criogenica",
+"tipo": "escenario",
+"tema": "camara criogenica",
+"luz": 124
+},
+{
+"id": "241-interior-corazon",
+"tipo": "interior",
+"tema": "interior corazon",
+"luz": 13
+},
+{
+"id": "242-interior-cerebro",
+"tipo": "interior",
+"tema": "interior cerebro",
+"luz": 13
+},
+{
+"id": "243-interior-ojo",
+"tipo": "interior",
+"tema": "interior ojo",
+"luz": 15
+},
+{
+"id": "244-interior-oido",
+"tipo": "interior",
+"tema": "interior oido",
+"luz": 26
+},
+{
+"id": "245-interior-nervio",
+"tipo": "interior",
+"tema": "interior nervio",
+"luz": 15
+},
+{
+"id": "246-interior-musculo",
+"tipo": "interior",
+"tema": "interior musculo",
+"luz": 11
+},
+{
+"id": "247-interior-intestino",
+"tipo": "interior",
+"tema": "interior intestino",
+"luz": 23
+},
+{
+"id": "248-interior-traquea",
+"tipo": "interior",
+"tema": "interior traquea",
+"luz": 15
+},
+{
+"id": "249-interior-articulacion",
+"tipo": "interior",
+"tema": "interior articulacion",
+"luz": 12
+},
+{
+"id": "250-interior-diente",
+"tipo": "interior",
+"tema": "interior diente",
+"luz": 14
+},
+{
+"id": "251-interior-rinon",
+"tipo": "interior",
+"tema": "interior rinon",
+"luz": 13
+},
+{
+"id": "252-interior-higado",
+"tipo": "interior",
+"tema": "interior higado",
+"luz": 13
+},
+{
+"id": "253-interior-celula",
+"tipo": "interior",
+"tema": "interior celula",
+"luz": 15
+},
+{
+"id": "254-adn",
+"tipo": "interior",
+"tema": "adn",
+"luz": 20
+},
+{
+"id": "255-sinapsis",
+"tipo": "interior",
+"tema": "sinapsis",
+"luz": 13
+},
+{
+"id": "256-capilares",
+"tipo": "interior",
+"tema": "capilares",
+"luz": 17
+},
+{
+"id": "257-interior-planta",
+"tipo": "interior",
+"tema": "interior planta",
+"luz": 15
+},
+{
+"id": "258-campo-magnetico",
+"tipo": "interior",
+"tema": "campo magnetico",
+"luz": 15
+},
+{
+"id": "259-ondas-sonoras",
+"tipo": "interior",
+"tema": "ondas sonoras",
+"luz": 15
+},
+{
+"id": "260-tejido-microscopico",
+"tipo": "interior",
+"tema": "tejido microscopico",
+"luz": 14
+}
+]
