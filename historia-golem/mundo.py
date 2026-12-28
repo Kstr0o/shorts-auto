@@ -149,12 +149,13 @@ class Escena:
     # ---------- el vacio ----------
     def vacio(E):
         """Oscuridad con el dibujo del portal del End, hecha de cubos que avanzan."""
-        m = bpy.data.materials.new('vacio'); m.use_nodes = True; n = N(m.node_tree); tc = n('ShaderNodeTexCoord'); t = n('ShaderNodeValue', name='t'); im = mc.imagen('portal', mc.pixeles('entity/end_portal')); s = None
-        col = [(.05, .22, .30), (.03, .30, .34), (.16, .10, .42), (.05, .34, .44), (.24, .16, .60), (.10, .50, .56)]
-        for k, c in enumerate(col):
-            mp = n('ShaderNodeMapping', {0: tc.outputs['Window']}); mp.inputs['Scale'].default_value = ((2.2 + k * 1.1) * .5625, 2.2 + k * 1.1, 1); mp.inputs['Rotation'].default_value = (0, 0, k * 1.1 + .3)
-            mv = n('ShaderNodeCombineXYZ', {0: k * .37, 1: n('ShaderNodeMath', {0: t.outputs[0], 1: .012 * (k + 1)}, operation='MULTIPLY').outputs[0]}); p = n('ShaderNodeVectorMath', {0: mp.outputs[0], 1: mv.outputs[0]}, operation='ADD')
-            q = n('ShaderNodeVectorMath', {0: n('ShaderNodeTexImage', {0: p.outputs[0]}, image=im, interpolation='Closest').outputs[0], 1: c}, operation='MULTIPLY'); s = q if s is None else n('ShaderNodeVectorMath', {0: s.outputs[0], 1: q.outputs[0]}, operation='ADD')
+        m = bpy.data.materials.new('vacio'); m.use_nodes = True; n = N(m.node_tree); tc = n('ShaderNodeTexCoord'); t = n('ShaderNodeValue', name='t'); s = None
+        # como en el juego: un fondo turbio y capas de estrellas en coordenadas de pantalla, las mas claras con el pixel mas gordo (en pixeles de un video de 1920 de alto)
+        capas = [('cielo_end', 'environment/end_sky', 128, 12, (.004, .021, .019))] + [('portal', 'entity/end_portal', 256, px, c) for px, c in ((4, (.04, .20, .26)), (5.5, (.04, .26, .30)), (7, (.14, .09, .36)), (9, (.05, .34, .44)), (12, (.24, .16, .60)), (16, (.10, .50, .56)))]
+        for k, (nom, tex, lado, px, c) in enumerate(capas):
+            esc = 1920 / (lado * px); mp = n('ShaderNodeMapping', {0: tc.outputs['Window']}); mp.inputs['Scale'].default_value = (esc * .5625, esc, 1); mp.inputs['Rotation'].default_value = (0, 0, k * 1.1 + .3)
+            mv = n('ShaderNodeCombineXYZ', {0: k * .37, 1: n('ShaderNodeMath', {0: t.outputs[0], 1: .010 * (k + 1)}, operation='MULTIPLY').outputs[0]}); p = n('ShaderNodeVectorMath', {0: mp.outputs[0], 1: mv.outputs[0]}, operation='ADD')
+            q = n('ShaderNodeVectorMath', {0: n('ShaderNodeTexImage', {0: p.outputs[0]}, image=mc.imagen(nom, mc.pixeles(tex)), interpolation='Closest').outputs[0], 1: c}, operation='MULTIPLY'); s = q if s is None else n('ShaderNodeVectorMath', {0: s.outputs[0], 1: q.outputs[0]}, operation='ADD')
         e = n('ShaderNodeEmission', {'Color': s.outputs[0], 'Strength': 1.5}, name='E'); n('ShaderNodeOutputMaterial', {0: e.outputs[0]}); E.mvacio = m
         r = np.random.default_rng(4); L = 3.; V, F = [], []; E.cor = []
         for j in range(-34, 34):
