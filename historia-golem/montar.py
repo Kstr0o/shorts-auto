@@ -29,7 +29,7 @@ for k, (i, f, p, fr) in enumerate(PAL):
     u = gr[-1] if gr else None
     if u and u['fr'] == fr and len(u['p']) < 3 and ancho([q[2] for q in u['p']] + [p]) < 960 and u['p'][-1][2][-1] not in '.,?!' and i - u['p'][-1][1] < .45: u['p'].append((i, f, p))
     else: gr.append({'fr': fr, 'p': [(i, f, p)]})
-for k, g in enumerate(gr): g['i'] = g['p'][0][0] - .04; sig = gr[k + 1]['p'][0][0] - .04 if k + 1 < len(gr) else TOT / FPS; g['f'] = min(sig, g['p'][-1][1] + .35)
+for k, g in enumerate(gr): g['i'] = g['p'][0][0] - .04; sig = gr[k + 1]['p'][0][0] - .04 if k + 1 < len(gr) else TOT / FPS; g['f'] = min([sig, g['p'][-1][1] + .35] + [i / FPS for _, i, _ in C if i / FPS > g['p'][-1][0]])      # nunca pasa al plano siguiente
 _l = {}
 def subtitulo(im, t):
     for k, g in enumerate(gr):
@@ -51,7 +51,9 @@ ROSA = ('p10', 'p13'); yy, xx = np.mgrid[0:H:4, 0:W:4].astype(np.float32); vin =
 
 
 def acaba(im, n, t):
-    u = t - INI[n]; g = im.astype(np.float32) / 255; p = cv2.resize(g, (W // 4, H // 4), interpolation=cv2.INTER_AREA); l = p.max(2, keepdims=True); br = p * np.clip((l - .72) / .28, 0, 1); hondo = n in ('p19', 'p20', 'p22')
+    u = t - INI[n]
+    if n == 'p01' and u < 1.7: z = 1 + .12 * (u / 1.7) ** 1.3; im = cv2.warpAffine(im, np.float32([[z, 0, W * .42 * (1 - z)], [0, z, H * .45 * (1 - z)]]), (W, H), flags=cv2.INTER_CUBIC)      # la camara se acerca durante el gancho
+    g = im.astype(np.float32) / 255; p = cv2.resize(g, (W // 4, H // 4), interpolation=cv2.INTER_AREA); l = p.max(2, keepdims=True); br = p * np.clip((l - .72) / .28, 0, 1); hondo = n in ('p19', 'p20', 'p22')
     if hondo: br = np.maximum(br, p * .16)
     b = cv2.GaussianBlur(br, (0, 0), 4) * .55 + cv2.GaussianBlur(br, (0, 0), 14) * .55 + cv2.GaussianBlur(br, (0, 0), 34) * .35; b = cv2.resize(b, (W, H), interpolation=cv2.INTER_LINEAR); g = 1 - (1 - np.clip(g, 0, 1)) * (1 - np.clip(b * (.62 if n in ('p21', 'p03') else .85), 0, 1))
     m = g.mean(2, keepdims=True); g = m + (g - m) * 1.10; g *= vin
