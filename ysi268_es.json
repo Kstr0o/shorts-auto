@@ -1,21 +1,15 @@
 {
  "formato": "labmotor",
- "titulo": {
-  "es": "¿Y si te desmayaras al levantarte por la noche a hacer pis? 🚽"
- },
- "descripcion": {
-  "es": "El síncope miccional: de pie de golpe, con la tensión baja de la noche, la sangre baja a las piernas; al vaciar la vejiga, el nervio vago frena el corazón y el cerebro se queda sin riego unos segundos. Levántate despacio y, de noche, mejor sentado.\n\n#Shorts #curiosidades #cuerpohumano"
- },
+ "titulo": "¿Y si te desmayaras al levantarte por la noche a hacer pis? 🚽",
+ "descripcion": "El síncope miccional: de pie de golpe, con la tensión baja de la noche, la sangre baja a las piernas; al vaciar la vejiga, el nervio vago frena el corazón y el cerebro se queda sin riego unos segundos. Levántate despacio y, de noche, mejor sentado.\n\n#Shorts #curiosidades #cuerpohumano",
  "idea_de": null,
  "comentario_canal": "",
- "tags": {
-  "es": [
-   "síncope miccional",
-   "desmayo al orinar",
-   "nervio vago",
-   "tensión baja"
-  ]
- },
+ "tags": [
+  "síncope miccional",
+  "desmayo al orinar",
+  "nervio vago",
+  "tensión baja"
+ ],
  "sintetico": false,
  "idioma": "es",
  "voz": "qwen clonada (toma 1, parecido 0.992)",

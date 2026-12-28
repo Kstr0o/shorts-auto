@@ -1,21 +1,15 @@
 {
  "formato": "labmotor",
- "titulo": {
-  "en": "What if you jolted awake every night feeling like you fell off a cliff? 😱"
- },
- "descripcion": {
-  "en": "Falling asleep is a handover from the wake system to the sleep system. As your muscles relax all at once, the half-awake brain may read it as falling and fire a catch signal: every muscle twitches and you jolt awake. It's a hypnic jerk.\n\n#Shorts #science #body"
- },
+ "titulo": "What if you jolted awake every night feeling like you fell off a cliff? 😱",
+ "descripcion": "Falling asleep is a handover from the wake system to the sleep system. As your muscles relax all at once, the half-awake brain may read it as falling and fire a catch signal: every muscle twitches and you jolt awake. It's a hypnic jerk.\n\n#Shorts #science #body",
  "idea_de": null,
  "comentario_canal": "",
- "tags": {
-  "en": [
-   "hypnic jerk",
-   "falling feeling",
-   "sleep",
-   "brain"
-  ]
- },
+ "tags": [
+  "hypnic jerk",
+  "falling feeling",
+  "sleep",
+  "brain"
+ ],
  "sintetico": false,
  "idioma": "en",
  "voz": "qwen clonada (toma 1, parecido 1.0)",

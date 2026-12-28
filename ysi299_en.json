@@ -1,21 +1,15 @@
 {
  "formato": "labmotor",
- "titulo": {
-  "en": "What if your fingers wrinkled in the bath because your nerves told them to? 🛁"
- },
- "descripcion": {
-  "en": "Wrinkly bath fingers aren't just soaked skin: fingers with a cut nerve don't wrinkle. When skin gets wet, nerves tell the blood vessels underneath to shrink, so the skin above folds into ridges, maybe for better grip. It's a nerve reflex.\n\n#Shorts #science #body"
- },
+ "titulo": "What if your fingers wrinkled in the bath because your nerves told them to? 🛁",
+ "descripcion": "Wrinkly bath fingers aren't just soaked skin: fingers with a cut nerve don't wrinkle. When skin gets wet, nerves tell the blood vessels underneath to shrink, so the skin above folds into ridges, maybe for better grip. It's a nerve reflex.\n\n#Shorts #science #body",
  "idea_de": null,
  "comentario_canal": "",
- "tags": {
-  "en": [
-   "wrinkly fingers",
-   "prune fingers",
-   "nerves",
-   "bath"
-  ]
- },
+ "tags": [
+  "wrinkly fingers",
+  "prune fingers",
+  "nerves",
+  "bath"
+ ],
  "sintetico": false,
  "idioma": "en",
  "voz": "qwen clonada (toma 0, parecido 1.0)",

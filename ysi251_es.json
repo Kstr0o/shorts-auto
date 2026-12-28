@@ -1,21 +1,15 @@
 {
  "formato": "labmotor",
- "titulo": {
-  "es": "¿Por qué bostezas cuando ves bostezar a alguien en clase? 🥱"
- },
- "descripcion": {
-  "es": "Al ver un bostezo, unas neuronas que se activan igual al mirar un gesto que al hacerlo copian lo que ven y despiertan la zona del cerebro que controla el bostezo. El contagio es más fuerte con la gente cercana, y hasta leer la palabra puede provocarlo.\n\n#Shorts #curiosidades #cerebro"
- },
+ "titulo": "¿Por qué bostezas cuando ves bostezar a alguien en clase? 🥱",
+ "descripcion": "Al ver un bostezo, unas neuronas que se activan igual al mirar un gesto que al hacerlo copian lo que ven y despiertan la zona del cerebro que controla el bostezo. El contagio es más fuerte con la gente cercana, y hasta leer la palabra puede provocarlo.\n\n#Shorts #curiosidades #cerebro",
  "idea_de": null,
  "comentario_canal": "",
- "tags": {
-  "es": [
-   "bostezo contagioso",
-   "por qué bostezamos",
-   "neuronas espejo",
-   "cerebro"
-  ]
- },
+ "tags": [
+  "bostezo contagioso",
+  "por qué bostezamos",
+  "neuronas espejo",
+  "cerebro"
+ ],
  "sintetico": false,
  "idioma": "es",
  "voz": "qwen clonada (toma 0, parecido 1.0)",
