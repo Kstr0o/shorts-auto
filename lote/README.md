@@ -251,7 +251,7 @@
 > - **Episodio** `episodios/ysiNNN.json`: `serie`, `idiomas` (`["es"]` o `["en"]`), `titulo`, `descripcion`, `tags`, `originalidad`, `gancho`
 >   y `"labmotor": {"escena": "ysiNNN"}`. Cada entrada de `escenas` es UNA frase del guion (`{"texto": {"es": "..."}}`), escrita
 >   segun `GUION.md` (primero el guion entero, despues la escena que lo dibuja; ya no hay plantilla fija de frases). Sin `capas`. Numeros escritos con letras, como se dicen.
->   30-38 s narrados (90-140 palabras) en los `"formula": "corta"`; los `"larga"`, con las frases y palabras de UNA FORMULA POR CANAL.
+>   28-43 s narrados (90-140 palabras; el 28/12, 137-141 palabras salieron en 40-43 s) en los `"formula": "corta"`; los `"larga"`, con las frases y palabras de UNA FORMULA POR CANAL.
 > - **Escena** `labmotor/escenas/ysiNNN.py` con el contrato del README (`TX` con los textos de pantalla del idioma del video, `frame(t)`,
 >   `sonidos(...)`), dibujando LITERAL lo que dice cada frase como en pie y pomo: el personaje en su sitio, corte al interior con camara
 >   que se acerca, rotulos-pildora que siguen al objeto. Fondos pintados de la biblioteca `labmotor/fondos/lab/` (260, ver
