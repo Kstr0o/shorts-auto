@@ -186,6 +186,15 @@
 >    **Shorts diarios:** `"musica"` en el episodio con el animo que pida el tema (curioso, jugueton, animado, calido, calma, asombro,
 >    misterio, tension, epico, triste); no pongas siempre el mismo.
 >    Las versiones de cada mood y los efectos rotan solos; no hay que elegirlos. Ver `lote/sonido.md`.
+>    **Canciones del dueno (28/12: "usa todas las musicas de fondo"):** con ese mismo `"musica"` suena una de sus 21 canciones, y rotan
+>    solas. **Pon `"musica"` en TODOS los episodios, tambien en los Y si del LabMotor**, pensando en la historia (un Y si inquietante:
+>    misterio, no curioso). Una cancion por Short; en un largo cambia como mucho cada minuto. `"musica": false` si el video gana sin ella.
+>    `siniestro` lleva voz cantada: solo una escena de miedo casi sin locucion.
+>    **Efectos y memes suyos, solo en Broke Toons y con cuentagotas ("si implementas todo va a ser una mierda de video"):** en la escena,
+>    `"sfx"` (suena al acabar la ultima palabra: bruh, caja, incomodo, fuera, nivel, foto) y `"meme"` (reaccion a toda pantalla con la
+>    ultima frase, ~1 s: gato_triste, gato_habla, gato_agobiado, gato_pop, gato_mira, emo_risa, emo_facepalm, emo_sospecha, emo_trauma).
+>    Tope por video: 1 meme y 2 efectos (lo mira `motor/guion.py`); por lote: meme en **4 de los 14** como mucho y sin repetir el mismo.
+>    Solo si remata el chiste; nunca en la escena 0 ni en la ultima. Modelo: `ep107`.
 > 5e. **Como lo hacen los canales grandes de video narrado (repaso 29/11):** (1) antes de cada dato, 1-2 frases de **que esta en juego**
 >    (por que importa al protagonista o al espectador); el dato es el premio. (2) Como mucho **2 preguntas abiertas a la vez**, y cada una
 >    se cierra en 3-5 min: nada de promesas que no se cumplen. (3) **Ningun nivel de energia dura mas de 3-4 min:** tras un tramo intenso
