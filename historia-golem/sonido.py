@@ -116,10 +116,11 @@ V = lee(A.voz)[:N]; V = np.pad(V, ((0, N - len(V)), (0, 0))); V = filtro(V, None
 e = np.sqrt(np.convolve((V ** 2).mean(1), np.ones(4800) / 4800, 'same')); e = np.convolve(np.clip(e / .06, 0, 1), np.hanning(9600) / np.hanning(9600).sum(), 'same')[:, None]
 FX, AGUA, MU = FX[:N], AGUA[:N], MU[:N]; AGUA = filtro(AGUA, 2600)
 rms = lambda x: 20 * np.log10(np.sqrt((x ** 2).mean()) + 1e-9)
-MU *= 10 ** ((-21 - rms(MU)) / 20); fin = (np.arange(N) / SR > P['p20'][0] + .3)[:, None]; MU *= np.where(fin, 1.35, 1.)
+MU *= 10 ** ((-24 - rms(MU)) / 20); fin = (np.arange(N) / SR > P['p20'][0] + .3)[:, None]; MU *= np.where(fin, 1.6, 1.)
 Y = V + (FX * .42 + AGUA * .5) * (1 - .45 * e) + MU * (1 - .40 * e); Y = filtro(Y, None, 28)
 print('voz %.1f  efectos %.1f  musica %.1f dB' % (rms(V), rms(FX * .42 + AGUA * .5), rms(MU)))
 tmp = A.salida + '.tmp.f32'; Y.astype(np.float32).tofile(tmp)
 f = ['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-i', tmp]
-r = subprocess.run(['ffmpeg', '-hide_banner', '-y'] + f[4:] + ['-af', 'acompressor=threshold=-14dB:ratio=2.5:attack=8:release=120:makeup=1,loudnorm=I=-14:TP=-1.2:LRA=11:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr; j = json.loads(r[r.rindex('{'):r.rindex('}') + 1])
-subprocess.run(f + ['-af', 'acompressor=threshold=-14dB:ratio=2.5:attack=8:release=120:makeup=1,loudnorm=I=-14:TP=-1.2:LRA=11:measured_I=%s:measured_TP=%s:measured_LRA=%s:measured_thresh=%s:offset=%s:linear=true' % tuple(j[k] for k in ('input_i', 'input_tp', 'input_lra', 'input_thresh', 'target_offset')), '-ar', str(SR), '-c:a', 'pcm_s24le', A.salida], check=True); os.remove(tmp); print('LUFS antes', j['input_i'], '->', A.salida)
+cm = 'acompressor=threshold=-16dB:ratio=2:attack=12:release=160'
+r = subprocess.run(f[:1] + ['-hide_banner'] + f[3:] + ['-af', cm + ',ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr; I = float(r[r.rindex('I:') + 2:].split()[0])
+subprocess.run(f + ['-af', cm + ',volume=%.2fdB,alimiter=limit=0.86:attack=3:release=60:level=false' % (-13.6 - I), '-ar', str(SR), '-c:a', 'pcm_s24le', A.salida], check=True); os.remove(tmp); print('LUFS antes %.1f' % I, '->', A.salida)

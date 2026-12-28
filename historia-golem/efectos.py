@@ -35,7 +35,7 @@ class Cubos:
 class Estallido:
     """Cubos que salen de unos puntos con velocidad propia y caen con gravedad, rebotando en el suelo si lo hay."""
     def __init__(s, nombre, tipos, P0, V0, tam, seed=1, g=14., trozo=False, suelo=None, giro=5., vida=None):
-        s.c = Cubos(nombre, tipos, trozo, seed); r = np.random.default_rng(seed); n = len(tipos); s.P, s.V = np.asarray(P0, float), np.asarray(V0, float); s.t = np.broadcast_to(np.asarray(tam, float), n).copy(); s.w = r.uniform(-giro, giro, (n, 3)); s.g = g; s.su = suelo; s.vida = vida; s.d = r.uniform(0, 1, n)
+        s.c = Cubos(nombre, tipos, trozo, seed); s.ojo = None; r = np.random.default_rng(seed); n = len(tipos); s.P, s.V = np.asarray(P0, float), np.asarray(V0, float); s.t = np.broadcast_to(np.asarray(tam, float), n).copy(); s.w = r.uniform(-giro, giro, (n, 3)); s.g = g; s.su = suelo; s.vida = vida; s.d = r.uniform(0, 1, n)
     def en(s, t):
         if t < 0: s.c.nada(); return
         P = s.P + s.V * t; P[:, 2] -= s.g * t * t / 2; w = s.w * t
@@ -44,6 +44,8 @@ class Estallido:
             tc = (s.V[:, 2] + np.sqrt(np.maximum(0, s.V[:, 2] ** 2 + 2 * s.g * np.maximum(0, s.P[:, 2] - m)))) / s.g; q = np.maximum(0, t - tc)
             for e in (0, 1): P[ab, e] = (s.P[:, e] + s.V[:, e] * (tc + .25 * (1 - np.exp(-q * 4))))[ab]
             vz = .3 * (s.g * tc - s.V[:, 2]); P[ab, 2] = (m + np.maximum(0, vz * q - s.g * q * q / 2))[ab]; w = np.where(ab[:, None], np.round(s.w * tc[:, None] / (math.pi / 2)) * (math.pi / 2), w)
+        if s.ojo is not None:       # los que vienen de frente (+X) se apartan antes de tapar la camara
+            y = P[:, 1] - s.ojo[1]; P[:, 1] = s.ojo[1] + np.where(y + s.V[:, 1] * .01 < 0, -1, 1) * np.maximum(abs(y), (.35 + 1.15 * s.t) * np.clip((P[:, 0] - s.ojo[0] + 3.6) / 2.4, 0, 1))
         tam = s.t.copy()
         if s.vida: tam *= np.clip((s.vida * (.6 + .4 * s.d) - t) / .3, 0, 1)
         s.c.pon(P, tam, w)
@@ -76,16 +78,19 @@ class Polvo:
 
 
 class Cadena:
-    """Cadena del juego tendida entre dos puntos, con comba."""
-    def __init__(s, nombre, n=12):
-        a = mc.pixeles('block/chain'); s.m = mc.material('block/chain', nombre='cadena', px=a, rug=.35, metal=.7, emis=0.); s.n = n
-        U = np.array([[(0, 0), (0, 1), (3 / 16, 1), (3 / 16, 0)], [(3 / 16, 0), (3 / 16, 1), (6 / 16, 1), (6 / 16, 0)]], float); s.o = objeto(nombre, np.zeros((n * 8, 3)), np.tile(U.reshape(-1, 2), (n, 1)), [0] * (n * 2), [s.m])
+    """Cadena del juego: tendida entre dos puntos con comba, o siguiendo una lista de puntos."""
+    def __init__(s, nombre, n=16, px=.1):
+        a = mc.pixeles('block/chain').copy(); a[..., :3] = np.minimum(a[..., :3] * 2.1, 255); s.m = mc.material('block/chain', nombre='cadena', px=a, rug=.4, metal=.3, emis=.12); s.n = n; s.px = px
+        s.o = objeto(nombre, np.zeros((n * 8, 3)), np.zeros((n * 8, 2)), [0] * (n * 2), [s.m])
     def en(s, a, b, comba=.5):
-        a, b = np.array(a, float), np.array(b, float); u = np.linspace(0, 1, s.n + 1)[:, None]; P = a + (b - a) * u; P[:, 2] -= (comba * 4 * u * (1 - u))[:, 0]; V = []
+        a, b = np.array(a, float), np.array(b, float); u = np.linspace(0, 1, s.n + 1)[:, None]; P = a + (b - a) * u; P[:, 2] -= (comba * 4 * u * (1 - u))[:, 0]; s.por(P)
+    def por(s, P):
+        """P: n + 1 puntos. Los eslabones guardan su tamano sea cual sea el largo."""
+        P = np.array(P, float); L = np.concatenate([[0], np.cumsum(np.linalg.norm(np.diff(P, axis=0), axis=1))]) / (16 * s.px); V = []; U = []; w = 1.5 * s.px
         for k in range(s.n):
-            p, q = P[k], P[k + 1]; d = q - p; d /= np.linalg.norm(d) + 1e-9; x = np.cross(d, (0, 0, 1.)); x = np.cross(d, (0, 1., 0)) if np.linalg.norm(x) < .05 else x; x /= np.linalg.norm(x); y = np.cross(d, x); w = 2.6 / 16
-            for e in (x, y): V += [q - e * w, p - e * w, p + e * w, q + e * w]
-        s.o.data.vertices.foreach_set('co', np.array(V, np.float32).ravel()); s.o.data.update()
+            p, q = P[k], P[k + 1]; d = q - p; d /= np.linalg.norm(d) + 1e-9; x = np.cross(d, (0, 0, 1.)); x = np.cross(d, (0, 1., 0)) if np.linalg.norm(x) < .05 else x; x /= np.linalg.norm(x); y = np.cross(d, x)
+            for e, c in ((x, 0), (y, 3 / 16)): V += [q - e * w, p - e * w, p + e * w, q + e * w]; U += [(c, L[k + 1]), (c, L[k]), (c + 3 / 16, L[k]), (c + 3 / 16, L[k + 1])]
+        me = s.o.data; me.vertices.foreach_set('co', np.array(V, np.float32).ravel()); me.uv_layers[0].data.foreach_set('uv', np.array(U, np.float32).ravel()); me.update()
 
 
 class Rayos:

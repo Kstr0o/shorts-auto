@@ -93,8 +93,8 @@ def construir():
     sm = E.superf = bpy.data.objects.new('superf', E.mar.data.copy()); E.sc.collection.objects.link(sm); sm.data.materials.clear(); sm.data.materials.append(mc.liso('superf', (150, 226, 240), .2, 1.6)); sm.scale = (.1, .1, 1)
     # muro
     W = [(y, z) for z in range(3) for y in range(-2, 3)]; E.mW = W; E.muro = fx.Cubos('muro', ['cobblestone'] * 15); V = aleat(5, 15, (5, -3, 1.5), (10, 3, 7)); P = np.array([(-6.5, y + .0, z + .5) for y, z in W]); E.mP = P
-    V[:, 1] = P[:, 1] * 1.6 + np.where(np.arange(15) % 2, 1, -1) * np.where(abs(P[:, 1]) < 1.5, 3.2, .5); E.muroB = fx.Estallido('muroB', ['cobblestone'] * 15, P, V, 1., 5, 13., suelo=0.); c = np.repeat(P, 9, 0) + aleat(6, 135, (-.5,) * 3, (.5,) * 3)
-    E.cascotes = fx.Estallido('cascotes', ['cobblestone'] * 135, c, aleat(7, 135, (2, -5, 0), (13, 5, 8)), aleat(8, 135, .1, .3), 6, 13., True, 0.); E.pmuro = fx.Polvo('pmuro', 46, c[:46], aleat(9, 46, (0, -4, 0), (6, 4, 3)), 1.7, 1.5, (150, 150, 150))
+    V[:, 1] = P[:, 1] * 1.6 + np.where(np.arange(15) % 2, 1, -1) * np.where(abs(P[:, 1]) < 1.5, 3.2, .5); E.muroB = fx.Estallido('muroB', ['cobblestone'] * 15, P, V, 1., 5, 13., suelo=0.); E.muroB.ojo = (-1.2, -.5); c = np.repeat(P, 9, 0) + aleat(6, 135, (-.5,) * 3, (.5,) * 3)
+    E.cascotes = fx.Estallido('cascotes', ['cobblestone'] * 135, c, aleat(7, 135, (2, -5, 0), (13, 5, 8)), aleat(8, 135, .1, .3), 6, 13., True, 0.); E.cascotes.ojo = (-1.2, -.5); E.pmuro = fx.Polvo('pmuro', 46, c[:46], aleat(9, 46, (0, -4, 0), (6, 4, 3)), 1.7, 1.5, (150, 150, 150))
     # tierra que cae del borde al deslizarse la casa, polvo del empujon
     b = np.stack([aleat(10, 60, -.6, .4), aleat(11, 60, -3, 3), aleat(12, 60, -1.4, -.1)], 1); E.tierra = fx.Estallido('tierra', (['dirt'] * 3 + ['grass_block']) * 15, b, aleat(13, 60, (.6, -1, -.5), (3.6, 1, 2.4)), aleat(14, 60, .14, .62) * 1., 9, 12.)
     a = np.stack([np.full(40, 0.), aleat(15, 40, -2.8, 2.8), np.full(40, .1)], 1); E.pcasa = fx.Polvo('pcasa', 40, a, aleat(16, 40, (-2, -2.4, 0), (.6, 2.4, 1.)), 1.1, 1.1, (150, 112, 82))
@@ -103,14 +103,15 @@ def construir():
     E.poste = vacio('poste'); m = Mundo(); m.pon(-1, -1, 0, 'cobblestone'); m.pon(0, -1, 0, 'mossy_cobblestone'); m.pon(-1, 0, 0, 'cobblestone'); m.pon(0, 0, 0, 'cobblestone')
     for y in (-1, 1): [m.pon(0, y, k, 'oak_fence', east='false', north='false', south='false', west='false', waterlogged='false') for k in range(1, 3)]
     for y in (-1, 0, 1): m.pon(0, y, 3, 'oak_planks')
-    m.malla('postem', padre=E.poste); E.campana = mc.campana(E.poste, (.5, .5, 2.8)); E.campana.scale = (1.7,) * 3; E.cad = [fx.Cadena('cad%d' % k, 16) for k in range(4)]
-    E.esq = fx.Estallido('esquirlas', ['hierro'] * 70, np.zeros((70, 3)), aleat(21, 70, (.5, -3, -.5), (4.5, 3, 4)), aleat(22, 70, .05, .2), 11, 11., True); E.chis = fx.Sprites('chispas', ['spark_%d' % k for k in range(8)], 30, (255, 226, 170), 6.)
+    m.malla('postem', padre=E.poste); E.campana = mc.campana(E.poste, (.5, .5, 2.8)); E.campana.scale = (1.7,) * 3; E.cad = [fx.Cadena('cad%d' % k) for k in range(6)]
+    E.esq = fx.Estallido('esquirlas', ['hierro'] * 70, np.zeros((70, 3)), aleat(21, 70, (.4, -3.4, -.5), (2.6, 3.4, 4)), aleat(22, 70, .05, .2), 11, 11., True); E.chis = fx.Sprites('chispas', ['spark_%d' % k for k in range(8)], 30, (255, 226, 170), 6.)
     # lluvia, espuma, burbujas, haces, flor
     R = aleat(23, 420, (-9, -9, 0), (9, 9, 12)); E.llP = R; mm = mc.liso('gota', (170, 200, 255), .3, .55, .5); E.llu = mc.objeto('lluvia', np.zeros((420 * 4, 3)), np.zeros((420 * 4, 2)), [0] * 420, [mm]); E.llu.visible_shadow = False
     E.salp = fx.Estallido('salp', ['sand'] * 0 or ['hierro'] * 260, np.stack([aleat(24, 260, -8, 5), aleat(25, 260, -18, 18), np.full(260, MAR)], 1), aleat(26, 260, (-3, -2, 6), (8, 2, 19)), aleat(27, 260, .1, .34), 12, 15., True)
-    ag = mc.liso('espuma', (225, 242, 255), .3, .35); [E.salp.c.o.data.materials.__setitem__(k, ag) for k in range(len(E.salp.c.o.data.materials))]
+    E.chap = fx.Estallido('chap', ['hierro'] * 110, aleat(34, 110, (-.7, -.5, 0), (.7, .5, .2)), aleat(35, 110, (-3.2, -3.2, 3), (3.2, 3.2, 11)), aleat(36, 110, .12, .42), 13, 15., True)
+    ag = mc.liso('espuma', (225, 242, 255), .3, .35); [e.c.o.data.materials.__setitem__(k, ag) for e in (E.salp, E.chap) for k in range(len(e.c.o.data.materials))]
     E.espuma = fx.Polvo('espuma', 90, np.stack([aleat(28, 90, -8, 4), aleat(29, 90, -18, 18), np.full(90, MAR + .3)], 1), aleat(30, 90, (-1, -3, 1), (9, 3, 7)), 3.4, 2.2, (235, 246, 255), alfa=.85, emis=.2)
-    E.burb = fx.Sprites('burbujas', ['bubble'], 150, (210, 240, 255), .7); E.buP = aleat(31, 150, (-6, -9, 0), (6, 9, 11)); E.rayos = fx.Rayos('rayos', 16, (150, 220, 255), .5); E.arena = fx.Polvo('arena', 50, np.zeros((50, 3)), aleat(32, 50, (-4, -4, .2), (4, 4, 2)), 1.6, 1.7, (190, 176, 130))
+    E.burb = fx.Sprites('burbujas', ['bubble'], 150, (210, 240, 255), .7); E.buP = aleat(31, 150, (-6, -9, 0), (6, 9, 11)); E.rayos = fx.Rayos('rayos', 16, (150, 220, 255), .5); E.arena = fx.Polvo('arena', 50, np.zeros((50, 3)), aleat(32, 50, (-6, -6, .2), (6, 6, 1.6)), 1.0, 1.7, (226, 216, 176), alfa=.55, emis=.12)
     f = Mundo(); f.pon(0, 0, 0, 'poppy'); E.flor = vacio('flor'); o = f.malla('florm', padre=E.flor); o.location = (-.5, -.5, 0)
     E.k1 = luz('k1', 'AREA', 0, (1, 1, 1), 2); E.k2 = luz('k2', 'AREA', 0, (1, 1, 1), 4); E.ojos = luz('ojosl', 'POINT', 0, lin((255, 30, 40)), .2)
     # estela del mar
@@ -126,8 +127,8 @@ def base(E, amb, ver=(), casas=('tu', 'norte', 'sur'), gente=(), astro=None):
     def v(o, si):
         for q in [o] + list(o.children_recursive): q.hide_render = not si
     for n in OPC: v(getattr(E, n), n in ver)
-    for c in (E.vuelan, E.muro, E.muroB.c, E.cascotes.c, E.tierra.c, E.tablas.c, E.esq.c, E.salp.c): c.nada()
-    for p in (E.pmuro, E.pcasa, E.espuma, E.arena, E.estela): p.s.nada()
+    for c in (E.vuelan, E.muro, E.muroB.c, E.cascotes.c, E.tierra.c, E.tablas.c, E.esq.c, E.salp.c, E.chap.c): c.nada(); c.o.location = (0, 0, 0); c.o.scale = (1, 1, 1)
+    for p in (E.pmuro, E.pcasa, E.espuma, E.arena, E.estela): p.s.nada(); p.s.o.location = (0, 0, 0); p.s.o.scale = (1, 1, 1)
     E.chis.nada(); E.burb.nada(); E.rayos.o.hide_render = True
     for c in E.cad: c.o.hide_render = True
     for k, c in E.casa.items():
@@ -197,8 +198,8 @@ def m03(E, t, d):
     if q < 0: E.cama.location = (x + 1.0 + 1.5 * (t / s0) ** 2, -.55, 1.02); E.cama.rotation_euler = (0, .16 * (t / s0) ** 3, .06 * t / s0)
     else: E.cama.location = (x + 2.5 + 2.2 * q, -.55 - .25 * q, max(MAR - 2., 1.02 - .2 * q - 4.4 * q * q)); E.cama.rotation_euler = (.5 * q, .16 + 1.9 * q, .06 + .9 * q)
     n = E.n; a = en(t, s0 - .1, s0 + .3); n.en(x + me(.9, 1.95, a), .85, 1.02, 0); n.pose(braI=(me(70, 24, a), me(10, 75, a)), braD=(me(95, 70, a), me(6, 16, a) + 5 * math.sin(t * 18)), tor=(me(16, 26 + 4 * math.sin(t * 9), a), 0), cab=(me(0, 30, a), -10), musI=10, musD=-10); n.cara(susto=1, boca=.9)
-    ag = s0 + 1.78; E.salp.c.o.scale = (.34, .09, .5); E.salp.c.o.location = (x + 6.6, -1., MAR * .5); E.salp.en(t - ag); E.espuma.s.o.scale = (.3, .1, .3); E.espuma.s.o.location = (x + 6.6, -1., MAR * .7); E.espuma.en(E.cam, t - ag); E.mmar['t'].outputs[0].default_value = t * .4
-    foco(E.k1, (x - .6, -1.2, 3.2), (x + 2, 0, 1), 50, (255, 224, 190), 1); s = temblor(t, .02 + .05 * golpe(t, s0, .3)); k = en(t, s0 - .1, s0 + 1.); E.mira(Vector((x + me(-1.5, 3.0, k), me(-.1, .3, k), me(2.9, 3.5, k))) + s, Vector((x + me(3.2, 4.9, k), me(-.35, -.6, k), me(.3, -9, k))) + s, 11.5, me(-4, 10, k))
+    ag = s0 + 1.72; E.chap.c.o.location = (x + 6.4, -1., MAR); E.chap.en(t - ag); E.espuma.s.o.scale = (.42, .13, .42); E.espuma.s.o.location = (x + 7.2, -1., MAR * .58); E.espuma.en(E.cam, t - ag); E.mmar['t'].outputs[0].default_value = t * .4
+    foco(E.k1, (x - .6, -1.2, 3.2), (x + 2, 0, 1), 50, (255, 224, 190), 1); s = temblor(t, .02 + .05 * golpe(t, s0, .3) + .05 * golpe(t, ag, .3)); k = en(t, s0 - .1, s0 + 1.); E.mira(Vector((x + me(-1.5, 3.0, k), me(-.1, .3, k), me(2.9, 3.5, k))) + s, Vector((x + me(3.2, 4.9, k), me(-.35, -.6, k), me(.3, -9, k))) + s, 11.5, me(-4, 10, k))
 
 
 def p04(E): base(E, 'tarde', ('suelo', 'nubes', 'estrellas'), casas=('norte', 'sur'), gente=('g', 'n') + tuple(E.v[:3])); E.g.grietas(0)
@@ -235,24 +236,26 @@ def m06(E, t, d): _cuenta(E, 3, t, d, 'noche'); E.astro(E.luna, 150, 34)
 
 
 def p07(E): base(E, 'noche', ('suelo', 'poste', 'estrellas', 'luna', 'nubes'), casas=('norte', 'sur'), gente=('g',) + tuple(E.v[:3])); E.g.grietas(1); [setattr(c.o, 'hide_render', False) for c in E.cad]
+def _vuelta(g, z, inc, a=.47, b=.68):
+    """Vuelta de cadena alrededor del cuerpo del golem."""
+    u = np.linspace(0, 2 * math.pi, 17); c, k = np.cos(u), np.sin(u); r = 1 / (np.abs(c) ** 5 + np.abs(k) ** 5) ** .2; M = np.array(g.j['tor'].matrix_world); P = np.stack([a * c * r + .03, b * k * r, z + inc * k, np.ones(17)], 1); return (P @ M.T)[:, :3]
 def m07(E, t, d):
-    E.poste.location = (-12.8, 1.6, 0); g = E.g; w = math.sin(t * 8); g.en(-9.7 + .22 * max(0, w), 0); g.pose(braI=(34 + 6 * w, 24), antI=10, braD=(34 - 6 * w, 24), antD=10, tor=(18 + 6 * w, 4 * w), cab=(me(16, -12, en(t, d - .7, d - .4)), 0), musI=26, panI=-24, musD=-24, panD=-12, alto=-2); f = en(t, d - .65, d - .35); g.cara(enfado=1, luz=5 + 14 * f, mira=(0, .2)); E.ojos.location = (-7.9, 0, 3.6); E.ojos.data.energy = 8 + 34 * f
-    ti = math.sin(t * 16)
+    E.poste.location = (-11.9, -2.75, 0); g = E.g; w = math.sin(t * 8); f = en(t, d - .65, d - .35); g.en(-9.6 + .3 * max(0, w), .75); g.pose(braI=(6 + 8 * w, 26), antI=22, braD=(6 - 8 * w, 26), antD=22, tor=(16 + 7 * w, 5 * w), cab=(me(14, -14, f), 0), musI=26, panI=-24, musD=-24, panD=-12, alto=-2); g.cara(enfado=1, luz=5 + 14 * f, mira=(0, .2)); E.ojos.location = (-7.9, 0, 3.6); E.ojos.data.energy = 8 + 34 * f
     for j, v in enumerate(E.v[:3]):
-        p = [(-3.9, -1.0, 172), (-4.1, 1.05, -172), (-12.2, -3.4, 40)][j]; v.en(p[0] + .06 * ti * (j % 2 * 2 - 1), p[1], 0, p[2]); v.pose(braI=(84, -4), antI=8, braD=(84, -4), antD=8, tor=(-22 + 5 * math.sin(t * 16 + j), 0), musI=30, musD=-10, cab=(6, 0)); v.cara(enfado=.9, boca=.5)
-    bpy.context.view_layer.update(); w1, w2 = g.manoI.matrix_world.translation, g.manoD.matrix_world.translation; cm = lambda v: (v.manoI.matrix_world.translation + v.manoD.matrix_world.translation) / 2; im = max(0, ti) * .07
-    E.cad[0].en(w2, cm(E.v[0]), .05 + im); E.cad[1].en(w1, cm(E.v[1]), .05 + im); E.cad[2].en(w2, cm(E.v[2]), .1 + im); E.cad[3].en(w1, E.poste.location + Vector((.5, .5, 2.6)), .15); E.campana.rotation_euler.y = .35 * math.sin(t * 9)
-    foco(E.k1, (-3.5, -4, 3.4), (-9, 0, 2), 620, (255, 214, 176), 2.5); foco(E.k2, (-15, -5, 6), (-9, 0, 2), 1100, (140, 180, 255), 4); q = t / d; E.mira((me(-1.3, -1.9, q), -.05, 2.5), (-9, .05, 2.2), 13.5, me(4, -2, q)); E.astro(E.luna, 168, 34)
+        p = [(-7.4, -2.2, 128), (-7.4, 3.5, -124), (-11.6, 4.2, -62)][j]; ti = math.sin(t * 16 + j); v.en(p[0], p[1] + .07 * ti, 0, p[2]); v.pose(braI=(84, -4), antI=8, braD=(84, -4), antD=8, tor=(-22 + 5 * ti, 0), musI=30, musD=-10, cab=(6, 0)); v.cara(enfado=.9, boca=.5)
+    bpy.context.view_layer.update(); w1, w2 = g.manoI.matrix_world.translation, g.manoD.matrix_world.translation; cm = lambda v: (v.manoI.matrix_world.translation + v.manoD.matrix_world.translation) / 2; im = max(0, math.sin(t * 16)) * .07; v1, v2 = _vuelta(g, .92, .16), _vuelta(g, .62, -.14)
+    E.cad[0].por(v1); E.cad[1].por(v2); E.cad[2].en(v1[8], E.poste.location + Vector((.5, .5, 2.95)), .1 + im); E.cad[3].en(v2[12], cm(E.v[0]), .05 + im); E.cad[4].en(v2[4], cm(E.v[1]), .05 + im); E.cad[5].en(v1[4], cm(E.v[2]), .1 + im); E.campana.rotation_euler.y = .5 * math.sin(t * 9)
+    foco(E.k1, (-3.5, -4, 3.4), (-9, 0, 2), 620, (255, 214, 176), 2.5); foco(E.k2, (-15, -5, 6), (-9, 0, 2), 1100, (140, 180, 255), 4); q = t / d; E.mira((me(-1.5, -2.5, q), .5, 1.15), (-9.6, .05, 2.75), 15.5, me(6, -3, q)); E.astro(E.luna, 168, 34)
 
 
-def p08(E): base(E, 'noche', ('suelo', 'poste', 'estrellas', 'luna', 'nubes'), casas=('norte', 'sur'), gente=('g',) + tuple(E.v[:3])); E.g.grietas(2); [setattr(c.o, 'hide_render', k > 1) for k, c in enumerate(E.cad)]
+def p08(E): base(E, 'noche', ('suelo', 'poste', 'estrellas', 'luna', 'nubes'), casas=('norte', 'sur'), gente=('g',) + tuple(E.v[:3])); E.g.grietas(2); [setattr(c.o, 'hide_render', k > 3) for k, c in enumerate(E.cad)]
 def m08(E, t, d):
-    v = 2.3; x = -13.0 + v * t; g = E.g; f = t * 7.2; g.en(x, 0); anda(g, f, 1.15, braI=(-34 - 8 * math.sin(f), 16), braD=(-34 + 8 * math.sin(f), 16), tor=(22, 5 * math.sin(f)), cab=(-12, 0)); g.cara(enfado=1, luz=12); E.ojos.location = (x + 1.6, 0, 3.2); E.ojos.data.energy = 14
-    bx = x - 5.4; h = abs(math.sin(t * 9)) * .3; E.poste.location = (bx, .1, .9 + h); E.poste.rotation_euler = (.16 * math.sin(t * 9), 1.25 + .14 * math.sin(t * 13), .1); E.campana.rotation_euler.y = .9 * math.sin(t * 15)
+    v = 2.3; x = -13.0 + v * t; g = E.g; f = t * 7.2; g.en(x, 0); anda(g, f, 1.15, braI=(8 - 30 * math.sin(f), 14), braD=(8 + 30 * math.sin(f), 14), tor=(24, 5 * math.sin(f)), cab=(-14, 0)); g.cara(enfado=1, luz=12); E.ojos.location = (x + 1.6, 0, 3.2); E.ojos.data.energy = 14
+    bx = x - 5.9; h = abs(math.sin(t * 9)) * .3; E.poste.location = (bx, .1, .9 + h); E.poste.rotation_euler = (.16 * math.sin(t * 9), 1.25 + .14 * math.sin(t * 13), .1); E.campana.rotation_euler.y = .9 * math.sin(t * 15)
     a = E.v[1]; a.en(bx + 1.3, .1, 1.75 + h + .1 * abs(math.sin(t * 11)), 0); a.pose(braI=(150 + 14 * math.sin(t * 15), 40), braD=(150 - 14 * math.sin(t * 13), 40), antI=20, antD=20, musI=84, musD=84, panI=-40, panD=-40, tor=(-6 + 8 * math.sin(t * 9), 0), cab=(-6, 0)); a.cara(susto=1, boca=1)
     for j, w in ((0, E.v[0]), (2, E.v[2])): w.en(x - 7.4 - j * .5, (-1.7, 1.9)[j > 0], 0, 0); corre(w, t * 14 + j, 1, braI=(130, 20), braD=(130, 20)); w.cara(susto=1, boca=.8)
-    bpy.context.view_layer.update(); w1, w2 = g.manoI.matrix_world.translation, g.manoD.matrix_world.translation; E.cad[0].en(w1, E.poste.matrix_world @ Vector((.5, 1.2, 2.6)), .12); E.cad[1].en(w2, E.poste.matrix_world @ Vector((.5, -.2, 2.6)), .12)
-    E.pcasa.s.o.location = (bx, 0, 0); E.pcasa.en(E.cam, (t * 1.0) % 1.05); foco(E.k1, (x + 5, -4.5, 3), (x - 1, 0, 1.4), 420, (255, 214, 176), 2.5); foco(E.k2, (x - 7, 5, 6), (x - 2, 0, 1), 1100, (140, 180, 255), 4); im = golpe((f / math.pi) % 1, 0, .5) * .05; s = temblor(t, im); q = t / d; E.mira(Vector((x + 2.9, me(-5.2, -4.4, q), 1.3)) + s, Vector((x - 1.9, .25, 2.2)) + s, 12.5, -5); E.astro(E.luna, 150, 32)
+    bpy.context.view_layer.update(); v1, v2 = _vuelta(g, .92, .16), _vuelta(g, .62, -.14); E.cad[0].por(v1); E.cad[1].por(v2); E.cad[2].en(v1[8], E.poste.matrix_world @ Vector((.5, 1.2, 3.1)), .1); E.cad[3].en(v2[8], E.poste.matrix_world @ Vector((.5, -.2, 3.1)), .1)
+    E.pcasa.s.o.location = (bx, 0, 0); E.pcasa.en(E.cam, (t * 1.0) % 1.05); foco(E.k1, (x + 5, -4.5, 3), (x - 1, 0, 1.4), 420, (255, 214, 176), 2.5); foco(E.k2, (x - 7, 5, 6), (x - 2, 0, 1), 1100, (140, 180, 255), 4); im = golpe((f / math.pi) % 1, 0, .5) * .05; s = temblor(t, im); q = t / d; E.mira(Vector((x + 2.0, me(-7.0, -6.0, q), 1.5)) + s, Vector((x - 2.0, .25, 2.7)) + s, 12.2, -5); E.astro(E.luna, 150, 32)
 
 
 def p09(E): base(E, 'noche', ('suelo', 'mar', 'estrellas', 'luna', 'nubes'), casas=('tu', 'norte'), gente=('g', 'n')); E.g.grietas(2)
@@ -260,7 +263,7 @@ def m09(E, t, d): _cuenta(E, 2, t, d, 'noche'); E.astro(E.luna, 150, 34)
 
 
 def _lluvia(E, t):
-    P = E.llP.copy(); c = np.array(E.cam.location); P[:, 2] = (P[:, 2] - 19 * t) % 12; P += c * (1, 1, 0) + (0, 0, c[2] - 5); d = np.array(E.cam.matrix_basis.to_3x3().col[0]) * .011; u = np.array((.02, .03, .42)); E.llu.data.vertices.foreach_set('co', np.stack([P - d + u, P - d, P + d, P + d + u], 1).astype(np.float32).ravel()); E.llu.data.update()
+    P = E.llP.copy(); c = np.array(E.cam.location); P[:, 2] = (P[:, 2] - 19 * t) % 12; P += c * (1, 1, 0) + (0, 0, c[2] - 5); P[np.hypot(P[:, 0] - c[0], P[:, 1] - c[1]) < 1.6, 2] = -90; d = np.array(E.cam.matrix_basis.to_3x3().col[0]) * .011; u = np.array((.02, .03, .42)); E.llu.data.vertices.foreach_set('co', np.stack([P - d + u, P - d, P + d, P + d + u], 1).astype(np.float32).ravel()); E.llu.data.update()
 
 
 def p10(E): base(E, 'lluvia', ('suelo', 'llu', 'nubes'), casas=(), gente=('g',))
