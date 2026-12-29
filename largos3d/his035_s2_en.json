@@ -2,198 +2,614 @@
  "id": "his035_s2_en",
  "idioma": "en",
  "tono_voz": "misterio",
- "hud": "NIGHT",
  "formato": "vertical",
- "titulo": "The Call Gets Twice as Long Every Night ⏳",
- "descripcion": "Every night at 4:12 all phones ring, and it doubles. By night nine nobody can call an ambulance.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "titulo": "My Dead Grandpa's Phone Rings Every Sunday",
+ "descripcion": "It's a yellow wall phone. It isn't plugged into anything. And I'm the only one who hears it.\n\nFull story: {enlace_largo}\n\n#story #animation",
  "tags": [
-  "every phone rang story",
-  "mystery story",
+  "ghost phone story",
+  "grandpa story",
   "animated story"
  ],
- "originalidad": "A doubling phone call as the ticking clock.",
- "gancho": {
-  "formula": "a-ti",
-  "nota": 0
- },
+ "originalidad": "El abuelo no llama por el: llama porque la madre no le suelta, y cuando ella le deja ir es ella quien empieza a oirlo.",
  "reparto": {
-  "YOU": {
-   "color": "#3aa0e8",
+  "ME": {
+   "color": "#37c8b4",
    "halo": "#ff7a2e",
    "pelo": "corto",
-   "peloColor": "#2a1c18"
+   "peloColor": "#5a3424",
+   "k": 0.9
   },
-  "ANA": {
-   "color": "#e85a7a",
+  "MOM": {
+   "color": "#c86a4a",
    "halo": "#ffc7a6",
-   "pelo": "rizos",
-   "peloColor": "#2a1c18"
-  },
-  "RUTH": {
-   "color": "#7a5a9a",
-   "halo": "#c7a6ff",
    "pelo": "mono",
-   "peloColor": "#e8e8ec",
-   "gafas": "#5a3a2a"
-  },
-  "AGENT": {
-   "color": "#23262e",
-   "halo": "#ff3d2e",
-   "pelo": "corto",
-   "peloColor": "#111116",
-   "corbata": "#8a1f1f",
-   "k": 1.08
-  },
-  "NURSE": {
-   "color": "#5ac0b0",
-   "halo": "#ffffff",
-   "pelo": "coleta",
-   "peloColor": "#8a4a20"
-  },
-  "MAN": {
-   "color": "#8a7a4a",
-   "halo": "#ffffff",
-   "pelo": "gorra",
-   "peloColor": "#3a5a3a"
+   "peloColor": "#5a3424"
   }
+ },
+ "gancho": {
+  "formula": "imposible",
+  "porque": "Telefono, muerto y sin cable: tres cosas que no caben juntas, y la segunda frase lo deja solo.",
+  "descartados": [
+   "My grandpa calls every Sunday at six. His funeral was in May.",
+   "Don't pick up the yellow phone in our kitchen.",
+   "There's a phone in our kitchen with no wire, and it's ringing.",
+   "I'm the only one who hears it ring.",
+   "Is she eating? says the voice. It's my grandpa. He's dead.",
+   "My mom dusts a phone that doesn't work like it's a person.",
+   "We buried my grandpa. He called on Sunday.",
+   "I hung up on a dead man, and now I feel bad.",
+   "If the phone rings at six, my mom can't know.",
+   "What would you say if your grandpa called from there?"
+  ]
  },
  "escenas": [
   {
-   "sitio": "ciudad",
-   "hora": "madrugada",
-   "animo": "tension",
-   "dia": 3,
-   "texto": "Every night at four twelve, every phone on Earth rings. And every night it lasts twice as long.",
-   "quien": [],
-   "planos": [
-    {
-     "cam": "aerea"
-    },
-    {
-     "cam": "ventana"
-    }
-   ],
-   "sfx": "ding",
-   "etiquetas": [
-    "4:12 a.m."
-   ]
-  },
-  {
-   "sitio": "laboratorio",
-   "hora": "noche",
-   "animo": "tension",
-   "dia": 3,
-   "texto": "Eleven seconds. Then twenty-two. Then forty-four.",
+   "sitio": "cocina_tel",
+   "hora": "tarde",
+   "animo": "misterio",
    "quien": [
     {
-     "id": "AGENT",
-     "en": "pantalla",
-     "pose": "senalar",
-     "e": "serio"
-    },
-    {
-     "id": "YOU",
-     "en": "mesa",
+     "id": "ME",
+     "en": "tel",
      "pose": "quieto",
      "e": "miedo"
     }
    ],
-   "pantalla": "#ff7a2e",
-   "panel": {
-    "titulo": "SECONDS",
-    "de": 11,
-    "a": 44,
-    "insignia": "Night three"
-   }
+   "suena": true,
+   "etiquetas": [
+    "NO WIRE"
+   ],
+   "planos": [
+    {
+     "cam": "junto"
+    },
+    {
+     "cam": "cable"
+    }
+   ],
+   "texto": "My dead grandpa's phone rings every Sunday at six. It isn't plugged into anything."
   },
   {
-   "sitio": "hospital",
-   "hora": "noche",
-   "animo": "terror",
-   "dia": 3,
-   "texto": "By night nine, nobody on the planet can call an ambulance for forty-seven minutes.",
+   "sitio": "cocina_tel",
+   "hora": "tarde",
+   "animo": "misterio",
    "quien": [
     {
-     "id": "NURSE",
-     "en": "pie",
-     "pose": "telefono",
+     "id": "ME",
+     "en": "tel",
+     "pose": "quieto",
      "e": "miedo"
     },
     {
-     "id": "MAN",
-     "en": "cama",
-     "pose": "caido",
-     "e": "normal"
+     "id": "MOM",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "normal",
+     "objeto": "taza"
     }
    ],
-   "luz": "sirena",
-   "etiquetas": [
-    "Night 9: 47 minutes"
-   ]
+   "suena": true,
+   "planos": [
+    {
+     "cam": "cara:ME"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "And I'm the only one in the house who can hear it."
   },
   {
-   "sitio": "interrogatorio",
-   "hora": "noche",
-   "animo": "tension",
-   "dia": 3,
-   "texto": "And they all hear the same voice. Yours.",
+   "sitio": "cocina_tel",
+   "hora": "dia",
+   "animo": "triste",
    "quien": [
     {
-     "id": "AGENT",
-     "en": "frente",
+     "id": "MOM",
+     "en": "tel",
+     "pose": "quieto",
+     "e": "triste",
+     "objeto": "papel"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "junto"
+    },
+    {
+     "cam": "cara:MOM"
+    }
+   ],
+   "texto": "It's this ugly yellow wall phone. My mom won't throw it out. She dusts it like it's a person."
+  },
+  {
+   "sitio": "cocina_tel",
+   "hora": "tarde",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "silla2",
      "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "suena": true,
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "The first Sunday, I thought it was the TV."
+  },
+  {
+   "sitio": "cocina_tel",
+   "hora": "tarde",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "tel2",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "suena": true,
+   "etiquetas": [
+    "Just a hole"
+   ],
+   "planos": [
+    {
+     "cam": "telefono"
+    },
+    {
+     "cam": "cable"
+    }
+   ],
+   "texto": "The second Sunday, I looked behind it. There's no wire. There's just a hole in the wall."
+  },
+  {
+   "sitio": "cocina_tel",
+   "hora": "tarde",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "tel",
+     "pose": "telefono",
+     "e": "preocupado"
+    }
+   ],
+   "descolgado": true,
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "junto"
+    }
+   ],
+   "texto": "So the third Sunday, I pick it up."
+  },
+  {
+   "sitio": "cocina_tel",
+   "hora": "tarde",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "tel",
+     "pose": "telefono",
+     "e": "miedo"
+    }
+   ],
+   "descolgado": true,
+   "musica": "asombro",
+   "planos": [
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "Is she eating? says my grandpa."
+  },
+  {
+   "sitio": "cocina_tel",
+   "hora": "tarde",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "mira",
+     "pose": "quieto",
      "e": "serio"
     },
     {
-     "id": "YOU",
-     "en": "silla",
-     "pose": "sentado",
+     "id": "ME",
+     "en": "tel",
+     "pose": "quieto",
      "e": "miedo"
     }
+   ],
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:MOM"
+    }
+   ],
+   "texto": "I hang up so hard the clock falls. And Mom's standing there. What are you doing? she says. Nothing, I tell her."
+  },
+  {
+   "sitio": "cocina_tel",
+   "hora": "tarde",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "tel",
+     "pose": "telefono",
+     "e": "preocupado"
+    }
+   ],
+   "descolgado": true,
+   "transicion": "barrido",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "junto"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "The next Sunday, I'm ready for it. Is she sleeping? he says."
+  },
+  {
+   "sitio": "cocina_tel",
+   "hora": "tarde",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "ME",
+     "en": "tel",
+     "pose": "telefono",
+     "e": "preocupado"
+    }
+   ],
+   "descolgado": true,
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "cara:MOM"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "And I look over at Mom. She's at the table in his old sweater, with her eyes open. Not really, I tell him."
+  },
+  {
+   "sitio": "cocina_tel",
+   "hora": "tarde",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "tel",
+     "pose": "telefono",
+     "e": "triste"
+    }
+   ],
+   "descolgado": true,
+   "transicion": "barrido",
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "cara:ME"
+    },
+    {
+     "cam": "junto"
+    }
+   ],
+   "texto": "Every week it's harder to hear him. Like he's calling from farther away. So I ask him if it hurts."
+  },
+  {
+   "sitio": "cocina_tel",
+   "hora": "tarde",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "tel",
+     "pose": "telefono",
+     "e": "preocupado"
+    }
+   ],
+   "descolgado": true,
+   "planos": [
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "It's a long walk back, kid, he says. I can't go till she lets me."
+  },
+  {
+   "sitio": "cocina_tel",
+   "hora": "dia",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "tel",
+     "pose": "quieto",
+     "e": "triste",
+     "objeto": "papel"
+    }
+   ],
+   "transicion": "flash",
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "telefono"
+    },
+    {
+     "cam": "cara:MOM"
+    }
+   ],
+   "texto": "And I look at that phone. There isn't one speck of dust on it."
+  },
+  {
+   "sitio": "cocina_tel",
+   "hora": "tarde",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "tel2",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "MOM",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "suena": true,
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "So the next Sunday, at six, it rings. And I don't answer it."
+  },
+  {
+   "sitio": "cocina_tel",
+   "hora": "tarde",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "tel",
+     "pose": "telefono",
+     "e": "preocupado"
+    },
+    {
+     "id": "ME",
+     "en": "tel2",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "descolgado": true,
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "junto"
+    }
+   ],
+   "texto": "I put it in her hand."
+  },
+  {
+   "sitio": "cocina_tel",
+   "hora": "tarde",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "tel",
+     "pose": "telefono",
+     "e": "serio"
+    },
+    {
+     "id": "ME",
+     "en": "tel2",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "descolgado": true,
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "cara:MOM"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "There's nobody there, she says. I know, I tell her. Talk to him anyway."
+  },
+  {
+   "sitio": "cocina_tel",
+   "hora": "tarde",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "tel",
+     "pose": "telefono",
+     "e": "triste"
+    }
+   ],
+   "descolgado": true,
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "cara:MOM"
+    },
+    {
+     "cam": "junto"
+    },
+    {
+     "cam": "telefono"
+    }
+   ],
+   "texto": "She holds it for a long time. Then she says: hi, Dad. I'm eating. I'm okay."
+  },
+  {
+   "sitio": "cocina_tel",
+   "hora": "tarde",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "tel",
+     "pose": "telefono",
+     "e": "triste"
+    }
+   ],
+   "descolgado": true,
+   "silencio": true,
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "cara:MOM"
+    }
+   ],
+   "texto": "You can stop calling now."
+  },
+  {
+   "sitio": "cocina_tel",
+   "hora": "tarde",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "tel",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "tel2",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "junto"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "And she hangs up. And she sleeps eleven hours."
+  },
+  {
+   "sitio": "cocina_tel",
+   "hora": "tarde",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "MOM",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "feliz",
+     "objeto": "taza"
+    }
+   ],
+   "transicion": "barrido",
+   "etiquetas": [
+    "Three Sundays"
    ],
    "planos": [
     {
      "cam": "general"
     }
-   ]
+   ],
+   "texto": "After that, nothing. Three Sundays, and not a sound."
   },
   {
-   "sitio": "almacen",
-   "hora": "noche",
-   "animo": "misterio",
-   "dia": 3,
-   "texto": "Then an old operator tells you the truth. You're not the one who's talking.",
+   "sitio": "cocina_tel",
+   "hora": "tarde",
+   "animo": "calido",
    "quien": [
     {
-     "id": "RUTH",
-     "en": "cajas",
-     "pose": "quieto",
-     "e": "serio",
-     "objeto": "linterna"
-    }
-   ],
-   "planos": [
-    {
-     "cam": "cara:RUTH"
-    }
-   ],
-   "clima": "polvo"
-  },
-  {
-   "sitio": "almacen",
-   "hora": "noche",
-   "animo": "misterio",
-   "dia": 3,
-   "texto": "You're just the line. And it's full.",
-   "quien": [
-    {
-     "id": "YOU",
-     "en": "pasillo",
-     "pose": "quieto",
+     "id": "ME",
+     "en": "silla2",
+     "pose": "sentado",
      "e": "miedo"
     }
    ],
-   "silencio": true
+   "suena": true,
+   "sfx": "ding",
+   "musica": "asombro",
+   "planos": [
+    {
+     "cam": "telefono"
+    }
+   ],
+   "texto": "And last Sunday, at six, it rang."
+  },
+  {
+   "sitio": "cocina_tel",
+   "hora": "tarde",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "MOM",
+     "en": "tel",
+     "pose": "telefono",
+     "e": "feliz"
+    }
+   ],
+   "descolgado": true,
+   "silencio": true,
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "cara:ME"
+    },
+    {
+     "cam": "junto"
+    }
+   ],
+   "texto": "I didn't get up. Mom did."
   }
  ]
 }

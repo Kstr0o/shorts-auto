@@ -1,0 +1,568 @@
+{
+ "id": "his035_s4_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "formato": "vertical",
+ "titulo": "My Grandma Knits What Happens to Us Next",
+ "descripcion": "She doesn't know what she's making. By the weekend, we need it. Tonight the wool is black.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "grandma story",
+  "knitting mystery",
+  "animated story"
+ ],
+ "originalidad": "El vestido negro lleva mis iniciales, pero me queda enorme: es para el funeral de la abuela, dentro de muchos anos.",
+ "reparto": {
+  "ME": {
+   "color": "#e8603a",
+   "halo": "#ff7a2e",
+   "pelo": "coleta",
+   "peloColor": "#8a4a20",
+   "k": 0.78
+  },
+  "BRO": {
+   "color": "#5aa0e0",
+   "halo": "#ffffff",
+   "pelo": "cresta",
+   "peloColor": "#8a4a20",
+   "k": 0.86
+  },
+  "GRAN": {
+   "color": "#7a9ac0",
+   "halo": "#ffffff",
+   "pelo": "mono",
+   "peloColor": "#ececf0",
+   "gafas": "#5a3a2a",
+   "k": 0.94
+  },
+  "DAD": {
+   "color": "#3a8a5a",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#5a3424",
+   "barba": "#5a3424",
+   "k": 1.06
+  },
+  "NEG": {
+   "color": "#1a1a22",
+   "halo": "#ff7a2e",
+   "pelo": "coleta",
+   "peloColor": "#8a4a20",
+   "k": 0.78,
+   "gabardina": true
+  },
+  "AUNT": {
+   "color": "#e86a9a",
+   "halo": "#ffffff",
+   "pelo": "largo",
+   "peloColor": "#8a4a20"
+  }
+ },
+ "gancho": {
+  "formula": "imposible",
+  "porque": "Una escayola de lana para un brazo sano: absurdo que se ve, y la segunda frase pone fecha.",
+  "descartados": [
+   "My grandma knitted tiny socks, and my aunt called crying.",
+   "Whatever my grandma knits, we need it by the weekend.",
+   "Tonight my grandma's knitting a black dress, and it has my initials.",
+   "I hid my grandma's wool. By morning, the dress was done.",
+   "My brother's arm breaks on Thursday. The cast's ready.",
+   "My grandma knitted one glove. Only one. My uncle works at a sawmill.",
+   "Don't let my grandma measure you.",
+   "Check the basket before you leave the house.",
+   "My grandma knits the future, and she's out of happy colors.",
+   "If it's black wool, count who's at the table."
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "rincon",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "GRAN",
+     "en": "sillon",
+     "pose": "teclear",
+     "e": "feliz"
+    },
+    {
+     "id": "BRO",
+     "en": "lado",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "prenda": "escayola",
+   "lana": "#f6f2e8",
+   "teje": true,
+   "etiquetas": [
+    "NOT BROKEN"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "perchero"
+    }
+   ],
+   "texto": "My grandma just knitted a cast for my brother's arm. His arm isn't broken."
+  },
+  {
+   "sitio": "rincon",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "BRO",
+     "en": "lado",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "prenda": "escayola",
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:BRO"
+    }
+   ],
+   "texto": "It breaks on Thursday."
+  },
+  {
+   "sitio": "rincon",
+   "hora": "noche",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "GRAN",
+     "en": "sillon",
+     "pose": "teclear",
+     "e": "normal"
+    }
+   ],
+   "lana": "#ffd84a",
+   "teje": true,
+   "transicion": "barrido",
+   "musica": "curioso",
+   "planos": [
+    {
+     "cam": "teje"
+    },
+    {
+     "cam": "cara:GRAN"
+    }
+   ],
+   "texto": "She doesn't know what she's making. She sits down after dinner, and her hands just start. And by the weekend, we need it."
+  },
+  {
+   "sitio": "rincon",
+   "hora": "dia",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "AUNT",
+     "en": "lado",
+     "pose": "arriba",
+     "e": "feliz"
+    },
+    {
+     "id": "GRAN",
+     "en": "sillon",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "prenda": "calcetines",
+   "musica": "animado",
+   "planos": [
+    {
+     "cam": "perchero"
+    },
+    {
+     "cam": "cara:AUNT"
+    }
+   ],
+   "texto": "She made two tiny yellow socks. The next day my aunt called, and she couldn't stop crying. The good kind."
+  },
+  {
+   "sitio": "rincon",
+   "hora": "tarde",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "perchero",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "prenda": "guante",
+   "musica": "misterio",
+   "planos": [
+    {
+     "cam": "perchero"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "She made one glove. Just one. And my uncle works at a sawmill."
+  },
+  {
+   "sitio": "rincon",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "GRAN",
+     "en": "sillon",
+     "pose": "teclear",
+     "e": "normal"
+    }
+   ],
+   "lana": "#1a1a22",
+   "teje": true,
+   "transicion": "barrido",
+   "silencio": true,
+   "etiquetas": [
+    "BLACK"
+   ],
+   "planos": [
+    {
+     "cam": "teje"
+    }
+   ],
+   "texto": "And tonight, the wool is black."
+  },
+  {
+   "sitio": "rincon",
+   "hora": "madrugada",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "perchero",
+     "pose": "quieto",
+     "e": "miedo",
+     "objeto": "linterna"
+    }
+   ],
+   "prenda": "vestido",
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "perchero"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "I wait till everybody's asleep. It's a dress. A long black dress. And it's got my initials sewn in the collar."
+  },
+  {
+   "sitio": "rincon",
+   "hora": "madrugada",
+   "animo": "terror",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "frente",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "prenda": "vestido",
+   "planos": [
+    {
+     "cam": "cara:ME"
+    },
+    {
+     "cam": "perchero"
+    }
+   ],
+   "texto": "You only wear a black dress for one thing. So I'm not the one who dies. It's one of them."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "normal",
+     "objeto": "taza"
+    },
+    {
+     "id": "BRO",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "ME",
+     "en": [
+      0.6,
+      -0.9,
+      0.1
+     ],
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "At breakfast, I count them. Dad. Grandma. My brother with his cast."
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "acera",
+     "pose": "andar",
+     "e": "normal"
+    },
+    {
+     "id": "ME",
+     "en": [
+      -1.2,
+      2.4,
+      1.4
+     ],
+     "pose": "andar",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Friday",
+    "Saturday"
+   ],
+   "planos": [
+    {
+     "cam": "acera"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "I hide the car keys. I taste everybody's food. I hold on to Dad's shirt when he goes down the stairs."
+  },
+  {
+   "sitio": "rincon",
+   "hora": "madrugada",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "sillon",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "lana": "#1a1a22",
+   "transicion": "barrido",
+   "etiquetas": [
+    "Every stitch"
+   ],
+   "planos": [
+    {
+     "cam": "teje"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "And at night I sit in her chair, and I pull the whole dress apart. Every stitch."
+  },
+  {
+   "sitio": "rincon",
+   "hora": "amanecer",
+   "animo": "terror",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "perchero",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "prenda": "vestido",
+   "sfx": "golpe",
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "perchero"
+    }
+   ],
+   "texto": "In the morning, it's done again."
+  },
+  {
+   "sitio": "rincon",
+   "hora": "tarde",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "lado",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "GRAN",
+     "en": "sillon",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "prenda": "vestido",
+   "transicion": "barrido",
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "So on Sunday I can't take it anymore. Who's it for, Grandma? I ask her. Who's going to die?"
+  },
+  {
+   "sitio": "rincon",
+   "hora": "tarde",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "GRAN",
+     "en": "sillon",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "prenda": "vestido",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "cara:GRAN"
+    }
+   ],
+   "texto": "She looks at the dress. She looks at me. And she starts to laugh."
+  },
+  {
+   "sitio": "rincon",
+   "hora": "tarde",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "GRAN",
+     "en": "lado",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "NEG",
+     "en": "frente",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:NEG"
+    }
+   ],
+   "texto": "And she pulls it over my head. It drags on the floor. The sleeves hang way past my hands."
+  },
+  {
+   "sitio": "rincon",
+   "hora": "tarde",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "NEG",
+     "en": "frente",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:NEG"
+    }
+   ],
+   "texto": "It doesn't fit, I tell her."
+  },
+  {
+   "sitio": "rincon",
+   "hora": "tarde",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "GRAN",
+     "en": "lado",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "NEG",
+     "en": "frente",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "cara:GRAN"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "I know, she says. It's for mine. And she rolls up the sleeves. Once. Twice. Three times."
+  },
+  {
+   "sitio": "rincon",
+   "hora": "tarde",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "GRAN",
+     "en": "lado",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "NEG",
+     "en": "frente",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "cara:GRAN"
+    }
+   ],
+   "texto": "So look how much growing you've got to do first."
+  }
+ ]
+}

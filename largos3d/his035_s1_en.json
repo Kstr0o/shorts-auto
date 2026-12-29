@@ -2,187 +2,699 @@
  "id": "his035_s1_en",
  "idioma": "en",
  "tono_voz": "misterio",
- "hud": "NIGHT",
  "formato": "vertical",
- "titulo": "Every Phone on Earth Rang. It Was My Voice 📱",
- "descripcion": "You slept through the call that woke the whole planet. You made it.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "titulo": "Every Time My Dad Lies, a Light Goes Out",
+ "descripcion": "Mom thinks it's the wiring. I know what it is.\n\nFull story: {enlace_largo}\n\n#story #animation",
  "tags": [
-  "every phone rang story",
-  "mystery story",
-  "animated story"
+  "family secret story",
+  "animated story",
+  "story time"
  ],
- "originalidad": "The call log shows one outgoing call to everyone.",
- "gancho": {
-  "formula": "a-ti",
-  "nota": 0
- },
+ "originalidad": "La casa cuenta las mentiras de papa apagando luces; la ultima mentira es de mama y es por carino.",
  "reparto": {
-  "YOU": {
+  "ME": {
    "color": "#3aa0e8",
    "halo": "#ff7a2e",
-   "pelo": "corto",
-   "peloColor": "#2a1c18"
-  },
-  "ANA": {
-   "color": "#e85a7a",
-   "halo": "#ffc7a6",
-   "pelo": "rizos",
-   "peloColor": "#2a1c18"
-  },
-  "RUTH": {
-   "color": "#7a5a9a",
-   "halo": "#c7a6ff",
-   "pelo": "mono",
-   "peloColor": "#e8e8ec",
-   "gafas": "#5a3a2a"
-  },
-  "AGENT": {
-   "color": "#23262e",
-   "halo": "#ff3d2e",
-   "pelo": "corto",
-   "peloColor": "#111116",
-   "corbata": "#8a1f1f",
-   "k": 1.08
-  },
-  "NURSE": {
-   "color": "#5ac0b0",
-   "halo": "#ffffff",
    "pelo": "coleta",
-   "peloColor": "#8a4a20"
+   "peloColor": "#6a3a1e",
+   "k": 0.86
   },
-  "MAN": {
-   "color": "#8a7a4a",
+  "DAD": {
+   "color": "#4a4a5a",
    "halo": "#ffffff",
-   "pelo": "gorra",
-   "peloColor": "#3a5a3a"
+   "pelo": "corto",
+   "peloColor": "#3a2a1e",
+   "corbata": "#c8402e",
+   "k": 1.06
+  },
+  "LEO": {
+   "color": "#f4c233",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#6a3a1e",
+   "k": 0.66
+  },
+  "MOM": {
+   "color": "#e86a9a",
+   "halo": "#ffffff",
+   "pelo": "largo",
+   "peloColor": "#6a3a1e"
+  },
+  "BEN": {
+   "color": "#3a8a5a",
+   "halo": "#ffffff",
+   "pelo": "rizos",
+   "peloColor": "#3a2a1a"
   }
+ },
+ "gancho": {
+  "formula": "regla-con-castigo",
+  "porque": "Regla rara y castigo que se ve; la segunda frase pone la cuenta atras: queda una luz.",
+  "descartados": [
+   "Our house gets darker every time my dad opens his mouth.",
+   "Mom has changed the same bulb nine times. It isn't the bulb.",
+   "Don't ask my dad anything after dark. We're down to one light.",
+   "My dad said he'd be at my game, and the hallway went black.",
+   "There's one light left in our house, and my dad's about to talk.",
+   "My little brother's afraid of the dark, and it's my dad's fault.",
+   "I know when my dad's lying. So does the kitchen.",
+   "How many lies can a house take before it goes dark?",
+   "My dad told four lies today. We ate dinner with a flashlight.",
+   "The whole upstairs went out when Dad said work was great."
+  ]
  },
  "escenas": [
   {
-   "sitio": "dormitorio",
-   "hora": "madrugada",
+   "sitio": "cuarto_lampara",
+   "hora": "noche",
    "animo": "misterio",
-   "dia": 1,
-   "texto": "Every phone on Earth rang last night. Except yours.",
    "quien": [
     {
-     "id": "YOU",
-     "en": "cama",
-     "pose": "caido",
-     "e": "normal"
-    }
-   ],
-   "sfx": "ding",
-   "simbolo": "!",
-   "anillo": true
-  },
-  {
-   "sitio": "tienda",
-   "hora": "madrugada",
-   "animo": "misterio",
-   "dia": 1,
-   "texto": "Phones that were off. Phones with no battery. Even a toy phone.",
-   "quien": [
-    {
-     "id": "MAN",
-     "en": "caja",
-     "pose": "susto",
-     "e": "miedo"
-    }
-   ],
-   "etiquetas": [
-    "No battery",
-    "No line"
-   ]
-  },
-  {
-   "sitio": "hospital",
-   "hora": "madrugada",
-   "animo": "calido",
-   "dia": 1,
-   "texto": "And everybody heard the same voice, telling them the one thing they needed to hear.",
-   "quien": [
-    {
-     "id": "NURSE",
-     "en": "silla",
-     "pose": "telefono",
-     "e": "triste"
-    }
-   ],
-   "etiquetas": [
-    "11 seconds"
-   ],
-   "planos": [
-    {
-     "cam": "general"
-    }
-   ]
-  },
-  {
-   "sitio": "call_center",
-   "hora": "dia",
-   "animo": "tension",
-   "dia": 1,
-   "texto": "You get to work and you say good morning. And everybody turns around.",
-   "quien": [
-    {
-     "id": "YOU",
-     "en": "pasillo",
+     "id": "DAD",
+     "en": "pie",
      "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "LEO",
+     "en": "cama",
+     "pose": "sentado",
      "e": "preocupado"
     },
     {
-     "id": "NURSE",
-     "en": "puesto2",
-     "pose": "susto",
-     "e": "miedo"
-    }
-   ],
-   "sfx": "golpe"
-  },
-  {
-   "sitio": "bano",
-   "hora": "dia",
-   "animo": "terror",
-   "dia": 1,
-   "texto": "You check your phone. One outgoing call. Eleven seconds.",
-   "quien": [
-    {
-     "id": "YOU",
-     "en": "lavabo",
-     "pose": "movil",
+     "id": "ME",
+     "en": "yo",
+     "pose": "quieto",
      "e": "miedo"
     }
    ],
    "etiquetas": [
-    "Outgoing: 4:12 a.m."
+    "ONE LEFT"
    ],
+   "planos": [
+    {
+     "cam": "cuarto"
+    },
+    {
+     "cam": "lampara"
+    }
+   ],
+   "texto": "Every time my dad lies, a light in our house goes out. Tonight we're down to one."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "preocupado",
+     "objeto": "linterna"
+    },
+    {
+     "id": "ME",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "luz": "parpadeo",
    "planos": [
     {
      "cam": "general"
     }
-   ]
+   ],
+   "texto": "Mom thinks it's the wiring. She's changed the same bulb nine times."
   },
   {
-   "sitio": "bano",
-   "hora": "dia",
-   "animo": "terror",
-   "dia": 1,
-   "texto": "And where the number should be, it says: everyone.",
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "misterio",
    "quien": [
     {
-     "id": "YOU",
-     "en": "espejo",
+     "id": "ME",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "I'm the only one who's noticed when it happens."
+  },
+  {
+   "sitio": "salon_luz",
+   "hora": "tarde",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
      "pose": "quieto",
+     "e": "feliz",
+     "objeto": "movil"
+    },
+    {
+     "id": "ME",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "flash",
+   "planos": [
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "The first one was the hallway. I'll be at your game, Dad said."
+  },
+  {
+   "sitio": "salon_luz",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "tele": false,
+   "apagado": true,
+   "sfx": "golpe",
+   "silencio": true,
+   "transicion": "negro",
+   "planos": [
+    {
+     "cam": "sofa"
+    }
+   ],
+   "texto": "Click."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "ME",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "luz": "parpadeo",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "Then the kitchen. I already ate, he said. Click."
+  },
+  {
+   "sitio": "salon_luz",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "feliz",
+     "objeto": "maleta"
+    }
+   ],
+   "tele": false,
+   "apagado": true,
+   "transicion": "negro",
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "Then, work was great. And we lost the whole upstairs."
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "acera",
+     "pose": "andar",
+     "e": "normal",
+     "objeto": "maleta"
+    },
+    {
+     "id": "ME",
+     "en": [
+      -2.4,
+      2.6,
+      1.3
+     ],
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "acera"
+    },
+    {
+     "cam": "alta"
+    }
+   ],
+   "texto": "So I followed him. Eight in the morning. Suit. Briefcase."
+  },
+  {
+   "sitio": "parque",
+   "hora": "dia",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "banco",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "He walked to the park, he sat on a bench, and he stayed there until six."
+  },
+  {
+   "sitio": "salon_luz",
+   "hora": "noche",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "triste",
+     "objeto": "maleta"
+    }
+   ],
+   "tele": false,
+   "apagado": true,
+   "sfx": "golpe",
+   "transicion": "negro",
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "He came home and said he was tired. And the porch went dark."
+  },
+  {
+   "sitio": "cuarto_lampara",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "LEO",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:LEO"
+    },
+    {
+     "cam": "lampara"
+    },
+    {
+     "cam": "cuarto"
+    }
+   ],
+   "texto": "That was yesterday. Now there's one light left. It's over my brother's bed. He's five, and he's scared of the dark."
+  },
+  {
+   "sitio": "cuarto_lampara",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "LEO",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "DAD",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:LEO"
+    },
+    {
+     "cam": "cara:DAD"
+    },
+    {
+     "cam": "cuarto"
+    }
+   ],
+   "texto": "And he looks up at Dad and says: are we going to be okay? Dad opens his mouth."
+  },
+  {
+   "sitio": "cuarto_lampara",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "yo",
+     "pose": "arriba",
      "e": "miedo"
     }
    ],
    "silencio": true,
    "planos": [
     {
-     "cam": "espejo"
+     "cam": "cara:ME"
     }
-   ]
+   ],
+   "texto": "Don't, I say."
+  },
+  {
+   "sitio": "cuarto_lampara",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "LEO",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "lampara"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "Dad looks at me. Then he looks up at the bulb. And I see it in his face. He's always known."
+  },
+  {
+   "sitio": "cuarto_lampara",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cuarto"
+    }
+   ],
+   "texto": "I've been counting them too, he says."
+  },
+  {
+   "sitio": "cuarto_lampara",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "suelo1",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "LEO",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "suelo"
+    },
+    {
+     "cam": "cara:DAD"
+    },
+    {
+     "cam": "cuarto"
+    }
+   ],
+   "texto": "And he sits down on the floor. I lost my job in March. I'm scared. And I don't know if we're going to be okay."
+  },
+  {
+   "sitio": "cuarto_lampara",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "LEO",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "preocupado"
+    },
+    {
+     "id": "DAD",
+     "en": "suelo1",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "lampara"
+    }
+   ],
+   "texto": "Nothing happens."
+  },
+  {
+   "sitio": "salon_luz",
+   "hora": "noche",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "sfx": "ding",
+   "transicion": "flash",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "And then the hallway comes on. Then the kitchen. The stairs. The porch."
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "BEN",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "MOM",
+     "en": [
+      -1.2,
+      2.6,
+      0.4
+     ],
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "acera"
+    },
+    {
+     "cam": "cara:BEN"
+    }
+   ],
+   "texto": "Until the whole house is so bright the neighbors come out to look."
+  },
+  {
+   "sitio": "cuarto_lampara",
+   "hora": "noche",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "DAD",
+     "en": "suelo1",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "cuarto"
+    },
+    {
+     "cam": "cara:MOM"
+    },
+    {
+     "cam": "suelo"
+    }
+   ],
+   "texto": "Mom's in the doorway. She heard everything. She sits down next to him, and she takes his hand."
+  },
+  {
+   "sitio": "cuarto_lampara",
+   "hora": "noche",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "suelo2",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "DAD",
+     "en": "suelo1",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "cara:MOM"
+    }
+   ],
+   "texto": "I'm not worried, she says."
+  },
+  {
+   "sitio": "cuarto_lampara",
+   "hora": "noche",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "suelo2",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "DAD",
+     "en": "suelo1",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "duda": true,
+   "sfx": "golpe",
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "lampara"
+    }
+   ],
+   "texto": "Click."
+  },
+  {
+   "sitio": "cuarto_lampara",
+   "hora": "noche",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "suelo1",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "yo",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "duda": true,
+   "planos": [
+    {
+     "cam": "cara:DAD"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "And Dad and I both look at the lamp."
   }
  ]
 }

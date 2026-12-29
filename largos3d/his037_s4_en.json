@@ -1,0 +1,541 @@
+{
+ "id": "his037_s4_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "formato": "vertical",
+ "estilo": "plano",
+ "titulo": "When My Parents Fight, the Stairs Get Longer",
+ "descripcion": "There used to be thirteen. Tonight there's forty-one, and I'm at the top.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "parents fighting story",
+  "family story",
+  "animated story"
+ ],
+ "originalidad": "La distancia se ve en la escalera: crece con cada pelea y se deshace cuando uno espera al otro.",
+ "reparto": {
+  "ME": {
+   "color": "#8a5ab0",
+   "halo": "#ff7a2e",
+   "pelo": "corto",
+   "peloColor": "#8a4a20",
+   "k": 0.78
+  },
+  "MOM": {
+   "color": "#e8803a",
+   "halo": "#ffffff",
+   "pelo": "mono",
+   "peloColor": "#8a4a20"
+  },
+  "DAD": {
+   "color": "#3a6ab0",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#3a2a1e",
+   "barba": "#3a2a1e",
+   "k": 1.05
+  }
+ },
+ "gancho": {
+  "formula": "regla-con-castigo",
+  "porque": "Regla que se ve (una escalera que crece) y numero que asusta; la segunda frase lo deja arriba solo.",
+  "descartados": [
+   "My room is forty-one steps away from everybody I know.",
+   "There used to be thirteen stairs in our house.",
+   "My mom doesn't come up to say good night anymore. It's too far.",
+   "I dropped a ball down our stairs. I never heard it land.",
+   "Our house gets taller when my parents yell.",
+   "I can't hear the TV from my room anymore. I can't smell dinner.",
+   "Count the stairs before you go to bed.",
+   "I yelled for my dad, and nobody heard me. I was in the same house.",
+   "My parents had a fight, and I ended up nine floors up.",
+   "How long are your stairs when somebody slams a door?"
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "pasillo_casa",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "escalones": 41,
+   "etiquetas": [
+    "41 STEPS"
+   ],
+   "planos": [
+    {
+     "cam": "escalera"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "Every time my parents fight, the stairs to my room get longer. Tonight there's forty-one."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "medio:ME"
+    }
+   ],
+   "texto": "And I'm at the top."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "tarde",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "pie",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "escalones": 13,
+   "transicion": "barrido",
+   "etiquetas": [
+    "13"
+   ],
+   "musica": "curioso",
+   "planos": [
+    {
+     "cam": "medio:ME"
+    },
+    {
+     "cam": "escalera"
+    }
+   ],
+   "texto": "There used to be thirteen. I know because I count them every night, and I jump the last one."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "silla1",
+     "pose": "quieto",
+     "e": "serio",
+     "objeto": "papel"
+    },
+    {
+     "id": "DAD",
+     "en": "silla2",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "dos:MOM,DAD"
+    }
+   ],
+   "texto": "The night they fought about money, there were fifteen."
+  },
+  {
+   "sitio": "coche",
+   "hora": "noche",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "copiloto",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "parado": true,
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "medio:DAD"
+    }
+   ],
+   "texto": "The night Dad slept in the car, twenty-two."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "escalones": 22,
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "cara:MOM"
+    },
+    {
+     "cam": "medio:MOM"
+    }
+   ],
+   "texto": "They don't see it. Mom comes up to say good night, and she stops halfway to breathe. I must be getting old, she says."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "medio:ME"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "And then she stopped coming up. She just yells it from the bottom. And it takes a while to get here."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "ventana",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "medio:ME"
+    }
+   ],
+   "texto": "I can't hear the TV anymore. I can't smell dinner."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [],
+   "escalones": 41,
+   "sfx": "golpe",
+   "transicion": "zoom",
+   "planos": [
+    {
+     "cam": "escalera"
+    }
+   ],
+   "texto": "Tonight somebody slammed a door. And the whole house went crack."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "terror",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:ME"
+    },
+    {
+     "cam": "medio:ME"
+    }
+   ],
+   "texto": "I looked down, and I couldn't see the bottom. I yelled. And nobody came. I don't think it got there."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "terror",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "puerta",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "silencio": true,
+   "etiquetas": [
+    "Tock. Tock. Tock."
+   ],
+   "planos": [
+    {
+     "cam": "cara:ME"
+    },
+    {
+     "cam": "medio:ME"
+    }
+   ],
+   "texto": "So I took my ball, and I dropped it. It bounced for a really long time."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "silla2",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "MOM",
+     "en": "silla1",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "barrido",
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "dos:MOM,DAD"
+    }
+   ],
+   "texto": "And down there, the yelling stopped."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "noche",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "MOM",
+     "en": "izquierda",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "escalones": 41,
+   "musica": "asombro",
+   "planos": [
+    {
+     "cam": "dos:MOM,DAD"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "How long has it been like this? said my dad. And I heard my mom start to run."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "noche",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "andar",
+     "e": "serio"
+    },
+    {
+     "id": "MOM",
+     "en": "pie",
+     "pose": "andar",
+     "e": "serio"
+    }
+   ],
+   "escalones": 41,
+   "musica": "tension",
+   "planos": [
+    {
+     "cam": "escalera"
+    },
+    {
+     "cam": "cara:MOM"
+    }
+   ],
+   "texto": "At first they climbed it the way they fight. One in front of the other."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "noche",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "preocupado"
+    },
+    {
+     "id": "MOM",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "escalones": 30,
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "dos:MOM,DAD"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "On step twenty, Dad ran out of breath. And Mom waited for him. And the step behind them disappeared."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "noche",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "escalones": 20,
+   "musica": "calido",
+   "etiquetas": [
+    "30",
+    "20",
+    "15"
+   ],
+   "planos": [
+    {
+     "cam": "dos:MOM,DAD"
+    }
+   ],
+   "texto": "Every time one of them waited, another one was gone."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "MOM",
+     "en": "lado",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "DAD",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "dos:ME,DAD"
+    },
+    {
+     "cam": "cara:MOM"
+    }
+   ],
+   "texto": "They got to my room, and they sat down, one on each side. You can stop counting now, said my mom."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "amanecer",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "escalones": 10,
+   "transicion": "barrido",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "medio:ME"
+    }
+   ],
+   "texto": "In the morning I counted them anyway. There used to be thirteen."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "amanecer",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "escalones": 10,
+   "silencio": true,
+   "etiquetas": [
+    "10"
+   ],
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "escalera"
+    }
+   ],
+   "texto": "There's ten. My room's never been this close to theirs."
+  }
+ ]
+}

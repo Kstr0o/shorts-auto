@@ -1,8 +1,8 @@
 // Estilo plano: pinta un plano del guion (mismo formato que el motor 3D) en un lienzo 2D.
 // Devuelve donde queda la cabeza del primer personaje en pantalla, como el motor 3D, para simbolos, anillos y bocadillos.
-import {personaje, cabezaEn, alfa} from './personaje.js';
+import {personaje, cabezaEn, alfa, OBJETOS} from './personaje.js';
 import SITIOS, {esNoche} from './sitios.js';
-export {SITIOS};
+export {SITIOS, OBJETOS};
 
 const suave = t => { t = Math.max(0, Math.min(1, t)); return t * t * (3 - 2 * t); };
 const azar = n => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
@@ -26,7 +26,7 @@ function encuadre(o, A, n) {
   if (!o.auto) return {x: o.x, y: o.y, z: o.z};
   const [tipo, ids] = o.auto.split(':'), B = ids.split(',').map(id => A.find(a => a.q.id === id)).filter(Boolean);
   const a = B[0], k = (a.c.k || 1) * a.s;
-  if (tipo === 'dos' && B[1]) { const dx = Math.abs(B[1].x - a.x), z = Math.max(1, Math.min(1.8, 1500 / (dx + 600))); return {x: (a.x + B[1].x) / 2, y: (a.cab[1] + B[1].cab[1]) / 2 + 150, z}; }
+  if (tipo === 'dos' && B[1]) { const dx = Math.abs(B[1].x - a.x), z = Math.max(1, Math.min(1.8, 1500 / (dx + 600))); return {x: (a.x + B[1].x) / 2, y: (a.cab[1] + B[1].cab[1]) / 2 + 150, z, dx}; }
   if (tipo === 'cara') return {x: a.cab[0] + a.facing * 60 * k * (n % 2 ? -1 : 1) * 0.5, y: a.cab[1] + 90 * k, z: 2.3 / k};
   return {x: a.x + a.facing * 40, y: a.cab[1] + 170 * k, z: 1.45 / k};
 }
@@ -63,7 +63,7 @@ export function pintar(g, p, t, guion, grado, W, H) {
   const e = p.e, S = SITIOS[e.sitio], te = t - p.eIni, tl = t - p.ini, k = suave(tl / p.dur) * 0.5 + (tl / p.dur) * 0.5;
   const c = {hora: e.hora || 'noche', t, luz: e.luz, e}, A = reparto(S, e, guion, te);
   const cam = encuadre(p.o, A, p.o.n ?? Math.round(p.ini * 7)), lado = (Math.round(p.ini * 10) % 2 ? -1 : 1);
-  if (H > W) { if (!p.o.auto && A.length) cam.x = A.reduce((s, a) => s + a.x, 0) / A.length; cam.z *= p.o.auto ? 0.72 : 0.85; }
+  if (H > W) { if (!p.o.auto && !p.o.fijo && A.length) cam.x = A.reduce((s, a) => s + a.x, 0) / A.length; cam.z *= p.o.auto ? 0.72 : 0.85; if (cam.dx) cam.z = Math.max(0.64, Math.min(cam.z, 607 / (cam.dx + 230))); }   // 'dos' en vertical: caben los dos enteros
   if (H > W) cam.y = Math.max(cam.y, 760);   // en vertical los pies quedan por encima del subtitulo   // en vertical el encuadre sigue a los personajes
   let z = cam.z * (H / 1080) * (1 + 0.06 * k), x = cam.x + lado * 24 * k, y = cam.y;
   const vw = W / z / 2, vh = H / z / 2;

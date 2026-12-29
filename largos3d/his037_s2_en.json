@@ -1,0 +1,509 @@
+{
+ "id": "his037_s2_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "formato": "vertical",
+ "estilo": "plano",
+ "titulo": "My Dad's Shadow Gets Home 10 Minutes Before Him",
+ "descripcion": "Whatever the shadow does, Dad does ten minutes later. Tonight it's on the kitchen floor.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "shadow story",
+  "dad story",
+  "animated story"
+ ],
+ "originalidad": "La sombra llega diez minutos antes y avisa de lo que va a pasar; el final es un abrazo que todavia no ha llegado.",
+ "reparto": {
+  "ME": {
+   "color": "#f4c233",
+   "halo": "#ff7a2e",
+   "pelo": "coleta",
+   "peloColor": "#5a3424",
+   "k": 0.8
+  },
+  "SHADOW": {
+   "color": "#000000",
+   "halo": "#ffffff",
+   "pelo": "sombrero",
+   "peloColor": "#000000",
+   "gabardina": true,
+   "sombra": true,
+   "k": 1.05
+  },
+  "DAD": {
+   "color": "#6a7a9a",
+   "halo": "#ffffff",
+   "pelo": "sombrero",
+   "peloColor": "#3a4a6a",
+   "gabardina": true,
+   "k": 1.05
+  },
+  "MOM": {
+   "color": "#e86a9a",
+   "halo": "#ffffff",
+   "pelo": "mono",
+   "peloColor": "#5a3424"
+  }
+ },
+ "gancho": {
+  "formula": "regla-con-castigo",
+  "porque": "Regla clara (diez minutos antes) y castigo a la vista: la sombra esta empapada y en el suelo.",
+  "descartados": [
+   "My dad's shadow just came home without him.",
+   "There's a wet shadow lying on our kitchen floor.",
+   "If the shadow limps, my dad's going to limp.",
+   "I've got ten minutes to save my dad.",
+   "My dad's shadow is home. My dad's on the bridge.",
+   "Don't step on it. That's my dad.",
+   "My dad's shadow won't get up.",
+   "Something's lying on our floor, and it's wearing my dad's hat.",
+   "My dad's driving home, and I already know how it ends.",
+   "What would you do with ten minutes?"
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "SHADOW",
+     "en": "suelo",
+     "pose": "caido",
+     "e": "miedo"
+    },
+    {
+     "id": "ME",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "mesa": "no",
+   "luz": "parpadeo",
+   "etiquetas": [
+    "TEN MINUTES"
+   ],
+   "planos": [
+    {
+     "cam": "medio:SHADOW"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "My dad's shadow gets home ten minutes before he does. Tonight it's soaking wet."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "SHADOW",
+     "en": "suelo",
+     "pose": "caido",
+     "e": "miedo"
+    },
+    {
+     "id": "ME",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "mesa": "no",
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "dos:SHADOW,ME"
+    }
+   ],
+   "texto": "And it's lying on the kitchen floor, and it won't get up."
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "SHADOW",
+     "en": "puerta",
+     "pose": "andar",
+     "e": "normal"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "curioso",
+   "planos": [
+    {
+     "cam": "medio:SHADOW"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "It's always been like this. At six, it comes in under the door. It hangs up its hat. It sits in his chair."
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "ME",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "musica": "curioso",
+   "planos": [
+    {
+     "cam": "dos:DAD,ME"
+    }
+   ],
+   "texto": "And ten minutes later, Dad walks in, and he does the same thing."
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "SHADOW",
+     "en": "centro",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "musica": "jugueton",
+   "planos": [
+    {
+     "cam": "medio:SHADOW"
+    },
+    {
+     "cam": "cara:SHADOW"
+    }
+   ],
+   "texto": "If it's limping, he comes home limping. If it's dancing, he got the raise. Mom says it's the porch light."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "SHADOW",
+     "en": "suelo",
+     "pose": "caido",
+     "e": "miedo"
+    }
+   ],
+   "mesa": "no",
+   "transicion": "barrido",
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "So I know what this is. This is ten minutes from now."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "encimera",
+     "pose": "telefono",
+     "e": "miedo"
+    }
+   ],
+   "mesa": "no",
+   "etiquetas": [
+    "9 minutes"
+   ],
+   "planos": [
+    {
+     "cam": "medio:ME"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "I call him. It rings. He doesn't pick up when he's driving. He's the one who taught me that."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "puerta",
+     "pose": "telefono",
+     "e": "miedo"
+    }
+   ],
+   "mesa": "no",
+   "etiquetas": [
+    "6 minutes"
+   ],
+   "planos": [
+    {
+     "cam": "medio:ME"
+    }
+   ],
+   "texto": "I call again. I call again. I call again."
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "lejos",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "clima": "tormenta",
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "It's raining so hard I can't see the street."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "encimera",
+     "pose": "telefono",
+     "e": "miedo"
+    }
+   ],
+   "mesa": "no",
+   "etiquetas": [
+    "3 minutes"
+   ],
+   "planos": [
+    {
+     "cam": "medio:ME"
+    }
+   ],
+   "texto": "Fourteen times. And on fifteen, he picks up."
+  },
+  {
+   "sitio": "coche",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "conductor",
+     "pose": "sentado",
+     "e": "preocupado",
+     "objeto": "telefono"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "medio:DAD"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "What's wrong? What happened? he says. I'm on the bridge. Hold on, I'm pulling over."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "encimera",
+     "pose": "telefono",
+     "e": "triste"
+    }
+   ],
+   "mesa": "no",
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "And I can't think of anything. I miss you, I tell him."
+  },
+  {
+   "sitio": "coche",
+   "hora": "noche",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "conductor",
+     "pose": "sentado",
+     "e": "feliz",
+     "objeto": "telefono"
+    }
+   ],
+   "parado": true,
+   "musica": "calido",
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "He's quiet for a second."
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "alerta",
+   "quien": [],
+   "clima": "tormenta",
+   "sfx": "golpe",
+   "transicion": "zoom",
+   "planos": [
+    {
+     "cam": "lejos"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "And then I hear a horn. And brakes. And something huge, going right through the place where he'd be."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "encimera",
+     "pose": "telefono",
+     "e": "miedo"
+    }
+   ],
+   "mesa": "no",
+   "transicion": "barrido",
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "Nobody says anything. And I look at the floor."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "SHADOW",
+     "en": "suelo",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "mesa": "no",
+   "musica": "asombro",
+   "planos": [
+    {
+     "cam": "medio:SHADOW"
+    }
+   ],
+   "texto": "The shadow gets up."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "SHADOW",
+     "en": "suelo",
+     "pose": "abrazo",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "mesa": "no",
+   "musica": "asombro",
+   "planos": [
+    {
+     "cam": "dos:ME,SHADOW"
+    },
+    {
+     "cam": "cara:SHADOW"
+    }
+   ],
+   "texto": "It gets on its knees. And it puts its arms around something small. Something about my size."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "encimera",
+     "pose": "abrazo",
+     "e": "feliz"
+    },
+    {
+     "id": "SHADOW",
+     "en": "suelo",
+     "pose": "abrazo",
+     "e": "feliz"
+    }
+   ],
+   "mesa": "no",
+   "musica": "calido",
+   "silencio": true,
+   "etiquetas": [
+    "TEN MINUTES"
+   ],
+   "planos": [
+    {
+     "cam": "dos:ME,SHADOW"
+    }
+   ],
+   "texto": "So I go and stand in the right spot. Ten minutes."
+  }
+ ]
+}

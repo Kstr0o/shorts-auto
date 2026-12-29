@@ -1,0 +1,565 @@
+{
+ "id": "his037_s1_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "formato": "vertical",
+ "estilo": "plano",
+ "titulo": "My Baby Brother Says That's Not Mom",
+ "descripcion": "He can't talk yet. But I can hear him. And something's wrong with Mom.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "family secret story",
+  "not my mom story",
+  "animated story"
+ ],
+ "originalidad": "La que no es mama es su gemela, y esta fingiendo por amor; el remate senala al padre.",
+ "reparto": {
+  "ME": {
+   "color": "#5aa0e0",
+   "halo": "#ff7a2e",
+   "pelo": "corto",
+   "peloColor": "#8a4a20",
+   "k": 0.82
+  },
+  "BABY": {
+   "color": "#ffe08a",
+   "halo": "#ffffff",
+   "pelo": "cresta",
+   "peloColor": "#8a4a20",
+   "k": 0.5
+  },
+  "MOM": {
+   "color": "#e86a9a",
+   "halo": "#ffffff",
+   "pelo": "largo",
+   "peloColor": "#8a4a20"
+  },
+  "JO": {
+   "color": "#37a89a",
+   "halo": "#ffffff",
+   "pelo": "largo",
+   "peloColor": "#8a4a20"
+  },
+  "DAD": {
+   "color": "#3a8a5a",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#3a2a1e",
+   "barba": "#3a2a1e",
+   "k": 1.05
+  }
+ },
+ "gancho": {
+  "formula": "imposible",
+  "porque": "Un bebe que acusa a su madre y que solo oye el hermano: peligro dentro de casa, y la segunda frase la pone con el en brazos.",
+  "descartados": [
+   "The woman making my breakfast isn't my mom. My baby brother told me.",
+   "I can hear what my baby brother's thinking, and he's scared.",
+   "My mom's in the kitchen. My baby brother says she isn't.",
+   "She's got my mom's face, and she just picked up my brother.",
+   "Don't leave a baby alone with somebody he doesn't know. She's wearing my mom's robe.",
+   "My brother's first word was going to be Mom. Now it's no.",
+   "Our mom's stirring her coffee with the wrong hand.",
+   "The baby stopped eating when Mom walked in.",
+   "Why's my baby brother hiding from our mom?",
+   "She smells wrong, said the baby."
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "feliz",
+     "objeto": "bebe"
+    },
+    {
+     "id": "ME",
+     "en": "silla2",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "NOT MOM"
+   ],
+   "planos": [
+    {
+     "cam": "cara:MOM"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "My baby brother can't talk yet. But I can hear him. He says that's not Mom."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "feliz",
+     "objeto": "bebe"
+    },
+    {
+     "id": "ME",
+     "en": "silla2",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "dos:MOM,ME"
+    }
+   ],
+   "texto": "And she's the one holding him."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "BABY",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "jugueton",
+   "planos": [
+    {
+     "cam": "dos:BABY,ME"
+    },
+    {
+     "cam": "cara:BABY"
+    }
+   ],
+   "texto": "It started on Tuesday. I was feeding him, and a little voice in my head said: too hot. So I blew on the spoon. And he smiled."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "BABY",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "MOM",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "musica": "misterio",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:BABY"
+    }
+   ],
+   "texto": "Then Mom walked in. And he stopped chewing. Not Mom, he said."
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "BABY",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "preocupado"
+    },
+    {
+     "id": "ME",
+     "en": "sofa2",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "dos:BABY,ME"
+    },
+    {
+     "cam": "cara:BABY"
+    }
+   ],
+   "texto": "I laughed. She's got Mom's face. She's got Mom's robe. Smells wrong, he said."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "normal",
+     "objeto": "taza"
+    }
+   ],
+   "transicion": "barrido",
+   "etiquetas": [
+    "Wrong hand"
+   ],
+   "planos": [
+    {
+     "cam": "cara:MOM"
+    },
+    {
+     "cam": "medio:MOM"
+    }
+   ],
+   "texto": "So I started looking. Mom's left-handed. This one stirs her coffee with her right."
+  },
+  {
+   "sitio": "bano",
+   "hora": "noche",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "lavabo",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "medio:MOM"
+    }
+   ],
+   "texto": "Mom sings in the shower. This one turns on the water, and she cries."
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "MOM",
+     "en": "sofa",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "dos:MOM,ME"
+    },
+    {
+     "cam": "cara:MOM"
+    }
+   ],
+   "texto": "So I asked her what she calls me when I'm sick. And she looked at me for a really long time. And she didn't know."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "miedo",
+     "objeto": "linterna"
+    },
+    {
+     "id": "BABY",
+     "en": "cuna",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "cuna": true,
+   "transicion": "barrido",
+   "luz": "velas",
+   "planos": [
+    {
+     "cam": "dos:ME,BABY"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "That night I put a chair against our door. I had a flashlight, and a hockey stick, and the baby."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "preocupado"
+    },
+    {
+     "id": "ME",
+     "en": "lado",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "cuna": true,
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "dos:DAD,ME"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "And somebody knocked. It was Dad. I told him everything. And he didn't laugh. He sat down on the floor."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "cuna": true,
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "medio:DAD"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "Mom's in the hospital, he said. She's going to be okay. But she didn't want you two to be scared."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "lado",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "cuna": true,
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "So she called the only person who's got her face."
+  },
+  {
+   "sitio": "aeropuerto",
+   "hora": "noche",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "JO",
+     "en": "maleta",
+     "pose": "andar",
+     "e": "triste",
+     "objeto": "maleta"
+    }
+   ],
+   "transicion": "flash",
+   "etiquetas": [
+    "Aunt Jo"
+   ],
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "medio:JO"
+    },
+    {
+     "cam": "cara:JO"
+    }
+   ],
+   "texto": "Her twin sister. They hadn't talked in eleven years. She got on a plane that night."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "JO",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "ME",
+     "en": "silla2",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "dos:JO,ME"
+    },
+    {
+     "cam": "cara:JO"
+    }
+   ],
+   "texto": "In the morning, I said: good morning, Aunt Jo. And she dropped the eggs. And she hugged me so hard I couldn't breathe."
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "ventana",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "feliz",
+     "objeto": "bebe"
+    }
+   ],
+   "transicion": "barrido",
+   "sfx": "ding",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "dos:MOM,ME"
+    },
+    {
+     "cam": "cara:MOM"
+    }
+   ],
+   "texto": "And on Sunday, our mom came home. So I held my brother up. Well? I asked him."
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "feliz",
+     "objeto": "bebe"
+    }
+   ],
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "Mom, he said."
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "normal",
+     "objeto": "bebe"
+    }
+   ],
+   "musica": "misterio",
+   "planos": [
+    {
+     "cam": "dos:DAD,ME"
+    }
+   ],
+   "texto": "And then he looked past her. At Dad."
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "silencio": true,
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "Not Dad, he said."
+  }
+ ]
+}

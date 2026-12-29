@@ -76,6 +76,8 @@ export const OBJETOS = {
   bolsa: (g) => { caja(g, -24, 4, 52, 56, '#e8dcc0', 4, 4); g.beginPath(); g.arc(2, 6, 12, Math.PI, 0); trazo(g, 3.5); },
   hamburguesa: (g) => { ovalo(g, 8, -16, 20, 10, '#d89a4a', 3.5); caja(g, -12, -12, 40, 7, '#5a3020', 3, 3); ovalo(g, 8, -2, 20, 6, '#d89a4a', 3.5); },
   trofeo: (g) => { forma(g, [[-8, -46], [28, -46], [22, -20], [-2, -20]], '#f4c233', 3.5); caja(g, 2, -20, 12, 14, '#f4c233', 2, 3); caja(g, -6, -6, 28, 8, '#3a2a20', 2, 3); },
+  vigila: (g, t) => { caja(g, -10, -34, 28, 40, '#f4f0ea', 6, 3.5); for (let i = 0; i < 3; i++) linea(g, [[-3, -12 + i * 5], [11, -12 + i * 5]], 2.2, '#8a8a92'); linea(g, [[12, -34], [12, -50]], 4, INK); ovalo(g, 4, -24, 4.5, 4.5, Math.floor(t * 4) % 2 ? '#ff4a36' : '#7a1f18', 2); },
+  bebe: (g) => { ovalo(g, 14, -6, 34, 17, '#ffe08a', 4); ovalo(g, 40, -20, 17, 16, '#ffffff', 4); for (const x of [36, 47]) ovalo(g, x, -21, 2.4, 3, '#1a1a1e', 0); },
   libro: (g) => { caja(g, -6, -36, 34, 42, '#8a2a2a', 3, 3.5); linea(g, [[-2, -32], [-2, 2]], 3, '#f2e6c8'); },
   regalo: (g) => { caja(g, -18, -44, 50, 44, '#e8402e', 4, 4); g.fillStyle = '#f4c233'; g.fillRect(2, -44, 10, 44); },
 };

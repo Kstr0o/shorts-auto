@@ -1,0 +1,577 @@
+{
+ "id": "his035_s3_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "formato": "vertical",
+ "titulo": "My Dad Got Home From Work. Twice",
+ "descripcion": "The first one gets home at five. Nobody can see him but me.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "two dads story",
+  "family story",
+  "animated story"
+ ],
+ "originalidad": "El padre de las cinco es la promesa que el de verdad hace cada manana; deja de venir el dia que no promete nada y aparece.",
+ "reparto": {
+  "ME": {
+   "color": "#f4c233",
+   "halo": "#ff7a2e",
+   "pelo": "rizos",
+   "peloColor": "#5a3424",
+   "k": 0.7
+  },
+  "DAD": {
+   "color": "#4a6ab0",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#3a2a1e",
+   "barba": "#3a2a1e",
+   "corbata": "#c8402e",
+   "k": 1.06
+  },
+  "FIVE": {
+   "color": "#4a6ab0",
+   "halo": "#7fe8ff",
+   "pelo": "corto",
+   "peloColor": "#3a2a1e",
+   "barba": "#3a2a1e",
+   "corbata": "#c8402e",
+   "k": 1.06
+  },
+  "FADE": {
+   "color": "#c4d4e4",
+   "halo": "#e8fbff",
+   "pelo": "corto",
+   "peloColor": "#b8c0cc",
+   "barba": "#b8c0cc",
+   "corbata": "#e4b8b4",
+   "k": 1.06
+  },
+  "MOM": {
+   "color": "#8a5ab0",
+   "halo": "#ffffff",
+   "pelo": "largo",
+   "peloColor": "#5a3424"
+  }
+ },
+ "gancho": {
+  "formula": "accion-absurda",
+  "porque": "La misma frase dos veces con una palabra que la rompe: se entiende sin contexto y el dibujo la ensena.",
+  "descartados": [
+   "There are two of my dad, and I like the wrong one better.",
+   "My dad's sitting on my floor. He's also stuck at work.",
+   "At five o'clock, my dad gets home. At nine, the real one does.",
+   "Don't tell my dad there's another him who plays with me.",
+   "The dad who gets home at five has never looked at his phone.",
+   "Nobody can see my five o'clock dad but me.",
+   "My dad asked what the other him is like. I shouldn't have told him.",
+   "If my dad's in the car, who's building my castle?",
+   "Mom set one plate for Dad. I need two."
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "cuarto_castillo",
+   "hora": "tarde",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "FIVE",
+     "en": "suelo2",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "suelo1",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "DAD",
+     "en": "entra",
+     "pose": "quieto",
+     "e": "normal",
+     "objeto": "maleta"
+    }
+   ],
+   "etiquetas": [
+    "TWO OF HIM"
+   ],
+   "castillo": 2,
+   "planos": [
+    {
+     "cam": "puerta"
+    },
+    {
+     "cam": "suelo"
+    }
+   ],
+   "texto": "My dad got home from work. Then my dad got home from work."
+  },
+  {
+   "sitio": "cuarto_castillo",
+   "hora": "tarde",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "FIVE",
+     "en": "suelo2",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "suelo1",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "castillo": 2,
+   "musica": "jugueton",
+   "planos": [
+    {
+     "cam": "cara:FIVE"
+    },
+    {
+     "cam": "suelo"
+    }
+   ],
+   "texto": "The first one got here at five. He's on my floor, building a castle. And I'm the only one who can see him."
+  },
+  {
+   "sitio": "cuarto_castillo",
+   "hora": "tarde",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "FIVE",
+     "en": "suelo2",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "suelo1",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "castillo": 3,
+   "musica": "jugueton",
+   "planos": [
+    {
+     "cam": "castillo"
+    },
+    {
+     "cam": "cara:FIVE"
+    }
+   ],
+   "texto": "The five o'clock dad isn't tired. He never looks at his phone. And he does all the voices."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "normal"
+    },
+    {
+     "id": "MOM",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "The nine o'clock dad kisses me on the head, and he eats standing up."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "normal",
+     "objeto": "movil"
+    },
+    {
+     "id": "ME",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "One night I told him about it. He thought it was a game. So what's he like? he said."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "He's just like you, I said. But he sits down."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "And he didn't say anything. He put his phone away."
+  },
+  {
+   "sitio": "cuarto_castillo",
+   "hora": "tarde",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "FADE",
+     "en": "suelo2",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "ME",
+     "en": "suelo1",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "castillo": 2,
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "suelo"
+    },
+    {
+     "cam": "cara:FADE"
+    },
+    {
+     "cam": "castillo"
+    }
+   ],
+   "texto": "The next day, the five o'clock dad was hard to see. Like breath on a window. What's happening to you? I asked him."
+  },
+  {
+   "sitio": "cuarto_castillo",
+   "hora": "tarde",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "FADE",
+     "en": "suelo2",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "castillo": 2,
+   "planos": [
+    {
+     "cam": "cara:FADE"
+    }
+   ],
+   "texto": "Every morning your dad says he'll be home early, he said."
+  },
+  {
+   "sitio": "cuarto_castillo",
+   "hora": "tarde",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "FADE",
+     "en": "suelo2",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "ME",
+     "en": "suelo1",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "castillo": 2,
+   "silencio": true,
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "suelo"
+    }
+   ],
+   "texto": "That's me. I'm the one he promises."
+  },
+  {
+   "sitio": "cuarto_castillo",
+   "hora": "tarde",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "suelo1",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "castillo": 2,
+   "planos": [
+    {
+     "cam": "cara:ME"
+    },
+    {
+     "cam": "castillo"
+    }
+   ],
+   "texto": "And if he stops promising? I said. He looked at the castle. We'd better finish this, he told me."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "serio",
+     "objeto": "maleta"
+    },
+    {
+     "id": "ME",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "In the morning, Dad picked up his keys. He didn't say he'd be home early. He didn't say anything."
+  },
+  {
+   "sitio": "cuarto_castillo",
+   "hora": "tarde",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "suelo1",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "castillo": 2,
+   "transicion": "barrido",
+   "etiquetas": [
+    "5:00"
+   ],
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "suelo"
+    }
+   ],
+   "texto": "Five o'clock. Nobody came."
+  },
+  {
+   "sitio": "cuarto_castillo",
+   "hora": "tarde",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "suelo1",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "castillo": 2,
+   "etiquetas": [
+    "5:20"
+   ],
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "Five ten. Five twenty. I put a tower on by myself, and it fell off."
+  },
+  {
+   "sitio": "cuarto_castillo",
+   "hora": "tarde",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "entra",
+     "pose": "quieto",
+     "e": "normal"
+    },
+    {
+     "id": "ME",
+     "en": "suelo1",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "castillo": 1,
+   "sfx": "ding",
+   "planos": [
+    {
+     "cam": "puerta"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "Then the door. He's got his tie in his pocket. And he sits down on my floor."
+  },
+  {
+   "sitio": "cuarto_castillo",
+   "hora": "tarde",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "entra",
+     "pose": "susto",
+     "e": "feliz"
+    },
+    {
+     "id": "DAD",
+     "en": "suelo2",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "ME",
+     "en": "suelo1",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "castillo": 1,
+   "sfx": "golpe",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "puerta"
+    }
+   ],
+   "texto": "And Mom walks in, and she drops the groceries. She can see him too."
+  },
+  {
+   "sitio": "cuarto_castillo",
+   "hora": "tarde",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "suelo1",
+     "pose": "sentado",
+     "e": "preocupado"
+    },
+    {
+     "id": "DAD",
+     "en": "suelo2",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "castillo": 1,
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "Which one are you? I ask him."
+  },
+  {
+   "sitio": "cuarto_castillo",
+   "hora": "tarde",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "suelo2",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "suelo1",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "castillo": 2,
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "cara:DAD"
+    },
+    {
+     "cam": "suelo"
+    }
+   ],
+   "texto": "And he picks up a knight, and he looks at it for a while. I'm the one who can't do the voices, he says."
+  }
+ ]
+}

@@ -56,7 +56,7 @@ guion.escenas.forEach((e, i) => {
     if (!guion.reparto?.[q.id]) window.avisos.push(`escena ${i + 1}: "${q.id}" no esta en el reparto`);
     if (typeof q.en === 'string' && !s.userData.marcas?.[q.en]) window.avisos.push(`escena ${i + 1}: la marca "${q.en}" no existe en ${e.sitio} (hay: ${Object.keys(s.userData.marcas || {}).join(', ')})`);
     if (q.pose && !P.POSES.includes(q.pose)) window.avisos.push(`escena ${i + 1}: pose desconocida "${q.pose}"`);
-    if (q.objeto && !P.OBJETOS[q.objeto]) window.avisos.push(`escena ${i + 1}: objeto desconocido "${q.objeto}"`);
+    if (q.objeto && !(PLANO ? PLANO.OBJETOS : P.OBJETOS)[q.objeto]) window.avisos.push(`escena ${i + 1}: objeto desconocido "${q.objeto}"`);
   });
   let planos = e.planos;
   if (!planos) {   // camara automatica: general del sitio, cara de quien sale, otro encuadre... sin repetir el anterior
@@ -215,8 +215,8 @@ function clima(t, tipo, destello, interior) {
   g.restore();
 }
 const fmt = n => Math.round(n).toLocaleString('en-US');
-function pastilla(txt, x, y, k, punto = '#ff7a2e', fs = 30) {
-  g2.save(); g2.globalAlpha = k; g2.font = `700 ${fs}px Fredoka`; const w = g2.measureText(txt).width + fs * 1.9, h = fs * 1.6;
+function pastilla(txt, x, y, k, punto = '#ff7a2e', fs = 30, centro = false) {
+  g2.save(); g2.globalAlpha = k; g2.font = `700 ${fs}px Fredoka`; const w = g2.measureText(txt).width + fs * 1.9, h = fs * 1.6; if (centro) x -= w / 2;
   g2.translate(x + (1 - k) * 60, y); g2.fillStyle = 'rgba(255,250,242,.95)'; redonda(g2, 0, -h / 2, w, h, h / 2); g2.fill();
   g2.fillStyle = punto; g2.beginPath(); g2.arc(fs * 0.8, 0, fs * 0.22, 0, 7); g2.fill(); g2.fillStyle = '#1a1014'; g2.textBaseline = 'middle'; g2.textAlign = 'left'; g2.fillText(txt, fs * 1.25, 2); g2.restore();
 }
@@ -280,7 +280,7 @@ function encima(t, e, cab) {
   const tt = t - e._ini, dur = e._fin - e._ini;
   if (e.panel) panel(e.panel, tt, dur);
   const ey = VERTICAL && cab && Math.abs(H * 0.38 - cab[1]) < 300 ? H * 0.16 : VERTICAL ? H * 0.38 : H * 0.2;   // las etiquetas nunca encima de la cara
-  (e.etiquetas || []).forEach((txt, i) => { const k = suave((tt - 0.3 - i * 0.6) / 0.3); if (k > 0) pastilla(txt.toUpperCase(), VERTICAL ? W * 0.5 : W * 0.66, ey + i * (VERTICAL ? 66 : 58), k, ['#ff7a2e', '#37c8b4', '#f4c233', '#e86a9a'][i % 4], VERTICAL ? 32 : 28); });
+  (e.etiquetas || []).forEach((txt, i) => { const k = suave((tt - 0.3 - i * 0.6) / 0.3); if (k > 0) pastilla(txt.toUpperCase(), VERTICAL ? W * 0.5 : W * 0.66, ey + i * (VERTICAL ? 100 : 58), k, ['#ff7a2e', '#37c8b4', '#f4c233', '#e86a9a'][i % 4], VERTICAL ? 52 : 28, VERTICAL); });
   if (cab) {
     if (e.anillo) anillo(cab[0], cab[1], tt, dur);
     const arriba = cab[1] - (VERTICAL ? 230 : 180), sitio = arriba > 110 && !e.panel ? [cab[0] + (VERTICAL ? 0 : 20), arriba] : [cab[0] + (cab[0] < W * 0.7 ? 200 : -200), Math.max(110, cab[1])];   // sin sitio encima: al lado

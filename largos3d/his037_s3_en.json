@@ -1,0 +1,531 @@
+{
+ "id": "his037_s3_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "formato": "vertical",
+ "estilo": "plano",
+ "titulo": "The Baby Monitor Is Picking Up My Dead Dad",
+ "descripcion": "Every night at eight he sings to my sister. They never met. And the batteries are running out.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "baby monitor story",
+  "ghost dad story",
+  "animated story"
+ ],
+ "originalidad": "La voz vive en las ultimas pilas que puso el padre: se gasta al oirla. El final deja las pilas en el bolsillo.",
+ "reparto": {
+  "ME": {
+   "color": "#37a89a",
+   "halo": "#ff7a2e",
+   "pelo": "rizos",
+   "peloColor": "#3a2a1e",
+   "k": 0.88
+  },
+  "BABY": {
+   "color": "#ffc0d0",
+   "halo": "#ffffff",
+   "pelo": "cresta",
+   "peloColor": "#3a2a1e",
+   "k": 0.5
+  },
+  "MOM": {
+   "color": "#8a5ab0",
+   "halo": "#ffffff",
+   "pelo": "largo",
+   "peloColor": "#3a2a1e"
+  },
+  "DAD": {
+   "color": "#c86a4a",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#3a2a1e",
+   "barba": "#3a2a1e",
+   "k": 1.05
+  }
+ },
+ "gancho": {
+  "formula": "imposible",
+  "porque": "Un aparato de casa que trae a un muerto, dicho en pasado y presente a la vez; la segunda frase lo hace tierno y peor.",
+  "descartados": [
+   "My dad died a year ago. Last night he sang to my sister.",
+   "I'm listening to my dad on the baby monitor. We buried him in January.",
+   "My dad's got two batteries left.",
+   "There's a man singing in my sister's room.",
+   "My dad gets the words wrong. That's how I knew it was him.",
+   "Don't change the batteries in the baby monitor.",
+   "My sister never met our dad. He sings to her every night at eight.",
+   "I turned on the baby monitor and heard somebody I'd buried.",
+   "The voice in my sister's room is running out of battery.",
+   "How do you tell your mom he's on the monitor?"
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "miedo",
+     "objeto": "vigila"
+    }
+   ],
+   "etiquetas": [
+    "ONE YEAR DEAD"
+   ],
+   "planos": [
+    {
+     "cam": "medio:ME"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "The baby monitor's picking up my dad. He's been dead for a year."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "BABY",
+     "en": "cuna",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "cuna": true,
+   "musica": "misterio",
+   "planos": [
+    {
+     "cam": "medio:BABY"
+    }
+   ],
+   "texto": "And he's singing to my sister."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "BABY",
+     "en": "cuna",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "ME",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "cuna": true,
+   "planos": [
+    {
+     "cam": "cara:ME"
+    },
+    {
+     "cam": "medio:BABY"
+    }
+   ],
+   "texto": "She's five months old. They never met. The first night, I ran in there. Nobody. Just the crib, and the window."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo",
+     "objeto": "vigila"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "And the second I shut the door, he started again."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "triste",
+     "objeto": "vigila"
+    }
+   ],
+   "escalones": 8,
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "medio:ME"
+    },
+    {
+     "cam": "escalera"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "It's the song he used to sing to me. He always gets the second part wrong. So I stopped running in. I just sat on the stairs, every night at eight."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "preocupado",
+     "objeto": "vigila"
+    }
+   ],
+   "escalones": 8,
+   "transicion": "barrido",
+   "sfx": "golpe",
+   "etiquetas": [
+    "LOW BATTERY"
+   ],
+   "planos": [
+    {
+     "cam": "medio:ME"
+    }
+   ],
+   "texto": "And then his voice started cutting out. Low battery."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "preocupado",
+     "objeto": "vigila"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "medio:ME"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "So I put new ones in. And it was just static. Just my sister, breathing. I put the old ones back. And there he was."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "lado",
+     "pose": "quieto",
+     "e": "feliz",
+     "objeto": "vigila"
+    }
+   ],
+   "cuna": true,
+   "transicion": "flash",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "medio:DAD"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "Dad put those batteries in. He set up the whole room before she was born. And he tested it by singing."
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "triste",
+     "objeto": "vigila"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "triste",
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "So that's how much of him there is. Two batteries."
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "triste",
+     "objeto": "vigila"
+    }
+   ],
+   "etiquetas": [
+    "1 minute a night"
+   ],
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "medio:ME"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "I started saving him. One minute a night. Then half a minute. Then just hello."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "noche",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "ME",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "triste",
+     "objeto": "vigila"
+    }
+   ],
+   "escalones": 8,
+   "transicion": "barrido",
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "dos:ME,MOM"
+    },
+    {
+     "cam": "cara:MOM"
+    }
+   ],
+   "texto": "On Friday, Mom found me on the stairs. So I turned it on for her. And she put her hand over her mouth."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "noche",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "escalones": 8,
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "medio:MOM"
+    }
+   ],
+   "texto": "He's got the words wrong, she said."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "noche",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "ME",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "miedo",
+     "objeto": "vigila"
+    }
+   ],
+   "escalones": 8,
+   "silencio": true,
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "dos:ME,MOM"
+    }
+   ],
+   "texto": "And halfway through the song, it died."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "noche",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "escalones": 8,
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "cara:ME"
+    },
+    {
+     "cam": "medio:ME"
+    }
+   ],
+   "texto": "I took the batteries out. I put them in my pocket. And upstairs, my sister started to cry."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "lado",
+     "pose": "quieto",
+     "e": "preocupado"
+    },
+    {
+     "id": "BABY",
+     "en": "cuna",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "cuna": true,
+   "transicion": "barrido",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "dos:ME,BABY"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "Mom couldn't move. So I went in. And I didn't know what to do, so I sang it. I got the second part wrong too."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "BABY",
+     "en": "cuna",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "lado",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "cuna": true,
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "cara:BABY"
+    },
+    {
+     "cam": "medio:BABY"
+    }
+   ],
+   "texto": "She stopped crying. She looked at me. And then she looked a little bit over my shoulder."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "noche",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo",
+     "objeto": "vigila"
+    }
+   ],
+   "escalones": 8,
+   "musica": "asombro",
+   "planos": [
+    {
+     "cam": "cara:MOM"
+    }
+   ],
+   "texto": "And Mom called up from the stairs. Who's that singing with you? she said."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "lado",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "BABY",
+     "en": "cuna",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "cuna": true,
+   "silencio": true,
+   "musica": "asombro",
+   "planos": [
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "The batteries were still in my pocket."
+  }
+ ]
+}
