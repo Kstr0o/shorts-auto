@@ -1,0 +1,526 @@
+{
+ "id": "his039_s2_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "formato": "vertical",
+ "titulo": "My Dead Mom Is Still Giving My Dad Directions",
+ "descripcion": "She recorded the GPS as a joke. Forty phrases. Last month she said a new one.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "gps story",
+  "mom story",
+  "animated story"
+ ],
+ "originalidad": "La voz grabada de la madre deja de repetir y empieza a llevarle, domingo a domingo, hasta otra persona; su ultima frase es la de fabrica.",
+ "reparto": {
+  "ME": {
+   "color": "#e8603a",
+   "halo": "#ff7a2e",
+   "pelo": "rizos",
+   "peloColor": "#3a2418",
+   "k": 0.84
+  },
+  "DAD": {
+   "color": "#4a6a8a",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#3a2418",
+   "barba": "#3a2418",
+   "k": 1.05
+  },
+  "JOAN": {
+   "color": "#f4c233",
+   "halo": "#ffffff",
+   "pelo": "mono",
+   "peloColor": "#c8502a",
+   "delantal": true
+  },
+  "MOM": {
+   "color": "#e86a9a",
+   "halo": "#ffffff",
+   "pelo": "largo",
+   "peloColor": "#3a2418"
+  }
+ },
+ "gancho": {
+  "formula": "imposible",
+  "porque": "Pasado y presente en la misma frase, dentro de un coche normal: se entiende sin contexto. La segunda frase es la consecuencia: el obedece.",
+  "descartados": [
+   "My dad won't sell the car. My mom's still in it.",
+   "The GPS just told my dad to eat something.",
+   "My mom's been dead for two years, and she's still telling my dad how to drive.",
+   "Our GPS knows only forty phrases. That wasn't one of them.",
+   "My dad drives around the block every night to hear my mom.",
+   "My dead mom keeps sending my dad to the same diner.",
+   "Turn left, says my mom. There's no road there.",
+   "The voice in our car isn't a recording anymore.",
+   "My dad's crying at a green light, because the GPS said honey.",
+   "My mom's got one more place to take us."
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "coche_gps",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "conductor",
+     "pose": "sentado",
+     "e": "preocupado"
+    },
+    {
+     "id": "ME",
+     "en": "copiloto",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "gps": "izquierda",
+   "etiquetas": [
+    "TWO YEARS DEAD"
+   ],
+   "planos": [
+    {
+     "cam": "atras"
+    }
+   ],
+   "texto": "My mom died two years ago, and she just told my dad to turn left."
+  },
+  {
+   "sitio": "coche_gps",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "conductor",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "ME",
+     "en": "copiloto",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "conductor"
+    }
+   ],
+   "texto": "And there's no road there. And he turns anyway."
+  },
+  {
+   "sitio": "salon",
+   "hora": "dia",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "feliz",
+     "objeto": "movil"
+    },
+    {
+     "id": "DAD",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "flash",
+   "musica": "jugueton",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:MOM"
+    }
+   ],
+   "texto": "She recorded the GPS for his birthday. It was a joke. Turn left, handsome. Make a U-turn, you big dummy."
+  },
+  {
+   "sitio": "coche_gps",
+   "hora": "noche",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "conductor",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "triste",
+   "etiquetas": [
+    "40 phrases"
+   ],
+   "planos": [
+    {
+     "cam": "conductor"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "It's forty phrases. We know every one of them. Some nights he drives around the block just to hear her."
+  },
+  {
+   "sitio": "coche_gps",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "conductor",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "ME",
+     "en": "copiloto",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "gps": "para",
+   "transicion": "barrido",
+   "musica": "misterio",
+   "sfx": "ding",
+   "planos": [
+    {
+     "cam": "atras"
+    },
+    {
+     "cam": "pantalla"
+    }
+   ],
+   "texto": "But last month, on the highway, she said: pull over, honey. You haven't eaten."
+  },
+  {
+   "sitio": "coche_gps",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "copiloto",
+     "pose": "sentado",
+     "e": "miedo"
+    },
+    {
+     "id": "DAD",
+     "en": "conductor",
+     "pose": "sentado",
+     "e": "susto"
+    }
+   ],
+   "parado": true,
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "That's not one of the forty."
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "noche",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "mesa1",
+     "pose": "sentado",
+     "e": "normal",
+     "objeto": "hamburguesa"
+    },
+    {
+     "id": "ME",
+     "en": "mesa2",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "mesa"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "There was a diner. So he sat down, and he ate. It's the first time in two years I've seen him finish a plate."
+  },
+  {
+   "sitio": "coche_gps",
+   "hora": "dia",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "conductor",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "copiloto",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "jugueton",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "conductor"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "So now he does whatever she says. She took him to get a haircut. She took him to the dentist. He hates the dentist."
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "tarde",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "JOAN",
+     "en": "camarero",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "DAD",
+     "en": "barra",
+     "pose": "quieto",
+     "e": "normal"
+    },
+    {
+     "id": "ME",
+     "en": "sola",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "curioso",
+   "planos": [
+    {
+     "cam": "barra"
+    }
+   ],
+   "texto": "And every Sunday, at the end, she took us back to that diner."
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "tarde",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "JOAN",
+     "en": "camarero",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "musica": "curioso",
+   "planos": [
+    {
+     "cam": "cara:JOAN"
+    }
+   ],
+   "texto": "There's a waitress there. Joan. She's got this really loud laugh."
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "tarde",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "sola",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "musica": "curioso",
+   "planos": [
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "It took me five Sundays to get it. It took my dad nine."
+  },
+  {
+   "sitio": "coche_gps",
+   "hora": "noche",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "conductor",
+     "pose": "sentado",
+     "e": "preocupado"
+    },
+    {
+     "id": "ME",
+     "en": "copiloto",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "parado": true,
+   "transicion": "barrido",
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "conductor"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "So last Sunday he parked outside, and he fixed his hair in the mirror. And he didn't get out. He just held on to the wheel. I can't, he said."
+  },
+  {
+   "sitio": "coche_gps",
+   "hora": "noche",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "conductor",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "ME",
+     "en": "copiloto",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "parado": true,
+   "gps": "ella",
+   "silencio": true,
+   "sfx": "ding",
+   "planos": [
+    {
+     "cam": "pantalla"
+    }
+   ],
+   "texto": "And the screen lit up. Is she nice? said my mom."
+  },
+  {
+   "sitio": "coche_gps",
+   "hora": "noche",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "conductor",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "parado": true,
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "conductor"
+    }
+   ],
+   "texto": "And my dad laughed, and he was crying. Yeah, he said. She's nice."
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "noche",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "JOAN",
+     "en": "mesa2",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "DAD",
+     "en": "mesa1",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ],
+   "texto": "I watched them through the window. She laughed so loud I heard it from the parking lot."
+  },
+  {
+   "sitio": "coche_gps",
+   "hora": "noche",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "copiloto",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "parado": true,
+   "transicion": "barrido",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "And next to me, very quietly, my mom said the last one of the forty."
+  },
+  {
+   "sitio": "coche_gps",
+   "hora": "noche",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "copiloto",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "parado": true,
+   "gps": "llegada",
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "pantalla"
+    }
+   ],
+   "texto": "You have arrived."
+  }
+ ]
+}

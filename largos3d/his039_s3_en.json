@@ -1,0 +1,712 @@
+{
+ "id": "his039_s3_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "formato": "vertical",
+ "titulo": "The Family Next Door Is Us, One Day Ahead",
+ "descripcion": "Same car. Same dog. Same faces. Everything happens to them first, and tonight they're screaming.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "neighbors story",
+  "family story",
+  "animated story"
+ ],
+ "originalidad": "Los vecinos son la misma familia un dia antes: el fallo que hay que evitar es volver a entrar por el perro.",
+ "reparto": {
+  "ME": {
+   "color": "#e8803a",
+   "halo": "#ff7a2e",
+   "pelo": "corto",
+   "peloColor": "#5a3424",
+   "k": 0.8
+  },
+  "SIS": {
+   "color": "#f0a0c0",
+   "halo": "#ffffff",
+   "pelo": "coleta",
+   "peloColor": "#5a3424",
+   "k": 0.62
+  },
+  "MOM": {
+   "color": "#8a5ab0",
+   "halo": "#ffffff",
+   "pelo": "largo",
+   "peloColor": "#5a3424"
+  },
+  "DAD": {
+   "color": "#3a8a6a",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#5a3424",
+   "gafas": "#2a1c18",
+   "k": 1.06
+  }
+ },
+ "gancho": {
+  "formula": "imposible",
+  "porque": "Regla entera en siete palabras (ellos van un dia por delante) y castigo inmediato: gritan. La segunda frase pone el reloj.",
+  "descartados": [
+   "Our neighbors look exactly like us. And tonight their house is on fire.",
+   "Whatever happens next door happens to us tomorrow.",
+   "The boy next door has my face, and he didn't come out.",
+   "We know what's for dinner tomorrow. They're eating it right now.",
+   "My mom counted the people next door, and then she grabbed my hand.",
+   "I broke my arm on a Tuesday. The boy next door broke his on Monday.",
+   "We've got one day to find out why they're screaming.",
+   "There's a family next door. They're us, but yesterday was our today.",
+   "Our house burns down tomorrow at eleven forty.",
+   "The dog next door came out alone."
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "vecinos",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "mira",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "DAD",
+     "en": "s2",
+     "pose": "arriba",
+     "e": "miedo"
+    },
+    {
+     "id": "MOM",
+     "en": "s1",
+     "pose": "arriba",
+     "e": "miedo"
+    },
+    {
+     "id": "SIS",
+     "en": "s3",
+     "pose": "arriba",
+     "e": "miedo"
+    }
+   ],
+   "fuego": "suya",
+   "etiquetas": [
+    "THEY'RE US"
+   ],
+   "planos": [
+    {
+     "cam": "grito"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "The family next door is us, one day ahead. Tonight they're screaming."
+  },
+  {
+   "sitio": "vecinos",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "c2",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "DAD",
+     "en": "c3",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "MOM",
+     "en": "c1",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "SIS",
+     "en": "c4",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "familia"
+    }
+   ],
+   "texto": "And we've got until tomorrow to find out why."
+  },
+  {
+   "sitio": "vecinos",
+   "hora": "dia",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "s2",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "MOM",
+     "en": "s1",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "SIS",
+     "en": "s3",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "perro": "suyo",
+   "transicion": "flash",
+   "musica": "curioso",
+   "planos": [
+    {
+     "cam": "suya"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "They moved in last spring. Same car. Same dog. The dad's got my dad's face. They don't talk to us. They just do everything first."
+  },
+  {
+   "sitio": "vecinos",
+   "hora": "tarde",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "seto",
+     "pose": "pensar",
+     "e": "feliz"
+    },
+    {
+     "id": "DAD",
+     "en": "c2",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "jugueton",
+   "planos": [
+    {
+     "cam": "seto"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "And you get used to it. My mom looks over the fence to see what's for dinner. When their dad lost his keys, mine found his."
+  },
+  {
+   "sitio": "vecinos",
+   "hora": "noche",
+   "animo": "alerta",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "s2",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "MOM",
+     "en": "s1",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "SIS",
+     "en": "s3",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "fuego": "suya",
+   "transicion": "barrido",
+   "musica": "tension",
+   "etiquetas": [
+    "11:40 P.M."
+   ],
+   "planos": [
+    {
+     "cam": "suya"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "But tonight their kitchen's on fire. So we stood on our lawn, and we watched them come out. Their mom. Their dad. The little girl."
+  },
+  {
+   "sitio": "vecinos",
+   "hora": "noche",
+   "animo": "alerta",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "s2",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "MOM",
+     "en": "s1",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "SIS",
+     "en": "s3",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "fuego": "suya",
+   "perro": "suyo",
+   "planos": [
+    {
+     "cam": "suya"
+    }
+   ],
+   "texto": "Then the dog."
+  },
+  {
+   "sitio": "vecinos",
+   "hora": "noche",
+   "animo": "alerta",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "c2",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "And then nobody else."
+  },
+  {
+   "sitio": "vecinos",
+   "hora": "dia",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "c1",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "ME",
+     "en": "c2",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "familia"
+    },
+    {
+     "cam": "cara:MOM"
+    }
+   ],
+   "texto": "My mom took my hand. And she didn't let go of it all day."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "MOM",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "tension",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ],
+   "texto": "We unplugged everything. We turned off the gas. Dad carried the toaster out to the street."
+  },
+  {
+   "sitio": "vecinos",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "c2",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "DAD",
+     "en": "c3",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "MOM",
+     "en": "c1",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "SIS",
+     "en": "c4",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "tension",
+   "etiquetas": [
+    "11:39 P.M."
+   ],
+   "planos": [
+    {
+     "cam": "familia"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "And at night we sat on the grass in our pajamas. All four of us. And we waited."
+  },
+  {
+   "sitio": "vecinos",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "c2",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "DAD",
+     "en": "c3",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "MOM",
+     "en": "c1",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "SIS",
+     "en": "c4",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "fuego": "nuestra",
+   "sfx": "golpe",
+   "musica": "tension",
+   "planos": [
+    {
+     "cam": "nuestra"
+    }
+   ],
+   "texto": "And at eleven forty, our kitchen lit up anyway."
+  },
+  {
+   "sitio": "vecinos",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "c3",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "c2",
+     "pose": "quieto",
+     "e": "normal"
+    },
+    {
+     "id": "MOM",
+     "en": "c1",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "SIS",
+     "en": "c4",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "fuego": "nuestra",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "But Dad was laughing. He was counting us. One, two, three, four. He couldn't stop."
+  },
+  {
+   "sitio": "vecinos",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "SIS",
+     "en": "c4",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "fuego": "nuestra",
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:SIS"
+    }
+   ],
+   "texto": "Where's Biscuit? said my sister."
+  },
+  {
+   "sitio": "vecinos",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "corre",
+     "pose": "correr",
+     "e": "miedo"
+    }
+   ],
+   "fuego": "nuestra",
+   "musica": "tension",
+   "transicion": "zoom",
+   "planos": [
+    {
+     "cam": "corre"
+    }
+   ],
+   "texto": "And I was already running."
+  },
+  {
+   "sitio": "vecinos",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "vuelto",
+     "pose": "quieto",
+     "e": "susto"
+    }
+   ],
+   "fuego": "nuestra",
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "puerta"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "And I stopped, right at the door. Because that's when I got it. He didn't get stuck. He went back."
+  },
+  {
+   "sitio": "vecinos",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "vuelto",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "fuego": "nuestra",
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "medio:ME"
+    },
+    {
+     "cam": "corre"
+    }
+   ],
+   "texto": "So I didn't go in. I stood there, and I whistled till I couldn't feel my mouth."
+  },
+  {
+   "sitio": "vecinos",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "vuelto",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "fuego": "nuestra",
+   "perro": "sale",
+   "musica": "calido",
+   "sfx": "ding",
+   "planos": [
+    {
+     "cam": "puerta"
+    }
+   ],
+   "texto": "And he came out. All black, and coughing, and really mad at me."
+  },
+  {
+   "sitio": "comedor4",
+   "hora": "noche",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "izq",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "DAD",
+     "en": "der",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "fondo1",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "SIS",
+     "en": "trona",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "perro": true,
+   "plato4": "comida",
+   "transicion": "barrido",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "We live in an apartment now. The one next door's been empty for years."
+  },
+  {
+   "sitio": "comedor4",
+   "hora": "noche",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "fondo1",
+     "pose": "sentado",
+     "e": "miedo"
+    },
+    {
+     "id": "SIS",
+     "en": "trona",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "perro": true,
+   "plato4": "comida",
+   "musica": "asombro",
+   "planos": [
+    {
+     "cam": "ellos"
+    }
+   ],
+   "texto": "But last night, we heard them through the wall. They were laughing. All of them."
+  },
+  {
+   "sitio": "comedor4",
+   "hora": "noche",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "izq",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "DAD",
+     "en": "der",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "fondo1",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "SIS",
+     "en": "trona",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "perro": true,
+   "plato4": "comida",
+   "silencio": true,
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "So we're all just sitting here, waiting to find out what's so funny."
+  }
+ ]
+}

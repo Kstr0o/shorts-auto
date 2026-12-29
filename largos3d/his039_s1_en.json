@@ -1,0 +1,569 @@
+{
+ "id": "his039_s1_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "formato": "vertical",
+ "titulo": "My Little Brother Was Six Yesterday. Today He's Forty",
+ "descripcion": "He blew out the candles and wished he was big. One candle never went out.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "birthday wish story",
+  "brother story",
+  "animated story"
+ ],
+ "originalidad": "El nino que crece en un dia vive una vida entera de verdad; devolverle la infancia es quitarle a sus hijos.",
+ "reparto": {
+  "ME": {
+   "color": "#8a5ab0",
+   "halo": "#ff7a2e",
+   "pelo": "coleta",
+   "peloColor": "#8a4a20",
+   "k": 0.84
+  },
+  "SIX": {
+   "color": "#f4c233",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#8a4a20",
+   "k": 0.62
+  },
+  "B20": {
+   "color": "#f4c233",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#8a4a20",
+   "k": 1.0
+  },
+  "FOAM": {
+   "color": "#f4c233",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#8a4a20",
+   "barba": "#ffffff",
+   "k": 1.0
+  },
+  "B40": {
+   "color": "#c8883a",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#8a4a20",
+   "barba": "#8a4a20",
+   "k": 1.08
+  },
+  "B80": {
+   "color": "#b8a888",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#e8e8ec",
+   "barba": "#e8e8ec",
+   "gafas": "#5a3a2a",
+   "k": 0.94
+  },
+  "MOM": {
+   "color": "#37a89a",
+   "halo": "#ffffff",
+   "pelo": "mono",
+   "peloColor": "#8a4a20"
+  }
+ },
+ "gancho": {
+  "formula": "imposible",
+  "porque": "Dos frases cortas que no caben juntas y se ven en el dibujo: seis ayer, espuma de afeitar hoy. La segunda le devuelve la edad de golpe.",
+  "descartados": [
+   "There's a grown man in my brother's dinosaur pajamas.",
+   "My brother's going to be a hundred by bedtime.",
+   "My brother's six, and he needs a shave.",
+   "My little brother just asked me for a loan.",
+   "My brother wished he was big. By lunch he had a bad back.",
+   "Never let a six-year-old make a wish out loud.",
+   "My brother turned six last night and forty this afternoon.",
+   "One candle on my brother's cake never went out. That's the problem.",
+   "I've got until dinner to get my brother back.",
+   "He's twenty, and he's crying because he can't find his dinosaur."
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "bano",
+   "hora": "dia",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "FOAM",
+     "en": "espejo",
+     "pose": "quieto",
+     "e": "preocupado"
+    },
+    {
+     "id": "ME",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "AGE 6?"
+   ],
+   "planos": [
+    {
+     "cam": "cara:FOAM"
+    },
+    {
+     "cam": "medio:FOAM"
+    }
+   ],
+   "texto": "My little brother was six yesterday. This morning he's shaving."
+  },
+  {
+   "sitio": "bano",
+   "hora": "dia",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "FOAM",
+     "en": "espejo",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "ME",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "And he's crying, because he can't find his dinosaur."
+  },
+  {
+   "sitio": "cocina_vela",
+   "hora": "noche",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "SIX",
+     "en": "soplar",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "vela": "todas",
+   "transicion": "flash",
+   "musica": "jugueton",
+   "planos": [
+    {
+     "cam": "tarta"
+    },
+    {
+     "cam": "cara:SIX"
+    }
+   ],
+   "texto": "Last night was his birthday. He closed his eyes, he took a big breath, and he said it out loud. I wish I was big."
+  },
+  {
+   "sitio": "cocina_vela",
+   "hora": "dia",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "B20",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "vela": "una",
+   "transicion": "barrido",
+   "musica": "curioso",
+   "etiquetas": [
+    "Age 20"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:B20"
+    }
+   ],
+   "texto": "Mom and Dad were at work. So I made him pancakes. And he asked me to cut them for him."
+  },
+  {
+   "sitio": "cocina_vela",
+   "hora": "dia",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "B40",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "feliz",
+     "objeto": "taza"
+    },
+    {
+     "id": "ME",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "vela": "media",
+   "transicion": "barrido",
+   "musica": "curioso",
+   "etiquetas": [
+    "Age 40"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:B40"
+    }
+   ],
+   "texto": "By lunch he was forty. He had a beard, and a bad back, and he wanted to talk about gas prices."
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "B40",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "sofa2",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "sofa"
+    },
+    {
+     "cam": "cara:B40"
+    }
+   ],
+   "texto": "And he was remembering things. A girl named Rosa. A little blue boat. And two kids, he told me. Oh, you're going to love them."
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "sofa2",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "He was living it. All of it. Ten years an hour."
+  },
+  {
+   "sitio": "cocina_vela",
+   "hora": "tarde",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "lado",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "vela": "media",
+   "transicion": "barrido",
+   "musica": "tension",
+   "planos": [
+    {
+     "cam": "vela"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "So I ran to the cake. Five of the candles were out. And one was still burning. And it was about this big."
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "B80",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "ME",
+     "en": "sofa2",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "triste",
+   "etiquetas": [
+    "Age 80"
+   ],
+   "planos": [
+    {
+     "cam": "sofa"
+    },
+    {
+     "cam": "cara:B80"
+    }
+   ],
+   "texto": "By five, his hair was white. And he couldn't get up off the couch."
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "B80",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "sofa2",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "cara:ME"
+    },
+    {
+     "cam": "cara:B80"
+    }
+   ],
+   "texto": "He held my hand. You were always good to me, he said. You used to cut my pancakes."
+  },
+  {
+   "sitio": "cocina_vela",
+   "hora": "tarde",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "lado",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "vela": "gota",
+   "transicion": "barrido",
+   "musica": "tension",
+   "planos": [
+    {
+     "cam": "vela"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "And the candle was just a drop. I could blow it out, or I could wait."
+  },
+  {
+   "sitio": "cocina_vela",
+   "hora": "tarde",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "B80",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "preocupado"
+    },
+    {
+     "id": "ME",
+     "en": "soplar",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "vela": "gota",
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:B80"
+    }
+   ],
+   "texto": "And he saw me looking at it. And he shook his head. Don't, he said. The kids are coming on Sunday."
+  },
+  {
+   "sitio": "cocina_vela",
+   "hora": "tarde",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "soplar",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "vela": "gota",
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "I blew it out."
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "SIX",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "ME",
+     "en": "sofa2",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "flash",
+   "musica": "calido",
+   "sfx": "ding",
+   "planos": [
+    {
+     "cam": "sofa"
+    },
+    {
+     "cam": "cara:SIX"
+    }
+   ],
+   "texto": "And he was six. He was sitting there in Dad's shirt, with his feet way off the floor. I hugged him so hard he burped."
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "sofa2",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "SIX",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:MOM"
+    }
+   ],
+   "texto": "Mom got home at six. What did you two do all day? she said. Nothing, I told her."
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "SIX",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "musica": "misterio",
+   "planos": [
+    {
+     "cam": "medio:SIX"
+    }
+   ],
+   "texto": "And my brother looked at the door for a long time."
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "SIX",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "ME",
+     "en": "sofa2",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:SIX"
+    }
+   ],
+   "texto": "Where are my kids? he said."
+  }
+ ]
+}

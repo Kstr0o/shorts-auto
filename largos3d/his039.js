@@ -3,6 +3,8 @@
 // tienda_gas: "cartel" = borroso | nuevo (la foto del tablon), "vasos" = cafes en el mostrador (0 a 3), "cruci" = letras del crucigrama (OWL, DAD o vacio).
 // porche: "bombilla" = encendida | apagada, "puerta" = abierta | cerrada.
 import {gasolinera as gasolineraBase} from '../decorados3.js';
+import {cocina as cocinaBase} from '../decorados.js';
+import {coche as cocheBase} from '../decorados2.js';
 const PI = Math.PI;
 
 export function gas_noche(P) {
@@ -110,5 +112,98 @@ export function porche(P) {
     lejos: {de: [-7, 3.2, 17], a: [-6, 3.0, 15.5], mira: [0, 2.2, -2], fov: 46},
   };
   s.userData.marcas = {puerta: {p: [0.2, 0.3, -0.8], ry: -0.2}, felpudo: {p: [-0.55, 0.3, 0.75], ry: 2.75}, escalon: {p: [-0.5, 0, 2.3], ry: PI}, camino: {p: [0.4, 0, 5.2], ry: PI}, banco: {p: [-2.3, 0.3, 0.2], ry: 0.3}, lado: {p: [2.0, 0.3, -0.1], ry: 0}};
+  return s;
+}
+
+// ---------- decorados de los Shorts de his039 ----------
+// cocina_vela: la cocina con la tarta. "vela" = todas | una | media | gota | no (cuanto queda de la sexta vela).
+// comedor4: mesa para cuatro. "plato4" = vacio | sucio | comida, "vaso" = der | izq (el lado del cuarto plato), "pila" = platos en el aparador, "perro": true.
+// vecinos: dos casas iguales de noche. "fuego" = suya | nuestra | no, "perro" = suyo | nuestro | sale | no.
+// coche_gps: el coche con el navegador. "gps" = izquierda | para | ella | llegada (lo que pone en la pantalla; solo con la camara pantalla).
+function hazPerro(P, c = '#b9773f') {
+  const {THREE, caja, esf, cil} = P, g = new THREE.Group();
+  g.add(caja(0.34, 0.32, 0.72, c, 0, 0.44, 0)); g.add(caja(0.34, 0.34, 0.34, c, 0, 0.78, 0.42)); g.add(caja(0.2, 0.16, 0.2, '#f0dcc0', 0, 0.7, 0.64)); g.add(esf(0.045, '#1a1014', 0, 0.76, 0.75, 10));
+  for (const x of [-1, 1]) { g.add(caja(0.09, 0.24, 0.14, '#7a4a26', x * 0.2, 0.84, 0.36)); g.add(esf(0.035, '#1a1014', x * 0.09, 0.86, 0.6, 10)); for (const z of [-0.26, 0.26]) g.add(caja(0.1, 0.3, 0.1, c, x * 0.11, 0.15, z)); }
+  const cola = cil(0.035, 0.05, 0.34, c, 0, 0.7, -0.42, 8); cola.rotation.x = -0.6; g.add(cola); g.userData.cola = cola; g.rotation.y = 0; return g;
+}
+
+export function cocina_vela(P) {
+  const {THREE, cil, esf, luz, brillo, foco} = P, s = cocinaBase(), m0 = s.userData.mueve, velas = [], tx = 0.6, tz = 0.6;
+  s.add(cil(0.5, 0.5, 0.03, '#ffffff', tx, 0.92, tz, 28)); s.add(cil(0.38, 0.38, 0.24, '#e86a9a', tx, 1.05, tz, 28)); s.add(cil(0.39, 0.39, 0.05, '#fff0f4', tx, 1.18, tz, 28));
+  for (let i = 0; i < 6; i++) { const a = i * PI / 3 - 0.1, g = new THREE.Group(), palo = cil(0.03, 0.03, 0.3, ['#5aa0e0', '#e8402e', '#62ad52', '#f4c233', '#8a6fd0', '#37c8b4'][i], 0, 0.15, 0, 10), fuego = new THREE.Group(); palo.name = 'palo'; g.add(palo); fuego.add(P.malla(new THREE.ConeGeometry(0.045, 0.15, 10), luz('#ff9a2e'), 0, 0.08, 0, false)); fuego.add(esf(0.045, luz('#ffd060'), 0, 0.03, 0, 10)); fuego.add(brillo('#ffb040', 0.5, 0, 0.06, 0, 0.6)); g.add(fuego); g.position.set(tx + Math.cos(a) * 0.24, 1.2, tz + Math.sin(a) * 0.24); s.add(g); velas.push({palo, fuego}); }
+  const l = foco(s, '#ffb050', 0, tx, 1.6, tz + 0.3, 5), K = {todas: 1, una: 0.75, media: 0.42, gota: 0.12, no: 0.1};
+  s.userData.mueve = (t, o = {}) => { m0?.(t, o); const v = o.vela || 'no'; velas.forEach(({palo, fuego}, i) => { const viva = v === 'todas' || (i === 1 && v !== 'no'), k = v === 'todas' ? 1 : i === 1 ? K[v] : 0.35; palo.scale.y = k; palo.position.y = 0.15 * k; fuego.position.y = 0.3 * k; fuego.visible = viva; fuego.scale.setScalar(0.85 + 0.2 * Math.sin(t * 17 + i * 2) * Math.sin(t * 7)); }); l.intensity = v === 'no' ? 0 : (v === 'todas' ? 3 : 1) * (0.85 + 0.15 * Math.sin(t * 13)); };
+  Object.assign(s.userData.camaras, {vela: {de: [1.65, 1.85, 2.6], a: [1.45, 1.75, 2.15], mira: [0.6, 1.2, 0.6], fov: 32}, tarta: {de: [0.6, 1.9, 4.0], a: [0.6, 1.8, 3.4], mira: [0.6, 1.2, 0.4], fov: 40}});
+  Object.assign(s.userData.marcas, {soplar: {p: [0.6, 0, -0.75], ry: 0}, lado: {p: [2.5, 0, 1.6], ry: -2.0}});
+  return s;
+}
+
+export function comedor4(P) {
+  const {THREE, escenario, caja, cil, esf, luz, brillo, foco, malla, ventana} = P, s = escenario({n0: 14, n1: 60, sombra: 9, interior: true});
+  s.add(caja(9, 0.2, 9, '#8a6248', 0, -0.1, 0.5)); const pared = (w, c, x, z, ry) => { const m = malla(new THREE.PlaneGeometry(w, 8), c, x, 4, z, false); m.rotation.y = ry; m.receiveShadow = true; s.add(m); };
+  pared(9, '#c8d0b4', 0, -2.7, 0); pared(9, '#b8c2a4', -3.8, 0.5, PI / 2); pared(9, '#b8c2a4', 3.8, 0.5, -PI / 2); s.add(caja(9, 0.9, 0.05, '#8a9a78', 0, 0.45, -2.68, false)); s.add(caja(9, 0.07, 0.09, '#f0ead8', 0, 0.93, -2.66, false));
+  ventana(s, 1.5, 1.3, -1.7, 2.3, -2.6, '#f0ead8');
+  s.add(caja(2.7, 0.09, 1.25, '#b9773f', 0, 0.84, 0)); for (const x of [-1.15, 1.15]) for (const z of [-0.45, 0.45]) s.add(caja(0.1, 0.8, 0.1, '#7a4a26', x, 0.4, z));
+  const silla = (x, z, ry) => { const g = new THREE.Group(); g.add(caja(0.5, 0.06, 0.5, '#7a4a26', 0, 0.5, 0)); g.add(caja(0.5, 0.7, 0.06, '#7a4a26', 0, 0.88, -0.25)); for (const a of [-0.2, 0.2]) for (const b of [-0.2, 0.2]) g.add(caja(0.05, 0.5, 0.05, '#5a3424', a, 0.25, b)); g.position.set(x, 0, z); g.rotation.y = ry; s.add(g); };
+  silla(-1.75, 0.05, PI / 2); silla(1.75, 0.05, -PI / 2); silla(-0.62, -1.05, 0); silla(0.62, -1.05, 0);
+  const plato = (x, y, z, comida) => { const g = new THREE.Group(); g.add(cil(0.23, 0.16, 0.035, '#ffffff', 0, 0.018, 0, 26)); g.add(cil(0.15, 0.15, 0.01, '#dfe6ea', 0, 0.038, 0, 26)); if (comida) { g.add(esf(0.07, '#8a4a2a', -0.05, 0.06, 0.02, 12)); g.add(esf(0.055, '#f4d870', 0.07, 0.055, -0.03, 12)); g.add(esf(0.045, '#62ad52', 0.03, 0.05, 0.08, 12)); } g.position.set(x, y, z); s.add(g); return g; };
+  const vasoDe = (x, z) => { const g = new THREE.Group(); g.add(cil(0.07, 0.055, 0.2, '#bfe6f4', 0, 0.1, 0, 14)); g.add(cil(0.062, 0.062, 0.02, '#ffffff', 0, 0.19, 0, 14)); g.position.set(x, 0.89, z); s.add(g); return g; };
+  plato(-1.0, 0.89, 0.05, true); plato(1.0, 0.89, 0.05, true); plato(-0.62, 0.89, -0.32, true); vasoDe(-1.05, -0.28); vasoDe(1.05, 0.4); vasoDe(-0.95, -0.42);
+  const v = {vacio: plato(0.62, 0.89, -0.32), comida: plato(0.62, 0.89, -0.32, true), sucio: plato(0.62, 0.89, -0.32)}; for (const [x, z] of [[-0.05, 0.02], [0.06, 0.05], [0.0, -0.07]]) v.sucio.add(esf(0.035, '#8a4a2a', x, 0.045, z, 8));
+  const vaso = vasoDe(0.27, -0.42), migas = plato(2.6, 1.09, -2.15); s.add(caja(1.7, 1.05, 0.7, '#7a5238', 2.6, 0.53, -2.25)); s.add(caja(1.8, 0.06, 0.78, '#5a3a28', 2.6, 1.07, -2.25)); migas.visible = false;   // aparador
+  const pila = [0, 1, 2, 3].map(i => { const p = plato(2.55, 1.1 + i * 0.06, -2.1); for (let j = 0; j < 4; j++) p.add(esf(0.035, ['#8a4a2a', '#d9702e'][j % 2], Math.cos(j * 1.7 + i) * 0.1, 0.045, Math.sin(j * 1.7 + i) * 0.1, 8)); p.rotation.y = i; p.position.x += Math.sin(i * 2) * 0.03; return p; });
+  s.add(cil(0.012, 0.012, 5, '#2a1410', 0, 5.2, 0, 6)); s.add(malla(new THREE.ConeGeometry(0.5, 0.36, 20, 1, true), new THREE.MeshToonMaterial({color: '#e8a03a', side: THREE.DoubleSide}), 0, 2.72, 0)); s.add(esf(0.1, luz('#fff0c0'), 0, 2.6, 0, 12)); s.add(brillo('#ffd9a0', 1.8, 0, 2.58, 0, 0.7)); foco(s, '#ffd8a0', 10, 0, 2.4, 0.4, 9);
+  const perro = hazPerro(P); perro.position.set(-1.5, 0, 1.25); perro.rotation.y = 0.7; s.add(perro);
+  s.userData.mueve = (t, o = {}) => { for (const k in v) v[k].visible = k === (o.plato4 || 'vacio'); vaso.position.x = o.vaso === 'izq' ? 0.97 : 0.27; pila.forEach((p, i) => { p.visible = i < (o.pila || 0); }); perro.visible = !!o.perro; perro.userData.cola.rotation.z = Math.sin(t * 14) * 0.6; };
+  s.userData.camaras = {
+    general: {de: [0.4, 2.35, 6.0], a: [0.25, 2.25, 5.5], mira: [0, 1.25, -0.4], fov: 44},
+    ellos: {de: [0.5, 1.95, 3.1], a: [0.35, 1.85, 2.6], mira: [0.05, 1.3, -0.95], fov: 40},
+    plato: {de: [0.2, 2.05, 1.75], a: [0.3, 1.95, 1.4], mira: [0.62, 1.14, -0.6], fov: 38},
+    pila: {de: [1.7, 1.75, 0.0], a: [1.95, 1.65, -0.4], mira: [2.55, 1.2, -2.1], fov: 36},
+    mama: {de: [0.6, 1.75, 2.2], a: [0.3, 1.7, 1.8], mira: [-1.6, 1.3, 0], fov: 40},
+  };
+  s.userData.marcas = {izq: {p: [-1.7, 0, 0.05], ry: PI / 2 - 0.3, sentado: 0.56}, der: {p: [1.7, 0, 0.05], ry: -PI / 2 + 0.3, sentado: 0.56}, fondo1: {p: [-0.62, 0, -1.0], ry: 0.12, sentado: 0.56}, fondo2: {p: [0.62, 0, -1.0], ry: -0.05, sentado: 0.56}, trona: {p: [0.62, 0.3, -0.95], ry: -0.12, sentado: 0.56}, aparador: {p: [1.5, 0, -1.6], ry: 0.6}, pie: {p: [-2.3, 0, 1.2], ry: 1.0}, puerta: {p: [-2.6, 0, -1.4], ry: 0.6}};
+  return s;
+}
+
+export function vecinos(P) {
+  const {THREE, escenario, caja, cil, esf, luz, brillo, foco, malla} = P, s = escenario({n0: 30, n1: 140, sombra: 16}), fuegos = {};
+  s.add(caja(120, 0.2, 120, '#5f8a4a', 0, -0.1, 0)); s.add(caja(120, 0.03, 6, '#4a4a52', 0, 0.01, 13, false)); s.add(caja(120, 0.06, 1.6, '#b8b0a4', 0, 0.02, 9, false));
+  for (const [k, X] of [['suya', -4.3], ['nuestra', 4.3]]) {
+    s.add(caja(5.6, 3.4, 4.6, '#e8dcc4', X, 1.7, -4.6)); for (let y = 0.4; y < 3.4; y += 0.34) s.add(caja(5.63, 0.03, 4.63, '#cdbfa4', X, y, -4.6, false));
+    const tej = malla(new THREE.CylinderGeometry(0.01, 4.7, 2.0, 4), '#8a4238', X, 4.4, -4.6); tej.rotation.y = PI / 4; tej.scale.z = 0.85; s.add(tej); s.add(caja(0.6, 1.4, 0.6, '#9a5a4a', X - 1.5, 4.7, -5.2));
+    s.add(caja(1.0, 2.1, 0.08, '#3a6a8a', X, 1.05, -2.28)); s.add(caja(1.2, 0.1, 0.12, '#ffffff', X, 2.15, -2.26)); s.add(esf(0.05, '#e8c060', X + 0.36, 1.05, -2.2, 10)); s.add(caja(1.6, 0.14, 0.8, '#b8b0a4', X, 0.07, -1.95));
+    for (const d of [-1.8, 1.8]) { s.add(caja(1.3, 1.2, 0.08, '#ffffff', X + d, 1.65, -2.28)); s.add(caja(1.12, 1.02, 0.1, luz('#ffd89a', 0.9), X + d, 1.65, -2.26, false)); s.add(caja(0.05, 1.02, 0.12, '#ffffff', X + d, 1.65, -2.25)); }
+    const f = new THREE.Group(); for (let i = 0; i < 9; i++) { const c = malla(new THREE.ConeGeometry(0.16 + (i % 3) * 0.06, 0.8 + (i % 4) * 0.25, 7), luz(['#ff7a1e', '#ffb030', '#ffe070'][i % 3]), -0.5 + (i % 5) * 0.25, 0.3 + (i % 2) * 0.12, (i % 2) * 0.12, false); f.add(c); }
+    f.add(brillo('#ff8a2e', 3.4, 0, 0.6, 0.3, 0.8)); const humo = [...Array(7)].map((_, i) => { const h = esf(0.3 + i * 0.09, luz('#2a2430'), 0, 1.4 + i * 0.55, 0, 12); f.add(h); return h; }); f.position.set(X + 1.8, 1.25, -2.05); s.add(f); fuegos[k] = {f, humo, l: foco(s, '#ff7a2e', 0, X + 1.8, 2, 0, 12)};
+    s.add(caja(1.7, 0.55, 3.6, '#c84a3a', X > 0 ? 8.6 : -8.6, 0.6, 1.2)); s.add(caja(1.5, 0.5, 1.8, '#c84a3a', X > 0 ? 8.6 : -8.6, 1.1, 1.0)); for (const a of [-0.85, 0.85]) for (const z of [0, 2.4]) { const w = cil(0.34, 0.34, 0.2, '#1a1a1e', (X > 0 ? 8.6 : -8.6) + a, 0.34, z, 14); w.rotation.z = PI / 2; s.add(w); }
+  }
+  for (let z = -2; z < 5; z += 0.8) s.add(malla(new THREE.IcosahedronGeometry(0.55, 1), '#3f7a3e', 0, 0.42, z));                                     // seto
+  foco(s, '#ffdca0', 6, 4.3, 3.2, 3.6, 12); foco(s, '#ffdca0', 5, -4.3, 3.2, 3.2, 12);
+  const perro = hazPerro(P); s.add(perro); const D = {suyo: [-2.5, 0, 1.0, 0.2], nuestro: [6.0, 0, 2.0, -0.3], sale: [4.3, 0.1, -1.0, 0.1]};
+  s.userData.mueve = (t, o = {}) => {
+    for (const k in fuegos) { const {f, humo, l} = fuegos[k], on = o.fuego === k; f.visible = on; l.intensity = on ? 16 * (0.8 + 0.2 * Math.sin(t * 21) * Math.sin(t * 9)) : 0; if (on) { f.children.slice(0, 9).forEach((c, i) => { c.scale.y = 0.75 + 0.4 * Math.abs(Math.sin(t * (7 + i) + i)); }); humo.forEach((h, i) => { h.position.set(Math.sin(t + i) * 0.2, 1.3 + ((t * 0.6 + i * 0.55) % 3.8), 0); }); } }
+    const d = D[o.perro]; perro.visible = !!d; if (d) { perro.position.set(d[0], d[1], d[2]); perro.rotation.y = d[3]; } perro.userData.cola.rotation.z = Math.sin(t * 14) * 0.6;
+  };
+  s.userData.camaras = {
+    general: {de: [1.4, 3.4, 15.5], a: [0.9, 3.1, 14], mira: [0, 1.9, -3], fov: 46},
+    suya: {de: [-1.4, 2.1, 7.6], a: [-2.0, 2.0, 6.8], mira: [-3.9, 1.6, -1.6], fov: 44},
+    familia: {de: [2.9, 2.0, 7.6], a: [3.3, 1.9, 7.0], mira: [4.2, 1.35, 1.6], fov: 42},
+    nuestra: {de: [2.4, 2.3, 9.4], a: [2.9, 2.2, 8.4], mira: [4.5, 1.8, -2.4], fov: 46},
+    puerta: {de: [6.9, 2.0, 4.6], a: [6.4, 1.9, 3.9], mira: [4.35, 1.15, -0.6], fov: 40},
+    corre: {de: [6.6, 2.1, 7.4], a: [6.2, 2.0, 6.2], mira: [4.3, 1.3, -0.6], fov: 42}, grito: {de: [-0.9, 1.9, 7.4], a: [-1.3, 1.85, 6.6], mira: [-3.3, 1.7, -0.6], fov: 42},
+    seto: {de: [3.4, 1.9, 5.4], a: [3.0, 1.85, 4.8], mira: [0.2, 1.4, 0.4], fov: 42},
+  };
+  s.userData.marcas = {c1: {p: [2.9, 0, 1.9], ry: -0.35}, c2: {p: [3.75, 0, 1.6], ry: -0.2}, c3: {p: [4.6, 0, 1.6], ry: -0.1}, c4: {p: [5.3, 0, 2.0], ry: -0.25}, seto: {p: [1.2, 0, 1.4], ry: -1.0}, s1: {p: [-5.4, 0, 0.8], ry: 0.3}, s2: {p: [-4.5, 0, 0.6], ry: 0.2}, s3: {p: [-3.6, 0, 1.0], ry: 0.2}, mira: {p: [-1.9, 0, 3.2], ry: -2.6}, entrada: {p: [4.3, 0.14, -1.5], ry: PI}, corre: {p: [4.3, 0, 4.4], ry: PI}, vuelto: {p: [4.3, 0, 0.2], ry: 0.35}};
+  return s;
+}
+
+export function coche_gps(P) {
+  const {THREE, caja, cartel, brillo} = P, s = cocheBase(), m0 = s.userData.mueve, grupo = new THREE.Group(), pant = {};
+  const dib = (flecha, txt) => (g, W, H) => { g.fillStyle = '#16324a'; g.fillRect(0, 0, W, H); g.strokeStyle = '#2f5a7a'; g.lineWidth = 16; for (let i = 0; i < 5; i++) { g.beginPath(); g.moveTo(i * W / 4, 0); g.lineTo(i * W / 4 - 60, H); g.stroke(); g.beginPath(); g.moveTo(0, i * H / 4); g.lineTo(W, i * H / 4 + 40); g.stroke(); } g.fillStyle = '#ffffff'; g.textAlign = 'center'; g.textBaseline = 'middle'; if (flecha) { g.strokeStyle = '#ffd23a'; g.lineWidth = H * 0.11; g.lineCap = g.lineJoin = 'round'; g.beginPath(); g.moveTo(W * 0.62, H * 0.62); g.lineTo(W * 0.62, H * 0.3); g.lineTo(W * 0.36, H * 0.3); g.stroke(); g.beginPath(); g.moveTo(W * 0.46, H * 0.15); g.lineTo(W * 0.33, H * 0.3); g.lineTo(W * 0.46, H * 0.45); g.stroke(); } g.font = `700 ${H * (flecha ? 0.17 : 0.2)}px Fredoka, sans-serif`; txt.split('/').forEach((l, i, a) => g.fillText(l, W / 2, flecha ? H * 0.83 : H * (0.5 + (i - (a.length - 1) / 2) * 0.24), W * 0.9)); };
+  grupo.add(caja(0.86, 0.6, 0.05, '#16181c', 0, 0, -0.03)); for (const [k, f, t] of [['izquierda', true, 'TURN LEFT'], ['para', false, 'PULL OVER,/HONEY'], ['ella', false, 'IS SHE/NICE?'], ['llegada', false, 'YOU HAVE/ARRIVED']]) { const m = cartel(0.78, 0.52, dib(f, t), 0, 0, 0); grupo.add(m); pant[k] = m; }
+  grupo.add(brillo('#7ac8ff', 1.4, 0, 0, 0.05, 0.25)); grupo.position.set(0.05, 1.78, -1.0); grupo.rotation.x = -0.12; s.add(grupo);
+  s.userData.mueve = (t, o = {}) => { m0?.(t, o); grupo.visible = !!o.gps; for (const k in pant) pant[k].visible = k === o.gps; };
+  s.userData.camaras.atras = {de: [0, 2.02, 2.35], a: [0, 1.97, 2.0], mira: [0.02, 1.66, -1.6], fov: 42}; s.userData.camaras.pantalla = {de: [0.3, 1.95, 0.35], a: [0.2, 1.9, 0.15], mira: [0.05, 1.77, -1.0], fov: 38};
   return s;
 }

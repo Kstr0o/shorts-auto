@@ -1,0 +1,582 @@
+{
+ "id": "his039_s4_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "formato": "vertical",
+ "titulo": "My Mom Sets a Plate for My Brother. I Don't Have One",
+ "descripcion": "Three of us. Four plates. And there's a boy sitting in the fourth chair, and only I can see him.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "brother story",
+  "ghost story",
+  "animated story"
+ ],
+ "originalidad": "La madre no sabe nada del hijo que vivio nueve horas; el hermano, que lo ve cada noche, se lo cuenta.",
+ "reparto": {
+  "ME": {
+   "color": "#4ab07a",
+   "halo": "#ff7a2e",
+   "pelo": "corto",
+   "peloColor": "#6a3a1e",
+   "k": 0.84
+  },
+  "BOY": {
+   "color": "#9ab8d8",
+   "halo": "#7fe8ff",
+   "pelo": "corto",
+   "peloColor": "#8a6a50",
+   "k": 0.95
+  },
+  "MOM": {
+   "color": "#d86a5a",
+   "halo": "#ffffff",
+   "pelo": "largo",
+   "peloColor": "#6a3a1e"
+  },
+  "DAD": {
+   "color": "#5a5a8a",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#4a2a1a",
+   "k": 1.06
+  }
+ },
+ "gancho": {
+  "formula": "frase-fuera-de-sitio",
+  "porque": "Una costumbre dulce que la segunda mitad vuelve imposible; y la segunda frase lo sienta a la mesa mirandome.",
+  "descartados": [
+   "There's a boy at our table, and I'm the only one who passes him the salt.",
+   "Three of us live here. My mom sets four plates.",
+   "My brother died before I was born. He's sitting next to me.",
+   "My mom doesn't know I can see him.",
+   "Somebody's been eating with us for twelve years.",
+   "My dad just passed the salad through my brother's face.",
+   "Every night my mom washes a clean plate.",
+   "My brother's always three years older than me, and he's never been alive.",
+   "He's left-handed, I said, and my mom dropped the plate.",
+   "The fourth chair isn't empty. I've just never told anybody."
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "comedor4",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "izq",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "DAD",
+     "en": "der",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "ME",
+     "en": "fondo1",
+     "pose": "sentado",
+     "e": "preocupado"
+    },
+    {
+     "id": "BOY",
+     "en": "fondo2",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "etiquetas": [
+    "3 PEOPLE. 4 PLATES"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "plato"
+    }
+   ],
+   "texto": "My mom sets a plate for my brother every night. I don't have a brother."
+  },
+  {
+   "sitio": "comedor4",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "fondo1",
+     "pose": "sentado",
+     "e": "miedo"
+    },
+    {
+     "id": "BOY",
+     "en": "fondo2",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "ellos"
+    }
+   ],
+   "texto": "But there's a boy sitting there, and he's looking at me."
+  },
+  {
+   "sitio": "comedor4",
+   "hora": "noche",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "fondo1",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "BOY",
+     "en": "fondo2",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "curioso",
+   "planos": [
+    {
+     "cam": "cara:BOY"
+    },
+    {
+     "cam": "ellos"
+    }
+   ],
+   "texto": "He's fifteen. When I was five, he was eight. He's always three years ahead of me. Nobody else can see him."
+  },
+  {
+   "sitio": "comedor4",
+   "hora": "noche",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "der",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "BOY",
+     "en": "fondo2",
+     "pose": "sentado",
+     "e": "serio"
+    },
+    {
+     "id": "ME",
+     "en": "fondo1",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "musica": "jugueton",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "My dad passes the salad right through his face."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "BOY",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "preocupado"
+    },
+    {
+     "id": "ME",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:BOY"
+    }
+   ],
+   "texto": "He doesn't talk. But when I had the flu, he sat with me for three days. And when Kyle Baker pushed me off the bus, Kyle fell down too. Twice."
+  },
+  {
+   "sitio": "comedor4",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "izq",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "DAD",
+     "en": "der",
+     "pose": "sentado",
+     "e": "preocupado"
+    },
+    {
+     "id": "ME",
+     "en": "fondo1",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "BOY",
+     "en": "fondo2",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "tension",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mama"
+    }
+   ],
+   "texto": "One night I asked her who the plate's for. And Dad got up to wash the dishes. And there weren't any dishes."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "tarde",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "triste",
+     "objeto": "caja"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:ME"
+    },
+    {
+     "cam": "medio:ME"
+    }
+   ],
+   "texto": "There's a box on top of her closet. One blanket. One tiny hat. One bracelet from the hospital. It's three years older than me."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "tarde",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "ME",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "triste",
+     "objeto": "caja"
+    }
+   ],
+   "silencio": true,
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "cara:DAD"
+    },
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "He was here for nine hours, said my dad, behind me. She held him the whole time. She never got to find out one thing about him."
+  },
+  {
+   "sitio": "comedor4",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "izq",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "ME",
+     "en": "fondo1",
+     "pose": "sentado",
+     "e": "serio"
+    },
+    {
+     "id": "BOY",
+     "en": "fondo2",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "misterio",
+   "planos": [
+    {
+     "cam": "ellos"
+    },
+    {
+     "cam": "cara:BOY"
+    }
+   ],
+   "texto": "So that night I sat down, and I looked at the boy. And I looked at his glass."
+  },
+  {
+   "sitio": "comedor4",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "fondo1",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "He's left-handed, I said."
+  },
+  {
+   "sitio": "comedor4",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "izq",
+     "pose": "sentado",
+     "e": "susto"
+    },
+    {
+     "id": "ME",
+     "en": "fondo1",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "BOY",
+     "en": "fondo2",
+     "pose": "sentado",
+     "e": "susto"
+    }
+   ],
+   "musica": "asombro",
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "mama"
+    },
+    {
+     "cam": "plato"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "And my mom stopped moving. You always put his glass on the wrong side, I told her. It drives him crazy."
+  },
+  {
+   "sitio": "comedor4",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "izq",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "cara:MOM"
+    },
+    {
+     "cam": "mama"
+    }
+   ],
+   "texto": "And I thought she was going to be mad. But she sat down, really slowly. What else? she said."
+  },
+  {
+   "sitio": "comedor4",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "fondo1",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "BOY",
+     "en": "fondo2",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "ellos"
+    },
+    {
+     "cam": "cara:BOY"
+    }
+   ],
+   "texto": "So I told her everything. He's got your nose. He bites his nails. He thinks Dad's jokes are funny, and he's the only one."
+  },
+  {
+   "sitio": "comedor4",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "izq",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "DAD",
+     "en": "der",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "ME",
+     "en": "fondo1",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "BOY",
+     "en": "fondo2",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mama"
+    }
+   ],
+   "texto": "We stayed at that table until two in the morning. She wanted to know what makes him laugh. She does, I said."
+  },
+  {
+   "sitio": "comedor4",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "izq",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "BOY",
+     "en": "fondo2",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "vaso": "izq",
+   "silencio": true,
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "plato"
+    }
+   ],
+   "texto": "And before she went to bed, she moved his glass over to the left."
+  },
+  {
+   "sitio": "comedor4",
+   "hora": "dia",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "aparador",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "plato4": "sucio",
+   "transicion": "barrido",
+   "pila": 3,
+   "musica": "misterio",
+   "planos": [
+    {
+     "cam": "medio:ME"
+    }
+   ],
+   "texto": "This morning I did the dishes."
+  },
+  {
+   "sitio": "comedor4",
+   "hora": "dia",
+   "animo": "calido",
+   "quien": [],
+   "pila": 4,
+   "plato4": "sucio",
+   "silencio": true,
+   "sfx": "ding",
+   "musica": "asombro",
+   "planos": [
+    {
+     "cam": "pila"
+    }
+   ],
+   "texto": "Four dirty plates."
+  }
+ ]
+}
