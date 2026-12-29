@@ -62,7 +62,7 @@ def m02(E, t, d):
 def p03(E): E.plano('dia', CASA)
 def m03(E, t, d):
     """El precio de la casa: nueve."""
-    casa(E); g = golpe(t, .12, .3); E.pon(E.p9, (1.0, 2.33, 1.35 + .10 * g), -90, 1.45 * (1 + .25 * g)); q = su(t / d); foco(E.k1, (-.6, -1.6, 2.4), (1.4, 2.3, 1.3), 150, SOL, 1.6); E.mira((me(1.0, .5, q), me(-.9, -2.8, q), me(1.0, .9, q)), (me(1.0, .1, q), 3.4, me(1.55, 2.6, q)), 20, me(-5, 0, q))
+    casa(E); vende(E, -1); g = golpe(t, .12, .3); E.pon(E.p9, (1.0, 2.33, 1.35 + .10 * g), -90, 1.45 * (1 + .25 * g)); q = su(t / d); foco(E.k1, (-.6, -1.6, 2.4), (1.4, 2.3, 1.3), 150, SOL, 1.6); E.mira((me(1.0, .5, q), me(-.9, -2.8, q), me(1.0, .9, q)), (me(1.0, .1, q), 3.4, me(1.55, 2.6, q)), 20, me(-5, 0, q))
 
 
 def p04(E): E.plano('dia', (), ('s',)); E.k = 0
