@@ -1,0 +1,174 @@
+{
+ "serie": "ysi",
+ "idiomas": [
+  "en"
+ ],
+ "labmotor": {
+  "escena": "ysi333"
+ },
+ "titulo": {
+  "en": "How Does a Vending Machine Know Your Coin Is Fake? 🪙"
+ },
+ "descripcion": {
+  "en": "Coin slots check size and weight, then a magnet slows each metal by a different amount (eddy currents), and modern ones read the metal with two coils of wire. A real coin has its own signature.\n\n#Shorts #howitworks"
+ },
+ "tags": {
+  "en": [
+   "vending machine",
+   "fake coin",
+   "eddy currents",
+   "how it works"
+  ]
+ },
+ "originalidad": "A duel between you and a man with fake coins, solved one trick at a time from weight to magnets to coils.",
+ "gancho": {
+  "formula": "reto",
+  "porque": "You are already losing when it starts, and \"he just texted his friends\" makes it worse in one line.",
+  "descartados": [
+   "A metal washer just bought a candy bar.",
+   "Your vending machine just got robbed for two cents.",
+   "Somebody put a coin on a string.",
+   "Forty candy bars gone, and one quarter in the box.",
+   "How do you catch a fake coin in the dark?",
+   "This coin costs two cents, and your machine thinks it's a quarter.",
+   "Your vending machine can't see, and he knows it.",
+   "He has eleven coins, and none of them are money.",
+   "What if every coin in your machine was a lie?",
+   "You own a vending machine, and today you hate it."
+  ]
+ },
+ "musica": "jugueton",
+ "escenas": [
+  {
+   "texto": {
+    "en": "Somebody just bought a candy bar from your machine with a metal washer."
+   }
+  },
+  {
+   "texto": {
+    "en": "Same size as a quarter. It cost him two cents. And he just texted his friends."
+   }
+  },
+  {
+   "texto": {
+    "en": "So you weigh every coin. A washer has a hole in it, so it's too light, and it drops right back out. You win."
+   }
+  },
+  {
+   "texto": {
+    "en": "He comes back with a disc of steel. No hole. Perfect weight. Free candy."
+   }
+  },
+  {
+   "texto": {
+    "en": "So you hide a magnet next to the slot. Steel sticks to it. A real quarter doesn't."
+   }
+  },
+  {
+   "texto": {
+    "en": "And now there's a steel disc stuck in your machine, and nobody can pay."
+   }
+  },
+  {
+   "texto": {
+    "en": "So you add a lever that wipes the magnet clean. That's what the coin return is for."
+   }
+  },
+  {
+   "texto": {
+    "en": "He's smiling. He has brass."
+   }
+  },
+  {
+   "texto": {
+    "en": "Magnets don't care about brass."
+   }
+  },
+  {
+   "texto": {
+    "en": "Except when brass is moving."
+   }
+  },
+  {
+   "texto": {
+    "en": "Roll any metal past a magnet and it slows down, like it's rolling through honey."
+   }
+  },
+  {
+   "texto": {
+    "en": "And every metal gets its own amount of honey."
+   }
+  },
+  {
+   "texto": {
+    "en": "So you build a ramp, a magnet, and a gap."
+   }
+  },
+  {
+   "texto": {
+    "en": "A real quarter slows down just enough, and falls in the box."
+   }
+  },
+  {
+   "texto": {
+    "en": "Brass comes in too fast, jumps the gap, and lands back in his hand."
+   }
+  },
+  {
+   "texto": {
+    "en": "For a week, nothing. Then you open the box. Forty candy bars gone. One quarter."
+   }
+  },
+  {
+   "texto": {
+    "en": "It's a real quarter. It's on a string."
+   }
+  },
+  {
+   "texto": {
+    "en": "So you put in a little gate that only opens one way. He pulls, and the string snaps. And you keep the quarter."
+   }
+  },
+  {
+   "texto": {
+    "en": "So he brings a coin from another country. Same size. Same weight. Worth almost nothing."
+   }
+  },
+  {
+   "texto": {
+    "en": "And you're tired of ramps. So you rip them out, and you put in two coils of wire with electricity running through them."
+   }
+  },
+  {
+   "texto": {
+    "en": "The coin rolls between them, and for a split second, its metal bends the signal."
+   }
+  },
+  {
+   "texto": {
+    "en": "A quarter bends it like a quarter. Nothing in his pocket does."
+   }
+  },
+  {
+   "texto": {
+    "en": "He tries eleven coins. Eleven coins come back."
+   }
+  },
+  {
+   "texto": {
+    "en": "He stands there for a while."
+   }
+  },
+  {
+   "texto": {
+    "en": "Then he takes out a real quarter, and he pays."
+   }
+  },
+  {
+   "texto": {
+    "en": "And the candy bar gets stuck."
+   }
+  }
+ ],
+ "formula": "larga"
+}

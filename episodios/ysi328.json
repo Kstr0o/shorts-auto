@@ -1,0 +1,113 @@
+{
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "labmotor": {
+  "escena": "ysi328"
+ },
+ "titulo": {
+  "es": "¿Por qué siempre te haces pis al meter la llave en la puerta? 🚪"
+ },
+ "descripcion": {
+  "es": "El cerebro aprende que después de la llave viene el baño, y se adelanta. Tiene hasta mote en inglés: la \"vejiga de la llave\". Si te pasa a menudo o se te escapa, tiene arreglo: cuéntaselo al médico.\n\n#Shorts #cuerpohumano"
+ },
+ "tags": {
+  "es": [
+   "ganas de orinar",
+   "llave",
+   "vejiga",
+   "reflejo condicionado"
+  ]
+ },
+ "originalidad": "La llave como campana de Pávlov, con el felpudo como escenario.",
+ "gancho": {
+  "formula": "te-esta-pasando",
+  "porque": "Lo ha vivido todo el mundo y nadie lo dice; la llave equivocada empeora un segundo que ya era malo.",
+  "descartados": [
+   "Tu llave abre dos cosas, y una no la querías abrir.",
+   "Estás bailando en el felpudo, y te está viendo el vecino.",
+   "En el ascensor estabas bien.",
+   "¿Y si tu vejiga supiera dónde vives?",
+   "Tu vejiga ha oído las llaves.",
+   "Te quedan dos metros, y no llegas.",
+   "Llevas una campana en el bolsillo.",
+   "Tu casa te hace pis.",
+   "Aguantas una hora de atasco y no aguantas el pasillo."
+  ]
+ },
+ "musica": "animado",
+ "escenas": [
+  {
+   "texto": {
+    "es": "Aguantas el pis todo el camino, y se te escapa al meter la llave."
+   }
+  },
+  {
+   "texto": {
+    "es": "Y encima es la llave equivocada."
+   }
+  },
+  {
+   "texto": {
+    "es": "Hace un minuto, en el ascensor, estabas bien."
+   }
+  },
+  {
+   "texto": {
+    "es": "Y dentro no hay ni una gota más que entonces."
+   }
+  },
+  {
+   "texto": {
+    "es": "Lo único que ha cambiado es la puerta."
+   }
+  },
+  {
+   "texto": {
+    "es": "Tu cerebro lleva años viendo lo mismo: llave, pasillo, baño, alivio."
+   }
+  },
+  {
+   "texto": {
+    "es": "Miles de veces, y siempre en ese orden."
+   }
+  },
+  {
+   "texto": {
+    "es": "Así que ya no espera al baño. Oye la llave, y da la orden."
+   }
+  },
+  {
+   "texto": {
+    "es": "Hubo un perro famoso que babeaba al oír una campana, aunque no hubiera comida."
+   }
+  },
+  {
+   "texto": {
+    "es": "Tú eres el perro. Y la campana la llevas en el bolsillo."
+   }
+  },
+  {
+   "texto": {
+    "es": "Segunda llave. Tampoco."
+   }
+  },
+  {
+   "texto": {
+    "es": "Cruzas las piernas, dejas de respirar... y gira."
+   }
+  },
+  {
+   "texto": {
+    "es": "Corres por el pasillo, llegas al baño,"
+   }
+  },
+  {
+   "texto": {
+    "es": "y al otro lado, tu hermano dice: \"Ocupado\"."
+   }
+  }
+ ],
+ "formula": "corta"
+}

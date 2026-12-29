@@ -1,0 +1,184 @@
+{
+ "serie": "ysi",
+ "idiomas": [
+  "en"
+ ],
+ "labmotor": {
+  "escena": "ysi341"
+ },
+ "titulo": {
+  "en": "How an ATM Catches Two Bills Stuck Together 💵"
+ },
+ "descripcion": {
+  "en": "Inside an ATM, bills pass a counter-rotating roller and then two rollers that measure thickness. Double, folded or torn bills go to a reject bin, and it tries again. That is part of the whirring you hear.\n\n#Shorts #howitworks"
+ },
+ "tags": {
+  "en": [
+   "ATM",
+   "cash machine",
+   "stuck bills",
+   "how it works"
+  ]
+ },
+ "originalidad": "You are rooting for the two bills: a heist movie in the four feet between the box and your hand.",
+ "gancho": {
+  "formula": "reto",
+  "porque": "For once you want the machine to fail; your hand is already out before the first guard shows up.",
+  "descartados": [
+   "The ATM is about to give you free money.",
+   "You asked for one twenty, and two of them are holding hands.",
+   "Your ATM just changed its mind, and you heard it.",
+   "There's a box of money in this machine that nobody trusts.",
+   "Two bills are trying to escape together.",
+   "An ATM is about to make a mistake in your favor.",
+   "Forty dollars that were almost yours.",
+   "What if the ATM paid you double?",
+   "That whirring sound isn't counting.",
+   "Your twenty is measured with a hair."
+  ]
+ },
+ "musica": "tension",
+ "escenas": [
+  {
+   "texto": {
+    "en": "Two twenties are stuck together inside the ATM, and they're coming your way as one."
+   }
+  },
+  {
+   "texto": {
+    "en": "You only asked for one. And your hand's already out."
+   }
+  },
+  {
+   "texto": {
+    "en": "So come on, little guys."
+   }
+  },
+  {
+   "texto": {
+    "en": "They start in a box, packed so tight that they cling, like a trash bag that won't open."
+   }
+  },
+  {
+   "texto": {
+    "en": "A rubber wheel grabs the top bill and pulls it off the pile. One."
+   }
+  },
+  {
+   "texto": {
+    "en": "Except it's two, hugging."
+   }
+  },
+  {
+   "texto": {
+    "en": "And between them and you, there are three guards."
+   }
+  },
+  {
+   "texto": {
+    "en": "Guard number one is a roller that spins the wrong way. If there's a second bill, it scrapes it off."
+   }
+  },
+  {
+   "texto": {
+    "en": "It scrapes. They hold on. They're through."
+   }
+  },
+  {
+   "texto": {
+    "en": "You're twenty dollars up, and you don't even know it."
+   }
+  },
+  {
+   "texto": {
+    "en": "Guard number two is a light. It shines right through them, and two bills are darker than one."
+   }
+  },
+  {
+   "texto": {
+    "en": "But old bills are dark, too. They've been in pockets. They've been in bars."
+   }
+  },
+  {
+   "texto": {
+    "en": "So the light isn't sure. And they keep rolling."
+   }
+  },
+  {
+   "texto": {
+    "en": "You can hear them now. They're almost there."
+   }
+  },
+  {
+   "texto": {
+    "en": "And guard number three is two steel rollers, touching."
+   }
+  },
+  {
+   "texto": {
+    "en": "Every bill has to squeeze between them, and it pushes them apart by about one hair."
+   }
+  },
+  {
+   "texto": {
+    "en": "You'd never see it. So one roller sits on a long arm, and the arm turns a hair into a jump."
+   }
+  },
+  {
+   "texto": {
+    "en": "One bill, one hair. Go ahead."
+   }
+  },
+  {
+   "texto": {
+    "en": "Here come your two."
+   }
+  },
+  {
+   "texto": {
+    "en": "Two hairs."
+   }
+  },
+  {
+   "texto": {
+    "en": "And everything stops."
+   }
+  },
+  {
+   "texto": {
+    "en": "The machine doesn't try to peel them apart. It doesn't ask which one is yours."
+   }
+  },
+  {
+   "texto": {
+    "en": "A little gate flips, and they both drop into a box at the bottom."
+   }
+  },
+  {
+   "texto": {
+    "en": "That's where it puts everything it doesn't trust. Folded bills. Torn bills. Bills with tape."
+   }
+  },
+  {
+   "texto": {
+    "en": "And it goes back to the pile, and it starts over."
+   }
+  },
+  {
+   "texto": {
+    "en": "You know that whirring sound, when you think it's counting? Sometimes, that's it changing its mind."
+   }
+  },
+  {
+   "texto": {
+    "en": "You get your twenty. You rub it between your fingers, just in case. One."
+   }
+  },
+  {
+   "texto": {
+    "en": "And you walk away, and you leave your card in the machine."
+   }
+  }
+ ],
+ "formula": "larga"
+}

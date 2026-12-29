@@ -1,0 +1,184 @@
+{
+ "serie": "ysi",
+ "idiomas": [
+  "en"
+ ],
+ "labmotor": {
+  "escena": "ysi340"
+ },
+ "titulo": {
+  "en": "How a Store Door Knows You Didn't Pay 🚨"
+ },
+ "descripcion": {
+  "en": "The panels by the door send a magnetic pulse and then listen. A strip of metal in the tag keeps ringing for an instant, like a bell. The pad at the register puts it out of tune. Forgotten tags in clothes can set off other stores.\n\n#Shorts #howitworks"
+ },
+ "tags": {
+  "en": [
+   "anti theft tag",
+   "store alarm",
+   "security gate",
+   "how it works"
+  ]
+ },
+ "originalidad": "An innocent customer, an empty bag and a door that keeps screaming: the bell was somewhere else.",
+ "gancho": {
+  "formula": "te-esta-pasando",
+  "porque": "You are innocent and everybody is looking; the second line leaves you with no way to prove it.",
+  "descartados": [
+   "You paid for everything, and nobody believes you.",
+   "There's a bell in your jacket that only doors can hear.",
+   "The door is screaming, and it's screaming at you.",
+   "Your bag is empty, and it's still going off.",
+   "This door can't see you, but it can hear you.",
+   "You're a thief, according to a piece of plastic.",
+   "What if you stole something and didn't know it?",
+   "A door just called you a liar in front of forty people.",
+   "Something in your clothes is singing.",
+   "The guard is walking over, and you've done nothing."
+  ]
+ },
+ "musica": "jugueton",
+ "escenas": [
+  {
+   "texto": {
+    "en": "You paid for everything, and the door is screaming that you didn't."
+   }
+  },
+  {
+   "texto": {
+    "en": "And the whole store has turned around."
+   }
+  },
+  {
+   "texto": {
+    "en": "The guard walks over. You open the bag. It's all on the receipt."
+   }
+  },
+  {
+   "texto": {
+    "en": "So he waves you through. And it screams again."
+   }
+  },
+  {
+   "texto": {
+    "en": "So what does that door think it knows?"
+   }
+  },
+  {
+   "texto": {
+    "en": "It didn't see your face. It didn't look in your bag. All it does is sing."
+   }
+  },
+  {
+   "texto": {
+    "en": "Those two panels send out a note. It isn't sound, it's magnetic, so nobody feels a thing."
+   }
+  },
+  {
+   "texto": {
+    "en": "Then they stop. And they listen."
+   }
+  },
+  {
+   "texto": {
+    "en": "Sing, stop, listen. Dozens of times a second, all day long."
+   }
+  },
+  {
+   "texto": {
+    "en": "And normally, nobody sings back."
+   }
+  },
+  {
+   "texto": {
+    "en": "But somewhere on your stuff, there's a thick little sticker."
+   }
+  },
+  {
+   "texto": {
+    "en": "No battery. No chip. Just a thin strip of metal, lying loose, like the tongue in a bell."
+   }
+  },
+  {
+   "texto": {
+    "en": "And it's cut to match exactly that note."
+   }
+  },
+  {
+   "texto": {
+    "en": "So the door sings, and the strip shakes along. The door stops. And the strip is still ringing."
+   }
+  },
+  {
+   "texto": {
+    "en": "One tiny voice, in the quiet. That's what sets it off."
+   }
+  },
+  {
+   "texto": {
+    "en": "But then it should ring for everybody. And it doesn't."
+   }
+  },
+  {
+   "texto": {
+    "en": "Because at the register, they slide it over a pad, and the pad knocks it out of tune."
+   }
+  },
+  {
+   "texto": {
+    "en": "Same strip. Wrong note. The door sings, and nobody answers."
+   }
+  },
+  {
+   "texto": {
+    "en": "So one of your stickers is still in tune. The guard wants to know which one."
+   }
+  },
+  {
+   "texto": {
+    "en": "Shampoo. Quiet. Batteries. Quiet. Razors. Quiet."
+   }
+  },
+  {
+   "texto": {
+    "en": "Now the bag is empty. And the door is still screaming."
+   }
+  },
+  {
+   "texto": {
+    "en": "The guard looks at your jacket."
+   }
+  },
+  {
+   "texto": {
+    "en": "You bought it a month ago. In another store."
+   }
+  },
+  {
+   "texto": {
+    "en": "And nobody ever killed the tag. It's still in there, sewn behind the label."
+   }
+  },
+  {
+   "texto": {
+    "en": "You've been walking around for a month with a bell that only doors can hear."
+   }
+  },
+  {
+   "texto": {
+    "en": "He cuts it out, he says he's sorry, and he drops it in your hand."
+   }
+  },
+  {
+   "texto": {
+    "en": "You're so relieved, you put it in your pocket."
+   }
+  },
+  {
+   "texto": {
+    "en": "And the whole store turns around again."
+   }
+  }
+ ],
+ "formula": "larga"
+}

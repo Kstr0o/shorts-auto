@@ -1,0 +1,98 @@
+{
+ "serie": "ysi",
+ "idiomas": [
+  "en"
+ ],
+ "labmotor": {
+  "escena": "ysi343"
+ },
+ "titulo": {
+  "en": "How a Pool Table Knows the White Ball 🎱"
+ },
+ "descripcion": {
+  "en": "On coin-operated tables the white ball is either slightly bigger or has metal inside, so a gap or a magnet sends it down a separate track. The table never sees colors.\n\n#Shorts #howitworks"
+ },
+ "tags": {
+  "en": [
+   "pool table",
+   "cue ball",
+   "billiards",
+   "how it works"
+  ]
+ },
+ "originalidad": "A table that keeps every ball you pay for and gives back only the one you wish it kept.",
+ "gancho": {
+  "formula": "imposible",
+  "porque": "It is a table being picky in the dark; the second line adds the money.",
+  "descartados": [
+   "The pool table just spit out the white ball.",
+   "It eats fifteen balls and hands you back one.",
+   "There's a sorting machine in the dark under your game.",
+   "This table can't see, and it's never picked the wrong ball.",
+   "You sink the wrong ball, and the table forgives you.",
+   "Paint the eight ball white and say goodbye to it.",
+   "Somebody under this table is picking out the white one.",
+   "Your buddy just fed his favorite ball to a table.",
+   "What if the pool table kept the white ball?"
+  ]
+ },
+ "musica": "jugueton",
+ "escenas": [
+  {
+   "texto": {
+    "en": "You sink the white ball by accident, and the table hands it right back."
+   }
+  },
+  {
+   "texto": {
+    "en": "Sink any other one, and you have to pay to see it again."
+   }
+  },
+  {
+   "texto": {
+    "en": "They all roll down the same dark ramp. So how does it pick the white one? It can't see color."
+   }
+  },
+  {
+   "texto": {
+    "en": "The cheap trick is size. The white ball's a tiny bit bigger."
+   }
+  },
+  {
+   "texto": {
+    "en": "It bumps a little bar the others roll under, and lands on its own track."
+   }
+  },
+  {
+   "texto": {
+    "en": "But good players hate that. A bigger ball plays funny."
+   }
+  },
+  {
+   "texto": {
+    "en": "So better tables hide metal inside it, and they put a magnet by the ramp."
+   }
+  },
+  {
+   "texto": {
+    "en": "The others roll right by. The white one feels a tug, and it drops out."
+   }
+  },
+  {
+   "texto": {
+    "en": "Then your buddy brings his own white ball. A hundred bucks."
+   }
+  },
+  {
+   "texto": {
+    "en": "He sinks it on the first shot."
+   }
+  },
+  {
+   "texto": {
+    "en": "And the table keeps it."
+   }
+  }
+ ],
+ "formula": "corta"
+}

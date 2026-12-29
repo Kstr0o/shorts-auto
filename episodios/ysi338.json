@@ -1,0 +1,184 @@
+{
+ "serie": "ysi",
+ "idiomas": [
+  "en"
+ ],
+ "labmotor": {
+  "escena": "ysi338"
+ },
+ "titulo": {
+  "en": "How an Airbag Knows It Was Only a Pothole 🚗"
+ },
+ "descripcion": {
+  "en": "A chip measures how the car slows down thousands of times a second. A pothole is a short spike; a crash keeps pushing. It decides in about 15 to 30 thousandths of a second. Always wear your seat belt: the airbag is made to work with it.\n\n#Shorts #howitworks"
+ },
+ "tags": {
+  "en": [
+   "airbag",
+   "pothole",
+   "car crash sensor",
+   "how it works"
+  ]
+ },
+ "originalidad": "A machine that has to decide, faster than a blink, whether to punch you in the face.",
+ "gancho": {
+  "formula": "imposible",
+  "porque": "A pothole and a life-or-death decision do not belong together, and the second line gives the price of being wrong.",
+  "descartados": [
+   "Your airbag just thought about it.",
+   "There's a bomb in your steering wheel, and you just hit a pothole.",
+   "You hit a bump, and your car almost punched you in the face.",
+   "Something in your car is deciding if you're dying.",
+   "A shopping cart just set off your airbag.",
+   "Your steering wheel is faster than your eyes.",
+   "What if your airbag got it wrong?",
+   "Your car crashes in its head every time you hit a bump.",
+   "You're sitting in a cloud of dust in a parking lot.",
+   "It has less time than a blink, and it has never met you."
+  ]
+ },
+ "musica": "tension",
+ "escenas": [
+  {
+   "texto": {
+    "en": "You hit a pothole, and your airbag has to decide if you're about to die."
+   }
+  },
+  {
+   "texto": {
+    "en": "If it's wrong, it breaks your nose for nothing."
+   }
+  },
+  {
+   "texto": {
+    "en": "And it can't wait and see. In a real crash, your face gets to the wheel before you can blink."
+   }
+  },
+  {
+   "texto": {
+    "en": "So you start simple. You put a button on the front bumper. Something hits it, boom."
+   }
+  },
+  {
+   "texto": {
+    "en": "On Tuesday, a shopping cart rolls into it. Boom."
+   }
+  },
+  {
+   "texto": {
+    "en": "Now you're sitting in a cloud of dust, in a parking lot, and you're wearing your coffee."
+   }
+  },
+  {
+   "texto": {
+    "en": "So a touch isn't enough. You need to know how hard the car is stopping."
+   }
+  },
+  {
+   "texto": {
+    "en": "So you put a steel ball in a tube, and a magnet holds it at the back."
+   }
+  },
+  {
+   "texto": {
+    "en": "You slam on the brakes. The ball pulls. The magnet holds."
+   }
+  },
+  {
+   "texto": {
+    "en": "You hit a wall. The ball rips loose, flies down the tube, and touches two wires. Boom."
+   }
+  },
+  {
+   "texto": {
+    "en": "One ball. That's it. And real cars drove around with that for years."
+   }
+  },
+  {
+   "texto": {
+    "en": "Until the pothole."
+   }
+  },
+  {
+   "texto": {
+    "en": "Because for one instant, a pothole can hit as hard as a wall. And the ball can't tell."
+   }
+  },
+  {
+   "texto": {
+    "en": "So you trade the ball for a chip, with a weight inside that's thinner than a hair."
+   }
+  },
+  {
+   "texto": {
+    "en": "It feels everything. Every bump, thousands of times a second."
+   }
+  },
+  {
+   "texto": {
+    "en": "But feeling it isn't the hard part. The hard part is not freaking out."
+   }
+  },
+  {
+   "texto": {
+    "en": "So you go and crash cars. On purpose. Dozens of them. And you look at the shape."
+   }
+  },
+  {
+   "texto": {
+    "en": "A pothole is a slap. It goes up, and it's over."
+   }
+  },
+  {
+   "texto": {
+    "en": "A wall is a shove. It goes up, and it keeps on pushing."
+   }
+  },
+  {
+   "texto": {
+    "en": "So the chip stops asking \"how hard?\" It asks \"are you still there?\""
+   }
+  },
+  {
+   "texto": {
+    "en": "And tonight, you hit that pothole. Bang."
+   }
+  },
+  {
+   "texto": {
+    "en": "The chip wakes up. It has one hand on the trigger."
+   }
+  },
+  {
+   "texto": {
+    "en": "Five thousandths of a second. Still pushing."
+   }
+  },
+  {
+   "texto": {
+    "en": "Ten. Still pushing."
+   }
+  },
+  {
+   "texto": {
+    "en": "Twelve. And it lets go."
+   }
+  },
+  {
+   "texto": {
+    "en": "It was a slap. Nothing happens."
+   }
+  },
+  {
+   "texto": {
+    "en": "You have no idea that your car just decided not to punch you in the face."
+   }
+  },
+  {
+   "texto": {
+    "en": "And you're mad about the tire."
+   }
+  }
+ ],
+ "formula": "larga"
+}
