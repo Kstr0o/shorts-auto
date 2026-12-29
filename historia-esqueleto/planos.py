@@ -218,7 +218,7 @@ def m14(E, t, d):
     E.mira(mv((-1.3, -4.9, -HO + 3.0), (.30, -17.2, -4.7), u), mv((-3.7, -1.1, -HO + 2.95), (.62, 0, -5.4), en(t, .05, b - .3)), me(15, 20., u), 0); E.enciende(w); E.astro(E.luna, 97, 21)
 
 
-def p15(E): base(E, 'lava', ('suelo', 'estrellas', 'luna', 'nubes'), ('s',), range(NF))
+def p15(E): base(E, 'lava', ('suelo', 'estrellas', 'luna', 'nubes'), ('s',), range(NF)); E.nubes.location = (168, 96, 62)
 def m15(E, t, d):
     """Baja el arco y tiende la mano."""
     s = E.s; s.en(4.6, -2.2, 0, 180); a = en(t, .15, .6); s.lleva('arco'); s.pose(braI=(16, 8), antI=(16, 0), braD=(me(20, 80, a), 2), antD=(me(20, 6, a), 0), tor=(me(10, 30, a), 0), cab=(me(20, 8, a), 0, 8 * en(t, .7, 1.1)), musI=(24 * a, 3), panI=(-40 * a, 0), musD=(-14 * a, 3), panD=(-26 * a, 0), alto=-1.6 * a); s.cara(pena=.8, susto=.2, parp=float(abs(t - d * .62) < .07))
