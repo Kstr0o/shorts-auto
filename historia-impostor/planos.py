@@ -69,15 +69,15 @@ def m04(E, t, d):
     q = su((t - b) / .85); w = su((t - c - .1) / max(.2, d - c - .1)); E.mira(Vector((me(14.6, 18.75, q) - .5 * (t < b) * (1 - t / b), me(.1, -.34, q), me(2.0, me(1.55, .50, su((t - b - .45) / .7)), q))), Vector((me(20, me(20.2, 20.5, w), q), 0, me(1.35, me(.75, 1.05, w), su((t - b - .35) / .7)))), me(24, 18, q), me(-3, 5, q)); lunon(E, -4, 24, 2.)
 
 
-def p05(E): E.calle(A5)
+def p05(E): E.calle(A5, ('pant',)); E.pant.rotation_euler = (0, math.radians(-700), math.radians(20)); E.pant.location = (19.9, -.1, .17)
 def m05(E, t, d):
     """Los cinco se tiran a por el."""
-    luces(E, t); T_ = ((20.15, .62, -58), (19.6, .25, -28), (20.6, .1, 176), (19.7, -.45, 22), (20.35, -.8, 62)); H = (.12, .30, .60, .28, .10)
+    E.pant.scale = (.95 if t < .40 else .001,) * 3; luces(E, t); T_ = ((20.42, -.30, .86, 270), (20.40, .15, .30, 360), (19.92, -.22, 1.50, 270), (19.60, -.75, .30, 180), (19.52, -.30, .86, 270))     # montados en tres pisos: dos abajo, dos cruzados y uno encima
     for j, s in enumerate(E.a):
-        a = .04 + .05 * j; k = en(t, a, a + .42); x, y, g = T_[j]; r = math.radians(g if j != 2 else 180); x1, y1 = x - .95 * math.cos(r) * (1 if j != 2 else -1) * 1., y - .95 * math.sin(r); f = t * 24 + j * 2; v = k * (1 - .5 * en(t, d * .7, d)); s.raiz.location = (me(20.8, x1 if j != 2 else x + .75, k), me(YS[j], y1, k), me(0, H[j] + .14, k) + 1.5 * k * (1 - k) + .03 * v * math.sin(f)); s.raiz.rotation_euler = (0, math.radians(80) * k, r + (math.pi * 2 if j == 0 else 0) if k > .02 else math.pi)
-        s.pose(braI=(me(4, 168, k), 6), braD=(me(4, 168, k), 6), musI=22 * math.sin(f) * v, musD=-22 * math.sin(f) * v, cab=(-40 * k, 0)); s.cara(susto=.8, boca=.8)
+        a = .04 + .05 * (2, 0, 4, 1, 3)[j]; k = en(t, a, a + .42); x, y, z, g = T_[j]; r = math.radians(g); f = t * 24 + j * 2; v = k * (1 - .4 * en(t, d * .7, d)); s.raiz.location = (me(20.8, x - .95 * math.cos(r), k), me(YS[j], y - .95 * math.sin(r), k), me(0, z, k) + 1.5 * k * (1 - k) + .03 * v * math.sin(f)); s.raiz.rotation_euler = (.05 * v * math.sin(f * .7), math.radians(88) * k, me(math.pi, r, k))
+        s.pose(braI=(me(4, 168 + 14 * math.sin(f) * v, k), 8), braD=(me(4, 168 - 14 * math.sin(f) * v, k), 8), musI=22 * math.sin(f) * v, musD=-22 * math.sin(f) * v, cab=((-66 if j in (0, 2, 4) else -8) * k, {1: -75, 3: 75}.get(j, 0) * k + 9 * v * math.sin(f * .5))); s.cara(susto=.8, boca=.8)
     E.golpes.s.o.location = (20.0, 0, .6); E.golpes.en(E.cam, t - .46); [(setattr(m.s.o, 'location', (20.0, 0, .5)), m.en(E.cam, t - .50 - .12 * k)) for k, m in enumerate(E.migas)]
-    q = t / d; g = golpe(t, .46, .3); E.mira(Vector((me(19.3, 19.1, q), me(-3.9, -3.6, q), me(1.25, 1.5, q))) + temblor(t, .10 * g), (20.25, 0, .55), 20, me(7, 4, q)); foco(E.k1, (18.9, -3., 3.4), (20, 0, .6), 170, CAL, 1.4); foco(E.k3, (18.9, -2.4, 2.6), (20, 0, .2), 60, CAL, 1.4); lunon(E, 84, 20, 2.)
+    q = t / d; g = golpe(t, .46, .3); E.mira(Vector((me(19.62, 19.5, q), me(-5.4, -5.0, q), me(1.5, 1.7, q))) + temblor(t, .10 * g), (19.95, 0, .85), 17, me(5, 3, q)); foco(E.k1, (18.9, -3., 3.4), (20, 0, .6), 170, CAL, 1.4); foco(E.k3, (18.9, -2.4, 2.6), (20, 0, .2), 60, CAL, 1.4); lunon(E, 84, 20, 2.)
 
 
 def p06(E): E.calle(A5); [setattr(p, 'hide_render', False) for p in E.pan]
