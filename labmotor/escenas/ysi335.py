@@ -54,10 +54,10 @@ def f19(t, u): mango(t, .9 + .1 * e(u)); ring(270, 470, 60, t); tag(270, 660, TX
 def f20(t, u): mango(t, 1, e(u / .25)); golpe(400, 640, 60 * (u < .7), t)
 def f21(t, u): punta(t, 440, aire=0, gas=0); celula(420, 250, 60, t, A, 'susto'); cruz(209, 330, 34, ROJO, 11)
 def f22(t, u): zapatos(250, 600, 2.4); stag(270, 300, TX['dry'], VERDE, 44); [golpe(120 + 300 * k, 430, 20 + 8 * sin(t * 6), t, W_) for k in range(2)]
-def f23(t, u): surtidor(270, 170, 1.9, '$38.40'); gente(80, 640, .8, t, look=.6, down=-.7)
+def f23(t, u): surtidor(270, 170, 1.9, '$39.98'); gente(80, 640, .8, t, look=.6, down=-.7)
 def f24(t, u): c = sin(t * 11) > 0; pistola(400, 420, 1.5, .1, 1 if c else 0); golpe(210, 580, 44 * (not c), t); gente(100, 250, .75, t, grimace=1, look=.5)
 def f25(t, u): tanque(t, .985); gente(270, 640, .85, t, grimace=.8); bocadillo(200, 380, 'FULL!', 40, (0, 1)) if u < .5 else bocadillo(330, 420, 'MORE!', 40, (0, 1))
-def f26(t, u): surtidor(270, 170, 1.9, '$39.98' if u < .5 else '$39.99'); gente(80, 640, .8, t, scare=.6, look=.6, down=-.7)
+def f26(t, u): surtidor(270, 170, 1.9, '$39.99'); gente(80, 640, .8, t, scare=.6, look=.6, down=-.7)
 def f27(t, u): 
     if u < .4: surtidor(270, 170, 1.9, '$40.01'); gente(80, 640, .8, t, scare=1, look=.6)
     else: chorro(t, 300, 60, 560); zapatos(230, 640, 2.2, 1); oval(270, 690, 260, 34, GAS)
