@@ -1,0 +1,642 @@
+{
+ "id": "his038_s1_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "formato": "vertical",
+ "estilo": "plano",
+ "titulo": "The Monster Under My Bed Is Moving Out",
+ "descripcion": "Nine years under there, and tonight he's packing. He says something worse is already in the house.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "monster under the bed story",
+  "mom story",
+  "animated story"
+ ],
+ "originalidad": "El monstruo tiene miedo de una tristeza que no hace ruido; se cura con un susto y el monstruo cambia de cama.",
+ "reparto": {
+  "ME": {
+   "color": "#e8a03a",
+   "halo": "#ff7a2e",
+   "pelo": "corto",
+   "peloColor": "#3a2a1e",
+   "k": 0.78
+  },
+  "GUS": {
+   "color": "#6a4ab8",
+   "halo": "#ffffff",
+   "pelo": "cresta",
+   "peloColor": "#a86ae8",
+   "piel": "#8a62d8",
+   "piernas": "#5a3aa0",
+   "zapatos": "#4a2a88",
+   "k": 1.08
+  },
+  "GREY": {
+   "color": "#7a7a86",
+   "halo": "#ffffff",
+   "pelo": "calvo",
+   "peloColor": "#7a7a86",
+   "piel": "#8e8e9a",
+   "piernas": "#6a6a76",
+   "zapatos": "#5a5a66",
+   "k": 1.2
+  },
+  "GREYS": {
+   "color": "#7a7a86",
+   "halo": "#ffffff",
+   "pelo": "calvo",
+   "peloColor": "#7a7a86",
+   "piel": "#8e8e9a",
+   "piernas": "#6a6a76",
+   "zapatos": "#5a5a66",
+   "k": 0.4
+  },
+  "MOM": {
+   "color": "#e87a8a",
+   "halo": "#ffffff",
+   "pelo": "largo",
+   "peloColor": "#3a2a1e"
+  }
+ },
+ "gancho": {
+  "formula": "frase-fuera-de-sitio",
+  "porque": "El miedo del reves: el que huye es el monstruo. Abre dos preguntas (que hay y donde) y la segunda frase dice que nunca lo habian visto asustado.",
+  "descartados": [
+   "The monster under my bed is scared of something in my mom's room.",
+   "My monster just knocked on the bed and asked if he could sleep with me.",
+   "There's something sitting on my mom's chest. Only I can see it.",
+   "The thing under my bed is packing his socks.",
+   "My monster quit tonight.",
+   "Something came home with my mom, and it doesn't have a face.",
+   "The monster under my bed says we've got to leave. All of us.",
+   "I hired the monster under my bed to scare my mom.",
+   "At nine o'clock, something grabs my foot. Tonight nothing did.",
+   "My mom hasn't gotten out of bed in six days, and I know what's sitting on her.",
+   "Don't make a sound, my monster said. It likes it quiet."
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "GUS",
+     "en": "debajo",
+     "pose": "sentado",
+     "e": "miedo",
+     "objeto": "maleta"
+    },
+    {
+     "id": "ME",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "HE'S LEAVING"
+   ],
+   "planos": [
+    {
+     "cam": "cara:GUS"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "The monster under my bed packed a suitcase. He says something worse is coming."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "GUS",
+     "en": "debajo",
+     "pose": "sentado",
+     "e": "miedo",
+     "objeto": "maleta"
+    },
+    {
+     "id": "ME",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "dos:ME,GUS"
+    }
+   ],
+   "texto": "He's lived there nine years. And I've never seen him scared."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "cama",
+     "pose": "susto",
+     "e": "feliz"
+    },
+    {
+     "id": "GUS",
+     "en": "debajo",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "musica": "jugueton",
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "cara:GUS"
+    },
+    {
+     "cam": "dos:ME,GUS"
+    }
+   ],
+   "texto": "His name's Gus. He's got one job. At nine o'clock he grabs my foot, and I scream, and we both go to sleep."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "GUS",
+     "en": "debajo",
+     "pose": "sentado",
+     "e": "preocupado"
+    },
+    {
+     "id": "ME",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "cara:GUS"
+    },
+    {
+     "cam": "dos:ME,GUS"
+    }
+   ],
+   "texto": "But tonight he was folding his socks. It's not coming, he said. It's here. It's in your mom's room."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "tumbado",
+     "pose": "caido",
+     "e": "triste"
+    },
+    {
+     "id": "GREY",
+     "en": "encima",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "pared": "#d8b8c0",
+   "transicion": "barrido",
+   "silencio": true,
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "medio:GREY"
+    }
+   ],
+   "texto": "And there was something sitting on her chest."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "tumbado",
+     "pose": "caido",
+     "e": "triste"
+    },
+    {
+     "id": "GREY",
+     "en": "encima",
+     "pose": "sentado",
+     "e": "serio"
+    },
+    {
+     "id": "ME",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "pared": "#d8b8c0",
+   "planos": [
+    {
+     "cam": "cara:GREY"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "It was big, and it was grey, and it wasn't doing anything. And Mom's eyes were open."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "tumbado",
+     "pose": "caido",
+     "e": "triste"
+    },
+    {
+     "id": "GREY",
+     "en": "encima",
+     "pose": "sentado",
+     "e": "serio"
+    },
+    {
+     "id": "ME",
+     "en": "lado",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "pared": "#d8b8c0",
+   "transicion": "barrido",
+   "musica": "triste",
+   "etiquetas": [
+    "Day 6"
+   ],
+   "planos": [
+    {
+     "cam": "dos:GREY,ME"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "In the morning she said: I can't get up today, honey. The next day, too. And every day, it was a little bigger."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "dia",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "lado",
+     "pose": "senalar",
+     "e": "serio"
+    },
+    {
+     "id": "GREY",
+     "en": "encima",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "pared": "#d8b8c0",
+   "planos": [
+    {
+     "cam": "medio:GREY"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "I yelled at it. I threw my shoe. And the shoe went right through."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "GUS",
+     "en": "debajo",
+     "pose": "sentado",
+     "e": "preocupado"
+    },
+    {
+     "id": "ME",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "dos:ME,GUS"
+    },
+    {
+     "cam": "cara:GUS"
+    }
+   ],
+   "texto": "It's not scared of you, said Gus. It likes it quiet. It moves in when a house stops making noise."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "cara:ME"
+    },
+    {
+     "cam": "medio:ME"
+    }
+   ],
+   "texto": "And ours had. Dad took his boxes in March. Mom hadn't sung since. She hadn't even yelled at me."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "ventana",
+     "pose": "quieto",
+     "e": "serio",
+     "objeto": "maleta"
+    },
+    {
+     "id": "GUS",
+     "en": "debajo",
+     "pose": "sentado",
+     "e": "susto"
+    }
+   ],
+   "musica": "curioso",
+   "transicion": "zoom",
+   "planos": [
+    {
+     "cam": "dos:GUS,ME"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "So I took his suitcase. One night, I told him. One. You owe me nine years."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "GUS",
+     "en": "debajo",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "MOM",
+     "en": "tumbado",
+     "pose": "caido",
+     "e": "triste"
+    },
+    {
+     "id": "GREY",
+     "en": "encima",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "pared": "#d8b8c0",
+   "transicion": "barrido",
+   "etiquetas": [
+    "9 o'clock"
+   ],
+   "planos": [
+    {
+     "cam": "cara:GUS"
+    },
+    {
+     "cam": "medio:GREY"
+    }
+   ],
+   "texto": "Gus doesn't do moms. But at nine o'clock, he was under her bed. And he cracked his knuckles."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "tumbado",
+     "pose": "caido",
+     "e": "triste"
+    },
+    {
+     "id": "GREY",
+     "en": "encima",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "pared": "#d8b8c0",
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "And he grabbed her foot."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "ventana",
+     "pose": "arriba",
+     "e": "susto"
+    },
+    {
+     "id": "GUS",
+     "en": "lado",
+     "pose": "arriba",
+     "e": "feliz"
+    }
+   ],
+   "pared": "#d8b8c0",
+   "transicion": "zoom",
+   "sfx": "golpe",
+   "musica": "jugueton",
+   "planos": [
+    {
+     "cam": "dos:GUS,MOM"
+    },
+    {
+     "cam": "cara:MOM"
+    }
+   ],
+   "texto": "My mom screamed so loud every dog on the street woke up. She hit Gus with a lamp. Twice."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "GREYS",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "MOM",
+     "en": "ventana",
+     "pose": "quieto",
+     "e": "susto"
+    }
+   ],
+   "pared": "#d8b8c0",
+   "musica": "asombro",
+   "planos": [
+    {
+     "cam": "dos:GREYS,MOM"
+    },
+    {
+     "cam": "medio:GREYS"
+    }
+   ],
+   "texto": "And the grey thing fell off. And on the floor, it was only about the size of a cat."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "lado",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "pared": "#d8b8c0",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "cara:MOM"
+    },
+    {
+     "cam": "dos:ME,MOM"
+    }
+   ],
+   "texto": "And Mom looked at the lamp, and she looked at me. And she started laughing, and she couldn't stop."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "GREYS",
+     "en": "pie",
+     "pose": "andar",
+     "e": "miedo"
+    }
+   ],
+   "pared": "#d8b8c0",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "medio:GREYS"
+    }
+   ],
+   "texto": "It went out the window. It can't stand that."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "medio:ME"
+    }
+   ],
+   "texto": "There's nobody under my bed now. Gus moved across the hall."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "GUS",
+     "en": "debajo",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "MOM",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "susto"
+    }
+   ],
+   "pared": "#d8b8c0",
+   "silencio": true,
+   "sfx": "ding",
+   "musica": "jugueton",
+   "planos": [
+    {
+     "cam": "cara:GUS"
+    }
+   ],
+   "texto": "He says Mom screams better."
+  }
+ ]
+}

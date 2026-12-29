@@ -1,0 +1,496 @@
+{
+ "id": "his038_s2_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "formato": "vertical",
+ "estilo": "plano",
+ "titulo": "My Dead Grandma Is Walking Through Our Photos",
+ "descripcion": "Five frames in the hallway. Every night she's in the next one, and the last one is by my door.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "ghost grandma story",
+  "haunted photo story",
+  "animated story"
+ ],
+ "originalidad": "La abuela no viene a por el nieto, viene a despertarlo: rompe el cristal desde dentro y la venda se queda en la foto de su boda.",
+ "reparto": {
+  "ME": {
+   "color": "#4a9ad0",
+   "halo": "#ff7a2e",
+   "pelo": "rizos",
+   "peloColor": "#5a3424",
+   "k": 0.85
+  },
+  "DAD": {
+   "color": "#5a8a4a",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#5a3424",
+   "barba": "#5a3424",
+   "k": 1.05
+  },
+  "MOM": {
+   "color": "#e8803a",
+   "halo": "#ffffff",
+   "pelo": "mono",
+   "peloColor": "#5a3424"
+  },
+  "FIRE": {
+   "color": "#c8402e",
+   "halo": "#ffffff",
+   "pelo": "casco_obra",
+   "peloColor": "#c8402e",
+   "casco": "#c8402e",
+   "k": 1.05
+  }
+ },
+ "gancho": {
+  "formula": "imposible",
+  "porque": "Se ve de un vistazo: una muerta que avanza foto a foto con cuenta atras hasta mi puerta. La segunda frase quita la sonrisa.",
+  "descartados": [
+   "My grandma's been dead for ten years, and she just changed photos.",
+   "Somebody's knocking on the glass of our family photos. From the inside.",
+   "My grandma's missing from her own wedding photo.",
+   "There are five photos between my dead grandma and my bed.",
+   "Every night my dead grandma gets one photo closer.",
+   "I turned all our photos to the wall. One turned back.",
+   "The bride's gone from my grandparents' wedding picture.",
+   "My grandma's in a photo from last summer. She died in 2009.",
+   "Who's the old lady in every one of our photos?",
+   "If the last frame's empty, she's in my room."
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "pasillo_casa",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "derecha",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "fotos": 4,
+   "foto_cara": "miedo",
+   "foto_pose": "arriba",
+   "etiquetas": [
+    "ONE FRAME LEFT"
+   ],
+   "planos": [
+    {
+     "cam": "final"
+    },
+    {
+     "cam": "foto4"
+    }
+   ],
+   "texto": "My dead grandma's walking through our photos. Tonight she's one frame from my bedroom door."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [],
+   "fotos": 1,
+   "foto_cara": "feliz",
+   "foto_pose": "quieto",
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "foto1"
+    }
+   ],
+   "texto": "And in the first one, she was smiling."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "tarde",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "foto",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "fotos": 1,
+   "foto_cara": "feliz",
+   "transicion": "barrido",
+   "musica": "curioso",
+   "etiquetas": [
+    "Monday"
+   ],
+   "planos": [
+    {
+     "cam": "primeras"
+    },
+    {
+     "cam": "foto1"
+    }
+   ],
+   "texto": "We've got five frames in the hallway. On Monday, she was where she always is. Her wedding day."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "izquierda",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "fotos": 2,
+   "foto_cara": "normal",
+   "transicion": "barrido",
+   "etiquetas": [
+    "Tuesday"
+   ],
+   "planos": [
+    {
+     "cam": "primeras"
+    },
+    {
+     "cam": "foto2"
+    }
+   ],
+   "texto": "On Tuesday, the wedding was just flowers. And she was in the next one. My first birthday. She died before I was born."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "silla1",
+     "pose": "pensar",
+     "e": "preocupado"
+    },
+    {
+     "id": "ME",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "curioso",
+   "planos": [
+    {
+     "cam": "dos:DAD,ME"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "I told my dad. And he rubbed his head. Everybody's had a headache this week. Go to bed, he said."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "fotos": 3,
+   "foto_cara": "preocupado",
+   "transicion": "barrido",
+   "etiquetas": [
+    "Wednesday"
+   ],
+   "planos": [
+    {
+     "cam": "foto3"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "On Wednesday, she was in the third. And she wasn't looking at the camera. She was looking at my door."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "fotos": 0,
+   "vuelta": true,
+   "musica": "tension",
+   "planos": [
+    {
+     "cam": "primeras"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "So I turned them all around. Every single one, face to the wall."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "madrugada",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "derecha",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "fotos": 4,
+   "vuelta": true,
+   "foto_cara": "miedo",
+   "foto_pose": "arriba",
+   "transicion": "barrido",
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "final"
+    },
+    {
+     "cam": "foto4"
+    }
+   ],
+   "texto": "And in the morning, one had turned back. And she had both hands on the glass."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "MOM",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "misterio",
+   "planos": [
+    {
+     "cam": "dos:DAD,MOM"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "That night, Dad fell asleep at dinner. In the soup. And Mom laughed. And then she fell asleep too."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "barrido",
+   "luz": "velas",
+   "planos": [
+    {
+     "cam": "medio:ME"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "At three in the morning, I heard it. Right outside my door. Somebody was hitting glass. Harder. And harder."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "tension",
+   "quien": [],
+   "silencio": true,
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "And then it broke."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "musica": "tension",
+   "planos": [
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "It sounded like the whole house fell down. And my parents didn't wake up."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "alerta",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "tumbado",
+     "pose": "caido",
+     "e": "triste"
+    },
+    {
+     "id": "ME",
+     "en": "lado",
+     "pose": "senalar",
+     "e": "miedo"
+    }
+   ],
+   "pared": "#c8d8c0",
+   "transicion": "barrido",
+   "musica": "tension",
+   "planos": [
+    {
+     "cam": "dos:DAD,ME"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "I shook my dad. I screamed in his ear. So I opened every window, and I called 911, and I pulled my mom out by her feet."
+  },
+  {
+   "sitio": "calle",
+   "hora": "madrugada",
+   "animo": "alerta",
+   "quien": [
+    {
+     "id": "FIRE",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "ME",
+     "en": "paso",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "luz": "sirena",
+   "transicion": "barrido",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "dos:FIRE,ME"
+    },
+    {
+     "cam": "cara:FIRE"
+    }
+   ],
+   "texto": "It was the heater, the fireman said. You can't see it. You can't smell it. One more hour. So how come you were awake?"
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "dia",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "derecha",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "fotos": 0,
+   "rota": 5,
+   "transicion": "barrido",
+   "musica": "asombro",
+   "planos": [
+    {
+     "cam": "final"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "And I looked at the last frame, the one by my door. There was glass all over the floor. And there was nobody in it."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "dia",
+   "animo": "asombro",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "foto",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "fotos": 1,
+   "foto_cara": "feliz",
+   "foto_pose": "quieto",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "primeras"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "On Sunday she was back where she always is. Her wedding day, first on the left. Smiling."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "dia",
+   "animo": "asombro",
+   "quien": [],
+   "fotos": 1,
+   "foto_cara": "feliz",
+   "foto_pose": "saludar",
+   "foto_objeto": "venda",
+   "silencio": true,
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "foto1"
+    }
+   ],
+   "texto": "And she's got a bandage on her hand."
+  }
+ ]
+}

@@ -275,11 +275,11 @@ function cinta(t, tt, tipo) {
   const dir = tipo === 'rebobinar' ? -1 : 1; for (let i = 0; i < 2; i++) { const cx = x + 36 + i * 22; g2.beginPath(); g2.moveTo(cx - 10 * dir, y + 16); g2.lineTo(cx + 10 * dir, y + 30); g2.lineTo(cx - 10 * dir, y + 44); g2.fill(); }
   g2.textBaseline = 'middle'; g2.textAlign = 'left'; g2.fillText(txt, x + 92, y + 31); g2.restore();
 }
-function encima(t, e, cab) {
+function encima(t, e, cab, alto) {
   // todo lo que va pintado encima de la imagen en 2D; cab = donde esta la cabeza del primer personaje en pantalla
   const tt = t - e._ini, dur = e._fin - e._ini;
   if (e.panel) panel(e.panel, tt, dur);
-  const ey = VERTICAL && cab && Math.abs(H * 0.38 - cab[1]) < 300 ? H * 0.16 : VERTICAL ? H * 0.38 : H * 0.2;   // las etiquetas nunca encima de la cara
+  const ey = VERTICAL && alto ? H * alto : VERTICAL && cab && Math.abs(H * 0.38 - cab[1]) < 300 ? H * 0.16 : VERTICAL ? H * 0.38 : H * 0.2;   // las etiquetas nunca encima de la cara
   (e.etiquetas || []).forEach((txt, i) => { const k = suave((tt - 0.3 - i * 0.6) / 0.3); if (k > 0) pastilla(txt.toUpperCase(), VERTICAL ? W * 0.5 : W * 0.66, ey + i * (VERTICAL ? 100 : 58), k, ['#ff7a2e', '#37c8b4', '#f4c233', '#e86a9a'][i % 4], VERTICAL ? 52 : 28, VERTICAL); });
   if (cab) {
     if (e.anillo) anillo(cab[0], cab[1], tt, dur);
@@ -300,7 +300,7 @@ window.pintar = (t, limpio = false) => {
     const grado = P.ANIMOS[p.e.animo || 'neutro'], r = PLANO.pintar(g2, p, t, guion, grado, W, H);
     const destello = r.destello || (p.e.clima === 'tormenta' && azar(Math.floor(t * 3) + 7) > 0.8 && (t * 3 % 1) < 0.3 ? 1 : 0);
     if (p.e.clima) clima(t, p.e.clima, destello, s.userData.interior); else if (destello) clima(t, '', destello);
-    acabado(grado); if (!limpio) { encima(t, p.e, r.cab); rotulos(t, p.e); }
+    acabado(grado); if (!limpio) { encima(t, p.e, r.cab, r.ey); rotulos(t, p.e); }
     return lienzo.toDataURL('image/jpeg', 0.93);
   }
   ambientar(s, p.o.hora, p.o.animo);

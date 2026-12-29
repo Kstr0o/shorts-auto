@@ -1,0 +1,642 @@
+{
+ "id": "his038_s3_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "formato": "vertical",
+ "estilo": "plano",
+ "titulo": "My Sister's Reflection Is Screaming for Help",
+ "descripcion": "Everybody loves the new Maya. She does the dishes. She laughs. And the old one's banging on the glass.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "mirror story",
+  "sister story",
+  "animated story"
+ ],
+ "originalidad": "La impostora es mejor hermana que la de verdad y la familia la prefiere; se deshace con el juego de copiar.",
+ "reparto": {
+  "ME": {
+   "color": "#6ab04a",
+   "halo": "#ff7a2e",
+   "pelo": "corto",
+   "peloColor": "#2a1c18",
+   "k": 0.76
+  },
+  "MAYA": {
+   "color": "#d84a7a",
+   "halo": "#ffffff",
+   "pelo": "coleta",
+   "peloColor": "#2a1c18",
+   "k": 0.95
+  },
+  "MOM": {
+   "color": "#5a9ab8",
+   "halo": "#ffffff",
+   "pelo": "largo",
+   "peloColor": "#2a1c18"
+  }
+ },
+ "gancho": {
+  "formula": "imposible",
+  "porque": "Contraste en una sola imagen: ella rie y su reflejo pide socorro. La segunda frase me deja solo con ello.",
+  "descartados": [
+   "My sister's reflection stopped copying her.",
+   "My sister's being really nice to me. Something's wrong.",
+   "The girl in the mirror isn't my sister. My sister's the one in the mirror.",
+   "My sister said good morning. That's how I knew.",
+   "Somebody wrote my nickname on the bathroom mirror. From the inside.",
+   "My sister smiled at dinner, and her reflection didn't.",
+   "There's a girl trapped in our TV, and she looks like my sister.",
+   "I don't want my real sister back. That's the problem.",
+   "My sister hasn't blinked since Sunday.",
+   "Never play the copy game in front of a mirror."
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "MAYA",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "miedo"
+    },
+    {
+     "id": "MAYA",
+     "reflejo": true,
+     "pose": "arriba",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "TWO MAYAS"
+   ],
+   "planos": [
+    {
+     "cam": "cristal"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "My sister's laughing at dinner. Behind her, in the window, her reflection's banging on the glass."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "MAYA",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "MOM",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "miedo"
+    },
+    {
+     "id": "MAYA",
+     "reflejo": true,
+     "pose": "arriba",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "dos:MAYA,ME"
+    }
+   ],
+   "texto": "And nobody's looking at the window but me."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "MAYA",
+     "en": "silla1",
+     "pose": "cruzado",
+     "e": "serio"
+    },
+    {
+     "id": "ME",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "flash",
+   "musica": "jugueton",
+   "planos": [
+    {
+     "cam": "cara:MAYA"
+    },
+    {
+     "cam": "dos:MAYA,ME"
+    }
+   ],
+   "texto": "Maya's fourteen. She hasn't laughed at dinner in four years. She calls me Worm."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "MAYA",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "MOM",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "preocupado"
+    },
+    {
+     "id": "MAYA",
+     "reflejo": true,
+     "pose": "arriba",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "misterio",
+   "planos": [
+    {
+     "cam": "cara:MAYA"
+    },
+    {
+     "cam": "cara:MOM"
+    }
+   ],
+   "texto": "But tonight she passed me the potatoes. She asked Mom about her day. And Mom got so happy she almost cried."
+  },
+  {
+   "sitio": "bano",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "MAYA",
+     "en": "lavabo",
+     "pose": "senalar",
+     "e": "serio"
+    },
+    {
+     "id": "MAYA",
+     "reflejo": true,
+     "pose": "cruzado",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "flash",
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "espejo"
+    },
+    {
+     "cam": "cara:MAYA"
+    }
+   ],
+   "texto": "On Sunday, they'd had a fight. And Maya yelled at the bathroom mirror: I wish I was somebody else. And I guess somebody was listening."
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "miedo"
+    },
+    {
+     "id": "MAYA",
+     "reflejo": true,
+     "pose": "arriba",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "tension",
+   "planos": [
+    {
+     "cam": "cristal"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "Now she's in every window. She's yelling, and you can't hear a thing."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "ME",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "cara:MOM"
+    },
+    {
+     "cam": "medio:MOM"
+    }
+   ],
+   "texto": "I told Mom. And she held my face, and she said: please, don't ruin this."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "MAYA",
+     "en": "final",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "barrido",
+   "luz": "velas",
+   "planos": [
+    {
+     "cam": "dos:ME,MAYA"
+    },
+    {
+     "cam": "cara:MAYA"
+    }
+   ],
+   "texto": "That night, the new one tucked me in. You know, don't you? she said. But I'm nicer. I'll play with you. I'll never be mean."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "musica": "triste",
+   "luz": "velas",
+   "planos": [
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "And she wasn't lying. That's the worst part."
+  },
+  {
+   "sitio": "bano",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "lavabo",
+     "pose": "quieto",
+     "e": "preocupado"
+    },
+    {
+     "id": "MAYA",
+     "reflejo": true,
+     "pose": "senalar",
+     "e": "triste"
+    }
+   ],
+   "transicion": "barrido",
+   "etiquetas": [
+    "HELP, WORM"
+   ],
+   "planos": [
+    {
+     "cam": "espejo"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "So I went to brush my teeth. And the mirror was all foggy. And somebody had written on it. From the inside."
+  },
+  {
+   "sitio": "bano",
+   "hora": "noche",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "lavabo",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "MAYA",
+     "reflejo": true,
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "medio:ME"
+    }
+   ],
+   "texto": "Nobody else calls me that."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "cama",
+     "pose": "pensar",
+     "e": "serio"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "curioso",
+   "planos": [
+    {
+     "cam": "medio:ME"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "I didn't sleep. A reflection's only got one job. It copies you."
+  },
+  {
+   "sitio": "bano",
+   "hora": "dia",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "MAYA",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "lavabo",
+     "pose": "quieto",
+     "e": "normal"
+    },
+    {
+     "id": "MAYA",
+     "reflejo": true,
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "curioso",
+   "planos": [
+    {
+     "cam": "dos:ME,MAYA"
+    },
+    {
+     "cam": "cara:MAYA"
+    }
+   ],
+   "texto": "So in the morning I said: let's play a game. Copy everything you see in the mirror. My sister would've said get lost. But this one's nice."
+  },
+  {
+   "sitio": "bano",
+   "hora": "dia",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "MAYA",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "MAYA",
+     "reflejo": true,
+     "pose": "saludar",
+     "e": "serio"
+    }
+   ],
+   "musica": "tension",
+   "planos": [
+    {
+     "cam": "espejo"
+    }
+   ],
+   "texto": "And in the mirror, Maya lifted her hand."
+  },
+  {
+   "sitio": "bano",
+   "hora": "dia",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "MAYA",
+     "en": "centro",
+     "pose": "saludar",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "lavabo",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:MAYA"
+    }
+   ],
+   "texto": "And the nice one copied her."
+  },
+  {
+   "sitio": "bano",
+   "hora": "dia",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "lavabo",
+     "pose": "quieto",
+     "e": "susto"
+    },
+    {
+     "id": "MAYA",
+     "reflejo": true,
+     "pose": "saludar",
+     "e": "susto"
+    }
+   ],
+   "musica": "asombro",
+   "transicion": "zoom",
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "espejo"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "She figured it out about one second too late. She was already behind the glass."
+  },
+  {
+   "sitio": "bano",
+   "hora": "dia",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "MAYA",
+     "en": "lavabo",
+     "pose": "abrazo",
+     "e": "triste"
+    },
+    {
+     "id": "ME",
+     "en": "centro",
+     "pose": "abrazo",
+     "e": "feliz"
+    }
+   ],
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "dos:MAYA,ME"
+    },
+    {
+     "cam": "cara:MAYA"
+    }
+   ],
+   "texto": "And my sister was standing on the bath mat. She hugged me so hard my feet left the floor. Tell anybody and you're dead, Worm, she said."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "MAYA",
+     "en": "silla1",
+     "pose": "cruzado",
+     "e": "serio"
+    },
+    {
+     "id": "ME",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "MAYA",
+     "reflejo": true,
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "dos:MAYA,ME"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "She doesn't laugh at dinner anymore. But when she's really mean, I wave at the window behind her."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "MAYA",
+     "en": "silla1",
+     "pose": "cruzado",
+     "e": "serio"
+    },
+    {
+     "id": "ME",
+     "en": "silla2",
+     "pose": "saludar",
+     "e": "feliz"
+    },
+    {
+     "id": "MAYA",
+     "reflejo": true,
+     "pose": "saludar",
+     "e": "feliz"
+    }
+   ],
+   "silencio": true,
+   "musica": "asombro",
+   "planos": [
+    {
+     "cam": "cristal"
+    }
+   ],
+   "texto": "And somebody waves back."
+  }
+ ]
+}

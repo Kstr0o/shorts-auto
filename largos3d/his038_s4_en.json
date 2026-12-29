@@ -1,0 +1,630 @@
+{
+ "id": "his038_s4_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "formato": "vertical",
+ "estilo": "plano",
+ "titulo": "Our House Knocked Five Times. There Are Four of Us",
+ "descripcion": "Every night at nine it knocks once for each person inside. It's never been wrong.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "haunted house story",
+  "family story",
+  "animated story"
+ ],
+ "originalidad": "La casa cuenta a la gente y se entera antes que nadie de un embarazo; el remate vuelve a descuadrar la cuenta.",
+ "reparto": {
+  "ME": {
+   "color": "#e8c03a",
+   "halo": "#ff7a2e",
+   "pelo": "coleta",
+   "peloColor": "#3a2418",
+   "k": 0.82
+  },
+  "BRO": {
+   "color": "#e8603a",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#3a2418",
+   "k": 0.68
+  },
+  "MOM": {
+   "color": "#9a6ac8",
+   "halo": "#ffffff",
+   "pelo": "largo",
+   "peloColor": "#3a2418"
+  },
+  "DAD": {
+   "color": "#4a7a9a",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#3a2418",
+   "gafas": "#2a1c18",
+   "k": 1.05
+  },
+  "POPS": {
+   "color": "#8a8a6a",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#e8e8ec",
+   "barba": "#e8e8ec",
+   "gafas": "#5a3a2a"
+  }
+ },
+ "gancho": {
+  "formula": "regla-con-castigo",
+  "porque": "Regla de una frase que entiende cualquiera (un golpe por persona) y una cuenta que no cuadra; la segunda frase es solo el numero.",
+  "descartados": [
+   "There's one more person in our house than there should be.",
+   "Our house knows how many of us are inside.",
+   "Something in our walls counts us every night.",
+   "We're four. The house says five.",
+   "The night my grandpa died, the house knew first.",
+   "We've looked in every closet. The house still says five.",
+   "Our house has never been wrong about how many people live here.",
+   "Dad's holding a bat, and he doesn't know who it's for.",
+   "It knocked five times, and we all looked at each other.",
+   "Somebody's living with us, and only the house has noticed."
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "miedo"
+    },
+    {
+     "id": "MOM",
+     "en": "sofa2",
+     "pose": "sentado",
+     "e": "miedo"
+    },
+    {
+     "id": "ME",
+     "en": "lado",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "5 KNOCKS"
+   ],
+   "sfx": "golpe",
+   "luz": "parpadeo",
+   "planos": [
+    {
+     "cam": "dos:DAD,MOM"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "Every night, our house knocks once for everybody inside. Tonight it knocked five times."
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "miedo"
+    },
+    {
+     "id": "MOM",
+     "en": "sofa2",
+     "pose": "sentado",
+     "e": "miedo"
+    },
+    {
+     "id": "ME",
+     "en": "lado",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "BRO",
+     "en": "suelo",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "familia"
+    }
+   ],
+   "texto": "There's four of us."
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "BRO",
+     "en": "sofa2",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "curioso",
+   "planos": [
+    {
+     "cam": "dos:BRO,ME"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "It's always done it. Nine o'clock. One for Dad, one for Mom, one for my brother, one for me. When he sleeps at his friend's, it's three."
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "calido",
+   "quien": [
+    {
+     "id": "POPS",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "sofa2",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "flash",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "dos:POPS,ME"
+    }
+   ],
+   "texto": "When Pops lived with us, it was five."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "noche",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "centro",
+     "pose": "correr",
+     "e": "miedo"
+    }
+   ],
+   "escalones": 13,
+   "musica": "triste",
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "medio:ME"
+    }
+   ],
+   "texto": "And one night it knocked four. And we all ran upstairs."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "noche",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "escalones": 13,
+   "silencio": true,
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "It's never been wrong."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "serio",
+     "objeto": "linterna"
+    },
+    {
+     "id": "ME",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "tension",
+   "planos": [
+    {
+     "cam": "dos:ME,DAD"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "So Dad got a baseball bat. We looked in every closet. We looked in the attic. We looked under the beds. Nobody."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "miedo"
+    },
+    {
+     "id": "BRO",
+     "en": "final",
+     "pose": "sentado",
+     "e": "miedo"
+    },
+    {
+     "id": "ME",
+     "en": "lado",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "DAD",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "transicion": "barrido",
+   "luz": "velas",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "We all slept in one room, with the light on. And Dad sat up all night in front of the door."
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "serio"
+    },
+    {
+     "id": "MOM",
+     "en": "sofa2",
+     "pose": "sentado",
+     "e": "miedo"
+    },
+    {
+     "id": "ME",
+     "en": "lado",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "barrido",
+   "etiquetas": [
+    "8:59"
+   ],
+   "planos": [
+    {
+     "cam": "dos:DAD,MOM"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "And the next night, we sat down and we held hands, so nobody else could be in the circle. And we counted."
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "miedo"
+    },
+    {
+     "id": "MOM",
+     "en": "sofa2",
+     "pose": "sentado",
+     "e": "miedo"
+    },
+    {
+     "id": "ME",
+     "en": "lado",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "luz": "parpadeo",
+   "sfx": "golpe",
+   "etiquetas": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "planos": [
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "One. Two. Three. Four."
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "sofa2",
+     "pose": "sentado",
+     "e": "miedo"
+    },
+    {
+     "id": "ME",
+     "en": "lado",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "sfx": "golpe",
+   "etiquetas": [
+    "5"
+   ],
+   "planos": [
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "Five."
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "senalar",
+     "e": "serio"
+    },
+    {
+     "id": "MOM",
+     "en": "sofa2",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "musica": "tension",
+   "planos": [
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "Get out of my house! yelled Dad. And my brother started to cry."
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "sofa2",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "musica": "misterio",
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:MOM"
+    }
+   ],
+   "texto": "And Mom got really quiet. She was counting something on her fingers."
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "sofa2",
+     "pose": "sentado",
+     "e": "susto"
+    }
+   ],
+   "musica": "asombro",
+   "planos": [
+    {
+     "cam": "medio:MOM"
+    }
+   ],
+   "texto": "And she put her hand on her stomach. Oh, she said."
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "tension",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "MOM",
+     "en": "sofa2",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "zoom",
+   "musica": "animado",
+   "sfx": "ding",
+   "planos": [
+    {
+     "cam": "dos:DAD,MOM"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "The house knew before she did. Dad dropped the bat. He kissed her, and he kissed the wall."
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "arriba",
+     "e": "feliz"
+    },
+    {
+     "id": "MOM",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "BRO",
+     "en": "suelo",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "barrido",
+   "etiquetas": [
+    "6 KNOCKS"
+   ],
+   "sfx": "golpe",
+   "musica": "animado",
+   "planos": [
+    {
+     "cam": "familia"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "And on Friday, it knocked six. Twins! yelled Dad. And he danced all over the living room."
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "preocupado"
+    },
+    {
+     "id": "DAD",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "misterio",
+   "planos": [
+    {
+     "cam": "dos:MOM,DAD"
+    },
+    {
+     "cam": "cara:MOM"
+    }
+   ],
+   "texto": "Yesterday we went to the doctor. She looked at the screen for a really long time."
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "miedo"
+    },
+    {
+     "id": "DAD",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "medio:MOM"
+    }
+   ],
+   "texto": "There's only one, she said."
+  }
+ ]
+}

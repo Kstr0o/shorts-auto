@@ -63,8 +63,8 @@ export function pintar(g, p, t, guion, grado, W, H) {
   const e = p.e, S = SITIOS[e.sitio], te = t - p.eIni, tl = t - p.ini, k = suave(tl / p.dur) * 0.5 + (tl / p.dur) * 0.5;
   const c = {hora: e.hora || 'noche', t, luz: e.luz, e}, A = reparto(S, e, guion, te);
   const cam = encuadre(p.o, A, p.o.n ?? Math.round(p.ini * 7)), lado = (Math.round(p.ini * 10) % 2 ? -1 : 1);
-  if (H > W) { if (!p.o.auto && !p.o.fijo && A.length) cam.x = A.reduce((s, a) => s + a.x, 0) / A.length; cam.z *= p.o.auto ? 0.72 : 0.85; if (cam.dx) cam.z = Math.max(0.64, Math.min(cam.z, 607 / (cam.dx + 230))); }   // 'dos' en vertical: caben los dos enteros
-  if (H > W) cam.y = Math.max(cam.y, 760);   // en vertical los pies quedan por encima del subtitulo   // en vertical el encuadre sigue a los personajes
+  if (H > W) { if (!p.o.auto && !p.o.fijo && A.length) cam.x = A.reduce((s, a) => s + a.x, 0) / A.length; cam.z *= p.o.auto ? 0.72 : p.o.fijo ? 1 : 0.85; if (cam.dx) cam.z = Math.max(0.64, Math.min(cam.z, 607 / (cam.dx + 230))); }   // 'dos' en vertical: caben los dos enteros
+  if (H > W && !p.o.fijo) cam.y = Math.max(cam.y, 760);   // en vertical los pies quedan por encima del subtitulo   // en vertical el encuadre sigue a los personajes
   let z = cam.z * (H / 1080) * (1 + 0.06 * k), x = cam.x + lado * 24 * k, y = cam.y;
   const vw = W / z / 2, vh = H / z / 2;
   x = Math.max(vw - 300, Math.min(1920 + 300 - vw, x)); y = Math.max(vh - 350, Math.min(1080 + 300 - vh, y));
@@ -85,5 +85,5 @@ export function pintar(g, p, t, guion, grado, W, H) {
   if (grado.k < 1) { g.fillStyle = `rgba(6,4,16,${(1 - grado.k) * 0.9})`; g.fillRect(0, 0, W, H); }
   const sat = grado.sat * (tiembla ? 0.6 : 1);
   if (sat < 1) { g.globalCompositeOperation = 'saturation'; g.globalAlpha = 1 - sat; g.fillStyle = '#808080'; g.fillRect(0, 0, W, H); g.globalAlpha = 1; g.globalCompositeOperation = 'source-over'; }
-  return {cab, destello};
+  return {cab, destello, ey: p.o.ey};
 }
