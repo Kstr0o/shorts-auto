@@ -1,0 +1,41 @@
+"""Sube a Overworld Untold el video de envio/pedido.json y lo deja programado. Lo ejecuta subir_minecraft.yml.
+
+El repo es publico: el video llega cifrado para envio/cert.pem (openssl cms) y solo Actions tiene la clave.
+Para mandar uno (SOLO con el OK escrito del usuario para ese video):
+  openssl cms -encrypt -binary -aes-256-cbc -outform DER -in X.mp4 -out historia-golem/envio/video.cms historia-golem/envio/cert.pem
+  pedido.json: {"titulo", "descripcion", "publicar_a": "2026-12-31T14:00:00Z"}; subir los dos juntos y quitar video.cms despues.
+Con pedido.json = {} solo comprueba a que canal apunta el permiso.
+"""
+import json
+import os
+import subprocess
+import sys
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+RAIZ = os.path.join(AQUI, '..', '..')
+sys.path[:0] = [os.path.join(RAIZ, 'clipper'), os.path.join(RAIZ, 'motor')]
+import podcasts_config
+import subir
+from google.oauth2.credentials import Credentials
+from googleapiclient.discovery import build
+
+CANAL = 'UCspSnXxecv1Scf2XjEGDgNg'
+estado = sys.argv[1]
+podcasts_config.cargar(estado)
+cred = Credentials(None, refresh_token=os.environ['YT_TOKEN_MINECRAFT'], client_id=os.environ['YT_CLIENT_ID'],
+                   client_secret=os.environ['YT_CLIENT_SECRET'], token_uri='https://oauth2.googleapis.com/token')
+canal = build('youtube', 'v3', credentials=cred).channels().list(part='snippet', mine=True).execute()['items'][0]
+print('canal:', canal['snippet']['title'], '| permiso de subida:', podcasts_config.SCOPES[0] in (cred.granted_scopes or []))
+if canal['id'] != CANAL:
+    sys.exit('el permiso no es de Overworld Untold: no subo nada')
+
+pedido = json.load(open(os.path.join(AQUI, 'pedido.json'), encoding='utf-8'))
+if pedido:
+    clave = os.path.join(os.environ['RUNNER_TEMP'], 'clave.pem')
+    open(clave, 'w').write(podcasts_config.descifrar(os.path.join(estado, 'envio_minecraft.enc')))
+    mp4 = os.path.join(os.environ['RUNNER_TEMP'], 'video.mp4')
+    subprocess.run(['openssl', 'cms', '-decrypt', '-binary', '-inform', 'DER', '-inkey', clave,
+                    '-in', os.path.join(AQUI, 'video.cms'), '-out', mp4], check=True)
+    meta = os.path.join(os.environ['RUNNER_TEMP'], 'meta.json')
+    json.dump({**pedido, 'idioma': 'en', 'categoria': 20}, open(meta, 'w', encoding='utf-8'))
+    subir.subir(mp4, meta, 'MINECRAFT', pedido['publicar_a'])

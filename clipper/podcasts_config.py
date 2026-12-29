@@ -6,6 +6,8 @@ es publico:
                                acepta; el navegador acaba en una pagina de error de 127.0.0.1: esa direccion lleva el codigo)
   youtube <direccion o codigo> cambia el codigo por el token de subida -> yt_token.enc
   enlace es / youtube <direccion> es  lo mismo para el canal en espanol (Ingenieria a Fondo, @IngenieriaAFondo3D) -> yt_token_es.enc
+  enlace|youtube ... roblox    permiso de SOLO LECTURA de Stud Town, para las estadisticas
+  enlace|youtube ... minecraft  permiso de subida de Overworld Untold (historia-golem/envio)
   fuente <clave> <enlace>      guarda el enlace de la carpeta de episodios de una campana -> fuentes.enc
   entorno                      (Actions) deja el token en $GITHUB_ENV como YT_TOKEN_PODCASTS_EN, el nombre que usa el lote
                                semanal para el canal de ingenieria (serie "cut", canal PODCASTS en lote/config.json),
@@ -23,9 +25,12 @@ import urllib.request
 REDIRECT = 'http://127.0.0.1:8765'
 # canal -> (archivo del token, variable de entorno, nombre que se elige en la pantalla de Google)
 CANALES = {'en': ('yt_token.enc', 'YT_TOKEN_PODCASTS', 'A Deeper Look Into Engineering (@DeeperLook3D)'),
-           'es': ('yt_token_es.enc', 'YT_TOKEN_PODCASTS_ES', 'Ingeniería a Fondo (@IngenieriaAFondo3D)')}
-SCOPES = ['https://www.googleapis.com/auth/youtube.upload', 'https://www.googleapis.com/auth/youtube.readonly',
-          'https://www.googleapis.com/auth/yt-analytics.readonly']
+           'es': ('yt_token_es.enc', 'YT_TOKEN_PODCASTS_ES', 'Ingeniería a Fondo (@IngenieriaAFondo3D)'),
+           # solo para leer estadisticas (motor/estadisticas.py): no puede subir nada
+           'roblox': ('yt_token_roblox.enc', 'YT_TOKEN_ROBLOX', 'Stud Town Stories'),
+           'minecraft': ('yt_token_minecraft.enc', 'YT_TOKEN_MINECRAFT', 'Overworld Untold (@OverworldUntold)')}
+LECTURA = ['https://www.googleapis.com/auth/youtube.readonly', 'https://www.googleapis.com/auth/yt-analytics.readonly']
+SCOPES = ['https://www.googleapis.com/auth/youtube.upload', *LECTURA]
 
 
 def ocultar(valor):
@@ -71,7 +76,8 @@ def cargar(estado):
 
 def enlace(canal='en'):
     nombre = CANALES[canal][2]
-    q = {'client_id': os.environ['YT_CLIENT_ID'], 'redirect_uri': REDIRECT, 'response_type': 'code', 'scope': ' '.join(SCOPES),
+    q = {'client_id': os.environ['YT_CLIENT_ID'], 'redirect_uri': REDIRECT, 'response_type': 'code',
+         'scope': ' '.join(LECTURA if canal == 'roblox' else SCOPES),
          'access_type': 'offline', 'prompt': 'consent select_account'}
     url = 'https://accounts.google.com/o/oauth2/v2/auth?' + urllib.parse.urlencode(q)
     print(f'\nABRE ESTE ENLACE, elige el canal {nombre} y acepta:\n')
@@ -81,8 +87,8 @@ def enlace(canal='en'):
         req = urllib.request.Request(f'https://ntfy.sh/{tema}', method='POST', data=(
             f'Abre el enlace, elige {nombre} y acepta. Al final saldra un error en 127.0.0.1: '
             f'copia esa direccion entera y pegala en GitHub > Actions > Canal de ingenieria - permiso de subida > codigo_youtube'
-            f'{" (con canal = es)" if canal == "es" else ""}.').encode(),
-            headers={'Title': 'Autorizar canal de ingenieria', 'Click': url, 'Actions': f'view, Autorizar, {url}', 'Priority': 'high'})
+            f'{f" (con canal = {canal})" if canal != "en" else ""}.').encode(),
+            headers={'Title': f'Autorizar canal ({canal})', 'Click': url, 'Actions': f'view, Autorizar, {url}', 'Priority': 'high'})
         urllib.request.urlopen(req, timeout=20)
         print('Enlace enviado tambien al movil (ntfy).')
     print('\nAl final el navegador dara error en 127.0.0.1: copia esa direccion entera y pegala en "codigo_youtube".\n')

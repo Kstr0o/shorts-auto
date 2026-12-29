@@ -1,0 +1,34 @@
+name: Subir a Overworld Untold
+# Solo en la rama de trabajo: se lanza al cambiar historia-golem/envio/pedido.json (como se usa: historia-golem/envio/subir.py)
+on:
+  push:
+    branches: [claude/project-thread-6wyaf9]
+    paths: ['historia-golem/envio/pedido.json']
+permissions:
+  contents: write
+concurrency:
+  group: podcasts-nube
+  cancel-in-progress: false
+jobs:
+  subir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: {ref: podcasts-nube, path: estado}
+      - name: Clave para recibir los videos cifrados (solo la primera vez)
+        run: |
+          [ -f historia-golem/envio/cert.pem ] && exit 0
+          openssl req -x509 -newkey rsa:3072 -nodes -days 3650 -subj /CN=overworld-envio -keyout "$RUNNER_TEMP/k.pem" -out historia-golem/envio/cert.pem 2>/dev/null
+          openssl enc -aes-256-cbc -pbkdf2 -salt -a -pass env:YT_CLIENT_SECRET -in "$RUNNER_TEMP/k.pem" -out estado/envio_minecraft.enc
+          git config --global user.name shorts-bot && git config --global user.email shorts-bot@users.noreply.github.com
+          (cd estado && git add envio_minecraft.enc && git commit -qm "clave de envio de Overworld Untold" && git push -q)
+          git add historia-golem/envio/cert.pem && git commit -qm "Certificado para mandar cifrados los videos de Overworld Untold" && git pull -q --rebase && git push -q
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install -q google-api-python-client google-auth
+      - run: python3 historia-golem/envio/subir.py estado
