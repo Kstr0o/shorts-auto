@@ -102,7 +102,7 @@ def m01(E, t, d):
 def p02(E): base(E, 'dia', ('suelo',), ('n',))
 def m02(E, t, d):
     """La caida: desde el fondo, el nino baja contra el cielo de dia."""
-    t0 = .18; q = max(0, t - t0); dur = d - t0 - .32; z = -3.4 - (HO - 5.6) * min(1.25, (q / dur)) ** 1.7; n = E.n; n.en(.3 - .2 * t, .1, z, 40 + 120 * t); n.raiz.rotation_euler = (.5 * math.sin(t * 2.2), math.radians(70) + .5 * t, math.radians(30) + 1.6 * t); w = math.sin(t * 24)
+    t0 = .18; q = max(0, t - t0); dur = d - t0 - .32; v = min(t, d - .34); k = min(1., q / dur) ** 1.7; z = -3.4 - (HO - 6.1) * k; n = E.n; n.en(me(.1, 1.1, k), me(.1, .1, k), z, 40 + 120 * v); n.raiz.rotation_euler = (.5 * math.sin(v * 2.2), math.radians(70) + .5 * v, math.radians(30) + 1.6 * v); w = math.sin(t * 24)
     n.pose(braI=(150 + 25 * w, 45), braD=(150 - 25 * w, 45), musI=(35 * w, 14), musD=(-35 * w, 14), cab=(-20, 0)); n.cara(susto=1, boca=1); E.terron.c.o.location = (0, 0, -2.6); E.terron.en(t * .9 + .1)
     foco(E.k3, (0, 0, 2), (0, 0, -9), 2600, (255, 246, 226), 7); foco(E.k1, (1.5, -2, -HO + 1), (0, 0, -HO + 6), 240, (190, 214, 255), 2.5); g = golpe(t, d - .30, .3); E.mira(Vector((.5, -.6, -HO + .7)) + temblor(t, .2 * g), (-.05, .1, 0), 15, 14 * t)
 
