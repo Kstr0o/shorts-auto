@@ -45,12 +45,13 @@ def come(E, t, d):
     E.guarda(E.pan); foco(E.k1, (14.2, .8, 2.4), (15.5, 3, 1.6), 90, SOL, 1.4); foco(E.k2, (17.6, 3.6, 2.8), (15.5, 3, 1.6), 120, CIE, 1.6); q = t / d; E.mira((15.35, me(.75, .95, q), 1.62), (15.5, 3., 1.62), 25, me(-3, 2, q))
 
 
-def p01(E): E.plano('dia', VER, ('s', 'b'))
+def p01(E): E.plano('dia', ('pan',), ('b',))
 def m01(E, t, d):
-    """El panadero le saca un corazon del pecho a Steve. Lo muerde, como una moneda."""
-    s, b = E.s, E.b; k = me(.30, 1., sal(t / .30)); g = golpe(t, .16, .35); e = en(t, 1.35, 1.6); z = en(t, 1.9, 2.1); puesto_(E, 1); s.en(15.5, 3.42 - .10 * sal(t / .3), 0, 90); s.pose(tor=(me(26, -14, sal(t / .35)) * (1 - .6 * e) + 10 * e, 0), cab=(me(-20, 16, en(t, .3, .55)) * (1 - e), 0), braI=(me(50, -36, sal(t / .3)) * (1 - e) + 52 * e, 20 * (1 - e) - 34 * e), braD=(me(50, -36, sal(t / .3)) * (1 - e) + 52 * e, 20 * (1 - e) - 34 * e), antI=(20 + 70 * e, 0), antD=(20 + 70 * e, 0)); s.cara(susto=1 - .3 * e, pena=.4 + .6 * e, boca=.9 * (1 - e))
-    P = PECHO.lerp(Vector((15.5, 4.66, 1.52)), k); P = P.lerp(Vector((15.5, 4.80, 1.60)), e); E.corazon(0, P + Vector((0, 0, .04 * math.sin(t * 5))), .74 - .16 * e + .2 * g, 0); E.trozos.s.o.location = PECHO; E.trozos.en(E.cam, t + .05)
-    tend(E, t, tor=(me(26, 8, en(t, .2, .8)), 0), cab=(me(-8, 10, e) - 8 * z, 0), braD=(me(84, 92, e), -8 * e), antD=(28 * e, 0), braI=(20, 8)); b.cara(enfado=.35, parp=.35 * e, boca=.5 * golpe(t, 1.65, .3)); luzdia(E); q = t / d; E.mira(Vector((me(19.0, 19.5, su(q * 1.2)), 4.2, 1.55)) + temblor(t, .06 * g), (15.5, me(4.16, 4.34, q), 1.42), 21, me(-4, 0, q))
+    """Con tus ojos: el panadero te saca un corazon del pecho y lo muerde, como una moneda."""
+    b = E.b; k = sal(t / .40); g = golpe(t, .04, .35); e = en(t, 1.25, 1.55); z = golpe(t, 1.65, .3); puesto_(E, 1); E.guarda(E.p1)
+    tend(E, t, tor=(me(36, 12, k), 0), cab=(me(-28, 2, k) + 4 * e, me(0, 7, k) * (1 - e)), braD=(me(116, 78, k) - 34 * e, me(-22, -14, k) - 26 * e), antD=(me(0, 46, k) + 22 * e, 0), braI=(26, 10)); b.cara(enfado=.4, parp=.35 * e, boca=.6 * z); bpy.context.view_layer.update()
+    P = b.manoD.matrix_world.translation + Vector((0, -.12, me(.12, .26, k))); E.corazon(0, P, (.60 + .08 * g + .03 * math.sin(t * 12)) * (.86 if t > 1.65 else 1), -90); m = t > 1.6; E.trozos.s.o.location = P + Vector((0, -.2, .1 if m else -.2)); E.trozos.en(E.cam, t - 1.65 if m else t + .05)
+    luzdia(E, k=.6); foco(E.k3, (15.1, 2.7, 2.5), (15.5, 4.8, 1.6), 25, SOL, 1.2); q = t / d; E.mira(Vector((15.5, me(3.25, 3.4, q), me(1.62, 1.66, q))) + temblor(t, .07 * g), (15.5, 5.0, me(1.33, 1.46, k)), 21, me(-5, 1, su(q * 1.4)))
 
 
 def p02(E): E.plano('dia', VER, ('b',))
