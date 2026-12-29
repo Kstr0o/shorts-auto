@@ -478,6 +478,8 @@ apartado **Senales de crecimiento** de cada canal:
 - **Destacados** (3x o mas la mediana de vistas): esta semana escribe **al menos 2 guiones del mismo estilo** que cada destacado
   (mismo nicho, mismo formato y estructura, titulo con la misma forma). Distinto tema, eso si: tambien pasan la originalidad.
 - **Terminos de busqueda**: lo que la gente escribio para encontrarnos; buenas pistas para temas y titulos.
+- **Fuga** (apartado "Donde se va la gente"): mira en "Fuga de los ultimos" que parte se repite mas en cada canal y, en la pasada de critico, repasa
+  esa parte en todos sus guiones nuevos (casi siempre, la segunda frase: que empeore, sin contexto).
 
 ## Lo que despega en el nicho (antes de elegir temas, desde el 24/11)
 
