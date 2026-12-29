@@ -23,9 +23,10 @@ CANAL = 'UCspSnXxecv1Scf2XjEGDgNg'
 estado = sys.argv[1]
 podcasts_config.cargar(estado)
 cred = Credentials(None, refresh_token=os.environ['YT_TOKEN_MINECRAFT'], client_id=os.environ['YT_CLIENT_ID'],
-                   client_secret=os.environ['YT_CLIENT_SECRET'], token_uri='https://oauth2.googleapis.com/token')
+                   client_secret=os.environ['YT_CLIENT_SECRET'], token_uri='https://oauth2.googleapis.com/token',
+                   scopes=podcasts_config.SCOPES)  # falla aqui si el permiso guardado no deja subir
 canal = build('youtube', 'v3', credentials=cred).channels().list(part='snippet', mine=True).execute()['items'][0]
-print('canal:', canal['snippet']['title'], '| permiso de subida:', podcasts_config.SCOPES[0] in (cred.granted_scopes or []))
+print('canal:', canal['snippet']['title'], '| permiso de subida:', podcasts_config.SCOPES[0] in cred.granted_scopes)
 if canal['id'] != CANAL:
     sys.exit('el permiso no es de Overworld Untold: no subo nada')
 
