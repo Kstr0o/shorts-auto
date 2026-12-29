@@ -25,7 +25,7 @@ def tiempos(voz=None):
 
 def cortes(T):
     """[(plano, primer fotograma, ultimo)]"""
-    ini = [0.] + [T[k][0] - .1 for k in FRASE_PLANO[1:]]; fin = ini[1:] + [T[-1][1] + 1.5]; return [('p%02d' % (k + 1), round(a * FPS), round(b * FPS)) for k, (a, b) in enumerate(zip(ini, fin))]
+    ini = [0.] + [T[k][0] - .1 for k in FRASE_PLANO[1:]]; fin = ini[1:] + [T[-1][1] + 1.7]; return [('p%02d' % (k + 1), round(a * FPS), round(b * FPS)) for k, (a, b) in enumerate(zip(ini, fin))]
 
 
 def su(x): x = max(0., min(1., x)); return x * x * (3 - 2 * x)
@@ -159,7 +159,7 @@ def m08(E, t, d):
     a = d * .36; k = en(t, a, a + .5); ambiente(E, 'noche', 'lava', k); z = me(-.6, .34, en(t, a, d)); E.lava_en(z, t, k, k); g = golpe(t, a, .7); E.grieta.c.o.location = (0, 0, -HO); E.grieta.en(t - a); E.hunde.s.o.location = (0, 0, -HO + .1); E.hunde.en(E.cam, t - a)
     antorcha(E, t, 1 - k); lunar(E, .8); n = E.n; su_ = en(t, a, a + .15); f = max(0, t - a - .15) * 15; av = en(t, a + .15, a + .95); n.en(me(-.8, -3.3, av), me(-.6, -1.1, av), -HO + max(0, .34 * en(t, d - .9, d)) + .28 * golpe(t, a, .5), me(38, 190, en(t, a + .1, a + .35)) - 150 * en(t, a + .85, a + 1.1)); w = math.sin(f) * (1 if av < 1 else 0)
     n.pose(musI=38 * w, musD=-38 * w, braI=(me(10, 130, su_) - 30 * w, 14), braD=(me(10, 130, su_) + 30 * w, 14), cab=(me(16 + 12 * en(t, .3, .6), -8, su_), 0)); n.cara(susto=max(su_, .5 * en(t, .3, .6)), boca=su_, pena=.4, mira=(0, -.8 * (1 - su_)))
-    E.punto.data.energy = 260 * k + (1 - k) * 60 * en(t, .25, a) * (1 + .5 * math.sin(t * 23) * math.sin(t * 9)); E.punto.data.color = lin((255, 120, 30)); E.punto.location = (.5, .5, -HO + 1.2); foco(E.k2, (-.2, -2.6, -HO + 3.2), (-1.9, -.8, -HO + .8), 170, (255, 206, 160), 1.5); s = temblor(t, .05 * en(t, .3, a) * (t < a) + .22 * g + .02 * k); q = t / d; E.mira(Vector((me(1.9, 1.5, q), me(1.9, 1.5, q), -HO + me(2.5, 3.1, q))) + s, Vector((-2.1, -.8, -HO + .75)) + s, 17, me(-3, 5, q))
+    E.punto.data.energy = 260 * k + (1 - k) * 60 * en(t, .25, a) * (1 + .5 * math.sin(t * 23) * math.sin(t * 9)); E.punto.data.color = lin((255, 120, 30)); E.punto.location = (.5, .5, -HO + 1.2); foco(E.k2, (-.2, -2.6, -HO + 3.2), (-1.6, -.8, -HO + .8), 330, (255, 206, 160), 1.5); foco(E.k1, (1.4, -.4, -HO + 1.6), (-.8, -.6, -HO + .9), 130 * (1 - k), (255, 214, 176), 1.2); s = temblor(t, .05 * en(t, .3, a) * (t < a) + .22 * g + .02 * k); q = t / d; E.mira(Vector((me(1.9, 1.5, q), me(1.9, 1.5, q), -HO + me(2.5, 3.1, q))) + s, Vector((-2.1, -.8, -HO + .75)) + s, 17, me(-3, 5, q))
 
 
 def p09(E): base(E, 'lava', ('corte', 'lava', 'estrellas', 'luna', 'nubes'), ('s', 'n'), range(6))
@@ -197,7 +197,7 @@ def p12(E): base(E, 'lava', ('suelo', 'lava', 'estrellas', 'luna'), ('s',), rang
 def m12(E, t, d):
     """La costilla vuela girando y se clava arriba del todo."""
     s = E.s; a = .40; b = a + .42; p, nn = camino(NF - 1); s.en(-4.75, -2.4, 0, -8); s.lleva('arco', hueso=t < a); r = golpe(t, a, .3); apunta(s, 14 - 12 * r, 1 if t < a else .2, cab=6); s.cara(enfado=.8, pena=.4 * en(t, b, b + .2)); E.tiro(NF - 1, t, b, (-4.05, -2.5, 1.35), b - a, 0); E.lava_en(1.6, t, 1., 1.)
-    foco(E.k1, (0, 0, -5), (3.5, -2.5, 0), 700, (255, 128, 44), 4.); foco(E.k2, (-1.2, .8, 3.2), (-4.6, -2.4, 1.3) if t < (a + b) / 2 else p, 260, (170, 200, 255), 1.4); g = golpe(t, b, .4); q = temblor(t, .06 * g); u = en(t, a + .04, b + .04); an = me(math.radians(208), math.radians(326), u); E.mira(Vector((me(-1.7, .9, u), me(-.9, -1.5, u), me(1.15, .55, u))) + q, Vector((me(-1.7, .9, u) + 4 * math.cos(an), me(-.9, -1.5, u) + 4 * math.sin(an), me(1.35, -.42, u))) + q, me(18, 27, u), 5 * math.sin(math.pi * u)); E.astro(E.luna, 205, 22)
+    foco(E.k1, (0, 0, -5), (3.5, -2.5, 0), 700, (255, 128, 44), 4.); foco(E.k2, (-1.2, .8, 3.2), (-4.6, -2.4, 1.3) if t < (a + b) / 2 else p, 260, (170, 200, 255), 1.4); g = golpe(t, b, .4); q = temblor(t, .06 * g); u = en(t, a + .04, b + .04); an = me(math.radians(208), math.radians(326), u); o = Vector((me(-1.7, .9, u), me(-.9, -1.5, u), me(1.15, .55, u))); o = o.lerp(p, .30 * en(t, b, d + .5)); E.mira(o + q, Vector((me(-1.7, .9, u) + 4 * math.cos(an), me(-.9, -1.5, u) + 4 * math.sin(an), me(1.35, -.42, u))) + q, me(18, 27, u), 5 * math.sin(math.pi * u)); E.astro(E.luna, 205, 22)
 
 
 def p13(E): base(E, 'lava', ('suelo', 'lava', 'isla', 'estrellas', 'luna'), ('n',), range(NF)); E.isla.location = (-3.9, -1.6, -HO + 1.0)
@@ -261,7 +261,7 @@ def m18(E, t, d):
     s.pose(braI=(me(20, 60, f) + 14 * w, 20), antI=(me(20, 70, f), 0, 20), braD=(me(20, 50, f) - 14 * w, 20), antD=(me(20, 80, f), 0, 20), tor=(me(4, 16, f), 6 * w), cab=(me(-4, 24, f) + 3 * w, 8 * w), musI=(6, 4), musD=(-6, 4)); s.cara(susto=.3 + .7 * f, pena=f)
     n.pose(braI=(14 + 50 * f, 10), braD=(14 + 20 * f, 10), cab=(-6, 44 * en(t, a + .1, a + .35))); n.cara(susto=.2 + .8 * f, boca=.7 * f, mira=(f, .4))
     E.fuego.location = s.raiz.location; E.fuego.scale = (max(.01, f), max(.01, f), max(.01, f) * 1.35); E.llama.en(t); E.humo.s.o.location = s.raiz.location; E.punto.location = s.raiz.location + Vector((.5, -.3, 1.3)); E.punto.data.energy = 130 * f * (1 + .2 * w); E.punto.data.color = lin((255, 140, 40))
-    foco(E.k1, (9.6, -2.6, 2.4), (5.6, 0, 1.2), 160 + 240 * k, (255, 206, 160), 2.4); q = t / d; E.mira((me(8.9, 8.4, q), me(-1.0, -.75, q), me(1.05, 1.2, q)), (5.5, .10, me(1.12, 1.22, q)), 21, 0); E.solp.hide_render = False; E.astro(E.solp, 178, 30)
+    foco(E.k1, (9.6, -2.6, 2.4), (5.6, 0, 1.2), 160 + 240 * k, (255, 206, 160), 2.4); q = t / d; E.mira((me(9.3, 8.8, q), me(-.95, -.60, q), me(1.05, 1.2, q)), (5.5, me(.06, .24, q), me(1.12, 1.22, q)), 20, 0); E.solp.hide_render = False; E.astro(E.solp, 178, 30)
 
 
 def p19(E): base(E, 'alba', ('suelo', 'nubes', 'fuego', 'cl'), ('n', 's'), range(NF))
