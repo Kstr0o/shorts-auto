@@ -1,6 +1,6 @@
 name: Estadisticas de los canales
 
-# Cada dia recoge vistas, retencion, publico y comentarios de los 4 canales y del de clips (si tiene YT_TOKEN_CLIPS)
+# Cada dia recoge vistas, retencion, publico y comentarios de todos los canales (sin permiso guardado, solo lo publico)
 # y los guarda en la rama `datos` (informe.md legible + historial.csv).
 on:
   schedule:
@@ -33,7 +33,17 @@ jobs:
           YT_TOKEN_YSI_ES: ${{ secrets.YT_TOKEN_YSI_ES }}
           YT_TOKEN_YSI_EN: ${{ secrets.YT_TOKEN_YSI_EN }}
           YT_TOKEN_CLIPS: ${{ secrets.YT_TOKEN_CLIPS }}
-        run: python3 motor/estadisticas.py ../datos
+        run: |
+          # ingenieria, Stud Town y Overworld Untold: permisos cifrados en la rama podcasts-nube (clipper/podcasts_config.py)
+          git fetch -q origin podcasts-nube && git worktree add --detach ../podcasts-nube origin/podcasts-nube || echo "sin podcasts-nube"
+          python3 - <<'EOF'
+          import runpy, sys
+          sys.path.insert(0, 'clipper')
+          import podcasts_config
+          podcasts_config.cargar('../podcasts-nube')
+          sys.argv = ['motor/estadisticas.py', '../datos']
+          runpy.run_path('motor/estadisticas.py', run_name='__main__')
+          EOF
       - name: Guardar en la rama datos
         run: |
           cd ../datos

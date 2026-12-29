@@ -39,11 +39,15 @@ from googleapiclient.discovery import build
 CANALES= {'TONI_ES': 'Historias Sin Blanca', 'TONI_EN': 'Broke Toons',
           'YSI_ES': 'El Laboratorio del Y Si', 'YSI_EN': 'The Mad Maybe Lab',
           'CLIPS': 'Daily Streamer Clips'}  # canal de clips: su token necesita los mismos permisos de lectura
-# canales del dashboard sin token de lectura: solo datos publicos (subs, videos, vistas, likes, comentarios) con YT_API_KEY
+# canales con el permiso cifrado en la rama podcasts-nube (clipper/podcasts_config.py). Mientras uno no lo tenga (o falle),
+# solo datos publicos (subs, videos, vistas, likes, comentarios) con YT_API_KEY
 PUBLICOS= {'ING_EN': ('A Deeper Look Into Engineering', 'UCt3X6K09eTAF8Z71EkYoKWw'),
            'ING_ES': ('Ingenieria a Fondo', 'UCRbF4VnfaxIaJoshVq5kUxg'),
            'ROBLOX': ('Stud Town Stories', 'UC8OTRR9qpOneJ6ztlU7_MnQ'),
+           'MINECRAFT': ('Overworld Untold', 'UCspSnXxecv1Scf2XjEGDgNg'),
            'PODCASTS': ('The Podcast Clipper', 'UCaiRwlehZq8ha3ZR1hMjsLg')}
+# nombre del token cuando no es YT_TOKEN_<canal>: el hueco PODCASTS es ahora el canal de ingenieria, y The Podcast Clipper no tiene
+TOKENS= {'ING_EN': 'PODCASTS', 'ING_ES': 'PODCASTS_ES', 'PODCASTS': None}
 NOMBRES= {**CANALES, **{k: n for k, (n, _) in PUBLICOS.items()}}
 OBJETIVO_PCT_VISTO= 80  # objetivo orientativo de % visto en Shorts (no es regla oficial de YouTube)
 METRICAS= 'views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,likes,comments,shares,subscribersGained'
@@ -56,13 +60,14 @@ REPORTE_ALCANCE= 'channel_reach_basic_a1'  # impresiones y CTR de miniaturas (Re
 # los comentarios publicos se leen con una clave de API (YT_API_KEY): los tokens no tienen permiso para ello
 LECTOR= build('youtube', 'v3', developerKey=os.environ['YT_API_KEY']) if os.environ.get('YT_API_KEY') else None
 RET_MAX= 15           # videos por canal (los mas vistos, con MIN_VISTAS o mas) a los que se pide la curva de retencion
+RET_NUEVOS= 10        # y ademas los ultimos publicados (con MIN_VISTAS o mas), para ver la fuga de lo nuevo
 RAIZ= os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(RAIZ, 'motor'))
 import ganchos  # noqa: E402  (formulas de gancho, sin IA)
 
 
 def credenciales(canal):
-    token= os.environ.get(f'YT_TOKEN_{canal}')
+    token= os.environ.get(f'YT_TOKEN_{TOKENS.get(canal, canal)}')
     if not token:
         return None
     return Credentials(None, refresh_token=token, client_id=os.environ['YT_CLIENT_ID'],
@@ -257,10 +262,24 @@ def analizar_curva(filas, dur):
             'vs_parecidos': round(sum(rel) / len(rel), 2) if rel else None}
 
 
+def fuga(a):
+    """En que parte del video cae la bajada mas brusca (29/12): primera frase, segunda frase, mitad o final."""
+    if not a['caidas']:
+        return 'ninguna'
+    seg= a['caidas'][0]['seg']
+    if seg > a['duracion'] - 3.5:
+        return 'final'
+    if seg < a['corte_gancho_s']:
+        return 'inicio'
+    return 'segunda frase' if seg < 10 else 'mitad'
+
+
 def retencion(ya, hoy, filas, videos, por_titulo):
-    """Curva de retencion por segundo de los videos mas vistos (>= MIN_VISTAS) y donde se va la gente."""
+    """Curva de retencion por segundo de los videos mas vistos y de los ultimos (>= MIN_VISTAS) y donde se va la gente."""
     out= {}
-    for f in [f for f in filas if f['views'] >= MIN_VISTAS][:RET_MAX]:
+    con_vistas= [f for f in filas if f['views'] >= MIN_VISTAS]
+    nuevos= sorted(con_vistas[RET_MAX:], key=lambda f: videos.get(f['video'], {}).get('publicado') or '', reverse=True)
+    for f in con_vistas[:RET_MAX] + nuevos[:RET_NUEVOS]:
         vid= f['video']
         v= videos.get(vid, {})
         dur= segundos(v.get('duracion'))
@@ -287,6 +306,7 @@ def retencion(ya, hoy, filas, videos, por_titulo):
             a['formula']= fm or ganchos.clasificar(primera)[0]
         else:
             a['formula']= ganchos.clasificar(v.get('titulo', ''))[0] + ' (titulo)'
+        a['fuga']= fuga(a)
         a['pct_visto']= f['averageViewPercentage']
         a['vistas']= f['views']
         out[vid]= a
@@ -430,14 +450,23 @@ def informe_md(hoy, todo):
                  'Pierde en el gancho = % del publico inicial que se va en los 3 primeros segundos (Short) o 30 (largo); '
                  'en Shorts, por debajo de 25 va bien. Caida = el momento con la bajada mas brusca y lo que sonaba ahi (aprox., '
                  'por palabras de cada escena). vs parecidos: 0,5 = igual que videos de la misma duracion en YouTube; mas es mejor.',
-                 '', '| video | dur | pierde en el gancho | mayor caida | final | vs parecidos | formula |', '|---|---|---|---|---|---|---|']
+                 'Fuga = en que parte cae esa bajada: inicio (3 primeros segundos), segunda frase (hasta el 10), mitad o final (ultimos 3,5 s). '
+                 'En el siguiente guion se arregla una sola: la que mas se repite en los ultimos.',
+                 '', '| video | publicado | dur | fuga | pierde en el gancho | mayor caida | final | vs parecidos | formula |', '|---|---|---|---|---|---|---|---|---|']
             for vid, a in sorted(ret.items(), key=lambda kv: -kv[1]['pierde_gancho_pct']):
                 tit= d['videos'].get(vid, {}).get('titulo', vid).replace('|', '/')[:50]
                 c= a['caidas'][0] if a['caidas'] else None
                 caida= (f'-{c["pierde_pct"]}% en el seg {c["seg"]:.0f}' + (f' ({c["se_decia"]})' if c.get('se_decia') else '')
                         if c else 'ninguna brusca').replace('|', '/')
-                l.append(f'| {tit} | {a["duracion"]} s | {a["pierde_gancho_pct"]}% | {caida} | {a["final_pct"]}% | '
+                l.append(f'| {tit} | {d["videos"].get(vid, {}).get("publicado", "")[:10]} | {a["duracion"]} s | {a["fuga"]} | {a["pierde_gancho_pct"]}% | {caida} | {a["final_pct"]}% | '
                          f'{a["vs_parecidos"] if a["vs_parecidos"] is not None else "?"} | {a["formula"]} |')
+            ult= sorted(ret, key=lambda v: d['videos'].get(v, {}).get('publicado') or '', reverse=True)[:10]
+            if ult:
+                cu= {}
+                for v in ult:
+                    cu[ret[v]['fuga']]= cu.get(ret[v]['fuga'], 0) + 1
+                l+= ['', f'Fuga de los ultimos {len(ult)} con curva: '
+                     + ', '.join(f'{k} {n}' for k, n in sorted(cu.items(), key=lambda x: -x[1]))]
             pf= por_formula(ret)
             if pf:
                 l+= ['', 'Por formula de gancho (menos perdida = mejor; con pocas muestras es solo una pista): '
@@ -513,27 +542,31 @@ def main(carpeta):
     todo= {}
     global POR_TITULO
     POR_TITULO= guiones()
-    for canal in CANALES:
+    for canal in NOMBRES:
+        canal_id= PUBLICOS[canal][1] if canal in PUBLICOS else None
         cred= credenciales(canal)
-        if not cred:
+        if cred:
+            try:
+                yt= build('youtube', 'v3', credentials=cred)
+                ya= build('youtubeAnalytics', 'v2', credentials=cred)
+                info, videos= videos_del_canal(yt)
+                if canal_id and info['id'] != canal_id:
+                    raise ValueError(f'el permiso es de otro canal ({info["id"]})')
+                todo[canal]= {'canal_id': info['id'], 'suscriptores': info['statistics'].get('subscriberCount'),
+                              'videos': videos, 'analitica': analitica(ya, hoy),
+                              'comentarios_nuevos': comentarios(yt, videos, desde),
+                              'comentarios_resumen': resumen_comentarios(yt, videos, info['id']),
+                              'alcance': alcance(cred)}
+                todo[canal]['senales']= senales(todo[canal])
+                filas= todo[canal]['analitica'].get('por_video')
+                todo[canal]['retencion']= retencion(ya, hoy, filas, videos, POR_TITULO) if isinstance(filas, list) else {}
+            except Exception as e:
+                todo[canal]= {'error': str(e)[:300]}
+            print(canal, 'ok' if 'error' not in todo[canal] else todo[canal]['error'])
+        else:
             print('sin token:', canal)
+        if not canal_id or 'error' not in todo.get(canal, {'error': ''}):
             continue
-        try:
-            yt= build('youtube', 'v3', credentials=cred)
-            ya= build('youtubeAnalytics', 'v2', credentials=cred)
-            info, videos= videos_del_canal(yt)
-            todo[canal]= {'canal_id': info['id'], 'suscriptores': info['statistics'].get('subscriberCount'),
-                          'videos': videos, 'analitica': analitica(ya, hoy),
-                          'comentarios_nuevos': comentarios(yt, videos, desde),
-                          'comentarios_resumen': resumen_comentarios(yt, videos, info['id']),
-                          'alcance': alcance(cred)}
-            todo[canal]['senales']= senales(todo[canal])
-            filas= todo[canal]['analitica'].get('por_video')
-            todo[canal]['retencion']= retencion(ya, hoy, filas, videos, POR_TITULO) if isinstance(filas, list) else {}
-        except Exception as e:
-            todo[canal]= {'error': str(e)[:300]}
-        print(canal, 'ok' if 'error' not in todo[canal] else todo[canal]['error'])
-    for canal, (_, canal_id) in PUBLICOS.items():
         if not LECTOR:
             print('sin YT_API_KEY:', canal)
             continue
@@ -545,7 +578,7 @@ def main(carpeta):
                           'comentarios_resumen': resumen_comentarios(LECTOR, videos, info['id'])}
         except Exception as e:
             todo[canal]= {'error': str(e)[:300]}
-        print(canal, 'ok' if 'error' not in todo[canal] else todo[canal]['error'])
+        print(canal, '(publico)', 'ok' if 'error' not in todo[canal] else todo[canal]['error'])
     json.dump(todo, open(f'{carpeta}/{hoy}/datos.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     open(f'{carpeta}/{hoy}/informe.md', 'w', encoding='utf-8').write(informe_md(hoy, todo))
     # impresiones por video y dia en un csv aparte (historial.csv mantiene sus columnas)
