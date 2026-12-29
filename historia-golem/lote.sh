@@ -7,7 +7,8 @@ copia() {   # historia: motor + lo suyo, todo en la misma carpeta
   [ "$1" = caso ] && cp "$R/historia-esqueleto/pozo.py" "$D/"
   cp "$R/historia-$1"/*.py "$D/"; }
 if [ "$paso" = voces ]; then
-  for h in "$@"; do copia $h; [ -f "$D/voz/tiempos.json" ] || bash "$D/voz.sh"; echo "== $h"; tail -n 2 "$D/tomas.log"; cat "$D/monta.log"; done
+  for h in "$@"; do copia $h; [ -f "$D/voz/tiempos.json" ] || { bash "$D/voz.sh" tomas; bash "$D/voz.sh" resto & }; done; wait
+  for h in "$@"; do D="$CL/short-$h"; echo "== $h"; tail -n 2 "$D/tomas.log"; cat "$D/monta.log"; done
 else
   for h in "$@"; do copia $h; done
   tira() { for h in $HS; do D="$CL/short-$h"; n=$(grep -cE '^def p[0-9]+\(' "$D/planos.py"); L=""; for k in $(seq $1 2 $n); do L="$L p$(printf %02d $k)"; done; bash "$D/lanza.sh" 128 "$L" $2; done; }
