@@ -118,7 +118,7 @@ def m12(E, t, d):
     foco(E.k1, (8.4, 3.8, 2.6), (6., 1.9, 1.), 110, HIE, 1.); foco(E.k2, (3.6, -3., 4.4), (6.2, -.4, 2.), 260, FRIO, 1.4); E.mira((me(9.0, 9.4, q), me(2.9, 3.1, q), me(.7, .85, q)), (me(5.8, 6.5, q), me(1.45, 1.1, q), me(1.35, 1.3, q)), 20, me(4, -3, q))
 
 
-def p13(E): E.sala(('s', 'w'), CB, 1)
+def p13(E): E.sala(('s', 'w'), CB, 1); E.mano[0].rotation_euler = (0, 0, math.pi / 2)
 def m13(E, t, d):
     """Cara con cara: la cabeza del Warden baja hasta un palmo de Steve."""
     E.lampa(t); k = en(t, .15, d * .6); s = E.s; s.en(7.25 + .006 * math.sin(t * 43), 1.7, 0, 0); s.agachado(1, braI=(64, -34), antI=(100, -24), braD=(30, 6), antD=(30, 0), cab=(-20, me(0, -12, k))); s.cara(susto=1, pena=1, mira=-1, parp=parpadeo(t, d * .8)); quieto(E, t, 6.35, .05, me(20, 48, k), tor=(me(6, 46, k), 0), cab=(me(0, 20, k), 0, 5 * math.sin(t * 5)), braI=(me(8, 52, k), 26), braD=(me(8, 52, k), 10), antI=30, antD=30); E.w.antenas(12 * math.sin(t * 40) * k); E.corazon(t, 88)
@@ -168,7 +168,7 @@ def p19(E): E.sala(('s', 'w'), CB); E.pan.hide_render = False; E.pan.scale = (.7
 def m19(E, t, d):
     """Mastica; el ruido llega al sensor; la puerta se abre detras y la cabeza del Warden asoma por encima de Steve."""
     a = de(E, 'p19', 18, True) - .12; on = t >= a; E.activa(on); E.lampa(t, 1., me(1.3, .7, en(t, a, a + .3))); s = E.s; s.en(10.66, .5, 0, 0); m = t < a - .2; f = abs(math.sin(t * 11)) * m; k = en(t, a + .30, a + .42); r = en(t, a, a + .16)
-    s.pose(musI=(82, 6), musD=(82, 6), panI=-10, panD=-10, braI=(14 + 30 * r * (1 - k), 8), braD=(52 + 4 * f, -30), antD=(72 - 26 * k, 0), tor=(-8 - 9 * r * (1 - k), 0), cab=(2 + 6 * f + 4 * k, 0), alto=-9.4); s.cara(parp=.55 * (1 - r), boca=.8 * f, susto=r, pena=k, mira=0); E.migas.s.o.location = (11.15, .45, 1.0); E.migas.en(E.cam, t % .55 if m else -1); E.ondas((10.9, .5), t % .95 if m else 9, 3, 2.2, .05)
+    s.pose(musI=(82, 6), musD=(82, 6), panI=-10, panD=-10, braI=(14, me(8, -9, r)), braD=(52 + 4 * f, -30), antD=(72 - 26 * k, 0), tor=(-8 - 9 * r * (1 - k), 0), cab=(2 + 6 * f + 4 * k, 0), alto=-9.4); s.cara(parp=.55 * (1 - r), boca=.8 * f, susto=r, pena=k, mira=0); E.migas.s.o.location = (11.15, .45, 1.0); E.migas.en(E.cam, t % .55 if m else -1); E.ondas((10.9, .5), t % .95 if m else 9, 3, 2.2, .05)
     b = en(t, a + .12, a + .70); quieto(E, t, me(5.2, 7.75, b), .5, 0, tor=(me(12, 74, b), 0), cab=(me(0, -62 + 5 * math.sin(t * 3), b), 0, 9 * math.sin(t * 2.6) * b), braI=(me(10, 78, b), 4), braD=(me(10, 78, b), 4), antI=10, antD=10); E.corazon(t, 90 + 60 * on); foco(E.k1, (12.6, -.8, 1.9), (10.9, .5, 1.), 40, TIB, .8); foco(E.k2, (11.6, 1.1, 2.7), (9.7, .5, 1.7), 90 * r, HIE, .5); foco(E.k4, (7.6, 2.2, 3.), (9., .5, 1.8), 200 * r, CIAN, .8)
     q = t / d; z = su((t - a - .15) / .8); E.mira(Vector((me(12.8, 12.9, z), me(.35, .5, z), me(.95, 1.62, z))) + temblor(t, .04 * golpe(t, a, .3) + .012 * on), (10.4, .5, me(.92, 1.30, z)), me(23, 22, z), me(3, -3, z))
 
