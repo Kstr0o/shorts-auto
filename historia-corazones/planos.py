@@ -69,8 +69,8 @@ def p04(E): E.plano('dia', (), ('s',)); E.k = 0
 def m04(E, t, d):
     """Diez corazones, uno a uno, encima de su cabeza."""
     s = E.s; s.en(10.6, -.1, 0, 0); n = min(10, int(max(0, t - .1) / .075) + 1); s.pose(cab=(-26 + 6 * golpe(t, .1 + .075 * (n - 1), .1), -22 + 4.4 * n), braI=(8, 5), braD=(70, 10), antD=(44, 0)); s.cara(susto=.25)
-    for j in range(10): u = (t - .1 - .075 * j) / .16; E.corazon(j, (10.75, -.1 + .72 - .36 * (j % 5), 2.80 - .37 * (j // 5) + .03 * math.sin(t * 5 + j)), .42 * (1 + .5 * golpe(u, 0, 1.)) * sal(u) if u > 0 else 0, 0)
-    foco(E.k1, (13.2, -1.8, 2.6), (10.6, 0, 1.6), 140, SOL, 1.6); q = t / d; E.mira((me(14.0, 13.5, q), -.1, 1.55), (10.6, 0, me(1.9, 1.95, q)), 23, me(3, -2, q))
+    for j in range(10): u = (t - .1 - .075 * j) / .16; E.corazon(j, (10.75, -.1 + .66 - .33 * (j % 5), 2.80 - .37 * (j // 5) + .03 * math.sin(t * 5 + j)), .42 * (1 + .5 * golpe(u, 0, 1.)) * sal(u) if u > 0 else 0, 0)
+    foco(E.k1, (13.2, -1.8, 2.6), (10.6, 0, 1.6), 140, SOL, 1.6); q = t / d; E.mira((me(14.0, 13.5, q), -.1, 1.55), (10.6, -.1, me(1.9, 1.95, q)), 23, me(3, -2, q))
 
 
 def p05(E): E.plano('dia', CASA, ('v',)); tinte(E.v)
