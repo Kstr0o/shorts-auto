@@ -60,11 +60,19 @@
  "promesa": "By the end of this, you'll know who was really talking, and why your phone was the only one that stayed silent.",
  "originalidad": "The voice that called the whole world was only an operator, carrying every message people never dared to send.",
  "gancho": {
-  "formula": "a-ti",
-  "nota": 0,
+  "formula": "te-esta-pasando",
+  "porque": "Todo el planeta contra una sola persona, y con reloj: tres minutos. La segunda frase no aclara si hay que pararlo o dejarlo sonar, y eso obliga a quedarse.",
   "descartados": [
    "Eight billion people heard your voice last night. You were asleep.",
-   "One outgoing call: everyone."
+   "One outgoing call: everyone.",
+   "At 4:12 this morning every phone on Earth rang, and it was you.",
+   "You're the only person alive whose phone didn't ring.",
+   "The whole planet has a voicemail from you, and you don't remember leaving it.",
+   "The president is on the sidewalk outside your building, and he wants to know what you said.",
+   "Everybody on Earth knows your voice, and nobody knows why.",
+   "You've got one missed call. The rest of the world has eleven seconds of you.",
+   "Your mom, your boss and the Pope got the same phone call last night. From you.",
+   "It's 4:09, and in three minutes your phone is going to call everybody."
   ]
  },
  "escenas": [
@@ -1897,7 +1905,7 @@
    "hora": "madrugada",
    "animo": "triste",
    "dia": 9,
-   "texto": "I was one of the eight people who heard nothing, says Ana. Did you know that? Everybody got a message. And I got eleven seconds of you, breathing.",
+   "texto": "I was one of the eight people who heard nothing, says Ana. Everybody on Earth got a message. And I got eleven seconds of you, breathing.",
    "quien": [
     {
      "id": "ANA",

@@ -23,7 +23,7 @@ MUERTAS = re.compile(
 PIDE = re.compile(r"\b(vota|s[ií]gueme|suscr[ií]bete|comenta|m[aá]ndaselo|follow|subscribe|vote|comment|part (two|2))\b", re.I)
 # palabras del guion entero (duraciones de "UNA FORMULA POR CANAL" del README, con el ritmo real de cada voz)
 LARGO = {'ysi_es_larga': (220, 265), 'ysi_en_larga': (270, 400), 'ysi_es_corta': (90, 140), 'ysi_en_corta': (90, 140),
-         'ep': (75, 125), 'his': (220, 290)}
+         'ep': (75, 125), 'his': (220, 290), 'his_largo': (1400, 1750)}
 
 
 def leer(ruta):
@@ -32,7 +32,7 @@ def leer(ruta):
     gid = os.path.splitext(os.path.basename(ruta))[0]
     idi = (d.get('idiomas') or [d.get('idioma', 'en')])[0]
     fr = [e['texto'].get(idi, '') if isinstance(e['texto'], dict) else e['texto'] for e in d['escenas']]
-    clase = 'ep' if gid.startswith('ep') else 'his' if gid.startswith('his') else f'ysi_{idi}_{d.get("formula", "corta")}'
+    clase = 'ep' if gid.startswith('ep') else ('his' if '_s' in gid else 'his_largo') if gid.startswith('his') else f'ysi_{idi}_{d.get("formula", "corta")}'
     return gid, clase, idi, [f.strip() for f in fr if f.strip()], d
 
 

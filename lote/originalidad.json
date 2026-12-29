@@ -27221,25 +27221,22 @@
  "ep111": {
   "id": "ep111",
   "fecha": "2026-12-29",
-  "titulo": "The Tooth Fairy Hired Him. His Knees Crack (Day 90) 🦷",
+  "titulo": "Tooth Fairy for One Night. The Kid Negotiates (Day 90) 🦷",
   "angulo": "the kid wakes up and negotiates the price of the tooth",
   "propios": [],
-  "fuera": {
-   "en": null
-  },
+  "fuera": {},
   "motivos": [
-   "busqueda en fallo: <HttpError 429 when requesting https://youtube.googleapis.com/youtube/v3/search?part=snippet&q=tooth+fairy+assistant+ani",
    "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
   ],
   "veredicto": "unico",
   "parcial": true,
   "firma": [
    "90",
-   "crack",
    "fairy",
-   "him",
-   "hired",
-   "kne",
+   "kid",
+   "negotiat",
+   "night",
+   "one",
    "tooth"
   ]
  },
@@ -28725,6 +28722,399 @@
    "floor",
    "one",
    "operator"
+  ]
+ },
+ "ep115": {
+  "id": "ep115",
+  "fecha": "2026-12-29",
+  "titulo": "The Thief Asked the Guard to Hold the Ladder (Day 94) 🪜",
+  "angulo": "a night guard helps the thief because he is polite",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "94",
+   "asked",
+   "guard",
+   "hold",
+   "ladder",
+   "thief"
+  ]
+ },
+ "ep116": {
+  "id": "ep116",
+  "fecha": "2026-12-29",
+  "titulo": "Driving Instructor With No License (Day 95) 🚗",
+  "angulo": "the student knows how to drive and the teacher takes notes",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "95",
+   "driving",
+   "instructor",
+   "license"
+  ]
+ },
+ "ep117": {
+  "id": "ep117",
+  "fecha": "2026-12-29",
+  "titulo": "The Angry Customer Sits One Desk Away (Day 96) 🎧",
+  "angulo": "he plays every department of the call center himself",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "96",
+   "angry",
+   "away",
+   "customer",
+   "desk",
+   "one",
+   "sit"
+  ]
+ },
+ "ep118": {
+  "id": "ep118",
+  "fecha": "2026-12-29",
+  "titulo": "His Client Won't Stop Confessing (Day 97) ⚖️",
+  "angulo": "a lawyer whose client keeps confessing",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "97",
+   "client",
+   "confessing",
+   "stop",
+   "won"
+  ]
+ },
+ "ep119": {
+  "id": "ep119",
+  "fecha": "2026-12-29",
+  "titulo": "Rent-a-Friend. His First Customer Is His Landlord (Day 98) 🤝",
+  "angulo": "the man he hides from pays him to be his friend",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "98",
+   "customer",
+   "first",
+   "friend",
+   "landlord",
+   "rent"
+  ]
+ },
+ "ysi318": {
+  "id": "ysi318",
+  "fecha": "2026-12-29",
+  "titulo": {
+   "es": "¿Por qué se te pone el ojo morado si te diste en la frente? 👁️",
+   "en": "Why do you get a black eye when you hit your forehead?"
+  },
+  "angulo": "la sangre del chichón baja dos días después hasta el párpado",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "black",
+   "diste",
+   "eye",
+   "forehead",
+   "frente",
+   "get",
+   "hit",
+   "morado",
+   "ojo",
+   "pone"
+  ]
+ },
+ "ysi319": {
+  "id": "ysi319",
+  "fecha": "2026-12-29",
+  "titulo": {
+   "es": "Lo que todos creen mal sobre los dientes de leche 🦷",
+   "en": "What everyone gets wrong about baby teeth"
+  },
+  "angulo": "la raíz sí existía: tu cuerpo se la come antes de que se caiga",
+  "propios": [
+   {
+    "video": "ysi324",
+    "titulo": "Lo que todos creen mal sobre la picadura de un mosquito 🦟",
+    "parecido": 0.5
+   }
+  ],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "baby",
+   "creen",
+   "dient",
+   "everyone",
+   "get",
+   "leche",
+   "mal",
+   "teeth",
+   "wrong"
+  ]
+ },
+ "ysi320": {
+  "id": "ysi320",
+  "fecha": "2026-12-29",
+  "titulo": {
+   "es": "¿Qué pasa si te aguantas un pedo todo el día? 💨",
+   "en": "What happens if you hold in a fart all day?"
+  },
+  "angulo": "parte del gas pasa a la sangre y sale por la boca",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "aguanta",
+   "all",
+   "fart",
+   "happen",
+   "hold",
+   "pasa",
+   "pedo"
+  ]
+ },
+ "ysi321": {
+  "id": "ysi321",
+  "fecha": "2026-12-29",
+  "titulo": {
+   "es": "¿Qué pasa si un anillo no te sale del dedo? 💍",
+   "en": "What happens if a ring gets stuck on your finger?"
+  },
+  "angulo": "cada tirón hincha más el dedo; sale con un hilo",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "anillo",
+   "dedo",
+   "finger",
+   "get",
+   "happen",
+   "pasa",
+   "ring",
+   "sale",
+   "stuck"
+  ]
+ },
+ "ysi322": {
+  "id": "ysi322",
+  "fecha": "2026-12-29",
+  "titulo": {
+   "es": "Pasa algo raro en tu boca justo antes de vomitar 🤢",
+   "en": "Something weird happens in your mouth right before you throw up"
+  },
+  "angulo": "la saliva es un escudo para los dientes",
+  "propios": [
+   {
+    "video": "ysi326",
+    "titulo": "¿Qué pasa si te ríes con la boca llena? 😂",
+    "parecido": 0.4
+   }
+  ],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "ant",
+   "before",
+   "boca",
+   "happen",
+   "justo",
+   "mouth",
+   "pasa",
+   "raro",
+   "right",
+   "something",
+   "throw",
+   "vomitar",
+   "weird"
+  ]
+ },
+ "ysi323": {
+  "id": "ysi323",
+  "fecha": "2026-12-29",
+  "titulo": {
+   "es": "¿Por qué el picante siempre quema dos veces? 🌶️",
+   "en": "Why does spicy food always burn twice?"
+  },
+  "angulo": "el mismo sensor está en la boca y en la salida",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "alway",
+   "burn",
+   "dos",
+   "food",
+   "picante",
+   "quema",
+   "siempre",
+   "spicy",
+   "twice",
+   "vec"
+  ]
+ },
+ "ysi324": {
+  "id": "ysi324",
+  "fecha": "2026-12-29",
+  "titulo": {
+   "es": "Lo que todos creen mal sobre la picadura de un mosquito 🦟",
+   "en": "What everyone gets wrong about mosquito bites"
+  },
+  "angulo": "la roncha la fabricas tú cuando el mosquito ya se ha ido",
+  "propios": [
+   {
+    "video": "ysi319",
+    "titulo": "Lo que todos creen mal sobre los dientes de leche 🦷",
+    "parecido": 0.5
+   }
+  ],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "bit",
+   "creen",
+   "everyone",
+   "get",
+   "mal",
+   "mosquito",
+   "picadura",
+   "wrong"
+  ]
+ },
+ "ysi342": {
+  "id": "ysi342",
+  "fecha": "2026-12-29",
+  "titulo": {
+   "es": "¿Cómo sabe el semáforo que estás esperando?",
+   "en": "How a Red Light Knows You're Waiting 🚦"
+  },
+  "angulo": "a wire under the road that feels metal",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "esperando",
+   "esta",
+   "know",
+   "light",
+   "red",
+   "sabe",
+   "semaforo",
+   "waiting"
+  ]
+ },
+ "ysi343": {
+  "id": "ysi343",
+  "fecha": "2026-12-29",
+  "titulo": {
+   "es": "¿Cómo sabe la mesa de billar cuál es la bola blanca?",
+   "en": "How a Pool Table Knows the White Ball 🎱"
+  },
+  "angulo": "the cue ball is slightly bigger or magnetic",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "ball",
+   "billar",
+   "blanca",
+   "bola",
+   "know",
+   "mesa",
+   "pool",
+   "sabe",
+   "table",
+   "white"
+  ]
+ },
+ "ysi344": {
+  "id": "ysi344",
+  "fecha": "2026-12-29",
+  "titulo": {
+   "es": "¿Por qué no puedes abrir un tapón a prueba de niños?",
+   "en": "Why You Can't Open a Childproof Cap 💊"
+  },
+  "angulo": "two caps in one, and a toddler against grandpa",
+  "propios": [],
+  "fuera": {},
+  "motivos": [
+   "solo comprobado contra nuestros videos: la busqueda en YouTube fallo (pasa igual, revisar a mano si se puede)"
+  ],
+  "veredicto": "unico",
+  "parcial": true,
+  "firma": [
+   "abrir",
+   "cap",
+   "childproof",
+   "nino",
+   "open",
+   "prueba",
+   "pued",
+   "tapon"
   ]
  }
 }

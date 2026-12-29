@@ -290,7 +290,7 @@
 >   compara titulos: antes de escribir, busca tambien el MECANISMO en `episodios/*.json`, en los dos idiomas).
 >   Quemados (propuestos y no escritos, no reusar): ysi242-250, 252-267, 269, 271, 272, 274, 276, 277, 281, 284, 286, 287,
 >   289, 290, 295, 296, 300, 305, 307, 309, 310, 312, 313, 316, 317.
->   Siguiente id libre: **ysi318**. La prueba `"prueba": "lista"` va en ysi268 (ES) y ysi301 (EN), lote del 22/12 (casillas: `lista()` en `labmotor/base.py`).
+>   Escritos el 29/12 y en cola: ysi318-329 (ES), ysi333-344 (EN), ep110-119. Siguiente id libre: **ysi346**, **ep120** (dia 99, Toni empieza en +$688) e **his040** (ysi330-332 y ysi345 propuestos y no escritos, no reusar). La prueba `"prueba": "lista"` va en ysi268 (ES) y ysi301 (EN), lote del 22/12 (casillas: `lista()` en `labmotor/base.py`).
 >
 > **Y si (Laboratorio y Mad Maybe Lab):**
 > - Cada escena lleva `"dibujo"`: una linea con lo que se ve ("El prota apoya la mano en la sarten y luego se mira la ampolla").

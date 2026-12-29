@@ -138,8 +138,14 @@ etiquetas, símbolos, clima y transiciones son los de siempre. Va unas 10 veces 
 
 Sitios con versión plana: `dormitorio`, `salon`, `cocina`, `calle`, `hospital`, `cafeteria`, `oficina`, `puente`, `pasillo`,
 `interrogatorio`, `azotea`, `sotano`, `metro`, `biblioteca`, `tienda`, `aeropuerto`, `parque`, `fiesta`, `callejon`, `coche`,
-`ascensor`, `laboratorio`, `campamento`, `clase`, `bano`, `gimnasio`, `ciudad`. Otro sitio da error al validar. No admite decorados
+`ascensor`, `laboratorio`, `campamento`, `clase`, `bano`, `gimnasio`, `ciudad`, `pasillo_casa`. Otro sitio da error al validar. No admite decorados
 propios (`<id>.js`) ni `tropas`. Norma: nada (símbolos, etiquetas, cascos, manos) tapa caras ni cuerpos; revisar de cerca antes de entregar.
+Los Shorts verticales (`his037_s*`, `his038_s*`) tambien van en plano. Para lo que cuentan (29/12):
+- Opciones de sitio: `pasillo_casa` (`fotos` 0-5 en la pared con `foto_pose`, `foto_cara` y `foto_objeto` de la abuela, `vuelta` = foto de
+  espaldas, `rota`, `escalones` = escalera mas larga), `dormitorio` (`pared` = color, `cuna`), `cocina` (`mesa=no`).
+- Una camara con `fijo: true` encuadra siempre lo mismo (fotos, cristal, espejo, escalera) y no sigue a los personajes.
+- Personajes: `sombra: true` (solo la silueta), `reflejo: true` (dentro del espejo o del cristal), `piel` (color de la cara). Objetos nuevos:
+  `vigila` (vigilabebes), `bebe`, `venda`.
 Un sitio nuevo se añade en `plano/sitios.js` con `fondo`, `delante` (lo que tapa a los personajes, como una mesa), `marcas` y `camaras`.
 
 ## Luz, clima y animaciones encima (6/12, formato de series de HSB)
