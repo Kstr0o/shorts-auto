@@ -78,3 +78,44 @@ class Cerdo(Ser):
         s.j['tor'] = vacio(nombre + 'tor', s.cad); c = pieza(nombre + 'cu', [(28, 8, -5, -10, -7, 10, 16, 8)], M, (0, -7, 2), s.j['tor']); c.rotation_euler.y = math.pi / 2; pz('cab', [(0, 0, -4, -4, -8, 8, 8, 8), (16, 16, -2, 0, -9, 4, 3, 1)], (0, -6, -6), s.j['tor'])
         for k, (x, z) in enumerate(((-3, 7), (3, 7), (-3, -5), (3, -5))): pz('p%d' % k, [(0, 16, -2, 0, -2, 4, 6, 4)], (x, 0, z), s.cad)
     def cara(s, **k): pass
+
+
+class Jugador(Humano):
+    """Steve: el cuerpo del jugador con ojos y cejas que se mueven."""
+    def __init__(s, nombre='steve', tex='entity/player/wide/steve'):
+        s.iris = None; super().__init__(nombre, tex, ojo=(250, 250, 250), ceja=(40, 26, 12)); iv = mc.liso(nombre + 'iris', (74, 54, 138), .5, .1); pa = mc.liso(nombre + 'parp', (178, 128, 100), .85); cab = s.j['cab']
+        s.iris = [placa(nombre + 'iris%d' % k, 1, 1, iv, cab, (4 * Q, 0, 0), .2) for k in (0, 1)]; s.par = [placa(nombre + 'par%d' % k, 2.1, 1, pa, cab, (4 * Q, 0, 0), .3) for k in (0, 1)]; s.cara()
+    def cara(s, susto=0., pena=0., enfado=0., parp=0., boca=0., mira=0.):
+        super().cara(susto=susto, pena=pena, enfado=enfado, boca=boca)
+        if not s.iris: return
+        for k, c in ((0, 2), (1, 6)):
+            al = 1 + .9 * susto; zc = (3.5 + .2 * susto) * Q; d = .5 if k == 0 else -.5; s.iris[k].location = (4 * Q, (c - 4 + max(-.5, min(.5, d * (1 - min(1, abs(mira))) + mira * .5))) * Q, zc); s.iris[k].scale.z = min(al, 1.35)
+            s.par[k].scale.z = max(.02, parp * (al + .1)); s.par[k].location = (4 * Q, (c - 4) * Q, zc + (al / 2 - parp * al / 2) * Q); s.par[k].hide_render = parp < .04
+    def agachado(s, k=1., **p):
+        """Postura de ir en silencio (mayusculas del juego): tronco adelante, piernas flexionadas."""
+        d = dict(tor=(28 * k, 0), cab=(-24 * k, 0), musI=(14 * k, 2), musD=(14 * k, 2), panI=-20 * k, panD=-20 * k, alto=-1.6 * k); d.update(p); s.pose(**d)
+
+
+class Warden(Ser):
+    """Medidas y texturas del juego (128x128). late(k): brillo del corazon; antenas(g): giro de las antenas."""
+    miembros = ('braI', 'braD', 'antI', 'antD', 'musI', 'musD')
+    def __init__(s, nombre='warden'):
+        t = 'entity/warden/warden'; m = mc.material(t, nombre=nombre, rug=.75); s.m = m; W = dict(tw=128, th=128); s.raiz = vacio(nombre); s.alto = 21 * Q; s.cad = vacio(nombre + 'cad', s.raiz, (0, 0, s.alto)); s.j = {}; M = [m]
+        a = m.node_tree; p = a.nodes['P']; suma = None
+        for n, tex in (('bio', t + '_bioluminescent_layer'), ('cor', t + '_heart'), ('pun', t + '_pulsating_spots_1')):
+            i = a.nodes.new('ShaderNodeTexImage'); i.image = mc.imagen('warden_' + n, mc.pixeles(tex)); i.interpolation = 'Closest'; v = a.nodes.new('ShaderNodeValue'); v.name = n; v.outputs[0].default_value = 1.
+            q = a.nodes.new('ShaderNodeMath'); q.operation = 'MULTIPLY'; a.links.new(i.outputs[1], q.inputs[0]); a.links.new(v.outputs[0], q.inputs[1]); e = a.nodes.new('ShaderNodeVectorMath'); e.operation = 'SCALE'; a.links.new(i.outputs[0], e.inputs[0]); a.links.new(q.outputs[0], e.inputs['Scale'])
+            if suma is None: suma = e
+            else: r = a.nodes.new('ShaderNodeVectorMath'); r.operation = 'ADD'; a.links.new(suma.outputs[0], r.inputs[0]); a.links.new(e.outputs[0], r.inputs[1]); suma = r
+        a.links.new(suma.outputs[0], p.inputs['Emission Color']); [a.links.remove(l) for l in list(p.inputs['Emission Strength'].links)]; p.inputs['Emission Strength'].default_value = 1.
+        def pz(n, cj, piv, padre): o = pieza(nombre + n, cj, M, piv, padre, **W); s.j[n] = o; return o
+        tor = pz('tor', [(0, 0, -9, -13, -4, 18, 21, 11)], (0, 0, 0), s.cad); s.cos = [pz('cosD', [(90, 11, -2, -11, -.1, 9, 21, 0)], (-7, -2, -4), tor), pz('cosI', [(90, 11, -7, -11, -.1, 9, 21, 0, {'espejo': True})], (7, -2, -4), tor)]
+        cab = pz('cab', [(0, 32, -8, -16, -5, 16, 16, 10)], (0, -13, 0), tor); s.ant = [pz('tenD', [(52, 32, -16, -13, 0, 16, 16, 0)], (-8, -12, 0), cab), pz('tenI', [(58, 0, 0, -13, 0, 16, 16, 0)], (8, -12, 0), cab)]
+        for n, sg, u, v in (('D', -1, 44, 50), ('I', 1, 0, 58)): b = pz('bra' + n, [(u, v, -4, 0, -4, 8, 28, 8, {'corte': (0, 14)})], (13 * sg, -13, 1), tor); pz('ant' + n, [(u, v, -4, -14, -4, 8, 28, 8, {'corte': (14, 28), 'inf': -.04})], (0, 14, 0), b)
+        pz('musD', [(76, 48, -3.1, 0, -3, 6, 13, 6)], (-5.9, 8, 0), s.cad); pz('musI', [(76, 76, -2.9, 0, -3, 6, 13, 6)], (5.9, 8, 0), s.cad); s.late(0)
+    def cara(s, **k): pass
+    def late(s, k, pun=.6): n = s.m.node_tree.nodes; n['cor'].outputs[0].default_value = 6 * k; n['bio'].outputs[0].default_value = 1.6 + 1.2 * k; n['pun'].outputs[0].default_value = 3 * pun
+    def antenas(s, g):
+        for o, sg in zip(s.ant, (-1, 1)): o.rotation_euler = (0, 0, math.radians(g * sg))
+    def costillas(s, g):
+        for o, sg in zip(s.cos, (-1, 1)): o.rotation_euler = (0, 0, math.radians(g * sg))

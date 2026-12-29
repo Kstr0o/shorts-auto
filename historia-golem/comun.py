@@ -110,6 +110,17 @@ def item(nombre, tex, padre, esc=1.3, centro=(4.5, 5.), ang=45, emis=None):
 def bloque(nombre, noms, padre=None, loc=(0, 0, 0)):
     """Objeto suelto hecho de bloques: {(x, y, z): (nombre, propiedades)}."""
     m = mc.Mundo(); m.b = dict(noms); o = m.malla(nombre, padre=padre); o.location = loc; return o
+LETRAS = None
+def letras(nombre, texto, px, rgb, padre, emis=0.):
+    """Texto con la letra del juego hecho de pixeles, centrado, mirando a +x."""
+    global LETRAS
+    if LETRAS is None: LETRAS = mc.pixeles('font/ascii')[..., 3] > 100
+    C, x = [], 0
+    for c in texto:
+        k = ord(c); g = LETRAS[k // 16 * 8:k // 16 * 8 + 8, k % 16 * 8:k % 16 * 8 + 8]; w = 3 if c == ' ' else np.where(g.any(0))[0][-1] + 1; C += [(x + i, j) for j in range(8) for i in range(w) if g[j, i]]; x += w + 1
+    V, F = [], []
+    for i, j in C: k = len(V); a, b = (i - x / 2) * px, (4 - j) * px; V += [(0, a, b), (0, a, b - px), (0, a + px, b - px), (0, a + px, b)]; F.append((k, k + 1, k + 2, k + 3))
+    me = bpy.data.meshes.new(nombre); me.from_pydata(V, [], F); me.materials.append(mc.liso(nombre, rgb, .9, emis)); o = bpy.data.objects.new(nombre, me); bpy.context.scene.collection.objects.link(o); o.parent = padre; return o
 def brilla(m):
     """El material brilla segun el color (rojo) del objeto, para encender y apagar cada pieza."""
     n = m.node_tree; i = n.nodes.new('ShaderNodeObjectInfo'); s = n.nodes.new('ShaderNodeSeparateColor'); n.links.new(i.outputs['Color'], s.inputs[0]); n.links.new(s.outputs[0], n.nodes['P'].inputs['Emission Strength']); return m

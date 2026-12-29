@@ -8,19 +8,6 @@ from comun import *
 from aldea import aldea, FAROLAS
 from pozo import Esqueleto
 
-LETRAS = None
-def letras(nombre, texto, px, rgb, padre):
-    """Texto con la letra del juego hecho de pixeles, centrado, mirando a +x."""
-    global LETRAS
-    if LETRAS is None: LETRAS = mc.pixeles('font/ascii')[..., 3] > 100
-    C, x = [], 0
-    for c in texto:
-        k = ord(c); g = LETRAS[k // 16 * 8:k // 16 * 8 + 8, k % 16 * 8:k % 16 * 8 + 8]; w = 3 if c == ' ' else np.where(g.any(0))[0][-1] + 1; C += [(x + i, j) for j in range(8) for i in range(w) if g[j, i]]; x += w + 1
-    V, F = [], []
-    for i, j in C: k = len(V); a, b = (i - x / 2) * px, (4 - j) * px; V += [(0, a, b), (0, a, b - px), (0, a + px, b - px), (0, a + px, b)]; F.append((k, k + 1, k + 2, k + 3))
-    me = bpy.data.meshes.new(nombre); me.from_pydata(V, [], F); me.materials.append(mc.liso(nombre, rgb, .9)); o = bpy.data.objects.new(nombre, me); bpy.context.scene.collection.objects.link(o); o.parent = padre; return o
-
-
 def zona(x, y, z):
     """Que explosion se lleva cada bloque: 0 el camino, 1 las casas de al lado, 2 el resto; None se queda."""
     x += .5; y += .5; r0, r1, r2 = math.hypot(x, y), math.hypot(x + .5, y * .62), math.hypot((x + 9) * .52, y * .72); n = .6 * math.sin(x * 1.7 + y) + .5 * math.sin(y * 2.3 - x)
