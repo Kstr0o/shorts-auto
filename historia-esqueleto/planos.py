@@ -245,8 +245,9 @@ def p17(E): base(E, 'lava', ('suelo', 'lava', 'estrellas', 'luna'), ('n', 's'), 
 def m17(E, t, d):
     """El ultimo escalon es la costilla; se parte y el esqueleto le agarra la mano."""
     p, nn = camino(NF - 1); q, nq = camino(NF - 2); salto = d * .34; rompe = d * .66; z = 10.9 + .5 * t / d; E.lava_en(z, t, 1., 1.); n = E.n; s = E.s; a = q + nq * .42; b = p + nn * .45; u = su((t - salto + .3) / .3); h = .45 * math.sin(math.pi * max(0, min(1, (t - salto + .3) / .3))); pos = a.lerp(b, u) + Vector((0, 0, h + .08))
-    cae = en(t, rompe, rompe + .16); pos += Vector((-.1, 0, -.55)) * cae; n.en(*pos, me(-90, -8, u)); w = math.sin(t * 20); n.pose(braD=(me(70, 172, en(t, salto, rompe)), 6), braI=(70 + 30 * w * cae, 30), musI=(10 + 24 * w * cae, 6), musD=(-10 - 24 * w * cae, 6), cab=(-34, 0)); n.cara(susto=1, boca=.7)
-    ag = en(t, rompe - .22, rompe + .02); s.en(R + 1.0, p.y - .05, 0, 180); s.lleva(''); s.pose(braD=(me(40, 78, ag), 0), antD=(me(30, 0, ag), 0), braI=(20, 20), antI=(20, 0), tor=(me(24, 62, ag), 0), cab=(me(10, -34, ag), 0), musI=(66, 4), panI=(-84, 0), musD=(20, 4), panD=(-100, 0), alto=-6.2); s.cara(susto=.6, pena=.5)
+    cae = en(t, rompe, rompe + .16); n.en(*pos, me(-90, -8, u)); w = math.sin(t * 20); n.pose(braI=(me(70, 172, en(t, rompe - .12, rompe + .08)), me(30, 2, cae)), braD=(70 + 30 * w * cae, 30), musI=(10 + 24 * w * cae, 6), musD=(-10 - 24 * w * cae, 6), cab=(-34, 0)); n.cara(susto=1, boca=.7)
+    ag = en(t, rompe - .22, rompe + .02); s.en(R + .75, p.y - .05, 0, 180); s.lleva(''); s.pose(braD=(me(40, 104, ag), 0), antD=(me(30, 0, ag), 0), braI=(20, 20), antI=(20, 0), tor=(me(24, 62, ag), 0), cab=(me(10, -34, ag), 0), musI=(66, 4), panI=(-84, 0), musD=(20, 4), panD=(-100, 0), alto=-6.2); s.cara(susto=.6, pena=.5)
+    bpy.context.view_layer.update(); n.raiz.location += (s.manoD.matrix_world.translation - n.manoI.matrix_world.translation) * cae          # queda colgado de su mano
     if t > rompe: qq = t - rompe; E.hue.location = p + Vector((-.3 - .5 * qq, 0, -.1 - 5 * qq * qq)); E.hue.rotation_euler = (qq * 3, .6 + qq * 5, 0)
     else: E.clava(NF - 1, .7 * math.sin((t - salto) * 34) * math.exp(-(t - salto) * 5) if t > salto else 0)
     for k, o in enumerate(E.fl): o.hide_render = camino(k)[0].z < -HO + z
