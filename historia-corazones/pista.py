@@ -23,7 +23,7 @@ b = de('p06', 5) + .62; [ev('p06', x, 'step_grass%d' % (1 + k % 3), -8) for k, x
 # 7 la idea
 ev('p07', d['p07'] * .58, 'dig_cloth2', -10, 1.1); nota('p07', d['p07'] * .72, 19, -9, 'note_icechime')
 # 8 uno sale, dos entran
-c = z('p08', 7, 1.35); saca('p08', .35, -3); bocado('p08', max(.7, c), c + .8); entra('p08', c + .75, 0, 2); entra('p08', c + 1.0, 2, 2)
+c = z('p08', 7, 1.35); saca('p08', .35, -3); bocado('p08', max(.7, c), c + .8, -11); entra('p08', c + .75, 0, 2); entra('p08', c + 1.0, 2, 2)
 # 9 y 10 compra y come
 a = de('p09', 8) + .80; saca('p09', a * .1, -2); pan('p09', a * .45); bocado('p09', a, a + .7); entra('p09', a + .25, 0); entra('p09', a + .45, 1); ev('p09', a + .76, 'random_levelup', -8, 1.2, 0, 1., sale=.3)
 for k in range(7):
