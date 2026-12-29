@@ -1,0 +1,23 @@
+name: Estudio de canales de Minecraft
+# Solo en la rama de trabajo: se lanza al cambiar estudio-minecraft/pedido.json y deja estudio-minecraft/datos.json
+on:
+  push:
+    branches: [claude/project-thread-6wyaf9]
+    paths: ['estudio-minecraft/pedido.json']
+permissions:
+  contents: write
+jobs:
+  estudio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install -q google-api-python-client
+      - env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+        run: python3 estudio-minecraft/estudio.py
+      - run: |
+          git config user.name "shorts-bot" && git config user.email "shorts-bot@users.noreply.github.com"
+          git add estudio-minecraft/datos.json && git commit -q -m "Datos del estudio de Minecraft" && git pull -q --rebase && git push -q
