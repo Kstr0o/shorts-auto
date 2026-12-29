@@ -15,7 +15,7 @@ ENTRA = list(range(21))
 tiempos = lambda voz=None: comun.tiempos(FRASES, PAUSA, voz)
 cortes = lambda T: comun.cortes(T, ENTRA, 2.0)
 construir = puesto.Puesto
-SOL, CIE, ORO = (255, 236, 206), (176, 206, 255), (255, 206, 140); PECHO, PALMA = Vector((15.5, 3.78, 1.12)), Vector((15.5, 4.62, 1.42))
+SOL, CIE, ORO = (255, 236, 206), (176, 206, 255), (255, 206, 140); PECHO = Vector((15.5, 3.78, 1.12))
 CORTES10 = (0, .25, .5, .62, .74, .83, .92, 1.01)                              # compra, come, compra, come... cada vez mas deprisa
 
 
@@ -36,7 +36,7 @@ VER = ('p1', 'p11', 'pan'); CASA = ('palo', 'p9', 'vend', 'pcasa0', 'pcasa1', 'p
 
 def compra(E, t, d, cam=True):
     """De perfil: la mano se abre, el corazon sale del pecho y el pan cruza el mostrador."""
-    s, b = E.s, E.b; k = sal(t / (d * .45)); s.en(15.5, 3.42, 0, 90); r = math.sin(min(1, t / d * 1.6) * math.pi); s.pose(tor=(-12 * r, 0), cab=(12 * r, 0), braI=(-26 * r, 16), braD=(me(20, 84, k), 0), antD=(8, 0)); s.cara(susto=.2, parp=.1); tend(E, t, braD=(86, 0), braI=(me(20, 74, k), -4), tor=(16, 0)); P = PECHO.lerp(PALMA, k) + Vector((0, 0, .28 * math.sin(k * math.pi))); E.corazon(0, P, .42 + .1 * math.sin(k * math.pi), 0)
+    s, b = E.s, E.b; k = sal(t / (d * .45)); s.en(15.5, 3.42, 0, 90); r = math.sin(min(1, t / d * 1.6) * math.pi); s.pose(tor=(-12 * r, 0), cab=(12 * r, 0), braI=(-26 * r, 16), braD=(me(20, 84, k), 0), antD=(8, 0)); s.cara(susto=.2, parp=.1); tend(E, t, braD=(86, 0), braI=(me(20, 74, k), -4), tor=(16, 0)); bpy.context.view_layer.update(); P = PECHO.lerp(b.manoD.matrix_world.translation + Vector((0, 0, .24)), k) + Vector((0, 0, .28 * math.sin(k * math.pi))); E.corazon(0, P, (.42 + .1 * math.sin(k * math.pi)) * (1 - en(t, d * .45 + .06, d * .45 + .2)), 0)
     E.pon(E.pan, Vector((15.7, me(5.0, 4.0, k), 1.08)), 90 + 40 * k, .85, 90); E.pon(E.p1, (14.75, 4.10, 1.30), -90, 1); E.ps.hide_render = True; luzdia(E); q = t / d; E.mira((me(19.6, 19.1, q), 4.30, 1.55), (15.5, 4.38, 1.36), 20, me(3, 0, q))
 def come(E, t, d):
     """De frente: bocado y dos corazones que entran."""
