@@ -35,10 +35,10 @@ def marcador(im, sel, y=1555, op=1., etiqueta=None, zoom=1.):
 _r = np.random.default_rng(3); _GL = [c for c in 'ABCDEFGHJKLMNOPQRSTUVWXYZ0123456789#$%&?' if glifo(c).shape[1] == 6]
 def muerte(im, u):
     """Mensaje de muerte del juego con el nombre del asesino en letras que cambian."""
-    k = int(u * 20); r = np.random.default_rng(k); s = ''.join(r.choice(_GL, 7)); e = min(1, .7 + u / .3) if u < .1 else 1.
+    k = int(u * 20); r = np.random.default_rng(k); s = ''.join(r.choice(_GL, 7))
     for q, (tr, y) in enumerate(((([('Gary was slain by', BL)]), 300), ([(s, RO)], 395))):
         if (q, k if q else 0) not in _h: _h[(q, k if q else 0)] = linea(tr, 9 if q == 0 else 11)
-        pega(im, _h[(q, k if q else 0)], W / 2, y, 1., e)
+        pega(im, _h[(q, k if q else 0)], W / 2, y)
 def EXTRA(im, n, u, t):
     if n == 'p01': muerte(im, u); marcador(im, 0)
     if n == 'p12':                                                            # mirando por el catalejo
