@@ -85,11 +85,11 @@ def m05(E, t, d):
 def p06(E): E.plano('dia', CASA, ('v',)); tinte(E.v)
 def m06(E, t, d):
     """Abre su casa, la puerta le da en la nariz y se muere. Otra vez en venta."""
-    v = E.v; b = de(E, 'p06', 5) + .62; casa(E, True, t >= b); vende(E, 9 if t < b + 1.0 else -1); k = min(1, t / (b - .05)); v.en(-.5, me(2.2, 3.42, k), 0, 90)
+    v = E.v; b = de(E, 'p06', 5) + .62; casa(E, True, t >= b); vende(E, 9 if t < b + .62 else -1); k = min(1, t / (b - .05)); v.en(-.5, me(2.2, 3.42, k), 0, 90)
     if t < b: anda(v, t * 13, 1., cab=(-6, 6 * math.sin(t * 6))); v.cara()
     else: u = t - b; v.raiz.location.y = 3.42 - .35 * sal(u / .2); v.pose(braI=(-30, 30), braD=(-30, 30), cab=(-20, 0)); muere(v, u, 90.); v.cara(boca=1.); v.ver(u < .62); [E.guarda(o) for o in E.cor]
     E.corazon(9, Vector((-.5, me(2.2, 3.42, k), 2.36)), .38 if t < b else 0, -90); E.trozos.s.o.location = (-.5, 3.3, 2.36); E.trozos.en(E.cam, t - b); E.puf.s.o.location = (-.1, 3.1, 0); E.puf.en(E.cam, t - b - .60)
-    foco(E.k1, (-.8, -1.6, 2.8), (0, 3.2, 1.2), 190, SOL, 1.6); q = t / d; E.mira(Vector((me(.6, .45, q), me(-1.9, -1.5, q), me(1.7, 1.6, q))) + temblor(t, .07 * golpe(t, b, .25)), (me(.15, .1, q), 3.4, me(1.3, 1.2, q)), 20, me(-3, 2, q))
+    foco(E.k1, (-.8, -1.6, 2.8), (0, 3.2, 1.2), 190, SOL, 1.6); q = t / d; E.mira(Vector((me(.6, .45, q), me(-1.9, -1.5, q), me(1.7, 1.6, q))) + temblor(t, .07 * golpe(t, b, .25)), (me(.42, .37, q), 3.4, me(1.2, 1.05, q)), 18.5, me(-3, 2, q))
 
 
 def p07(E): E.plano('dia', VER, ('s', 'b'))
