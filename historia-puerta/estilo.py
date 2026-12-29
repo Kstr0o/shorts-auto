@@ -1,15 +1,19 @@
 # Acabado propio de la puerta que solo se abre con ruido, para montar.py. Colores en BGR; DUR = duracion de cada plano; INI = su segundo de inicio.
 _t = lambda k, fin=False: G['frases'][k][1 if fin else 0]
-CI = (.94, .89, .24); NUM, LOGROS, HONDO, SUAVE, ACERCA = [('p05', '1.5s', CI)], [], (), ('p01', 'p17', 'p18'), 0
-_tiro = [INI['p07'] + DUR['p07'] - .52, INI['p14'] + DUR['p14'] * .42]; _come = _t(17, True) - .30; _fin = _t(18, True) - .12          # cuando gasta cada bola, cuando muerde y cuando se abre la puerta al final
+CI = (.94, .89, .24); _o = DUR['p05'] - 2.37; NUM, LOGROS, HONDO, SUAVE, ACERCA = [], [], (), ('p01', 'p17', 'p18'), 0
+_tiro = [INI['p07'] + DUR['p07'] - .52, INI['p14'] + DUR['p14'] * .62]; _come = _t(17, True) - .30; _fin = _t(18, True) - .12          # cuando gasta cada bola, cuando muerde y cuando se abre la puerta al final
 # destellos: (plano, segundo, fuerza, color BGR, caida)
-FL = [('p01', 0, .20, (1., .92, .85), .10), ('p01', .34, .22, CI, .10), ('p05', .93, .30, CI, .10), ('p08', .10, .25, (1., 1., 1.), .08), ('p08', .44, .30, (.5, .8, 1.), .12), ('p09', 1.45, .30, (1., 1., 1.), .08), ('p15', .16, .25, (1., 1., 1.), .08), ('p15', DUR['p15'] - .32, .40, CI, .10), ('p16', .16, .35, (.55, .85, 1.), .14), ('p19', _fin - INI['p19'], .45, CI, .12)]
+FL = [('p01', 0, .20, (1., .92, .85), .10), ('p01', .34, .22, CI, .10), ('p01', .96, .22, (1., 1., 1.), .07), ('p05', _o, .30, CI, .10), ('p08', .10, .25, (1., 1., 1.), .08), ('p08', .44, .30, (.5, .8, 1.), .12), ('p09', 1.45, .30, (1., 1., 1.), .08), ('p15', .16, .25, (1., 1., 1.), .08), ('p15', DUR['p15'] - .32, .40, CI, .10), ('p16', .16, .35, (.55, .85, 1.), .14), ('p19', _fin - INI['p19'], .45, CI, .12)]
 _h = {}
 def _mas(n, e): z = np.repeat(np.repeat(_png(n), e, 0), e, 1); return z[..., :3], z[..., 3]
 def EXTRA(im, n, u, t):
     """La vida (medio corazon que tiembla) y la barra de objetos: bolas de nieve y pan."""
+    if n == 'p05' and _o <= u < _o + 1.85:                                     # la cuenta atras mientras esta abierta
+        s = '%.1f' % max(0, 1.5 - (u - _o)); e = 1 + .8 * math.exp(-(u - _o) * 16)
+        if s not in _h: _h[s] = linea([(s, CI if s != '0.0' else RO)], 40)
+        pega(im, _h[s], W / 2, H * .17, 1., e)
     if n in ('p11',): return
-    if not _h:
+    if 'b' not in _h:
         for k, a, e in (('b', 'gui/sprites/hud/hotbar', 5), ('s', 'gui/sprites/hud/hotbar_selection', 5), ('v', 'gui/sprites/hud/heart/container', 7), ('m', 'gui/sprites/hud/heart/half', 7), ('i', 'gui/sprites/hud/heart/container_blinking', 7), ('n', 'item/snowball', 5), ('p', 'item/bread', 5)): _h[k] = _mas(a, e)
         for c in '12': _h[c] = linea([(c, BL)], 5)
     y = 1600; q = 2 - sum(t >= x for x in _tiro); pan = t < _come; mano = 1 if t >= INI['p18'] else 0; pega(im, _h['b'], W / 2, y); pega(im, _h['s'], W / 2 + (mano - 4) * 100, y); X = lambda k: W / 2 + (k - 4) * 100

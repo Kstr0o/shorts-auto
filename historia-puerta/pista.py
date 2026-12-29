@@ -18,7 +18,7 @@ def mastica(p, t0, t1, db=-3):
 # aire de la ciudad antigua en todo lo que pasa dentro
 for p in ('p01', 'p06', 'p11'): ev(p, 0, 'cave_cave%d' % dict(p01=13, p06=14, p11=6)[p], -20, .8, 0, d[p], sale=.4)
 # 1 el Warden entra en cuadro y Steve se tapa la boca
-pisa('p01', .02, -2); pisa('p01', .34, 3); pulso('p01', 80, .6); ev('p01', .42, 'dig_cloth1', -9, 1.3); respira('p01', 1.2, -8, 1)
+pisa('p01', .02, -2); pisa('p01', .34, 3); pulso('p01', 80, .6); ev('p01', .42, 'dig_cloth1', -9, 1.3); soplo('p01', .80, .3, 500, 2600, -9); respira('p01', 1.3, -8, 1)
 # 2 se inclina sobre el
 pisa('p02', .35, -2); pisa('p02', .8, -1); pulso('p02', 84, .9); ev('p02', d['p02'] * .55, 'warden_nearby_closest_1', -5, .9)
 # 3 ciego: las antenas
@@ -26,7 +26,7 @@ b = de('p03', 2) + .75; pulso('p03', 76, 0, None, -9); respira('p03', .1, -6, 2)
 # 4 de la puerta al sensor
 soplo('p04', 0, d['p04'] * .8, 300, 1400, -13); ev('p04', d['p04'] * .75, 'sculk_sensor_sculk_clicking_stop1', -8, .9)
 # 5 una gota: segundo y medio
-ev('p05', .55, 'liquid_lavapop', 0, 1.5); soplo('p05', .6, .34, 900, 3200, -14); sensor('p05', .93); abre('p05', .95); [ev('p05', .95 + .25 * k, 'random_click', -13, 1.4 + .08 * k) for k in range(1, 6)]; cierra('p05', 2.43)
+o = d['p05'] - 2.37; ev('p05', o - .38, 'liquid_lavapop', 0, 1.5); soplo('p05', o - .33, .34, 900, 3200, -14); sensor('p05', o); abre('p05', o + .02); [ev('p05', o + .25 * k, 'random_click', -11, 1.4 + .08 * k) for k in range(1, 6)]; cierra('p05', o + 1.5)
 # 6 dos bolas
 pulso('p06', 76, 0, None, -13); ev('p06', .1, 'random_pop', -5, 1.2); ev('p06', .22, 'random_pop', -5, 1.4); ev('p06', d['p06'] * .6, 'damage_hit1', -14, .7)
 # 7 lanza
@@ -44,7 +44,7 @@ pulso('p12', 72, 0, None, -8); respira('p12', .8, -9, 1); ev('p12', d['p12'] * .
 # 13 cara con cara
 pulso('p13', 88, 0, None, -4); respira('p13', d['p13'] * .28, -1, 2); ev('p13', d['p13'] * .6, 'warden_listening_2', -7, .9)
 # 14 la ultima
-b = d['p14'] * .42; ev('p14', max(0, b - .5), 'dig_cloth2', -14, .8); lanza('p14', b); pulso('p14', 80, 0, None, -10)
+b = d['p14'] * .62; ev('p14', max(0, b - .5), 'dig_cloth2', -14, .8); lanza('p14', b); pulso('p14', 80, 0, None, -10)
 # 15 revienta y corre
 r = .58; Z = d['p15'] - .42; bola('p15', .16); sensor('p15', .6, -5); ev('p15', .5, 'warden_agitated_1', -4, 1.); t = r + .09
 while t < Z: pisa('p15', t, 1); t += math.pi / 17
