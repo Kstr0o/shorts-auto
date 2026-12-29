@@ -105,7 +105,7 @@ class Aldeano(Ser):
         for k, c in ((0, 2), (1, 6)):                                             # ojos de 2 pixeles, como en el juego
             s.bl.append(placa(nombre + 'bl', 2, 1, bl, cab, (X, (c - 4) * Q, 3.5 * Q), .12)); s.vd.append(placa(nombre + 'vd', 1, 1, vd, cab, (X, 0, 0), .2))
             s.cej.append(placa(nombre + 'cj', 3.05, 1, ce, cab, (X, 0, 0), .45)); s.par.append(placa(nombre + 'pr', 2.1, 1, pi, cab, (X, (c - 4) * Q, 4 * Q), .3))
-        s.boca = placa(nombre + 'boca', 2.4, 1, bo, cab, (X, 0, 1.4 * Q), 2.6); s.cara(); s.arreglar()
+        s.boca = placa(nombre + 'boca', 4.2, 1, bo, cab, (X, 0, 1.4 * Q), .15); s.cara(); s.arreglar()
 
     def arreglar(s):
         for n in ('braI', 'braD', 'antI', 'antD'): s.j[n].hide_render = s.cruzados
