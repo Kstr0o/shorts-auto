@@ -9,7 +9,7 @@ import comun
 
 FRASES = ["In this village, you pay with your hearts.", "Bread costs one heart.", "A house costs nine.", "And you only have ten.", "So most people buy a house.", "And die in the doorway.", "But you notice something.", "Bread costs one heart. And bread heals two.", "Buy one. Eat it. You're up one heart.", "Buy one. Eat it. Buy one. Eat it.",
           "By noon, you own a house.", "By sunset, you own every house in the village.", "There's just one problem.", "You also ate all the bread.", "The last loaf costs eleven hearts.", "And you can only hold ten.", "So the baker makes you a deal.", "One loaf. For every house you own.", "You're starving. So you sign.", "And the baker goes home.", "He never ran out of bread."]
-PAUSA = [.30, .25, .25, .35, .20, .60, .45, .35, .30, .30, .40, .50, .35, .55, .40, .55, .40, .45, .55, .45, 0]
+PAUSA = [.30, .25, .25, .55, .20, .60, .45, .35, .30, .30, .40, .50, .35, .55, .40, .55, .40, .75, .55, .45, 0]
 BLOQUES = [(0, 3), (4, 7), (8, 11), (12, 15), (16, 18), (19, 20)]
 ENTRA = list(range(21))
 tiempos = lambda voz=None: comun.tiempos(FRASES, PAUSA, voz)
@@ -56,7 +56,7 @@ def m01(E, t, d):
 def p02(E): E.plano('dia', VER, ('b',))
 def m02(E, t, d):
     """El pan cruza el mostrador."""
-    k = sal((t - .1) / .45); puesto_(E, 1); E.pon(E.p1, (14.98, 4.12, 1.26), -90, .78); E.pon(E.pan, (15.55, me(5.0, 4.32, k), 1.07), 60 + 50 * k, 1.05, 90); tend(E, t, tor=(me(8, 26, k), 0), braD=(me(30, 72, k), -4), cab=(me(0, -16, k), 0), braI=(20, 10)); E.b.cara(parp=.1); luzdia(E); foco(E.k3, (14.6, 2.6, 2.6), (15.4, 4.4, 1.1), 90, SOL, 1.); q = su(t / d); E.mira((me(15.25, 15.3, q), me(2.0, 2.3, q), me(1.95, 1.8, q)), (me(15.35, 15.4, q), 4.7, me(1.18, 1.22, q)), 22, me(4, -2, q))
+    k = sal((t - .1) / .45); puesto_(E, 1); E.pon(E.p1, (14.98, 4.12, 1.26), -90, .78); E.pon(E.pan, (15.55, me(5.0, 4.32, k), 1.07), 60 + 50 * k, 1.05, 90); tend(E, t, tor=(me(8, 26, k), 0), braD=(me(30, 72, k), -4), cab=(me(0, -16, k), 0), braI=(20, 10)); E.b.cara(parp=.1); luzdia(E); foco(E.k3, (14.6, 2.6, 2.6), (15.4, 4.4, 1.1), 90, SOL, 1.); q = su(t / d); E.mira((15.22, me(1.95, 2.1, q), me(1.95, 1.85, q)), (me(15.3, 15.27, q), 4.7, me(1.18, 1.22, q)), 22, me(4, -2, q))
 
 
 def p03(E): E.plano('dia', CASA)
@@ -68,8 +68,8 @@ def m03(E, t, d):
 def p04(E): E.plano('dia', (), ('s',)); E.k = 0
 def m04(E, t, d):
     """Diez corazones, uno a uno, encima de su cabeza."""
-    s = E.s; s.en(10.6, -.1, 0, 0); n = min(10, int(max(0, t - .1) / .115) + 1); s.pose(cab=(-26 + 6 * golpe(t, .1 + .115 * (n - 1), .1), -22 + 4.4 * n), braI=(8, 5), braD=(70, 10), antD=(44, 0)); s.cara(susto=.25)
-    for j in range(10): u = (t - .1 - .115 * j) / .16; E.corazon(j, (10.75, -.1 + .72 - .36 * (j % 5), 2.80 - .37 * (j // 5) + .03 * math.sin(t * 5 + j)), .42 * (1 + .5 * golpe(u, 0, 1.)) * sal(u) if u > 0 else 0, 0)
+    s = E.s; s.en(10.6, -.1, 0, 0); n = min(10, int(max(0, t - .1) / .075) + 1); s.pose(cab=(-26 + 6 * golpe(t, .1 + .075 * (n - 1), .1), -22 + 4.4 * n), braI=(8, 5), braD=(70, 10), antD=(44, 0)); s.cara(susto=.25)
+    for j in range(10): u = (t - .1 - .075 * j) / .16; E.corazon(j, (10.75, -.1 + .72 - .36 * (j % 5), 2.80 - .37 * (j // 5) + .03 * math.sin(t * 5 + j)), .42 * (1 + .5 * golpe(u, 0, 1.)) * sal(u) if u > 0 else 0, 0)
     foco(E.k1, (13.2, -1.8, 2.6), (10.6, 0, 1.6), 140, SOL, 1.6); q = t / d; E.mira((me(14.0, 13.5, q), -.1, 1.55), (10.6, 0, me(1.9, 1.95, q)), 23, me(3, -2, q))
 
 
@@ -176,11 +176,11 @@ def m17(E, t, d):
 def p18(E): E.plano('ocaso', ('pan', 'papel', 'pcasa0', 'pbak0'))
 def m18(E, t, d):
     """Un pan... y los seis carteles cambian de dueno."""
-    c = de(E, 'p18', 17) + .82
+    c = de(E, 'p18', 17) + .72
     if t < c: g = golpe(t, .1, .3); E.pon(E.pan, (15.5, 4.3, 1.10 + .03 * g), 20 + 25 * t, 1.25 * (1 + .1 * g), 90); E.pon(E.papel, (15.1, 4.5, 1.03), 8, .9, 90); foco(E.k1, (14.4, 2.4, 2.6), (15.4, 4.4, 1.1), 170, ORO, .8); E.mira((15.5, me(2.7, 2.95, t / c), 1.95), (15.45, 4.45, 1.12), 23, 3); return
     [setattr(l.data, 'energy', 0) for l in E.areas]; u = t - c; g = aereo(E, u, d - c); E.guarda(E.pan); E.guarda(E.papel)
     for k, P in enumerate(TEJADOS):
-        v = en(u, .12 + .17 * k, .30 + .17 * k); n = 1 if v > .5 else 0; e = 2.4 * (1 + .30 * golpe(u, .26 + .17 * k, .2))
+        v = en(u, .10 + .10 * k, .26 + .10 * k); n = 1 if v > .5 else 0; e = 2.4 * (1 + .30 * golpe(u, .22 + .10 * k, .2))
         for q in (0, 1): E.pon(E.tej[q][k], P, g + 180 * v - 180 * n, e if q == n else 0)
 
 

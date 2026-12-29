@@ -16,7 +16,7 @@ saca('p01', 0, 4); grave('p01', .02, 110, 34, .7, -1); ev('p01', .05, 'random_br
 # 2 y 3 precios
 pan('p02', .3); ev('p02', .1, 'step_wood1', -9, .8); ev('p02', .9, 'villager_idle2', -11, .9); sello('p03', .12); soplo('p03', .3, .9, 300, 1200, -15)
 # 4 diez
-[nota('p04', .1 + .115 * k, (0, 2, 4, 5, 7, 9, 11, 12, 14, 16)[k], -9) for k in range(10)]; [ev('p04', .1 + .115 * k, 'random_pop', -11, 1. + .06 * k) for k in range(10)]
+[nota('p04', .1 + .075 * k, (0, 2, 4, 5, 7, 9, 11, 12, 14, 16)[k], -9) for k in range(10)]; [ev('p04', .1 + .075 * k, 'random_pop', -11, 1. + .06 * k) for k in range(10)]
 # 5 y 6 la compra y la puerta
 [ev('p05', .1 + .07 * k, 'random_pop', -10, 1.5 - .06 * k) for k in range(9)]; q = z('p05', 4, .30); sello('p05', q + .08, 2); ev('p05', q + .15, 'villager_yes2', -6, 1.1)
 b = de('p06', 5) + .62; [ev('p06', x, 'step_grass%d' % (1 + k % 3), -8) for k, x in enumerate(np.arange(.08, b - .05, .24))]; ev('p06', b - .03, 'random_door_open', -1, 1.); ev('p06', b, 'damage_hit2', 0, .9); grave('p06', b, 110, 34, .4, -3); ev('p06', b + .04, 'villager_death', -5, 1.05); ev('p06', b + .12, 'random_glass1', -10, 1.4); ev('p06', b + .62, 'random_pop', -3, .7); sello('p06', b + 1.0, -4, 1.2)
@@ -41,7 +41,7 @@ q = z('p16', 15, .55); soplo('p16', q, .36, 2400, 600, -10); ev('p16', q + .38, 
 # 17 el trato
 ev('p17', .1, 'step_wood1', -8, .6); ev('p17', .25, 'villager_idle3', -5, .72); ev('p17', .75, 'cartography_table_drawmap1', -5, 1.); ev('p17', d['p17'] * .66, 'villager_haggle2', -6, .75)
 # 18 cambian de dueno
-c = de('p18', 17) + .82; pan('p18', .08, 2); [ev('p18', c + .13 + .17 * k, 'random_wood_click', -5, .8 + .05 * k) for k in range(6)]; [sello('p18', c + .26 + .17 * k, -3, .8) for k in range(6)]
+c = de('p18', 17) + .72; pan('p18', .08, 2); [ev('p18', c + .11 + .10 * k, 'random_wood_click', -5, .8 + .05 * k) for k in range(6)]; [sello('p18', c + .22 + .10 * k, -3, .8) for k in range(6)]
 # 19 firma
 q = de('p19', 18) + 1.15; ev('p19', .1, 'zombie_villager_say1', -15, .5, bajo=500); ev('p19', .62, 'zombie_villager_say2', -16, .45, bajo=450); grave('p19', .15, 60, 40, .5, -12); ev('p19', q + .05, 'cartography_table_drawmap1', -3, 1.25)
 # 20 a casa
