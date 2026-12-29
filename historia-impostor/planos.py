@@ -35,8 +35,10 @@ def m01(E, t, d):
         E.fila(20., t, 1.35); E.numeros(0); s = E.a[2]; k = sal(t / .30); w = math.sin(t * 17); s.pose(braI=(165, 20 + 18 * w), antI=(8, 10 * w), braD=(-24 + 3 * w * k, me(-6, -34, k)), antD=(8, me(0, -22, k)), tor=(3, 0), cab=(0, 0, 5 * w)); luces(E, t); foco(E.k1, (23.0, 2.4, 2.6), (20, 0, 1.1), 110, CAL, 1.2); foco(E.k2, (22, -3., 3.2), (20, 0, 1.4), 60, AZUL, 1.5); E.sol.data.energy = 1.; E.rayo(0); q = t / CORTE
         E.mira(Vector((me(23.0, 22.75, su(q)), me(.75, .60, q), me(1.35, 1.38, q))) + temblor(t, .05 * golpe(t, 0, .3)), (20, .12, me(.98, 1.02, q)), 25, me(5, 2, q)); lunon(E, 178, 14, 2.4); return
     t -= CORTE; d -= CORTE; q = min(1, t / d); E.fila(20., t, .84)
-    for j, s in enumerate(E.a): f = golpe(t, 0, .4); h = en(t, .10 + .11 * j, .24 + .11 * j); s.pose(braI=(6, 4), braD=(me(6, 156, h), me(3, 26 + 14 * math.sin(t * 16 + j), h)), cab=(0, 0, 7 * h * math.sin(t * 9 + j))); s.cara(susto=.4 * f + .2 * h, parp=parpadeo(t, .8 + j * .11), boca=.4 * h)
-    luces(E, t, k=1.7); E.rayo(golpe(t, 0, .24)); E.mira(Vector((me(14.6, 15.15, su(q)), .1, me(1.6, 1.55, q))) + temblor(t, .06 * golpe(t, 0, .3)), (20, 0, me(1.22, 1.20, q)), 21, me(-2, 1, q)); lunon(E, 2, 13, 2.6); E.numeros(en(t, 0, .10) * (1 + .35 * golpe(t, .06, .2)))
+    for j, s in enumerate(E.a):                                          # cada uno da un salto y le sale su numero: 1, 2, 3, 4, 5
+        f = golpe(t, 0, .4); u = max(0, min(1, (t - .04 - .11 * j) / .30)); s.raiz.location.z = .20 * math.sin(math.pi * u); a = 34 * math.sin(math.pi * u); s.pose(braI=(a, 3), braD=(a, 3), cab=(0, 0, 5 * math.sin(t * 5 + j * 1.3))); s.cara(susto=.4 * f + .35 * math.sin(math.pi * u), parp=parpadeo(t, .8 + j * .11), boca=.4 * math.sin(math.pi * u))
+    luces(E, t, k=1.7); E.rayo(golpe(t, 0, .24)); E.mira(Vector((me(14.3, 14.75, su(q)), .1, me(1.6, 1.55, q))) + temblor(t, .06 * golpe(t, 0, .3)), (20, 0, me(1.22, 1.20, q)), 21, me(-2, 1, q)); lunon(E, 2, 15.5, 1.9); E.numeros(1)
+    for j, n in enumerate(E.num): n.scale = (max(.001, en(t, .02 + .11 * j, .10 + .11 * j) * (1 + .45 * golpe(t, .08 + .11 * j, .2))),) * 3
 
 
 def p02(E): E.calle(Q5, ('fuego',), sol=(178, 40), abre=(1, 1))
