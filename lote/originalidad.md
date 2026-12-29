@@ -1,50 +1,52 @@
-# Originalidad 2026-12-22
+# Originalidad 2026-12-29
 
-Busquedas en YouTube: 21 (unas 2121 unidades de cuota).
+Busquedas en YouTube: 30 (unas 3030 unidades de cuota).
 
 | id | veredicto | titulo | por que |
 |---|---|---|---|
-| ep098 | unico | Day 75 of 100 to become a millionaire: a TOY ASSEMBLER who throws away the instructions 🧸 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep099 | unico | Day 76 of 100 to become a millionaire: a RESTAURANT that only serves CHRISTMAS LEFTOVERS 🍗 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep093 | unico | Day 77 of 100 to become a millionaire: a GIFT RETURN line runner 🧾 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep100 | unico | Day 78 of 100 to become a millionaire: a MOTIVATIONAL SPEAKER with stage fright 🎤 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep101 | unico | Day 79 of 100 to become a millionaire: a MATTRESS TESTER who won't wake up 🛏️ | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep102 | unico | Day 80 of 100 to become a millionaire: a MOVIE EXTRA who ruins every scene 🎬 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep103 | unico | Day 81 of 100 to become a millionaire: a WEATHERMAN with no forecast, just a window 🌦️ | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep104 | unico | Day 82 of 100 to become a millionaire: a TAXI on a tandem bike 🚲 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep105 | unico | Day 83 of 100 to become a millionaire: a BODYGUARD for a sandwich 🥪 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep106 | unico | Day 84 of 100 to become a millionaire: a BARBER who knows ONE haircut ✂️ | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep107 | unico | Day 85 of 100 to become a millionaire: a TRANSLATOR who speaks one language 🗣️ | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep108 | unico | Day 86 of 100 to become a millionaire: a HUMAN STATUE with an itchy nose 🗿 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep109 | unico | Day 87 of 100 to become a millionaire: renting himself as a LUCKY CHARM 🍀 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep097 | unico | Day 88 of 100 to become a millionaire: a NEW YEAR'S countdown clock that's always wrong ⏰ | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep110 | unico | Day 88 of 100 to become a millionaire: a HIDE AND SEEK champion for hire 🙈 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| ep111 | unico | Day 88 of 100 to become a millionaire: a TOOTH FAIRY assistant with bad knees 🦷 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| his016 | unico | You Paused Time Three Years Ago. Today Something Else Moved. | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| his023 | unico | You Get Paid $1 Million to Live Alone in an Empty Town for 30 Days. | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| his034 | unico | You Woke Up in Your Dad's Body. He Hasn't Spoken to You in Six Years. | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| his035 | unico | Every Phone on Earth Rang at 3:07 AM. Yours Was the Only One Calling. | ninguno nuestro igual y pocos o ningun video casi igual fuera |
-| his036 | cubierto | Every Door in the City Opened at Midnight. Yours Locked. | en: 13 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi325 | unico | ¿Qué pasa si te quemas en la playa y te pelas? 🏖️ / What happens when a sunburn starts to peel? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi326 | unico | ¿Qué pasa si te ríes con la boca llena? 😂 / What happens if you laugh with your mouth full? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi327 | unico | ¿Y si una astilla se quedara dentro de ti para siempre? 🪵 / What if a splinter stayed inside you forever? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi328 | cubierto | ¿Por qué siempre te haces pis al meter la llave en la puerta? 🚪 / Why do you always need to pee when you put the key in the door? | es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 9 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano |
+| ysi329 | unico | ¿Y si hubiera un gusano transparente flotando en tu ojo? 👁️ / What if a see-through worm was floating in your eye? | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi330 | cubierto | ¿Qué pasa si te tragas un chicle? 🫧 / What happens if you swallow gum? | es: 7 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano; en: 19 casi iguales en el top 25, 4 con mas de 100,000 vistas este ano |
+| ysi333 | cubierto | ¿Cómo sabe una máquina expendedora que tu moneda es falsa? / How Does a Vending Machine Know Your Coin Is Fake? 🪙 | es: 17 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano; en: 17 casi iguales en el top 25, 6 con mas de 100,000 vistas este ano |
+| ysi334 | cubierto | ¿Por qué se bloquean solas las ruedas del carro del súper? / Why Do Shopping Cart Wheels Lock by Themselves? 🛒 | es: 0 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 18 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano |
+| ysi335 | cubierto | ¿Cómo sabe el surtidor que tu depósito está lleno? / How a Gas Pump Knows Your Tank Is Full ⛽ | es: 1 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 15 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano |
+| ysi336 | cubierto | ¿Cómo sabe una arrocera que el arroz está listo? / How a Rice Cooker Knows the Rice Is Done 🍚 | es: 18 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 18 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano |
+| ysi337 | cubierto | ¿Por qué el detector de humo grita con una tostada? / Why Your Smoke Alarm Screams at Toast 🍞 | es: 5 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 20 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi338 | cubierto | ¿Cómo sabe el airbag que no es un bache? / How an Airbag Knows It Was Only a Pothole 🚗 | es: 7 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 8 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
+| ysi339 | cubierto | ¿Por qué se bloquea el cinturón cuando tiras fuerte? / Why Your Seat Belt Locks When You Yank It 🚙 | es: 1 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano; en: 13 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano |
+| ysi340 | unico | ¿Cómo sabe la puerta de la tienda que no has pagado? / How a Store Door Knows You Didn't Pay 🚨 | ninguno nuestro igual y pocos o ningun video casi igual fuera |
+| ysi341 | cubierto | ¿Cómo pilla el cajero dos billetes pegados? / How an ATM Catches Two Bills Stuck Together 💵 | es: 2 casi iguales en el top 25, 1 con mas de 100,000 vistas este ano; en: 3 casi iguales en el top 25, 0 con mas de 100,000 vistas este ano |
 
 ## Lo que YouTube autocompleta (lo que la gente busca de verdad)
 Usalo para el titulo: mejor si contiene una de estas frases tal cual (sin cambiar el nicho).
 
-- ep098 (en): christmas toys christmas toys | christmas toys for kids | assembled toys | christmas toy shop
-- ep099 (en): christmas leftovers | christmas family dinner | christmas puns | christmas vine | christmas laughing
-- ep093 (en): surprising family with the best christmas presents ever
-- ep100 (en): motivational speaker funny | motivational speaker funny video | motivational speaker funny animation | indian motivational speaker funny | african motivational speaker funny | me as motivational speaker funny | motivational speaker comedy
-- ep101 (en): mattress tester job | mattress checking funny video
-- ep103 (en): weatherman funny moments | weatherman funny | weatherman funny clip | weatherman funny forecast | weatherman snow funny | weatherman in hurricane funny | funny weatherman videos | funny weatherman laughing | irish weatherman funny | hurricane helene weatherman funny
-- ep104 (en): bike taxi funny | bike taxi funny video | motorbike taxi funny moments | rapido bike taxi funny | funny bike taxi sketch | funny bike taxi driver | motorcycle taxi funny moments | bike taxi ride | bike taxi rider | bike taxi
-- ep105 (en): seagull steals sandwich | seagulls stealing food | seagull steals hot dog
-- ep106 (en): bad haircut funny | bad haircut funny comments
-- ep107 (en): fake translator funny | fake translator comedy | fake translator
-- ep108 (en): human statue street performer
-- ep109 (en): lucky charms funny | lucky charm boys
-- ep097 (en): new year countdown fails | new year countdown remake | new year countdown 2006 | new year countdown 2007 | new year countdown meme
-- ep110 (en): hide and seek funny | hide and seek funny moments | hide and seek funnymike | hide and seek funny video | hide and seek funny game | hide and seek funny skit | hide and seek funny song | hide and seek funny moments roblox | hide and seek funny moments ink game | hide and seek funny moments real life
-- ep111 (en): tooth fairy funny | tooth fairy funny scene | tooth fairy funny moments | tooth fairy meme | funny tooth fairy videos | tooth fairy movie funny scenes | tooth fairy 2 funny scenes | peppa pig tooth fairy funny
-- his016 (en): stop time story | time freeze story
-- his023 (en): alone in an empty world | alone in a cave
-- his034 (en): i swapped bodies with my dad
-- his036 (en): every door entity
+- ysi325 (es): quemaduras solares
+- ysi325 (en): sunburn peeling skin | sunburn peeling skin satisfying | sunburn peeling skin asmr | sunburn peeling skin removal | sunburn peeling skin home remedy | sunburn peeling skin videos | peeling sunburn skin off | sunburn skin peeling treatment | peeling sunburn skin off head | sunburn skin peeling face treatment
+- ysi326 (es): atragantarse con saliva | atragantarse
+- ysi326 (en): laughing with your mouth closed | laughing with mouth wide open meme
+- ysi327 (es): astilla clavada en la mano | astillas en la piel | astilla clavada en el pie
+- ysi327 (en): splinter stuck in skin | splinter deep in skin | splinter removal in leg
+- ysi328 (es): ganas de orinar a cada rato | ganas de orinar y no hacer nada | porque siempre tengo ganas de orinar | ganas de orinar constantemente
+- ysi329 (es): moscas volantes ojos | moscas volantes en el ojo
+- ysi329 (en): eye floaters | eye floaters treatment | eye floaters natural treatment | eye floaters simulation | eye floaters explained | eye floaters laser treatment | eye floaters family guy | eye floaters removed | eye floaters surgery | eye floaters removal surgery
+- ysi330 (es): tragarse un chicle | qué pasa si uno se traga un chicle
+- ysi330 (en): swallow gum | swallow gum zack d films | swallow gum every 7 years | swallow gum teeth | swallow gum teeth treatment | swallow gum 7 years | swallow gummies | swollen gums | swallowing gum side effects | don't swallow gum
+- ysi333 (en): vending machine fake coin | how a vending machine filter fake coins
+- ysi334 (es): ruedas de carretilla
+- ysi334 (en): shopping cart wheels lock up | how do shopping cart wheel locks work
+- ysi335 (es): surtidor de gasolina | surtidor de combustible
+- ysi335 (en): gas pump shut off | gas pump auto shut off | gas pump shutting off when fueling | fuel shut off switch gas station
+- ysi336 (es): arroz en una arrocera | arroz en la arrocera electrica | arrocera como hacer arroz | como cocinar arroz en una arrocera electrica
+- ysi336 (en): how rice cooker work | how rice cooker know when to stop | how does rice cooker work
+- ysi337 (es): detector de humo casero | detector de humo funcionamiento | detector de humo | detector de humo inalambrico
+- ysi337 (en): smoke detector chirping three times | smoke alarm loop | smoke alarm cooking | smoke alarm red
+- ysi338 (es): airbag choque | como sale el airbag
+- ysi338 (en): how airbag works in car accident | how airbag works in accident | how airbags open during accident | how airbags work in cars
+- ysi339 (es): cinturon de seguridad se queda bloqueado | cinturón de seguridad bloqueado | bloqueo cinturon de seguridad | cinturones de seguridad con pretensores | cinturon de seguridad se atasca
+- ysi339 (en): seat belt locks when pulled | why seat belt stuck
+- ysi340 (es): alarma tienda | alarma antirrobo | alarma negocio
+- ysi340 (en): store security tags
+- ysi341 (es): cajero automatico no me dio el dinero
