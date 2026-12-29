@@ -107,7 +107,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT1M56S",
-    "vistas_publicas": 11,
+    "vistas_publicas": 12,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -4255,7 +4255,36 @@
   },
   "retencion": {
    "nXZx8Kl_oBg": {
-    "error": "<HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-29&metrics=audience"
+    "duracion": 33,
+    "inicio": 1.619,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 15.5,
+    "caidas": [
+     {
+      "seg": 1.3,
+      "pierde_pct": 4.2,
+      "se_decia": "escena 1: At three oh seven a.m., every screen on Earth turns red."
+     },
+     {
+      "seg": 5.0,
+      "pierde_pct": 3.1,
+      "se_decia": "escena 3: Phones. Billboards. Even microwaves."
+     },
+     {
+      "seg": 4.6,
+      "pierde_pct": 3.1,
+      "se_decia": "escena 2: One countdown. Seven days."
+     }
+    ],
+    "final_pct": 38.1,
+    "desliza_pct_por_punto": 0.51,
+    "vs_parecidos": 0.61,
+    "guion": "episodios/his004.json",
+    "gancho": "At three oh seven a.m., every screen on Earth turns red.",
+    "formula": "sin-formula",
+    "fuga": "inicio",
+    "pct_visto": 80.28,
+    "vistas": 1144
    },
    "kvV2ELQEqfc": {
     "duracion": 25,
@@ -4344,7 +4373,36 @@
     "vistas": 1022
    },
    "DNZMzAoBTYI": {
-    "error": "<HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-29&metrics=audience"
+    "duracion": 40,
+    "inicio": 1.154,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 1.1,
+    "caidas": [
+     {
+      "seg": 4.4,
+      "pierde_pct": 10.6,
+      "se_decia": "escena 1: Quedan cuarenta y ocho minutos de luces verdes. Marta se queda en la puerta. Tú subes."
+     },
+     {
+      "seg": 4.8,
+      "pierde_pct": 8.7,
+      "se_decia": "escena 1: Quedan cuarenta y ocho minutos de luces verdes. Marta se queda en la puerta. Tú subes."
+     },
+     {
+      "seg": 6.0,
+      "pierde_pct": 6.0,
+      "se_decia": "escena 2: Regla cinco: una escalera mecánica parada sigue siendo una escalera. Y nadie la está usand"
+     }
+    ],
+    "final_pct": 14.9,
+    "desliza_pct_por_punto": 0.91,
+    "vs_parecidos": 0.58,
+    "guion": "episodios/ep010.json",
+    "gancho": "Quedan cuarenta y ocho minutos de luces verdes.",
+    "formula": "reloj",
+    "fuga": "segunda frase",
+    "pct_visto": 37.45,
+    "vistas": 1016
    },
    "9BehE1KLoWU": {
     "duracion": 39,
@@ -4411,7 +4469,31 @@
     "vistas": 1011
    },
    "YBmKmAAuF3c": {
-    "error": "<HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-29&metrics=audience"
+    "duracion": 24,
+    "inicio": 1.457,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 16.8,
+    "caidas": [
+     {
+      "seg": 4.3,
+      "pierde_pct": 3.4
+     },
+     {
+      "seg": 4.8,
+      "pierde_pct": 3.2
+     },
+     {
+      "seg": 0.7,
+      "pierde_pct": 3.2
+     }
+    ],
+    "final_pct": 31.9,
+    "desliza_pct_por_punto": 0.58,
+    "vs_parecidos": 0.57,
+    "formula": "a-ti (titulo)",
+    "fuga": "segunda frase",
+    "pct_visto": 75.15,
+    "vistas": 1010
    },
    "LBkzuOUpbVA": {
     "duracion": 24,
@@ -8022,6 +8104,13 @@
      "YT_OTHER_PAGE": 11,
      "SHORTS": 1236
     },
+    "Iwne3VF2yrA": {
+     "NO_LINK_OTHER": 0,
+     "YT_CHANNEL": 21,
+     "YT_SEARCH": 16,
+     "YT_OTHER_PAGE": 28,
+     "SHORTS": 1165
+    },
     "ciemLaEbah8": {
      "NO_LINK_OTHER": 0,
      "SUBSCRIBER": 1,
@@ -8069,6 +8158,12 @@
      "YT_SEARCH": 3,
      "YT_OTHER_PAGE": 14,
      "SHORTS": 868
+    },
+    "-YWOEnZaU4Q": {
+     "NO_LINK_OTHER": 0,
+     "YT_CHANNEL": 2,
+     "YT_SEARCH": 14,
+     "SHORTS": 862
     }
    }
   },
@@ -9270,7 +9365,36 @@
     "vistas": 237
    },
    "t4SfeiGZTTk": {
-    "error": "<HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-29&metrics=audience"
+    "duracion": 27,
+    "inicio": 1.222,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 6.8,
+    "caidas": [
+     {
+      "seg": 4.9,
+      "pierde_pct": 13.6,
+      "se_decia": "escena 1: Day 55. The street is full of lost gloves. Toni opens a lost and found."
+     },
+     {
+      "seg": 5.9,
+      "pierde_pct": 6.8,
+      "se_decia": "escena 2: Six gloves. Two dollars each. To the people who dropped them."
+     },
+     {
+      "seg": 5.7,
+      "pierde_pct": 6.8,
+      "se_decia": "escena 2: Six gloves. Two dollars each. To the people who dropped them."
+     }
+    ],
+    "final_pct": 18.2,
+    "desliza_pct_por_punto": 0.85,
+    "vs_parecidos": 0.47,
+    "guion": "episodios/ep072.json",
+    "gancho": "Day 55.",
+    "formula": "reloj",
+    "fuga": "segunda frase",
+    "pct_visto": 47.98,
+    "vistas": 191
    }
   }
  },
@@ -13649,7 +13773,31 @@
     "vistas": 1488
    },
    "NphhzLju_UQ": {
-    "error": "<HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-29&metrics=audience"
+    "duracion": 40,
+    "inicio": 1.288,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 10.6,
+    "caidas": [
+     {
+      "seg": 4.4,
+      "pierde_pct": 3.0
+     },
+     {
+      "seg": 7.2,
+      "pierde_pct": 2.8
+     },
+     {
+      "seg": 6.8,
+      "pierde_pct": 2.7
+     }
+    ],
+    "final_pct": 26.4,
+    "desliza_pct_por_punto": 0.68,
+    "vs_parecidos": 0.53,
+    "formula": "superlativo (titulo)",
+    "fuga": "segunda frase",
+    "pct_visto": 58.87,
+    "vistas": 1482
    },
    "FdX-XAd-tAk": {
     "duracion": 34,
@@ -13807,7 +13955,36 @@
     "vistas": 1346
    },
    "Y4tT1patokk": {
-    "error": "<HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-29&metrics=audience"
+    "duracion": 41,
+    "inicio": 1.178,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 7.0,
+    "caidas": [
+     {
+      "seg": 39.8,
+      "pierde_pct": 3.2,
+      "se_decia": "escena 10: Ya puedes respirar. Y sígueme para el próximo ¿y si?"
+     },
+     {
+      "seg": 39.4,
+      "pierde_pct": 2.4,
+      "se_decia": "escena 10: Ya puedes respirar. Y sígueme para el próximo ¿y si?"
+     },
+     {
+      "seg": 4.5,
+      "pierde_pct": 2.4,
+      "se_decia": "escena 2: A los 30 segundos todo va bien. Tienes oxígeno de sobra."
+     }
+    ],
+    "final_pct": 21.8,
+    "desliza_pct_por_punto": 0.77,
+    "vs_parecidos": 0.43,
+    "guion": "episodios/ysi006.json",
+    "gancho": "¿Cuánto puedes aguantar sin respirar?",
+    "formula": "pregunta",
+    "fuga": "final",
+    "pct_visto": 65.61,
+    "vistas": 1329
    },
    "u6SPmcsSvPo": {
     "duracion": 40,
@@ -14169,7 +14346,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT39S",
-    "vistas_publicas": 124,
+    "vistas_publicas": 121,
     "likes_publicos": 1,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -17611,7 +17788,36 @@
     "vistas": 1347
    },
    "sV2VLboTvNo": {
-    "error": "<HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-29&metrics=audience"
+    "duracion": 33,
+    "inicio": 1.321,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 10.9,
+    "caidas": [
+     {
+      "seg": 6.6,
+      "pierde_pct": 3.1,
+      "se_decia": "escena 2: Every century, your day gets about two thousandths of a second longer."
+     },
+     {
+      "seg": 1.0,
+      "pierde_pct": 2.8,
+      "se_decia": "escena 1: Why is every day a tiny bit longer than it used to be?"
+     },
+     {
+      "seg": 10.6,
+      "pierde_pct": 2.7,
+      "se_decia": "escena 3: The culprit is the Moon. Its pull drags the oceans into a bulge."
+     }
+    ],
+    "final_pct": 24.9,
+    "desliza_pct_por_punto": 0.71,
+    "vs_parecidos": 0.55,
+    "guion": "episodios/ysi123.json",
+    "gancho": "Why is every day a tiny bit longer than it used to be?",
+    "formula": "pregunta",
+    "fuga": "segunda frase",
+    "pct_visto": 63.25999999999999,
+    "vistas": 1335
    },
    "qC0da7WkOYE": {
     "duracion": 32,
@@ -21291,7 +21497,7 @@
     }
    ],
    "suscritos_o_no": {
-    "error": "<HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-29&metrics=views%2CaverageViewPercentage&dimensions=subscri"
+    "error": "<HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-29&metrics=views%2CaverageViewPercentage&dimensions=subscri"
    },
    "terminos_busqueda": [
     {
@@ -21393,6 +21599,10 @@
      "YT_CHANNEL": 1,
      "YT_SEARCH": 2,
      "EXT_URL": 5
+    },
+    "pRRigwMs_zU": {
+     "NO_LINK_OTHER": 0,
+     "YT_SEARCH": 8
     }
    }
   },
@@ -22603,7 +22813,7 @@
    "pendientes": []
   },
   "alcance": {
-   "error": "<HttpError 500 when requesting https://youtubereporting.googleapis.com/v1/reportTypes?alt=json returned \"Internal error encountered.\". Details: \"Internal error encountered.\">"
+   "aviso": "trabajo de alcance creado hoy: las impresiones salen en ~2 dias"
   },
   "senales": {
    "pct_suscritos": null,
@@ -23396,9 +23606,344 @@
      "engagedViews": 1
     }
    ],
-   "por_dia": {
-    "error": "<HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-29&metrics=views%2CsubscribersGained%2CestimatedMinutesWatc"
-   },
+   "por_dia": [
+    {
+     "day": "2026-11-01",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-02",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-03",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-04",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-05",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-06",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-07",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-08",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-09",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-10",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-11",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-12",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-13",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-14",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-15",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-16",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-17",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-18",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-19",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-20",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-21",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-22",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-23",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-24",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-25",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-26",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-27",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-28",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-29",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-30",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-01",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-02",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-03",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-04",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-05",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-06",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-07",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-08",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-09",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-10",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-11",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-12",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-13",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-14",
+     "views": 4,
+     "subscribersGained": 1,
+     "estimatedMinutesWatched": 1
+    },
+    {
+     "day": "2026-12-15",
+     "views": 6,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 1
+    },
+    {
+     "day": "2026-12-16",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-17",
+     "views": 1,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-18",
+     "views": 6,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 1
+    },
+    {
+     "day": "2026-12-19",
+     "views": 12,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 1
+    },
+    {
+     "day": "2026-12-20",
+     "views": 17,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 1
+    },
+    {
+     "day": "2026-12-21",
+     "views": 4739,
+     "subscribersGained": 1,
+     "estimatedMinutesWatched": 1092
+    },
+    {
+     "day": "2026-12-22",
+     "views": 1469,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 283
+    },
+    {
+     "day": "2026-12-23",
+     "views": 2074,
+     "subscribersGained": 1,
+     "estimatedMinutesWatched": 725
+    },
+    {
+     "day": "2026-12-24",
+     "views": 2941,
+     "subscribersGained": 2,
+     "estimatedMinutesWatched": 834
+    },
+    {
+     "day": "2026-12-25",
+     "views": 3610,
+     "subscribersGained": 4,
+     "estimatedMinutesWatched": 943
+    },
+    {
+     "day": "2026-12-26",
+     "views": 2771,
+     "subscribersGained": 1,
+     "estimatedMinutesWatched": 738
+    }
+   ],
    "edad_genero": [
     {
      "ageGroup": "age13-17",
@@ -23638,13 +24183,14 @@
     }
    ],
    "trafico_por_video": {
-    "TFZSf80R0VQ": {
-     "NO_LINK_OTHER": 1,
-     "SUBSCRIBER": 1,
-     "YT_CHANNEL": 0,
-     "YT_SEARCH": 39,
-     "YT_OTHER_PAGE": 8,
-     "SHORTS": 1651
+    "zraKVHr6tLQ": {
+     "NO_LINK_OTHER": 0,
+     "SUBSCRIBER": 2,
+     "YT_CHANNEL": 1,
+     "YT_SEARCH": 17,
+     "YT_OTHER_PAGE": 10,
+     "EXT_URL": 2,
+     "SHORTS": 1870
     },
     "gOChR0Nl7QA": {
      "NO_LINK_OTHER": 0,
@@ -23708,7 +24254,7 @@
    "pendientes": []
   },
   "alcance": {
-   "error": "<HttpError 500 when requesting https://youtubereporting.googleapis.com/v1/jobs?alt=json returned \"Internal error encountered.\". Details: \"Internal error encountered.\">"
+   "aviso": "trabajo de alcance creado hoy: las impresiones salen en ~2 dias"
   },
   "senales": {
    "pct_suscritos": 0.0,
@@ -24432,7 +24978,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT44S",
-    "vistas_publicas": 854,
+    "vistas_publicas": 879,
     "likes_publicos": 14,
     "comentarios_publicos": 0,
     "restringido_edad": false,
