@@ -94,9 +94,9 @@ def valla(**k): d = dict(east='false', north='false', south='false', west='false
 
 
 # ---------- objetos ----------
-def item(nombre, tex, padre, esc=1.3, centro=(4.5, 5.), ang=45, emis=None):
+def item(nombre, tex, padre, esc=1.3, centro=(4.5, 5.), ang=45, emis=None, px=None):
     """Objeto del inventario con grosor, como en la mano del juego: la punta (arriba a la izquierda del dibujo) mira hacia -Z y su alto hacia +X."""
-    a = mc.pixeles(tex); al = a[..., 3] > 128; V, U = [], []; g = .5; c, s = math.cos(math.radians(ang)), math.sin(math.radians(ang))
+    a = mc.pixeles(tex) if px is None else px; al = a[..., 3] > 128; V, U = [], []; g = .5; c, s = math.cos(math.radians(ang)), math.sin(math.radians(ang))
     def cara(P, i, j): V.extend(P); U.extend([((j + .5) / 16, (i + .5) / 16)] * 4)
     for i in range(16):
         for j in range(16):
@@ -106,7 +106,7 @@ def item(nombre, tex, padre, esc=1.3, centro=(4.5, 5.), ang=45, emis=None):
             for d, P in (((0, -1), [(x0, y1, -g), (x0, y0, -g), (x0, y0, g), (x0, y1, g)]), ((0, 1), [(x1, y1, g), (x1, y0, g), (x1, y0, -g), (x1, y1, -g)]), ((-1, 0), [(x0, y1, -g), (x0, y1, g), (x1, y1, g), (x1, y1, -g)]), ((1, 0), [(x0, y0, g), (x0, y0, -g), (x1, y0, -g), (x1, y0, g)])):
                 if not q(i + d[0], j + d[1]): cara(P, i, j)
     P = np.array(V, float) * esc / 16; pa = -P[:, 0] * s + P[:, 1] * c; pb = P[:, 0] * c + P[:, 1] * s
-    return mc.objeto(nombre, np.stack([pb, P[:, 2], -pa], 1), np.array(U, float), [0] * (len(V) // 4), [material(tex, nombre='item_' + tex, rug=.7, emis=emis)], padre)
+    return mc.objeto(nombre, np.stack([pb, P[:, 2], -pa], 1), np.array(U, float), [0] * (len(V) // 4), [material(tex, nombre='item_' + tex, rug=.7, emis=emis, px=px)], padre)
 def bloque(nombre, noms, padre=None, loc=(0, 0, 0)):
     """Objeto suelto hecho de bloques: {(x, y, z): (nombre, propiedades)}."""
     m = mc.Mundo(); m.b = dict(noms); o = m.malla(nombre, padre=padre); o.location = loc; return o
