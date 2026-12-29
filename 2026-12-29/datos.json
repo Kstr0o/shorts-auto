@@ -107,7 +107,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT1M56S",
-    "vistas_publicas": 12,
+    "vistas_publicas": 11,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -3550,7 +3550,7 @@
     },
     {
      "day": "2026-12-25",
-     "views": 561,
+     "views": 560,
      "subscribersGained": 0,
      "estimatedMinutesWatched": 76
     },
@@ -7862,7 +7862,7 @@
     },
     {
      "day": "2026-12-25",
-     "views": 346,
+     "views": 344,
      "subscribersGained": 0,
      "estimatedMinutesWatched": 59
     },
@@ -12803,9 +12803,9 @@
     },
     {
      "day": "2026-12-25",
-     "views": 2573,
+     "views": 2570,
      "subscribersGained": 5,
-     "estimatedMinutesWatched": 520
+     "estimatedMinutesWatched": 519
     },
     {
      "day": "2026-12-26",
@@ -14318,7 +14318,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT36S",
-    "vistas_publicas": 682,
+    "vistas_publicas": 706,
     "likes_publicos": 10,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -14332,7 +14332,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT38S",
-    "vistas_publicas": 1274,
+    "vistas_publicas": 1273,
     "likes_publicos": 13,
     "comentarios_publicos": 1,
     "restringido_edad": false,
@@ -14360,7 +14360,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT37S",
-    "vistas_publicas": 847,
+    "vistas_publicas": 848,
     "likes_publicos": 12,
     "comentarios_publicos": 2,
     "restringido_edad": false,
@@ -17039,7 +17039,7 @@
     },
     {
      "day": "2026-12-25",
-     "views": 1292,
+     "views": 1285,
      "subscribersGained": 1,
      "estimatedMinutesWatched": 359
     },
@@ -21497,7 +21497,7 @@
     }
    ],
    "suscritos_o_no": {
-    "error": "<HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-29&metrics=views%2CaverageViewPercentage&dimensions=subscri"
+    "error": "<HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-29&metrics=views%2CaverageViewPercentage&dimensions=subscri"
    },
    "terminos_busqueda": [
     {
@@ -22813,7 +22813,7 @@
    "pendientes": []
   },
   "alcance": {
-   "aviso": "trabajo de alcance creado hoy: las impresiones salen en ~2 dias"
+   "aviso": "trabajo de alcance creado, YouTube aun no ha generado ningun informe"
   },
   "senales": {
    "pct_suscritos": null,
@@ -22888,7 +22888,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT49S",
-    "vistas_publicas": 1348,
+    "vistas_publicas": 1335,
     "likes_publicos": 21,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -23933,9 +23933,9 @@
     },
     {
      "day": "2026-12-25",
-     "views": 3610,
+     "views": 3600,
      "subscribersGained": 4,
-     "estimatedMinutesWatched": 943
+     "estimatedMinutesWatched": 941
     },
     {
      "day": "2026-12-26",
@@ -24192,6 +24192,14 @@
      "EXT_URL": 2,
      "SHORTS": 1870
     },
+    "TFZSf80R0VQ": {
+     "NO_LINK_OTHER": 1,
+     "SUBSCRIBER": 1,
+     "YT_CHANNEL": 0,
+     "YT_SEARCH": 39,
+     "YT_OTHER_PAGE": 8,
+     "SHORTS": 1651
+    },
     "gOChR0Nl7QA": {
      "NO_LINK_OTHER": 0,
      "YT_CHANNEL": 1,
@@ -24254,7 +24262,7 @@
    "pendientes": []
   },
   "alcance": {
-   "aviso": "trabajo de alcance creado hoy: las impresiones salen en ~2 dias"
+   "aviso": "trabajo de alcance creado, YouTube aun no ha generado ningun informe"
   },
   "senales": {
    "pct_suscritos": 0.0,
@@ -24768,7 +24776,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT56S",
-    "vistas_publicas": 963,
+    "vistas_publicas": 974,
     "likes_publicos": 34,
     "comentarios_publicos": 1,
     "restringido_edad": false,
@@ -24782,7 +24790,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT55S",
-    "vistas_publicas": 1444,
+    "vistas_publicas": 1442,
     "likes_publicos": 17,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -24839,6 +24847,34 @@
     "programado": null,
     "duracion": "PT1M40S",
     "vistas_publicas": 17,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
+   "XEYVOrAtBvg": {
+    "titulo": "Never Win at This Carnival 🎪",
+    "publicado": "2026-12-23T01:28:08Z",
+    "privacidad": "private",
+    "programado": null,
+    "duracion": "PT2M4S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
+   "kjxhnxkwq2E": {
+    "titulo": "Every \"I'm Fine\" Makes You One Inch Shorter 📏",
+    "publicado": "2026-12-23T01:27:55Z",
+    "privacidad": "private",
+    "programado": null,
+    "duracion": "PT2M3S",
+    "vistas_publicas": 0,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -24930,6 +24966,20 @@
     "rechazo": null,
     "bloqueo_region": null
    },
+   "uf8SGmVx6gM": {
+    "titulo": "Your Hands Glow When You Find Your Person ✨",
+    "publicado": "2026-12-17T01:35:36Z",
+    "privacidad": "private",
+    "programado": null,
+    "duracion": "PT1M39S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
    "PxfhNlsXuhY": {
     "titulo": "11 Boats Went Out. 12 Came Back 🌊",
     "publicado": "2026-12-16T18:21:45Z",
@@ -24943,10 +24993,917 @@
     "estado_subida": "processed",
     "rechazo": null,
     "bloqueo_region": null
+   },
+   "xdjZx234Rco": {
+    "titulo": "Your Shadow Shows the Hero You'll Become 🐈‍⬛",
+    "publicado": "2026-12-16T18:20:13Z",
+    "privacidad": "private",
+    "programado": null,
+    "duracion": "PT1M30S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
+   "zfactTdroWs": {
+    "titulo": "Your Candle Shows Who Would Miss You 🕯️",
+    "publicado": "2026-12-16T18:18:41Z",
+    "privacidad": "private",
+    "programado": null,
+    "duracion": "PT1M32S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
+   "KSsz1kWlSxg": {
+    "titulo": "The Volcano Sneezes Once a Year 🌋",
+    "publicado": "2026-12-16T18:17:15Z",
+    "privacidad": "private",
+    "programado": null,
+    "duracion": "PT2M26S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
+   "Y9U7HZWpE1s": {
+    "titulo": "Every Kid Gets a Dragon Egg. Mine Was a Rock 🐉",
+    "publicado": "2026-12-16T18:14:13Z",
+    "privacidad": "private",
+    "programado": null,
+    "duracion": "PT1M36S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
+   "uyM9Xn20b1w": {
+    "titulo": "My Star Was the Dimmest on the Ship ⭐",
+    "publicado": "2026-12-16T18:12:03Z",
+    "privacidad": "private",
+    "programado": null,
+    "duracion": "PT1M32S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
+   "uyK9qQtw25A": {
+    "titulo": "Your Hands Glow When You Find Your Person ✨",
+    "publicado": "2026-12-16T18:09:44Z",
+    "privacidad": "private",
+    "programado": null,
+    "duracion": "PT1M31S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
    }
   },
-  "analitica": {},
-  "publico": true,
+  "analitica": {
+   "por_video": [
+    {
+     "video": "nlIWEu4NxQE",
+     "views": 2151,
+     "estimatedMinutesWatched": 1754,
+     "averageViewDuration": 69,
+     "averageViewPercentage": 70.68,
+     "likes": 43,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 3
+    },
+    {
+     "video": "82ZE2vlBaqw",
+     "views": 1784,
+     "estimatedMinutesWatched": 1551,
+     "averageViewDuration": 85,
+     "averageViewPercentage": 90,
+     "likes": 37,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 4
+    },
+    {
+     "video": "cQUHuEZ_KhM",
+     "views": 1451,
+     "estimatedMinutesWatched": 832,
+     "averageViewDuration": 53,
+     "averageViewPercentage": 55.83,
+     "likes": 23,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 4
+    },
+    {
+     "video": "y-ltKHk7HNA",
+     "views": 1423,
+     "estimatedMinutesWatched": 1413,
+     "averageViewDuration": 87,
+     "averageViewPercentage": 58.03,
+     "likes": 33,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 3
+    },
+    {
+     "video": "9bP5IWoOH98",
+     "views": 1395,
+     "estimatedMinutesWatched": 840,
+     "averageViewDuration": 55,
+     "averageViewPercentage": 55.230000000000004,
+     "likes": 32,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 2
+    },
+    {
+     "video": "WsqIHfu34EY",
+     "views": 1324,
+     "estimatedMinutesWatched": 906,
+     "averageViewDuration": 59,
+     "averageViewPercentage": 60.870000000000005,
+     "likes": 50,
+     "comments": 1,
+     "shares": 0,
+     "subscribersGained": 7
+    },
+    {
+     "video": "qh9cpjc88Bk",
+     "views": 1314,
+     "estimatedMinutesWatched": 969,
+     "averageViewDuration": 65,
+     "averageViewPercentage": 66.31,
+     "likes": 29,
+     "comments": 2,
+     "shares": 0,
+     "subscribersGained": 5
+    },
+    {
+     "video": "PxfhNlsXuhY",
+     "views": 1141,
+     "estimatedMinutesWatched": 529,
+     "averageViewDuration": 42,
+     "averageViewPercentage": 49.62,
+     "likes": 10,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 3
+    },
+    {
+     "video": "U7Z2_O7-UZY",
+     "views": 416,
+     "estimatedMinutesWatched": 661,
+     "averageViewDuration": 103,
+     "averageViewPercentage": 105.69,
+     "likes": 13,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "T8Wp5D_-U0w",
+     "views": 16,
+     "estimatedMinutesWatched": 15,
+     "averageViewDuration": 145,
+     "averageViewPercentage": 145.17,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "3iS1GjXhIgk",
+     "views": 4,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 18,
+     "averageViewPercentage": 19.14,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    }
+   ],
+   "por_video_enganchados": [
+    {
+     "video": "nlIWEu4NxQE",
+     "views": 2151,
+     "engagedViews": 1306
+    },
+    {
+     "video": "82ZE2vlBaqw",
+     "views": 1784,
+     "engagedViews": 990
+    },
+    {
+     "video": "cQUHuEZ_KhM",
+     "views": 1451,
+     "engagedViews": 821
+    },
+    {
+     "video": "y-ltKHk7HNA",
+     "views": 1423,
+     "engagedViews": 850
+    },
+    {
+     "video": "9bP5IWoOH98",
+     "views": 1395,
+     "engagedViews": 727
+    },
+    {
+     "video": "WsqIHfu34EY",
+     "views": 1324,
+     "engagedViews": 788
+    },
+    {
+     "video": "qh9cpjc88Bk",
+     "views": 1314,
+     "engagedViews": 722
+    },
+    {
+     "video": "PxfhNlsXuhY",
+     "views": 1141,
+     "engagedViews": 635
+    },
+    {
+     "video": "U7Z2_O7-UZY",
+     "views": 416,
+     "engagedViews": 242
+    },
+    {
+     "video": "T8Wp5D_-U0w",
+     "views": 16,
+     "engagedViews": 6
+    },
+    {
+     "video": "3iS1GjXhIgk",
+     "views": 4,
+     "engagedViews": 2
+    }
+   ],
+   "por_dia": [
+    {
+     "day": "2026-11-01",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-02",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-03",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-04",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-05",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-06",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-07",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-08",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-09",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-10",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-11",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-12",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-13",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-14",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-15",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-16",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-17",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-18",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-19",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-20",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-21",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-22",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-23",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-24",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-25",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-26",
+     "views": 61,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 2
+    },
+    {
+     "day": "2026-11-27",
+     "views": 7,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-28",
+     "views": 31,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 1
+    },
+    {
+     "day": "2026-11-29",
+     "views": 13,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-30",
+     "views": 18,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-01",
+     "views": 166,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 6
+    },
+    {
+     "day": "2026-12-02",
+     "views": 125,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 5
+    },
+    {
+     "day": "2026-12-03",
+     "views": 196,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 8
+    },
+    {
+     "day": "2026-12-04",
+     "views": 210,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 9
+    },
+    {
+     "day": "2026-12-05",
+     "views": 368,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 16
+    },
+    {
+     "day": "2026-12-06",
+     "views": 101,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 4
+    },
+    {
+     "day": "2026-12-07",
+     "views": 2,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-08",
+     "views": 1,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-09",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-10",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-11",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-12",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-13",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-14",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-15",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-16",
+     "views": 185,
+     "subscribersGained": 1,
+     "estimatedMinutesWatched": 94
+    },
+    {
+     "day": "2026-12-17",
+     "views": 2054,
+     "subscribersGained": 3,
+     "estimatedMinutesWatched": 1600
+    },
+    {
+     "day": "2026-12-18",
+     "views": 318,
+     "subscribersGained": 3,
+     "estimatedMinutesWatched": 244
+    },
+    {
+     "day": "2026-12-19",
+     "views": 1120,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 660
+    },
+    {
+     "day": "2026-12-20",
+     "views": 1417,
+     "subscribersGained": 6,
+     "estimatedMinutesWatched": 1052
+    },
+    {
+     "day": "2026-12-21",
+     "views": 443,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 319
+    },
+    {
+     "day": "2026-12-22",
+     "views": 1467,
+     "subscribersGained": 9,
+     "estimatedMinutesWatched": 1342
+    },
+    {
+     "day": "2026-12-23",
+     "views": 22,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 11
+    },
+    {
+     "day": "2026-12-24",
+     "views": 1722,
+     "subscribersGained": 4,
+     "estimatedMinutesWatched": 1508
+    },
+    {
+     "day": "2026-12-25",
+     "views": 2181,
+     "subscribersGained": 3,
+     "estimatedMinutesWatched": 1583
+    },
+    {
+     "day": "2026-12-26",
+     "views": 1469,
+     "subscribersGained": 4,
+     "estimatedMinutesWatched": 854
+    }
+   ],
+   "edad_genero": [
+    {
+     "ageGroup": "age13-17",
+     "gender": "female",
+     "viewerPercentage": 11.4
+    },
+    {
+     "ageGroup": "age13-17",
+     "gender": "male",
+     "viewerPercentage": 12
+    },
+    {
+     "ageGroup": "age18-24",
+     "gender": "female",
+     "viewerPercentage": 3.6
+    },
+    {
+     "ageGroup": "age18-24",
+     "gender": "male",
+     "viewerPercentage": 4
+    },
+    {
+     "ageGroup": "age25-34",
+     "gender": "female",
+     "viewerPercentage": 15.5
+    },
+    {
+     "ageGroup": "age25-34",
+     "gender": "male",
+     "viewerPercentage": 11.5
+    },
+    {
+     "ageGroup": "age35-44",
+     "gender": "female",
+     "viewerPercentage": 18.7
+    },
+    {
+     "ageGroup": "age35-44",
+     "gender": "male",
+     "viewerPercentage": 12.1
+    },
+    {
+     "ageGroup": "age45-54",
+     "gender": "female",
+     "viewerPercentage": 4.8
+    },
+    {
+     "ageGroup": "age45-54",
+     "gender": "male",
+     "viewerPercentage": 5.5
+    },
+    {
+     "ageGroup": "age55-64",
+     "gender": "female",
+     "viewerPercentage": 0.4
+    },
+    {
+     "ageGroup": "age55-64",
+     "gender": "male",
+     "viewerPercentage": 0.5
+    }
+   ],
+   "paises": [
+    {
+     "country": "US",
+     "views": 8097
+    },
+    {
+     "country": "GB",
+     "views": 494
+    },
+    {
+     "country": "IN",
+     "views": 480
+    },
+    {
+     "country": "ZA",
+     "views": 388
+    },
+    {
+     "country": "PH",
+     "views": 383
+    },
+    {
+     "country": "KE",
+     "views": 209
+    },
+    {
+     "country": "NG",
+     "views": 176
+    },
+    {
+     "country": "CA",
+     "views": 77
+    },
+    {
+     "country": "DE",
+     "views": 68
+    },
+    {
+     "country": "AU",
+     "views": 63
+    },
+    {
+     "country": "GH",
+     "views": 38
+    },
+    {
+     "country": "JM",
+     "views": 33
+    },
+    {
+     "country": "MY",
+     "views": 29
+    },
+    {
+     "country": "AE",
+     "views": 23
+    },
+    {
+     "country": "NZ",
+     "views": 23
+    }
+   ],
+   "origen_trafico": [
+    {
+     "insightTrafficSourceType": "SHORTS",
+     "views": 13227
+    },
+    {
+     "insightTrafficSourceType": "YT_SEARCH",
+     "views": 394
+    },
+    {
+     "insightTrafficSourceType": "YT_OTHER_PAGE",
+     "views": 40
+    },
+    {
+     "insightTrafficSourceType": "YT_CHANNEL",
+     "views": 31
+    },
+    {
+     "insightTrafficSourceType": "SUBSCRIBER",
+     "views": 2
+    },
+    {
+     "insightTrafficSourceType": "NO_LINK_OTHER",
+     "views": 1
+    },
+    {
+     "insightTrafficSourceType": "EXT_URL",
+     "views": 1
+    },
+    {
+     "insightTrafficSourceType": "PLAYLIST",
+     "views": 1
+    }
+   ],
+   "suscritos_o_no": [
+    {
+     "subscribedStatus": "UNSUBSCRIBED",
+     "views": 13691,
+     "averageViewPercentage": 64.99
+    },
+    {
+     "subscribedStatus": "SUBSCRIBED",
+     "views": 6,
+     "averageViewPercentage": 67.07
+    }
+   ],
+   "terminos_busqueda": [
+    {
+     "insightTrafficSourceDetail": "the heroes shadow full story",
+     "views": 10
+    },
+    {
+     "insightTrafficSourceDetail": "ai chihuahua",
+     "views": 4
+    },
+    {
+     "insightTrafficSourceDetail": "bad english",
+     "views": 4
+    },
+    {
+     "insightTrafficSourceDetail": "crunchy squishy",
+     "views": 4
+    },
+    {
+     "insightTrafficSourceDetail": "garden tower defense",
+     "views": 4
+    },
+    {
+     "insightTrafficSourceDetail": "i treated you bad michael jackson",
+     "views": 4
+    },
+    {
+     "insightTrafficSourceDetail": "music work",
+     "views": 4
+    },
+    {
+     "insightTrafficSourceDetail": "pee",
+     "views": 4
+    },
+    {
+     "insightTrafficSourceDetail": "primate",
+     "views": 4
+    },
+    {
+     "insightTrafficSourceDetail": "romanus song",
+     "views": 4
+    },
+    {
+     "insightTrafficSourceDetail": "salish matter",
+     "views": 4
+    },
+    {
+     "insightTrafficSourceDetail": "scary videos",
+     "views": 4
+    },
+    {
+     "insightTrafficSourceDetail": "shorts",
+     "views": 4
+    },
+    {
+     "insightTrafficSourceDetail": "soccer highlights",
+     "views": 4
+    },
+    {
+     "insightTrafficSourceDetail": "my star",
+     "views": 3
+    }
+   ],
+   "trafico_por_video": {
+    "nlIWEu4NxQE": {
+     "NO_LINK_OTHER": 0,
+     "YT_CHANNEL": 5,
+     "YT_SEARCH": 60,
+     "YT_OTHER_PAGE": 17,
+     "SHORTS": 2048
+    },
+    "82ZE2vlBaqw": {
+     "NO_LINK_OTHER": 0,
+     "YT_CHANNEL": 3,
+     "YT_SEARCH": 50,
+     "YT_OTHER_PAGE": 9,
+     "SHORTS": 1722
+    },
+    "cQUHuEZ_KhM": {
+     "NO_LINK_OTHER": 0,
+     "SUBSCRIBER": 1,
+     "YT_CHANNEL": 1,
+     "YT_SEARCH": 24,
+     "YT_OTHER_PAGE": 2,
+     "SHORTS": 1423
+    },
+    "y-ltKHk7HNA": {
+     "NO_LINK_OTHER": 0,
+     "YT_CHANNEL": 2,
+     "YT_SEARCH": 50,
+     "YT_OTHER_PAGE": 3,
+     "EXT_URL": 1,
+     "SHORTS": 1367
+    },
+    "9bP5IWoOH98": {
+     "NO_LINK_OTHER": 0,
+     "YT_CHANNEL": 1,
+     "YT_SEARCH": 38,
+     "YT_OTHER_PAGE": 2,
+     "SHORTS": 1354
+    },
+    "WsqIHfu34EY": {
+     "NO_LINK_OTHER": 1,
+     "YT_CHANNEL": 4,
+     "YT_SEARCH": 43,
+     "EXT_URL": 0,
+     "PLAYLIST": 1,
+     "SHORTS": 1275
+    },
+    "qh9cpjc88Bk": {
+     "NO_LINK_OTHER": 0,
+     "SUBSCRIBER": 1,
+     "YT_CHANNEL": 3,
+     "YT_SEARCH": 38,
+     "YT_OTHER_PAGE": 4,
+     "SHORTS": 1268
+    },
+    "PxfhNlsXuhY": {
+     "NO_LINK_OTHER": 0,
+     "YT_SEARCH": 29,
+     "YT_OTHER_PAGE": 1,
+     "SHORTS": 1111
+    },
+    "U7Z2_O7-UZY": {
+     "NO_LINK_OTHER": 0,
+     "YT_CHANNEL": 3,
+     "YT_SEARCH": 29,
+     "YT_OTHER_PAGE": 1,
+     "SHORTS": 383
+    },
+    "T8Wp5D_-U0w": {
+     "YT_CHANNEL": 5,
+     "YT_SEARCH": 1,
+     "SHORTS": 10
+    }
+   }
+  },
   "comentarios_nuevos": [
    {
     "video": "jc-IjUmb2z0",
@@ -24966,19 +25923,330 @@
      "texto": "P😊"
     }
    ]
+  },
+  "alcance": {
+   "aviso": "trabajo de alcance creado hoy: las impresiones salen en ~2 dias"
+  },
+  "senales": {
+   "pct_suscritos": 0.0,
+   "comentarios_por_mil": 0.2,
+   "pct_busqueda": 2.9,
+   "terminos": [
+    [
+     "the heroes shadow full story",
+     10
+    ],
+    [
+     "ai chihuahua",
+     4
+    ],
+    [
+     "bad english",
+     4
+    ],
+    [
+     "crunchy squishy",
+     4
+    ],
+    [
+     "garden tower defense",
+     4
+    ],
+    [
+     "i treated you bad michael jackson",
+     4
+    ],
+    [
+     "music work",
+     4
+    ],
+    [
+     "pee",
+     4
+    ],
+    [
+     "primate",
+     4
+    ],
+    [
+     "romanus song",
+     4
+    ]
+   ],
+   "mediana_vistas": 1324,
+   "destacados": []
+  },
+  "retencion": {
+   "nlIWEu4NxQE": {
+    "duracion": 99,
+    "inicio": 1.35,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 10.0,
+    "caidas": [
+     {
+      "seg": 1.0,
+      "pierde_pct": 6.4
+     },
+     {
+      "seg": 5.0,
+      "pierde_pct": 6.0
+     },
+     {
+      "seg": 5.9,
+      "pierde_pct": 4.0
+     }
+    ],
+    "final_pct": 34.8,
+    "desliza_pct_por_punto": 0.56,
+    "vs_parecidos": 0.73,
+    "formula": "dato (titulo)",
+    "fuga": "inicio",
+    "pct_visto": 70.68,
+    "vistas": 2151
+   },
+   "82ZE2vlBaqw": {
+    "duracion": 95,
+    "inicio": 1.593,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 11.8,
+    "caidas": [
+     {
+      "seg": 1.0,
+      "pierde_pct": 7.4
+     },
+     {
+      "seg": 5.7,
+      "pierde_pct": 4.4
+     },
+     {
+      "seg": 1.9,
+      "pierde_pct": 4.4
+     }
+    ],
+    "final_pct": 43.3,
+    "desliza_pct_por_punto": 0.45,
+    "vs_parecidos": 0.8,
+    "formula": "sin-formula (titulo)",
+    "fuga": "inicio",
+    "pct_visto": 90,
+    "vistas": 1784
+   },
+   "cQUHuEZ_KhM": {
+    "duracion": 95,
+    "inicio": 1.313,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 9.8,
+    "caidas": [
+     {
+      "seg": 1.0,
+      "pierde_pct": 5.9
+     },
+     {
+      "seg": 5.7,
+      "pierde_pct": 5.0
+     },
+     {
+      "seg": 4.8,
+      "pierde_pct": 4.5
+     }
+    ],
+    "final_pct": 29.0,
+    "desliza_pct_por_punto": 0.61,
+    "vs_parecidos": 0.67,
+    "formula": "aviso (titulo)",
+    "fuga": "inicio",
+    "pct_visto": 55.83,
+    "vistas": 1451
+   },
+   "y-ltKHk7HNA": {
+    "duracion": 151,
+    "inicio": 1.294,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 0.0,
+    "caidas": [
+     {
+      "seg": 1.5,
+      "pierde_pct": 6.4
+     },
+     {
+      "seg": 7.6,
+      "pierde_pct": 6.0
+     },
+     {
+      "seg": 6.0,
+      "pierde_pct": 5.5
+     }
+    ],
+    "final_pct": 27.2,
+    "desliza_pct_por_punto": 0.68,
+    "vs_parecidos": 0.73,
+    "formula": "sin-formula (titulo)",
+    "fuga": "inicio",
+    "pct_visto": 58.03,
+    "vistas": 1423
+   },
+   "9bP5IWoOH98": {
+    "duracion": 101,
+    "inicio": 1.312,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 4.7,
+    "caidas": [
+     {
+      "seg": 5.1,
+      "pierde_pct": 7.8
+     },
+     {
+      "seg": 6.1,
+      "pierde_pct": 6.2
+     },
+     {
+      "seg": 1.0,
+      "pierde_pct": 4.7
+     }
+    ],
+    "final_pct": 28.7,
+    "desliza_pct_por_punto": 0.65,
+    "vs_parecidos": 0.67,
+    "formula": "a-ti (titulo)",
+    "fuga": "segunda frase",
+    "pct_visto": 55.230000000000004,
+    "vistas": 1395
+   },
+   "WsqIHfu34EY": {
+    "duracion": 97,
+    "inicio": 1.299,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 9.2,
+    "caidas": [
+     {
+      "seg": 4.9,
+      "pierde_pct": 7.1
+     },
+     {
+      "seg": 1.0,
+      "pierde_pct": 6.1
+     },
+     {
+      "seg": 5.8,
+      "pierde_pct": 4.7
+     }
+    ],
+    "final_pct": 28.9,
+    "desliza_pct_por_punto": 0.63,
+    "vs_parecidos": 0.71,
+    "formula": "a-ti (titulo)",
+    "fuga": "segunda frase",
+    "pct_visto": 60.870000000000005,
+    "vistas": 1324
+   },
+   "qh9cpjc88Bk": {
+    "duracion": 99,
+    "inicio": 1.42,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 10.5,
+    "caidas": [
+     {
+      "seg": 5.0,
+      "pierde_pct": 7.2
+     },
+     {
+      "seg": 1.0,
+      "pierde_pct": 6.8
+     },
+     {
+      "seg": 5.9,
+      "pierde_pct": 6.6
+     }
+    ],
+    "final_pct": 34.7,
+    "desliza_pct_por_punto": 0.55,
+    "vs_parecidos": 0.77,
+    "formula": "sin-formula (titulo)",
+    "fuga": "segunda frase",
+    "pct_visto": 66.31,
+    "vistas": 1314
+   },
+   "PxfhNlsXuhY": {
+    "duracion": 85,
+    "inicio": 1.246,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 7.7,
+    "caidas": [
+     {
+      "seg": 5.1,
+      "pierde_pct": 7.2
+     },
+     {
+      "seg": 0.8,
+      "pierde_pct": 4.9
+     },
+     {
+      "seg": 6.8,
+      "pierde_pct": 4.7
+     }
+    ],
+    "final_pct": 23.0,
+    "desliza_pct_por_punto": 0.71,
+    "vs_parecidos": 0.58,
+    "formula": "sin-formula (titulo)",
+    "fuga": "segunda frase",
+    "pct_visto": 49.62,
+    "vistas": 1141
+   },
+   "U7Z2_O7-UZY": {
+    "duracion": 98,
+    "inicio": 1.773,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 6.1,
+    "caidas": [
+     {
+      "seg": 6.9,
+      "pierde_pct": 4.4
+     },
+     {
+      "seg": 4.9,
+      "pierde_pct": 4.4
+     },
+     {
+      "seg": 5.9,
+      "pierde_pct": 4.0
+     }
+    ],
+    "final_pct": 45.0,
+    "desliza_pct_por_punto": 0.49,
+    "vs_parecidos": 0.73,
+    "formula": "sin-formula (titulo)",
+    "fuga": "segunda frase",
+    "pct_visto": 105.69,
+    "vistas": 416
+   }
   }
  },
  "MINECRAFT": {
   "canal_id": "UCspSnXxecv1Scf2XjEGDgNg",
   "suscriptores": "1",
   "videos": {
+   "gnhbTfY12YQ": {
+    "titulo": "Who Killed This Villager?",
+    "publicado": "2026-12-29T17:09:31Z",
+    "privacidad": "private",
+    "programado": "2026-12-30T14:00:00Z",
+    "duracion": "PT38S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
    "n74-NDV391k": {
     "titulo": "Your Golem Is Pushing Your House Off a Cliff",
     "publicado": "2026-12-29T14:00:12Z",
     "privacidad": "public",
     "programado": null,
     "duracion": "PT44S",
-    "vistas_publicas": 879,
+    "vistas_publicas": 934,
     "likes_publicos": 14,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -24987,14 +26255,374 @@
     "bloqueo_region": null
    }
   },
-  "analitica": {},
-  "publico": true,
+  "analitica": {
+   "por_video": [],
+   "por_video_enganchados": [],
+   "por_dia": [
+    {
+     "day": "2026-11-01",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-02",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-03",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-04",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-05",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-06",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-07",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-08",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-09",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-10",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-11",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-12",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-13",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-14",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-15",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-16",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-17",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-18",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-19",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-20",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-21",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-22",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-23",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-24",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-25",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-26",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-27",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-28",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-29",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-30",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-01",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-02",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-03",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-04",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-05",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-06",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-07",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-08",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-09",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-10",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-11",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-12",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-13",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-14",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-15",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-16",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-17",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-18",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-19",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-20",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-21",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-22",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-23",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-24",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-25",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-26",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    }
+   ],
+   "edad_genero": [],
+   "paises": [],
+   "origen_trafico": [],
+   "suscritos_o_no": {
+    "error": "<HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-29&metrics=views%2CaverageViewPercentage&dimensions=subscri"
+   },
+   "terminos_busqueda": [],
+   "trafico_por_video": {}
+  },
   "comentarios_nuevos": [],
   "comentarios_resumen": {
    "total": 0,
    "sin_responder": 0,
    "pendientes": []
-  }
+  },
+  "alcance": {
+   "aviso": "trabajo de alcance creado hoy: las impresiones salen en ~2 dias"
+  },
+  "senales": {
+   "pct_suscritos": null,
+   "comentarios_por_mil": null,
+   "pct_busqueda": null,
+   "terminos": [],
+   "mediana_vistas": 0,
+   "destacados": []
+  },
+  "retencion": {}
  },
  "PODCASTS": {
   "error": "'items'"

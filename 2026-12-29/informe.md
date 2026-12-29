@@ -693,7 +693,7 @@ Comentarios nuevos: 0
 Suscriptores: 0. Videos: 25.
 
 ### Senales de crecimiento
-- Impresiones (miniaturas, ultimos ? dias): trabajo de alcance creado hoy: las impresiones salen en ~2 dias. Si suben sin que suban las vistas, YouTube esta probando el video: mejorar titulo y miniatura.
+- Impresiones (miniaturas, ultimos ? dias): trabajo de alcance creado, YouTube aun no ha generado ningun informe. Si suben sin que suban las vistas, YouTube esta probando el video: mejorar titulo y miniatura.
 - % de vistas de suscritos (la API no da "recurrentes"; es lo mas parecido): None%
 - Comentarios por cada 1.000 vistas: 0.0
 - % de vistas desde la busqueda de YouTube: 90.3% | buscan: "steel wheel" (2), "tank bed" (2), "extreme hillside homes" (1), "mountain buildings" (1), "pendulum clock sound" (1), "weirdest houses in the world" (1)
@@ -733,7 +733,7 @@ Comentarios nuevos: 0
 Suscriptores: 13. Videos: 27.
 
 ### Senales de crecimiento
-- Impresiones (miniaturas, ultimos ? dias): trabajo de alcance creado hoy: las impresiones salen en ~2 dias. Si suben sin que suban las vistas, YouTube esta probando el video: mejorar titulo y miniatura.
+- Impresiones (miniaturas, ultimos ? dias): trabajo de alcance creado, YouTube aun no ha generado ningun informe. Si suben sin que suban las vistas, YouTube esta probando el video: mejorar titulo y miniatura.
 - % de vistas de suscritos (la API no da "recurrentes"; es lo mas parecido): 0.0%
 - Comentarios por cada 1.000 vistas: 0.0
 - % de vistas desde la busqueda de YouTube: 2.4% | buscan: "plim plim" (20), "cumbias instrumentales" (10), "nacho y dagar" (5), "fruti novelas" (4), "vr 360" (4), "mamaguevo mamaguevo cancion" (3), "arta" (2), "caballos de campo" (2), "cachay" (2), "chop suey" (2)
@@ -770,7 +770,7 @@ Se quedaron viendo (engagedViews / vistas, como en Studio): 48% de media pondera
 
 Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados, impresiones y CTR si hay, % busqueda en los mas vistos):
 - Cómo un perno de acero se convierte en una rama [2026-12-24T17:00]: 1902 vistas, 84% visto, 14 likes, 4 compartidos, +2 subs, 1% busqueda, se quedan 46%
-- * Cómo una playa salada da agua dulce [2026-12-25T17:00]: 1705 vistas, 60% visto, 20 likes, 1 compartidos, +1 subs, se quedan 46%
+- * Cómo una playa salada da agua dulce [2026-12-25T17:00]: 1705 vistas, 60% visto, 20 likes, 1 compartidos, +1 subs, 2% busqueda, se quedan 46%
 - * Cómo un hoyo en el jardín se convierte en un pozo de buceo [2026-12-25T20:00]: 1591 vistas, 77% visto, 18 likes, 0 compartidos, +3 subs, 3% busqueda, se quedan 48%
 - * Cómo el agua de un lago se vuelve potable [2026-12-26T17:00]: 1268 vistas, 61% visto, 15 likes, 0 compartidos, +0 subs, 2% busqueda, se quedan 51%
 - * Subir un río 5 metros con una sola espiral 🌀 [2026-12-23T20:00]: 1236 vistas, 53% visto, 11 likes, 0 compartidos, +0 subs, 1% busqueda, se quedan 47%
@@ -801,15 +801,50 @@ Comentarios de primer nivel: 0, sin responder: 0
 Comentarios nuevos: 0
 
 ## Stud Town Stories
-Suscriptores: 28. Videos: 13.
+Suscriptores: 28. Videos: 22.
 
 ### Senales de crecimiento
-- Impresiones (miniaturas, ultimos ? dias): sin datos. Si suben sin que suban las vistas, YouTube esta probando el video: mejorar titulo y miniatura.
-- % de vistas de suscritos (la API no da "recurrentes"; es lo mas parecido): ?%
-- Comentarios por cada 1.000 vistas: ?
-- % de vistas desde la busqueda de YouTube: ?%
-- Destacados (>= 3x la mediana de ? vistas): ninguno. Sacar pronto mas del mismo estilo (mismo nicho, formato, titulo y miniatura parecidos).
-Aun no hay analitica (YouTube tarda 1-2 dias en dar datos).
+- Impresiones (miniaturas, ultimos ? dias): trabajo de alcance creado hoy: las impresiones salen en ~2 dias. Si suben sin que suban las vistas, YouTube esta probando el video: mejorar titulo y miniatura.
+- % de vistas de suscritos (la API no da "recurrentes"; es lo mas parecido): 0.0%
+- Comentarios por cada 1.000 vistas: 0.2
+- % de vistas desde la busqueda de YouTube: 2.9% | buscan: "the heroes shadow full story" (10), "ai chihuahua" (4), "bad english" (4), "crunchy squishy" (4), "garden tower defense" (4), "i treated you bad michael jackson" (4), "music work" (4), "pee" (4), "primate" (4), "romanus song" (4)
+- Destacados (>= 3x la mediana de 1324 vistas): ninguno. Sacar pronto mas del mismo estilo (mismo nicho, formato, titulo y miniatura parecidos).
+
+### Donde se va la gente (retencion por segundo, videos con 100 vistas o mas)
+Pierde en el gancho = % del publico inicial que se va en los 3 primeros segundos (Short) o 30 (largo); en Shorts, por debajo de 25 va bien. Caida = el momento con la bajada mas brusca y lo que sonaba ahi (aprox., por palabras de cada escena). vs parecidos: 0,5 = igual que videos de la misma duracion en YouTube; mas es mejor.
+Fuga = en que parte cae esa bajada: inicio (3 primeros segundos), segunda frase (hasta el 10), mitad o final (ultimos 3,5 s). En el siguiente guion se arregla una sola: la que mas se repite en los ultimos.
+
+| video | publicado | dur | fuga | pierde en el gancho | mayor caida | final | vs parecidos | formula |
+|---|---|---|---|---|---|---|---|---|
+| My Grandma Sells Minutes for $1 ⏳ | 2026-12-24 | 95 s | inicio | 11.8% | -7.4% en el seg 1 | 43.3% | 0.8 | sin-formula (titulo) |
+| Every Kid Gets a Dragon Egg. Mine Was a Rock 🐉 | 2026-12-20 | 99 s | segunda frase | 10.5% | -7.2% en el seg 5 | 34.7% | 0.77 | sin-formula (titulo) |
+| 212 Days Without a Paper Plane ✈️ | 2026-12-25 | 99 s | inicio | 10.0% | -6.4% en el seg 1 | 34.8% | 0.73 | dato (titulo) |
+| The Giant Who Never Missed 🪨 | 2026-12-26 | 95 s | inicio | 9.8% | -5.9% en el seg 1 | 29.0% | 0.67 | aviso (titulo) |
+| Your Shadow Shows the Hero You'll Become 🐈‍⬛ | 2026-12-22 | 97 s | segunda frase | 9.2% | -7.1% en el seg 5 | 28.9% | 0.71 | a-ti (titulo) |
+| 11 Boats Went Out. 12 Came Back 🌊 | 2026-12-16 | 85 s | segunda frase | 7.7% | -7.2% en el seg 5 | 23.0% | 0.58 | sin-formula (titulo) |
+| My Star Was the Dimmest on the Ship ⭐ | 2026-12-21 | 98 s | segunda frase | 6.1% | -4.4% en el seg 7 | 45.0% | 0.73 | sin-formula (titulo) |
+| Your Candle Shows Who Would Miss You 🕯️ | 2026-12-19 | 101 s | segunda frase | 4.7% | -7.8% en el seg 5 | 28.7% | 0.67 | a-ti (titulo) |
+| The Volcano Sneezes Once a Year 🌋 | 2026-12-17 | 151 s | inicio | 0.0% | -6.4% en el seg 2 | 27.2% | 0.73 | sin-formula (titulo) |
+
+Fuga de los ultimos 9 con curva: segunda frase 5, inicio 4
+
+Por formula de gancho (menos perdida = mejor; con pocas muestras es solo una pista): a-ti: 2 videos, pierde 6.9% en el gancho, 58.1% visto; sin-formula: 5 videos, pierde 7.2% en el gancho, 73.9% visto; aviso: 1 videos, pierde 9.8% en el gancho, 55.8% visto; dato: 1 videos, pierde 10.0% en el gancho, 70.7% visto
+
+% visto medio (ponderado por vistas): 66%. Objetivo Shorts: 80% o mas (lo ideal, mas de 100% = lo ven otra vez). Por debajo: 8 de 11 videos (marcados con *).
+Se quedaron viendo (engagedViews / vistas, como en Studio): 57% de media ponderada. Objetivo: 75% o mas. Por video, "se quedan X%" al final de cada linea de abajo.
+
+Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados, impresiones y CTR si hay, % busqueda en los mas vistos):
+- * 212 Days Without a Paper Plane ✈️ [2026-12-25T16:01]: 2151 vistas, 71% visto, 43 likes, 0 compartidos, +3 subs, 3% busqueda, se quedan 61%
+- My Grandma Sells Minutes for $1 ⏳ [2026-12-24T16:01]: 1784 vistas, 90% visto, 37 likes, 0 compartidos, +4 subs, 3% busqueda, se quedan 55%
+- * The Giant Who Never Missed 🪨 [2026-12-26T16:01]: 1451 vistas, 56% visto, 23 likes, 0 compartidos, +4 subs, 2% busqueda, se quedan 57%
+- * The Volcano Sneezes Once a Year 🌋 [2026-12-17T16:01]: 1423 vistas, 58% visto, 33 likes, 0 compartidos, +3 subs, 4% busqueda, se quedan 60%
+- * Your Candle Shows Who Would Miss You 🕯️ [2026-12-19T16:01]: 1395 vistas, 55% visto, 32 likes, 0 compartidos, +2 subs, 3% busqueda, se quedan 52%
+- * Your Shadow Shows the Hero You'll Become 🐈‍⬛ [2026-12-22T16:01]: 1324 vistas, 61% visto, 50 likes, 0 compartidos, +7 subs, 3% busqueda, se quedan 60%
+- * Every Kid Gets a Dragon Egg. Mine Was a Rock 🐉 [2026-12-20T16:01]: 1314 vistas, 66% visto, 29 likes, 0 compartidos, +5 subs, 3% busqueda, se quedan 55%
+- * 11 Boats Went Out. 12 Came Back 🌊 [2026-12-16T18:21]: 1141 vistas, 50% visto, 10 likes, 0 compartidos, +3 subs, 3% busqueda, se quedan 56%
+- My Star Was the Dimmest on the Ship ⭐ [2026-12-21T16:01]: 416 vistas, 106% visto, 13 likes, 0 compartidos, +0 subs, 7% busqueda, se quedan 58%
+- My Snowman Was Warm. That Was the Problem ☃️ [2026-12-23T16:00]: 16 vistas, 145% visto, 0 likes, 0 compartidos, +0 subs, 6% busqueda, se quedan 38%
+- * Your Hands Glow When You Find Your Person ✨ [2026-12-18T16:02]: 4 vistas, 19% visto, 0 likes, 0 compartidos, +0 subs, se quedan 50%
 
 Moderacion: 0 videos con restriccion de edad, rechazo o bloqueo
 
@@ -821,19 +856,19 @@ Triaje: preguntas 0, correcciones 0, cebo 0, elogios 1 (preguntas = contestar y 
 - (You Float When Your Person Walks In 🎈) 'P😊' [0 likes]
 
 ## Overworld Untold
-Suscriptores: 1. Videos: 1.
+Suscriptores: 1. Videos: 2.
 
 ### Senales de crecimiento
-- Impresiones (miniaturas, ultimos ? dias): sin datos. Si suben sin que suban las vistas, YouTube esta probando el video: mejorar titulo y miniatura.
-- % de vistas de suscritos (la API no da "recurrentes"; es lo mas parecido): ?%
-- Comentarios por cada 1.000 vistas: ?
-- % de vistas desde la busqueda de YouTube: ?%
-- Destacados (>= 3x la mediana de ? vistas): ninguno. Sacar pronto mas del mismo estilo (mismo nicho, formato, titulo y miniatura parecidos).
+- Impresiones (miniaturas, ultimos ? dias): trabajo de alcance creado hoy: las impresiones salen en ~2 dias. Si suben sin que suban las vistas, YouTube esta probando el video: mejorar titulo y miniatura.
+- % de vistas de suscritos (la API no da "recurrentes"; es lo mas parecido): None%
+- Comentarios por cada 1.000 vistas: None
+- % de vistas desde la busqueda de YouTube: None%
+- Destacados (>= 3x la mediana de 0 vistas): ninguno. Sacar pronto mas del mismo estilo (mismo nicho, formato, titulo y miniatura parecidos).
 Aun no hay analitica (YouTube tarda 1-2 dias en dar datos).
 
 Moderacion: 0 videos con restriccion de edad, rechazo o bloqueo
 
-Programados: 0
+Programados: 1 (del 2026-12-30T14:00 al 2026-12-30T14:00 UTC)
 Comentarios de primer nivel: 0, sin responder: 0
 
 Comentarios nuevos: 0
