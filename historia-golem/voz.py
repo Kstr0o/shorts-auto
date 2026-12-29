@@ -3,9 +3,9 @@
 #   python voz.py oye carpeta          transcribe cada toma con Whisper y mide ritmo, huecos y entonacion (voz.json)
 #   python voz.py monta carpeta 1.08 [4:2,7:0]   mejor toma de cada bloque (o la pedida), con las pausas del guion: voz.wav, tiempos.json, palabras.json
 import sys, os, ast, json, re, glob, difflib, subprocess, time, threading, numpy as np, soundfile as sf
-paso, D = sys.argv[1], sys.argv[2]; AQ = os.path.dirname(os.path.abspath(__file__)); os.makedirs(D, exist_ok=True)
-C = {n.targets[0].id: ast.literal_eval(n.value) for n in ast.parse(open(AQ + '/planos.py', encoding='utf-8').read()).body if isinstance(n, ast.Assign) and getattr(n.targets[0], 'id', '') in ('FRASES', 'PAUSA')}; F = C['FRASES']
-B = [(0, 2), (3, 5), (6, 8), (9, 10), (11, 13), (14, 15), (16, 17), (18, 20), (21, 22)]       # primera y ultima frase de cada bloque
+paso, D = sys.argv[1], sys.argv[2]; AQ = os.environ.get('HISTORIA') or os.path.dirname(os.path.abspath(__file__)); os.makedirs(D, exist_ok=True)
+C = {n.targets[0].id: ast.literal_eval(n.value) for n in ast.parse(open(AQ + '/planos.py', encoding='utf-8').read()).body if isinstance(n, ast.Assign) and getattr(n.targets[0], 'id', '') in ('FRASES', 'PAUSA', 'BLOQUES')}; F = C['FRASES']
+B = C.get('BLOQUES') or [(0, 2), (3, 5), (6, 8), (9, 10), (11, 13), (14, 15), (16, 17), (18, 20), (21, 22)]       # primera y ultima frase de cada bloque
 NUM = {'1': 'one', '2': 'two', '3': 'three'}
 def norm(s): return [NUM.get(w, w) for w in re.sub(r"[^a-z0-9 ]", '', s.lower().replace('-', ' ').replace('’', "'")).split()]
 

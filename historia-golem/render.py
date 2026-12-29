@@ -2,6 +2,7 @@
 # Las texturas salen del Minecraft instalado (variable MC_JAR o %APPDATA%); aqui no hay ningun archivo del juego.
 import sys, os, json, time, argparse, shutil, subprocess, glob
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+if os.environ.get('HISTORIA'): sys.path.insert(0, os.environ['HISTORIA'])       # carpeta de otra historia (su planos.py) con este mismo motor
 import bpy
 argv = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else sys.argv[1:]
 a = argparse.ArgumentParser(); a.add_argument('--salida', required=True); a.add_argument('--planos', default=''); a.add_argument('--cada', type=int, default=1); a.add_argument('--esc', type=int, default=100)
