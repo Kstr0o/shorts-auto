@@ -27,7 +27,7 @@ jobs:
           openssl enc -aes-256-cbc -pbkdf2 -salt -a -pass env:YT_CLIENT_SECRET -in "$RUNNER_TEMP/k.pem" -out estado/envio_minecraft.enc
           git config --global user.name shorts-bot && git config --global user.email shorts-bot@users.noreply.github.com
           (cd estado && git add envio_minecraft.enc && git commit -qm "clave de envio de Overworld Untold" && git push -q)
-          git add historia-golem/envio/cert.pem && git commit -qm "Certificado para mandar cifrados los videos de Overworld Untold" && git pull -q --rebase && git push -q
+          git add historia-golem/envio/cert.pem && git commit -qm "Certificado para mandar cifrados los videos de Overworld Untold" && git push -q
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
       - run: pip install -q google-api-python-client google-auth
