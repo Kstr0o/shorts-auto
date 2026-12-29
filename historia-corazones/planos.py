@@ -23,7 +23,7 @@ def de(E, n, k, fin=False): return E.T[k][1 if fin else 0] - E.ini[n]        # s
 def casa(E, precio=True, abierta=False): E.guarda(E.pcasa[0], not abierta); E.guarda(E.pcasa[1], abierta); E.guarda(E.pbak[0], True); E.guarda(E.pbak[1]); E.palo.location = (.5, 2, 0); E.pon(E.p9, (1.0, 2.33, 1.35), -90, 1.45 if precio else 0)
 def vende(E, u):
     """El cartel de vendido cae encima del precio."""
-    k = sal(u / .12); E.pon(E.vend, (1.0, 2.33 - me(.9, .06, k), 1.36), -90, me(2.2, 1., k) if u > 0 else 0, -10)
+    k = sal(u / .12); E.pon(E.vend, (1.0, 2.33 - me(.9, .20, k), 1.36), -90, me(2.2, 1., k) if u > 0 else 0, -10)
 def tend(E, t, **k):
     """El panadero en su puesto."""
     b = E.b; b.en(15.5, 5.30, 0, -90); d = dict(tor=(6 + 1.5 * math.sin(t * 2), 0), cab=(4, 4 * math.sin(t * 1.3)), braI=(10, 6), braD=(10, 6)); d.update(k); b.pose(**d)
@@ -40,7 +40,7 @@ def compra(E, t, d, cam=True):
     E.pon(E.pan, Vector((15.7, me(5.0, 4.0, k), 1.08)), 90 + 40 * k, .85, 90); E.pon(E.p1, (14.75, 4.10, 1.30), -90, 1); E.ps.hide_render = True; luzdia(E); q = t / d; E.mira((me(19.6, 19.1, q), 4.30, 1.55), (15.5, 4.38, 1.36), 20, me(3, 0, q))
 def come(E, t, d):
     """De frente: bocado y dos corazones que entran."""
-    s = E.s; s.en(15.5, 3.0, 0, -90); f = abs(math.sin(t * 14)); k = sal(t / (d * .3)); s.pose(braD=(me(46, 58, k) + 4 * f, -30), antD=(72, 0), braI=(12, 8), tor=(4, 0), cab=(2 + 6 * f, 0)); s.cara(boca=.9 * f, parp=.35, pena=0); E.ps.hide_render = False; E.ps.scale = (me(1, .6, t / d),) * 3; E.migas.s.o.location = (15.45, 2.55, 1.55); E.migas.en(E.cam, t % .6)
+    s = E.s; s.en(15.5, 3.0, 0, -90); f = abs(math.sin(t * 14)); k = sal(t / (d * .3)); s.pose(braD=(me(40, 48, k) + 4 * f, -30), antD=(72, 0), braI=(12, 8), tor=(4, 0), cab=(2 + 6 * f, 0)); s.cara(boca=.9 * f, parp=.35, pena=0); E.ps.hide_render = False; E.ps.scale = (me(1, .6, t / d),) * 3; E.migas.s.o.location = (15.45, 2.55, 1.55); E.migas.en(E.cam, t % .6)
     for j in (0, 1): u = (t - d * (.22 + .22 * j)) / .30; E.corazon(j, Vector((15.5 + (.62 if j else -.62) * (1 - su(u) * .8), 2.45, 2.35 - .9 * su(u))), .42 * (1 - .7 * en(u, .8, 1.2)) if 0 < u < 1.3 else 0, -90)
     E.guarda(E.pan); foco(E.k1, (14.2, .8, 2.4), (15.5, 3, 1.6), 90, SOL, 1.4); foco(E.k2, (17.6, 3.6, 2.8), (15.5, 3, 1.6), 120, CIE, 1.6); q = t / d; E.mira((15.35, me(.75, .95, q), 1.62), (15.5, 3., 1.62), 25, me(-3, 2, q))
 
@@ -50,7 +50,7 @@ def m01(E, t, d):
     """El panadero le saca un corazon del pecho a Steve. Lo muerde, como una moneda."""
     s, b = E.s, E.b; k = me(.30, 1., sal(t / .30)); g = golpe(t, .16, .35); e = en(t, 1.35, 1.6); z = en(t, 1.9, 2.1); puesto_(E, 1); s.en(15.5, 3.42 - .10 * sal(t / .3), 0, 90); s.pose(tor=(me(26, -14, sal(t / .35)) * (1 - .6 * e) + 10 * e, 0), cab=(me(-20, 16, en(t, .3, .55)) * (1 - e), 0), braI=(me(50, -36, sal(t / .3)) * (1 - e) + 52 * e, 20 * (1 - e) - 34 * e), braD=(me(50, -36, sal(t / .3)) * (1 - e) + 52 * e, 20 * (1 - e) - 34 * e), antI=(20 + 70 * e, 0), antD=(20 + 70 * e, 0)); s.cara(susto=1 - .3 * e, pena=.4 + .6 * e, boca=.9 * (1 - e))
     P = PECHO.lerp(Vector((15.5, 4.66, 1.52)), k); P = P.lerp(Vector((15.5, 4.80, 1.60)), e); E.corazon(0, P + Vector((0, 0, .04 * math.sin(t * 5))), .74 - .16 * e + .2 * g, 0); E.trozos.s.o.location = PECHO; E.trozos.en(E.cam, t + .05)
-    tend(E, t, tor=(me(26, 8, en(t, .2, .8)), 0), cab=(me(-8, 10, e) - 8 * z, 0), braD=(me(84, 92, e), -8 * e), antD=(28 * e, 0), braI=(20, 8)); b.cara(enfado=.35, parp=.35 * e, boca=.5 * golpe(t, 1.65, .3)); luzdia(E); q = t / d; E.mira(Vector((me(18.6, 19.2, su(q * 1.2)), 4.3, 1.55)) + temblor(t, .06 * g), (15.5, me(4.3, 4.42, q), 1.42), 21, me(-4, 0, q))
+    tend(E, t, tor=(me(26, 8, en(t, .2, .8)), 0), cab=(me(-8, 10, e) - 8 * z, 0), braD=(me(84, 92, e), -8 * e), antD=(28 * e, 0), braI=(20, 8)); b.cara(enfado=.35, parp=.35 * e, boca=.5 * golpe(t, 1.65, .3)); luzdia(E); q = t / d; E.mira(Vector((me(19.0, 19.5, su(q * 1.2)), 4.2, 1.55)) + temblor(t, .06 * g), (15.5, me(4.16, 4.34, q), 1.42), 21, me(-4, 0, q))
 
 
 def p02(E): E.plano('dia', VER, ('b',))
@@ -100,7 +100,7 @@ def m07(E, t, d):
 def p08(E): E.plano('dia', (), ('s',))
 def m08(E, t, d):
     """Un corazon que sale; un bocado; dos que entran."""
-    s = E.s; c = t - (de(E, 'p08', 7, True) - 1.35); s.en(15.5, 3.0, 0, -90); f = abs(math.sin(t * 13)) * (c > 0) * (c < .8); k = en(c, -.15, .05); s.pose(braD=(me(56, 58, k) + 4 * f, me(-6, -30, k)), antD=(me(40, 72, k), 0), braI=(10, 6), cab=(me(14, 2, k) + 6 * f, me(-10, 0, k)), tor=(4, 0)); s.cara(boca=.9 * f, parp=.3 * (1 - k), susto=.35 * (c > .5)); E.ps.hide_render = False; E.ps.scale = (me(1.15, .8, en(c, 0, .8)),) * 3; E.migas.s.o.location = (15.45, 2.55, 1.55); E.migas.en(E.cam, c)
+    s = E.s; c = t - (de(E, 'p08', 7, True) - 1.35); s.en(15.5, 3.0, 0, -90); f = abs(math.sin(t * 13)) * (c > 0) * (c < .8); k = en(c, -.15, .05); s.pose(braD=(me(56, 48, k) + 4 * f, me(-6, -30, k)), antD=(me(40, 72, k), 0), braI=(10, 6), cab=(me(14, 2, k) + 6 * f, me(-10, 0, k)), tor=(4, 0)); s.cara(boca=.9 * f, parp=.3 * (1 - k), susto=.35 * (c > .5)); E.ps.hide_render = False; E.ps.scale = (me(1.15, .8, en(c, 0, .8)),) * 3; E.migas.s.o.location = (15.45, 2.55, 1.55); E.migas.en(E.cam, c)
     u = (t - .35) / .8; E.corazon(2, Vector((15.5, 2.6, 1.15)).lerp(Vector((16.55, 1.9, 2.5)), su(u)), .46 * (1 - en(u, .85, 1.1)) if u < 1.1 else 0, -90)
     for j in (0, 1): u = (c - .30 - .22 * j) / .45; E.corazon(j, Vector((15.5 + (.72 if j else -.72), 2.3, 2.45)).lerp(Vector((15.5 + (.12 if j else -.12), 2.6, 1.2)), su(u)), .52 * sal(u * 3) * (1 - en(u, 1.5, 1.8)) if u > 0 else 0, -90)
     E.verde.s.o.location = (15.5, 2.6, 1.3); E.verde.en(E.cam, c - .5); foco(E.k1, (14.2, .8, 2.4), (15.5, 3, 1.6), 90, SOL, 1.4); foco(E.k2, (17.6, 3.6, 2.8), (15.5, 3, 1.6), 120, CIE, 1.6); q = su(t / d); E.mira((me(15.1, 15.4, q), me(.2, .7, q), 1.6), (15.5, 3., me(1.55, 1.65, q)), 23, me(-4, 2, q))
@@ -120,7 +120,7 @@ def m10(E, t, d):
     """Compra, come, compra, come, cada vez mas deprisa."""
     q = t / d; j = max(k for k, c in enumerate(CORTES10[:-1]) if q >= c); a, b = CORTES10[j] * d, CORTES10[j + 1] * d; [E.guarda(o) for o in E.cor]; E.migas.en(E.cam, -1)
     (come if j % 2 else compra)(E, t - a, b - a)
-    if j >= 3: E.cam.location += Vector(((-.6, .3, -.2) if j % 2 == 0 else (.35 * (-1) ** (j // 2), .25, -.25)))
+    if j >= 3 and j % 2: E.cam.location += Vector((.16 * (-1) ** (j // 2), .2, -.15))
 
 
 def p11(E): E.plano('dia', CASA, ('s',))
@@ -130,12 +130,12 @@ def m11(E, t, d):
 
 
 def aereo(E, t, d, baker=None):
-    a = -1.02 + .20 * t / d; R = me(23, 21, su(t / d)); C = Vector((-1.2, -1.0, 2.6)); E.mira(C + Vector((R * math.cos(a), R * math.sin(a), me(17, 15, t / d))), C, 20, 0); return math.degrees(a)
+    a = -1.02 + .20 * t / d; R = me(25, 23, su(t / d)); C = Vector((.1, -.4, 2.4)); E.mira(C + Vector((R * math.cos(a), R * math.sin(a), me(17, 15, t / d))), C, 20, 0); return math.degrees(a)
 def p12(E): E.plano('ocaso', ('pcasa0', 'pbak0'))
 def m12(E, t, d):
     """Atardecer desde el aire: vendida, vendida, vendida."""
     g = aereo(E, t, d)
-    for k, P in enumerate(TEJADOS): u = t - (.0 if k == 0 else .35 + .30 * k); E.pon(E.tej[0][k], Vector(P) + Vector((0, 0, 3 * (1 - sal(u / .16)))), g, 2.5 * (1 + .35 * golpe(u, .14, .2)) if u > 0 or k == 0 else 0)
+    for k, P in enumerate(TEJADOS): u = t - (.0 if k == 0 else .35 + .30 * k); E.pon(E.tej[0][k], Vector(P) + Vector((0, 0, 3 * (1 - sal(u / .16)))), g, 2.9 * (1 + .35 * golpe(u, .14, .2)) if u > 0 or k == 0 else 0)
 
 
 def p13(E): E.plano('ocaso', VER, ('s', 'b'))
@@ -147,14 +147,14 @@ def m13(E, t, d):
 def p14(E): E.plano('ocaso', (), ('s',))
 def m14(E, t, d):
     """Con el ultimo trozo en la boca, cae en la cuenta."""
-    s = E.s; z = de(E, 'p14', 13, True) - .15; s.en(15.5, 3.0, 0, -90); m = t < z; f = abs(math.sin(t * 12)) * m; r = en(t, z, z + .15); s.pose(braD=(52 + 4 * f, -30), antD=(72, 0), braI=(52 - 3 * f, -30), antI=(72, 0), cab=(4 + 6 * f - 6 * r, 0), tor=(4, 0)); s.cara(boca=.9 * f + .3 * r, parp=.4 * (1 - r), susto=r, pena=r, mira=math.sin(t * 9) * r * .9 if t > z + .3 else 0); E.ps.hide_render = False; E.ps.scale = (me(.9, .35, t / z) if m else .35,) * 3; E.migas.s.o.location = (15.45, 2.55, 1.55); E.migas.en(E.cam, t % .55 if m else t - z); foco(E.k1, (14.2, .8, 2.4), (15.5, 3, 1.6), 80, ORO, 1.4); foco(E.k2, (17.6, 3.6, 2.8), (15.5, 3, 1.6), 110, CIE, 1.6); q = su(t / d); E.mira((15.35, me(.3, 1.0, q), 1.62), (15.5, 3., 1.64), 25, me(-3, 2, q))
+    s = E.s; z = de(E, 'p14', 13, True) - .15; s.en(15.5, 3.0, 0, -90); m = t < z; f = abs(math.sin(t * 12)) * m; r = en(t, z, z + .15); s.pose(braD=(46 + 4 * f, -30), antD=(72, 0), braI=(46 - 3 * f, -30), antI=(72, 0), cab=(4 + 6 * f - 6 * r, 0), tor=(4, 0)); s.cara(boca=.9 * f + .3 * r, parp=.4 * (1 - r), susto=r, pena=r, mira=math.sin(t * 9) * r * .9 if t > z + .3 else 0); E.ps.hide_render = False; E.ps.scale = (me(.9, .35, t / z) if m else .35,) * 3; E.migas.s.o.location = (15.45, 2.55, 1.55); E.migas.en(E.cam, t % .55 if m else t - z); foco(E.k1, (14.2, .8, 2.4), (15.5, 3, 1.6), 80, ORO, 1.4); foco(E.k2, (17.6, 3.6, 2.8), (15.5, 3, 1.6), 110, CIE, 1.6); q = su(t / d); E.mira((15.35, me(.3, 1.0, q), 1.62), (15.5, 3., 1.64), 25, me(-3, 2, q))
 
 
 def p15(E): E.plano('ocaso', VER, ('b',))
 def m15(E, t, d):
     """El ultimo pan sale de debajo del mostrador. El precio se da la vuelta: once."""
     z = de(E, 'p15', 14) + .95; k = sal((t - .1) / .4); f = en(t, z, z + .22); g = golpe(t, z + .2, .3); n = 11 if f > .5 else 1; puesto_(E, 0); E.pon(E.pan, (15.55, 4.45, me(.7, 1.07, k) + .25 * math.sin(k * math.pi)), 110, 1.1, 90); P = (14.92, 4.10, 1.29 + .06 * g); a = -90 + 180 * f - (180 if n == 11 else 0); E.pon(E.p1, P, a, .9 * (n == 1)); E.pon(E.p11, P, a, .95 * (1 + .25 * g) * (n == 11))
-    tend(E, t, tor=(20, 0), braD=(me(40, 78, k), -6), braI=(me(20, 80, en(t, z - .25, z)), 6), cab=(-12, 0)); E.b.cara(parp=.3, enfado=.4); foco(E.k1, (14.4, 2.2, 2.7), (15.4, 4.4, 1.2), 150, ORO, 1.); foco(E.k2, (17.2, 6., 2.7), (15.5, 5, 1.5), 90, CIE, 1.4); q = su(t / d); E.mira(Vector((me(15.5, 15.3, q), me(1.9, 2.3, q), me(1.8, 1.7, q))) + temblor(t, .03 * g), (me(15.4, 15.25, q), 4.7, 1.32), 21, me(-3, 2, q))
+    tend(E, t, tor=(20, 0), braD=(me(40, 78, k), -6), braI=(me(20, 80, en(t, z - .25, z)), 6), cab=(-12, 0)); E.b.cara(parp=.3, enfado=.4); foco(E.k1, (14.4, 2.2, 2.7), (15.4, 4.4, 1.2), 150, ORO, 1.); foco(E.k2, (17.2, 6., 2.7), (15.5, 5, 1.5), 90, CIE, 1.4); q = su(t / d); E.mira(Vector((me(15.25, 15.1, q), me(1.7, 2.0, q), me(1.8, 1.7, q))) + temblor(t, .03 * g), (me(15.25, 15.15, q), 4.7, 1.30), 21, me(-3, 2, q))
 
 
 def p16(E): E.plano('ocaso', (), ('s',))
@@ -187,7 +187,7 @@ def m18(E, t, d):
 def p19(E): E.plano('ocaso', ('papel',), ('s',))
 def m19(E, t, d):
     """Le tiemblan las tripas. Firma."""
-    z = de(E, 'p19', 18) + 1.15; s = E.s; k = en(t, z - .3, z); tr = math.sin(t * 38) * .8 * (1 - k); w = max(0, t - z); s.en(15.5, 3.40, 0, 90); s.pose(tor=(me(20, 34, k) + tr, 0), cab=(me(14, 12, k), tr), braI=(me(52, 20, k), me(-34, 6, k)), antI=(me(72, 20, k), 0), braD=(me(52, 64, k), me(-34, -14, k) + 9 * math.sin(w * 21) * (w > 0)), antD=(me(72, 18, k) + 5 * math.sin(w * 13), 0)); s.cara(pena=1, parp=me(.35, .2, k), boca=.35 * (1 - k)); E.pluma.hide_render = t < z - .15; E.pon(E.papel, (15.45, 4.38, 1.04), 8, 1.1, 90); foco(E.k1, (14.2, 5.8, 2.5), (15.5, 3.6, 1.4), 110, ORO, 1.2); foco(E.k2, (17.2, 2.2, 2.7), (15.5, 3.4, 1.5), 110, CIE, 1.4); q = su(t / d); E.mira((me(15.9, 15.7, q), me(6.1, 5.75, q), me(1.75, 1.95, q)), (15.5, me(3.5, 3.8, q), me(1.45, 1.25, q)), 22, me(4, -3, q))
+    z = de(E, 'p19', 18) + 1.15; s = E.s; k = en(t, z - .3, z); tr = math.sin(t * 38) * .8 * (1 - k); w = max(0, t - z); s.en(15.5, 3.40, 0, 90); s.pose(tor=(me(20, 34, k) + tr, 0), cab=(me(14, 12, k), tr), braI=(me(14, 20, k), me(-22, 6, k)), antI=(me(84, 20, k), 0), braD=(me(14, 64, k), me(-22, -14, k) + 9 * math.sin(w * 21) * (w > 0)), antD=(me(84, 18, k) + 5 * math.sin(w * 13), 0)); s.cara(pena=1, parp=me(.35, .2, k), boca=.35 * (1 - k)); E.pluma.hide_render = t < z - .15; E.pon(E.papel, (15.45, 4.38, 1.04), 8, 1.1, 90); foco(E.k1, (14.2, 5.8, 2.5), (15.5, 3.6, 1.4), 110, ORO, 1.2); foco(E.k2, (17.2, 2.2, 2.7), (15.5, 3.4, 1.5), 110, CIE, 1.4); q = su(t / d); E.mira((me(15.9, 15.7, q), me(6.1, 5.75, q), me(1.75, 1.95, q)), (15.5, me(3.5, 3.8, q), me(1.45, 1.25, q)), 22, me(4, -3, q))
 
 
 def p20(E): E.plano('noche', ('pcasa0', 'pbak0', 'pbak1'), ('b',)); E.farol.hide_render = False
