@@ -1,0 +1,2688 @@
+{
+ "id": "his037_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "estilo": "plano",
+ "reparto": {
+  "YOU": {
+   "color": "#3aa0a8",
+   "halo": "#ff7a2e",
+   "pelo": "corto",
+   "peloColor": "#2a1c18"
+  },
+  "MAN": {
+   "color": "#e9b030",
+   "halo": "#ff3d2e",
+   "pelo": "corto",
+   "peloColor": "#b8b8c0",
+   "k": 1.05
+  },
+  "MOM": {
+   "color": "#c85a7a",
+   "halo": "#ffc7a6",
+   "pelo": "mono",
+   "peloColor": "#8a8a94",
+   "delantal": true
+  },
+  "LEO": {
+   "color": "#5a8a3a",
+   "halo": "#ffffff",
+   "pelo": "gorra",
+   "peloColor": "#2a3a6a"
+  },
+  "NORA": {
+   "color": "#8a5ac0",
+   "halo": "#ffc7f0",
+   "pelo": "largo",
+   "peloColor": "#7a3a1e"
+  },
+  "RUBY": {
+   "color": "#e86a3a",
+   "halo": "#ffffff",
+   "pelo": "rizos",
+   "peloColor": "#2a1c18",
+   "k": 0.95
+  },
+  "BEN": {
+   "color": "#6a4a3a",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#1c1c24",
+   "barba": true,
+   "delantal": "#3a6a4a"
+  },
+  "HENRY": {
+   "color": "#4a7ab0",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#8a6a3a",
+   "gafas": "#22242c"
+  },
+  "BOSS": {
+   "color": "#2a3a5a",
+   "halo": "#ff3d2e",
+   "pelo": "corto",
+   "peloColor": "#5a4a40",
+   "corbata": "#c83a3a",
+   "gafas": "#22242c"
+  },
+  "MAN2": {
+   "color": "#7a8a5a",
+   "halo": "#ffffff",
+   "pelo": "gorro",
+   "peloColor": "#8a3a3a",
+   "barba": "#6a6a72"
+  },
+  "DOC": {
+   "color": "#f4f6fa",
+   "halo": "#9ad4ff",
+   "pelo": "coleta",
+   "peloColor": "#5a3a2a",
+   "gafas": "#22242c"
+  }
+ },
+ "titulo": "$10,000 Every Day Someone Forgets You",
+ "descripcion": "Every morning there's ten thousand dollars under your pillow. And somebody who loved you has no idea who you are.\n\nAn original animated story. Fiction.\n\n#story #animation",
+ "tags": [
+  "would you do it for money",
+  "someone forgets you",
+  "animated story",
+  "mystery story",
+  "story time",
+  "emotional story"
+ ],
+ "paquete": {
+  "titulo": "$10,000 Every Day Someone Forgets You",
+  "miniatura": "your mom hugging a stranger who wears your yellow jacket, you outside in the rain with a bag of cash; text: THAT'S MY MOM"
+ },
+ "promesa": "By the end you'll know who's paying, and why he picked you and not somebody else.",
+ "originalidad": "The people who forget you aren't losing anything: a lonely rich man is buying your place at the table, and the one thing he can't buy is a sandwich with no crusts.",
+ "gancho": {
+  "formula": "imposible",
+  "porque": "Tu madre poniendo la mesa para su hijo y no eres tu: se ve en un fotograma y toca a la familia, no al dinero.",
+  "descartados": [
+   "There's ten thousand dollars under your pillow, and your best friend is calling the police on you.",
+   "Seven people loved you last week. Tonight it's zero.",
+   "Your mom just asked you who you are. Very politely.",
+   "Somebody's paying you ten thousand dollars a day to disappear.",
+   "Every morning you get richer, and one more person forgets your name.",
+   "Your girlfriend shows you a picture of her boyfriend. He's wearing your jacket.",
+   "You're rich. Nobody on Earth knows you.",
+   "If you spend the money, somebody forgets you.",
+   "Would you let one person forget you for ten thousand dollars?",
+   "The nicest man in the world has stolen your life, and he paid cash.",
+   "\"I'm sorry, who is this?\" says your mother."
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 7,
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "encimera",
+     "pose": "llevar",
+     "e": "feliz",
+     "objeto": "taza"
+    },
+    {
+     "id": "MAN",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "capitulo": "Ten thousand dollars",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ],
+   "texto": "Your mom is setting the table for her son. And it isn't you."
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 7,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "escaparate",
+     "pose": "quieto",
+     "e": "triste",
+     "objeto": "bolsa"
+    }
+   ],
+   "clima": "lluvia",
+   "etiquetas": [
+    "$58,000"
+   ],
+   "texto": "You're out in the rain with fifty-eight thousand dollars in a bag. She looked straight at you a minute ago. Then she closed the curtain.",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 7,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "triste",
+     "objeto": "bolsa"
+    }
+   ],
+   "clima": "lluvia",
+   "planos": [
+    {
+     "cam": "acera"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ],
+   "texto": "A week ago, seven people loved you. Tonight it's zero. And you got paid for every one."
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 7,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "clima": "lluvia",
+   "silencio": true,
+   "simbolo": "?",
+   "texto": "And you still don't know the worst part. Why he picked you.",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "amanecer",
+   "animo": "misterio",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "caido",
+     "e": "normal"
+    }
+   ],
+   "transicion": "rebobinar",
+   "panel": {
+    "titulo": "DAY",
+    "de": 7,
+    "a": 1,
+    "insignia": "Six days earlier"
+   },
+   "texto": "So let's rewind. It's a normal morning, and there's something under your pillow.",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "amanecer",
+   "animo": "misterio",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "feliz",
+     "objeto": "carta"
+    }
+   ],
+   "etiquetas": [
+    "$10,000",
+    "Thank you"
+   ],
+   "texto": "It's an envelope. Ten thousand dollars in cash. And a card with two words on it: thank you.",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "amanecer",
+   "animo": "misterio",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "feliz",
+     "objeto": "billetes"
+    }
+   ],
+   "musica": "curioso",
+   "planos": [
+    {
+     "cam": "medio:YOU"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "You count it twice. A hundred hundreds. It weighs about as much as a bar of soap, and it's more money than you've ever touched."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "encimera",
+     "pose": "movil",
+     "e": "feliz"
+    }
+   ],
+   "sfx": "ding",
+   "etiquetas": [
+    "Mom calling"
+   ],
+   "texto": "Your phone rings. It's your mom. You'll call her back later.",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ],
+   "texto": "She left a sandwich in your fridge again. No crusts. Like you're six years old."
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "llevar",
+     "e": "feliz",
+     "objeto": "billetes"
+    },
+    {
+     "id": "BOSS",
+     "en": "fondo",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "musica": "animado",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ],
+   "texto": "You owe three months of rent. By nine in the morning, you don't."
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "BEN",
+     "en": "camarero",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "barra",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "dos:BEN,YOU"
+    }
+   ],
+   "texto": "So you go get your coffee. Same place, every morning, for six years. And Ben looks up and says: what's the name?"
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "barra",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    }
+   ],
+   "texto": "You laugh."
+  },
+  {
+   "sitio": "cafeteria",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "BEN",
+     "en": "camarero",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:BEN"
+    }
+   ],
+   "texto": "Ben doesn't."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "amanecer",
+   "animo": "misterio",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "feliz",
+     "objeto": "billetes"
+    }
+   ],
+   "transicion": "barrido",
+   "panel": {
+    "titulo": "DAY",
+    "de": 1,
+    "a": 2,
+    "insignia": "$20,000"
+   },
+   "musica": "curioso",
+   "texto": "Day two. Another envelope. Another ten thousand.",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ]
+  },
+  {
+   "sitio": "pasillo",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "MAN2",
+     "en": "taquilla",
+     "pose": "quieto",
+     "e": "serio",
+     "objeto": "llave"
+    },
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:MAN2"
+    }
+   ],
+   "texto": "And your neighbor, the one who keeps your spare key, asks if you're here to visit somebody."
+  },
+  {
+   "sitio": "aeropuerto",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "asiento",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "LEO",
+     "en": "cristal",
+     "pose": "quieto",
+     "e": "normal"
+    },
+    {
+     "id": "BOSS",
+     "en": "maleta",
+     "pose": "movil",
+     "e": "normal"
+    }
+   ],
+   "etiquetas": [
+    "5,000 faces"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "pista"
+    }
+   ],
+   "texto": "Your brain can hold around five thousand faces. Scientists have counted. Overnight, his dropped one."
+  },
+  {
+   "sitio": "tienda",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pasillo",
+     "pose": "movil",
+     "e": "feliz"
+    }
+   ],
+   "musica": "jugueton",
+   "sfx": "ding",
+   "etiquetas": [
+    "Mom calling",
+    "2 missed"
+   ],
+   "texto": "You tell yourself it's a joke. A twenty thousand dollar joke. Your mom calls again. You're busy. You're buying a couch.",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "BOSS",
+     "en": "despacho",
+     "pose": "senalar",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "pasillo",
+     "pose": "quieto",
+     "e": "miedo",
+     "objeto": "caja"
+    }
+   ],
+   "transicion": "barrido",
+   "panel": {
+    "titulo": "DAY",
+    "de": 2,
+    "a": 3,
+    "insignia": "$30,000"
+   },
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ],
+   "texto": "Day three. Thirty thousand. And your boss calls security, because there's a stranger at your desk."
+  },
+  {
+   "sitio": "oficina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "BOSS",
+     "en": "despacho",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:BOSS"
+    },
+    {
+     "cam": "despacho"
+    }
+   ],
+   "texto": "He hired you himself. He came to your birthday. And now he's holding the door so you'll leave."
+  },
+  {
+   "sitio": "parque",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "banco",
+     "pose": "sentado",
+     "e": "feliz",
+     "objeto": "billetes"
+    }
+   ],
+   "clima": "hojas",
+   "musica": "animado",
+   "texto": "And here's the part you'll be ashamed of later. You don't mind. You hated that job.",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "parque",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "banco",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "musica": "misterio",
+   "simbolo": "idea",
+   "etiquetas": [
+    "Coffee",
+    "Next door",
+    "Work"
+   ],
+   "texto": "Then you notice the order. The guy who makes your coffee. The guy next door. The guy who pays you.",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "parque",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "camino",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "clima": "niebla",
+   "silencio": true,
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    },
+    {
+     "cam": "camino"
+    }
+   ],
+   "texto": "It isn't random. It's getting closer."
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "preocupado",
+     "objeto": "papel"
+    }
+   ],
+   "capitulo": "The list",
+   "luz": "velas",
+   "texto": "Every morning, ten thousand dollars, and somebody who loved you forgets your name. So that night, you write down who's left.",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "banco",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "NORA",
+     "en": "lejos",
+     "pose": "quieto",
+     "e": "normal"
+    },
+    {
+     "id": "BEN",
+     "en": "columna",
+     "pose": "movil",
+     "e": "normal"
+    }
+   ],
+   "etiquetas": [
+    "About 150 people"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "anden"
+    }
+   ],
+   "texto": "A scientist named Robin Dunbar says most of us can only keep up with about a hundred and fifty people. Your whole world fits in one subway car."
+  },
+  {
+   "sitio": "metro",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "About 5"
+   ],
+   "planos": [
+    {
+     "cam": "medio:YOU"
+    },
+    {
+     "cam": "vias"
+    }
+   ],
+   "texto": "And the ones who'd come and get you at three in the morning? About five."
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "triste",
+     "objeto": "papel"
+    }
+   ],
+   "etiquetas": [
+    "Leo",
+    "Nora",
+    "Ruby",
+    "Mom"
+   ],
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "You've got four. Leo. Nora. Your sister Ruby. And Mom."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "miedo",
+     "objeto": "linterna"
+    }
+   ],
+   "transicion": "barrido",
+   "luz": "parpadeo",
+   "etiquetas": [
+    "4:00 a.m."
+   ],
+   "texto": "So you don't sleep. You sit on the pillow with the lights on. Four in the morning. Nothing under you.",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "sfx": "golpe",
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    }
+   ],
+   "texto": "You blink. And you're sitting on an envelope."
+  },
+  {
+   "sitio": "salon",
+   "hora": "amanecer",
+   "animo": "tension",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "LEO",
+     "en": "centro",
+     "pose": "telefono",
+     "e": "miedo"
+    },
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "arriba",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "zoom",
+   "panel": {
+    "titulo": "DAY",
+    "de": 3,
+    "a": 4,
+    "insignia": "$40,000"
+   },
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "tele"
+    }
+   ],
+   "texto": "You run to the living room. Leo's there. Your roommate. Your best friend since second grade."
+  },
+  {
+   "sitio": "salon",
+   "hora": "amanecer",
+   "animo": "tension",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "LEO",
+     "en": "centro",
+     "pose": "telefono",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:LEO"
+    },
+    {
+     "cam": "sofa"
+    }
+   ],
+   "texto": "He's on the phone with the police. There's a man in my apartment, he says. And he describes you."
+  },
+  {
+   "sitio": "callejon",
+   "hora": "amanecer",
+   "animo": "tension",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "correr",
+     "e": "miedo",
+     "objeto": "bolsa"
+    }
+   ],
+   "sfx": "whoosh",
+   "texto": "You go down the fire escape in your socks, with a bag full of money and nowhere to sleep.",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "puente",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "farola",
+     "pose": "arriba",
+     "e": "enfadado"
+    }
+   ],
+   "clima": "niebla",
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "lejos"
+    }
+   ],
+   "texto": "So you try to give it back. You throw the whole envelope off a bridge."
+  },
+  {
+   "sitio": "coche",
+   "hora": "amanecer",
+   "animo": "misterio",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "conductor",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "parado": true,
+   "panel": {
+    "titulo": "DAY",
+    "de": 4,
+    "a": 5,
+    "insignia": "$50,000"
+   },
+   "clima": "niebla",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "carretera"
+    }
+   ],
+   "texto": "And you wake up in your car, and it's on the seat next to you. Dry. With a new one on top."
+  },
+  {
+   "sitio": "coche",
+   "hora": "amanecer",
+   "animo": "misterio",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "conductor",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "parado": true,
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    }
+   ],
+   "texto": "Which means that right now, somewhere, Nora is waking up without you."
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "mesa2",
+     "pose": "sentado",
+     "e": "feliz",
+     "objeto": "libro"
+    },
+    {
+     "id": "YOU",
+     "en": "frente",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:NORA"
+    }
+   ],
+   "texto": "She works at the library. You walk in, and she smiles. And for one second, you think it didn't work on her."
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "mesa2",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "mesa"
+    },
+    {
+     "cam": "cara:NORA"
+    }
+   ],
+   "texto": "Can I help you find something? she says."
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "frente",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "NORA",
+     "en": "mesa2",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "etiquetas": [
+    "The necklace"
+   ],
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:NORA"
+    }
+   ],
+   "texto": "She's wearing the necklace you gave her in March. You ask her where she got it."
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "NORA",
+     "en": "mesa2",
+     "pose": "movil",
+     "e": "feliz"
+    }
+   ],
+   "simbolo": "corazon",
+   "planos": [
+    {
+     "cam": "mesa"
+    },
+    {
+     "cam": "cara:NORA"
+    }
+   ],
+   "texto": "My boyfriend, she says. And she shows you a picture."
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "frente",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "etiquetas": [
+    "Your trip",
+    "Your car",
+    "Your jacket"
+   ],
+   "planos": [
+    {
+     "cam": "medio:YOU"
+    },
+    {
+     "cam": "pasillo"
+    }
+   ],
+   "texto": "It's from your trip. That's your car. That's your yellow jacket."
+  },
+  {
+   "sitio": "parque",
+   "hora": "tarde",
+   "animo": "alegre",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "banco",
+     "pose": "abrazo",
+     "e": "feliz"
+    },
+    {
+     "id": "NORA",
+     "en": "banco2",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "flash",
+   "sfx": "golpe",
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:MAN"
+    }
+   ],
+   "texto": "And inside your jacket, with his arm around her, there's a man you've never seen in your life."
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pasillo",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "flash",
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    },
+    {
+     "cam": "pasillo"
+    }
+   ],
+   "texto": "Nobody's forgetting you. Somebody's taking your place."
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "lejos",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "MAN",
+     "en": "acera",
+     "pose": "llevar",
+     "e": "feliz",
+     "objeto": "libro"
+    },
+    {
+     "id": "NORA",
+     "en": "escaparate",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "capitulo": "The man in your jacket",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ],
+   "texto": "Every day, ten thousand dollars, and somebody forgets you. And now you know where they all go. They go to him."
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "acera",
+     "pose": "llevar",
+     "e": "feliz",
+     "objeto": "libro"
+    },
+    {
+     "id": "NORA",
+     "en": "escaparate",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:MAN,NORA"
+    },
+    {
+     "cam": "acera"
+    }
+   ],
+   "texto": "At five o'clock he picks her up from work. He carries her books. You never carried her books."
+  },
+  {
+   "sitio": "metro",
+   "hora": "tarde",
+   "animo": "tension",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "lejos",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "transicion": "barrido",
+   "clima": "polvo",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ],
+   "texto": "So you follow him across the whole city, one train car behind."
+  },
+  {
+   "sitio": "fiesta",
+   "hora": "noche",
+   "animo": "fiesta",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "pista",
+     "pose": "senalar",
+     "e": "feliz"
+    },
+    {
+     "id": "LEO",
+     "en": "pista2",
+     "pose": "arriba",
+     "e": "feliz"
+    },
+    {
+     "id": "BEN",
+     "en": "dj",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "luz": "fiesta",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "dos:MAN,LEO"
+    }
+   ],
+   "texto": "He's meeting Leo. He's telling your story, the one with the goat. And Leo laughs harder than he ever laughed with you."
+  },
+  {
+   "sitio": "fiesta",
+   "hora": "noche",
+   "animo": "fiesta",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "BOSS",
+     "en": "pista3",
+     "pose": "saludar",
+     "e": "feliz"
+    },
+    {
+     "id": "BEN",
+     "en": "dj",
+     "pose": "arriba",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "barra",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "luz": "fiesta",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ],
+   "texto": "Ben's there. Your neighbor's there. Even your boss is there. There's a cake."
+  },
+  {
+   "sitio": "azotea",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "senalar",
+     "e": "enfadado"
+    },
+    {
+     "id": "MAN",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "dos:YOU,MAN"
+    }
+   ],
+   "texto": "You corner him on the roof. Who are you? you say. And he doesn't run. He looks relieved."
+  },
+  {
+   "sitio": "azotea",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "etiquetas": [
+    "3 companies",
+    "11 bathrooms"
+   ],
+   "planos": [
+    {
+     "cam": "cara:MAN"
+    },
+    {
+     "cam": "borde"
+    }
+   ],
+   "texto": "My name's Walter, he says. I sold three companies. I've got a house with eleven bathrooms."
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "cama",
+     "pose": "caido",
+     "e": "triste"
+    }
+   ],
+   "transicion": "flash",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ],
+   "texto": "Last year, I had a heart attack. And the nurse asked me who she should call."
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:MAN"
+    }
+   ],
+   "texto": "And I couldn't think of anybody."
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "delante",
+     "pose": "quieto",
+     "e": "normal",
+     "objeto": "papel"
+    }
+   ],
+   "transicion": "flash",
+   "etiquetas": [
+    "Harvard, since 1938"
+   ],
+   "musica": "asombro",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "pantalla"
+    }
+   ],
+   "texto": "So I read, he says. Harvard has been following the same group of people since 1938. They wanted to know who gets old and healthy."
+  },
+  {
+   "sitio": "laboratorio",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "pantalla",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "Not the money",
+    "Not the job"
+   ],
+   "planos": [
+    {
+     "cam": "medio:MAN"
+    },
+    {
+     "cam": "mesa"
+    }
+   ],
+   "texto": "It wasn't the rich ones. It was the ones who had good people around them."
+  },
+  {
+   "sitio": "azotea",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "musica": "misterio",
+   "planos": [
+    {
+     "cam": "cara:MAN"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "So I went looking for some, he says. And it turns out they're for sale."
+  },
+  {
+   "sitio": "azotea",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "MAN",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    },
+    {
+     "cam": "alta"
+    }
+   ],
+   "texto": "Why me? you say. I'm nobody."
+  },
+  {
+   "sitio": "azotea",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "etiquetas": [
+    "11 people before you"
+   ],
+   "planos": [
+    {
+     "cam": "medio:MAN"
+    },
+    {
+     "cam": "borde"
+    }
+   ],
+   "texto": "I tried eleven people before you, he says. One envelope each. They all came and threw it in my face the very first day."
+  },
+  {
+   "sitio": "azotea",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "borde",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:MAN"
+    }
+   ],
+   "texto": "You bought a couch."
+  },
+  {
+   "sitio": "azotea",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "musica": "triste",
+   "etiquetas": [
+    "5 missed calls"
+   ],
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "And your mother called you, he says. On every single one of those days."
+  },
+  {
+   "sitio": "azotea",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "borde",
+     "pose": "llevar",
+     "e": "enfadado",
+     "objeto": "bolsa"
+    },
+    {
+     "id": "MAN",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:YOU,MAN"
+    },
+    {
+     "cam": "borde"
+    }
+   ],
+   "texto": "You want to hit him, but you can't find the part where he's lying. So you hold out the bag. Take it, you say. Give them back."
+  },
+  {
+   "sitio": "azotea",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:MAN"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "He doesn't even look at it. What would I do with money? he says. I already know what it buys."
+  },
+  {
+   "sitio": "aeropuerto",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 6,
+   "quien": [
+    {
+     "id": "RUBY",
+     "en": "cristal",
+     "pose": "andar",
+     "e": "feliz",
+     "objeto": "maleta"
+    },
+    {
+     "id": "YOU",
+     "en": "panel",
+     "pose": "arriba",
+     "e": "feliz",
+     "objeto": "papel"
+    }
+   ],
+   "transicion": "barrido",
+   "panel": {
+    "titulo": "DAY",
+    "de": 5,
+    "a": 6,
+    "insignia": "$60,000"
+   },
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "panel"
+    }
+   ],
+   "texto": "Day six. Your sister lands at noon, and you're at the gate with her name on a piece of paper."
+  },
+  {
+   "sitio": "aeropuerto",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 6,
+   "quien": [
+    {
+     "id": "RUBY",
+     "en": "maleta",
+     "pose": "quieto",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "panel",
+     "pose": "quieto",
+     "e": "triste",
+     "objeto": "papel"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:RUBY"
+    },
+    {
+     "cam": "panel"
+    }
+   ],
+   "texto": "Ruby reads the paper. She looks at you. And she walks right past, and she hugs him."
+  },
+  {
+   "sitio": "aeropuerto",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 6,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cristal",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    },
+    {
+     "cam": "pista"
+    }
+   ],
+   "texto": "You taught that girl to ride a bike."
+  },
+  {
+   "sitio": "coche",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 6,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "conductor",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "parado": true,
+   "clima": "niebla",
+   "sfx": "ding",
+   "etiquetas": [
+    "Mom calling"
+   ],
+   "luz": "neon",
+   "texto": "That leaves one name on the list. And right then, your phone rings.",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ]
+  },
+  {
+   "sitio": "coche",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 6,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "conductor",
+     "pose": "telefono",
+     "e": "triste"
+    }
+   ],
+   "parado": true,
+   "capitulo": "Crusts",
+   "etiquetas": [
+    "Mom"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ],
+   "texto": "Tomorrow there'll be ten thousand more dollars, and your own mother won't know who you are. So this time, you pick up."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 6,
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "silla1",
+     "pose": "telefono",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "barrido",
+   "luz": "velas",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:MOM"
+    }
+   ],
+   "texto": "There you are, she says. I made soup. I've been calling you all week, you know."
+  },
+  {
+   "sitio": "coche",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 6,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "conductor",
+     "pose": "telefono",
+     "e": "triste"
+    }
+   ],
+   "parado": true,
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    },
+    {
+     "cam": "conductor"
+    }
+   ],
+   "texto": "You want to tell her everything. And what you say is: what kind of soup?"
+  },
+  {
+   "sitio": "cocina",
+   "hora": "madrugada",
+   "animo": "calido",
+   "dia": 6,
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "silla1",
+     "pose": "telefono",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "2:00 a.m."
+   ],
+   "luz": "velas",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:MOM"
+    }
+   ],
+   "texto": "You talk until two in the morning. She says when you were six you wouldn't eat the crusts. You cried for an hour. She's cut them off ever since."
+  },
+  {
+   "sitio": "coche",
+   "hora": "madrugada",
+   "animo": "triste",
+   "dia": 6,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "conductor",
+     "pose": "telefono",
+     "e": "triste"
+    }
+   ],
+   "parado": true,
+   "clima": "niebla",
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "Don't hang up, you tell her. Stay on the phone. Okay, baby, she says."
+  },
+  {
+   "sitio": "coche",
+   "hora": "madrugada",
+   "animo": "triste",
+   "dia": 6,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "conductor",
+     "pose": "telefono",
+     "e": "miedo"
+    }
+   ],
+   "parado": true,
+   "silencio": true,
+   "etiquetas": [
+    "4:00 a.m."
+   ],
+   "planos": [
+    {
+     "cam": "conductor"
+    }
+   ],
+   "texto": "At four o'clock, the line goes quiet."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 7,
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "silla1",
+     "pose": "telefono",
+     "e": "serio"
+    }
+   ],
+   "sfx": "golpe",
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:MOM"
+    }
+   ],
+   "texto": "And a very polite voice says: I'm sorry. Who is this?"
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 7,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "escaparate",
+     "pose": "quieto",
+     "e": "triste",
+     "objeto": "bolsa"
+    }
+   ],
+   "clima": "lluvia",
+   "transicion": "barrido",
+   "panel": {
+    "titulo": "DAY",
+    "de": 6,
+    "a": 7,
+    "insignia": "$70,000"
+   },
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "alta"
+    }
+   ],
+   "texto": "And that's how you end up here. In the rain, with a bag of money, looking at your mom's window."
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 7,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "escaparate",
+     "pose": "senalar",
+     "e": "miedo"
+    }
+   ],
+   "clima": "lluvia",
+   "sfx": "ding",
+   "planos": [
+    {
+     "cam": "medio:YOU"
+    },
+    {
+     "cam": "acera"
+    }
+   ],
+   "texto": "You should leave. You ring the bell."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 7,
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "MAN",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:MOM"
+    }
+   ],
+   "texto": "She doesn't know you. But it's pouring, and you're soaked, and she's your mom. She'd let anybody in."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 7,
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "encimera",
+     "pose": "senalar",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "MAN",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "musica": "calma",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:MAN"
+    }
+   ],
+   "texto": "Sit down, she says. You look like you haven't eaten. And she turns around, and she starts making you a sandwich."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 7,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "MAN",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:YOU,MAN"
+    },
+    {
+     "cam": "mesa"
+    }
+   ],
+   "texto": "He's in your chair. In your jacket. And you're not even looking at him. You're looking at her hands."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 7,
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "encimera",
+     "pose": "llevar",
+     "e": "normal"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "medio:MOM"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "She picks up the knife. And without thinking, without even looking down, she cuts off the crusts."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 7,
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "simbolo": "?",
+   "planos": [
+    {
+     "cam": "cara:MOM"
+    }
+   ],
+   "texto": "Then she stops. I don't know why I did that, she says."
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 7,
+   "quien": [
+    {
+     "id": "DOC",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "normal",
+     "objeto": "papel"
+    },
+    {
+     "id": "HENRY",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "transicion": "flash",
+   "etiquetas": [
+    "Henry Molaison"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:HENRY"
+    }
+   ],
+   "texto": "This part's real. There was a man named Henry Molaison who couldn't make new memories. Every morning, his own doctors were strangers."
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 7,
+   "quien": [
+    {
+     "id": "HENRY",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "feliz",
+     "objeto": "papel"
+    }
+   ],
+   "musica": "asombro",
+   "etiquetas": [
+    "He never remembered it",
+    "His hands did"
+   ],
+   "planos": [
+    {
+     "cam": "cama"
+    },
+    {
+     "cam": "medio:HENRY"
+    }
+   ],
+   "texto": "They had him trace a star in a mirror, day after day. He never remembered doing it. But every day, his hands got better."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 7,
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "musica": "calma",
+   "planos": [
+    {
+     "cam": "cara:MAN"
+    },
+    {
+     "cam": "mesa"
+    }
+   ],
+   "texto": "Walter looks down at his own plate. He's got your jacket. He's got your friends. He's got all of your stories."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 7,
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "medio:MAN"
+    }
+   ],
+   "texto": "His sandwich has all of its crusts."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 7,
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "cara:MAN"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "How much for that? he says. And his voice breaks."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 7,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "serio"
+    },
+    {
+     "id": "MAN",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    },
+    {
+     "cam": "dos:YOU,MAN"
+    }
+   ],
+   "texto": "It isn't for sale, you tell him. She's done it every day since I was six. You'd have to start when you're six."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 7,
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:MAN"
+    }
+   ],
+   "texto": "And he gets up. He takes off the jacket, and he hangs it on your chair."
+  },
+  {
+   "sitio": "salon",
+   "hora": "amanecer",
+   "animo": "calido",
+   "dia": 8,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "normal",
+     "objeto": "carta"
+    }
+   ],
+   "transicion": "barrido",
+   "panel": {
+    "titulo": "DAY",
+    "de": 7,
+    "a": 8,
+    "insignia": "$0"
+   },
+   "etiquetas": [
+    "Sorry"
+   ],
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "tele"
+    }
+   ],
+   "texto": "The next morning, there's an envelope under your pillow. It's empty. And the card says: sorry."
+  },
+  {
+   "sitio": "salon",
+   "hora": "amanecer",
+   "animo": "calido",
+   "dia": 8,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "sofa",
+     "pose": "telefono",
+     "e": "feliz"
+    }
+   ],
+   "sfx": "ding",
+   "etiquetas": [
+    "Ben",
+    "Leo",
+    "Ruby",
+    "Nora",
+    "Mom"
+   ],
+   "musica": "animado",
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "And your phone's been ringing since six. Ben. Leo. Ruby. Nora says: where are you? I've had the strangest week."
+  },
+  {
+   "sitio": "salon",
+   "hora": "amanecer",
+   "animo": "calido",
+   "dia": 8,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "telefono",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:YOU"
+    },
+    {
+     "cam": "sofa"
+    }
+   ],
+   "texto": "You answer every single one."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 14,
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "encimera",
+     "pose": "llevar",
+     "e": "feliz"
+    },
+    {
+     "id": "RUBY",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "MAN",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "transicion": "barrido",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:MAN"
+    }
+   ],
+   "texto": "On Sunday, there are eight people at Mom's table. And one more by the door, who doesn't know what to do with his hands."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 14,
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:MOM,YOU"
+    },
+    {
+     "cam": "mesa"
+    }
+   ],
+   "texto": "Because somebody told her there was a man with eleven bathrooms and nobody to call."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 14,
+   "quien": [
+    {
+     "id": "MAN",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "MOM",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:MAN"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "She puts a plate down in front of him. She's cut off the crusts. And he has to go stand in the yard for a while."
+  }
+ ]
+}

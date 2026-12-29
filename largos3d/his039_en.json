@@ -1,0 +1,2753 @@
+{
+ "id": "his039_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "NIGHT",
+ "reparto": {
+  "YOU": {
+   "color": "#e8803a",
+   "halo": "#ff7a2e",
+   "pelo": "corto",
+   "peloColor": "#6a3a1e"
+  },
+  "NOW": {
+   "color": "#c8ccd6",
+   "halo": "#ff7a2e",
+   "pelo": "corto",
+   "peloColor": "#6a3a1e",
+   "barba": "#6a3a1e"
+  },
+  "TMR": {
+   "color": "#c8ccd6",
+   "halo": "#ff7a2e",
+   "pelo": "corto",
+   "peloColor": "#6a3a1e",
+   "barba": "#6a3a1e"
+  },
+  "KIDO": {
+   "color": "#f4c233",
+   "halo": "#ff7a2e",
+   "pelo": "corto",
+   "peloColor": "#6a3a1e",
+   "k": 0.72
+  },
+  "KID": {
+   "color": "#5a7ab8",
+   "halo": "#ff7a2e",
+   "pelo": "corto",
+   "peloColor": "#6a3a1e",
+   "mochila": "#c8402e",
+   "k": 0.96
+  },
+  "SUIT": {
+   "color": "#23262e",
+   "halo": "#c7a6ff",
+   "pelo": "corto",
+   "peloColor": "#8a7a72",
+   "corbata": "#8a1f3a"
+  },
+  "OLD": {
+   "color": "#6a5a4a",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#ececf0",
+   "gafas": "#3a3a40"
+  },
+  "DAD": {
+   "color": "#a03a2a",
+   "halo": "#ffcf80",
+   "pelo": "gorra",
+   "peloColor": "#2f4a6a",
+   "barba": "#4a2e1e",
+   "k": 1.06
+  },
+  "OLDDAD": {
+   "color": "#a03a2a",
+   "halo": "#ffcf80",
+   "pelo": "corto",
+   "peloColor": "#ececf0",
+   "barba": "#e4e4ea",
+   "k": 1.02
+  },
+  "MOM": {
+   "color": "#e86a9a",
+   "halo": "#ffc7a6",
+   "pelo": "largo",
+   "peloColor": "#6a3a1e"
+  },
+  "JUNE": {
+   "color": "#37a89a",
+   "halo": "#7fe8d8",
+   "pelo": "mono",
+   "peloColor": "#b8a8a0",
+   "delantal": "#f4efe4"
+  },
+  "NURSE": {
+   "color": "#5ac0b0",
+   "halo": "#ffffff",
+   "pelo": "coleta",
+   "peloColor": "#8a4a20"
+  },
+  "BEN": {
+   "color": "#3a8a5a",
+   "halo": "#ffffff",
+   "pelo": "rizos",
+   "peloColor": "#3a2a1a"
+  }
+ },
+ "titulo": "5 Nights Stranded at a Gas Station. Every Driver Is You",
+ "descripcion": "You run out of gas an hour from anywhere. Every night at 3:07 a car pulls in, and the driver is you.\n\nAn original animated story. Fiction.\n\n#story #animation",
+ "tags": [
+  "stranded story",
+  "gas station story",
+  "meeting your future self",
+  "animated story",
+  "mystery story",
+  "time story"
+ ],
+ "paquete": {
+  "titulo": "5 Nights Stranded at a Gas Station. Every Driver Is You",
+  "miniatura": "you under the gas station lights at night facing yourself at 75, 50 and 17; text: ALL YOU"
+ },
+ "promesa": "By the end of this, you'll know what they were all too scared to tell you, and who's driving the last car.",
+ "originalidad": "None of your future selves know if your father is alive: the horror is that not one of them ever knocked. And you turn out to be the kind stranger from your own story.",
+ "gancho": {
+  "formula": "imposible",
+  "porque": "Te ves a ti mismo bajar del coche y ya es el cuarto: rareza y cuenta en dos frases, y la pregunta es quien viene despues.",
+  "descartados": [
+   "You've been stuck at this gas station for four nights, and you're the only customer.",
+   "At 3:07 in the morning, an old man buys two coffees and drinks one. He's got your knee.",
+   "Don't ask yourself how your dad is. You'll drop the cup.",
+   "The nicest man you ever met was wearing your jacket.",
+   "Every night at 3:07, somebody pulls up to pump three. It's always you.",
+   "You just gave forty dollars to a kid who's about to ruin your life.",
+   "Your future self won't look you in the eye.",
+   "You walk away from the gas station for two hours. You arrive at the gas station.",
+   "The missing poster by the door is so faded you can't see that it's you.",
+   "Three of you have been here this week, and they're all scared of the same question.",
+   "Your dad said there was no hurry. That's how you knew something was wrong."
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "gas_noche",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "NOW",
+     "en": "yo",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "TMR",
+     "en": "otro",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "capitulo": "Pump three",
+   "coche": "azul",
+   "planos": [
+    {
+     "cam": "careo"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "A car pulls into the gas station, and the driver is you. He's the fourth one this week."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "OLD",
+     "en": [
+      -3.2,
+      2.6,
+      0.4
+     ],
+     "pose": "quieto",
+     "e": "normal"
+    },
+    {
+     "id": "SUIT",
+     "en": [
+      -0.4,
+      3.0,
+      0.1
+     ],
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "KID",
+     "en": [
+      2.0,
+      3.2,
+      -0.3
+     ],
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "transicion": "flash",
+   "etiquetas": [
+    "75",
+    "50",
+    "17"
+   ],
+   "planos": [
+    {
+     "cam": "dos:OLD,KID"
+    },
+    {
+     "cam": "cara:SUIT"
+    }
+   ],
+   "texto": "The first one was seventy-five. The second one was fifty. The third one was seventeen, and he had your old backpack."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "TMR",
+     "en": "otro",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "NOW",
+     "en": "yo",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "coche": "azul",
+   "planos": [
+    {
+     "cam": "cara:TMR"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "And this one's wearing the same clothes as you. And he's crying."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "NOW",
+     "en": "yo",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:NOW"
+    },
+    {
+     "cam": "tienda"
+    }
+   ],
+   "texto": "You've been stuck here for four nights. And by the end of this, you'll know what they were all too scared to tell you. And who's driving the last car."
+  },
+  {
+   "sitio": "coche",
+   "hora": "noche",
+   "animo": "neutro",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "conductor",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "transicion": "rebobinar",
+   "panel": {
+    "titulo": "NIGHT",
+    "de": 4,
+    "a": 1,
+    "insignia": "Three nights earlier"
+   },
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ],
+   "texto": "Go back to night one. You're driving home. You haven't been home in nineteen years."
+  },
+  {
+   "sitio": "coche",
+   "hora": "noche",
+   "animo": "neutro",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "conductor",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "musica": "calma",
+   "planos": [
+    {
+     "cam": "carretera"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ],
+   "texto": "This morning your dad left you a message. Come when you can, he said. No hurry."
+  },
+  {
+   "sitio": "coche",
+   "hora": "noche",
+   "animo": "neutro",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "conductor",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    }
+   ],
+   "texto": "And that's what scared you. Your dad has been in a hurry his whole life."
+  },
+  {
+   "sitio": "porche",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "KIDO",
+     "en": "escalon",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "DAD",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "flash",
+   "bombilla": "encendida",
+   "etiquetas": [
+    "One rule"
+   ],
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "bombilla"
+    }
+   ],
+   "texto": "He only ever had one rule. If somebody isn't home yet, the porch light stays on."
+  },
+  {
+   "sitio": "coche",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "conductor",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "luz": "parpadeo",
+   "etiquetas": [
+    "About 30 miles"
+   ],
+   "planos": [
+    {
+     "cam": "conductor"
+    },
+    {
+     "cam": "carretera"
+    }
+   ],
+   "texto": "Now the needle's on empty. Most cars have about thirty miles left when that little light comes on. Yours came on forty miles ago."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "noche",
+   "animo": "misterio",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "otro",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "transicion": "barrido",
+   "clima": "polvo",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "surtidor"
+    }
+   ],
+   "texto": "So you roll into the only lights for an hour in any direction. Your phone's got no signal. Pump one says out of order. So does pump two."
+  },
+  {
+   "sitio": "tienda_gas",
+   "hora": "noche",
+   "animo": "alegre",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "JUNE",
+     "en": "mostrador",
+     "pose": "quieto",
+     "e": "normal",
+     "objeto": "papel"
+    },
+    {
+     "id": "YOU",
+     "en": "cliente",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "cruci": "",
+   "musica": "jugueton",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "charla"
+    }
+   ],
+   "texto": "Pump three's dry, says the woman inside. The truck comes tomorrow. Her name tag says June."
+  },
+  {
+   "sitio": "tienda_gas",
+   "hora": "noche",
+   "animo": "alegre",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "JUNE",
+     "en": "mostrador",
+     "pose": "pensar",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "cliente",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "cruci": "",
+   "musica": "jugueton",
+   "planos": [
+    {
+     "cam": "crucigrama"
+    },
+    {
+     "cam": "june"
+    }
+   ],
+   "texto": "She's doing a crossword. Three letters, she says. Still awake at three in the morning."
+  },
+  {
+   "sitio": "tienda_gas",
+   "hora": "noche",
+   "animo": "alegre",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cliente",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "JUNE",
+     "en": "mostrador",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "cruci": "OWL",
+   "musica": "jugueton",
+   "planos": [
+    {
+     "cam": "crucigrama"
+    },
+    {
+     "cam": "contra"
+    }
+   ],
+   "texto": "Owl, you tell her. That's what I put, she says. It doesn't fit."
+  },
+  {
+   "sitio": "tienda_gas",
+   "hora": "noche",
+   "animo": "alegre",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "tablon",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "cartel": "borroso",
+   "musica": "misterio",
+   "planos": [
+    {
+     "cam": "tablon"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "There's a board by the door. A lost dog. A truck for sale. And one old poster, so faded you can't see the face."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "yo",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "OLD",
+     "en": "otro",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "transicion": "barrido",
+   "etiquetas": [
+    "3:07 a.m."
+   ],
+   "coche": "viejo",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:OLD"
+    }
+   ],
+   "texto": "You sleep in the car. And at 3:07 in the morning, somebody pulls up to pump three. An old man. White hair. Bad knee."
+  },
+  {
+   "sitio": "tienda_gas",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "OLD",
+     "en": "cliente",
+     "pose": "quieto",
+     "e": "normal",
+     "objeto": "taza"
+    },
+    {
+     "id": "JUNE",
+     "en": "mostrador",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "vasos": 1,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "vasos"
+    }
+   ],
+   "texto": "He buys two coffees. He drinks one, standing up. He doesn't touch the other one."
+  },
+  {
+   "sitio": "tienda_gas",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cliente2",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "OLD",
+     "en": "cliente",
+     "pose": "quieto",
+     "e": "normal",
+     "objeto": "taza"
+    }
+   ],
+   "vasos": 1,
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    },
+    {
+     "cam": "contra"
+    }
+   ],
+   "texto": "And you can't stop looking at how he walks. You broke that knee when you were nine."
+  },
+  {
+   "sitio": "tienda_gas",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "OLD",
+     "en": "cliente",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "cliente2",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "vasos": 1,
+   "planos": [
+    {
+     "cam": "cara:OLD"
+    },
+    {
+     "cam": "contra"
+    }
+   ],
+   "texto": "That's my dad's watch, you say. He's never taken it off in his life. And the old man looks at it. It came in the mail, he says."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "OLD",
+     "en": "otro",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "yo",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "clima": "niebla",
+   "coche": "viejo",
+   "planos": [
+    {
+     "cam": "careo"
+    },
+    {
+     "cam": "cara:OLD"
+    }
+   ],
+   "texto": "You follow him out. And he looks at you like he's sorry. You didn't go in yet, did you? he says."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "OLD",
+     "en": "otro",
+     "pose": "senalar",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "yo",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "clima": "niebla",
+   "coche": "viejo",
+   "planos": [
+    {
+     "cam": "medio:OLD"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "Can you give me a ride? you ask him. I'm going the other way, he says."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "yo",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "clima": "niebla",
+   "coche": "viejo",
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "Go in where? But he's already got the door open. Tell June the other coffee is for the last one, he says."
+  },
+  {
+   "sitio": "tienda_gas",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "JUNE",
+     "en": "mostrador",
+     "pose": "quieto",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "cliente",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "vasos": 1,
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "june"
+    },
+    {
+     "cam": "vasos"
+    }
+   ],
+   "texto": "Who was that? you ask her. And June puts the cup on the counter, next to the others. They always buy two, she says."
+  },
+  {
+   "sitio": "desierto",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "andar",
+     "e": "serio"
+    }
+   ],
+   "capitulo": "Two miles of nothing",
+   "panel": {
+    "titulo": "NIGHT",
+    "de": 1,
+    "a": 2,
+    "insignia": "The next morning"
+   },
+   "clima": "polvo",
+   "planos": [
+    {
+     "cam": "horizonte"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "There's a gas station where every driver is you. So in the morning, you walk away from it."
+  },
+  {
+   "sitio": "desierto",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cactus",
+     "pose": "andar",
+     "e": "preocupado"
+    }
+   ],
+   "etiquetas": [
+    "Two hours"
+   ],
+   "clima": "polvo",
+   "planos": [
+    {
+     "cam": "medio:YOU"
+    },
+    {
+     "cam": "bajo"
+    }
+   ],
+   "texto": "You walk for two hours, in a straight line, with the sun on your back."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "yo",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ],
+   "texto": "And then you see a sign. And three pumps."
+  },
+  {
+   "sitio": "tienda_gas",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "JUNE",
+     "en": "mostrador",
+     "pose": "quieto",
+     "e": "feliz",
+     "objeto": "papel"
+    },
+    {
+     "id": "YOU",
+     "en": "cliente",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "vasos": 1,
+   "cruci": "",
+   "musica": "jugueton",
+   "planos": [
+    {
+     "cam": "charla"
+    },
+    {
+     "cam": "june"
+    }
+   ],
+   "texto": "Nice walk? says June."
+  },
+  {
+   "sitio": "campamento",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "JUNE",
+     "en": "tronco",
+     "pose": "sentado",
+     "e": "normal",
+     "objeto": "taza"
+    },
+    {
+     "id": "YOU",
+     "en": "tronco2",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "transicion": "barrido",
+   "luz": "fuego",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "fuego"
+    }
+   ],
+   "texto": "That night she lights a fire out back, and she points up. That's Vega, she says."
+  },
+  {
+   "sitio": "estrella",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 2,
+   "quien": [],
+   "etiquetas": [
+    "25 light years"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cerca"
+    }
+   ],
+   "texto": "And this part's real. The light you're looking at left that star twenty-five years ago."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "MOM",
+     "en": [
+      0.5,
+      -0.9,
+      0.1
+     ],
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "KIDO",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "flash",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:MOM"
+    }
+   ],
+   "texto": "Twenty-five years ago you were eleven. And your mom was alive, and she was singing with the window open."
+  },
+  {
+   "sitio": "campamento",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "JUNE",
+     "en": "tronco",
+     "pose": "sentado",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "tronco2",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "luz": "fuego",
+   "planos": [
+    {
+     "cam": "cara:JUNE"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ],
+   "texto": "You're not looking at a star, June tells you. You're looking at something that already happened."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "SUIT",
+     "en": "otro",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "transicion": "barrido",
+   "etiquetas": [
+    "3:07 a.m."
+   ],
+   "coche": "negro",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:SUIT"
+    }
+   ],
+   "texto": "3:07. Headlights. He's fifty, and he's got a suit that costs more than your car."
+  },
+  {
+   "sitio": "tienda_gas",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "SUIT",
+     "en": "cliente",
+     "pose": "quieto",
+     "e": "normal",
+     "objeto": "taza"
+    },
+    {
+     "id": "YOU",
+     "en": "cliente2",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "vasos": 2,
+   "planos": [
+    {
+     "cam": "vasos"
+    },
+    {
+     "cam": "contra"
+    }
+   ],
+   "texto": "He buys two coffees. So you don't waste any time. How's Dad? you ask him."
+  },
+  {
+   "sitio": "tienda_gas",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "SUIT",
+     "en": "cliente",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "vasos": 2,
+   "silencio": true,
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "cara:SUIT"
+    }
+   ],
+   "texto": "And he drops the cup."
+  },
+  {
+   "sitio": "tienda_gas",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "SUIT",
+     "en": "cliente",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "cliente2",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "vasos": 2,
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:SUIT"
+    }
+   ],
+   "texto": "Don't ask me that, he says. Ask me anything else."
+  },
+  {
+   "sitio": "jefe",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "SUIT",
+     "en": "jefe",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "transicion": "flash",
+   "etiquetas": [
+    "11 houses"
+   ],
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ],
+   "texto": "So you ask him if he's happy. I own eleven houses, he says. I leave the lights off in all of them."
+  },
+  {
+   "sitio": "bano",
+   "hora": "madrugada",
+   "animo": "triste",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "telefono",
+     "e": "preocupado"
+    }
+   ],
+   "luz": "parpadeo",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ],
+   "texto": "There's a pay phone by the bathroom. You still know the number. It rings six times. And then somebody picks up."
+  },
+  {
+   "sitio": "bano",
+   "hora": "madrugada",
+   "animo": "triste",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "telefono",
+     "e": "triste"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    }
+   ],
+   "texto": "Hi! You've reached us! We're probably out back!"
+  },
+  {
+   "sitio": "bano",
+   "hora": "madrugada",
+   "animo": "triste",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "telefono",
+     "e": "triste"
+    }
+   ],
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ],
+   "texto": "It's your mom. She died when you were fifteen. He never changed the message."
+  },
+  {
+   "sitio": "bano",
+   "hora": "madrugada",
+   "animo": "triste",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "telefono",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "You don't say a word. And the machine records you not saying it."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "KID",
+     "en": "otro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "capitulo": "Forty dollars",
+   "panel": {
+    "titulo": "NIGHT",
+    "de": 2,
+    "a": 3,
+    "insignia": "Night three"
+   },
+   "clima": "tormenta",
+   "coche": "camioneta",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:KID"
+    }
+   ],
+   "texto": "There's a gas station where every driver is you. And on the third night, what pulls in is your dad's old truck."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "yo",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "KID",
+     "en": "otro",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "clima": "lluvia",
+   "coche": "camioneta",
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    },
+    {
+     "cam": "careo"
+    }
+   ],
+   "texto": "You know every dent in it. You put most of them there."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "KID",
+     "en": "otro",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "clima": "lluvia",
+   "coche": "camioneta",
+   "planos": [
+    {
+     "cam": "cara:KID"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "The kid behind the wheel is seventeen. He left home two hours ago. He won't even notice I'm gone, he tells you."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "KID",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "triste",
+     "objeto": "maleta"
+    }
+   ],
+   "transicion": "flash",
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "medio:KID"
+    },
+    {
+     "cam": "cara:KID"
+    }
+   ],
+   "texto": "And you remember it. The fight. The backpack. The door you closed so quietly that nobody would hear."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "madrugada",
+   "animo": "triste",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "yo",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "KID",
+     "en": "otro",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "clima": "lluvia",
+   "coche": "camioneta",
+   "planos": [
+    {
+     "cam": "careo"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ],
+   "texto": "You could stop him. You've got nineteen years of reasons. And you open your mouth."
+  },
+  {
+   "sitio": "calle",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "KID",
+     "en": "parada",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "transicion": "flash",
+   "etiquetas": [
+    "Most: one week",
+    "You: 19 years"
+   ],
+   "clima": "lluvia",
+   "planos": [
+    {
+     "cam": "medio:KID"
+    },
+    {
+     "cam": "alta"
+    }
+   ],
+   "texto": "Most kids who run away are home within a week. That's real. You weren't most kids."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "KID",
+     "en": "otro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "clima": "lluvia",
+   "coche": "camioneta",
+   "planos": [
+    {
+     "cam": "medio:KID"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "But he's soaked, and he's shaking, and he's got eleven dollars. And that's when you remember something else."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "yo",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "clima": "lluvia",
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    },
+    {
+     "cam": "surtidor"
+    }
+   ],
+   "texto": "There was a man here that night. He gave you forty dollars. He gave you his jacket. He didn't ask you one question."
+  },
+  {
+   "sitio": "fiesta",
+   "hora": "noche",
+   "animo": "calido",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "barra",
+     "pose": "saludar",
+     "e": "feliz"
+    },
+    {
+     "id": "BEN",
+     "en": "dj",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "transicion": "flash",
+   "luz": "fiesta",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ],
+   "texto": "You've told that story your whole life. The nicest man you ever met. The only reason you didn't turn around."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "yo",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "clima": "lluvia",
+   "silencio": true,
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "medio:YOU"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ],
+   "texto": "An orange jacket. You look down. You're wearing an orange jacket."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "yo",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "KID",
+     "en": "otro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "clima": "lluvia",
+   "musica": "tension",
+   "coche": "camioneta",
+   "planos": [
+    {
+     "cam": "careo"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "If you give it to him, he's gone for nineteen years. If you don't, he's out there in the rain with eleven dollars."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "NOW",
+     "en": "yo",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "KID",
+     "en": "otro",
+     "pose": "quieto",
+     "e": "feliz",
+     "objeto": "billetes"
+    }
+   ],
+   "clima": "lluvia",
+   "musica": "triste",
+   "coche": "camioneta",
+   "planos": [
+    {
+     "cam": "cara:KID"
+    },
+    {
+     "cam": "careo"
+    }
+   ],
+   "texto": "You give him the forty dollars. And you give him the jacket."
+  },
+  {
+   "sitio": "tienda_gas",
+   "hora": "madrugada",
+   "animo": "triste",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "JUNE",
+     "en": "mostrador",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "NOW",
+     "en": "cliente",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "vasos": 2,
+   "planos": [
+    {
+     "cam": "charla"
+    },
+    {
+     "cam": "june"
+    }
+   ],
+   "texto": "June watches his taillights. Everybody stops on the way out, hon, she says. Nobody ever stops on the way back."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "NOW",
+     "en": "poste",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "transicion": "barrido",
+   "panel": {
+    "titulo": "NIGHT",
+    "de": 3,
+    "a": 4,
+    "insignia": "Night four"
+   },
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:NOW"
+    }
+   ],
+   "texto": "Night four. This time you're standing at pump three before he gets there. Whoever he is."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "TMR",
+     "en": "otro",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "NOW",
+     "en": "yo",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "clima": "niebla",
+   "coche": "azul",
+   "planos": [
+    {
+     "cam": "cara:TMR"
+    },
+    {
+     "cam": "careo"
+    }
+   ],
+   "texto": "Same shirt. Same four days of beard. He's you, tomorrow."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "TMR",
+     "en": "otro",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "clima": "niebla",
+   "musica": "triste",
+   "coche": "azul",
+   "planos": [
+    {
+     "cam": "medio:TMR"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "I got there, he says. I drove all the way home. And the porch light was off."
+  },
+  {
+   "sitio": "porche",
+   "hora": "amanecer",
+   "animo": "triste",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "TMR",
+     "en": "camino",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "transicion": "flash",
+   "bombilla": "apagada",
+   "musica": "triste",
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "lejos"
+    },
+    {
+     "cam": "medio:TMR"
+    }
+   ],
+   "texto": "So I turned around."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "NOW",
+     "en": "yo",
+     "pose": "quieto",
+     "e": "preocupado"
+    },
+    {
+     "id": "TMR",
+     "en": "otro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "clima": "niebla",
+   "coche": "azul",
+   "planos": [
+    {
+     "cam": "cara:NOW"
+    },
+    {
+     "cam": "cara:TMR"
+    }
+   ],
+   "texto": "You didn't knock? you ask him. And he looks at the ground."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "NOW",
+     "en": "yo",
+     "pose": "senalar",
+     "e": "miedo"
+    },
+    {
+     "id": "TMR",
+     "en": "otro",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "clima": "niebla",
+   "coche": "azul",
+   "planos": [
+    {
+     "cam": "tienda"
+    },
+    {
+     "cam": "medio:NOW"
+    }
+   ],
+   "texto": "And that's when you see it. There's one road. And all four of them came in from the same side. They weren't driving home. They were driving away from it."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "OLD",
+     "en": [
+      -3.2,
+      2.6,
+      0.4
+     ],
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "SUIT",
+     "en": [
+      -0.4,
+      3.0,
+      0.1
+     ],
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "TMR",
+     "en": [
+      2.0,
+      3.2,
+      -0.3
+     ],
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "clima": "niebla",
+   "sfx": "golpe",
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "cara:SUIT"
+    },
+    {
+     "cam": "cara:OLD"
+    },
+    {
+     "cam": "dos:OLD,TMR"
+    }
+   ],
+   "texto": "And you get it. The one with the suit didn't knock. The one with the knee didn't knock. That watch came in the mail."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "NOW",
+     "en": "yo",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "clima": "niebla",
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:NOW"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "That's what they were all too scared to tell you. Not how your dad is. They don't know how he is. None of them ever found out."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "JUNE",
+     "en": "yo",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "NOW",
+     "en": "otro",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "capitulo": "The last one",
+   "panel": {
+    "titulo": "NIGHT",
+    "de": 4,
+    "a": 5,
+    "insignia": "The truck"
+   },
+   "musica": "calma",
+   "coche": "cisterna",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "careo"
+    }
+   ],
+   "texto": "There's a gas station where every driver is you. And on the fifth day, the gas truck finally comes."
+  },
+  {
+   "sitio": "tienda_gas",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "JUNE",
+     "en": "mostrador",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "NOW",
+     "en": "cliente",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "vasos": 3,
+   "musica": "calma",
+   "planos": [
+    {
+     "cam": "charla"
+    },
+    {
+     "cam": "vasos"
+    }
+   ],
+   "texto": "June fills your tank, and she won't take your money. Go home, she says. And you look at the counter. Three cups. All cold. All full."
+  },
+  {
+   "sitio": "tienda_gas",
+   "hora": "dia",
+   "animo": "neutro",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "NOW",
+     "en": "cliente",
+     "pose": "quieto",
+     "e": "preocupado"
+    },
+    {
+     "id": "JUNE",
+     "en": "mostrador",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "vasos": 3,
+   "planos": [
+    {
+     "cam": "contra"
+    },
+    {
+     "cam": "june"
+    }
+   ],
+   "texto": "Who's the last one? you ask her. And June goes back to her crossword. So you stay one more night."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "NOW",
+     "en": "yo",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "barrido",
+   "etiquetas": [
+    "3:07 a.m."
+   ],
+   "coche": "camioneta",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:NOW"
+    }
+   ],
+   "texto": "3:07. It's your dad's truck again. But the kid isn't driving."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "otro",
+     "pose": "quieto",
+     "e": "preocupado",
+     "objeto": "papel"
+    }
+   ],
+   "silencio": true,
+   "sfx": "golpe",
+   "coche": "camioneta",
+   "planos": [
+    {
+     "cam": "medio:DAD"
+    }
+   ],
+   "texto": "It's your dad."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "otro",
+     "pose": "quieto",
+     "e": "preocupado",
+     "objeto": "papel"
+    },
+    {
+     "id": "NOW",
+     "en": "yo",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "musica": "triste",
+   "coche": "camioneta",
+   "planos": [
+    {
+     "cam": "cara:DAD"
+    },
+    {
+     "cam": "careo"
+    }
+   ],
+   "texto": "He's forty-three. He's got no coat on, and he hasn't slept. He's only seven years older than you."
+  },
+  {
+   "sitio": "tienda_gas",
+   "hora": "madrugada",
+   "animo": "triste",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "cliente",
+     "pose": "quieto",
+     "e": "preocupado",
+     "objeto": "papel"
+    },
+    {
+     "id": "JUNE",
+     "en": "mostrador",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "vasos": 3,
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "contra"
+    }
+   ],
+   "texto": "He doesn't ask for coffee. He's holding a photo. Have you seen my son? he says."
+  },
+  {
+   "sitio": "hospital",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "preocupado",
+     "objeto": "papel"
+    },
+    {
+     "id": "NURSE",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "transicion": "flash",
+   "etiquetas": [
+    "Every hospital",
+    "Every bus stop"
+   ],
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "He's been driving for three nights. Every hospital. Every bus stop. Every gas station with a light on."
+  },
+  {
+   "sitio": "tienda_gas",
+   "hora": "madrugada",
+   "animo": "triste",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "NOW",
+     "en": "cliente2",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "vasos": 3,
+   "planos": [
+    {
+     "cam": "cara:NOW"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "And you never knew that. In nineteen years, nobody ever told you he went looking."
+  },
+  {
+   "sitio": "tienda_gas",
+   "hora": "madrugada",
+   "animo": "triste",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "JUNE",
+     "en": "tablon",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "cartel": "nuevo",
+   "vasos": 3,
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "tablon"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "June takes the photo, and she pins it up by the door. It's the poster. It's brand new. And it's you."
+  },
+  {
+   "sitio": "tienda_gas",
+   "hora": "madrugada",
+   "animo": "triste",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "NOW",
+     "en": "cliente2",
+     "pose": "quieto",
+     "e": "triste",
+     "objeto": "taza"
+    },
+    {
+     "id": "DAD",
+     "en": "cliente",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "vasos": 2,
+   "cartel": "nuevo",
+   "planos": [
+    {
+     "cam": "contra"
+    },
+    {
+     "cam": "vasos"
+    }
+   ],
+   "texto": "So you buy two coffees. And you give him one."
+  },
+  {
+   "sitio": "tienda_gas",
+   "hora": "madrugada",
+   "animo": "triste",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "cliente",
+     "pose": "quieto",
+     "e": "triste",
+     "objeto": "taza"
+    },
+    {
+     "id": "NOW",
+     "en": "cliente2",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "vasos": 2,
+   "cartel": "nuevo",
+   "planos": [
+    {
+     "cam": "cara:DAD"
+    },
+    {
+     "cam": "contra"
+    }
+   ],
+   "texto": "I'm not even mad at him, he says. I just want to know if he's eating."
+  },
+  {
+   "sitio": "tienda_gas",
+   "hora": "madrugada",
+   "animo": "triste",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "NOW",
+     "en": "cliente2",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "DAD",
+     "en": "cliente",
+     "pose": "quieto",
+     "e": "triste",
+     "objeto": "taza"
+    }
+   ],
+   "vasos": 2,
+   "cartel": "nuevo",
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:NOW"
+    }
+   ],
+   "texto": "And you can't tell him. To him, you're just some guy with no jacket."
+  },
+  {
+   "sitio": "tienda_gas",
+   "hora": "madrugada",
+   "animo": "triste",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "NOW",
+     "en": "cliente2",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "DAD",
+     "en": "cliente",
+     "pose": "quieto",
+     "e": "preocupado",
+     "objeto": "taza"
+    }
+   ],
+   "vasos": 2,
+   "cartel": "nuevo",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "contra"
+    },
+    {
+     "cam": "cara:NOW"
+    }
+   ],
+   "texto": "I saw him, you say. Two nights ago. He had a warm jacket, and forty dollars. He's okay."
+  },
+  {
+   "sitio": "tienda_gas",
+   "hora": "madrugada",
+   "animo": "triste",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "cliente",
+     "pose": "quieto",
+     "e": "triste",
+     "objeto": "taza"
+    }
+   ],
+   "vasos": 2,
+   "cartel": "nuevo",
+   "planos": [
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "Is he coming back? says your dad."
+  },
+  {
+   "sitio": "tienda_gas",
+   "hora": "madrugada",
+   "animo": "triste",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "NOW",
+     "en": "cliente2",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "DAD",
+     "en": "cliente",
+     "pose": "quieto",
+     "e": "feliz",
+     "objeto": "taza"
+    }
+   ],
+   "vasos": 2,
+   "cartel": "nuevo",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "cara:NOW"
+    },
+    {
+     "cam": "contra"
+    }
+   ],
+   "texto": "Yeah, you tell him. But it's going to take him a while. He's stubborn. And your dad laughs. And he wipes his eyes with the back of his hand."
+  },
+  {
+   "sitio": "gas_noche",
+   "hora": "madrugada",
+   "animo": "calido",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "otro",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "NOW",
+     "en": "yo",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "silencio": true,
+   "musica": "calido",
+   "coche": "camioneta",
+   "planos": [
+    {
+     "cam": "cara:DAD"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "Then I'll leave the light on, he says."
+  },
+  {
+   "sitio": "tienda_gas",
+   "hora": "madrugada",
+   "animo": "calido",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "JUNE",
+     "en": "mostrador",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "NOW",
+     "en": "cliente",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "cruci": "DAD",
+   "cartel": "nuevo",
+   "vasos": 2,
+   "musica": "calido",
+   "sfx": "ding",
+   "planos": [
+    {
+     "cam": "crucigrama"
+    },
+    {
+     "cam": "charla"
+    }
+   ],
+   "texto": "Three letters, says June. Still awake at three in the morning. And you tell her. And this time it fits."
+  },
+  {
+   "sitio": "coche",
+   "hora": "amanecer",
+   "animo": "asombro",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "NOW",
+     "en": "conductor",
+     "pose": "sentado",
+     "e": "serio"
+    }
+   ],
+   "transicion": "barrido",
+   "etiquetas": [
+    "On since 1901"
+   ],
+   "musica": "asombro",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "carretera"
+    }
+   ],
+   "texto": "So you drive. There's a light bulb in a firehouse in California that's been on since 1901. That's real. You think about it the whole way home."
+  },
+  {
+   "sitio": "porche",
+   "hora": "amanecer",
+   "animo": "triste",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "NOW",
+     "en": "camino",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "bombilla": "apagada",
+   "transicion": "barrido",
+   "silencio": true,
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "lejos"
+    },
+    {
+     "cam": "bombilla"
+    }
+   ],
+   "texto": "And there's the house. And there's the porch. And the light's off."
+  },
+  {
+   "sitio": "porche",
+   "hora": "amanecer",
+   "animo": "triste",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "NOW",
+     "en": "camino",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "bombilla": "apagada",
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "medio:NOW"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "This is where all of them turned around."
+  },
+  {
+   "sitio": "porche",
+   "hora": "amanecer",
+   "animo": "triste",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "NOW",
+     "en": "felpudo",
+     "pose": "senalar",
+     "e": "miedo"
+    }
+   ],
+   "bombilla": "apagada",
+   "silencio": true,
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "puerta"
+    }
+   ],
+   "texto": "You knock."
+  },
+  {
+   "sitio": "porche",
+   "hora": "amanecer",
+   "animo": "triste",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "NOW",
+     "en": "felpudo",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "bombilla": "apagada",
+   "planos": [
+    {
+     "cam": "visita"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "Nothing. And then somebody's coming. Slowly."
+  },
+  {
+   "sitio": "porche",
+   "hora": "amanecer",
+   "animo": "triste",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "OLDDAD",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "NOW",
+     "en": "felpudo",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "bombilla": "apagada",
+   "puerta": "abierta",
+   "musica": "calido",
+   "etiquetas": [
+    "A light bulb"
+   ],
+   "planos": [
+    {
+     "cam": "puerta"
+    },
+    {
+     "cam": "padre"
+    }
+   ],
+   "texto": "He's sixty-two. He's got his watch on. And he's got a light bulb in his hand."
+  },
+  {
+   "sitio": "porche",
+   "hora": "amanecer",
+   "animo": "triste",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "OLDDAD",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "normal"
+    },
+    {
+     "id": "NOW",
+     "en": "felpudo",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "bombilla": "apagada",
+   "puerta": "abierta",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "bombilla"
+    },
+    {
+     "cam": "padre"
+    }
+   ],
+   "texto": "It burned out an hour ago, he says. Nineteen years. And it picks tonight."
+  },
+  {
+   "sitio": "porche",
+   "hora": "amanecer",
+   "animo": "triste",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "NOW",
+     "en": "felpudo",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "bombilla": "apagada",
+   "puerta": "abierta",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "visita"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "You had a whole speech. You've been working on it since you were seventeen."
+  },
+  {
+   "sitio": "porche",
+   "hora": "amanecer",
+   "animo": "triste",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "OLDDAD",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "NOW",
+     "en": "felpudo",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "bombilla": "apagada",
+   "puerta": "abierta",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "puerta"
+    },
+    {
+     "cam": "padre"
+    }
+   ],
+   "texto": "Some guy at a gas station told me you'd take a while, he says. So I told you. No hurry."
+  },
+  {
+   "sitio": "porche",
+   "hora": "amanecer",
+   "animo": "triste",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "NOW",
+     "en": [
+      0.1,
+      1.0,
+      3.0
+     ],
+     "pose": "andar",
+     "e": "triste"
+    },
+    {
+     "id": "OLDDAD",
+     "en": "lado",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "bombilla": "encendida",
+   "puerta": "abierta",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ],
+   "texto": "He screws in the bulb, and he holds the door for you. And he watches you walk in."
+  },
+  {
+   "sitio": "porche",
+   "hora": "amanecer",
+   "animo": "triste",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "OLDDAD",
+     "en": "lado",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "bombilla": "encendida",
+   "puerta": "abierta",
+   "silencio": true,
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "final"
+    }
+   ],
+   "texto": "Funny, he says. That guy limped on the same leg."
+  }
+ ]
+}

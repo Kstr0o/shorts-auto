@@ -3,7 +3,7 @@
 // Escenario de 1920x1080. Marca = [x, y de los pies, escala, mira (1 derecha, -1 izquierda), sentado].
 // Camara = {x, y, z}: centro del encuadre y zoom (1 = escenario entero).
 // Cada sitio: {interior, fondo(g, c), delante?(g, c), marcas, camaras}; c = {hora, t, noche, luz}.
-import {INK, tono, alfa, camino, trazo, forma, ovalo, caja, linea} from './personaje.js';
+import {INK, tono, alfa, camino, trazo, forma, ovalo, caja, linea, personaje} from './personaje.js';
 
 // ---------------- cielo, luz y utilidades ----------------
 const CIELO = {
@@ -111,21 +111,44 @@ const PZ = {
 // ---------------- los sitios ----------------
 // marcas: [x, y, escala, mira, sentado]. Cuanto mas al fondo, menos y y menos escala.
 const SITIOS = {
-  dormitorio: {
+  // pasillo de una casa (29/12). Opciones de la escena: `puerta` ("cerrada", "abierta", "raya" o nada) = puerta verde entre el bano y el armario;
+  // `fotos` (1-5) = en que marco esta la abuela (0 = todos vacios); `escalones` = cuantos tiene la escalera
+  pasillo_casa: {
     interior: true,
+    fondo(g, c) {
+      const o = c.e || {}, ab = o.puerta; cuarto(g, c, '#d9cba8', '#a87a52', {papel: true}); PZ.puerta(g, c, 60, 760, {col: '#f4f0e6'});
+      if (!o.escalones) PZ.puerta(g, c, 1690, 760, {col: '#c89a6a'});
+      if (ab === 'raya') { caja(g, 790, 748, 300, 12, '#ffe9a0', 4, 0); glow(g, 940, 750, 300, '#ffd27a', 0.5); }
+      else if (ab) {
+        caja(g, 772, 296, 336, 464, '#24513a', 6);
+        if (ab === 'abierta') { caja(g, 794, 318, 292, 442, '#ffe9a0', 2, 4); glow(g, 940, 520, 620, '#ffd27a', 0.6); forma(g, [[794, 318], [700, 350], [700, 810], [794, 760]], '#3f9a5a', 5); ovalo(g, 716, 580, 9, 11, '#f4c233', 3.5); }
+        else { mueble(g, 794, 318, 292, 442, '#3f9a5a', 4); for (const y of [350, 560]) for (const x of [826, 950]) caja(g, x, y, 100, 166, '#35854d', 4, 3.5); ovalo(g, 1056, 560, 14, 14, '#f4c233', 4); caja(g, 800, 752, 280, 8, '#ffe9a0', 3, 0); glow(g, 940, 760, 260, '#ffd27a', 0.55); }
+      }
+      if (o.fotos !== undefined) for (let i = 1; i <= 5; i++) {
+        const x = 330 + (i - 1) * 270, y = 200, w = 200, h = 260; caja(g, x, y, w, h, '#8a5a34', 6); caja(g, x + 16, y + 16, w - 32, h - 32, '#e8e0cc', 2, 3);
+        if (i === o.fotos) { g.save(); g.beginPath(); g.rect(x + 16, y + 16, w - 32, h - 32); g.clip(); personaje(g, {color: '#8a5ab0', pelo: 'mono', peloColor: '#e8e8ec', gafas: '#5a3a2a'}, {x: x + 90, y: y + h + 40, s: 1.25, facing: 1, pose: o.foto_pose || 'quieto', e: o.foto_cara || 'miedo', t: c.t, sombra: false}); g.restore(); }
+      }
+      if (o.escalones) { const n = o.escalones, a = Math.min(48, 640 / n), l = Math.min(66, 860 / n); for (let i = n - 1; i >= 0; i--) mueble(g, 1050 + i * l, 860 - (i + 1) * a, l * (n - i) + 400, a * (i + 1), i % 2 ? '#a8744a' : '#b88454', 2); linea(g, [[1050, 700], [1050 + n * l, 700 - n * a]], 16, INK); linea(g, [[1050, 700], [1050 + n * l, 700 - n * a]], 9, '#8a5a34'); }
+      if (o.fotos === undefined) PZ.cuadro(g, c, 420, 250, 200, 150, '#7aa8d8'); PZ.colgante(g, c, 960, -60);
+    },
+    marcas: {centro: [1180, 950, 1, -1], puerta: [640, 930, 1, 1], lado: [1290, 930, 1, -1], izquierda: [330, 900, 0.95, 1], derecha: [1560, 900, 0.95, -1], suelo: [640, 940, 1, 1, true], suelo2: [1230, 940, 1, -1, true], pie: [900, 950, 1, 1]},
+    camaras: {general: {x: 960, y: 560, z: 1}, puerta: {x: 940, y: 600, z: 1.4}, fotos: {x: 900, y: 420, z: 1.35}, escalera: {x: 1300, y: 560, z: 1.25}},
+  },
+  dormitorio: {
+    interior: true, cristal: [1260, 180, 380, 320],
     fondo(g, c) { cuarto(g, c, '#b8c8e0', '#c89a6a', {papel: true}); PZ.ventana(g, c, 1260, 180, 380, 320, {cortina: '#e8a0a8'}); PZ.cuadro(g, c, 420, 200, 200, 150, '#e89a6a'); PZ.estanteria(g, c, 1720, 760, 200, 470); PZ.cama(g, c, 240, 860, {w: 560}); PZ.mesita(g, c, 150, 860); PZ.lampara(g, c, 150, 720); PZ.alfombra(g, c, 1050, 930, 560); PZ.puerta(g, c, -150, 760); },
     marcas: {cama: [520, 870, 1, 1, true], pie: [980, 930, 1, -1], puerta: [60, 900, 0.95, 1], ventana: [1400, 860, 0.9, -1]},
     camaras: {general: {x: 960, y: 560, z: 1}, ventana: {x: 1260, y: 600, z: 1.45}},
   },
   salon: {
-    interior: true,
+    interior: true, cristal: [140, 170, 360, 340],
     fondo(g, c) { cuarto(g, c, '#e8d6b8', '#a87a52'); PZ.ventana(g, c, 140, 170, 360, 340, {cortina: '#5a8a8a'}); PZ.cuadro(g, c, 760, 170, 260, 180, '#7aa8d8'); PZ.planta(g, c, 1840, 780); PZ.estanteria(g, c, 1560, 760, 200, 420, '#8a6040'); PZ.alfombra(g, c, 960, 960, 900, '#c86a4a'); PZ.sofa(g, c, 640, 860, 560, '#4a7ab0'); PZ.lampara(g, c, 1330, 780); PZ.puerta(g, c, -230, 760, {col: '#8a6040'}); },
     delante(g, c) { PZ.tele(g, c, 1700, 1180); },
     marcas: {sofa: [780, 870, 1, 1, true], sofa2: [1050, 870, 1, -1, true], tele: [1460, 930, 1, -1], centro: [1180, 950, 1.02, -1], puerta: [0, 890, 0.95, 1], ventana: [300, 880, 0.95, 1]},
     camaras: {general: {x: 960, y: 560, z: 1}, sofa: {x: 900, y: 640, z: 1.5}, tele: {x: 1400, y: 640, z: 1.35}},
   },
   cocina: {
-    interior: true,
+    interior: true, cristal: [760, 160, 300, 230],
     fondo(g, c) { cuarto(g, c, '#f4e8c8', '#d8d0c4', {azulejo: true, baldosa: true}); PZ.ventana(g, c, 760, 160, 300, 230, {marco: '#ffffff'}); PZ.encimera(g, c, 200, 780, 600); PZ.fogon(g, c, 1100, 780); PZ.encimera(g, c, 1100, 780, 300); PZ.nevera(g, c, 1440, 780); PZ.colgante(g, c, 960, 120); PZ.puerta(g, c, 1700, 760, {col: '#ffffff'}); PZ.silla(g, c, 680, 960, '#c0864a', 1); PZ.silla(g, c, 1240, 960, '#c0864a', -1); },
     delante(g, c) { PZ.mesa(g, c, 960, 990, 420, '#b07a4a', 150); },
     marcas: {silla1: [740, 960, 1, 1, true], silla2: [1180, 960, 1, -1, true], encimera: [420, 860, 0.95, 1], puerta: [1780, 880, 0.95, -1]},
@@ -268,7 +291,7 @@ const SITIOS = {
     camaras: {general: {x: 960, y: 560, z: 1}, pizarra: {x: 960, y: 480, z: 1.3}, pupitres: {x: 900, y: 660, z: 1.4}},
   },
   bano: {
-    interior: true,
+    interior: true, cristal: [600, 200, 360, 300],
     fondo(g, c) { cuarto(g, c, '#cfe6f0', '#e8e8ec', {azulejo: true, baldosa: true}); PZ.espejo(g, c, 600, 200, 360, 300); mueble(g, 580, 600, 400, 160, '#f4f6fa', 10); ovalo(g, 780, 620, 120, 20, '#dfe4ec'); linea(g, [[780, 600], [780, 560], [820, 560]], 10, '#9aa4b0'); caja(g, 1260, 120, 500, 640, 'rgba(200,230,250,.4)', 6); linea(g, [[1500, 120], [1500, 300], [1560, 320]], 10, INK); PZ.puerta(g, c, 120, 760, {col: '#ffffff'}); PZ.colgante(g, c, 780, 0); },
     marcas: {lavabo: [780, 900, 1, 1], espejo: [700, 900, 1, 1], ducha: [1500, 880, 0.95, -1], puerta: [200, 900, 0.95, 1], centro: [1060, 950, 1.02, -1]},
     camaras: {general: {x: 960, y: 560, z: 1}, espejo: {x: 780, y: 520, z: 1.45}, ducha: {x: 1480, y: 560, z: 1.35}},

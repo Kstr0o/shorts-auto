@@ -3,7 +3,6 @@
  "idioma": "en",
  "tono_voz": "misterio",
  "hud": "NIGHT",
- "partes": true,
  "reparto": {
   "YOU": {
    "color": "#3aa0e8",
@@ -46,7 +45,7 @@
   }
  },
  "titulo": "Every Phone on Earth Rang at 4:12 AM. Yours Was the Only One Calling.",
- "descripcion": "At 4:12 in the morning every phone on Earth rings, and everyone hears your voice for eleven seconds. You were asleep.\n\nAn original animated story in 4 parts. Fiction.\n\n#story #animation",
+ "descripcion": "At 4:12 in the morning every phone on Earth rings, and everyone hears your voice for eleven seconds. You were asleep.\n\nAn original animated story. Fiction.\n\n#story #animation",
  "tags": [
   "every phone rang story",
   "mystery story",
@@ -2022,13 +2021,14 @@
    "hora": "madrugada",
    "animo": "calido",
    "dia": 40,
-   "texto": "Every phone on Earth is quiet tonight. If yours rings, pick it up. It's probably somebody who took years to dare.",
+   "texto": "Every phone on Earth is quiet tonight. Except yours. It's Ana. She's found the receipt for the car.",
    "quien": [
     {
      "id": "YOU",
      "en": "cama",
-     "pose": "caido",
-     "e": "feliz"
+     "pose": "telefono",
+     "e": "feliz",
+     "objeto": "telefono"
     }
    ],
    "planos": [
@@ -2036,7 +2036,10 @@
      "cam": "general"
     },
     {
-     "cam": "ventana"
+     "cam": "cara:YOU"
+    },
+    {
+     "cam": "medio:YOU"
     }
    ],
    "silencio": true,

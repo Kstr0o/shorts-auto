@@ -123,7 +123,7 @@ function cabeza(g, c, x, y, R, e, t, o) {
   if (tipo === 'rizos') for (let i = 0; i < 9; i++) { const a = Math.PI * (0.75 + i * 0.16); ovalo(g, x + Math.cos(a) * R * 0.98, y + Math.sin(a) * R * 0.98, R * 0.32, R * 0.32, pelo, 4); }
   if (tipo === 'mono') ovalo(g, x - R * 0.55, y - R * 0.95, R * 0.4, R * 0.36, pelo, 4.5);
   // cara
-  ovalo(g, x, y, R, R * 1.02, '#ffffff', LW);
+  ovalo(g, x, y, R, R * 1.02, c.piel || '#ffffff', LW);
   g.save(); g.beginPath(); g.ellipse(x, y, R, R * 1.02, 0, 0, Math.PI * 2); g.clip(); g.fillStyle = 'rgba(120,130,160,.12)'; g.beginPath(); g.ellipse(x - R * 0.55, y + R * 0.2, R * 0.6, R, 0, 0, Math.PI * 2); g.fill(); g.restore();
   if (c.barba) { const b = c.barba === true ? pelo : c.barba, bd = tono(b, -0.22); forma(g, [[x - R * 0.3, y + R * 0.3], [x - R * 0.05, y + R * 0.75], [x + R * 0.3, y + R * 0.85], [x + R * 0.62, y + R * 0.8], [x + R * 0.86, y + R * 0.6], [x + R * 0.97, y + R * 0.4], [x + R * 0.96, y + R * 0.95], [x + R * 0.7, y + R * 1.35], [x + R * 0.45, y + R * 1.5], [x + R * 0.15, y + R * 1.35], [x - R * 0.2, y + R * 1.1], [x - R * 0.42, y + R * 0.65]], b, 4.5, (g) => { g.fillStyle = bd; g.fillRect(x - R, y + R * 0.8, R * 0.85, R); }); }
   // pelo de arriba

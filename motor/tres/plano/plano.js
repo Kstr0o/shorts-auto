@@ -12,7 +12,7 @@ const TINTE_HORA = {tarde: ['#ff9a50', 0.14], amanecer: ['#ff9ab0', 0.12], noche
 
 // quien sale, donde y mirando a quien
 function reparto(S, e, guion, t) {
-  const qs = e.quien || [];
+  const qs = (e.quien || []).filter(q => !q.reflejo);
   const A = qs.map((q, i) => {
     const m = S.marcas[q.en] || [960, 950, 1, 1], vel = q.vel ?? (q.pose === 'andar' ? 1.1 : q.pose === 'correr' ? 3.4 : 0);
     return {q, c: guion.reparto?.[q.id] || {}, x: m[0] + m[3] * 420 * (1 - Math.exp(-vel * PXM * t / 420)), y: m[1], s: m[2] * ESC, facing: m[3], sentado: q.sentado ?? m[4], vel, semilla: i * 1.7};
@@ -29,6 +29,12 @@ function encuadre(o, A, n) {
   if (tipo === 'dos' && B[1]) { const dx = Math.abs(B[1].x - a.x), z = Math.max(1, Math.min(1.8, 1500 / (dx + 600))); return {x: (a.x + B[1].x) / 2, y: (a.cab[1] + B[1].cab[1]) / 2 + 150, z}; }
   if (tipo === 'cara') return {x: a.cab[0] + a.facing * 60 * k * (n % 2 ? -1 : 1) * 0.5, y: a.cab[1] + 90 * k, z: 2.3 / k};
   return {x: a.x + a.facing * 40, y: a.cab[1] + 170 * k, z: 1.45 / k};
+}
+// "reflejo": true en un personaje: sale dentro del cristal o espejo del sitio (S.cristal = [x, y, ancho, alto]), no de pie en el cuarto
+function reflejo(g, S, q, c, t) {
+  const [x, y, w, h] = S.cristal, o = {x: 0, y: 0, s: h / 190, facing: q.facing ?? 1, pose: q.pose, e: q.e, mira: q.mira, objeto: q.objeto, t, semilla: 0.4, sombra: false}, cab = cabezaEn(c, o);
+  o.x = x + w * (q.cx ?? 0.5) - cab[0]; o.y = y + h * 0.42 - cab[1];
+  g.save(); g.beginPath(); g.rect(x, y, w, h); g.clip(); g.globalAlpha = 0.9; personaje(g, c, o); g.globalAlpha = 1; g.fillStyle = 'rgba(150,200,240,.22)'; g.fillRect(x, y, w, h); g.restore();
 }
 function luz(g, tipo, x, y, t) {
   const ruido = (f, k = 0) => azar(Math.floor(t * f) + k), gl = (gx, gy, r, col, a) => { g.save(); g.globalCompositeOperation = 'lighter'; const gr = g.createRadialGradient(gx, gy, 0, gx, gy, r); gr.addColorStop(0, alfa(col, a)); gr.addColorStop(1, alfa(col, 0)); g.fillStyle = gr; g.fillRect(gx - r, gy - r, r * 2, r * 2); g.restore(); };
@@ -55,7 +61,7 @@ function ondas(g, x, y, r, t) {
 // p = plano de la linea de tiempo {e, ini, dur, eIni, o}; grado = ANIMOS[animo]
 export function pintar(g, p, t, guion, grado, W, H) {
   const e = p.e, S = SITIOS[e.sitio], te = t - p.eIni, tl = t - p.ini, k = suave(tl / p.dur) * 0.5 + (tl / p.dur) * 0.5;
-  const c = {hora: e.hora || 'noche', t, luz: e.luz}, A = reparto(S, e, guion, te);
+  const c = {hora: e.hora || 'noche', t, luz: e.luz, e}, A = reparto(S, e, guion, te);
   const cam = encuadre(p.o, A, p.o.n ?? Math.round(p.ini * 7)), lado = (Math.round(p.ini * 10) % 2 ? -1 : 1);
   if (H > W) { if (!p.o.auto && A.length) cam.x = A.reduce((s, a) => s + a.x, 0) / A.length; cam.z *= p.o.auto ? 0.72 : 0.85; }
   if (H > W) cam.y = Math.max(cam.y, 760);   // en vertical los pies quedan por encima del subtitulo   // en vertical el encuadre sigue a los personajes
@@ -66,7 +72,8 @@ export function pintar(g, p, t, guion, grado, W, H) {
   z *= zoom; y += Math.sin(t * 1.7) * 1.5;
   g.save(); g.setTransform(z, 0, 0, z, W / 2 - x * z + tiembla, H / 2 - y * z);
   S.fondo(g, c);
-  [...A].sort((a, b) => a.y - b.y).forEach(a => { personaje(g, a.c, a.o); if (a.q.fx === 'ondas') ondas(g, a.cab[0], a.cab[1], 40 * a.s * (a.c.k || 1), te); });
+  for (const q of (e.quien || []).filter(q => q.reflejo)) reflejo(g, S, q, guion.reparto?.[q.id] || {}, te);
+  [...A].sort((a, b) => a.y - b.y).forEach(a => { if (a.c.sombra) { g.save(); g.filter = 'brightness(0)'; g.globalAlpha = 0.82; } personaje(g, a.c, a.o); if (a.c.sombra) g.restore(); if (a.q.fx === 'ondas') ondas(g, a.cab[0], a.cab[1], 40 * a.s * (a.c.k || 1), te); });
   S.delante?.(g, c);
   g.restore();
   const aPant = ([px, py]) => [(px - x) * z + W / 2 + tiembla, (py - y) * z + H / 2];

@@ -1,0 +1,2527 @@
+{
+ "id": "his038_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "hud": "DAY",
+ "estilo": "plano",
+ "reparto": {
+  "YOU": {
+   "color": "#e8803a",
+   "halo": "#ff7a2e",
+   "pelo": "corto",
+   "peloColor": "#6a3a1e"
+  },
+  "KID": {
+   "color": "#e8803a",
+   "halo": "#ff7a2e",
+   "pelo": "corto",
+   "peloColor": "#6a3a1e",
+   "k": 0.72
+  },
+  "GRANDPA": {
+   "color": "#4a4a5a",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#e8e8ec",
+   "corbata": "#8a1f3a",
+   "k": 0.98
+  },
+  "DAD": {
+   "color": "#3a6ab0",
+   "halo": "#ffffff",
+   "pelo": "corto",
+   "peloColor": "#5a3a2a",
+   "barba": true,
+   "k": 1.06
+  },
+  "ROSE": {
+   "color": "#e0405a",
+   "halo": "#ffc7a6",
+   "pelo": "largo",
+   "peloColor": "#2a1c18",
+   "delantal": true
+  },
+  "NURSE": {
+   "color": "#5ac0b0",
+   "halo": "#ffffff",
+   "pelo": "coleta",
+   "peloColor": "#8a4a20"
+  },
+  "DOC": {
+   "color": "#f4f6fa",
+   "halo": "#9ad4ff",
+   "pelo": "corto",
+   "peloColor": "#8a8a94",
+   "gafas": "#22242c"
+  },
+  "COP": {
+   "color": "#1f2f5a",
+   "halo": "#7ab8ff",
+   "pelo": "gorra",
+   "peloColor": "#1f2f5a"
+  },
+  "TEACH": {
+   "color": "#8a5ab0",
+   "halo": "#ffffff",
+   "pelo": "mono",
+   "peloColor": "#5a3a2a",
+   "gafas": "#22242c"
+  },
+  "BEN": {
+   "color": "#3a8a5a",
+   "halo": "#ffffff",
+   "pelo": "gorra",
+   "peloColor": "#8a3a3a",
+   "delantal": true
+  }
+ },
+ "titulo": "The Door Only You and Your Grandfather Can See",
+ "descripcion": "Everyone thinks your grandfather is confused. He keeps asking about a green door in the hallway. You can see it too.\n\nAn original animated story. Fiction.\n\n#story #animation",
+ "tags": [
+  "only some people can see",
+  "secret door story",
+  "grandfather story",
+  "animated story",
+  "mystery story",
+  "emotional story"
+ ],
+ "paquete": {
+  "titulo": "The Door Only You and Your Grandfather Can See",
+  "miniatura": "an old man in a suit knocking on a glowing green door while your dad stares at a blank wall; text: WHAT DOOR?"
+ },
+ "promesa": "By the end of this, you'll know who's been waiting behind that door for nine years, and why he forgot your name first.",
+ "originalidad": "He isn't losing his memory: he's moving out through a door, one shoebox at a time, and he carried out the grandchild he loves most before anything else.",
+ "gancho": {
+  "formula": "imposible",
+  "porque": "Hay un viejo detras de una puerta que nadie ve y un reloj de una hora: familia, peligro y prisa en dos frases.",
+  "descartados": [
+   "Who painted that door green? says your grandfather. There is no door.",
+   "Everyone says your grandfather is confused. You can see it too.",
+   "Your grandfather comes home every night with lipstick on his cheek. Your grandmother died nine years ago.",
+   "Your grandfather isn't losing his memory. He's hiding it somewhere.",
+   "There's light coming out from under a wall in your house.",
+   "If you tell them you see the door, they'll take you too.",
+   "He knocks on the wall at one in the morning, and somebody opens.",
+   "Your grandfather forgot your name first. On purpose.",
+   "The house is sold. Nobody told the people inside the wall.",
+   "What would you do if your grandfather was right?",
+   "Every night your grandfather takes a box into a room that doesn't exist."
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "pasillo_casa",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "capitulo": "There is no door",
+   "puerta": "cerrada",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ],
+   "texto": "Your grandfather is behind a door that nobody else can see. And in one hour, the house gets sold."
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "paso",
+     "pose": "arriba",
+     "e": "miedo"
+    },
+    {
+     "id": "COP",
+     "en": "parada",
+     "pose": "telefono",
+     "e": "serio"
+    }
+   ],
+   "luz": "sirena",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:DAD"
+    }
+   ],
+   "texto": "The police are searching the yard. Your dad's in the street with no shoes on, shouting his name."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "puerta": "cerrada",
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    },
+    {
+     "cam": "puerta"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ],
+   "texto": "You could open it. You could bring him back. But he isn't alone in there. And by the end of this, you'll know who's been waiting for him."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "normal",
+     "objeto": "taza"
+    },
+    {
+     "id": "DAD",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "normal",
+     "objeto": "movil"
+    },
+    {
+     "id": "YOU",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "transicion": "rebobinar",
+   "panel": {
+    "titulo": "DAY",
+    "de": 5,
+    "a": 1,
+    "insignia": "Four days earlier"
+   },
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ],
+   "texto": "Let's rewind. Monday, breakfast. Your grandfather looks up from his eggs and says: who painted that door green?"
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "normal",
+     "objeto": "movil"
+    },
+    {
+     "id": "GRANDPA",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:DAD"
+    },
+    {
+     "cam": "dos:DAD,GRANDPA"
+    }
+   ],
+   "texto": "What door, Pop? says your dad. He doesn't look up from his phone."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:GRANDPA"
+    },
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:GRANDPA"
+    }
+   ],
+   "texto": "The one in the hallway, he says. Between the bathroom and the closet. It's a terrible green."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "triste",
+     "objeto": "papel"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:DAD"
+    },
+    {
+     "cam": "mesa"
+    }
+   ],
+   "texto": "There's no door, Pop. And your dad writes it down on a list, for the doctor."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "And you don't say a word. Because it is a terrible green."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "puerta": "cerrada",
+   "transicion": "barrido",
+   "etiquetas": [
+    "Only you two"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ],
+   "texto": "You've seen it since you were six. A green door with a brass handle, and light coming out from under it."
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "frio",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "KID",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "preocupado"
+    },
+    {
+     "id": "DOC",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "serio",
+     "objeto": "papel"
+    }
+   ],
+   "transicion": "flash",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:KID"
+    }
+   ],
+   "texto": "You told your dad about it, once. He took you to three doctors. So you learned to say there was no door."
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "clima": "polvo",
+   "planos": [
+    {
+     "cam": "medio:GRANDPA"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "Your grandfather never learned."
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "GRANDPA",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "luz": "tele",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "That night your dad turns off the TV, and that's never good. I sold the house, he says. We sign on Friday at noon."
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "GRANDPA",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:DAD,GRANDPA"
+    },
+    {
+     "cam": "tele"
+    }
+   ],
+   "texto": "And Pop's going to a place, he says. A nice place. With nurses."
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "triste",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:GRANDPA"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "Is Rose coming too? says your grandfather. And nobody answers him. Rose was your grandmother. She died nine years ago."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "barrido",
+   "etiquetas": [
+    "1:00 a.m."
+   ],
+   "musica": "misterio",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ],
+   "texto": "You can't sleep. And at one in the morning, you hear a handle turn."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "centro",
+     "pose": "llevar",
+     "e": "feliz",
+     "objeto": "caja"
+    },
+    {
+     "id": "YOU",
+     "en": "izquierda",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "puerta": "cerrada",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:GRANDPA"
+    }
+   ],
+   "texto": "He's in the hallway, in his good suit. He's combed his hair with water. He's carrying a shoebox."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "centro",
+     "pose": "senalar",
+     "e": "feliz"
+    }
+   ],
+   "puerta": "abierta",
+   "silencio": true,
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "puerta"
+    }
+   ],
+   "texto": "He knocks. Twice. And the door opens from the inside."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 1,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "puerta": "cerrada",
+   "simbolo": "musica",
+   "musica": "asombro",
+   "planos": [
+    {
+     "cam": "medio:YOU"
+    },
+    {
+     "cam": "puerta"
+    }
+   ],
+   "texto": "You put your ear against it. There's music in there. There's a woman laughing."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "amanecer",
+   "animo": "asombro",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "lado",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "izquierda",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "puerta": "raya",
+   "transicion": "barrido",
+   "etiquetas": [
+    "5:00 a.m."
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:GRANDPA"
+    }
+   ],
+   "texto": "At five he comes back out. No shoebox. And he's got lipstick on his cheek."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "preocupado"
+    },
+    {
+     "id": "DAD",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "preocupado"
+    },
+    {
+     "id": "YOU",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "capitulo": "Everything he loses",
+   "panel": {
+    "titulo": "DAY",
+    "de": 1,
+    "a": 2,
+    "insignia": "Tuesday"
+   },
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "mesa"
+    }
+   ],
+   "texto": "There's a door only you and your grandfather can see. And the morning after he goes through it, he can't find his glasses."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "triste",
+     "objeto": "papel"
+    }
+   ],
+   "etiquetas": [
+    "Keys",
+    "Wallet",
+    "Glasses",
+    "Names"
+   ],
+   "planos": [
+    {
+     "cam": "cara:DAD"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "Your dad adds them to the list. Last week it was the keys. Before that, his wallet. And the name of the guy who brings the mail."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "musica": "jugueton",
+   "planos": [
+    {
+     "cam": "cara:GRANDPA"
+    },
+    {
+     "cam": "mesa"
+    }
+   ],
+   "texto": "How'd you sleep, Pop? Not much, he says. We went dancing."
+  },
+  {
+   "sitio": "coche",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "conductor",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "YOU",
+     "en": "copiloto",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "parado": true,
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "It's getting worse, your dad tells you in the car. You're not going anywhere. He just didn't want to cry in the house."
+  },
+  {
+   "sitio": "clase",
+   "hora": "dia",
+   "animo": "asombro",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "TEACH",
+     "en": "pizarra",
+     "pose": "senalar",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "pupitre",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "transicion": "barrido",
+   "etiquetas": [
+    "Real experiment"
+   ],
+   "musica": "curioso",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "pizarra"
+    }
+   ],
+   "texto": "At school you look it up. And this part's real. Scientists at Notre Dame had people carry things from one room to another."
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "tarde",
+   "animo": "asombro",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "sentado",
+     "e": "preocupado",
+     "objeto": "libro"
+    }
+   ],
+   "etiquetas": [
+    "Same distance",
+    "One door"
+   ],
+   "musica": "curioso",
+   "planos": [
+    {
+     "cam": "medio:YOU"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "Same distance, same objects. But every time they walked through a door, they forgot more of what they were carrying."
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "tarde",
+   "animo": "asombro",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "sentado",
+     "e": "miedo",
+     "objeto": "libro"
+    }
+   ],
+   "simbolo": "idea",
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    },
+    {
+     "cam": "pasillo"
+    }
+   ],
+   "texto": "Not because they were tired. Because of the door. Your brain closes one room before it opens the next."
+  },
+  {
+   "sitio": "biblioteca",
+   "hora": "tarde",
+   "animo": "asombro",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "mesa",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "mesa"
+    }
+   ],
+   "texto": "And you think about the shoebox."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "madrugada",
+   "animo": "misterio",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "centro",
+     "pose": "llevar",
+     "e": "feliz",
+     "objeto": "caja"
+    },
+    {
+     "id": "YOU",
+     "en": "izquierda",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "puerta": "abierta",
+   "transicion": "barrido",
+   "etiquetas": [
+    "1:00 a.m."
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ],
+   "texto": "One in the morning. Suit. Comb. Two knocks. And this time, before it closes, you stick your foot in."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "tarde",
+   "animo": "calido",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "transicion": "flash",
+   "fotos": 3,
+   "foto_cara": "feliz",
+   "musica": "asombro",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ],
+   "texto": "It's the same hallway. But the wallpaper's new, and it's warm, and somebody's baking."
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "alegre",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "GRANDPA",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "etiquetas": [
+    "July 20, 1969"
+   ],
+   "luz": "tele",
+   "musica": "asombro",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "tele"
+    }
+   ],
+   "texto": "There's a TV the size of an oven. And on the TV, there's a man walking on the moon."
+  },
+  {
+   "sitio": "ciudad",
+   "hora": "noche",
+   "animo": "asombro",
+   "dia": 2,
+   "quien": [],
+   "etiquetas": [
+    "600 million people"
+   ],
+   "planos": [
+    {
+     "cam": "aerea"
+    },
+    {
+     "cam": "ventana"
+    }
+   ],
+   "texto": "About six hundred million people were watching that. One out of every six people alive, all looking at the same thing."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "alegre",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "ROSE",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "musica": "animado",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:ROSE"
+    }
+   ],
+   "texto": "And in the kitchen, with flour up to her elbows, there's your grandmother. She's twenty-four."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "alegre",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "ROSE",
+     "en": "encimera",
+     "pose": "abrazo",
+     "e": "feliz"
+    },
+    {
+     "id": "GRANDPA",
+     "en": "silla1",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "simbolo": "corazon",
+   "musica": "animado",
+   "planos": [
+    {
+     "cam": "dos:ROSE,GRANDPA"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "He's still old. He's eighty-one, in his good suit. And she looks at him like he just got home from work."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "alegre",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "ROSE",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "cara:GRANDPA"
+    },
+    {
+     "cam": "mesa"
+    }
+   ],
+   "texto": "He's telling her about the guy who brings the mail. By name. He's telling her about you. He doesn't get stuck on a single word."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "alegre",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "silencio": true,
+   "etiquetas": [
+    "Keys",
+    "Wallet",
+    "Glasses"
+   ],
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "And then you see the hook by the door. His keys. His wallet. His glasses."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 2,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "puerta": "abierta",
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "medio:YOU"
+    },
+    {
+     "cam": "puerta"
+    }
+   ],
+   "texto": "He isn't losing things. He's moving out."
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "acera",
+     "pose": "andar",
+     "e": "feliz",
+     "objeto": "bolsa"
+    },
+    {
+     "id": "YOU",
+     "en": "escaparate",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "capitulo": "The toll",
+   "panel": {
+    "titulo": "DAY",
+    "de": 2,
+    "a": 3,
+    "insignia": "Wednesday"
+   },
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "alta"
+    }
+   ],
+   "texto": "There's a door only you two can see. And your grandfather's been carrying his whole life through it, one shoebox at a time."
+  },
+  {
+   "sitio": "parque",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "banco",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "banco2",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "clima": "hojas",
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "dos:GRANDPA,YOU"
+    }
+   ],
+   "texto": "On Wednesday you sit down next to him, and you ask him. Why the glasses? Why the keys?"
+  },
+  {
+   "sitio": "parque",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "banco",
+     "pose": "sentado",
+     "e": "normal"
+    }
+   ],
+   "etiquetas": [
+    "The toll"
+   ],
+   "planos": [
+    {
+     "cam": "cara:GRANDPA"
+    },
+    {
+     "cam": "camino"
+    }
+   ],
+   "texto": "You can't go in with empty hands, he says. You've got to leave something. It's like a toll."
+  },
+  {
+   "sitio": "parque",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "banco2",
+     "pose": "sentado",
+     "e": "preocupado"
+    },
+    {
+     "id": "GRANDPA",
+     "en": "banco",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:YOU"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "So what did you leave last night? you ask him. And he looks at you for a very long time."
+  },
+  {
+   "sitio": "parque",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "banco",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "silencio": true,
+   "sfx": "golpe",
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "cara:GRANDPA"
+    }
+   ],
+   "texto": "I'm sorry, kid, he says. I can't remember your name."
+  },
+  {
+   "sitio": "bano",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "lavabo",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "espejo"
+    }
+   ],
+   "texto": "You go home, and you lock yourself in the bathroom, and you turn on the faucet so nobody can hear you."
+  },
+  {
+   "sitio": "tienda",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "cliente",
+     "pose": "senalar",
+     "e": "feliz"
+    },
+    {
+     "id": "BEN",
+     "en": "caja",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "cola",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "musica": "jugueton",
+   "etiquetas": [
+    "Milk - 49 cents"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "dos:GRANDPA,BEN"
+    }
+   ],
+   "texto": "At the store he knows the cashier. He knows what milk cost in 1958. He asks you if you work there."
+  },
+  {
+   "sitio": "fiesta",
+   "hora": "noche",
+   "animo": "fiesta",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "pista",
+     "pose": "abrazo",
+     "e": "feliz"
+    },
+    {
+     "id": "ROSE",
+     "en": "pista2",
+     "pose": "abrazo",
+     "e": "feliz"
+    }
+   ],
+   "luz": "fiesta",
+   "transicion": "flash",
+   "etiquetas": [
+    "First job",
+    "First song",
+    "First love"
+   ],
+   "musica": "animado",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "pista"
+    }
+   ],
+   "texto": "That's real, too. Old people remember the years around twenty better than anything that came later. The first job. The first song. The first everything."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "tension",
+   "dia": 3,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "cama",
+     "pose": "sentado",
+     "e": "serio",
+     "objeto": "caja"
+    }
+   ],
+   "transicion": "barrido",
+   "etiquetas": [
+    "Your turn to pay"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ],
+   "texto": "So that night you try to pay for him. Before he knocks, you slip something of yours into the shoebox. Your driver's license."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "alegre",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "feliz",
+     "objeto": "taza"
+    },
+    {
+     "id": "DAD",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "panel": {
+    "titulo": "DAY",
+    "de": 3,
+    "a": 4,
+    "insignia": "Thursday"
+   },
+   "musica": "animado",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "dos:GRANDPA,DAD"
+    }
+   ],
+   "texto": "And on Thursday he comes down to breakfast, and he says: morning, Danny. And your dad drops the coffee pot. It works."
+  },
+  {
+   "sitio": "coche",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "conductor",
+     "pose": "sentado",
+     "e": "miedo"
+    },
+    {
+     "id": "DAD",
+     "en": "copiloto",
+     "pose": "sentado",
+     "e": "preocupado"
+    }
+   ],
+   "parado": true,
+   "silencio": true,
+   "etiquetas": [
+    "Which one is the brake?"
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ],
+   "texto": "Then your dad tosses you the car keys. And you sit down behind the wheel. And you don't know what any of it is for."
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "frio",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "NURSE",
+     "en": "puerta",
+     "pose": "senalar",
+     "e": "feliz"
+    },
+    {
+     "id": "DAD",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "preocupado"
+    },
+    {
+     "id": "YOU",
+     "en": "ventana",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ],
+   "texto": "That afternoon you all go see the place. It's clean. There's a fish tank. The doors only open with a code."
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "parada",
+     "pose": "quieto",
+     "e": "normal"
+    },
+    {
+     "id": "YOU",
+     "en": "paso",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "transicion": "barrido",
+   "etiquetas": [
+    "No bus. Ever."
+   ],
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "alta"
+    }
+   ],
+   "texto": "And outside there's a bus stop. It's got a bench, and a timetable. And no bus has ever stopped there."
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "NURSE",
+     "en": "escaparate",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "GRANDPA",
+     "en": "parada",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "etiquetas": [
+    "This is real"
+   ],
+   "planos": [
+    {
+     "cam": "cara:NURSE"
+    },
+    {
+     "cam": "acera"
+    }
+   ],
+   "texto": "Some homes in Germany really do that. When somebody needs to go home, they let them wait for the bus. Until they forget why they were leaving."
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "parada",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "paso",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:GRANDPA,YOU"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "Your grandfather looks down the road. This bus isn't coming, is it? he says."
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "paso",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "GRANDPA",
+     "en": "parada",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "musica": "calma",
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    },
+    {
+     "cam": "cara:GRANDPA"
+    }
+   ],
+   "texto": "No, you say. Good, he says. Then we've got time."
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "parada",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "paso",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:GRANDPA"
+    },
+    {
+     "cam": "dos:GRANDPA,YOU"
+    }
+   ],
+   "texto": "And don't you ever pay for my trips again, he says. You haven't gone anywhere yet."
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "paso",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "musica": "triste",
+   "planos": [
+    {
+     "cam": "medio:YOU"
+    },
+    {
+     "cam": "acera"
+    }
+   ],
+   "texto": "So you ask him. Why my name? Why'd you leave me there, before the guy who brings the mail?"
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "parada",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:GRANDPA"
+    }
+   ],
+   "texto": "He thinks about it. And for a second, he's all there."
+  },
+  {
+   "sitio": "calle",
+   "hora": "tarde",
+   "animo": "misterio",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "parada",
+     "pose": "quieto",
+     "e": "serio"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "medio:GRANDPA"
+    },
+    {
+     "cam": "alta"
+    }
+   ],
+   "texto": "When your house is on fire, he says, what do you carry out first?"
+  },
+  {
+   "sitio": "puente",
+   "hora": "tarde",
+   "animo": "triste",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "musica": "calido",
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ],
+   "texto": "He forgot you before anybody else. Because you were the first thing he saved."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "madrugada",
+   "animo": "tension",
+   "dia": 4,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "izquierda",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "puerta": "raya",
+   "etiquetas": [
+    "1:00 a.m."
+   ],
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ],
+   "texto": "And that night you hear two knocks. And you wait for him to come back out. And he doesn't."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "capitulo": "A terrible green",
+   "puerta": "raya",
+   "panel": {
+    "titulo": "DAY",
+    "de": 4,
+    "a": 5,
+    "insignia": "Friday"
+   },
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "puerta"
+    }
+   ],
+   "texto": "At noon, somebody buys the house. And your grandfather's behind a door that only you can see. It's eleven o'clock."
+  },
+  {
+   "sitio": "puente",
+   "hora": "dia",
+   "animo": "tension",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "COP",
+     "en": "acera",
+     "pose": "telefono",
+     "e": "serio"
+    },
+    {
+     "id": "DAD",
+     "en": "farola",
+     "pose": "arriba",
+     "e": "miedo"
+    }
+   ],
+   "clima": "niebla",
+   "luz": "sirena",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "lejos"
+    }
+   ],
+   "texto": "They look in the yard. They look at the bus station. They look in the river."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "puerta": "raya",
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "And you look at the light under the door. It's thinner than it was yesterday. When the house goes, the door goes with it."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "dia",
+   "animo": "misterio",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "senalar",
+     "e": "serio"
+    }
+   ],
+   "puerta": "abierta",
+   "silencio": true,
+   "sfx": "golpe",
+   "planos": [
+    {
+     "cam": "puerta"
+    }
+   ],
+   "texto": "So you turn the handle."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "alegre",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "silla1",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "ROSE",
+     "en": "silla2",
+     "pose": "abrazo",
+     "e": "feliz"
+    },
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "musica": "animado",
+   "transicion": "flash",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "dos:GRANDPA,ROSE"
+    }
+   ],
+   "texto": "They're dancing in the kitchen. And he looks up, and he says your name. Like it was nothing."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "alegre",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "triste"
+    },
+    {
+     "id": "GRANDPA",
+     "en": "silla1",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "musica": "animado",
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "Dad's out in the street, you tell him. He's got no shoes on. He's calling you."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "alegre",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "silla1",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:GRANDPA"
+    }
+   ],
+   "texto": "And the music stops. My Danny? he says."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "alegre",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "ROSE",
+     "en": "silla2",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "GRANDPA",
+     "en": "silla1",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "dos:ROSE,GRANDPA"
+    },
+    {
+     "cam": "cara:ROSE"
+    }
+   ],
+   "texto": "Your grandmother fixes his tie. Go on, she says. I've waited nine years. I can wait till dinner."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "alegre",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "silla1",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "musica": "triste",
+   "etiquetas": [
+    "No names",
+    "No keys",
+    "Nothing"
+   ],
+   "planos": [
+    {
+     "cam": "medio:GRANDPA"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "If I go back, I go back empty, he tells you. No names. Not his. Not yours. It all stays here."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "alegre",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:YOU"
+    }
+   ],
+   "texto": "I know, you say."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "suelo2",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "puerta": "no",
+   "transicion": "barrido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:DAD"
+    }
+   ],
+   "texto": "And on the other side, there's your dad. He's sitting on the floor in front of an empty wall, with his hand flat against it."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "senalar",
+     "e": "triste"
+    }
+   ],
+   "puerta": "raya",
+   "sfx": "golpe",
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "puerta"
+    }
+   ],
+   "texto": "His hand is exactly where the handle is."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "puerta": "raya",
+   "musica": "misterio",
+   "planos": [
+    {
+     "cam": "cara:DAD"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "There was a door here, he says. I told Pop about it when I was six. He told me never to open it."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "puerta": "raya",
+   "planos": [
+    {
+     "cam": "medio:DAD"
+    },
+    {
+     "cam": "puerta"
+    }
+   ],
+   "texto": "So I stopped seeing it. I've been not seeing it for forty years."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "susto",
+     "e": "miedo"
+    }
+   ],
+   "puerta": "abierta",
+   "silencio": true,
+   "transicion": "zoom",
+   "planos": [
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "And the door opens."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "normal"
+    },
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "puerta": "abierta",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "dos:GRANDPA,DAD"
+    },
+    {
+     "cam": "puerta"
+    }
+   ],
+   "texto": "Your grandfather comes out in his good suit, with nothing in his hands. And he looks at your dad for a while."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "normal"
+    },
+    {
+     "id": "DAD",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "triste"
+    }
+   ],
+   "puerta": "raya",
+   "musica": "triste",
+   "silencio": true,
+   "planos": [
+    {
+     "cam": "cara:GRANDPA"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "I don't know who you are, he says. But you look like you could use some company."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "dia",
+   "animo": "triste",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "suelo",
+     "pose": "sentado",
+     "e": "normal"
+    },
+    {
+     "id": "DAD",
+     "en": "suelo2",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "puerta": "raya",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "dos:GRANDPA,DAD"
+    }
+   ],
+   "texto": "And he sits down next to him. And they stay there, on the floor, until somebody rings the bell."
+  },
+  {
+   "sitio": "calle",
+   "hora": "dia",
+   "animo": "frio",
+   "dia": 5,
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "parada",
+     "pose": "llevar",
+     "e": "triste",
+     "objeto": "caja"
+    },
+    {
+     "id": "YOU",
+     "en": "acera",
+     "pose": "llevar",
+     "e": "triste",
+     "objeto": "caja"
+    }
+   ],
+   "clima": "lluvia",
+   "transicion": "barrido",
+   "musica": "calma",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "medio:YOU"
+    }
+   ],
+   "texto": "At noon, your dad signs. When you carry out the last box, there's nothing in that hallway but wallpaper. And he drives. You're going to have to learn again."
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 26,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "feliz"
+    },
+    {
+     "id": "NURSE",
+     "en": "ventana",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "DAD",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "preocupado"
+    }
+   ],
+   "transicion": "avance",
+   "panel": {
+    "titulo": "DAY",
+    "de": 5,
+    "a": 26,
+    "insignia": "Three Sundays later"
+   },
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cama"
+    }
+   ],
+   "texto": "Three Sundays later, you go see him. There's the fish tank. There are twelve white doors. He doesn't know what day it is, and he doesn't know who you are."
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 26,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "silencio": true,
+   "sfx": "golpe",
+   "etiquetas": [
+    "His glasses"
+   ],
+   "planos": [
+    {
+     "cam": "cara:GRANDPA"
+    }
+   ],
+   "texto": "But he's wearing his glasses."
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 26,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "GRANDPA",
+     "en": "silla",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "musica": "asombro",
+   "planos": [
+    {
+     "cam": "dos:YOU,GRANDPA"
+    },
+    {
+     "cam": "general"
+    }
+   ],
+   "texto": "Where'd you find those? you ask him. And he smiles. And he's got lipstick on his cheek."
+  },
+  {
+   "sitio": "hospital",
+   "hora": "dia",
+   "animo": "calido",
+   "dia": 26,
+   "quien": [
+    {
+     "id": "GRANDPA",
+     "en": "silla",
+     "pose": "senalar",
+     "e": "feliz"
+    }
+   ],
+   "musica": "asombro",
+   "planos": [
+    {
+     "cam": "medio:GRANDPA"
+    },
+    {
+     "cam": "puerta"
+    }
+   ],
+   "texto": "Who painted that door green? he says."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "tarde",
+   "animo": "asombro",
+   "dia": 26,
+   "quien": [
+    {
+     "id": "YOU",
+     "en": "izquierda",
+     "pose": "quieto",
+     "e": "miedo"
+    },
+    {
+     "id": "DAD",
+     "en": "derecha",
+     "pose": "quieto",
+     "e": "normal"
+    }
+   ],
+   "puerta": "cerrada",
+   "transicion": "barrido",
+   "silencio": true,
+   "musica": "asombro",
+   "planos": [
+    {
+     "cam": "general"
+    },
+    {
+     "cam": "cara:YOU"
+    }
+   ],
+   "texto": "You turn around. And before you can say a word, your dad says: I don't know, Pop."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "tarde",
+   "animo": "asombro",
+   "dia": 26,
+   "quien": [
+    {
+     "id": "DAD",
+     "en": "derecha",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "puerta": "cerrada",
+   "musica": "calido",
+   "planos": [
+    {
+     "cam": "puerta"
+    },
+    {
+     "cam": "cara:DAD"
+    }
+   ],
+   "texto": "But it's a terrible green."
+  }
+ ]
+}
