@@ -78,8 +78,8 @@ def m07(E, t, d):
     """Por encima del hombro: la lanza."""
     E.lampa(t); s = E.s; b = d - .52; c = en(t, .25, b - .12); h = en(t, b - .10, b + .05); s.en(4.6, .75, 0, 2); s.pose(braD=(me(me(30, -60, c), 120, h), 12), antD=(me(40, 10, h), 0), braI=(me(10, 50, c), 14), tor=(me(-6 * c, 18, h), me(-22 * c, 20, h)), cab=(0, me(18 * c, -14, h)), musI=(14, 2), musD=(-12, 2)); s.cara(enfado=1)
     for j, o in enumerate(E.mano): o.hide_render = j == 1 and t >= b
-    k = max(0, t - b) / .55; E.bola.location = Vector((me(5.3, 9.95, k), me(.35, -.55, k), me(1.85, 1.45, k) + .9 * k * (1 - k))) if t >= b else (0, 0, -50); E.bola.rotation_euler = (0, t * 14, t * 9); E.bola.scale = (1, 1, 1)
-    foco(E.k1, (2.6, 2.6, 3.6), (4.8, .7, 1.4), 210, HIE, 1.); foco(E.k3, (8.2, .5, 4.2), (10, .5, 1.), 130, CAL, 1.); q = t / d; E.mira((me(2.5, 3.0, q), me(1.7, 1.5, q), 2.05), (me(8, 9.5, q), me(.25, .1, q), 1.15), 23, me(3, -2, q))
+    k = max(0, t - b) / .55; E.bola.location = Vector((me(5.3, 9.95, k), me(.35, -.55, k), me(1.85, 1.45, k) + .9 * k * (1 - k))) if t >= b else (0, 0, -50); E.bola.rotation_euler = (0, t * 14, math.radians(95)); E.bola.scale = (1, 1, 1)
+    foco(E.k1, (2.6, 2.6, 3.6), (4.8, .7, 1.4), 210, HIE, 1.); foco(E.k3, (8.2, .5, 4.2), (10, .5, 1.), 130, CAL, 1.); q = t / d; E.mira((me(1.6, 2.0, q), me(-.40, -.35, q), 2.15), (me(8, 9.0, q), me(.62, .50, q), 1.30), 20, me(-3, 2, q))
 
 
 def p08(E): E.sala((), CB + ('bola',))
