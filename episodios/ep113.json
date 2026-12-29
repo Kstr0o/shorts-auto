@@ -1,0 +1,329 @@
+{
+ "n": 113,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "animado",
+ "titulo_fijo": {
+  "en": "DAY 92: RETURNS DESK"
+ },
+ "titulo": {
+  "en": "She's Returning Her Husband. No Box (Day 92) 🧾"
+ },
+ "descripcion": {
+  "en": "Toni is up $228. Day 92: the returns desk. Today somebody brought a husband.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "customer service",
+   "returns",
+   "marriage"
+  ]
+ },
+ "originalidad": "A returns desk treats a husband like any other item, with its own perfect logic.",
+ "gancho": {
+  "formula": "accion-absurda",
+  "porque": "Se ve en un fotograma y nadie sabe que va a contestar el del mostrador.",
+  "descartados": [
+   "\"I'd like to return him.\" She means her husband.",
+   "She doesn't want a refund. She wants a different one.",
+   "You work at returns, and today somebody brought a man.",
+   "The husband is on the counter, and he has the receipt.",
+   "If he's scratched, you can't take him back.",
+   "\"Does he still work?\" \"He never worked.\"",
+   "Would you take him back without the box?",
+   "She's had him eleven years. The warranty was ten.",
+   "Your next customer wants to return a person.",
+   "You ask what's wrong with it. It says hello.",
+   "He's too big for the shelf. You'll manage.",
+   "She opened him, she used him, and now she wants credit.",
+   "The line is twelve people long, and one of them is the product.",
+   "\"He's making a noise.\" You press his nose."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "banquero",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 480
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 190
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🔙🧔❓"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "A woman wants to return her husband, and you're the returns desk. That's Toni, day 92."
+   },
+   "destacar": {
+    "en": [
+     "husband,",
+     "returns"
+    ]
+   }
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "enfadado",
+     "pose": "cruzado",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "banquero",
+     "expr": "triste",
+     "pose": "señala",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🧾😔"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "And the husband is the one holding the receipt."
+   },
+   "destacar": {
+    "en": [
+     "husband",
+     "receipt."
+    ]
+   }
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "😴🔊"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "\"Reason for return?\" \"He makes noise at night.\" Toni checks a list. \"That's normal use.\""
+   },
+   "destacar": {
+    "en": [
+     "noise",
+     "normal"
+    ]
+   }
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "enfadado",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "señala",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🦲❓"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "\"Was he like this when you opened him?\" \"No. He had hair.\""
+   },
+   "destacar": {
+    "en": [
+     "opened",
+     "hair.\""
+    ]
+   },
+   "meme": "emo_facepalm"
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🧔 ➡️ 🌪️🥤"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "No box, no refund. So Toni offers her anything in the store. She takes a blender."
+   },
+   "destacar": {
+    "en": [
+     "refund.",
+     "blender."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "preocupado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🥤🔊😭"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "An hour later, she's back. The blender makes noise too. And it doesn't say sorry."
+   },
+   "destacar": {
+    "en": [
+     "back.",
+     "sorry."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "cruzado",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$228"
+     },
+     "etiqueta": {
+      "en": "DAY 92 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Toni is up two hundred twenty eight. She wants the husband again. He's on the shelf. He's full price now."
+   },
+   "destacar": {
+    "en": [
+     "again.",
+     "full"
+    ]
+   }
+  }
+ ]
+}

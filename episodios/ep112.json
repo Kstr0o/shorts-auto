@@ -1,0 +1,323 @@
+{
+ "n": 112,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "jugueton",
+ "titulo_fijo": {
+  "en": "DAY 91: JOB INTERVIEW"
+ },
+ "titulo": {
+  "en": "The Interviewer Wants the Job Too (Day 91) 💼"
+ },
+ "descripcion": {
+  "en": "Toni is up $148. Day 91: a job interview where nobody works there.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "job interview",
+   "office",
+   "hired"
+  ]
+ },
+ "originalidad": "Two applicants interview each other, and a company with no employees starts making money.",
+ "gancho": {
+  "formula": "imposible",
+  "porque": "Contradiccion que se entiende a la primera y pide el \"¿como?\".",
+  "descartados": [
+   "You're one hour into the interview, and he wants the job too.",
+   "\"So when do I start?\" says the man interviewing you.",
+   "Two men are interviewing each other. Neither one works here.",
+   "He asks why you want the job. You were about to ask him.",
+   "You sat in the wrong chair. Now you're the boss.",
+   "Whoever sits in the big chair gets to ask.",
+   "You got the job. There's no company.",
+   "He's sweating more than you, and he's the interviewer.",
+   "Your interviewer has a resume too.",
+   "What would you do if the interviewer asked YOU for a job?",
+   "The best interview of your life, with the wrong guy.",
+   "You shake his hand. He says: \"Thank you, sir.\"",
+   "The boss never showed up, so you hired each other.",
+   "\"Tell me about yourself.\" \"You first.\""
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "sorpresa",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🤝❓"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "You just got hired by a man who doesn't work here. That's Toni, day 91."
+   },
+   "destacar": {
+    "en": [
+     "hired",
+     "doesn't"
+    ]
+   }
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "💼 🆚 💼"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "He came for the interview too. He just picked the big chair."
+   },
+   "destacar": {
+    "en": [
+     "too.",
+     "chair."
+    ]
+   }
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "preocupado",
+     "pose": "movil",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "normal",
+     "pose": "señala",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "📝📝"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "\"Your biggest weakness?\" says Toni, to be polite. \"Money.\" They both write it down."
+   },
+   "destacar": {
+    "en": [
+     "\"Money.\"",
+     "both"
+    ]
+   }
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "señala",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🪑🔄🪑"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "\"Where do you see yourself in five years?\" \"In your chair.\" They switch chairs."
+   },
+   "destacar": {
+    "en": [
+     "chair.\"",
+     "switch"
+    ]
+   }
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "cruzado",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "👔🚪"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Then a man in a suit walks in. They both stand up. \"Sorry I'm late,\" he says. \"I'm here for the interview.\""
+   },
+   "destacar": {
+    "en": [
+     "suit",
+     "interview.\""
+    ]
+   },
+   "sfx": "incomodo"
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "enfadado",
+     "pose": "cruzado",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "enfadado",
+     "pose": "cruzado",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "👎👎"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "They look at each other. They ask him to sit. He's terrible. They hire him."
+   },
+   "destacar": {
+    "en": [
+     "terrible.",
+     "hire"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$148"
+     },
+     "etiqueta": {
+      "en": "DAY 91 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Toni is up a hundred forty eight. By five they had nine clients. Nobody knows what the company does."
+   },
+   "destacar": {
+    "en": [
+     "nine",
+     "Nobody"
+    ]
+   }
+  }
+ ]
+}

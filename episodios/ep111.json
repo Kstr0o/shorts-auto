@@ -1,0 +1,347 @@
+{
+ "n": 111,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "misterio",
+ "titulo_fijo": {
+  "en": "DAY 90: TOOTH FAIRY, NIGHT SHIFT"
+ },
+ "titulo": {
+  "en": "Tooth Fairy for One Night. The Kid Negotiates (Day 90) 🦷"
+ },
+ "descripcion": {
+  "en": "Toni is up $48. Day 90: he's filling in for the tooth fairy. The client is awake.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "tooth fairy",
+   "night job",
+   "negotiation"
+  ]
+ },
+ "originalidad": "The tooth fairy's client is a grown man in dinosaur pajamas who negotiates.",
+ "gancho": {
+  "formula": "te-esta-pasando",
+  "porque": "Te pillan con la mano debajo de la almohada de un desconocido: peligro ya en marcha.",
+  "descartados": [
+   "Your hand is under a stranger's pillow, and he's awake.",
+   "\"Two dollars? For a molar?\"",
+   "The tooth fairy is late, and she's got a mustache.",
+   "If the client wakes up, you don't get paid. He's awake.",
+   "You're the tooth fairy, and your knees just cracked.",
+   "Your first night as the tooth fairy, and he locked the window.",
+   "He puts a tooth under his pillow. He's forty four.",
+   "Would you buy a tooth from a man in dinosaur pajamas?",
+   "You came to buy one tooth. He has a chart.",
+   "Somebody has to pick up the teeth. Tonight it's you.",
+   "\"You're late,\" says a voice in the dark.",
+   "The tooth is still warm.",
+   "You left two dollars, and he left you a counteroffer.",
+   "He's smiling at you in the dark, and something's wrong with it."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "normal",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "cruzado",
+     "x": 300,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🦷👁️"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "You're holding a stranger's tooth in the dark, and he just opened one eye. That's Toni, day 90."
+   },
+   "destacar": {
+    "en": [
+     "tooth",
+     "eye."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "enfadado",
+     "pose": "cruzado",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🧚❌"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "He's filling in for the tooth fairy. And the boy is forty four."
+   },
+   "destacar": {
+    "en": [
+     "fairy.",
+     "forty"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "enfadado",
+     "pose": "cruzado",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "señala",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "💵 🛏️"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$2"
+     },
+     "etiqueta": {
+      "en": "OFFER"
+     },
+     "color": "#e63946",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "\"You're late,\" says Kevin. Toni puts two dollars on the pillow. Kevin doesn't touch them."
+   },
+   "destacar": {
+    "en": [
+     "late,\"",
+     "touch"
+    ]
+   },
+   "sfx": "incomodo"
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "📈🦷"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "\"For a molar?\" Kevin turns on the lamp. Kevin has a chart."
+   },
+   "destacar": {
+    "en": [
+     "molar?\"",
+     "chart."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "chulo",
+     "pose": "cruzado",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 300,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🪟🔒"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Toni whispers five. Kevin whispers fifty. Toni looks at the window. Kevin locked the window."
+   },
+   "destacar": {
+    "en": [
+     "fifty.",
+     "locked"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🦖🤝"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "-$30"
+     },
+     "etiqueta": {
+      "en": "ONE TOOTH"
+     },
+     "color": "#e63946",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "They shake on thirty. Toni has never been this scared of a man in dinosaur pajamas."
+   },
+   "destacar": {
+    "en": [
+     "thirty.",
+     "dinosaur"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "cruzado",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$48"
+     },
+     "etiqueta": {
+      "en": "DAY 90 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Toni is up forty eight. Kevin waves from the window, smiling. He has all his teeth."
+   },
+   "destacar": {
+    "en": [
+     "smiling.",
+     "all"
+    ]
+   }
+  }
+ ]
+}

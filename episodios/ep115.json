@@ -1,0 +1,324 @@
+{
+ "n": 115,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "misterio",
+ "titulo_fijo": {
+  "en": "DAY 94: NIGHT GUARD"
+ },
+ "titulo": {
+  "en": "The Thief Asked the Guard to Hold the Ladder (Day 94) 🪜"
+ },
+ "descripcion": {
+  "en": "Toni is up $408. Day 94: the night guard at a bank. The thief only wants the painting. And he says please.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "security guard",
+   "bank",
+   "heist"
+  ]
+ },
+ "originalidad": "The politest robbery in the world is solved by a visitor book.",
+ "gancho": {
+  "formula": "frase-fuera-de-sitio",
+  "porque": "La frase la dice quien no debe a quien no debe; se ve en un plano.",
+  "descartados": [
+   "You're the night guard, and you're holding the ladder for the thief.",
+   "The thief said please. So you helped.",
+   "You're guarding a painting. You're also carrying it to the van.",
+   "\"A little to the left,\" says the man robbing the bank.",
+   "The alarm goes off, and the thief asks you to turn it down.",
+   "Would you help a thief who says please?",
+   "There's a four million dollar painting in your arms, and it's not yours.",
+   "Everybody signs the visitor book. Even the thief.",
+   "You had one job tonight: don't hold the ladder.",
+   "The thief can't reach it. You're taller.",
+   "He broke in at two. By three you were friends.",
+   "If he drops it, you're fired. So you help.",
+   "The bank is empty, the thief is nice, and you're lonely.",
+   "He's stealing it, and he's worried about your back."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "normal",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "arriba",
+     "x": 300,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🖼️🪜"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "\"Can you hold the ladder?\" says the thief. You're the security guard. That's Toni, day 94."
+   },
+   "destacar": {
+    "en": [
+     "ladder?\"",
+     "security"
+    ]
+   }
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "arriba",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "$4,000,000"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "And the painting's already coming down. But he said please."
+   },
+   "destacar": {
+    "en": [
+     "down.",
+     "please."
+    ]
+   }
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🧥🖼️"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "\"Watch your back, it's heavy.\" Toni watches his back. He wraps it in his own jacket."
+   },
+   "destacar": {
+    "en": [
+     "heavy.\"",
+     "jacket."
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "✋🛑"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "They're almost at the van when Toni says stop. The thief freezes. \"Everybody signs the visitor book.\""
+   },
+   "destacar": {
+    "en": [
+     "stop.",
+     "book.\""
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "preocupado",
+     "pose": "cruzado",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "normal",
+     "pose": "señala",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "📖🖊️"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "The thief looks at the van. He looks at the pen. It's a nice pen."
+   },
+   "destacar": {
+    "en": [
+     "van.",
+     "nice"
+    ]
+   }
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "enfadado",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🖼️❌😱"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "At six, the boss walks in and screams. No painting. No jacket. Toni hands him the book."
+   },
+   "destacar": {
+    "en": [
+     "screams.",
+     "book."
+    ]
+   },
+   "sfx": "foto"
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "cruzado",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$408"
+     },
+     "etiqueta": {
+      "en": "DAY 94 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Toni goes home with four hundred eight. They found him by breakfast. Name. Address. And under reason for visit: theft."
+   },
+   "destacar": {
+    "en": [
+     "Address.",
+     "theft."
+    ]
+   }
+  }
+ ]
+}

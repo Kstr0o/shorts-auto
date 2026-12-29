@@ -1,0 +1,328 @@
+{
+ "n": 114,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "calma",
+ "titulo_fijo": {
+  "en": "DAY 93: ELEVATOR GUY"
+ },
+ "titulo": {
+  "en": "Elevator Operator in a One-Floor Building (Day 93) 🛗"
+ },
+ "descripcion": {
+  "en": "Toni is up $308. Day 93: he runs the elevator. The building has one floor.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "elevator",
+   "weird jobs",
+   "office"
+  ]
+ },
+ "originalidad": "An elevator that goes nowhere becomes the best place in the city, until somebody fixes it.",
+ "gancho": {
+  "formula": "imposible",
+  "porque": "Un boton y un edificio sin pisos: la pregunta es adonde va.",
+  "descartados": [
+   "\"Going up?\" There's no up.",
+   "You run an elevator in a building with one floor.",
+   "People pay you twenty dollars to go nowhere.",
+   "The elevator is full, the doors close, and it doesn't move. Everybody's happy.",
+   "He got in an hour ago. He doesn't want to get out.",
+   "If the elevator ever moves, you're fired.",
+   "There's one button, and you're the only one allowed to press it.",
+   "Where would you go in an elevator with one floor?",
+   "The banker is crying in your elevator, and you're on the first floor.",
+   "This elevator has a line around the block. It goes nowhere.",
+   "Somebody got stuck in your elevator on purpose.",
+   "\"Which floor?\" \"What do you have?\" \"This one.\"",
+   "You press the button. The doors open. Same lobby.",
+   "Nobody can call you in here. That's the business."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "señala",
+     "x": 540,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🛗❓"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "The doors close, you press the button, and this building has one floor. That's Toni, day 93."
+   },
+   "destacar": {
+    "en": [
+     "button,",
+     "one"
+    ]
+   }
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "normal",
+     "pose": "cruzado",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🤵🧳"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "He runs the elevator. And a banker just got in with a suitcase."
+   },
+   "destacar": {
+    "en": [
+     "banker",
+     "suitcase."
+    ]
+   }
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🔘"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "\"Which floor?\" says Toni. The banker looks at the only button. \"Far.\""
+   },
+   "destacar": {
+    "en": [
+     "only",
+     "\"Far.\""
+    ]
+   }
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "normal",
+     "pose": "cruzado",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "📵🤫"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "The doors stay shut. No phone. No boss. No wife. The banker sits down on his suitcase and breathes."
+   },
+   "destacar": {
+    "en": [
+     "phone.",
+     "breathes."
+    ]
+   }
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "arriba",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🥹"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$20"
+     },
+     "etiqueta": {
+      "en": "TIP"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "\"We're here,\" says Toni. It's the same lobby. The banker looks around. \"Beautiful.\""
+   },
+   "destacar": {
+    "en": [
+     "same",
+     "\"Beautiful.\""
+    ]
+   },
+   "sfx": "caja"
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🧍🧍🧍🧍🏗️"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "By noon there's a line around the block. So the owner gets an idea. He builds a second floor."
+   },
+   "destacar": {
+    "en": [
+     "line",
+     "second"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$308"
+     },
+     "etiqueta": {
+      "en": "DAY 93 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Toni is up three hundred eight. Now the elevator goes somewhere. Everybody takes the stairs."
+   },
+   "destacar": {
+    "en": [
+     "somewhere.",
+     "stairs."
+    ]
+   }
+  }
+ ]
+}

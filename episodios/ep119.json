@@ -1,0 +1,336 @@
+{
+ "n": 119,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "calido",
+ "titulo_fijo": {
+  "en": "DAY 98: RENTED AS A FRIEND"
+ },
+ "titulo": {
+  "en": "Rent-a-Friend. His First Customer Is His Landlord (Day 98) 🤝"
+ },
+ "descripcion": {
+  "en": "Toni is up $688. Day 98: twenty dollars an hour to be somebody's friend.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "landlord",
+   "rent",
+   "friends"
+  ]
+ },
+ "originalidad": "He's paid to be friends with the man he owes money, and the same two hundred dollars goes around forever.",
+ "gancho": {
+  "formula": "herida",
+  "porque": "Todos hemos evitado a alguien a quien debemos algo; aqui te lo sientan delante.",
+  "descartados": [
+   "You owe him three months, and he just hired you to be his friend.",
+   "You're wearing sunglasses at dinner. He knows your knock.",
+   "\"I have this tenant,\" he says. It's you.",
+   "He's telling you about the worst tenant he's ever had.",
+   "If he recognizes you, you lose the house and the job.",
+   "Somebody rented you as a friend. It's the man you hide from.",
+   "He's paying you with the money you owe him.",
+   "You've been hiding from him since October. Now he's hugging you.",
+   "What if the person you owe money hired you?",
+   "Your new best friend wants to evict you.",
+   "He booked four hours. You live in his house.",
+   "You can't open the door, and you can't stop laughing at his jokes.",
+   "\"He hides when I knock.\" You order another pizza.",
+   "You just agreed with him. You're a terrible person."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "cruzado",
+     "x": 300,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "👋🏠💸"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Your landlord just rented a friend, and they sent you. That's Toni, day 98."
+   },
+   "destacar": {
+    "en": [
+     "landlord",
+     "sent"
+    ]
+   }
+  },
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "cruzado",
+     "x": 300,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "😎🌙"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "You owe him three months. So Toni puts on sunglasses. Indoors. At night."
+   },
+   "destacar": {
+    "en": [
+     "three",
+     "Indoors."
+    ]
+   }
+  },
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🚪👊🙈"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "\"I've got this tenant,\" says the landlord. \"I knock, and he hides.\" \"Terrible person,\" says Toni."
+   },
+   "destacar": {
+    "en": [
+     "tenant,\"",
+     "\"Terrible"
+    ]
+   }
+  },
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🍕😔"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "\"It's not even the money,\" says the landlord. \"I just want somebody to open the door.\""
+   },
+   "destacar": {
+    "en": [
+     "money,\"",
+     "door.\""
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🎤🍕🎳"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Toni takes off the sunglasses. The landlord looks at him. He orders another pizza."
+   },
+   "destacar": {
+    "en": [
+     "off",
+     "another"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_noche",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🫂"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$200"
+     },
+     "etiqueta": {
+      "en": "TEN HOURS"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "It's the best night they've had in years. The landlord pays him two hundred dollars."
+   },
+   "destacar": {
+    "en": [
+     "best",
+     "two"
+    ]
+   },
+   "sfx": "caja"
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$688"
+     },
+     "etiqueta": {
+      "en": "DAY 98 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Toni is still up six eighty eight. He paid his rent with it. The landlord booked him again. With the same two hundred."
+   },
+   "destacar": {
+    "en": [
+     "rent",
+     "same"
+    ]
+   }
+  }
+ ]
+}

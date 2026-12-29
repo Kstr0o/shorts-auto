@@ -1,0 +1,308 @@
+{
+ "n": 110,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "curioso",
+ "titulo_fijo": {
+  "en": "DAY 89: STILL HIDING"
+ },
+ "titulo": {
+  "en": "Hide-and-Seek Champion. Nobody Is Looking for Him (Day 89) 🙈"
+ },
+ "descripcion": {
+  "en": "Toni is up $78. Day 89: he got paid to hide. Nobody told him they'd stopped looking.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "hide and seek",
+   "babysitter",
+   "moving day"
+  ]
+ },
+ "originalidad": "He's so good at hide and seek that the house changes families with him in the closet.",
+ "gancho": {
+  "formula": "te-esta-pasando",
+  "porque": "Todos hemos estado escondidos y sin que nadie viniera: miedo y risa en una frase.",
+  "descartados": [
+   "You win at hide and seek. The family has moved out.",
+   "Somebody just hung a coat on you, and you can't move.",
+   "\"Ready or not, here I come.\" That was yesterday.",
+   "You're winning at hide and seek. There's nobody left in the house.",
+   "If they find you, you lose fifty dollars. Nobody's looking.",
+   "You hid so well that they sold the house.",
+   "Would you stay in a closet all night for fifty dollars?",
+   "The kids stopped looking at three. It's nine.",
+   "You hear a truck leave, and you're still in the closet.",
+   "A stranger just opened your closet, and you say: \"Occupied.\"",
+   "Every hour you stay hidden, your legs hate you more.",
+   "They forgot you in their closet. Then they sold it.",
+   "You picked the best hiding spot. That's the problem.",
+   "Nobody has said your name in six hours."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "cruzado",
+     "x": 540,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🧥🤫🧥"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "You've been in this closet for six hours, and nobody is looking for you. That's Toni, day 89."
+   },
+   "destacar": {
+    "en": [
+     "six",
+     "nobody"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "cruzado",
+     "x": 540
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "📦📦🚚"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "He hears tape. He hears boxes. He hears a truck leaving."
+   },
+   "destacar": {
+    "en": [
+     "boxes.",
+     "truck"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 540
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🏆"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$50"
+     },
+     "etiqueta": {
+      "en": "TO HIDE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "\"It's a trick,\" he whispers. They paid him fifty dollars to hide. He's a professional."
+   },
+   "destacar": {
+    "en": [
+     "trick,\"",
+     "professional."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "banquero",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🔑🛋️"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "Then a key turns. New voices. A new couch."
+   },
+   "destacar": {
+    "en": [
+     "key",
+     "New"
+    ]
+   },
+   "meme": "gato_mira"
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "cruzado",
+     "x": 300,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🧥➡️😐"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "They hang up their coats. One of them on Toni. Toni doesn't breathe. He's winning."
+   },
+   "destacar": {
+    "en": [
+     "Toni.",
+     "winning."
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "cruzado",
+     "x": 540
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "👧🔦"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "At midnight, a little girl opens the closet. She looks at him. \"Move over. I'm hiding from my brother.\""
+   },
+   "destacar": {
+    "en": [
+     "closet.",
+     "\"Move"
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "cruzado",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$78"
+     },
+     "etiqueta": {
+      "en": "DAY 89 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Toni is up seventy eight. He wants a rematch. The new family thinks he came with the house."
+   },
+   "destacar": {
+    "en": [
+     "rematch.",
+     "house."
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,321 @@
+{
+ "n": 117,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "jugueton",
+ "titulo_fijo": {
+  "en": "DAY 96: CUSTOMER SERVICE"
+ },
+ "titulo": {
+  "en": "The Angry Customer Sits One Desk Away (Day 96) 🎧"
+ },
+ "descripcion": {
+  "en": "Toni is up $588. Day 96: customer service, one person, four departments.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "customer service",
+   "call center",
+   "manager"
+  ]
+ },
+ "originalidad": "One man plays the whole company on the phone for somebody sitting right behind him.",
+ "gancho": {
+  "formula": "imposible",
+  "porque": "El que te grita esta a un metro y no lo sabe: se espera que se gire.",
+  "descartados": [
+   "He wants to speak to your manager. You're also the manager.",
+   "The angriest customer of the day is one chair away.",
+   "If he turns around, you're finished.",
+   "\"Let me transfer you.\" There's only you.",
+   "You can hear him twice: in the phone and in the room.",
+   "You've been four people since lunch, and he hates three.",
+   "He's been on hold for an hour. You're the hold music.",
+   "Don't turn around. He's right there.",
+   "You just asked him out as Linda.",
+   "\"Get me your manager!\" You lower your voice.",
+   "What if the customer yelling at you was behind you?",
+   "He's calling to complain about you. To you.",
+   "The whole company is one guy with a headset.",
+   "He likes Linda. Linda is you."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "enfadado",
+     "pose": "movil",
+     "x": 790
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "movil",
+     "x": 300,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "📞😡 ↔️ 📞"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "The man screaming at you on the phone is sitting right behind you. That's Toni, day 96."
+   },
+   "destacar": {
+    "en": [
+     "screaming",
+     "behind"
+    ]
+   }
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "enfadado",
+     "pose": "movil",
+     "x": 790
+    },
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "movil",
+     "x": 300,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "👔❓"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "He hasn't noticed. And he wants your manager. You don't have a manager. It's just you."
+   },
+   "destacar": {
+    "en": [
+     "noticed.",
+     "just"
+    ]
+   }
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "enfadado",
+     "pose": "movil",
+     "x": 790
+    },
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "movil",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🎵😗🎵"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "\"One moment.\" Toni hums the hold music himself. Then, in a deep voice: \"Manager.\""
+   },
+   "destacar": {
+    "en": [
+     "hums",
+     "\"Manager.\""
+    ]
+   }
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "enfadado",
+     "pose": "movil",
+     "x": 790
+    },
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "movil",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "☎️➡️☎️➡️👩"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "The manager sends him to billing. Billing is Linda. Linda is also Toni."
+   },
+   "destacar": {
+    "en": [
+     "Linda.",
+     "Toni."
+    ]
+   }
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "sorpresa",
+     "pose": "movil",
+     "x": 790
+    },
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "movil",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "☕💬"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "But Linda is nice. Linda asks how his day was. And the man stops yelling. Nobody asks him that."
+   },
+   "destacar": {
+    "en": [
+     "nice.",
+     "Nobody"
+    ]
+   }
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "feliz",
+     "pose": "movil",
+     "x": 790
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "movil",
+     "x": 300,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🌹📅"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Behind Toni, the chair goes quiet. \"Linda,\" he whispers. \"Are you free on Friday?\""
+   },
+   "destacar": {
+    "en": [
+     "quiet.",
+     "Friday?\""
+    ]
+   },
+   "sfx": "incomodo"
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "movil",
+     "x": 420,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$588"
+     },
+     "etiqueta": {
+      "en": "DAY 96 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Toni is up five hundred eighty eight. Linda said yes. He has until Friday to find a Linda."
+   },
+   "destacar": {
+    "en": [
+     "yes.",
+     "find"
+    ]
+   }
+  }
+ ]
+}

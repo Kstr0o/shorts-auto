@@ -1,0 +1,326 @@
+{
+ "n": 116,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "animado",
+ "titulo_fijo": {
+  "en": "DAY 95: DRIVING INSTRUCTOR"
+ },
+ "titulo": {
+  "en": "Driving Instructor With No License (Day 95) 🚗"
+ },
+ "descripcion": {
+  "en": "Toni is up $508. Day 95: driving instructor. He's never driven.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "driving test",
+   "driving instructor",
+   "police"
+  ]
+ },
+ "originalidad": "An instructor who can't drive survives by grading everybody, including the cop.",
+ "gancho": {
+  "formula": "te-esta-pasando",
+  "porque": "Vas dentro del coche y ninguno de los dos sabe parar.",
+  "descartados": [
+   "\"Which one's the brake?\" You're the instructor. You don't know.",
+   "You're teaching her to drive. You came by bus.",
+   "The light is red, and the instructor just closed his eyes.",
+   "\"What does your heart say?\" says your driving instructor.",
+   "If she brakes, you both live. She's asking you which pedal.",
+   "There are three pedals. You know what one does.",
+   "The cop wants a license. There are two people in this car. Zero.",
+   "Would you get in a car with him? She paid to.",
+   "Your driving instructor is holding on harder than you.",
+   "You've got one hour to teach something you've never done.",
+   "She's doing ninety, and you're reading the manual.",
+   "He grades everybody. Today he graded a cop.",
+   "\"Is that red for us?\" Your instructor is thinking.",
+   "You said \"turn left\". She asks which left."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "preocupado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "cruzado",
+     "x": 300,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🦶 ❓❓❓"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Your student driver just asked where the brake is, and you don't know either. That's Toni, day 95."
+   },
+   "destacar": {
+    "en": [
+     "brake",
+     "either."
+    ]
+   }
+  },
+  {
+   "fondo": "rayos_rojo",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "sorpresa",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "arriba",
+     "x": 300,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🚗💨 🚦"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "The light turns red. There are three pedals. \"What does your heart say?\" says Toni."
+   },
+   "destacar": {
+    "en": [
+     "red.",
+     "heart"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "sorpresa",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "arriba",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🛑 🚓"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Her heart says the middle one. They stop one inch behind a police car."
+   },
+   "destacar": {
+    "en": [
+     "middle",
+     "police"
+    ]
+   },
+   "meme": "gato_agobiado"
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "cruzado",
+     "x": 300,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "👮🪪❓"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "The cop leans in. \"License.\" Toni doesn't have one. He's never had one."
+   },
+   "destacar": {
+    "en": [
+     "\"License.\"",
+     "never"
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "señala",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "📋✍️"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "So he turns to the student. \"See how he walked up? Slow. Both hands out. Very good.\" And he writes it down."
+   },
+   "destacar": {
+    "en": [
+     "\"See",
+     "good.\""
+    ]
+   }
+  },
+  {
+   "fondo": "calle_dia",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "👮 9/10"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "The cop stands up straight. \"What did I lose the point for?\" \"Mirrors.\""
+   },
+   "destacar": {
+    "en": [
+     "point",
+     "\"Mirrors.\""
+    ]
+   }
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "movil",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$508"
+     },
+     "etiqueta": {
+      "en": "DAY 95 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Toni has five hundred eight dollars. She passed. The cop passed. Toni took the bus home."
+   },
+   "destacar": {
+    "en": [
+     "cop",
+     "bus"
+    ]
+   }
+  }
+ ]
+}

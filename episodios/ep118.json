@@ -1,0 +1,324 @@
+{
+ "n": 118,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "curioso",
+ "titulo_fijo": {
+  "en": "DAY 97: DEFENSE LAWYER"
+ },
+ "titulo": {
+  "en": "His Client Won't Stop Confessing (Day 97) ⚖️"
+ },
+ "descripcion": {
+  "en": "Toni is up $688. Day 97: a lawyer, a stolen car, and a client who can't lie.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "lawyer",
+   "courtroom",
+   "judge"
+  ]
+ },
+ "originalidad": "The defense keeps losing until the judge recognizes the car.",
+ "gancho": {
+  "formula": "frase-fuera-de-sitio",
+  "porque": "La peor frase posible dicha por quien no debe, y encima repetida.",
+  "descartados": [
+   "Your client is confessing again, and you haven't even sat down.",
+   "You're winning the case. Then your client raises his hand.",
+   "\"Objection!\" You're objecting to your own client.",
+   "You say he's innocent. He says he isn't.",
+   "Every time you defend him, he confesses.",
+   "\"He's joking, Your Honor.\" He brought photos.",
+   "The car he stole is parked in front of the court.",
+   "If he talks once more, you go home broke.",
+   "How do you defend a man who keeps saying yes?",
+   "The judge has a question about the stolen car. A weird one.",
+   "You told him to say nothing. He started with hello.",
+   "The only witness against your client is your client.",
+   "He stole a car, and he left it better than he found it.",
+   "He pleads guilty. You plead with him."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "señala",
+     "x": 300,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "✋😇🚗"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "\"I did it,\" says your client, for the third time. You're his lawyer. That's Toni, day 97."
+   },
+   "destacar": {
+    "en": [
+     "third",
+     "lawyer."
+    ]
+   }
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 300,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🚗👉🪟"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "\"He's joking,\" says Toni. \"It's parked outside,\" says the client."
+   },
+   "destacar": {
+    "en": [
+     "joking,\"",
+     "outside,\""
+    ]
+   }
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "normal",
+     "pose": "señala",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "enfadado",
+     "pose": "arriba",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "💥⚖️"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "Toni objects. To his own client. The judge allows it."
+   },
+   "destacar": {
+    "en": [
+     "objects.",
+     "allows"
+    ]
+   }
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "colega",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "cruzado",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🧽🔧"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    },
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "WHAT SHOULD TONI DO NEXT?"
+     },
+     "y": 1540,
+     "tam": 70,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "\"I also washed it. And I fixed the brakes.\" Toni puts his head on the table."
+   },
+   "destacar": {
+    "en": [
+     "washed",
+     "brakes.\""
+    ]
+   }
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 790,
+     "girar": true
+    },
+    {
+     "n": "colega",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🚪🔇"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "The judge stops writing. \"And the door that squeaks?\" The client nods. \"Both doors.\""
+   },
+   "destacar": {
+    "en": [
+     "squeaks?\"",
+     "\"Both"
+    ]
+   }
+  },
+  {
+   "fondo": "banco",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "sorpresa",
+     "pose": "señala",
+     "x": 790
+    },
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 300
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "🪟👀"
+     },
+     "y": 650,
+     "tam": 110,
+     "color": "#ffffff"
+    }
+   ],
+   "texto": {
+    "en": "The judge walks to the window. He looks out for a long time. It's his car."
+   },
+   "destacar": {
+    "en": [
+     "window.",
+     "his"
+    ]
+   },
+   "sfx": "nivel"
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "normal",
+     "x": 420
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$688"
+     },
+     "etiqueta": {
+      "en": "DAY 97 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 380
+    }
+   ],
+   "texto": {
+    "en": "Toni is up six hundred eighty eight. The client is free. He's stealing the judge's truck on Thursday."
+   },
+   "destacar": {
+    "en": [
+     "free.",
+     "Thursday."
+    ]
+   }
+  }
+ ]
+}
