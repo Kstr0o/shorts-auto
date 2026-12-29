@@ -165,7 +165,7 @@ def m16(E, t, d):
     for j in range(10): E.corazon(j, (10.75, -.1 + .72 - .36 * (j % 5), 2.80 - .37 * (j // 5) + .03 * math.sin(t * 5 + j) - .06 * golpe(t, b, .15) * (j < 5)), .44, 0)
     if t < b: P = Vector((10.95, .0, 3.3 + 1.6 * (1 - ((t - z) / (b - z)) ** 2 if t > z else 1))); e = .5 * (t > z - .05)
     else: u = (t - b) / (c - b); P = Vector((11.0 + .9 * u, -.25 * u, 3.3 + .5 * u * 4 * (1 - u) * .5 - 3.2 * u ** 2)); e = .5 * (t < c)
-    E.pon(E.cor[10], P, 90, e, 0); E.cor[10].rotation_euler.y = 5 * max(0, t - b); E.trozos.s.o.location = (11.9, -.25, .15); E.trozos.en(E.cam, t - c); foco(E.k1, (13.2, -1.8, 2.6), (10.6, 0, 1.6), 140, ORO, 1.6); q = t / d; E.mira((14.4, -.1, me(1.6, 1.5, q)), (10.6, 0, me(2.05, 1.6, en(t, b, c))), 21, me(-3, 2, q))
+    E.pon(E.cor[10], P, 90, e, 0); E.cor[10].rotation_euler.y = 5 * max(0, t - b); E.trozos.t[:], E.trozos.d[:] = .4, 0; E.trozos.s.o.scale = (1, 1.3, 1.8); E.trozos.s.o.location = (11.9, -.25, .3); E.trozos.en(E.cam, t - c); foco(E.k1, (13.2, -1.8, 2.6), (10.6, 0, 1.6), 140, ORO, 1.6); q = t / d; E.mira((14.4, -.1, me(1.6, 1.5, q)), (10.6, 0, me(2.05, 1.6, en(t, b, c))), 21, me(-3, 2, q))
 
 
 def p17(E): E.plano('ocaso', ('papel', 'pan'), ('b',))
