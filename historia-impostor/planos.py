@@ -7,7 +7,7 @@ from comun import *
 import comun
 from mc import lin
 
-FRASES = ["One of these five villagers is a pillager in disguise.", "Let him in, and this village burns tonight.", "So you test them.", "Test one. Bread.", "A villager can't leave bread on the ground.", "All five jump on it.", "He's good.",
+FRASES = ["One of these five villagers is a pillager.", "Let him in, and this village burns tonight.", "So you test them.", "Test one. Bread.", "A villager can't leave bread on the ground.", "All five jump on it.", "He's good.",
           "Test two. A zombie.", "Real villagers run.", "All five run.", "He's very good.", "Test three. The gate.", "Villagers can open any door.", "But never a fence gate.", "So you walk away. And you wait.", "Click.", "Got him.",
           "You let the other four in.", "Then you ring the bell.", "And a bell makes every raider nearby glow.", "You only looked for one."]
 PAUSA = [.3, .4, .3, .25, .15, .5, .5, .6, .2, .5, .5, .2, .3, .4, .75, .7, 1.0, .4, .55, .8, 0]
@@ -24,13 +24,19 @@ def luces(E, t, x=20., k=1.): E.faroles(t); E.sol.data.energy = 5; foco(E.k1, (x
 def lunon(E, az=0, al=15, e=2.): E.astro(E.luna, az, al); E.luna.scale = (e,) * 3
 
 
+CORTE = .75                                                          # segundo en que se pasa de la espalda a las cinco caras
+
+
 def p01(E): E.calle(A5, N5)
 def m01(E, t, d):
-    """Salen de lo oscuro con el rayo, dan un paso al frente y saludan de uno en uno. En el suelo, sus sombras."""
-    k = sal(t / .55); E.fila(me(21.6, 20.0, k), t)
-    for j, s in enumerate(E.a):
-        f = t * 13 + j; w = math.sin(f) * (1 - en(t, .4, .6)); h = en(t, 1.25 + .17 * j, 1.45 + .17 * j) * (1 - en(t, 2.1 + .1 * j, 2.4 + .1 * j)); s.pose(musI=30 * w, musD=-30 * w, braI=(4 - 20 * w, 3), braD=(me(4 + 20 * w, 150, h), me(3, 26 + 14 * math.sin(t * 16 + j), h)), cab=(0, 0, 7 * h)); s.cara(susto=.15 + .25 * h, parp=parpadeo(t, .8 + j * .11), boca=.3 * h)
-    luces(E, t); E.rayo(max(golpe(t, 0, .20), .9 * golpe(t, .34, .28))); q = t / d; E.mira(Vector((me(12.5, 13.3, su(q)), .2, me(2.7, 2.45, q))) + temblor(t, .05 * golpe(t, 0, .3)), (20, 0, me(.80, .98, q)), 21, me(-2, 0, q)); lunon(E, 2, 9, 2.6); E.numeros(en(t, .45, .6))
+    """Por delante saluda; por detras esconde una ballesta. Corte: los cinco de cara, con su numero."""
+    A = t < CORTE; [setattr(o, 'hide_render', not A) for o in E.oculta]
+    if A:
+        E.fila(20., t, 1.35); E.numeros(0); s = E.a[2]; k = sal(t / .30); w = math.sin(t * 17); s.pose(braI=(165, 20 + 18 * w), antI=(8, 10 * w), braD=(-24 + 3 * w * k, me(-6, -34, k)), antD=(8, me(0, -22, k)), tor=(3, 0), cab=(0, 0, 5 * w)); luces(E, t); foco(E.k1, (23.0, 2.4, 2.6), (20, 0, 1.1), 110, CAL, 1.2); foco(E.k2, (22, -3., 3.2), (20, 0, 1.4), 60, AZUL, 1.5); E.sol.data.energy = 1.; E.rayo(0); q = t / CORTE
+        E.mira(Vector((me(23.0, 22.75, su(q)), me(.75, .60, q), me(1.35, 1.38, q))) + temblor(t, .05 * golpe(t, 0, .3)), (20, .12, me(.98, 1.02, q)), 25, me(5, 2, q)); lunon(E, 178, 14, 2.4); return
+    t -= CORTE; d -= CORTE; q = min(1, t / d); E.fila(20., t, .84)
+    for j, s in enumerate(E.a): f = golpe(t, 0, .4); h = en(t, .10 + .11 * j, .24 + .11 * j); s.pose(braI=(6, 4), braD=(me(6, 156, h), me(3, 26 + 14 * math.sin(t * 16 + j), h)), cab=(0, 0, 7 * h * math.sin(t * 9 + j))); s.cara(susto=.4 * f + .2 * h, parp=parpadeo(t, .8 + j * .11), boca=.4 * h)
+    luces(E, t, k=1.7); E.rayo(golpe(t, 0, .24)); E.mira(Vector((me(14.6, 15.15, su(q)), .1, me(1.6, 1.55, q))) + temblor(t, .06 * golpe(t, 0, .3)), (20, 0, me(1.22, 1.20, q)), 21, me(-2, 1, q)); lunon(E, 2, 13, 2.6); E.numeros(en(t, 0, .10) * (1 + .35 * golpe(t, .06, .2)))
 
 
 def p02(E): E.calle(Q5, ('fuego',), sol=(178, 40), abre=(1, 1))

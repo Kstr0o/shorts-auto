@@ -42,6 +42,9 @@ class Impostor(Escenario):
         E.a = [seres.Aldeano('ald%d' % k, o) for k, o in enumerate(OFICIOS)]; E.q = [bichos.Humano('saq%d' % k, 'entity/illager/pillager', illager=True) for k in range(5)]; E.z = bichos.tenir(bichos.Humano('zombi', 'entity/zombie/zombie')); E.r = seres.Golem(); E.v = seres.Aldeano('vecino', 'shepherd'); E.pan = []; E.secreto = []
         for s in E.a:
             b = item('secreto', 'item/crossbow_standby', s.raiz, 1.05, (8, 8), 45); b.location = (0, 0, 2.60); b.rotation_euler = (math.pi, 0, math.pi / 2); solo_sombra(b); E.secreto.append(b); p = item('panm', 'item/bread', s.manoD, .62, (8, 8), 0, .1); p.rotation_euler = (0, -math.pi / 2, 0); p.location = (.12, 0, .02); E.pan.append(p); contorno(s)
+        # el arranque: el tercero, de espaldas, con la mano gris y la ballesta escondida detras
+        s = E.a[2]; E.oculta = [seres.pieza('guante', [(40, 46, -2, -4, -2, 4, 12, 4, {'corte': (4, 12), 'inf': .12})], [mc.material('entity/illager/pillager', nombre='guante', px=mc.pixeles('entity/illager/pillager').copy(), rug=.85)], (0, 0, 0), s.j['antD'])]
+        b = item('oculta', 'item/crossbow_arrow', s.manoD, 1.0, (8, 8), 45); b.rotation_euler = (0, 0, math.pi / 2); b.location = (-.10, 0, -.16); E.oculta.append(b)
         E.arma = []
         for s in E.q: b = item('ballesta', 'item/crossbow_arrow', s.manoD, .95, (8, 8), 45); b.rotation_euler = (0, 0, math.radians(68)); b.location = (.06, .02, -.12); E.arma.append(b); contorno(s)
         E.gente = dict(z=E.z, r=E.r, v=E.v, **{'a%d' % k: s for k, s in enumerate(E.a)}, **{'q%d' % k: s for k, s in enumerate(E.q)})
@@ -73,6 +76,7 @@ class Impostor(Escenario):
         E.base(amb, ('mundo', 'estrellas', 'luna', 'nubes', 'camp', 'port0', 'verja%d' % abre[0], 'verja%d' % (2 + abre[1])) + tuple(ver), gente); ambiente(E, amb, sol=sol); tinte(E.z)
         for s in E.a + E.q: brillan(s, False)
         for s, p in zip(E.a, E.pan): p.hide_render = True
+        for o in E.oculta: o.hide_render = True
         for k, s in enumerate(E.a): E.secreto[k].hide_render = 'a%d' % k not in gente
         if 'r' not in gente: E.r.ver(False)                                     # cara() le ensena los ojos
     def verja(E, a, b):

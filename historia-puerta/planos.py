@@ -29,10 +29,10 @@ def corre(w, f, k=1.): s = math.sin(f) * k; w.pose(musI=46 * s, musD=-46 * s, br
 def p01(E): E.sala(('s', 'w'), CB)
 def m01(E, t, d):
     """De frente: el Warden sale de lo oscuro justo detras de Steve, que se tapa la boca. Corte: por encima del Warden, la puerta encendida."""
-    s = E.s; g = golpe(t, .34, .3); k = sal(t / .34); b = en(t, .34, .50); E.lampa(t, 1.2); E.ambienta(t); E.corazon(t + .5, 80)
+    s = E.s; g = golpe(t, .12, .3); k = sal((t + .14) / .34); b = en(t, .14, .30); E.lampa(t, 1.2); E.ambienta(t); E.corazon(t + .5, 80)
     if t < CORTE:
         quieto(E, t, me(3.0, 3.95, k), 1.38, -6, musI=26 * (1 - k), musD=-26 * (1 - k), tor=(me(24, 10, k), 0), cab=(me(-10, 2, k), 0, 6 * math.sin(t * 5)), braI=(me(-20, 22, k), 12), braD=(me(24, 22, k), 12), antI=20, antD=20); E.w.antenas(14 * math.sin(t * 44) * g)
-        s.en(5.45, .30, .16 * max(0, math.sin(min(1, max(0, t - .32) / .26) * math.pi)), 0); s.pose(**tapa(b, 2 * math.sin(t * 34)), tor=(5 * b, 0), cab=(0, 0)); s.cara(susto=b, pena=b, mira=.9 * en(t, .5, .6)); foco(E.k1, (7.4, -1.2, 1.6), (5.4, .4, 1.4), 60, HIE, .8); foco(E.k2, (6.4, 3.6, 4.4), (4., 1.2, 2.4), 480, FRIO, 1.4); foco(E.k3, (2.0, 3.2, 4.4), (3.9, 1.2, 2.4), 260, CIAN, 1.2)
+        s.en(5.45, .30, .16 * max(0, math.sin(min(1, max(0, t - .10) / .26) * math.pi)), 0); s.pose(**tapa(b, 2 * math.sin(t * 34)), tor=(5 * b, 0), cab=(0, 0)); s.cara(susto=1, pena=1, mira=.9 * en(t, .30, .40)); foco(E.k1, (7.4, -1.2, 1.6), (5.4, .4, 1.4), 60, HIE, .8); foco(E.k2, (6.4, 3.6, 4.4), (4., 1.2, 2.4), 900, FRIO, 1.4); foco(E.k3, (2.0, 3.2, 4.4), (3.9, 1.2, 2.4), 520, CIAN, 1.2)
         E.mira(Vector((me(8.1, 7.75, t), .15, .9)) + temblor(t, .12 * g), (5.2, .78, 1.68), 18, me(4, 1, t)); return
     q = su((t - CORTE) / (d - CORTE)); quieto(E, t, 2.7, -.05, 6, cab=(2, 22 * math.sin(t * 2.2), 6 * math.sin(t * 2)), braI=(14, 8), braD=(14, 8)); s.en(6.5, 1.25, 0, 176); s.pose(**tapa(1), cab=(0, 0, 0), musI=8, musD=-8); s.cara(susto=1, pena=1)
     foco(E.k1, (4.4, 3.4, 4.2), (6.5, 1.2, 1.2), 170, HIE, 1.); foco(E.k2, (.3, -2.4, 4.8), (2.6, 0, 2.4), 240, FRIO, 1.2); foco(E.k3, (8.4, .5, 4.4), (10, .5, 1.), 220, CAL, 1.); E.mira((me(.0, .75, q), me(.35, .5, q), me(4.45, 4.2, q)), (me(6.9, 7.4, q), .55, me(.95, 1.05, q)), me(25, 28, q), me(-4, 0, q))

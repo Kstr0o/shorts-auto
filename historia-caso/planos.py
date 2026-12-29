@@ -113,7 +113,7 @@ def m10(E, t, d):
 def p11(E): E.calle('noche', ('s', 'c', 'z', 'g', 'h'))
 def m11(E, t, d):
     """Los tres tan tranquilos; el detective da vueltas delante."""
-    s, c, z, h = E.s, E.c, E.z, E.h; E.farolas(t); E.filas(); E.tumbado(1.62, .98, 84, t); s.pose(braI=(24, 30), antI=(80, 0), braD=(24, 30), antD=(80, 0), cab=(0, 0, 6)); s.lleva(''); s.cara(parp=.45); c.pose(cab=(-4, 0, -6)); c.cara(parp=.5); z.pose(braI=(24, 30), antI=(80, 0), braD=(24, 30), antD=(80, 0), cab=(0, 0, -6)); z.cara(parp=.45)
+    E.cato.hide_render = True; s, c, z, h = E.s, E.c, E.z, E.h; E.farolas(t); E.filas(); E.tumbado(1.62, .98, 84, t); s.pose(braI=(24, 30), antI=(80, 0), braD=(24, 30), antD=(80, 0), cab=(0, 0, 6)); s.lleva(''); s.cara(parp=.45); c.pose(cab=(-4, 0, -6)); c.cara(parp=.5); z.pose(braI=(24, 30), antI=(80, 0), braD=(24, 30), antD=(80, 0), cab=(0, 0, -6)); z.cara(parp=.45)
     x = me(-1.9, 1.5, t / d); h.en(2.75, x, 0, 90); anda(h, t * 8, .8, tor=(12, 0), cab=(16, 0), braD=(30, 0), antD=(100, 0), braI=(-26, -10)); h.cara(enfado=.7, parp=.3); foco(E.k1, (4.2, -1.9, 3.4), (.6, 0, 1.), 200, CAL, 1.6); foco(E.k2, (-3.4, 1.6, 3.6), (0, 0, 1.4), 420, AZUL, 1.6); q = t / d; E.mira((me(5.7, 5.35, q), me(-.35, .1, q), 1.85), (.2, me(-.1, .05, q), 1.02), 21, 0); E.astro(E.luna, 172, 27); E.luna.scale = (1.4,) * 3
 
 

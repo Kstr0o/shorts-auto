@@ -16,8 +16,8 @@ def mastica(p, t1, db=-10):
     while t < t1: [ev(p, t + .02 * k, 'random_eat%d' % (1 + rng.integers(0, 3)), db, TN[k], PAN[k]) for k in (0, 2, 4)]; t += .29
 def test_ok(p): ev(p, .10, 'toast_in', -8); [nota(p, .25 + .08 * k, s, -11) for k, s in enumerate((3, 7, 10, 15))]
 
-# 1 el gancho: el rayo, el paso al frente y los cinco saludos
-trueno('p01', 0, 4); trueno('p01', .34, -3, 1); pasos_('p01', 13, 0, .5, -8); grave('p01', .5, 80, 34, .5, -8); [ev('p01', 1.25 + .17 * k, 'villager_%s' % ('yes1', 'idle2', 'haggle1', 'yes2', 'idle3')[k], -11, TN[k], PAN[k]) for k in range(5)]
+# 1 el gancho: la ballesta se carga a la espalda; corte a los cinco con sus numeros
+C1 = .75; ev('p01', 0, 'crossbow_loading_end', 2, 1.); grave('p01', 0, 100, 34, .5, -2); ev('p01', .16, 'armor_equip_generic2', -8, .9); ev('p01', .05, 'villager_yes1', -13, 1.05, -.2); trueno('p01', C1, 1, 1); [ev('p01', C1 + .03 * k, 'random_wood_click', -7, .9 + .08 * k, PAN[k]) for k in range(5)]; [ev('p01', C1 + .14 + .11 * k, 'villager_%s' % ('yes1', 'idle2', 'haggle1', 'yes2', 'idle3')[k], -12, TN[k], PAN[k]) for k in range(5)]
 # 2 la vision
 ev('p02', 0, 'raid_raidhorn_01', -3, 1., 0, d['p02'] + .3, sale=.3); bucle('p02', 'fire_fire', 0, d['p02'], -4); [grave('p02', .2 + .39 * k, 75, 34, .35, -8) for k in range(int(d['p02'] / .39))]; ev('p02', .5, 'pillager_idle1', -8, 1., -.3); ev('p02', 1.3, 'pillager_celebrate1', -8, 1., .3); ev('p02', .9, 'random_explode2', -14, .8)
 # 3 las cinco caras

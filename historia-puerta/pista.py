@@ -18,7 +18,7 @@ def mastica(p, t0, t1, db=-3):
 # aire de la ciudad antigua en todo lo que pasa dentro
 for p in ('p01', 'p06', 'p11'): ev(p, 0, 'cave_cave%d' % dict(p01=13, p06=14, p11=6)[p], -20, .8, 0, d[p], sale=.4)
 # 1 el Warden entra en cuadro y Steve se tapa la boca
-pisa('p01', .02, -2); pisa('p01', .34, 3); pulso('p01', 80, .6); ev('p01', .42, 'dig_cloth1', -9, 1.3); soplo('p01', .80, .3, 500, 2600, -9); respira('p01', 1.3, -8, 1)
+pisa('p01', .02, -2); pisa('p01', .12, 3); pulso('p01', 80, .6); ev('p01', .22, 'dig_cloth1', -9, 1.3); soplo('p01', .80, .3, 500, 2600, -9); respira('p01', 1.3, -8, 1)
 # 2 se inclina sobre el
 pisa('p02', .35, -2); pisa('p02', .8, -1); pulso('p02', 84, .9); ev('p02', d['p02'] * .55, 'warden_nearby_closest_1', -5, .9)
 # 3 ciego: las antenas
