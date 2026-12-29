@@ -80,10 +80,10 @@ class Golem(Ser):
 
 class Aldeano(Ser):
     miembros = ('braI', 'braD', 'antI', 'antD', 'musI', 'musD', 'cruz')
-    def __init__(s, nombre, oficio=None, bioma='plains', esc=1., cabeza=1., cruzados=False, sombrero=True):
-        L = ['entity/villager/villager', 'entity/villager/type/' + bioma] + (['entity/villager/profession/' + oficio] if oficio else []); a = mc.capas(*L)
+    def __init__(s, nombre, oficio=None, bioma='plains', esc=1., cabeza=1., cruzados=False, sombrero=True, zombi=False):
+        v = 'zombie_villager' if zombi else 'villager'; L = ['entity/%s/%s' % (v, v), 'entity/%s/type/%s' % (v, bioma)] + (['entity/%s/profession/%s' % (v, oficio)] if oficio else []); a = mc.capas(*L)
         lisa = a.copy(); lisa[13, 9:15] = lisa[12, 9:15]; lisa[14, 9:15] = lisa[12, 9:15]
-        m = mc.material(L[0], nombre='aldeano_%s_%s' % (oficio, bioma), px=lisa, rug=.85); M = [m]
+        m = mc.material(L[0], nombre='%s_%s_%s' % ('zombi' if zombi else 'aldeano', oficio, bioma), px=lisa, rug=.85); M = [m]
         s.raiz = vacio(nombre); s.raiz.scale = (esc,) * 3; s.alto = 12 * Q; s.cad = vacio(nombre + 'cad', s.raiz, (0, 0, s.alto)); s.j = {}
         def pz(n, cj, piv, padre): o = pieza(nombre + n, cj, M, piv, padre); s.j[n] = o; return o
         tor = pz('tor', [(16, 20, -4, -12, -3, 8, 12, 6), (0, 38, -4, -12, -3, 8, 20, 6, {'inf': .5})], (0, 0, 0), s.cad)
@@ -94,11 +94,13 @@ class Aldeano(Ser):
             V, U = mc.caja_mob(30, 47, -8, -8, -.5, 16, 16, 1, 64, 64); W = V.copy(); W[:, 0] = V[:, 2]; W[:, 2] = V[:, 0]; W[:, 2] += 6 * Q; mc.objeto(nombre + 'ala', W.reshape(-1, 4, 3)[:, ::-1].reshape(-1, 3), U.reshape(-1, 4, 2)[:, ::-1].reshape(-1, 2), [0] * 6, M, cab)
         cz = pz('cruz', [(44, 22, -8, -2, -2, 4, 8, 4), (44, 22, 4, -2, -2, 4, 8, 4, {'espejo': True}), (40, 38, -4, 2, -2, 8, 4, 4)], (0, -9, -1), tor)
         for n, sg in (('D', -1), ('I', 1)):
-            b = pz('bra' + n, [(44, 22, -2, -2, -2, 4, 8, 4, {'espejo': sg > 0})], (6 * sg, -9.5, 0), tor)
-            pz('ant' + n, [(44, 22, -2, -2, -2, 4, 8, 4, {'espejo': sg > 0, 'corte': (2, 6), 'inf': -.05}), (0, 8, -1.8, 4, -1.8, 4, 3, 4, {'inf': -.15})], (0, 5.5, 0), b)
+            b = pz('bra' + n, [(44, 22, -2, -2, -2, 4, 12 if zombi else 8, 4, {'espejo': sg > 0, 'corte': (0, 6 if zombi else 8)})], (6 * sg, -9.5, 0), tor)
+            if zombi: pz('ant' + n, [(44, 22, -2, -6, -2, 4, 12, 4, {'espejo': sg > 0, 'corte': (6, 12), 'inf': -.03})], (0, 4, 0), b)
+            else: pz('ant' + n, [(44, 22, -2, -2, -2, 4, 8, 4, {'espejo': sg > 0, 'corte': (2, 6), 'inf': -.05}), (0, 8, -1.8, 4, -1.8, 4, 3, 4, {'inf': -.15})], (0, 5.5, 0), b)
             pz('mus' + n, [(0, 22, -2, 0, -2, 4, 12, 4, {'espejo': sg > 0})], (2 * sg, 0, 0), s.cad)
         s.manoI = vacio(nombre + 'manoI', s.j['antI'], (0, 0, -6 * Q)); s.manoD = vacio(nombre + 'manoD', s.j['antD'], (0, 0, -6 * Q)); s.cruzados = cruzados
-        bl = mc.liso(nombre + 'bl', (250, 250, 250), .4, .15); vd = mc.liso(nombre + 'vd', (0, 150, 24), .3, .1); ce = mc.liso(nombre + 'ce', (52, 36, 22), .8); pi = mc.liso(nombre + 'pi', (183, 126, 102), .85); bo = mc.liso(nombre + 'bo', (110, 58, 50), .8)
+        C = ((236, 232, 226), (176, 22, 26), (44, 40, 16), (112, 156, 62), (34, 44, 16)) if zombi else ((250, 250, 250), (0, 150, 24), (52, 36, 22), (183, 126, 102), (110, 58, 50))
+        bl = mc.liso(nombre + 'bl', C[0], .4, .15); vd = mc.liso(nombre + 'vd', C[1], .3, .6 if zombi else .1); ce = mc.liso(nombre + 'ce', C[2], .8); pi = mc.liso(nombre + 'pi', C[3], .85); bo = mc.liso(nombre + 'bo', C[4], .8)
         X = 4 * Q; s.bl, s.vd, s.cej, s.par = [], [], [], []
         for k, c in ((0, 2), (1, 6)):                                             # ojos de 2 pixeles, como en el juego
             s.bl.append(placa(nombre + 'bl', 2, 1, bl, cab, (X, (c - 4) * Q, 3.5 * Q), .12)); s.vd.append(placa(nombre + 'vd', 1, 1, vd, cab, (X, 0, 0), .2))

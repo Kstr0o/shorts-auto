@@ -37,7 +37,7 @@ def subtitulo(im, t):
             j = max([n for n, q in enumerate(g['p']) if q[0] - .04 <= t] or [0])
             if (k, j) not in _l: _l[(k, j)] = linea([(q[2].upper() + (' ' if n < len(g['p']) - 1 else ''), AM if n == j else BL) for n, q in enumerate(g['p'])], E_)
             u = min(1, (t - g['i']) / .10); pega(im, _l[(k, j)], W / 2, H * .715, 1., .82 + .18 * (1 + 1.6 * (u - 1) ** 3 + .6 * (u - 1) ** 2) if u < 1 else 1.); return
-# lo propio de cada historia: NUM numeros grandes, FL destellos, LOGROS avisos, HONDO planos bajo el agua, SUAVE planos con menos resplandor, ACERCA segundos de zoom del gancho
+# lo propio de cada historia: NUM numeros grandes, FL destellos, LOGROS avisos, HONDO planos bajo el agua, SUAVE planos con menos resplandor, ACERCA segundos de zoom del gancho, EXTRA(imagen, plano, segundo del plano, segundo) dibuja lo demas
 exec(compile(open(os.path.join(os.environ.get('HISTORIA') or os.path.dirname(os.path.abspath(__file__)), 'estilo.py'), encoding='utf-8').read(), 'estilo.py', 'exec'))
 # numeros grandes, como un titulo del juego
 _n = {}
@@ -73,6 +73,7 @@ def acaba(im, n, t):
     m = g.mean(2, keepdims=True); g = m + (g - m) * 1.10; g *= vin
     for q, s, f, c, v in FL:
         if q == n and u >= s: k = f * math.exp(-(u - s) / v); g = g + (np.array(c, np.float32) - g) * k if k > .01 else g
+    if 'EXTRA' in globals(): EXTRA(g, n, u, t)
     subtitulo(g, t); numero(g, t); logro(g, n, u); return (np.clip(g, 0, 1) * 255 + .5).astype(np.uint8)
 def fotograma(n, i, k):
     f = os.path.join(A.clips, '%s_%05d.webp' % (n, k)); return cv2.resize(cv2.imread(f), (W, H), interpolation=cv2.INTER_LANCZOS4) if os.path.exists(f) else None

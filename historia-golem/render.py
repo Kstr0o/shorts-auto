@@ -10,7 +10,7 @@ a.add_argument('--muestras', type=int, default=128); a.add_argument('--gpu', act
 A = a.parse_args(argv)
 import planos as PL
 t0 = time.time(); E = PL.construir(); print('escena lista en %.1f s' % (time.time() - t0), flush=True)
-sc = E.sc; T = PL.tiempos(json.load(open(A.voz)) if A.voz else None); E.T = T; C = PL.cortes(T)
+sc = E.sc; T = PL.tiempos(json.load(open(A.voz)) if A.voz else None); E.T = T; C = PL.cortes(T); E.ini = {n: i / PL.FPS for n, i, _ in C}
 json.dump({'frases': [[*q, f] for q, f in zip(T, PL.FRASES)], 'planos': C}, open(os.path.join(A.salida, 'guion.json') if os.path.isdir(A.salida) else os.makedirs(A.salida) or os.path.join(A.salida, 'guion.json'), 'w'), indent=1)
 r = sc.render; r.engine = 'CYCLES'; r.resolution_x, r.resolution_y, r.resolution_percentage = 1080, 1920, A.esc; r.fps = PL.FPS; r.use_persistent_data = True
 cy = sc.cycles; cy.samples = A.muestras; cy.use_adaptive_sampling = True; cy.adaptive_threshold = .02; cy.use_denoising = True; cy.denoiser = 'OPENIMAGEDENOISE'
