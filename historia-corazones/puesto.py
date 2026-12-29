@@ -85,6 +85,7 @@ class Puesto(Escenario):
         E.verde = fx.Polvo('verde', 14, g.normal(0, .3, (14, 3)), g.normal(0, .5, (14, 3)) + (0, 0, .4), .22, .8, (110, 255, 90), 8, 1., 2., ['glint'], .5); E.sueltos = [q.s for q in (E.puf, E.migas, E.trozos, E.verde)]
 
     def plano(E, amb, ver=(), gente=(), pila=False):
+        E.nubes.location = (-192, -144, 62)          # sin ninguna nube justo encima de la camara
         E.base(amb, (('almacen', 'pila') if pila else ('mundo', 'nubes') + (('estrellas', 'luna') if amb == 'noche' else ('solp',))) + tuple(ver), gente); E.amb = amb
         for o in E.cor: E.guarda(o)
         for F_ in E.tej:
