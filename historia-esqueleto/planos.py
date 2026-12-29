@@ -62,6 +62,7 @@ def base(E, amb, ver=(), gente=(), flechas=(), casco='n'):
     for n in OPC: v(getattr(E, n), n in ver)
     for l in E.lasca + [E.terron, E.grieta]: l.c.nada(); l.c.o.location = (0, 0, 0); l.c.o.rotation_euler = (0, 0, 0)
     for p in (E.humo, E.hunde): p.s.nada(); p.s.o.location = (0, 0, 0); p.s.o.scale = (1, 1, 1)
+    E.nubes.location = (120, 168, 62)          # sin ninguna nube justo encima de la camara: de cerca parecen un carton
     E.gotas.nada(); E.brasas.nada(); E.halo.nada(); [q.nada() for q in E.crit]; E.estela = .16; E.luna.location = E.solp.location = (0, 0, -2000); E.luna.scale = (1, 1, 1); E.suelta.hide_render = True; E.suelta.color = (0, 0, 0, 1)
     for s, k in ((E.s, 's'), (E.n, 'n')): s.ver(k in gente); s.raiz.rotation_euler = (0, 0, 0); s.cad.rotation_euler = (0, 0, 0); s.pose(); s.cara()
     if 's' in gente: E.s.lleva('arco', casco == 's')
