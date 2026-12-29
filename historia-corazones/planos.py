@@ -78,7 +78,7 @@ def p05(E): E.plano('dia', CASA, ('v',)); tinte(E.v)
 def m05(E, t, d):
     """Nueve corazones vuelan al cartel. Vendida. Le queda uno."""
     v = E.v; casa(E); z = de(E, 'p05', 4, True) - .30; vende(E, t - z); k = abs(math.sin(max(0, t - z) * 9)) * (t > z); v.en(-.65, 2.0, .28 * k, -64); v.pose(braI=(20 + 130 * en(t, z, z + .12), 14), braD=(20 + 130 * en(t, z, z + .12), 14), cab=(-6, 0)); v.cara(parp=0, boca=.7 * (t > z))
-    for j in range(9): u = (t - .1 - .07 * j) / .5; k2 = su(u); a = Vector((-.65 + .30 * math.cos(j * .7), 2., 2.35 + .2 * math.sin(j * .7))); E.corazon(j, a.lerp(Vector((1.0, 2.25, 1.35)), k2) + Vector((0, -.3, .5 * math.sin(k2 * math.pi))), .34 * (1 - .8 * en(u, .85, 1.05)) if u < 1.05 else 0, -90)
+    for j in range(9): u = (t - .1 - .045 * j) / .42; k2 = su(u); a = Vector((-.65 + .30 * math.cos(j * .7), 2., 2.35 + .2 * math.sin(j * .7))); E.corazon(j, a.lerp(Vector((1.0, 2.25, 1.35)), k2) + Vector((0, -.3, .5 * math.sin(k2 * math.pi))), .34 * (1 - .8 * en(u, .85, 1.05)) if u < 1.05 else 0, -90)
     E.corazon(9, (-.65, 1.98, 2.36 + .28 * k), .38, -90); foco(E.k1, (-.8, -1.6, 2.6), (.5, 2.2, 1.4), 170, SOL, 1.6); q = t / d; E.mira(Vector((me(.55, .4, q), me(-3.1, -2.7, q), 1.45)) + temblor(t, .05 * golpe(t, z + .1, .25)), (.2, 2.4, 1.6), 20, me(3, -2, q))
 
 
@@ -102,7 +102,7 @@ def p08(E): E.plano('dia', (), ('s',))
 def m08(E, t, d):
     """Un corazon que sale; un bocado; dos que entran."""
     s = E.s; c = t - (de(E, 'p08', 7, True) - 1.35); s.en(15.5, 3.0, 0, -90); f = abs(math.sin(t * 13)) * (c > 0) * (c < .8); k = en(c, -.15, .05); s.pose(braD=(me(56, 48, k) + 4 * f, me(-6, -30, k)), antD=(me(40, 72, k), 0), braI=(10, 6), cab=(me(14, 2, k) + 6 * f, me(-10, 0, k)), tor=(4, 0)); s.cara(boca=.9 * f, parp=.3 * (1 - k), susto=.35 * (c > .5)); E.ps.hide_render = False; E.ps.scale = (me(1.15, .8, en(c, 0, .8)),) * 3; E.migas.s.o.location = (15.45, 2.55, 1.55); E.migas.en(E.cam, c)
-    u = (t - .35) / .8; E.corazon(2, Vector((15.5, 2.6, 1.15)).lerp(Vector((16.55, 1.9, 2.5)), su(u)), .46 * (1 - en(u, .85, 1.1)) if u < 1.1 else 0, -90)
+    u = (t - .35) / .8; E.corazon(2, Vector((15.72, 2.15, 1.42)).lerp(Vector((16.55, 1.9, 2.5)), su(u)), .46 * (1 - en(u, .85, 1.1)) if u < 1.1 else 0, -90)
     for j in (0, 1): u = (c - .30 - .22 * j) / .45; E.corazon(j, Vector((15.5 + (.72 if j else -.72), 2.3, 2.45)).lerp(Vector((15.5 + (.12 if j else -.12), 2.6, 1.2)), su(u)), .52 * sal(u * 3) * (1 - en(u, 1.5, 1.8)) if u > 0 else 0, -90)
     E.verde.s.o.location = (15.5, 2.6, 1.3); E.verde.en(E.cam, c - .5); foco(E.k1, (14.2, .8, 2.4), (15.5, 3, 1.6), 90, SOL, 1.4); foco(E.k2, (17.6, 3.6, 2.8), (15.5, 3, 1.6), 120, CIE, 1.6); q = su(t / d); E.mira((me(15.1, 15.4, q), me(.2, .7, q), 1.6), (15.5, 3., me(1.55, 1.65, q)), 23, me(-4, 2, q))
 

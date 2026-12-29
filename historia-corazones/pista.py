@@ -18,7 +18,7 @@ pan('p02', .3); ev('p02', .1, 'step_wood1', -9, .8); ev('p02', .9, 'villager_idl
 # 4 diez
 [nota('p04', .1 + .075 * k, (0, 2, 4, 5, 7, 9, 11, 12, 14, 16)[k], -9) for k in range(10)]; [ev('p04', .1 + .075 * k, 'random_pop', -11, 1. + .06 * k) for k in range(10)]
 # 5 y 6 la compra y la puerta
-[ev('p05', .1 + .07 * k, 'random_pop', -10, 1.5 - .06 * k) for k in range(9)]; q = z('p05', 4, .30); sello('p05', q + .08, 2); ev('p05', q + .15, 'villager_yes2', -6, 1.1)
+[ev('p05', .1 + .045 * k, 'random_pop', -10, 1.5 - .06 * k) for k in range(9)]; q = z('p05', 4, .30); sello('p05', q + .08, 2); ev('p05', q + .15, 'villager_yes2', -6, 1.1)
 b = de('p06', 5) + .62; [ev('p06', x, 'step_grass%d' % (1 + k % 3), -8) for k, x in enumerate(np.arange(.08, b - .05, .24))]; ev('p06', b - .03, 'random_door_open', -1, 1.); ev('p06', b, 'damage_hit2', 0, .9); grave('p06', b, 110, 34, .4, -3); ev('p06', b + .04, 'villager_death', -5, 1.05); ev('p06', b + .12, 'random_glass1', -10, 1.4); ev('p06', b + .62, 'random_pop', -3, .7); sello('p06', b + 1.0, -4, 1.2)
 # 7 la idea
 ev('p07', d['p07'] * .58, 'dig_cloth2', -10, 1.1); nota('p07', d['p07'] * .72, 19, -9, 'note_icechime')
