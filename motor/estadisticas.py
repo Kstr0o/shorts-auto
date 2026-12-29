@@ -286,7 +286,7 @@ def retencion(ya, hoy, filas, videos, por_titulo):
         try:
             r= tabla(ya.reports().query(ids='channel==MINE', startDate=INICIO, endDate=hoy,
                                         metrics='audienceWatchRatio,relativeRetentionPerformance',
-                                        dimensions='elapsedVideoTimeRatio', filters=f'video=={vid}').execute())
+                                        dimensions='elapsedVideoTimeRatio', filters=f'video=={vid}').execute(num_retries=3))  # la API da algun 500 suelto
         except Exception as e:
             out[vid]= {'error': str(e)[:160]}
             continue
