@@ -37,29 +37,43 @@ def subtitulo(im, t):
             j = max([n for n, q in enumerate(g['p']) if q[0] - .04 <= t] or [0])
             if (k, j) not in _l: _l[(k, j)] = linea([(q[2].upper() + (' ' if n < len(g['p']) - 1 else ''), AM if n == j else BL) for n, q in enumerate(g['p'])], E_)
             u = min(1, (t - g['i']) / .10); pega(im, _l[(k, j)], W / 2, H * .715, 1., .82 + .18 * (1 + 1.6 * (u - 1) ** 3 + .6 * (u - 1) ** 2) if u < 1 else 1.); return
-# numeros grandes de la cuenta atras, como un titulo del juego
-NUM = [('p06', '3', AM), ('p09', '2', (0., .66, 1.)), ('p11', '1', RO)]; _n = {}
+# lo propio de cada historia: NUM numeros grandes, FL destellos, LOGROS avisos, HONDO planos bajo el agua, SUAVE planos con menos resplandor, ACERCA segundos de zoom del gancho
+exec(compile(open(os.path.join(os.environ.get('HISTORIA') or os.path.dirname(os.path.abspath(__file__)), 'estilo.py'), encoding='utf-8').read(), 'estilo.py', 'exec'))
+# numeros grandes, como un titulo del juego
+_n = {}
 def numero(im, t):
     for p, n, col in NUM:
         u = t - INI[p] - .12
         if 0 <= u < DUR[p] - .12:
             if p not in _n: _n[p] = linea([(n, col)], 46)
             e = 1 + 1.3 * math.exp(-u * 16); s = math.exp(-u * 7) * 14; pega(im, _n[p], W * .5 + math.sin(u * 70) * s, H * .185 + math.cos(u * 63) * s, min(1, u / .04), e)
-# destellos: (plano, segundo, fuerza, color BGR, caida)
-FL = [('p05', .62, .55, (.75, .9, 1.), .10), ('p10', DUR['p10'] * .42 - .06, .75, (1., .92, .82), .12), ('p18', 2.53, .5, (1., .97, .9), .16), ('p20', DUR['p20'] * .42, .35, (1., .85, .7), .14), ('p01', .28, .18, (1., .9, .8), .08), ('p01', 1.98, .18, (1., .9, .8), .08)]
-ROSA = ('p10', 'p13'); yy, xx = np.mgrid[0:H:4, 0:W:4].astype(np.float32); vin = 1 - .30 * np.clip(np.hypot((xx - W / 2) / W, (yy - H / 2) / H * .9) * 1.55 - .45, 0, 1) ** 1.6; vin = cv2.resize(vin, (W, H))[..., None]
+def _png(n): a = cv2.imdecode(np.frombuffer(zipfile.ZipFile(JAR).read('assets/minecraft/textures/%s.png' % n), np.uint8), cv2.IMREAD_UNCHANGED).astype(np.float32) / 255; return a if a.shape[2] == 4 else np.dstack([a, np.ones(a.shape[:2], np.float32)])
+_a = {}
+def logro(im, n, u):
+    """Aviso de logro del juego: entra por la derecha, se queda y se va."""
+    for p, t0, dur, tit, des, ico, col in LOGROS:
+        v = u - t0
+        if p != n or not 0 <= v < dur: continue
+        if tit + des not in _a:
+            c = _png('gui/sprites/toast/advancement').copy(); q = _png(ico); r = c[8:24, 8:24]; r[:] = r * (1 - q[..., 3:]) + q * q[..., 3:]; r[..., 3] = 1
+            for y, txt, k in ((7, tit, col), (18, des, BL)):
+                x = 30
+                for l in txt: g = glifo(l); c[y:y + 8, x:x + g.shape[1], :3][g] = k; x += g.shape[1]
+            c = np.repeat(np.repeat(c, 6, 0), 6, 1); _a[tit + des] = (c[..., :3], c[..., 3])
+        s = min(1, v / .28, (dur - v) / .28); s = s * s * (3 - 2 * s); pega(im, _a[tit + des], W - 480 - 24 + (1 - s) * 1000, 250)
+yy, xx = np.mgrid[0:H:4, 0:W:4].astype(np.float32); vin = 1 - .30 * np.clip(np.hypot((xx - W / 2) / W, (yy - H / 2) / H * .9) * 1.55 - .45, 0, 1) ** 1.6; vin = cv2.resize(vin, (W, H))[..., None]
 
 
 def acaba(im, n, t):
     u = t - INI[n]
-    if n == 'p01' and u < 1.7: z = 1 + .12 * (u / 1.7) ** 1.3; im = cv2.warpAffine(im, np.float32([[z, 0, W * .42 * (1 - z)], [0, z, H * .45 * (1 - z)]]), (W, H), flags=cv2.INTER_CUBIC)      # la camara se acerca durante el gancho
-    g = im.astype(np.float32) / 255; p = cv2.resize(g, (W // 4, H // 4), interpolation=cv2.INTER_AREA); l = p.max(2, keepdims=True); br = p * np.clip((l - .72) / .28, 0, 1); hondo = n in ('p19', 'p20', 'p22')
+    if n == 'p01' and u < ACERCA: z = 1 + .12 * (u / ACERCA) ** 1.3; im = cv2.warpAffine(im, np.float32([[z, 0, W * .42 * (1 - z)], [0, z, H * .45 * (1 - z)]]), (W, H), flags=cv2.INTER_CUBIC)      # la camara se acerca durante el gancho
+    g = im.astype(np.float32) / 255; p = cv2.resize(g, (W // 4, H // 4), interpolation=cv2.INTER_AREA); l = p.max(2, keepdims=True); br = p * np.clip((l - .72) / .28, 0, 1); hondo = n in HONDO
     if hondo: br = np.maximum(br, p * .16)
-    b = cv2.GaussianBlur(br, (0, 0), 4) * .55 + cv2.GaussianBlur(br, (0, 0), 14) * .55 + cv2.GaussianBlur(br, (0, 0), 34) * .35; b = cv2.resize(b, (W, H), interpolation=cv2.INTER_LINEAR); g = 1 - (1 - np.clip(g, 0, 1)) * (1 - np.clip(b * (.62 if n in ('p21', 'p03') else .85), 0, 1))
+    b = cv2.GaussianBlur(br, (0, 0), 4) * .55 + cv2.GaussianBlur(br, (0, 0), 14) * .55 + cv2.GaussianBlur(br, (0, 0), 34) * .35; b = cv2.resize(b, (W, H), interpolation=cv2.INTER_LINEAR); g = 1 - (1 - np.clip(g, 0, 1)) * (1 - np.clip(b * (.62 if n in SUAVE else .85), 0, 1))
     m = g.mean(2, keepdims=True); g = m + (g - m) * 1.10; g *= vin
     for q, s, f, c, v in FL:
         if q == n and u >= s: k = f * math.exp(-(u - s) / v); g = g + (np.array(c, np.float32) - g) * k if k > .01 else g
-    subtitulo(g, t); numero(g, t); return (np.clip(g, 0, 1) * 255 + .5).astype(np.uint8)
+    subtitulo(g, t); numero(g, t); logro(g, n, u); return (np.clip(g, 0, 1) * 255 + .5).astype(np.uint8)
 def fotograma(n, i, k):
     f = os.path.join(A.clips, '%s_%05d.webp' % (n, k)); return cv2.resize(cv2.imread(f), (W, H), interpolation=cv2.INTER_LANCZOS4) if os.path.exists(f) else None
 def leeclip(n):

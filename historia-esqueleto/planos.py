@@ -62,7 +62,7 @@ def base(E, amb, ver=(), gente=(), flechas=(), casco='n'):
     for n in OPC: v(getattr(E, n), n in ver)
     for l in E.lasca + [E.terron, E.grieta]: l.c.nada(); l.c.o.location = (0, 0, 0); l.c.o.rotation_euler = (0, 0, 0)
     for p in (E.humo, E.hunde): p.s.nada(); p.s.o.location = (0, 0, 0); p.s.o.scale = (1, 1, 1)
-    E.gotas.nada(); E.brasas.nada(); E.halo.nada(); [q.nada() for q in E.crit]; E.luna.location = E.solp.location = (0, 0, -2000); E.luna.scale = (1, 1, 1); E.suelta.hide_render = True; E.suelta.color = (0, 0, 0, 1)
+    E.gotas.nada(); E.brasas.nada(); E.halo.nada(); [q.nada() for q in E.crit]; E.estela = .16; E.luna.location = E.solp.location = (0, 0, -2000); E.luna.scale = (1, 1, 1); E.suelta.hide_render = True; E.suelta.color = (0, 0, 0, 1)
     for s, k in ((E.s, 's'), (E.n, 'n')): s.ver(k in gente); s.raiz.rotation_euler = (0, 0, 0); s.cad.rotation_euler = (0, 0, 0); s.pose(); s.cara()
     if 's' in gente: E.s.lleva('arco', casco == 's')
     else: E.s.lleva('', False)
@@ -92,8 +92,8 @@ def m01(E, t, d):
     """Los ojos del nino: el esqueleto te apunta, la flecha viene a la cara y se clava junto a tu oreja."""
     s, n = E.s, E.n; suelta, corte, llega, t2 = .36, .84, .98, 2.35; ini = Vector((4.05, -.9, 1.05)); p1, _ = camino(1); r = golpe(t, suelta, .25); s.en(ESQ.x, ESQ.y, 0, 180); s.lleva('tenso' if t < suelta else 'arco'); apunta(s, 54 - 8 * r, 1. if t < suelta else .2); s.cara(enfado=.7)
     antorcha(E, t); lunar(E); foco(E.k1, (1.2, 2.2, .6), (4.7, -.9, 1.4), 260, (190, 210, 255), 1.4); foco(E.k2, (-.6, -3.4, -HO + 2.6), KID + Vector((0, 0, .8)), 70, (255, 206, 160), 1.6)
-    E.tiro(1, t, llega, ini, llega - suelta, 0); E.tiro(2, t, t2, ini, .30, 1); i1, i2 = golpe(t, llega, .4), golpe(t, t2, .4); ag = .5 * i1 + .6 * i2; mx = -en(t, llega + .1, llega + .3) * (1 - en(t, t2 - .1, t2 + .1)) + .5 * en(t, t2, t2 + .15)
-    n.en(*KID, 0); n.pose(braI=(150 * ag + 14, 20), braD=(150 * ag + 14, 20), cab=(-6 - 14 * en(t, t2, t2 + .2), mx * 32), alto=-1.6 * ag - 1.2, tor=(4, 0), musI=14 * ag, musD=-8 * ag); n.cara(susto=1, boca=.35 + .65 * max(i1, i2), pena=.6, mira=(mx, .5 * en(t, t2, t2 + .15)))
+    E.tiro(1, t, llega, ini, llega - suelta, 0); E.tiro(2, t, t2, ini, .30, 1); i1, i2 = golpe(t, llega, .4), golpe(t, t2, .4); ag = .5 * i1 + .6 * i2; mx = -en(t, llega + .1, llega + .3) * (1 - en(t, t2 - .1, t2 + .1)) + .5 * en(t, t2, t2 + .15) * (1 - en(t, d - .62, d - .45)); se = en(t, d - .62, d - .45)
+    n.en(*KID, 0); n.pose(braI=(150 * ag + 14, 20), braD=(150 * ag + 14, 20), cab=(-6 - 14 * en(t, t2, t2 + .2), mx * 32), alto=-1.6 * ag - 1.2, tor=(4, 0), musI=14 * ag, musD=-8 * ag); n.cara(susto=1 - .8 * se, boca=(.35 + .65 * max(i1, i2)) * (1 - se), pena=.6 * (1 - se), parp=.42 * se, mira=(mx, .5 * en(t, t2, t2 + .15) * (1 - se)))
     if t < corte:
         dr = (p1 - ini).normalized(); w = max(0, (t - suelta) / (corte - suelta)); q = me(2.15, 1.95, min(1, t / suelta)) if t < suelta else (p1 - ini).length * (corte - suelta) / (llega - suelta) * w + 1.45 * (1 - w) ** 1.5 + .5; c = ini + dr * q + Vector((-.16, .10, -.12)) * (1 - .5 * w); h = ini + Vector((.50, 0, .22)); E.mira(c + temblor(t, .05 * r + .05 * w), h, me(21, 13, su(w * 1.6)), -8 + 20 * w); E.fl[1].color = (.30, 0, 0, 1); foco(E.contra2, c + Vector((0, .5, .3)), ini, 26, (200, 215, 255), .6); E.luna.scale = (1.5,) * 3; E.astro(E.luna, 26, 70)
     else: q = t - corte; s_ = temblor(t, .10 * i1 + .10 * i2); E.mira(Vector((-1.34 - .10 * q, -.95 - .04 * q, -HO + 1.14)) + s_, KID + Vector((.1, .02, .93 + .05 * en(t, t2, t2 + .3))) + s_, 18.5, -3 + 2.4 * q)
@@ -111,7 +111,7 @@ def p03(E): base(E, 'noche', ('suelo', 'estrellas', 'luna', 'ant'), ('n',), (0,)
 def m03(E, t, d):
     """Salta y salta: la pared no se acaba nunca."""
     antorcha(E, t); lunar(E, .9); n = E.n; per = .72; u = (t % per) / per; h = max(0, 4 * u * (1 - u)) * .62 if u < 1 else 0; n.en(-3.3, .15 + .1 * math.sin(t * 3), -HO + h, 180); est = min(1, h / .3); n.pose(braI=(me(30, 176, est), 8), braD=(me(30, 172, est), 8), musI=16 * est, musD=-10 * est, cab=(-32, 0), alto=-1.6 * (1 - est)); n.cara(susto=.6, pena=.5)
-    foco(E.k1, (.6, 2.6, -HO + 2.4), (-3.4, .2, -HO + 1), 120, (255, 206, 160), 1.5); k = en(t, 0, d); E.mira((me(-1.05, -.55, k), me(1.35, .95, k), -HO + me(.35, .22, k)), (-3.4, .05, -HO + me(1.6, 4.9, k)), 11.5, me(4, -3, k)); E.astro(E.luna, 150, 64)
+    foco(E.k1, (.6, 2.6, -HO + 2.4), (-3.4, .2, -HO + 1), 120, (255, 206, 160), 1.5); k = en(t, 0, d); E.mira((me(-1.05, -.55, k), me(1.35, .95, k), -HO + me(.35, .22, k)), (-3.4, .05, -HO + me(1.5, 3.0, k)), 11.5, me(4, -3, k)); E.astro(E.luna, 150, 64)
 
 
 def p04(E): base(E, 'noche', ('suelo', 'estrellas', 'luna', 'nubes'), ('s',), range(4))
@@ -134,7 +134,7 @@ def _cara_nino(E, t, tiros):
 def p05(E): base(E, 'noche', ('suelo', 'estrellas', 'luna', 'ant'), ('n',), (0,))
 def m05(E, t, d):
     """De perfil: una junto a la oreja, otra por encima del casco."""
-    a, b = d * .20, d * .66; n, g, m = _cara_nino(E, t, [(1, a), (2, b)]); n.en(*KID, 22); n.pose(braI=(40 + 90 * g, 14), braD=(40 + 90 * g, 14), cab=(4 - 22 * en(t, b + .05, b + .2), 34 * m - 8), alto=-1.2 - 2.6 * en(t, b - .02, b + .08), tor=(4, 0)); n.cara(susto=.8 + .2 * g, boca=.3 + .6 * g, pena=.5, mira=(m, .6 * en(t, b, b + .2)))
+    a, b = d * .20, d * .66; n, g, m = _cara_nino(E, t, [(1, a), (2, b)]); n.en(*KID, 22); n.pose(braI=(40 + 90 * g, 14), braD=(40 + 90 * g, 14), cab=(4 - 22 * en(t, b + .05, b + .2), (12 if m < 0 else 30) * m - 8), alto=-1.2 - 2.6 * en(t, b - .02, b + .08), tor=(4, 0)); n.cara(susto=.8 + .2 * g, boca=.3 + .6 * g, pena=.5, mira=(m, .6 * en(t, b, b + .2)))
     foco(E.k2, (-.9, .2, -HO + 2.4), KID + Vector((0, 0, .8)), 90, (255, 206, 160), 1.5); s = temblor(t, .10 * g); k = t / d; E.mira(Vector((-1.75 - .15 * k, .95 - .15 * k, -HO + 1.05)) + s, Vector((-3.40, -1.10, -HO + 1.10 + .10 * en(t, b, b + .3))) + s, 21, me(4, -3, k))
 
 
@@ -142,7 +142,7 @@ def p06(E): base(E, 'noche', ('suelo', 'estrellas', 'luna', 'ant'), ('n',), rang
 def m06(E, t, d):
     """La tercera se va altisima: el nino la mira y luego nos mira."""
     b = d * .42; E.tiro(11, t, b, (4.2, -1.2, 1.05), .3, 0); antorcha(E, t); lunar(E, 1.1); g = golpe(t, b, .35); n = E.n; n.en(-.55, .55, -HO, -22); v = en(t, b, b + .2); w = en(t, d - .62, d - .42); mi = v * (1 - w); n.pose(braI=(8, 6), braD=(8, 6), cab=(me(-14, -30, mi) * (1 - w) + 2 * w, 82 * mi - 60 * w), tor=(-6 * mi, 0)); n.cara(susto=.4 * (1 - w), parp=.45 * w, boca=.25 * (1 - w))
-    foco(E.k1, (1.6, -1.8, -HO + 2.6), (-.5, .5, -HO + 1), 150, (255, 206, 160), 1.5); foco(E.k2, (-1.5, -.5, -5), camino(11)[0], 200, (170, 200, 255), 1.5); s = temblor(t, .05 * g); E.mira(Vector((-.15, -1.75, -HO + .75)) + s, Vector((-.35, 3., -HO + 3.55)) + s, 12.5, 0)
+    foco(E.k1, (1.6, -1.8, -HO + 2.6), (-.5, .5, -HO + 1), 150, (255, 206, 160), 1.5); foco(E.k2, (-1.5, -.5, -5), camino(11)[0], 200, (170, 200, 255), 1.5); s = temblor(t, .05 * g); E.mira(Vector((-.15, -1.75, -HO + .35)) + s, Vector((-.30, 3., -HO + 1.85)) + s, 12.5, 0)
 
 
 def p07(E): base(E, 'noche', ('suelo', 'estrellas', 'luna', 'nubes'), ('s',), (0, 1, 2, 3, 11))
@@ -157,19 +157,23 @@ def p08(E): base(E, 'noche', ('suelo', 'lava', 'estrellas', 'luna'), ('n',), ran
 def m08(E, t, d):
     """El suelo se raja y sube la lava."""
     a = d * .36; k = en(t, a, a + .5); ambiente(E, 'noche', 'lava', k); z = me(-.6, .34, en(t, a, d)); E.lava_en(z, t, k, k); g = golpe(t, a, .7); E.grieta.c.o.location = (0, 0, -HO); E.grieta.en(t - a); E.hunde.s.o.location = (0, 0, -HO + .1); E.hunde.en(E.cam, t - a)
-    antorcha(E, t, 1 - k); lunar(E, .8); n = E.n; su_ = en(t, a, a + .15); f = max(0, t - a - .15) * 15; av = en(t, a + .15, a + .95); n.en(me(-.8, -3.3, av), me(-.6, -1.1, av), -HO + max(0, .34 * en(t, d - .9, d)) + .28 * golpe(t, a, .5), me(-50, 170, en(t, a + .1, a + .35)) - 170 * en(t, a + .85, a + 1.1)); w = math.sin(f) * (1 if av < 1 else 0)
-    n.pose(musI=38 * w, musD=-38 * w, braI=(me(10, 130, su_) - 30 * w, 14), braD=(me(10, 130, su_) + 30 * w, 14), cab=(me(24, -8, su_), 0)); n.cara(susto=su_, boca=su_, pena=.4)
-    E.punto.data.energy = 260 * k; E.punto.data.color = lin((255, 120, 30)); E.punto.location = (.5, .5, -HO + 1.2); foco(E.k2, (-.2, -2.6, -HO + 3.2), (-1.9, -.8, -HO + .8), 170, (255, 206, 160), 1.5); s = temblor(t, .05 * en(t, .3, a) * (t < a) + .22 * g + .02 * k); q = t / d; E.mira(Vector((me(1.9, 1.5, q), me(1.9, 1.5, q), -HO + me(2.5, 3.1, q))) + s, Vector((-2.1, -.8, -HO + .75)) + s, 17, me(-3, 5, q))
+    antorcha(E, t, 1 - k); lunar(E, .8); n = E.n; su_ = en(t, a, a + .15); f = max(0, t - a - .15) * 15; av = en(t, a + .15, a + .95); n.en(me(-.8, -3.3, av), me(-.6, -1.1, av), -HO + max(0, .34 * en(t, d - .9, d)) + .28 * golpe(t, a, .5), me(38, 190, en(t, a + .1, a + .35)) - 150 * en(t, a + .85, a + 1.1)); w = math.sin(f) * (1 if av < 1 else 0)
+    n.pose(musI=38 * w, musD=-38 * w, braI=(me(10, 130, su_) - 30 * w, 14), braD=(me(10, 130, su_) + 30 * w, 14), cab=(me(16 + 12 * en(t, .3, .6), -8, su_), 0)); n.cara(susto=max(su_, .5 * en(t, .3, .6)), boca=su_, pena=.4, mira=(0, -.8 * (1 - su_)))
+    E.punto.data.energy = 260 * k + (1 - k) * 60 * en(t, .25, a) * (1 + .5 * math.sin(t * 23) * math.sin(t * 9)); E.punto.data.color = lin((255, 120, 30)); E.punto.location = (.5, .5, -HO + 1.2); foco(E.k2, (-.2, -2.6, -HO + 3.2), (-1.9, -.8, -HO + .8), 170, (255, 206, 160), 1.5); s = temblor(t, .05 * en(t, .3, a) * (t < a) + .22 * g + .02 * k); q = t / d; E.mira(Vector((me(1.9, 1.5, q), me(1.9, 1.5, q), -HO + me(2.5, 3.1, q))) + s, Vector((-2.1, -.8, -HO + .75)) + s, 17, me(-3, 5, q))
 
 
 def p09(E): base(E, 'lava', ('corte', 'lava', 'estrellas', 'luna', 'nubes'), ('s', 'n'), range(6))
 def m09(E, t, d):
-    """El pozo entero de lado: la lava sube y las flechas llueven."""
-    z = me(.35, .95, t / d); E.lava_en(z, t, 1., 1.); m = 11; c = (d - .30) / m; s = E.s; s.en(4.75, -.6, 0, 180); fase = (t % c) / c; s.lleva('tenso' if fase < .55 else 'arco'); apunta(s, 50 + 4 * math.sin(t * 9), 1 if fase < .55 else .3); s.cara(enfado=.9)
-    for i in range(m): E.tiro(6 + i, t, .14 + c * i, (4.05, -.6, 1.1), .20, i % 3)
+    """El nino chilla con la lava en los pies; corte al pozo entero: las flechas llueven."""
+    n, s = E.n, E.s; co = d * .33; w = math.sin(t * 26); z = me(.35, .95, t / d); E.lava_en(z, t, 1., 1.); m = 11; c = (d - co - .25) / (m - 3); T0 = [d * .10, d * .19, d * .28] + [co + .20 + c * i for i in range(m - 3)]
+    for i in range(m): E.tiro(6 + i, t, T0[i], (4.05, -.6, 1.1), .20, i % 3)
     for o in E.fl: o.color = (.10, 0, 0, 1)
-    foco(E.contra2, (-1.6, -4.2, -HO + z + 2.6), (-2.9, -1.6, -HO + z + .7), 130, (255, 214, 170), 1.); n = E.n; n.en(-2.9, -1.6, -HO + z - .02 + .25 * abs(math.sin(t * 11)), 0); w = math.sin(t * 23); n.pose(braI=(155 + 20 * w, 24), braD=(155 - 20 * w, 24), musI=12 * w, musD=-12 * w, cab=(-16, 0)); n.cara(susto=1, boca=1)
-    foco(E.k1, (2, -14, 2), (0, 0, -7), 2300, (150, 180, 255), 6); E.punto.data.energy = 600; E.punto.data.color = lin((255, 120, 30)); E.punto.location = (0, -1.5, -HO + z + 1.6); foco(E.k2, (1, -8, 5), (4.6, -.6, 1.2), 420, (170, 200, 255), 2.); q = t / d; E.mira(Vector((.35, me(-16.5, -15.2, q), me(-5.0, -5.4, q))) + temblor(t, .05), Vector((.62, 0, -5.45)), 19.5, 0); E.astro(E.luna, 78, 14)
+    E.punto.data.energy = 420; E.punto.data.color = lin((255, 120, 30)); g = max([golpe(t, q, .25) for q in T0[:3]] + [0]) if t < co else 0
+    n.pose(braI=(155 + 20 * w, 24), braD=(155 - 20 * w, 24), musI=14 * w, musD=-14 * w, cab=(-14 + 4 * w, 5 * w)); n.cara(susto=1, boca=1, pena=.7)
+    if t < co:
+        n.en(-3.2, -.4, -HO + z + .02 + .22 * abs(math.sin(t * 13)), 8); s.ver(False); s.lleva(''); E.punto.location = (-1.4, 1.2, -HO + z + .8); E.punto.data.energy = 130; foco(E.k2, (-.6, -2.2, -HO + z + 1.9), (-3.2, -.4, -HO + z + .8), 90, (255, 206, 160), 1.2); q = t / co; r = temblor(t, .05 + .08 * g); E.mira(Vector((me(-1.35, -1.75, q), me(-.75, -.60, q), -HO + z + .62)) + r, Vector((-3.2, -.36, -HO + z + 1.0)) + r, 17, me(-6, 5, q)); return
+    s.ver(True); s.en(4.75, -.6, 0, 180); fase = ((t - co) % c) / c; s.lleva('tenso' if fase < .55 else 'arco'); apunta(s, 50 + 4 * math.sin(t * 9), 1 if fase < .55 else .3); s.cara(enfado=.9); n.en(-2.9, -1.6, -HO + z - .02 + .25 * abs(math.sin(t * 11)), 0); E.estela = .34
+    E.punto.location = (0, -1.5, -HO + z + 1.6); foco(E.contra2, (-1.6, -4.2, -HO + z + 2.6), (-2.9, -1.6, -HO + z + .7), 130, (255, 214, 170), 1.); foco(E.k1, (2, -14, 2), (0, 0, -7), 2300, (150, 180, 255), 6); foco(E.k2, (1, -8, 5), (4.6, -.6, 1.2), 420, (170, 200, 255), 2.); q = (t - co) / (d - co); E.mira(Vector((me(.9, .3, q), me(-17.2, -14.0, q), me(-4.6, -5.4, q))) + temblor(t, .06), Vector((.62, 0, -5.45)), 19.5, me(3, -2, q)); E.astro(E.luna, 78, 14)
 
 
 def p10(E): base(E, 'lava', ('suelo', 'estrellas', 'luna', 'nubes'), ('s',), range(NF - 1))
@@ -186,7 +190,7 @@ def p11(E): base(E, 'lava', ('suelo', 'estrellas', 'luna', 'nubes'), ('s',), ran
 def m11(E, t, d):
     """Se arranca una costilla."""
     s = E.s; s.en(4.72, -.9, 0, 180); r = d * .60; a = en(t, 0, .3); ti = en(t, .3, r) ; b = sal((t - r) / .22) if t > r else 0; w = math.sin(t * 60) * .5 * ti * (b == 0); s.pose(braI=(20, 12), antI=(24, 0), braD=(me(40, 34, a) + 52 * b, me(6, -8, a) + 34 * b), antD=(me(50, 104, a) - 40 * b, 0, me(0, 62, a) * (1 - b)), cab=(me(34, 26, ti) - 34 * b + 2 * w, 8 * w), tor=(10 + 10 * ti - 22 * b, 3 * w), musI=(8, 3), musD=(-8, 3)); s.cara(enfado=.9 * ti * (b == 0), pena=.7 * b, parp=.75 * ti * (b == 0), susto=.4 * b); s.costilla.hide_render = b == 0; s.costilla.scale = (.78,) * 3; s.costilla.rotation_euler = (0, 0, 0)
-    _fondo_lava(E, t); g = golpe(t, r, .35); q = temblor(t, .015 * ti * (b == 0) + .09 * g); k = t / d; E.mira(Vector((me(2.95, 2.6, k), -.15, 1.05)) + q, Vector((4.72, -.90, 1.36)) + q, 19, me(-4, 2, k)); E.astro(E.luna, -30, 24)
+    _fondo_lava(E, t); g = golpe(t, r, .35); q = temblor(t, .015 * ti * (b == 0) + .09 * g); k = t / d; E.mira(Vector((me(2.95, 2.6, k), -.15, 1.05)) + q, Vector((4.72, -.90, 1.40)) + q, 17.5, me(-4, 2, k)); E.astro(E.luna, -30, 24)
 
 
 def p12(E): base(E, 'lava', ('suelo', 'lava', 'estrellas', 'luna'), ('s',), range(NF - 1))
@@ -217,7 +221,7 @@ def p15(E): base(E, 'lava', ('suelo', 'estrellas', 'luna', 'nubes'), ('s',), ran
 def m15(E, t, d):
     """Baja el arco y tiende la mano."""
     s = E.s; s.en(4.6, -2.2, 0, 180); a = en(t, .15, .6); s.lleva('arco'); s.pose(braI=(16, 8), antI=(16, 0), braD=(me(20, 80, a), 2), antD=(me(20, 6, a), 0), tor=(me(10, 30, a), 0), cab=(me(20, 8, a), 0, 8 * en(t, .7, 1.1)), musI=(24 * a, 3), panI=(-40 * a, 0), musD=(-14 * a, 3), panD=(-26 * a, 0), alto=-1.6 * a); s.cara(pena=.8, susto=.2, parp=float(abs(t - d * .62) < .07))
-    foco(E.k1, (2.4, -2.2, -1.6), (4.6, -2.2, 1.5), 190 * (1 + .12 * math.sin(t * 9)), (255, 128, 44), 2.4); foco(E.k2, (2.8, 1.2, 3.8), (4.6, -2.2, 1.5), 420, (150, 190, 255), 1.6); k = t / d; E.mira((me(2.05, 2.2, k), me(-1.55, -1.7, k), me(.25, .35, k)), (4.6, -2.15, 1.22), 15.5, 0); E.astro(E.luna, -26, 38)
+    foco(E.k1, (2.4, -2.2, -1.6), (4.6, -2.2, 1.5), 190 * (1 + .12 * math.sin(t * 9)), (255, 128, 44), 2.4); foco(E.k2, (2.8, 1.2, 3.8), (4.6, -2.2, 1.5), 420, (150, 190, 255), 1.6); k = t / d; E.mira((me(2.35, 2.55, k), me(.35, .15, k), me(.55, .7, k)), (4.25, -2.1, 1.12), 17, 0); E.astro(E.luna, -66, 30)
 
 
 def _sube(E, t, ini, vel, z):
@@ -233,7 +237,7 @@ def m16(E, t, d):
     """Sube con la lava detras."""
     z = me(1.75, 8.6, (t / d) ** 1.05); p = _sube(E, t, 3., 18 / d, z); E.lava_en(z, t, 1., 1.)
     E.punto.data.energy = 420; E.punto.data.color = lin((255, 122, 32)); E.punto.location = (0, -1, -HO + z + 1.2); foco(E.k1, (p.x * .3, -8, p.z + 3), p, 330, (190, 210, 255), 2); foco(E.k2, (p.x * .3, -1.5, p.z + 5), p, 160, (170, 200, 255), 2); lunar(E, 1.)
-    E.mira(Vector((p.x * .25, min(p.y - 4.4, -1.6), p.z + .9)) + temblor(t, .035), Vector((p.x * .8, p.y, p.z + .45)), 18, 4 * math.sin(t * 1.3))
+    E.mira(Vector((p.x * .25, min(p.y - 3.8, -1.2), p.z + .85)) + temblor(t, .035), Vector((p.x * .8, p.y, p.z + .45)), 18, 4 * math.sin(t * 1.3))
 
 
 def p17(E): base(E, 'lava', ('suelo', 'lava', 'estrellas', 'luna'), ('n', 's'), range(NF))

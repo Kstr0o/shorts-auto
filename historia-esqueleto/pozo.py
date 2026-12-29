@@ -161,7 +161,7 @@ class Pozo(mundo.Escena):
         # trozos de piedra que saltan en cada flechazo: velocidad hacia +X, se gira con la pared
         E.lasca = [fx.Estallido('lasca%d' % j, ['stone', 'cobblestone'] * 9, a(11 + j, 18, (0, -.12, -.12), (.05, .12, .12)), a(14 + j, 18, (.8, -1.7, -.4), (3., 1.7, 2.6)), a(17 + j, 18, .04, .12), 21 + j, 11., True) for j in range(3)]
         E.crit = [fx.Sprites('crit%d' % j, ['critical_hit'], 12, (255, 244, 214), 1.6) for j in range(3)]; E.cD = a(31, 12, (-.09, -.09, -.09), (.09, .09, .09))       # estela de las flechas muy tensadas, la del juego
-        E.terron = fx.Estallido('terron', ['dirt', 'grass_block', 'dirt'] * 8, a(24, 24, (-1.6, -1.6, -.6), (1.6, 1.6, .4)), a(25, 24, (-.8, -.8, -2), (.8, .8, .5)), a(26, 24, .25, .8), 27, 11.)
+        E.estela = .16; E.terron = fx.Estallido('terron', ['dirt', 'grass_block', 'dirt'] * 8, a(24, 24, (-1.6, -1.6, -.6), (1.6, 1.6, .4)), a(25, 24, (-.8, -.8, -2), (.8, .8, .5)), a(26, 24, .25, .8), 27, 11.)
         E.grieta = fx.Estallido('grieta', ['cobblestone', 'stone'] * 14, a(28, 28, (-3, -3, 0), (3, 3, .1)), a(29, 28, (-1.6, -1.6, 2.5), (1.6, 1.6, 6.5)), a(30, 28, .12, .42), 31, 13.)
         f = Mundo(); f.pon(0, 0, 0, 'torch'); E.ant = f.malla('antorcha'); E.ant.location = (-3.1, .55, -HO); E.lant = luz('lant', 'POINT', 0, lin((255, 164, 84)), .12); f = Mundo(); f.pon(0, 0, 0, 'cobbled_deepslate'); E.isla = f.malla('isla')
         E.k1 = luz('k1', 'AREA', 0, (1, 1, 1), 2); E.k2 = luz('k2', 'AREA', 0, (1, 1, 1), 4); E.contra2 = luz('contra2', 'AREA', 0, (1, 1, 1), 1); E.k3 = luz('k3', 'AREA', 0, (1, 1, 1), 5); E.punto = luz('punto', 'POINT', 0, (1, 1, 1), .3)
@@ -186,7 +186,7 @@ class Pozo(mundo.Escena):
             pos = a.lerp(fin, u) + Vector((0, 0, 1.1 * u * (1 - u) * .6)); E.orienta(ob, pos, (fin - a) + Vector((0, 0, (1 - 2 * u) * .8)))
             if hu: ob.rotation_euler.rotate_axis('Y', u * 14)
         elif u >= 1: E.clava(k, math.sin(q * 95) * math.exp(-q * 9), ob)
-        e = u - np.arange(12) * .05 - .06; v = np.clip(1 - np.maximum(0, t - (t0 - dur) - np.maximum(e, 0) * dur * 0 - dur * (1 - np.arange(12) * .05)) / .3, 0, 1) if u >= 1 else np.ones(12); ee = np.clip(e if u < 1 else 1 - np.arange(12) * .05 - .06, 0, 1)[:, None]; P = np.array(a) * (1 - ee) + np.array(fin) * ee + E.cD * (1 + 2 * (1 - v))[:, None]; P[:, 2] += (.66 * ee * (1 - ee))[:, 0]; E.crit[j].pon(E.cam, P, np.where((e > 0) & (0 <= u), .16 * v, 0), np.zeros(12, int))
+        e = u - np.arange(12) * .05 - .06; v = np.clip(1 - np.maximum(0, t - (t0 - dur) - np.maximum(e, 0) * dur * 0 - dur * (1 - np.arange(12) * .05)) / .3, 0, 1) if u >= 1 else np.ones(12); ee = np.clip(e if u < 1 else 1 - np.arange(12) * .05 - .06, 0, 1)[:, None]; P = np.array(a) * (1 - ee) + np.array(fin) * ee + E.cD * (1 + 2 * (1 - v))[:, None]; P[:, 2] += (.66 * ee * (1 - ee))[:, 0]; E.crit[j].pon(E.cam, P, np.where((e > 0) & (0 <= u), E.estela * v, 0), np.zeros(12, int))
         L = E.lasca[j]; L.c.o.location = p + n * .03; L.c.o.rotation_euler = (0, 0, math.atan2(n.y, n.x)); L.en(q)
 
     # ---------- lava ----------
@@ -194,5 +194,6 @@ class Pozo(mundo.Escena):
         """Superficie de la lava a la altura z sobre el fondo, con gotas que saltan y chispas que suben."""
         E.lava.hide_render = z is None
         if z is None: return
-        zz = -HO + z; E.lava.location.z = zz; E.lavat.en(t); c = 1.5; q = ((t / c + E.gF) % 1) * c; al = E.gV * q - 7. * q * q; P = np.concatenate([E.gP + E.gL * q[:, None], (zz + al)[:, None]], 1); viv = (al > 0) & (E.gF < gotas); E.gotas.pon(E.cam, P, np.where(viv, .26 * (1 - q / c * .6), 0), np.zeros(46, int))
-        h = (E.bP[:, 2] + E.bV * t) % 9; P = np.stack([E.bP[:, 0] + .25 * np.sin(t * 2 + E.bP[:, 2] * 5), E.bP[:, 1] + .25 * np.cos(t * 1.7 + E.bP[:, 2] * 3), zz + h], 1); E.brasas.pon(E.cam, P, np.where(np.arange(60) < 60 * brasas, .13 * np.clip(1 - h / 9, 0, 1), 0), np.zeros(60, int))
+        lejos = lambda P: np.clip((np.linalg.norm(P - np.array(E.cam.location), axis=1) - 1.3) / 1.2, 0, 1)       # las de delante de la camara no se pintan
+        zz = -HO + z; E.lava.location.z = zz; E.lavat.en(t); c = 1.5; q = ((t / c + E.gF) % 1) * c; al = E.gV * q - 7. * q * q; P = np.concatenate([E.gP + E.gL * q[:, None], (zz + al)[:, None]], 1); viv = (al > 0) & (E.gF < gotas); E.gotas.pon(E.cam, P, np.where(viv, .26 * (1 - q / c * .6), 0) * lejos(P), np.zeros(46, int))
+        h = (E.bP[:, 2] + E.bV * t) % 9; P = np.stack([E.bP[:, 0] + .25 * np.sin(t * 2 + E.bP[:, 2] * 5), E.bP[:, 1] + .25 * np.cos(t * 1.7 + E.bP[:, 2] * 3), zz + h], 1); E.brasas.pon(E.cam, P, np.where(np.arange(60) < 60 * brasas, .13 * np.clip(1 - h / 9, 0, 1), 0) * lejos(P), np.zeros(60, int))
