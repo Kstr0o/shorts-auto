@@ -12,7 +12,7 @@ for p in $2; do n=0
     "$BL" -b --factory-startup -P render.py -- --salida "$W/clips" --muestras $1 --gpu --voz "$W/voz/tiempos.json" --clip "$FF" --planos $p </dev/null 2>&1 | grep --line-buffered -E "^p[0-9]+ |^clip|^FIN|^escena|rror|Traceback|disco" >> $L &
     b=$!; while kill -0 $b 2>/dev/null; do sleep 10; if para; then echo "CORTO $p $(date +%H:%M)" >> $L
       # solo se cierra el Blender lanzado aqui: se reconoce por su carpeta y su plano
-      powershell.exe -NoProfile -c "Get-CimInstance Win32_Process -Filter \"Name='blender.exe'\" | ? { \$_.CommandLine -like '*short-golem/clips*' -and \$_.CommandLine -like '*--planos $p*' } | % { Stop-Process -Id \$_.ProcessId -Force }"; n=$((n-1)); fi; done; wait $b
+      powershell.exe -NoProfile -c "Get-CimInstance Win32_Process -Filter \"Name='blender.exe'\" | ? { \$_.CommandLine -like '*$(basename "$W")/clips*' -and \$_.CommandLine -like '*--planos $p*' } | % { Stop-Process -Id \$_.ProcessId -Force }"; n=$((n-1)); fi; done; wait $b
     echo "$(date +%H:%M:%S) $p $([ -f clips/$p.mp4 ] && echo bien || echo sin clip)" >> $L; sleep 2
   done
 done
