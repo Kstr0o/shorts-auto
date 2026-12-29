@@ -12,26 +12,37 @@ Suscriptores: 30. Videos: 113.
 
 ### Donde se va la gente (retencion por segundo, videos con 100 vistas o mas)
 Pierde en el gancho = % del publico inicial que se va en los 3 primeros segundos (Short) o 30 (largo); en Shorts, por debajo de 25 va bien. Caida = el momento con la bajada mas brusca y lo que sonaba ahi (aprox., por palabras de cada escena). vs parecidos: 0,5 = igual que videos de la misma duracion en YouTube; mas es mejor.
+Fuga = en que parte cae esa bajada: inicio (3 primeros segundos), segunda frase (hasta el 10), mitad o final (ultimos 3,5 s). En el siguiente guion se arregla una sola: la que mas se repite en los ultimos.
 
-| video | dur | pierde en el gancho | mayor caida | final | vs parecidos | formula |
-|---|---|---|---|---|---|---|
-| Everyone on Earth froze. Except you. (Part 2) 🧊 | 38 s | 17.2% | -6.7% en el seg 37 (escena 11: So how long has he been waiting? Part 3.) | 22.0% | 0.31 | reloj |
-| You Wake Up in a Stranger's Body and Call Your Own | 24 s | 16.8% | -3.4% en el seg 4 | 31.9% | 0.57 | a-ti (titulo) |
-| Every screen on Earth shows a countdown. Except yo | 21 s | 16.3% | -3.3% en el seg 7 (escena 4: You climb down the fire escape. The street is silent.) | 27.0% | 0.53 | a-ti |
-| Every screen on Earth shows a countdown. Except yo | 22 s | 15.8% | -3.5% en el seg 4 (escena 2: You hide in an old cinema. The only building in the city with no screens.) | 36.9% | 0.66 | sin-formula |
-| Every screen on Earth shows a countdown. Except yo | 33 s | 15.5% | -4.2% en el seg 1 (escena 1: At three oh seven a.m., every screen on Earth turns red.) | 38.1% | 0.61 | sin-formula |
-| I Woke Up as a Bus Driver. The Old Man Knew It Was | 24 s | 13.3% | -3.2% en el seg 5 | 25.6% | 0.5 | sin-formula (titulo) |
-| I Walked 3 Hours to My Mom's Party. I Was Already  | 24 s | 9.8% | -2.5% en el seg 8 (escena 2: You skipped the bus that skips days. You walked, in the rain, for her midnight cake.) | 26.9% | 0.53 | a-ti |
-| I Woke Up in My Own Body. Then My Sister Didn't 💬 | 22 s | 9.7% | -2.9% en el seg 7 | 24.1% | 0.49 | sin-formula (titulo) |
-| The 3 rules of the 3:07 AM loop ⏰ | 33 s | 9.6% | -3.8% en el seg 6 | 26.0% | 0.52 | sin-formula (titulo) |
-| Día 5 de 100 para ser millonario: REPARTIDOR sin m | 37 s | 4.3% | -4.7% en el seg 5 (escena 1: Día 5. Toni lleva dos horas andando con una pizza que tenía que llegar en veinte minutos.) | 30.8% | 0.62 | reloj |
-| My Dad Hasn't Said My Name in 12 Years. He Said It | 25 s | 4.1% | -2.9% en el seg 6 (escena 2: On the bridge at sunrise he opens his mouth to say it, and stops. Twelve years of habit.) | 34.4% | 0.54 | a-ti |
-| Apagón en el centro comercial con 2.000 personas ( | 37 s | 3.7% | -5.4% en el seg 4 (escena 2: Cuando se va la luz, el generador arranca solo en treinta segundos. Hoy no ha arrancado.) | 42.2% | 0.6 | sin-formula |
-| Día 7 de 100 para ser millonario: vende la TELE 📺  | 39 s | 3.5% | -7.5% en el seg 38 (escena 8: ¿Qué negocio prueba mañana? Coméntalo, y Toni lo hace.) | 13.5% | 0.5 | reloj |
-| The Whole City Fell Asleep at Noon. You Have 7 Day | 128 s | 1.5% | -7.9% en el seg 8 | 20.4% | 0.64 | dato (titulo) |
-| Apagón en el centro comercial con 2.000 personas ( | 40 s | 1.1% | -10.6% en el seg 4 (escena 1: Quedan cuarenta y ocho minutos de luces verdes. Marta se queda en la puerta. Tú subes.) | 14.9% | 0.58 | reloj |
+| video | publicado | dur | fuga | pierde en el gancho | mayor caida | final | vs parecidos | formula |
+|---|---|---|---|---|---|---|---|---|
+| Everyone on Earth froze. Except you. (Part 2) 🧊 | 2026-11-17 | 38 s | final | 17.2% | -6.7% en el seg 37 (escena 11: So how long has he been waiting? Part 3.) | 22.0% | 0.31 | reloj |
+| Every screen on Earth shows a countdown. Except yo | 2026-11-20 | 21 s | segunda frase | 16.3% | -3.3% en el seg 7 (escena 4: You climb down the fire escape. The street is silent.) | 27.0% | 0.53 | a-ti |
+| Every screen on Earth shows a countdown. Except yo | 2026-11-21 | 22 s | segunda frase | 15.8% | -3.5% en el seg 4 (escena 2: You hide in an old cinema. The only building in the city with no screens.) | 36.9% | 0.66 | sin-formula |
+| I Woke Up as a Bus Driver. The Old Man Knew It Was | 2026-12-07 | 24 s | segunda frase | 13.3% | -3.2% en el seg 5 | 25.6% | 0.5 | sin-formula (titulo) |
+| I Can Call Myself at 15 for One Minute a Night ☎️ | 2026-12-25 | 18 s | segunda frase | 13.3% | -3.5% en el seg 4 | 30.5% | 0.56 | sin-formula (titulo) |
+| I Walked 3 Hours to My Mom's Party. I Was Already  | 2026-11-29 | 24 s | segunda frase | 9.8% | -2.5% en el seg 8 (escena 2: You skipped the bus that skips days. You walked, in the rain, for her midnight cake.) | 26.9% | 0.53 | a-ti |
+| I Woke Up in My Own Body. Then My Sister Didn't 💬 | 2026-12-10 | 22 s | segunda frase | 9.7% | -2.9% en el seg 7 | 24.1% | 0.49 | sin-formula (titulo) |
+| The 3 rules of the 3:07 AM loop ⏰ | 2026-11-20 | 33 s | segunda frase | 9.6% | -3.8% en el seg 6 | 26.0% | 0.52 | sin-formula (titulo) |
+| I Walked Down the Hospital Hall and Found My Own B | 2026-12-08 | 23 s | segunda frase | 8.3% | -6.3% en el seg 6 | 16.7% | 0.23 | sin-formula (titulo) |
+| She Has a Penthouse. She Stole My Life With $41 in | 2026-12-07 | 24 s | segunda frase | 6.7% | -6.7% en el seg 8 | 30.0% | 0.6 | sin-formula (titulo) |
+| When I Wake Up in Their Bodies, They Wake Up in Mi | 2026-12-09 | 22 s | segunda frase | 6.6% | -4.6% en el seg 5 | 21.7% | 0.5 | sin-formula (titulo) |
+| She Asked Me One Question: Did She Let You Go Too? | 2026-12-06 | 25 s | segunda frase | 5.4% | -9.5% en el seg 5 | 10.8% | 0.29 | sin-formula (titulo) |
+| Día 5 de 100 para ser millonario: REPARTIDOR sin m | 2026-11-22 | 37 s | segunda frase | 4.3% | -4.7% en el seg 5 (escena 1: Día 5. Toni lleva dos horas andando con una pizza que tenía que llegar en veinte minutos.) | 30.8% | 0.62 | reloj |
+| My Dad Hasn't Said My Name in 12 Years. He Said It | 2026-12-03 | 25 s | segunda frase | 4.1% | -2.9% en el seg 6 (escena 2: On the bridge at sunrise he opens his mouth to say it, and stops. Twelve years of habit.) | 34.4% | 0.54 | a-ti |
+| Apagón en el centro comercial con 2.000 personas ( | 2026-11-16 | 37 s | segunda frase | 3.7% | -5.4% en el seg 4 (escena 2: Cuando se va la luz, el generador arranca solo en treinta segundos. Hoy no ha arrancado.) | 42.2% | 0.6 | sin-formula |
+| Día 7 de 100 para ser millonario: vende la TELE 📺  | 2026-11-24 | 39 s | final | 3.5% | -7.5% en el seg 38 (escena 8: ¿Qué negocio prueba mañana? Coméntalo, y Toni lo hace.) | 13.5% | 0.5 | reloj |
+| Everyone Has a Countdown Over Their Head. Yours Hi | 2026-12-20 | 112 s | segunda frase | 3.2% | -10.8% en el seg 7 | 9.7% | 0.2 | reloj (titulo) |
+| Six People Got Off the Bus. The Seventh Went Back  | 2026-12-09 | 26 s | segunda frase | 2.4% | -7.3% en el seg 5 | 6.1% | 0.24 | sin-formula (titulo) |
+| Everyone Has a Countdown Over Their Head. Yours Hi | 2026-12-19 | 107 s | segunda frase | 2.2% | -9.3% en el seg 6 | 21.0% | 0.67 | reloj (titulo) |
+| You Swap Bodies With Whoever Touches You Last Befo | 2026-12-12 | 113 s | segunda frase | 1.8% | -17.9% en el seg 6 | 7.1% | 0.5 | a-ti (titulo) |
+| The Whole City Fell Asleep at Noon. You Have 7 Day | 2026-12-20 | 128 s | segunda frase | 1.5% | -7.9% en el seg 8 | 20.4% | 0.64 | dato (titulo) |
+| Every Note Said Don't Trust the Next One. She Wrot | 2026-12-10 | 24 s | segunda frase | 0.0% | -11.1% en el seg 5 | 5.6% | 0.25 | aviso (titulo) |
 
-Por formula de gancho (menos perdida = mejor; con pocas muestras es solo una pista): dato: 1 videos, pierde 1.5% en el gancho, 44.6% visto; reloj: 4 videos, pierde 6.5% en el gancho, 55.5% visto; sin-formula: 6 videos, pierde 11.3% en el gancho, 75.4% visto; a-ti: 4 videos, pierde 11.8% en el gancho, 76.5% visto
+Fuga de los ultimos 10 con curva: segunda frase 10
+
+Por formula de gancho (menos perdida = mejor; con pocas muestras es solo una pista): aviso: 1 videos, pierde 0.0% en el gancho, 47.5% visto; dato: 1 videos, pierde 1.5% en el gancho, 44.6% visto; reloj: 5 videos, pierde 6.1% en el gancho, 53.1% visto; a-ti: 4 videos, pierde 8.0% en el gancho, 63.6% visto; sin-formula: 11 videos, pierde 8.6% en el gancho, 64.6% visto
+No se pudo leer la curva de 3 videos: <HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-29&metrics=audience
 
 % visto medio (ponderado por vistas): 64%. Objetivo Shorts: 80% o mas (lo ideal, mas de 100% = lo ven otra vez). Por debajo: 93 de 102 videos (marcados con *).
 Se quedaron viendo (engagedViews / vistas, como en Studio): 44% de media ponderada. Objetivo: 75% o mas. Por video, "se quedan X%" al final de cada linea de abajo.
@@ -142,7 +153,7 @@ Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados, i
 
 Moderacion: 0 videos con restriccion de edad, rechazo o bloqueo
 
-Programados: 2 (del 2026-12-29T18:00 al 2026-12-30T11:00 UTC)
+Programados: 1 (del 2026-12-30T11:00 al 2026-12-30T11:00 UTC)
 Comentarios de primer nivel: 2, sin responder: 1
 
 Comentarios nuevos: 0
@@ -159,33 +170,46 @@ Suscriptores: 17. Videos: 88.
 
 ### Donde se va la gente (retencion por segundo, videos con 100 vistas o mas)
 Pierde en el gancho = % del publico inicial que se va en los 3 primeros segundos (Short) o 30 (largo); en Shorts, por debajo de 25 va bien. Caida = el momento con la bajada mas brusca y lo que sonaba ahi (aprox., por palabras de cada escena). vs parecidos: 0,5 = igual que videos de la misma duracion en YouTube; mas es mejor.
+Fuga = en que parte cae esa bajada: inicio (3 primeros segundos), segunda frase (hasta el 10), mitad o final (ultimos 3,5 s). En el siguiente guion se arregla una sola: la que mas se repite en los ultimos.
 
-| video | dur | pierde en el gancho | mayor caida | final | vs parecidos | formula |
-|---|---|---|---|---|---|---|
-| When you have $4 and they say "let's split it even | 29 s | 14.1% | -4.5% en el seg 28 (escena 12: Follow. If you've ever been this broke.) | 31.9% | 0.44 | sin-formula |
-| Day 48 of 100 to become a millionaire: waking peop | 25 s | 11.5% | -3.8% en el seg 5 (escena 1: Day 48. Toni starts a wake-up service. With a trumpet. He can't play the trumpet.) | 21.1% | 0.38 | reloj |
-| Day 36 of 100 to become a millionaire: paid to CLA | 31 s | 10.7% | -5.9% en el seg 5 (escena 1: Day 36. Toni rents himself out as an audience. One man. Guaranteed applause.) | 24.0% | 0.62 | reloj |
-| Blackout at the mall with 2,000 people (Part 1) 🔦  | 31 s | 9.7% | -6.4% en el seg 30 (escena 8: Do you go down or stay? Follow for part two.) | 31.9% | 0.47 | sin-formula |
-| Day 37 of 100 to become a millionaire: a MYSTERY B | 34 s | 9.1% | -6.2% en el seg 33 (escena 7: He owes 67 now. His drawer is empty. Mystery solved.) | 20.9% | 0.61 | reloj |
-| Day 77 of 100 to become a millionaire: a GIFT RETU | 34 s | 8.6% | -4.4% en el seg 7 (escena 1: You're returning an ugly sweater. And the lady who bought it is right behind you. That's T) | 23.7% | 0.58 | reloj |
-| Day 39 of 100 to become a millionaire: a PLANT BAB | 30 s | 8.3% | -5.9% en el seg 4 (escena 2: Four neighbors on vacation. Three dollars a plant. Twelve dollars.) | 25.3% | 0.59 | reloj |
-| Day 38 of 100 to become a millionaire: a FORTUNE T | 31 s | 7.8% | -5.7% en el seg 5 (escena 2: The paper says: good things are coming. He reads it to everyone.) | 23.6% | 0.57 | reloj |
-| Day 2 of 100 to become a millionaire: selling a CO | 41 s | 6.3% | -5.4% en el seg 40 (escena 10: 98 days left. What business should he try tomorrow? Comment it, and Toni will do it.) | 12.4% | 0.36 | reloj |
-| Day 20 of 100 to become a millionaire: his SNORES  | 35 s | 6.2% | -6.7% en el seg 4 (escena 2: He owes 128 dollars. Last night he recorded himself sleeping. Now it's sleep ASMR.) | 18.1% | 0.45 | reloj |
-| Day 63 of 100 to become a millionaire: a DOG WALKE | 25 s | 5.3% | -4.4% en el seg 4 (escena 2: Problem: he only has one leash. So he ties them all to it.) | 27.3% | 0.55 | reloj |
-| Day 7 of 100 to become a millionaire: selling the  | 35 s | 4.7% | -4.5% en el seg 34 (escena 8: What business should he try tomorrow? Comment it, and Toni will do it.) | 18.1% | 0.39 | reloj |
-| Day 28 of 100 to become a millionaire: a CLOWN who | 34 s | 4.4% | -6.3% en el seg 5 (escena 2: He owes 97. Today he's a birthday clown. Fifty dollars a party.) | 14.9% | 0.49 | reloj |
-| Day 1 of 100 to become a millionaire: selling AIR  | 41 s | 4.1% | -4.3% en el seg 39 (escena 11: 99 days left. What business should he try tomorrow? Comment it, and Toni will do it.) | 17.4% | 0.45 | sin-formula |
-| Day 12 of 100 to become a millionaire: DOG WALKING | 46 s | 3.2% | -6.6% en el seg 5 | 23.7% | 0.57 | reloj (titulo) |
+| video | publicado | dur | fuga | pierde en el gancho | mayor caida | final | vs parecidos | formula |
+|---|---|---|---|---|---|---|---|---|
+| When you have $4 and they say "let's split it even | 2026-11-12 | 29 s | final | 14.1% | -4.5% en el seg 28 (escena 12: Follow. If you've ever been this broke.) | 31.9% | 0.44 | sin-formula |
+| Day 56 of 100 to become a millionaire: paid to BRE | 2026-12-14 | 32 s | segunda frase | 12.5% | -5.0% en el seg 5 (escena 1: Day 56. Toni sells breakups by text. Five dollars. You don't even have to type.) | 21.3% | 0.32 | reloj |
+| Day 48 of 100 to become a millionaire: waking peop | 2026-12-17 | 25 s | segunda frase | 11.5% | -3.8% en el seg 5 (escena 1: Day 48. Toni starts a wake-up service. With a trumpet. He can't play the trumpet.) | 21.1% | 0.38 | reloj |
+| Day 68 of 100 to become a millionaire: a GINGERBRE | 2026-12-21 | 25 s | segunda frase | 11.3% | -7.0% en el seg 5 (escena 2: First order. A two story house with a chimney.) | 23.9% | 0.51 | reloj |
+| Day 36 of 100 to become a millionaire: paid to CLA | 2026-12-04 | 31 s | segunda frase | 10.7% | -5.9% en el seg 5 (escena 1: Day 36. Toni rents himself out as an audience. One man. Guaranteed applause.) | 24.0% | 0.62 | reloj |
+| Day 76 of 100 to become a millionaire: a RESTAURAN | 2026-12-25 | 36 s | segunda frase | 9.9% | -8.0% en el seg 5 (escena 1: Your customer hates the food. And you didn't even cook it. That's Toni, day 76. His restau) | 18.9% | 0.46 | reloj |
+| Blackout at the mall with 2,000 people (Part 1) 🔦  | 2026-11-14 | 31 s | final | 9.7% | -6.4% en el seg 30 (escena 8: Do you go down or stay? Follow for part two.) | 31.9% | 0.47 | sin-formula |
+| Day 71 of 100 to become a millionaire: a WEDDING D | 2026-12-23 | 26 s | segunda frase | 9.4% | -7.3% en el seg 4 (escena 1: Day 71. A winter wedding hires a DJ. Forty dollars. Toni has one song.) | 22.9% | 0.47 | reloj |
+| Day 64 of 100 to become a millionaire: selling SNO | 2026-12-19 | 24 s | segunda frase | 9.4% | -4.7% en el seg 6 (escena 2: People in warm countries order it online. Six jars sold.) | 29.2% | 0.57 | reloj |
+| Day 37 of 100 to become a millionaire: a MYSTERY B | 2026-12-05 | 34 s | final | 9.1% | -6.2% en el seg 33 (escena 7: He owes 67 now. His drawer is empty. Mystery solved.) | 20.9% | 0.61 | reloj |
+| Day 58 of 100 to become a millionaire: a professio | 2026-12-15 | 27 s | segunda frase | 8.8% | -5.9% en el seg 5 (escena 2: The pizza place. The bus company. The guy with the loud trumpet.) | 28.4% | 0.59 | reloj |
+| Day 77 of 100 to become a millionaire: a GIFT RETU | 2026-12-26 | 34 s | segunda frase | 8.6% | -4.4% en el seg 7 (escena 1: You're returning an ugly sweater. And the lady who bought it is right behind you. That's T) | 23.7% | 0.58 | reloj |
+| Day 39 of 100 to become a millionaire: a PLANT BAB | 2026-12-06 | 30 s | segunda frase | 8.3% | -5.9% en el seg 4 (escena 2: Four neighbors on vacation. Three dollars a plant. Twelve dollars.) | 25.3% | 0.59 | reloj |
+| Day 38 of 100 to become a millionaire: a FORTUNE T | 2026-12-05 | 31 s | segunda frase | 7.8% | -5.7% en el seg 5 (escena 2: The paper says: good things are coming. He reads it to everyone.) | 23.6% | 0.57 | reloj |
+| Day 73 of 100 to become a millionaire: a MALL ELF  | 2026-12-24 | 30 s | segunda frase | 7.5% | -5.0% en el seg 4 (escena 1: Day 73. The mall hires Toni as Santa's elf. Twenty dollars. He has a cold.) | 24.4% | 0.6 | reloj |
+| Day 60 of 100 to become a millionaire: TASTE TESTE | 2026-12-16 | 27 s | segunda frase | 7.0% | -10.5% en el seg 5 (escena 1: Day 60. The bakery remembers his radio. They hire him. Taste tester. Ten dollars.) | 15.8% | 0.25 | reloj |
+| Day 2 of 100 to become a millionaire: selling a CO | 2026-11-13 | 41 s | final | 6.3% | -5.4% en el seg 40 (escena 10: 98 days left. What business should he try tomorrow? Comment it, and Toni will do it.) | 12.4% | 0.36 | reloj |
+| Day 20 of 100 to become a millionaire: his SNORES  | 2026-11-26 | 35 s | segunda frase | 6.2% | -6.7% en el seg 4 (escena 2: He owes 128 dollars. Last night he recorded himself sleeping. Now it's sleep ASMR.) | 18.1% | 0.45 | reloj |
+| Day 63 of 100 to become a millionaire: a DOG WALKE | 2026-12-19 | 25 s | segunda frase | 5.3% | -4.4% en el seg 4 (escena 2: Problem: he only has one leash. So he ties them all to it.) | 27.3% | 0.55 | reloj |
+| Day 72 of 100 to become a millionaire: wrapping CA | 2026-12-23 | 30 s | segunda frase | 5.2% | -6.6% en el seg 4 (escena 1: Day 72. Toni is finally up thirty eight. A man pays thirty to wrap a car as a gift.) | 14.6% | 0.52 | reloj |
+| Day 7 of 100 to become a millionaire: selling the  | 2026-11-18 | 35 s | final | 4.7% | -4.5% en el seg 34 (escena 8: What business should he try tomorrow? Comment it, and Toni will do it.) | 18.1% | 0.39 | reloj |
+| Day 28 of 100 to become a millionaire: a CLOWN who | 2026-11-30 | 34 s | segunda frase | 4.4% | -6.3% en el seg 5 (escena 2: He owes 97. Today he's a birthday clown. Fifty dollars a party.) | 14.9% | 0.49 | reloj |
+| Day 1 of 100 to become a millionaire: selling AIR  | 2026-11-13 | 41 s | final | 4.1% | -4.3% en el seg 39 (escena 11: 99 days left. What business should he try tomorrow? Comment it, and Toni will do it.) | 17.4% | 0.45 | sin-formula |
+| Day 12 of 100 to become a millionaire: DOG WALKING | 2026-11-22 | 46 s | segunda frase | 3.2% | -6.6% en el seg 5 | 23.7% | 0.57 | reloj (titulo) |
 
-Por formula de gancho (menos perdida = mejor; con pocas muestras es solo una pista): reloj: 12 videos, pierde 7.2% en el gancho, 58.9% visto; sin-formula: 3 videos, pierde 9.3% en el gancho, 71.5% visto
+Fuga de los ultimos 10 con curva: segunda frase 10
+
+Por formula de gancho (menos perdida = mejor; con pocas muestras es solo una pista): reloj: 21 videos, pierde 8.0% en el gancho, 58.3% visto; sin-formula: 3 videos, pierde 9.3% en el gancho, 71.5% visto
+No se pudo leer la curva de 1 videos: <HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-29&metrics=audience
 
 % visto medio (ponderado por vistas): 61%. Objetivo Shorts: 80% o mas (lo ideal, mas de 100% = lo ven otra vez). Por debajo: 77 de 82 videos (marcados con *).
 Se quedaron viendo (engagedViews / vistas, como en Studio): 48% de media ponderada. Objetivo: 75% o mas. Por video, "se quedan X%" al final de cada linea de abajo.
 
 Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados, impresiones y CTR si hay, % busqueda en los mas vistos):
 - * Day 2 of 100 to become a millionaire: selling a COURSE 🤑 #shorts [2026-11-13T20:00]: 1272 vistas, 58% visto, 26 likes, 0 compartidos, +2 subs, 4 impresiones, CTR 0.0%, 1% busqueda, se quedan 60%
-- * Day 1 of 100 to become a millionaire: selling AIR 💨 #shorts [2026-11-13T14:00]: 1230 vistas, 68% visto, 30 likes, 0 compartidos, +2 subs, 4 impresiones, CTR 25.0%, 1% busqueda, se quedan 61%
+- * Day 1 of 100 to become a millionaire: selling AIR 💨 #shorts [2026-11-13T14:00]: 1230 vistas, 68% visto, 30 likes, 0 compartidos, +2 subs, 4 impresiones, CTR 25.0%, se quedan 61%
 - * Day 28 of 100 to become a millionaire: a CLOWN who can't stop crying 🤡 [2026-11-30T23:00]: 1027 vistas, 45% visto, 6 likes, 0 compartidos, +4 subs, 3 impresiones, CTR 0.0%, 2% busqueda, se quedan 52%
 - * Blackout at the mall with 2,000 people (Part 1) 🔦 #shorts [2026-11-14T20:00]: 1007 vistas, 69% visto, 15 likes, 0 compartidos, +2 subs, 6 impresiones, CTR 0.0%, 2% busqueda, se quedan 37%
 - * Day 38 of 100 to become a millionaire: a FORTUNE TELLER with one cookie 🥠 [2026-12-05T23:00]: 998 vistas, 54% visto, 11 likes, 0 compartidos, +1 subs, 10 impresiones, CTR 0.0%, 1% busqueda, se quedan 47%
@@ -193,7 +217,7 @@ Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados, i
 - * Day 37 of 100 to become a millionaire: a MYSTERY BOX of his own junk 📦 [2026-12-05T14:00]: 931 vistas, 68% visto, 10 likes, 0 compartidos, +2 subs, 1 impresiones, CTR 0.0%, 2% busqueda, se quedan 47%
 - * Day 12 of 100 to become a millionaire: DOG WALKING 🐕 #shorts [2026-11-22T14:00]: 902 vistas, 60% visto, 9 likes, 0 compartidos, +3 subs, 1 impresiones, CTR 0.0%, 2% busqueda, se quedan 61%
 - * Day 7 of 100 to become a millionaire: selling the TV 📺 #shorts [2026-11-18T14:00]: 887 vistas, 61% visto, 9 likes, 0 compartidos, +1 subs, 3 impresiones, CTR 0.0%, 0% busqueda, se quedan 48%
-- * Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴 [2026-12-06T14:00]: 878 vistas, 59% visto, 7 likes, 0 compartidos, +1 subs, 2 impresiones, CTR 0.0%, 2% busqueda, se quedan 42%
+- * Day 39 of 100 to become a millionaire: a PLANT BABYSITTER 🪴 [2026-12-06T14:00]: 878 vistas, 59% visto, 7 likes, 0 compartidos, +1 subs, 2 impresiones, CTR 0.0%, se quedan 42%
 - * When you have $4 and they say "let's split it evenly" 💀 #shorts [2026-11-12T11:39]: 848 vistas, 77% visto, 21 likes, 1 compartidos, +3 subs, 3 impresiones, CTR 33.3%, se quedan 50%
 - * Day 48 of 100 to become a millionaire: waking people up with a TRUMPET he can't play 🎺 [2026-12-17T23:00]: 798 vistas, 57% visto, 3 likes, 0 compartidos, +0 subs, 7 impresiones, CTR 0.0%, se quedan 52%
 - * Day 20 of 100 to become a millionaire: his SNORES as ASMR 😴 [2026-11-26T23:00]: 759 vistas, 51% visto, 9 likes, 0 compartidos, +1 subs, 13 impresiones, CTR 0.0%, se quedan 40%
@@ -286,26 +310,38 @@ Suscriptores: 133. Videos: 106.
 
 ### Donde se va la gente (retencion por segundo, videos con 100 vistas o mas)
 Pierde en el gancho = % del publico inicial que se va en los 3 primeros segundos (Short) o 30 (largo); en Shorts, por debajo de 25 va bien. Caida = el momento con la bajada mas brusca y lo que sonaba ahi (aprox., por palabras de cada escena). vs parecidos: 0,5 = igual que videos de la misma duracion en YouTube; mas es mejor.
+Fuga = en que parte cae esa bajada: inicio (3 primeros segundos), segunda frase (hasta el 10), mitad o final (ultimos 3,5 s). En el siguiente guion se arregla una sola: la que mas se repite en los ultimos.
 
-| video | dur | pierde en el gancho | mayor caida | final | vs parecidos | formula |
-|---|---|---|---|---|---|---|
-| ¿Y si la Tierra tuviera dos lunas? 🌙 | 40 s | 12.2% | -4.4% en el seg 1 | 32.1% | 0.6 | pregunta (titulo) |
-| ¿Y si una de tus manos empezara a hacer cosas sola | 27 s | 11.2% | -3.8% en el seg 11 (escena 4: Es el síndrome de la mano ajena. Es real.) | 23.2% | 0.46 | pregunta |
-| ¿Y si no te duchas en un año? 🚿 | 35 s | 10.9% | -4.3% en el seg 7 (escena 2: Día 3. Hueles. Y no es el sudor: son las bacterias que se lo comen.) | 33.2% | 0.41 | sin-formula |
-| Este imperio era más grande que África entera 🌍 | 40 s | 10.6% | -3.0% en el seg 4 | 26.4% | 0.53 | superlativo (titulo) |
-| ¿Y si hoy cayera un meteorito como el de los dinos | 46 s | 9.7% | -4.6% en el seg 6 | 22.4% | 0.47 | pregunta (titulo) |
-| ¿Y si desaparecieran todas las abejas? 🐝 | 34 s | 9.2% | -4.1% en el seg 5 | 26.2% | 0.55 | pregunta (titulo) |
-| ¿Y si en tu colegio nadie pudiera parar de reír? 😂 | 32 s | 9.2% | -3.1% en el seg 4 (escena 2: Pasó en 1962, en un internado de Tanzania. Empezó con tres alumnas.) | 32.3% | 0.61 | pregunta |
-| ¿Y si toda la humanidad saltara a la vez? 🌍 #short | 40 s | 9.0% | -4.3% en el seg 38 (escena 9: Vota el siguiente en comentarios. Y sígueme para el próximo ¿y si?) | 26.2% | 0.49 | pregunta |
-| ¿Y si la Luna desapareciera esta noche? 🌙 #shorts | 44 s | 8.2% | -3.1% en el seg 43 (escena 9: Esta noche, mírala. Y sígueme para el próximo ¿y si?) | 29.6% | 0.59 | pregunta |
-| ¿Qué pasa si dejas de beber agua? 💧 #shorts | 45 s | 7.2% | -4.7% en el seg 43 (escena 10: Y sígueme para el próximo ¿y si?) | 25.2% | 0.57 | pregunta |
-| ¿Y si caes por un agujero que atraviesa la Tierra? | 40 s | 7.1% | -4.6% en el seg 39 (escena 9: Mejor coge un avión. Y sígueme para el próximo ¿y si?) | 31.0% | 0.63 | pregunta |
-| ¿Cuánto puedes aguantar sin respirar? 😮‍💨 #shorts | 41 s | 7.0% | -3.2% en el seg 40 (escena 10: Ya puedes respirar. Y sígueme para el próximo ¿y si?) | 21.8% | 0.43 | pregunta |
-| ¿Por qué bostezas cuando ves bostezar a alguien en | 40 s | 5.9% | -3.7% en el seg 5 (escena 2: Estás en clase, atento a la pizarra.) | 22.5% | 0.51 | pregunta |
-| ¿Y si no parpadearas en todo un día? 👁️ | 40 s | 5.4% | -16.0% en el seg 40 (escena 8: Acabas de parpadear. ¿Y si no parpadearas en todo un día?) | 19.9% | 0.56 | pregunta |
-| ¿Y si la gravedad desapareciera 5 segundos? 🎈 #sho | 45 s | 4.5% | -5.0% en el seg 42 (escena 9: Vota el siguiente en comentarios. Y sígueme para el próximo ¿y si?) | 22.3% | 0.54 | pregunta |
+| video | publicado | dur | fuga | pierde en el gancho | mayor caida | final | vs parecidos | formula |
+|---|---|---|---|---|---|---|---|---|
+| ¿Y si te desmayaras al levantarte por la noche a h | 2026-12-24 | 33 s | segunda frase | 15.5% | -4.1% en el seg 4 (escena 2: Son las tres de la mañana y te despiertas con ganas.) | 33.1% | 0.58 | pregunta |
+| ¿Y si tosieras cada vez que te limpias el oído? 👂 | 2026-12-25 | 30 s | mitad | 12.5% | -2.6% en el seg 12 (escena 5: Dentro del oído llega una ramita de un nervio muy largo: el vago.) | 27.7% | 0.45 | pregunta |
+| ¿Y si la Tierra tuviera dos lunas? 🌙 | 2026-11-23 | 40 s | inicio | 12.2% | -4.4% en el seg 1 | 32.1% | 0.6 | pregunta (titulo) |
+| ¿Y si te despertaras con una mano que no puedes le | 2026-12-25 | 32 s | segunda frase | 12.0% | -3.9% en el seg 5 (escena 2: Te duermes con el brazo colgando por el borde de la cama.) | 27.9% | 0.5 | pregunta |
+| ¿Y si vivieras dos meses enterrado en tu coche baj | 2026-12-23 | 30 s | segunda frase | 11.7% | -5.6% en el seg 5 (escena 2: En dos mil doce, en el norte de Suecia, encontraron un coche enterrado junto a un bosque.) | 32.4% | 0.63 | pregunta |
+| ¿Y si una de tus manos empezara a hacer cosas sola | 2026-12-09 | 27 s | mitad | 11.2% | -3.8% en el seg 11 (escena 4: Es el síndrome de la mano ajena. Es real.) | 23.2% | 0.46 | pregunta |
+| ¿Y si no te duchas en un año? 🚿 | 2026-11-17 | 35 s | segunda frase | 10.9% | -4.3% en el seg 7 (escena 2: Día 3. Hueles. Y no es el sudor: son las bacterias que se lo comen.) | 33.2% | 0.41 | sin-formula |
+| ¿Y si te rugieran las tripas tan fuerte que lo oye | 2026-12-26 | 34 s | segunda frase | 10.7% | -3.5% en el seg 4 (escena 2: Estás en pleno examen y hay un silencio total.) | 31.8% | 0.64 | pregunta |
+| ¿Y si hoy cayera un meteorito como el de los dinos | 2026-11-21 | 46 s | segunda frase | 9.7% | -4.6% en el seg 6 | 22.4% | 0.47 | pregunta (titulo) |
+| ¿Y si desaparecieran todas las abejas? 🐝 | 2026-11-20 | 34 s | segunda frase | 9.2% | -4.1% en el seg 5 | 26.2% | 0.55 | pregunta (titulo) |
+| ¿Y si en tu colegio nadie pudiera parar de reír? 😂 | 2026-12-11 | 32 s | segunda frase | 9.2% | -3.1% en el seg 4 (escena 2: Pasó en 1962, en un internado de Tanzania. Empezó con tres alumnas.) | 32.3% | 0.61 | pregunta |
+| ¿Y si oyeras tu nombre en una sala llena de ruido  | 2026-12-26 | 40 s | segunda frase | 9.1% | -4.7% en el seg 6 (escena 2: Estás en una fiesta, charlando con un amigo entre música y voces.) | 24.4% | 0.52 | pregunta |
+| ¿Y si toda la humanidad saltara a la vez? 🌍 #short | 2026-11-16 | 40 s | final | 9.0% | -4.3% en el seg 38 (escena 9: Vota el siguiente en comentarios. Y sígueme para el próximo ¿y si?) | 26.2% | 0.49 | pregunta |
+| ¿Y si vivieras con dos corazones latiendo a la vez | 2026-12-22 | 31 s | segunda frase | 8.3% | -2.9% en el seg 5 (escena 3: En vez de quitarte tu corazón enfermo, te dejan el tuyo y conectan el nuevo a su lado.) | 49.2% | 0.64 | pregunta |
+| ¿Y si la Luna desapareciera esta noche? 🌙 #shorts | 2026-11-14 | 44 s | final | 8.2% | -3.1% en el seg 43 (escena 9: Esta noche, mírala. Y sígueme para el próximo ¿y si?) | 29.6% | 0.59 | pregunta |
+| ¿Y si sintieras en tu piel cada golpe que ves? 🤕 | 2026-12-23 | 29 s | final | 7.3% | -12.7% en el seg 28 (escena 8: Así que si ves un golpe y te encoges tú, quizá lo estés sintiendo en tu piel.) | 19.8% | 0.56 | pregunta |
+| ¿Qué pasa si dejas de beber agua? 💧 #shorts | 2026-11-13 | 45 s | final | 7.2% | -4.7% en el seg 43 (escena 10: Y sígueme para el próximo ¿y si?) | 25.2% | 0.57 | pregunta |
+| ¿Y si caes por un agujero que atraviesa la Tierra? | 2026-11-14 | 40 s | final | 7.1% | -4.6% en el seg 39 (escena 9: Mejor coge un avión. Y sígueme para el próximo ¿y si?) | 31.0% | 0.63 | pregunta |
+| ¿Por qué bostezas cuando ves bostezar a alguien en | 2026-12-24 | 40 s | segunda frase | 5.9% | -3.7% en el seg 5 (escena 2: Estás en clase, atento a la pizarra.) | 22.5% | 0.51 | pregunta |
+| ¿Y si no parpadearas en todo un día? 👁️ | 2026-11-28 | 40 s | final | 5.4% | -16.0% en el seg 40 (escena 8: Acabas de parpadear. ¿Y si no parpadearas en todo un día?) | 19.9% | 0.56 | pregunta |
+| ¿Y si te pusieran el dedo gordo del pie en la mano | 2026-12-21 | 28 s | segunda frase | 4.9% | -4.9% en el seg 6 (escena 2: Sin el pulgar, tu mano pierde casi la mitad de lo que hace.) | 16.0% | 0.45 | pregunta |
+| ¿Y si la gravedad desapareciera 5 segundos? 🎈 #sho | 2026-11-16 | 45 s | final | 4.5% | -5.0% en el seg 42 (escena 9: Vota el siguiente en comentarios. Y sígueme para el próximo ¿y si?) | 22.3% | 0.54 | pregunta |
+| ¿Y si tu sudor saliera de color azul? 💧 | 2026-12-22 | 30 s | segunda frase | 3.2% | -4.8% en el seg 5 (escena 3: Unas glándulas de las axilas y la cara guardan un pigmento, la lipofuscina.) | 20.1% | 0.56 | pregunta |
 
-Por formula de gancho (menos perdida = mejor; con pocas muestras es solo una pista): pregunta: 13 videos, pierde 8.1% en el gancho, 72.2% visto; superlativo: 1 videos, pierde 10.6% en el gancho, 58.9% visto; sin-formula: 1 videos, pierde 10.9% en el gancho, 63.7% visto
+Fuga de los ultimos 10 con curva: segunda frase 8, mitad 1, final 1
+
+Por formula de gancho (menos perdida = mejor; con pocas muestras es solo una pista): pregunta: 22 videos, pierde 8.8% en el gancho, 73.5% visto; sin-formula: 1 videos, pierde 10.9% en el gancho, 63.7% visto
+No se pudo leer la curva de 2 videos: <HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-29&metrics=audience
 
 % visto medio (ponderado por vistas): 66%. Objetivo Shorts: 80% o mas (lo ideal, mas de 100% = lo ven otra vez). Por debajo: 89 de 99 videos (marcados con *).
 Se quedaron viendo (engagedViews / vistas, como en Studio): 52% de media ponderada. Objetivo: 75% o mas. Por video, "se quedan X%" al final de cada linea de abajo.
@@ -419,7 +455,7 @@ Comentarios de primer nivel: 15, sin responder: 4
 Comentarios nuevos: 0
 
 ## The Mad Maybe Lab
-Suscriptores: 26. Videos: 83.
+Suscriptores: 27. Videos: 83.
 
 ### Senales de crecimiento
 - Impresiones (miniaturas, ultimos 7 dias): 1782, CTR medio 1.3%. Si suben sin que suban las vistas, YouTube esta probando el video: mejorar titulo y miniatura.
@@ -430,26 +466,39 @@ Suscriptores: 26. Videos: 83.
 
 ### Donde se va la gente (retencion por segundo, videos con 100 vistas o mas)
 Pierde en el gancho = % del publico inicial que se va en los 3 primeros segundos (Short) o 30 (largo); en Shorts, por debajo de 25 va bien. Caida = el momento con la bajada mas brusca y lo que sonaba ahi (aprox., por palabras de cada escena). vs parecidos: 0,5 = igual que videos de la misma duracion en YouTube; mas es mejor.
+Fuga = en que parte cae esa bajada: inicio (3 primeros segundos), segunda frase (hasta el 10), mitad o final (ultimos 3,5 s). En el siguiente guion se arregla una sola: la que mas se repite en los ultimos.
 
-| video | dur | pierde en el gancho | mayor caida | final | vs parecidos | formula |
-|---|---|---|---|---|---|---|
-| Why is a 660 ton ball hanging inside this skyscrap | 36 s | 20.3% | -5.7% en el seg 1 (escena 1: There is a six hundred sixty ton steel ball hanging inside this skyscraper. On purpose.) | 38.0% | 0.69 | dato |
-| Why doesn't your car bounce forever after a bump?  | 32 s | 14.4% | -5.4% en el seg 31 (escena 9: Remember. By pure physics,) | 20.4% | 0.42 | a-ti |
-| What if a dinosaur-killer asteroid hit us today? ☄ | 39 s | 14.0% | -4.9% en el seg 5 | 25.1% | 0.5 | pregunta (titulo) |
-| Why do plane wings bend up at the tip? ✈️ | 30 s | 13.0% | -3.8% en el seg 1 (escena 1: Why do plane wings bend up at the tip?) | 42.6% | 0.71 | sin-formula |
-| Why does your laptop slow down when it gets hot? 💻 | 30 s | 12.1% | -3.8% en el seg 4 (escena 2: Your game is smooth. Ten minutes later, everything starts to lag.) | 22.3% | 0.39 | pregunta |
-| What if you fell through a hole in the Earth? 🕳️ # | 34 s | 11.6% | -4.5% en el seg 32 (escena 9: Maybe just take a plane. And follow for the next what if.) | 23.4% | 0.34 | pregunta |
-| Why is every day a tiny bit longer than it used to | 33 s | 10.9% | -3.1% en el seg 7 (escena 2: Every century, your day gets about two thousandths of a second longer.) | 24.9% | 0.55 | pregunta |
-| What if you did not shower for a year? 🚿 | 32 s | 10.7% | -4.5% en el seg 31 (escena 8: Everyone else can. And it all starts the day…) | 28.1% | 0.46 | a-ti |
-| Why do old CDs slowly rot? 💿 | 35 s | 7.8% | -5.9% en el seg 5 (escena 2: Hold one up to the light. Tiny holes. Brown spots. That's the music disappearing.) | 16.3% | 0.48 | pregunta |
-| What if everyone on Earth jumped at once? 🌍 #short | 36 s | 7.6% | -4.3% en el seg 4 (escena 2: There are over eight billion of us. First problem: getting together.) | 23.0% | 0.47 | pregunta |
-| How long can you last in space with no suit? 🧑‍🚀 # | 40 s | 6.1% | -5.3% en el seg 38 (escena 9: Vote for the next one in the comments. And follow for the next what if.) | 15.5% | 0.35 | pregunta |
-| Why do some truck wheels not touch the road? 🚛 | 32 s | 5.9% | -5.2% en el seg 31 (escena 9: So next time you pass one, you'll know) | 32.0% | 0.58 | aviso |
-| What if you were missing a muscle and never knew?  | 32 s | 4.6% | -2.8% en el seg 4 (escena 2: Try this: touch your thumb to your pinky and bend your wrist a little.) | 23.7% | 0.5 | pregunta |
-| What if an otter stole your surfboard mid-wave? 🦦 | 34 s | 4.2% | -5.4% en el seg 5 (escena 2: In 2023, in Santa Cruz, California, a sea otter kept doing exactly that.) | 15.6% | 0.43 | pregunta |
-| What if you never slept again? 😵 #shorts | 39 s | 3.9% | -4.2% en el seg 38 (escena 10: So tonight, get some sleep. And follow for the next what if.) | 22.0% | 0.43 | pregunta |
+| video | publicado | dur | fuga | pierde en el gancho | mayor caida | final | vs parecidos | formula |
+|---|---|---|---|---|---|---|---|---|
+| Why is a 660 ton ball hanging inside this skyscrap | 2026-11-20 | 36 s | inicio | 20.3% | -5.7% en el seg 1 (escena 1: There is a six hundred sixty ton steel ball hanging inside this skyscraper. On purpose.) | 38.0% | 0.69 | dato |
+| What if doctors grew you a new ear inside your arm | 2026-12-23 | 30 s | final | 17.2% | -7.8% en el seg 29 (escena 8: So the ear she wears today first grew up inside her arm.) | 23.0% | 0.54 | pregunta |
+| What if doctors sewed your hand inside your belly  | 2026-12-21 | 32 s | inicio | 16.6% | -3.8% en el seg 1 (escena 1: What if doctors sewed your hand inside your belly to save it?) | 26.0% | 0.41 | pregunta |
+| Why doesn't your car bounce forever after a bump?  | 2026-11-19 | 32 s | final | 14.4% | -5.4% en el seg 31 (escena 9: Remember. By pure physics,) | 20.4% | 0.42 | a-ti |
+| What if a dinosaur-killer asteroid hit us today? ☄ | 2026-11-24 | 39 s | segunda frase | 14.0% | -4.9% en el seg 5 | 25.1% | 0.5 | pregunta (titulo) |
+| Why do plane wings bend up at the tip? ✈️ | 2026-11-17 | 30 s | inicio | 13.0% | -3.8% en el seg 1 (escena 1: Why do plane wings bend up at the tip?) | 42.6% | 0.71 | sin-formula |
+| What if a sudden noise made you fall over stiff as | 2026-12-24 | 36 s | segunda frase | 12.3% | -4.0% en el seg 4 (escena 2: You're in the living room, and someone drops a pan behind you.) | 24.5% | 0.43 | pregunta |
+| What if your car door froze shut for a whole week? | 2026-12-20 | 31 s | segunda frase | 12.2% | -5.1% en el seg 4 (escena 2: Freezing rain falls as water, then turns to ice the moment it touches your car.) | 24.4% | 0.52 | pregunta |
+| Why does your laptop slow down when it gets hot? 💻 | 2026-12-17 | 30 s | segunda frase | 12.1% | -3.8% en el seg 4 (escena 2: Your game is smooth. Ten minutes later, everything starts to lag.) | 22.3% | 0.39 | pregunta |
+| What if you felt your phone buzz in your pocket wh | 2026-12-24 | 38 s | inicio | 11.9% | -4.1% en el seg 2 (escena 1: What if you felt your phone buzz in your pocket, but it never did?) | 34.2% | 0.67 | pregunta |
+| What if you fell through a hole in the Earth? 🕳️ # | 2026-11-14 | 34 s | final | 11.6% | -4.5% en el seg 32 (escena 9: Maybe just take a plane. And follow for the next what if.) | 23.4% | 0.34 | pregunta |
+| What if the road to your house vanished under the  | 2026-12-21 | 33 s | segunda frase | 11.6% | -5.8% en el seg 5 (escena 2: On Holy Island, in England, the tide covers the only road for hours.) | 26.8% | 0.57 | pregunta |
+| What if you did not shower for a year? 🚿 | 2026-11-17 | 32 s | final | 10.7% | -4.5% en el seg 31 (escena 8: Everyone else can. And it all starts the day…) | 28.1% | 0.46 | a-ti |
+| What if touching cool and warm bars together felt  | 2026-12-25 | 41 s | mitad | 9.4% | -2.8% en el seg 15 (escena 5: Your skin has separate sensors for cold, for warmth, and for pain.) | 26.1% | 0.57 | pregunta |
+| Why do old CDs slowly rot? 💿 | 2026-12-10 | 35 s | segunda frase | 7.8% | -5.9% en el seg 5 (escena 2: Hold one up to the light. Tiny holes. Brown spots. That's the music disappearing.) | 16.3% | 0.48 | pregunta |
+| What if everyone on Earth jumped at once? 🌍 #short | 2026-11-16 | 36 s | segunda frase | 7.6% | -4.3% en el seg 4 (escena 2: There are over eight billion of us. First problem: getting together.) | 23.0% | 0.47 | pregunta |
+| What if a wave of sea foam swallowed your street?  | 2026-12-23 | 34 s | segunda frase | 6.5% | -4.2% en el seg 5 (escena 2: In 2007, in Yamba, Australia, foam piled up so high it buried the beach.) | 23.8% | 0.56 | pregunta |
+| What if every flight changed the time on your watc | 2026-12-22 | 36 s | segunda frase | 6.2% | -5.2% en el seg 5 (escena 2: In 1971, two scientists flew four atomic clocks around the world on normal passenger plane) | 35.1% | 0.66 | pregunta |
+| How long can you last in space with no suit? 🧑‍🚀 # | 2026-11-17 | 40 s | final | 6.1% | -5.3% en el seg 38 (escena 9: Vote for the next one in the comments. And follow for the next what if.) | 15.5% | 0.35 | pregunta |
+| Why do some truck wheels not touch the road? 🚛 | 2026-11-18 | 32 s | final | 5.9% | -5.2% en el seg 31 (escena 9: So next time you pass one, you'll know) | 32.0% | 0.58 | aviso |
+| What if your whole city smelled of rotten eggs eve | 2026-12-22 | 34 s | final | 5.9% | -21.3% en el seg 34 (escena 8: So in Rotorua, the smell of rotten eggs is just the smell of home.) | 19.4% | 0.63 | pregunta |
+| What if you were missing a muscle and never knew?  | 2026-12-09 | 32 s | segunda frase | 4.6% | -2.8% en el seg 4 (escena 2: Try this: touch your thumb to your pinky and bend your wrist a little.) | 23.7% | 0.5 | pregunta |
+| What if an otter stole your surfboard mid-wave? 🦦 | 2026-12-13 | 34 s | segunda frase | 4.2% | -5.4% en el seg 5 (escena 2: In 2023, in Santa Cruz, California, a sea otter kept doing exactly that.) | 15.6% | 0.43 | pregunta |
+| What if you never slept again? 😵 #shorts | 2026-11-12 | 39 s | final | 3.9% | -4.2% en el seg 38 (escena 10: So tonight, get some sleep. And follow for the next what if.) | 22.0% | 0.43 | pregunta |
 
-Por formula de gancho (menos perdida = mejor; con pocas muestras es solo una pista): aviso: 1 videos, pierde 5.9% en el gancho, 101.6% visto; pregunta: 10 videos, pierde 8.3% en el gancho, 62.1% visto; a-ti: 2 videos, pierde 12.6% en el gancho, 64.3% visto; sin-formula: 1 videos, pierde 13.0% en el gancho, 92.1% visto; dato: 1 videos, pierde 20.3% en el gancho, 79.0% visto
+Fuga de los ultimos 10 con curva: segunda frase 5, inicio 2, final 2, mitad 1
+
+Por formula de gancho (menos perdida = mejor; con pocas muestras es solo una pista): aviso: 1 videos, pierde 5.9% en el gancho, 101.6% visto; pregunta: 19 videos, pierde 9.6% en el gancho, 66.5% visto; a-ti: 2 videos, pierde 12.6% en el gancho, 64.3% visto; sin-formula: 1 videos, pierde 13.0% en el gancho, 92.1% visto; dato: 1 videos, pierde 20.3% en el gancho, 79.0% visto
+No se pudo leer la curva de 1 videos: <HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-29&metrics=audience
 
 % visto medio (ponderado por vistas): 67%. Objetivo Shorts: 80% o mas (lo ideal, mas de 100% = lo ven otra vez). Por debajo: 63 de 77 videos (marcados con *).
 Se quedaron viendo (engagedViews / vistas, como en Studio): 49% de media ponderada. Objetivo: 75% o mas. Por video, "se quedan X%" al final de cada linea de abajo.
@@ -538,12 +587,11 @@ Moderacion: 0 videos con restriccion de edad, rechazo o bloqueo
 Programados: 1 (del 2026-12-29T23:00 al 2026-12-29T23:00 UTC)
 Comentarios de primer nivel: 14, sin responder: 2
 
-Comentarios nuevos: 3
-Triaje: preguntas 1, correcciones 1, cebo 0, elogios 1 (preguntas = contestar y apuntar como temas; correcciones = si tienen razon, reconocerlo; cebo = no contestar)
+Comentarios nuevos: 2
+Triaje: preguntas 1, correcciones 0, cebo 0, elogios 1 (preguntas = contestar y apuntar como temas; correcciones = si tienen razon, reconocerlo; cebo = no contestar)
 Para fijar (la pregunta con mas likes): 'What if i feel it in my chest sometimes?'
 - (What if your leg cramped so hard at night it woke you up screaming? 🦵) 'Reminds me about that one guy who was screaming' [0 likes]
 - (What if every slushie gave you a headache behind your eyes for a minute? 🥶) 'What if i feel it in my chest sometimes?' [0 likes]
-- (What if you jolted awake every night feeling like you fell off a cliff? 😱) 'I had actually fell before off the bed' [0 likes]
 
 ## Daily Streamer Clips
 Suscriptores: 1. Videos: 110.
@@ -568,7 +616,7 @@ Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados, i
 - * AsianJeff Buys A Necklace And Plans To Cheat! 💀 [2026-11-28T15:30]: 9 vistas, 64% visto, 0 likes, 0 compartidos, +0 subs, 3 impresiones, CTR 0.0%, 100% busqueda, se quedan 44%
 - * N3on Begs Chat For A Whole New Team! 💀 [2026-11-29T17:00]: 8 vistas, 12% visto, 0 likes, 0 compartidos, +0 subs, 100% busqueda, se quedan 25%
 - Lacy: "My god, she's so fine" 💀 [2026-11-21T20:00]: 8 vistas, 268% visto, 1 likes, 1 compartidos, +0 subs, 25% busqueda, se quedan 25%
-- * N3on's Workout Turns Into A Wrestling Challenge! 😭 [2026-11-29T11:00]: 8 vistas, 40% visto, 1 likes, 0 compartidos, +0 subs, 5 impresiones, CTR 40.0%, 100% busqueda, se quedan 75%
+- * N3on's Workout Turns Into A Wrestling Challenge! 😭 [2026-11-29T11:00]: 8 vistas, 40% visto, 1 likes, 0 compartidos, +0 subs, 5 impresiones, CTR 40.0%, se quedan 75%
 - AsianJeff Goes From Fortnite To Fixing Sinks! 😭 [2026-11-29T15:30]: 7 vistas, 144% visto, 0 likes, 0 compartidos, +0 subs, se quedan 43%
 - * Lacy Mourns Marlon And Then Marlon Shows Up! 😱 [2026-12-07T11:00]: 7 vistas, 58% visto, 0 likes, 0 compartidos, +0 subs, se quedan 57%
 - Boeshi's Real Car Gets Stolen While He Plays GTA 6! 😱 [2026-12-14T12:30]: 6 vistas, 110% visto, 0 likes, 0 compartidos, +0 subs, se quedan 33%
@@ -642,12 +690,34 @@ Comentarios nuevos: 0
 Suscriptores: 0. Videos: 25.
 
 ### Senales de crecimiento
-- Impresiones (miniaturas, ultimos ? dias): sin datos. Si suben sin que suban las vistas, YouTube esta probando el video: mejorar titulo y miniatura.
-- % de vistas de suscritos (la API no da "recurrentes"; es lo mas parecido): ?%
-- Comentarios por cada 1.000 vistas: ?
-- % de vistas desde la busqueda de YouTube: ?%
-- Destacados (>= 3x la mediana de ? vistas): ninguno. Sacar pronto mas del mismo estilo (mismo nicho, formato, titulo y miniatura parecidos).
-Aun no hay analitica (YouTube tarda 1-2 dias en dar datos).
+- Impresiones (miniaturas, ultimos ? dias): <HttpError 500 when requesting https://youtubereporting.googleapis.com/v1/reportTypes?alt=json returned "Internal error encountered.". Details: "Internal error encountered.">. Si suben sin que suban las vistas, YouTube esta probando el video: mejorar titulo y miniatura.
+- % de vistas de suscritos (la API no da "recurrentes"; es lo mas parecido): None%
+- Comentarios por cada 1.000 vistas: 0.0
+- % de vistas desde la busqueda de YouTube: 90.3% | buscan: "steel wheel" (2), "tank bed" (2), "extreme hillside homes" (1), "mountain buildings" (1), "pendulum clock sound" (1), "weirdest houses in the world" (1)
+- Destacados (>= 3x la mediana de 6 vistas): ninguno. Sacar pronto mas del mismo estilo (mismo nicho, formato, titulo y miniatura parecidos).
+
+% visto medio (ponderado por vistas): 53%. Objetivo Shorts: 80% o mas (lo ideal, mas de 100% = lo ven otra vez). Por debajo: 15 de 18 videos (marcados con *).
+Se quedaron viendo (engagedViews / vistas, como en Studio): 27% de media ponderada. Objetivo: 75% o mas. Por video, "se quedan X%" al final de cada linea de abajo.
+
+Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados, impresiones y CTR si hay, % busqueda en los mas vistos):
+- * The anchor that gives every old clock its tick ⏰ [2026-12-18T17:00]: 17 vistas, 34% visto, 0 likes, 0 compartidos, +0 subs, 88% busqueda, se quedan 6%
+- * A 17-metre steel wheel that chews under cities 🚇 [2026-12-14T16:30]: 12 vistas, 57% visto, 0 likes, 0 compartidos, +0 subs, 67% busqueda, se quedan 17%
+- * How a Tiny House Hides Three Secret Floors [2026-12-26T20:00]: 12 vistas, 66% visto, 0 likes, 0 compartidos, +0 subs, 100% busqueda, se quedan 42%
+- How a Lawn Hides a Dry Bunker 15 Feet Down [2026-12-25T20:00]: 7 vistas, 102% visto, 0 likes, 0 compartidos, +0 subs, 71% busqueda, se quedan 14%
+- * A 7,000-tonne submarine sinks on purpose, then floats back up 🌊 [2026-12-22T17:00]: 7 vistas, 20% visto, 0 likes, 0 compartidos, +0 subs, 100% busqueda, se quedan 14%
+- * Every bump would bounce your car 5 times without this oil 🛢️ [2026-12-20T17:00]: 7 vistas, 53% visto, 0 likes, 0 compartidos, +0 subs, 100% busqueda, se quedan 43%
+- Three legs catch a 70-tonne plane at 250 km/h ✈️ [2026-12-22T20:00]: 7 vistas, 138% visto, 0 likes, 0 compartidos, +0 subs, 100% busqueda, se quedan 29%
+- * Two 1,000-tonne leaves that let a ship through 🌉 [2026-12-16T20:00]: 6 vistas, 43% visto, 0 likes, 0 compartidos, +0 subs, 100% busqueda, se quedan 67%
+- * Two steel blades 12 cm apart steer a 1,000-tonne train 🚆 [2026-12-20T20:00]: 6 vistas, 40% visto, 0 likes, 0 compartidos, +0 subs, 100% busqueda, se quedan 33%
+- * Stopping from 100 km/h turns your brake disc into a heater 🔥 [2026-12-21T20:00]: 6 vistas, 34% visto, 0 likes, 0 compartidos, +0 subs, 100% busqueda, se quedan 17%
+- * How a Bed Becomes an Escape Tunnel [2026-12-24T17:00]: 4 vistas, 12% visto, 0 likes, 0 compartidos, +0 subs, se quedan 25%
+- Why giant blades need a 100x gearbox 🌬️ [2026-12-15T17:00]: 4 vistas, 110% visto, 0 likes, 0 compartidos, +0 subs, se quedan 50%
+- * 10 tonnes, 60 metres up, one thin steel mast 🏗️ [2026-12-15T20:00]: 3 vistas, 0% visto, 0 likes, 0 compartidos, +0 subs, se quedan 0%
+- * The 660-tonne ball that stops a skyscraper swaying 🏙️ [2026-12-14T20:00]: 1 vistas, 9% visto, 0 likes, 0 compartidos, +0 subs, se quedan 100%
+- * Its blades spin in gas hotter than their own melting point 🔥 [2026-12-23T17:00]: 1 vistas, 0% visto, 0 likes, 0 compartidos, +0 subs, se quedan 0%
+- * How a Mountain Hides a Secret City on Springs [2026-12-25T17:00]: 1 vistas, 13% visto, 0 likes, 0 compartidos, +0 subs, se quedan 100%
+- * 1,000 watts per square metre, zero moving parts ☀️ [2026-12-17T17:00]: 1 vistas, 0% visto, 0 likes, 0 compartidos, +0 subs, se quedan 0%
+- * How a Hill Becomes a Cool House in the Desert [2026-12-26T17:00]: 1 vistas, 17% visto, 0 likes, 0 compartidos, +0 subs, se quedan 100%
 
 Moderacion: 0 videos con restriccion de edad, rechazo o bloqueo
 
@@ -660,12 +730,65 @@ Comentarios nuevos: 0
 Suscriptores: 13. Videos: 27.
 
 ### Senales de crecimiento
-- Impresiones (miniaturas, ultimos ? dias): sin datos. Si suben sin que suban las vistas, YouTube esta probando el video: mejorar titulo y miniatura.
-- % de vistas de suscritos (la API no da "recurrentes"; es lo mas parecido): ?%
-- Comentarios por cada 1.000 vistas: ?
-- % de vistas desde la busqueda de YouTube: ?%
-- Destacados (>= 3x la mediana de ? vistas): ninguno. Sacar pronto mas del mismo estilo (mismo nicho, formato, titulo y miniatura parecidos).
-Aun no hay analitica (YouTube tarda 1-2 dias en dar datos).
+- Impresiones (miniaturas, ultimos ? dias): <HttpError 500 when requesting https://youtubereporting.googleapis.com/v1/jobs?alt=json returned "Internal error encountered.". Details: "Internal error encountered.">. Si suben sin que suban las vistas, YouTube esta probando el video: mejorar titulo y miniatura.
+- % de vistas de suscritos (la API no da "recurrentes"; es lo mas parecido): 0.0%
+- Comentarios por cada 1.000 vistas: 0.0
+- % de vistas desde la busqueda de YouTube: 2.4% | buscan: "plim plim" (20), "cumbias instrumentales" (10), "nacho y dagar" (5), "fruti novelas" (4), "vr 360" (4), "mamaguevo mamaguevo cancion" (3), "arta" (2), "caballos de campo" (2), "cachay" (2), "chop suey" (2)
+- Destacados (>= 3x la mediana de 1013 vistas): ninguno. Sacar pronto mas del mismo estilo (mismo nicho, formato, titulo y miniatura parecidos).
+
+### Donde se va la gente (retencion por segundo, videos con 100 vistas o mas)
+Pierde en el gancho = % del publico inicial que se va en los 3 primeros segundos (Short) o 30 (largo); en Shorts, por debajo de 25 va bien. Caida = el momento con la bajada mas brusca y lo que sonaba ahi (aprox., por palabras de cada escena). vs parecidos: 0,5 = igual que videos de la misma duracion en YouTube; mas es mejor.
+Fuga = en que parte cae esa bajada: inicio (3 primeros segundos), segunda frase (hasta el 10), mitad o final (ultimos 3,5 s). En el siguiente guion se arregla una sola: la que mas se repite en los ultimos.
+
+| video | publicado | dur | fuga | pierde en el gancho | mayor caida | final | vs parecidos | formula |
+|---|---|---|---|---|---|---|---|---|
+| Cómo un hoyo en el jardín se convierte en un pozo  | 2026-12-25 | 39 s | inicio | 15.9% | -5.8% en el seg 1 | 35.9% | 0.64 | sin-formula (titulo) |
+| Sus álabes giran en un gas más caliente que su pun | 2026-12-23 | 38 s | segunda frase | 12.5% | -5.3% en el seg 5 (escena 1: Bajo el ala de un avión, unos álabes de metal giran en un gas más caliente que el que los ) | 25.7% | 0.58 | sin-formula |
+| Cómo un perno de acero se convierte en una rama | 2026-12-24 | 50 s | inicio | 11.9% | -3.9% en el seg 1 | 33.6% | 0.72 | sin-formula (titulo) |
+| Cómo el agua de un lago se vuelve potable | 2026-12-26 | 46 s | segunda frase | 10.1% | -5.6% en el seg 6 | 24.4% | 0.57 | sin-formula (titulo) |
+| Cómo una playa salada da agua dulce | 2026-12-25 | 49 s | segunda frase | 10.0% | -5.3% en el seg 4 | 22.7% | 0.5 | sin-formula (titulo) |
+| Subir un río 5 metros con una sola espiral 🌀 | 2026-12-23 | 33 s | segunda frase | 8.8% | -6.4% en el seg 5 (escena 1: Tus campos están cinco metros por encima del río y, sin agua, tu cosecha se secará.) | 20.3% | 0.53 | a-ti |
+| Cómo el suelo helado calienta tu casa | 2026-12-26 | 49 s | segunda frase | 8.1% | -4.4% en el seg 4 | 21.3% | 0.54 | a-ti (titulo) |
+| Frenar desde 100 km/h convierte tu disco en una es | 2026-12-21 | 35 s | final | 7.9% | -11.2% en el seg 34 (escena 7: Acabas de construir un freno de disco, y en 1953 ayudó a Jaguar a ganar Le Mans frenando m) | 11.1% | 0.54 | dato |
+| Un submarino de 7000 toneladas se hunde a propósit | 2026-12-22 | 39 s | segunda frase | 7.9% | -3.8% en el seg 5 (escena 1: Un casco de acero de siete mil toneladas flota como un barco, y en un minuto puede desapar) | 23.9% | 0.58 | dato |
+| Dos cuchillas de acero a 12 cm desvían un tren de  | 2026-12-20 | 36 s | segunda frase | 6.6% | -3.6% en el seg 4 (escena 1: Tu tren de mil toneladas no tiene volante, y aun así debe cambiar de vía sin pararse.) | 35.2% | 0.61 | a-ti |
+| Cómo una colina se convierte en una nevera sin luz | 2026-12-24 | 53 s | segunda frase | 6.4% | -7.8% en el seg 5 | 14.5% | 0.49 | sin-formula (titulo) |
+| Tres patas frenan un avión de 70 toneladas a 250 k | 2026-12-22 | 35 s | segunda frase | 6.0% | -2.7% en el seg 4 (escena 1: Un avión de setenta toneladas golpea la pista a doscientos cincuenta kilómetros por hora, ) | 47.3% | 0.61 | sin-formula |
+| Cada bache haría botar tu coche 5 veces sin este a | 2026-12-20 | 35 s | segunda frase | 5.5% | -4.8% en el seg 7 (escena 2: Primero, un muelle de acero se aplasta, y la rueda sube sin levantar todo el coche.) | 17.3% | 0.49 | a-ti |
+| Admisión, compresión, explosión, escape: el ritmo  | 2026-12-19 | 43 s | segunda frase | 4.9% | -7.6% en el seg 5 (escena 1: El motor de un coche convierte pequeñas explosiones en movimiento, miles de veces por minu) | 28.2% | 0.64 | sin-formula |
+| En cada curva tus dos ruedas recorren distancias d | 2026-12-21 | 38 s | segunda frase | 3.5% | -6.4% en el seg 5 (escena 1: Al cambiar de sentido, tu neumático de fuera recorre casi cinco metros más que el de dentr) | 17.4% | 0.54 | a-ti |
+
+Fuga de los ultimos 10 con curva: segunda frase 8, inicio 2
+
+Por formula de gancho (menos perdida = mejor; con pocas muestras es solo una pista): a-ti: 5 videos, pierde 6.5% en el gancho, 59.0% visto; dato: 2 videos, pierde 7.9% en el gancho, 62.2% visto; sin-formula: 8 videos, pierde 9.7% en el gancho, 72.5% visto
+
+% visto medio (ponderado por vistas): 67%. Objetivo Shorts: 80% o mas (lo ideal, mas de 100% = lo ven otra vez). Por debajo: 20 de 23 videos (marcados con *).
+Se quedaron viendo (engagedViews / vistas, como en Studio): 48% de media ponderada. Objetivo: 75% o mas. Por video, "se quedan X%" al final de cada linea de abajo.
+
+Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados, impresiones y CTR si hay, % busqueda en los mas vistos):
+- Cómo un perno de acero se convierte en una rama [2026-12-24T17:00]: 1902 vistas, 84% visto, 14 likes, 4 compartidos, +2 subs, se quedan 46%
+- * Cómo una playa salada da agua dulce [2026-12-25T17:00]: 1705 vistas, 60% visto, 20 likes, 1 compartidos, +1 subs, 2% busqueda, se quedan 46%
+- * Cómo un hoyo en el jardín se convierte en un pozo de buceo [2026-12-25T20:00]: 1591 vistas, 77% visto, 18 likes, 0 compartidos, +3 subs, 3% busqueda, se quedan 48%
+- * Cómo el agua de un lago se vuelve potable [2026-12-26T17:00]: 1268 vistas, 61% visto, 15 likes, 0 compartidos, +0 subs, 2% busqueda, se quedan 51%
+- * Subir un río 5 metros con una sola espiral 🌀 [2026-12-23T20:00]: 1236 vistas, 53% visto, 11 likes, 0 compartidos, +0 subs, 1% busqueda, se quedan 47%
+- * Cada bache haría botar tu coche 5 veces sin este aceite 🛢️ [2026-12-20T17:00]: 1211 vistas, 49% visto, 19 likes, 1 compartidos, +0 subs, 2% busqueda, se quedan 52%
+- * Cómo el suelo helado calienta tu casa [2026-12-26T20:00]: 1183 vistas, 59% visto, 18 likes, 1 compartidos, +1 subs, 2% busqueda, se quedan 44%
+- Tres patas frenan un avión de 70 toneladas a 250 km/h ✈️ [2026-12-22T20:00]: 1115 vistas, 119% visto, 13 likes, 0 compartidos, +1 subs, 1% busqueda, se quedan 47%
+- * Frenar desde 100 km/h convierte tu disco en una estufa 🔥 [2026-12-21T20:00]: 1085 vistas, 60% visto, 13 likes, 0 compartidos, +0 subs, 3% busqueda, se quedan 49%
+- Dos cuchillas de acero a 12 cm desvían un tren de 1000 toneladas 🚆 [2026-12-20T20:00]: 1051 vistas, 85% visto, 11 likes, 0 compartidos, +0 subs, 1% busqueda, se quedan 50%
+- * Sus álabes giran en un gas más caliente que su punto de fusión 🔥 [2026-12-23T17:00]: 1040 vistas, 63% visto, 28 likes, 1 compartidos, +0 subs, se quedan 48%
+- * En cada curva tus dos ruedas recorren distancias distintas 🛞 [2026-12-21T17:00]: 1013 vistas, 49% visto, 15 likes, 0 compartidos, +0 subs, se quedan 54%
+- * Cómo una colina se convierte en una nevera sin luz [2026-12-24T20:00]: 932 vistas, 52% visto, 12 likes, 0 compartidos, +0 subs, se quedan 38%
+- * Admisión, compresión, explosión, escape: el ritmo secreto de tu coche 🚗 [2026-12-19T20:00]: 652 vistas, 64% visto, 15 likes, 0 compartidos, +0 subs, se quedan 50%
+- * Un submarino de 7000 toneladas se hunde a propósito y vuelve a flotar 🌊 [2026-12-22T17:00]: 597 vistas, 64% visto, 5 likes, 0 compartidos, +0 subs, se quedan 46%
+- * El ancla que hace el tictac de los relojes antiguos ⏰ [2026-12-19T17:00]: 35 vistas, 60% visto, 0 likes, 0 compartidos, +0 subs, se quedan 31%
+- * Una rueda de acero de 17 metros que mastica bajo las ciudades 🚇 [2026-12-14T20:00]: 14 vistas, 69% visto, 1 likes, 1 compartidos, +0 subs, se quedan 36%
+- * 1000 vatios por metro cuadrado y ni una pieza que se mueva ☀️ [2026-12-17T20:00]: 6 vistas, 47% visto, 0 likes, 0 compartidos, +0 subs, se quedan 50%
+- * 10 toneladas a 60 metros, colgando de un mástil fino 🏗️ [2026-12-16T17:00]: 5 vistas, 13% visto, 0 likes, 0 compartidos, +0 subs, se quedan 20%
+- * Por qué unas palas gigantes necesitan girar 100 veces más rápido 🌬️ [2026-12-15T20:00]: 3 vistas, 0% visto, 0 likes, 0 compartidos, +0 subs, se quedan 0%
+- * La bola de 660 toneladas que frena un rascacielos 🏙️ [2026-12-15T17:00]: 2 vistas, 25% visto, 0 likes, 0 compartidos, +0 subs, se quedan 50%
+- * Dos hojas de 1000 toneladas que dejan pasar un barco 🌉 [2026-12-17T17:00]: 2 vistas, 2% visto, 0 likes, 0 compartidos, +0 subs, se quedan 50%
+- * Pan para un pueblo, sin motor y sin animales 🌾 [2026-12-18T17:00]: 2 vistas, 31% visto, 0 likes, 0 compartidos, +0 subs, se quedan 50%
 
 Moderacion: 0 videos con restriccion de edad, rechazo o bloqueo
 
@@ -675,7 +798,7 @@ Comentarios de primer nivel: 0, sin responder: 0
 Comentarios nuevos: 0
 
 ## Stud Town Stories
-Suscriptores: 27. Videos: 12.
+Suscriptores: 28. Videos: 13.
 
 ### Senales de crecimiento
 - Impresiones (miniaturas, ultimos ? dias): sin datos. Si suben sin que suban las vistas, YouTube esta probando el video: mejorar titulo y miniatura.
@@ -688,7 +811,27 @@ Aun no hay analitica (YouTube tarda 1-2 dias en dar datos).
 Moderacion: 0 videos con restriccion de edad, rechazo o bloqueo
 
 Programados: 0
-Comentarios de primer nivel: 3, sin responder: 0
+Comentarios de primer nivel: 4, sin responder: 1
+
+Comentarios nuevos: 1
+Triaje: preguntas 0, correcciones 0, cebo 0, elogios 1 (preguntas = contestar y apuntar como temas; correcciones = si tienen razon, reconocerlo; cebo = no contestar)
+- (You Float When Your Person Walks In 🎈) 'P😊' [0 likes]
+
+## Overworld Untold
+Suscriptores: 1. Videos: 1.
+
+### Senales de crecimiento
+- Impresiones (miniaturas, ultimos ? dias): sin datos. Si suben sin que suban las vistas, YouTube esta probando el video: mejorar titulo y miniatura.
+- % de vistas de suscritos (la API no da "recurrentes"; es lo mas parecido): ?%
+- Comentarios por cada 1.000 vistas: ?
+- % de vistas desde la busqueda de YouTube: ?%
+- Destacados (>= 3x la mediana de ? vistas): ninguno. Sacar pronto mas del mismo estilo (mismo nicho, formato, titulo y miniatura parecidos).
+Aun no hay analitica (YouTube tarda 1-2 dias en dar datos).
+
+Moderacion: 0 videos con restriccion de edad, rechazo o bloqueo
+
+Programados: 0
+Comentarios de primer nivel: 0, sin responder: 0
 
 Comentarios nuevos: 0
 
