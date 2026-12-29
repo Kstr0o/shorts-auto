@@ -7,7 +7,7 @@ from comun import *
 import comun
 from mc import lin
 
-FRASES = ["One of these five villagers is a pillager in disguise.", "Let him in, and this village burns tonight.", "So you test them.", "Test one. Bread.", "A villager can't leave bread on the ground.", "All five dive for it.", "He's good.",
+FRASES = ["One of these five villagers is a pillager in disguise.", "Let him in, and this village burns tonight.", "So you test them.", "Test one. Bread.", "A villager can't leave bread on the ground.", "All five jump on it.", "He's good.",
           "Test two. A zombie.", "Real villagers run.", "All five run.", "He's very good.", "Test three. The gate.", "Villagers can open any door.", "But never a fence gate.", "So you walk away. And you wait.", "Click.", "Got him.",
           "You let the other four in.", "Then you ring the bell.", "And a bell makes every raider nearby glow.", "You only looked for one."]
 PAUSA = [.3, .4, .3, .25, .15, .5, .5, .6, .2, .5, .5, .2, .3, .4, .75, .7, 1.0, .4, .55, .8, 0]
