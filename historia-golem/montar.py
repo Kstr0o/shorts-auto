@@ -30,6 +30,7 @@ for k, (i, f, p, fr) in enumerate(PAL):
     if u and u['fr'] == fr and len(u['p']) < 3 and ancho([q[2] for q in u['p']] + [p]) < 960 and u['p'][-1][2][-1] not in '.,?!' and i - u['p'][-1][1] < .45: u['p'].append((i, f, p))
     else: gr.append({'fr': fr, 'p': [(i, f, p)]})
 for k, g in enumerate(gr): g['i'] = g['p'][0][0] - .04; sig = gr[k + 1]['p'][0][0] - .04 if k + 1 < len(gr) else TOT / FPS; g['f'] = min([sig, g['p'][-1][1] + .35] + [i / FPS for _, i, _ in C if i / FPS > g['p'][-1][0]])      # nunca pasa al plano siguiente
+gr[0]['i'] = -.1                                                       # las primeras palabras ya estan en el fotograma 0
 _l = {}
 def subtitulo(im, t):
     for k, g in enumerate(gr):
