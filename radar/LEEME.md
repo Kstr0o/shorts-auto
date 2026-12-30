@@ -4,7 +4,7 @@ Encuentra formatos de Short que están naciendo, antes de que se llenen. No adiv
 
 ## Qué hace
 
-- `radar.py barrer`: cada día mira lo más visto de los últimos 5 días en 6 categorías y 4 idiomas, sin palabras clave. Se queda con los canales pequeños y avisa de los que hacen 3 o más Shorts de 1 M en 21 días. Lo ejecuta `radar.yml` y el resultado va a la rama `radar` (`hoy.md`).
+- `radar.py barrer`: cada día mira lo más visto de los últimos 5 días en 6 categorías y 7 idiomas, sin palabras clave. Se queda con los canales pequeños y avisa de los que hacen 3 o más Shorts de 1 M en 21 días. Lo ejecuta `radar.yml` y el resultado va a la rama `radar` (`hoy.md`).
 - `formatos.json`: formatos vigilados. Cuenta cuántos canales distintos aciertan cada semana y dice la fase: semilla, SUBIENDO, lleno o CAYENDO.
 - `radar.py buscar`: quién más hace un formato en todo YouTube en los últimos 30 días. Una búsqueda por consulta.
 - `radar.py hoja`: portadas de los vídeos que se le pidan.
@@ -34,4 +34,4 @@ Lo que se busca es algo nada explotado o, si ya lo hacen unos pocos, con muchís
 
 ## Cuota
 
-35 búsquedas al día de las 100 del cubo de YouTube, que comparte con `originalidad.py` y `nicho.py`. Los martes no busca, para dejárselas a los guiones.
+49 búsquedas al día de las 100 del cubo de YouTube, que comparte con `originalidad.py` y `nicho.py`. Los martes no busca, para dejárselas a los guiones.
