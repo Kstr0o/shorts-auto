@@ -45,6 +45,8 @@ def api(recurso, **p):
         return json.loads(web(f'https://www.googleapis.com/youtube/v3/{recurso}?' + urllib.parse.urlencode({**p, 'key': os.environ['YT_API_KEY']})))
     except urllib.error.HTTPError as e:
         GASTO['errores'] += 1
+        if recurso == 'search':
+            CFG['tope_busquedas'] = 0  # sin cuota de busqueda: se sigue con los canales ya conocidos
         # el cuerpo del error de YouTube no lleva la clave; la URL si, por eso no se imprime
         print('error', recurso, e.code, re.sub(r'\s+', ' ', e.read()[:160].decode(errors='replace')))
         return {'items': []}
