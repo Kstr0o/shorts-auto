@@ -27,7 +27,7 @@ CASO = re.compile(r"\b(1[89]|20)\d\d\b|\bmil novecientos|\bdos mil\b|\b(en|a) (u
 # palabras del guion entero (duraciones de "UNA FORMULA POR CANAL" del README, con el ritmo real de cada voz)
 LARGO = {'ysi_es_larga': (220, 265), 'ysi_en_larga': (270, 400), 'ysi_es_corta': (90, 140), 'ysi_en_corta': (90, 140),
          'ysi_es_escalera': (100, 150), 'ysi_en_escalera': (110, 160),
-         'ep': (75, 125), 'his': (220, 290), 'his_largo': (1400, 1750)}
+         'ep': (75, 125), 'his': (220, 290), 'his_escalera': (110, 160), 'his_largo': (1400, 1750)}
 
 
 def leer(ruta):
@@ -36,7 +36,7 @@ def leer(ruta):
     gid = os.path.splitext(os.path.basename(ruta))[0]
     idi = (d.get('idiomas') or [d.get('idioma', 'en')])[0]
     fr = [e['texto'].get(idi, '') if isinstance(e['texto'], dict) else e['texto'] for e in d['escenas']]
-    clase = 'ep' if gid.startswith('ep') else ('his' if '_s' in gid else 'his_largo') if gid.startswith('his') else f'ysi_{idi}_{d.get("formula", "corta")}'
+    clase = 'ep' if gid.startswith('ep') else (('his_escalera' if d.get('formula') == 'escalera' else 'his') if '_s' in gid else 'his_largo') if gid.startswith('his') else f'ysi_{idi}_{d.get("formula", "corta")}'
     return gid, clase, idi, [f.strip() for f in fr if f.strip()], d
 
 

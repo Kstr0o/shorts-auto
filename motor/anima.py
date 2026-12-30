@@ -3,6 +3,12 @@
 Antes cada escena era una imagen fija con zoom. Ahora el fondo, cada personaje y cada objeto se dibujan
 por separado y se mueven solos: los personajes entran, respiran, parpadean y reaccionan segun su expresion,
 los carteles y contadores saltan a la pantalla, los rayos giran y entre escena y escena hay un empujon.
+
+Para que el primer segundo sea accion (30/12, modelos ep120 a ep122), en la escena:
+  "camara": {"zoom": [de, a], "giro": [de, a], "foco": [x, y], "golpes": [segundos]}
+  "mueve": [[t, dx, dy, grados, escala], ...] en un personaje o un objeto; con "mueve" ya esta puesto en el fotograma 0
+  objeto {"tipo": "dibujo", "svg": "...", "x", "y", "escala"} y "fondo": "lab:<id>" (cualquiera de labmotor/fondos)
+Pose "alto": la mano levantada del todo. Se comprueba con motor/arranque.py.
 """
 import io
 import math
@@ -276,7 +282,7 @@ def fotograma(pre, tl, dur, k):
         if c['clase'] == 'fijo':
             fr.paste(c['img'], (c['x'], c['y']), c['img'])
         elif c['clase'] == 'pj':
-            dx, dy, sx, sy, cerrado= _mov_pj(c, tl + (9 if c['mueve'] else 0), k)   # con "mueve" no hace su entrada: ya esta puesto
+            dx, dy, sx, sy, cerrado= _mov_pj(c, tl + (8.3 if c['mueve'] else 0), k)   # con "mueve" no hace su entrada: ya esta puesto (8,3: ningun parpadeo en el primer segundo)
             img= c['cerrado'] if cerrado and c['cerrado'] is not None else c['img']
             giro= 0
             if c['mueve']:

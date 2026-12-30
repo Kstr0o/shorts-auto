@@ -37,7 +37,7 @@ def pelicula(planos, gancho):
 # ---------- gente ----------
 def gente(x, y, m, t, pelo='#34223a', piel='#ffa772', **kw):
     """person() con otro pelo y otra piel; parpadea solo si no se dice nada de los ojos"""
-    kw.setdefault('eyes', e(abs((t + .24 + x * .01) % 2.7 - 1.35) / .105))
+    kw.setdefault('eyes', 1 if t < 1 else e(abs((t + .24 + x * .01) % 2.7 - 1.35) / .105))
     h, s = base.HAIR, base.SKIN; base.HAIR, base.SKIN = pelo, piel
     try: return person(x, y, m, t, **kw)
     finally: base.HAIR, base.SKIN = h, s

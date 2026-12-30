@@ -3,6 +3,7 @@
  "idioma": "en",
  "tono_voz": "misterio",
  "formato": "vertical",
+ "formula": "escalera",
  "estilo": "plano",
  "titulo": "My Dog Said I Have Until Friday",
  "descripcion": "He talked last night. Then he went back to being a dog.\n\nFull story: {enlace_largo}\n\n#story #animation",
@@ -39,7 +40,15 @@
   "formula": "cuenta atras",
   "porque": "Un perro enorme hablandote a la cara y una fecha limite.",
   "descartados": [
-   "My dog wakes me up at three to say one word: run."
+   "My dog wakes me up at three to say one word: run.",
+   "My dog can talk, and he only does it when he's scared.",
+   "Somebody's coming for my dog on Friday.",
+   "My dog told me to push the couch against the door.",
+   "My dog's been counting days. Out loud.",
+   "I took out the doorbell because my dog said so.",
+   "My dog won't eat. He says it's almost Friday.",
+   "My dog knows who's coming. She wears white.",
+   "My dog said my name last night, and then he said run."
   ]
  },
  "escenas": [

@@ -3,6 +3,7 @@
  "idioma": "en",
  "tono_voz": "misterio",
  "formato": "vertical",
+ "formula": "escalera",
  "estilo": "plano",
  "titulo": "This Photo Shows Who's Coming Home Tonight",
  "descripcion": "This morning, my dad wasn't in it.\n\nFull story: {enlace_largo}\n\n#story #animation",
@@ -85,7 +86,15 @@
   "formula": "cuenta atras",
   "porque": "El padre se borra de la foto en el primer segundo: se entiende sin sonido.",
   "descartados": [
-   "Every morning I check the photo to see who's coming home."
+   "Every morning I check the photo to see who's coming home.",
+   "My dad just disappeared from our family photo.",
+   "I flattened my dad's tires so he'd live.",
+   "If you're not in the photo, you don't come home.",
+   "I hid my dad's keys, because of a photo.",
+   "This morning there were three of us in the photo. There used to be four.",
+   "My mom's fading out of our photo, and she's making pancakes.",
+   "Our family photo's empty, and it's only noon.",
+   "I just watched myself disappear from a photo."
   ]
  },
  "escenas": [

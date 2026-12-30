@@ -3,6 +3,7 @@
  "idioma": "en",
  "tono_voz": "misterio",
  "formato": "vertical",
+ "formula": "escalera",
  "estilo": "plano",
  "titulo": "My Mom Has Ten Words Left for Me",
  "descripcion": "Everybody's got a number. She just used three of mine on breakfast.\n\nFull story: {enlace_largo}\n\n#story #animation",
@@ -38,8 +39,15 @@
   "formula": "cuenta atras",
   "porque": "El contador esta encima de su cara desde el fotograma 0 y baja tres delante de ti.",
   "descartados": [
-   "Tonight my mom said four of her last words to the dog.",
-   "My mom only gets ten more words with me."
+   "Everybody gets a number of words with you. My mom's down to ten.",
+   "My mom just wasted three words on breakfast.",
+   "My mom stopped talking to me on Tuesday. She's saving up.",
+   "I've got ten words left with my mom, and she keeps saying good night.",
+   "There's a number over my mom's head, and I just made it drop.",
+   "My mom said I love you. Now we're down to four.",
+   "Don't sneeze near my mom. She'll say bless you.",
+   "My brother gets four thousand words from Mom. I get ten.",
+   "My mom's going to run out of words for me before Friday."
   ]
  },
  "escenas": [
