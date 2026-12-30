@@ -10,6 +10,8 @@ PERSONAJES = {
     # protagonista: Toni, 0 euros y 100 dias para hacerse millonario
     'toni': dict(piel='#f2c29b', pelo='#c4521f', peinado='flequillo', ropa='#7b4fd6', pantalon='#2f3a56',
                  zapatos='#f4f4f4', gafas=True, barba=False, extra='sudadera'),
+    'toni_camarero': dict(piel='#f2c29b', pelo='#c4521f', peinado='flequillo', ropa='#ffffff', pantalon='#26262c',
+                          zapatos='#121212', gafas=True, barba=False, extra='camarero'),
     'madre': dict(piel='#e8b48c', pelo='#3a2a22', peinado='mono', ropa='#2fa58b', pantalon='#3c3c48',
                   zapatos='#7a3b2e', gafas=False, barba=False, extra='collar'),
     'colega': dict(piel='#a86b43', pelo='#151515', peinado='rapado', ropa='#f2b632', pantalon='#26303f',
@@ -100,6 +102,9 @@ def _brazo(lado, pose, ropa, piel):
     if pose == 'arriba' and lado == 1:
         d= f'M{hx},-385 L{hx+70},-520'
         mano= (hx + 76, -540)
+    elif pose == 'alto' and lado == 1:   # mano levantada del todo, por encima de la cabeza
+        d= f'M{hx},-385 L{hx+62},-560 L{hx+40},-730'
+        mano= (hx + 40, -756)
     elif pose == 'movil' and lado == 1:
         d= f'M{hx},-385 L{hx+30},-300 L{hx-10},-470'
         mano= (hx - 14, -490)
@@ -141,6 +146,8 @@ def personaje(nombre, expr='normal', pose='normal', x=540, y=1640, escala=1.0, g
         s+= f'<line x1="-18" y1="-430" x2="-24" y2="-360" stroke="#fff" stroke-width="6" stroke-linecap="round"/><line x1="18" y1="-430" x2="24" y2="-360" stroke="#fff" stroke-width="6" stroke-linecap="round"/>'
     elif p['extra'] == 'corbata':
         s+= f'<path d="M-40,-430 L0,-370 L40,-430 Z" fill="#fff" stroke="{L}" stroke-width="5"/><path d="M-12,-410 L12,-410 L20,-300 L0,-276 L-20,-300 Z" fill="#c8302f" stroke="{L}" stroke-width="5" stroke-linejoin="round"/>'
+    elif p['extra'] == 'camarero':
+        s+= f'<path d="M-84,-330 L84,-330 L92,-212 L-92,-212 Z" fill="#26262c" stroke="{L}" stroke-width="5"/><path d="M-40,-428 L-40,-384 L40,-428 L40,-384 Z" fill="#c8302f" stroke="{L}" stroke-width="5" stroke-linejoin="round"/>'
     elif p['extra'] == 'collar':
         s+= '<path d="M-44,-424 Q0,-370 44,-424" fill="none" stroke="#f4e9c7" stroke-width="10" stroke-dasharray="2 14" stroke-linecap="round"/>'
     # cuello y cabeza

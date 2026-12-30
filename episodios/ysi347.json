@@ -1,0 +1,104 @@
+{
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "labmotor": {
+  "escena": "ysi347"
+ },
+ "titulo": {
+  "es": "¿Y si alguien quitara el tapón del mar? 🌊"
+ },
+ "descripcion": {
+  "es": "Si el mar bajara un metro cada hora, el tercer día irías andando de Francia a Inglaterra (el canal tiene unos 55 metros en el estrecho), a los doce días se cerraría Gibraltar (280 metros) y a los cinco meses asomaría el Titanic (3.800 metros).\n\n#Shorts #curiosidades"
+ },
+ "tags": {
+  "es": [
+   "mar",
+   "océano",
+   "Titanic",
+   "fosa de las Marianas",
+   "curiosidades"
+  ]
+ },
+ "originalidad": "El mar entero como una bañera, contado por días y con un culpable que se descubre abajo del todo.",
+ "gancho": {
+  "formula": "accion-absurda",
+  "porque": "Se ve de un vistazo y todo el mundo ha quitado un tapón; quién ha sido queda abierto hasta el final.",
+  "descartados": [
+   "¿Y si el mar se vaciara?",
+   "El mar baja un metro cada hora y nadie sabe por qué.",
+   "Mañana vas andando a Inglaterra.",
+   "Hay cola para hacerse una foto con el Titanic.",
+   "Hoy el Mediterráneo se queda solo.",
+   "Has perdido el mar.",
+   "En el fondo del mar hay un tapón.",
+   "¿Cuánto tarda en vaciarse el mar?",
+   "El último charco del mundo está a once kilómetros bajo tu playa."
+  ]
+ },
+ "musica": "epico",
+ "formula": "escalera",
+ "escenas": [
+  {
+   "texto": {
+    "es": "Alguien acaba de quitar el tapón del mar."
+   }
+  },
+  {
+   "texto": {
+    "es": "Y baja un metro cada hora."
+   }
+  },
+  {
+   "texto": {
+    "es": "El primer día la playa es enorme, y todo el mundo está encantado."
+   }
+  },
+  {
+   "texto": {
+    "es": "El tercero vas andando de Francia a Inglaterra, esquivando barcos tumbados."
+   }
+  },
+  {
+   "texto": {
+    "es": "A los doce días se cierra Gibraltar, y el Mediterráneo se queda solo, como un charco."
+   }
+  },
+  {
+   "texto": {
+    "es": "Al mes asoman montañas que no había visto nadie."
+   }
+  },
+  {
+   "texto": {
+    "es": "A los cinco meses aparece el Titanic. Y hay cola para la foto."
+   }
+  },
+  {
+   "texto": {
+    "es": "A los ocho ya no hay mar. Hay barro, y unas cuantas grietas con agua."
+   }
+  },
+  {
+   "texto": {
+    "es": "Y en esas grietas está, apretado, todo lo que nadaba."
+   }
+  },
+  {
+   "texto": {
+    "es": "A los quince meses queda un solo charco, once kilómetros por debajo de tu playa."
+   }
+  },
+  {
+   "texto": {
+    "es": "Y en el fondo hay alguien con una cadena en la mano."
+   }
+  },
+  {
+   "texto": {
+    "es": "Eres tú. Querías ver qué pasaba."
+   }
+  }
+ ]
+}

@@ -142,10 +142,16 @@ Sitios con versión plana: `dormitorio`, `salon`, `cocina`, `calle`, `hospital`,
 propios (`<id>.js`) ni `tropas`. Norma: nada (símbolos, etiquetas, cascos, manos) tapa caras ni cuerpos; revisar de cerca antes de entregar.
 Los Shorts verticales (`his037_s*`, `his038_s*`) tambien van en plano. Para lo que cuentan (29/12):
 - Opciones de sitio: `pasillo_casa` (`fotos` 0-5 en la pared con `foto_pose`, `foto_cara` y `foto_objeto` de la abuela, `vuelta` = foto de
-  espaldas, `rota`, `escalones` = escalera mas larga), `dormitorio` (`pared` = color, `cuna`), `cocina` (`mesa=no`).
+  espaldas, `rota`, `escalones` = escalera mas larga, `sofa: [x0, x1, t0, t1]` = sofa que se mueve por el suelo), `calle` (`coche: [x, y]` = coche con las ruedas pinchadas), `dormitorio` (`pared` = color, `cuna`), `cocina` (`mesa=no`).
 - Una camara con `fijo: true` encuadra siempre lo mismo (fotos, cristal, espejo, escalera) y no sigue a los personajes.
-- Personajes: `sombra: true` (solo la silueta), `reflejo: true` (dentro del espejo o del cristal), `piel` (color de la cara). Objetos nuevos:
+- Personajes: `sombra: true` (solo la silueta), `reflejo: true` (dentro del espejo o del cristal), `piel` (color de la cara), `barriga: true` (embarazada). Objetos nuevos:
   `vigila` (vigilabebes), `bebe`, `venda`.
+Para el primer segundo y las cuentas atrás (30/12, modelos `his040_s1` a `_s3`), solo en estilo plano:
+- En un plano: `"zoom": [1.3, 1.45, 0.35]` (de, a, segundos; con `cara:ID` la cabeza queda grande y arriba, y se puede pasar de 1), `"giro": [-8, 2]` (grados) y
+  `"golpes": [0.3, 1.1]` (temblores).
+- En un personaje: `"mueve": [[t, dx, dy, grados, escala], ...]`, `"alfa": [[t, 0-1], ...]` (aparecer y borrarse), `"habla": 1`, y `"numero": [[0, 10], [1.2, 7]]` con
+  `"numeroTxt"`: contador encima de la cabeza que salta en cada cambio. En `reparto`, `"perro": "#d9964a"` es un perro. Sitio `retrato`: la foto de familia, con ellos dentro.
+
 Un sitio nuevo se añade en `plano/sitios.js` con `fondo`, `delante` (lo que tapa a los personajes, como una mesa), `marcas` y `camaras`.
 
 ## Luz, clima y animaciones encima (6/12, formato de series de HSB)

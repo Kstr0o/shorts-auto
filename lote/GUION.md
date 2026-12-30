@@ -6,6 +6,32 @@
 
 > **Stud Town** (repo roblox-videos): valen de aqui la idea, los 15 ganchos y la pasada de critico; estructura, voz y duracion, las de su `LOTE.md`.
 
+## 0. Las dos metricas (pedido del dueno 30/12: "centrarnos en las dos metricas que hacen que los videos viralicen")
+
+**Meta: que se queden 8 de cada 10 y que vean el 90 %.** Hoy se quedan 44-57 de cada 100 y ven el 60-69 %. De los que empiezan, al final llegan 3 de cada
+10; para esa meta tienen que llegar 8. Datos y como rehacerlos: `estudio-retencion/` (256 Shorts nuestros con su curva).
+
+- **Se van entre el segundo 4 y el 10: en la segunda y la tercera frase.** Lo que pierde ahi casi siempre es salirse a un **caso ajeno** ("En 1954, en Alabama, una
+  mujer...", "Le pasa a un hombre de..."): queda el 60 % de los que habia; si todo sigue pasandote a ti, el 65 %; con una **escalera**, el 75 %.
+  Ningun caso ajeno antes del segundo 10 (`motor/guion.py` avisa). Si es bueno, va despues, en una frase.
+- **LA ESCALERA: 7 de los 14 de cada Laboratorio** (`"formula": "escalera"`, 35-50 s: 100-150 palabras en ES, 110-160 en EN). Todo te pasa a TI y cada frase es un
+  peldano peor: el segundo 1, el segundo 10, el dia 3; 8 cables, 7, 5, 1. Un **contador en pantalla desde el fotograma 0** que baja o sube con cada peldano. El ultimo
+  peldano vuelve a la primera frase. Aqui si vale el planeta entero ("Alguien acaba de quitar el tapon del mar") si se cuenta con los pies de alguien en el suelo.
+  Es aparte del tope de 3 de "el reloj". Los otros 7 siguen como en `README.md`. Modelos: `ysi346`-`ysi351`.
+  Las escaleras eran 24 de 110 y vieron el 74 % de media (caso ajeno, 63 %); desde el 1/12 casi no se hacian.
+- **El primer segundo es accion, no una postal.** Fotograma 0: una sola cosa enorme (media pantalla), clara, a mitad del golpe, y la frase dice lo que se ve. En ese
+  segundo, camara torcida que se endereza y dos golpes. Nuestros Shorts de antes se movian 9 veces menos que el del golem de Minecraft (80 % se quedan).
+  Como se hace en cada motor: `giro`, `golpes` y `fijo` en LabMotor; `"camara"` y `"mueve"` en Toni; `"zoom"`, `"giro"`, `"golpes"`, `"mueve"` y `"numero"` en el estilo plano de HSB.
+- **Comprobarlo antes de lanzar el lote:** `python3 motor/arranque.py hoja.jpg ysi352 ep123 his040_s4_en ...` pinta el primer segundo de cada guion, sin voz, y avisa si
+  esta casi quieto u oscuro. Con aviso no se lanza. Y la hoja se mira: si no se entiende sin leer, se cambia el dibujo.
+- **Broke Toons:** dos personas con ganas contrarias en el fotograma 0. Despues del gancho **no** se presenta a nadie ("That's Toni, day N" fuera de la voz): el dia va en el cartel del
+  saldo. Modelos: `ep120`-`ep122`.
+- **Historias Sin Blanca:** tres de los 4 Shorts del proximo largo ya estan escritos (`his040_s1` a `_s3`, 35-50 s, con cuenta atras visible). Falta el `_s4` (75-100 s, como siempre) y el largo.
+- **Prueba, solo en 2 escaleras por Laboratorio (`"prueba": "bucle"`): la ultima frase se corta a medias y la completa la primera.** "Y sigues dentro del gato. Menos mal que..." / "Te
+  encoges a la mitad cada diez segundos." Se lee en voz alta seguido: si no encaja sola, no se fuerza. Sale de 3 Shorts de otro canal: pista, no prueba. Ya la llevan `ysi346`, `ysi348` e `ysi351`.
+- **Se juzga con 10 de cada tipo y a la misma edad.** Si las escaleras no pasan del 74 % visto o no ganan a las otras 7, se vuelve atras. Los guiones del 28/12 en adelante aun no tienen
+  datos. Y ojo: mas % no asegura vistas (la relacion en nuestros canales es floja, 0,2-0,5).
+
 ## Por que los de antes no enganchaban (28/12, mirando nuestros guiones y sus curvas)
 
 - **Los Y si eran la misma plantilla con el tema cambiado:** pregunta, "Mira lo que pasa en tu cerebro", siete frases de clase, "Se llama X".
@@ -54,7 +80,7 @@ El gancho son TRES cosas a la vez, y se escriben juntas:
 (Los ejemplos ajenos ensenan la forma. No se copian ni su tema ni su frase.)
 
 - **Prohibido abrir con:** un dato o una cifra suelta (en nuestras curvas pierde 13-20 % en 3 segundos; algo tuyo, 2-9 %), una hora o un dia
-  ("Day 9.", "At 3:07 a.m."), el planeta entero, un nombre que nadie conoce, un saludo o la respuesta.
+  ("Day 9.", "At 3:07 a.m."), el planeta entero (salvo en una escalera, apartado 0), un nombre que nadie conoce, un saludo o la respuesta.
 - En cada Laboratorio, **7 de los 14 como mucho** empiezan por "¿Y si...?" / "What if...?"; el resto usa otras palancas. En un mismo lote no hay dos
   ganchos con la misma forma seguidos.
 - El gancho cumple lo que promete el titulo, pero no hace falta que repita sus palabras.
@@ -80,7 +106,7 @@ frase sigue contando la historia ("Follow that scratch, because it takes a wrong
 
 ## 4. Que no salgan catorce iguales
 
-Se reparten entre los 14 de cada canal, **3 como mucho de cada una**, y nunca dos seguidas:
+Quitando las 7 escaleras de cada Laboratorio (apartado 0), los demas se reparten asi, **3 como mucho de cada una**, y nunca dos seguidas:
 **la cuesta** (cada paso empeora el anterior) · **el culpable falso** (todo apunta a uno y es otro) · **el rebobinado** (se ve el final raro y se vuelve al
 principio) · **el duelo** (tu contra alguien que se adapta) · **el reloj** (dia 1, dia 3, dia 14) · **el viaje** (sigues algo por dentro y se desvia).
 

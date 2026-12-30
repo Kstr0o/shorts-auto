@@ -169,7 +169,7 @@ def restaurante():
         s+= f'<path d="M{x-90},420 Q{x},260 {x+90},420 Z" fill="#ffd34d" stroke="{L}" stroke-width="8" stroke-linejoin="round"/>'
         s+= f'<ellipse cx="{x}" cy="470" rx="150" ry="60" fill="#ffe680" opacity="0.18"/>'
     s+= f'<rect x="400" y="560" width="280" height="200" fill="#2a1a1d" stroke="#c9a24a" stroke-width="10"/>'
-    s+= f'<text x="540" y="680" font-family="Anton" font-size="64" text-anchor="middle" fill="#c9a24a">{T("CHEZ CARO", "CHEZ PRICEY")}</text>'
+    s+= f'<text x="540" y="680" font-family="Anton" font-size="50" text-anchor="middle" fill="#c9a24a">{T("CHEZ CARO", "CHEZ PRICEY")}</text>'
     return s
 
 

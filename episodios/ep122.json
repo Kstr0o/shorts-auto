@@ -1,0 +1,564 @@
+{
+ "n": 122,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "jugueton",
+ "titulo_fijo": {
+  "en": "DAY 101: WAITER"
+ },
+ "titulo": {
+  "en": "She Gave Him a Million Dollars. He's Her Waiter (Day 101) 🍽️"
+ },
+ "descripcion": {
+  "en": "Toni gave back a million dollars that was his. Day 101: the woman who sent it sits at his table.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "waiter",
+   "restaurant",
+   "million"
+  ]
+ },
+ "originalidad": "The donor and the man who refused her meet, and a borrowed name tag ruins it.",
+ "gancho": {
+  "formula": "te-esta-pasando",
+  "porque": "El espectador sabe algo que ella no sabe, y esta a un metro.",
+  "descartados": [
+   "The million dollars just ordered soup.",
+   "She is looking for you, and you are holding her menu.",
+   "She thinks you are rude. She is right.",
+   "You gave back a million dollars, and she just sat down.",
+   "She gave you a million. You give her the soup.",
+   "Tell her who you are. Quick.",
+   "Your name tag says Kevin.",
+   "She has one question for the man who said no.",
+   "You owe the richest woman in town a glass of water."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 800,
+     "y": 2150,
+     "escala": 1.6,
+     "girar": true,
+     "mueve": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       1.5,
+       -20,
+       0,
+       -3
+      ]
+     ]
+    },
+    {
+     "n": "toni_camarero",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 300,
+     "y": 2330,
+     "escala": 1.85,
+     "sudor": true,
+     "mueve": [
+      [
+       0,
+       0,
+       -40,
+       5
+      ],
+      [
+       0.2,
+       0,
+       20,
+       -4
+      ],
+      [
+       0.5,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "dibujo",
+     "svg": "<path d=\"M-70,-110 L70,-110 L84,110 L-84,110 Z\" fill=\"#bfe9ff\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-78,0 L78,0 L84,110 L-84,110 Z\" fill=\"#5bbcf0\"/><path d=\"M78,-60 Q150,-50 140,20 Q130,70 82,60\" fill=\"none\" stroke=\"#1b1b1f\" stroke-width=\"16\"/>",
+     "x": 560,
+     "y": 900,
+     "escala": 1.3,
+     "mueve": [
+      [
+       0,
+       -20,
+       -40,
+       -40
+      ],
+      [
+       0.5,
+       0,
+       0,
+       -62
+      ],
+      [
+       3,
+       0,
+       0,
+       -75
+      ]
+     ]
+    },
+    {
+     "tipo": "dibujo",
+     "svg": "<path d=\"M0,0 Q-60,120 -40,420 L40,420 Q30,140 40,0 Z\" fill=\"#5bbcf0\" stroke=\"#1b1b1f\" stroke-width=\"8\"/>",
+     "x": 690,
+     "y": 960,
+     "escala": 1.1,
+     "mueve": [
+      [
+       0,
+       0,
+       -60,
+       0,
+       0.7
+      ],
+      [
+       0.3,
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       3,
+       0,
+       20,
+       0,
+       1.05
+      ]
+     ]
+    }
+   ],
+   "texto": {
+    "en": "The woman who gave you a million dollars just sat at your table. And you're the waiter."
+   },
+   "destacar": {
+    "en": [
+     "million",
+     "waiter."
+    ]
+   },
+   "camara": {
+    "zoom": [
+     1.0,
+     1.13
+    ],
+    "giro": [
+     5,
+     -4
+    ],
+    "foco": [
+     560,
+     950
+    ],
+    "golpes": [
+     0.2
+    ]
+   },
+   "y_sub": 1580
+  },
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "enfadado",
+     "pose": "cruzado",
+     "x": 760,
+     "y": 2050,
+     "escala": 1.55,
+     "girar": true
+    },
+    {
+     "n": "toni_camarero",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 300,
+     "y": 2050,
+     "escala": 1.45
+    }
+   ],
+   "objetos": [],
+   "texto": {
+    "en": "\"I sent it to a man,\" she says. \"And he gave it all back. So rude.\""
+   },
+   "destacar": {
+    "en": [
+     "back.",
+     "rude.\""
+    ]
+   },
+   "y_sub": 560
+  },
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "toni_camarero",
+     "expr": "sorpresa",
+     "pose": "señala",
+     "x": 300,
+     "y": 2000,
+     "escala": 1.45,
+     "sudor": true
+    },
+    {
+     "n": "madre",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 780,
+     "y": 2000,
+     "escala": 1.45,
+     "girar": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "dibujo",
+     "svg": "<path d=\"M-70,-110 L70,-110 L84,110 L-84,110 Z\" fill=\"#bfe9ff\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-78,0 L78,0 L84,110 L-84,110 Z\" fill=\"#5bbcf0\"/><path d=\"M78,-60 Q150,-50 140,20 Q130,70 82,60\" fill=\"none\" stroke=\"#1b1b1f\" stroke-width=\"16\"/>",
+     "x": 540,
+     "y": 960,
+     "escala": 1.2,
+     "mueve": [
+      [
+       0,
+       0,
+       0,
+       -70
+      ],
+      [
+       2.4,
+       0,
+       0,
+       -95
+      ]
+     ]
+    },
+    {
+     "tipo": "dibujo",
+     "svg": "<path d=\"M0,0 Q-60,120 -40,420 L40,420 Q30,140 40,0 Z\" fill=\"#5bbcf0\" stroke=\"#1b1b1f\" stroke-width=\"8\"/>",
+     "x": 650,
+     "y": 1010,
+     "escala": 1.4,
+     "mueve": [
+      [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       2.4,
+       0,
+       40,
+       0,
+       1.2
+      ]
+     ]
+    }
+   ],
+   "texto": {
+    "en": "Toni pours the water. In the glass. On the menu. On her."
+   },
+   "destacar": {
+    "en": [
+     "menu.",
+     "her."
+    ]
+   },
+   "y_sub": 560
+  },
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "toni_camarero",
+     "expr": "normal",
+     "pose": "señala",
+     "x": 300,
+     "y": 2050,
+     "escala": 1.5
+    },
+    {
+     "n": "madre",
+     "expr": "normal",
+     "pose": "cruzado",
+     "x": 780,
+     "y": 2050,
+     "escala": 1.5,
+     "girar": true
+    }
+   ],
+   "objetos": [],
+   "texto": {
+    "en": "\"Maybe he was being honest,\" says Toni. \"Maybe he was being stupid,\" she says."
+   },
+   "destacar": {
+    "en": [
+     "honest,\"",
+     "stupid,\""
+    ]
+   },
+   "y_sub": 560
+  },
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 760,
+     "y": 2050,
+     "escala": 1.55,
+     "girar": true
+    },
+    {
+     "n": "toni_camarero",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 280,
+     "y": 2050,
+     "escala": 1.45
+    }
+   ],
+   "objetos": [],
+   "texto": {
+    "en": "\"If I ever find him, half of my company is his.\""
+   },
+   "destacar": {
+    "en": [
+     "half",
+     "his.\""
+    ]
+   },
+   "camara": {
+    "zoom": [
+     1.0,
+     1.2
+    ],
+    "giro": [
+     0,
+     0
+    ],
+    "foco": [
+     640,
+     950
+    ],
+    "golpes": []
+   },
+   "y_sub": 560
+  },
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "toni_camarero",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 540,
+     "y": 2250,
+     "escala": 1.8,
+     "mueve": [
+      [
+       0,
+       0,
+       260,
+       0
+      ],
+      [
+       0.25,
+       0,
+       -40,
+       0
+      ],
+      [
+       0.45,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "dibujo",
+     "svg": "<path d=\"M-70,-110 L70,-110 L84,110 L-84,110 Z\" fill=\"#bfe9ff\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-78,0 L78,0 L84,110 L-84,110 Z\" fill=\"#5bbcf0\"/><path d=\"M78,-60 Q150,-50 140,20 Q130,70 82,60\" fill=\"none\" stroke=\"#1b1b1f\" stroke-width=\"16\"/>",
+     "x": 900,
+     "y": 1500,
+     "escala": 1.3,
+     "mueve": [
+      [
+       0,
+       -250,
+       -500,
+       0
+      ],
+      [
+       0.5,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "texto": {
+    "en": "Toni puts down the water. He stands up straight. \"I'm him,\" he says. \"I'm Toni.\""
+   },
+   "destacar": {
+    "en": [
+     "him,\"",
+     "Toni.\""
+    ]
+   },
+   "camara": {
+    "zoom": [
+     1.02,
+     1.2
+    ],
+    "giro": [
+     0,
+     0
+    ],
+    "foco": [
+     540,
+     950
+    ],
+    "golpes": [
+     0.25
+    ]
+   },
+   "y_sub": 560
+  },
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "toni_camarero",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 540,
+     "y": 3000,
+     "escala": 2.7
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "dibujo",
+     "svg": "<rect x=\"-210\" y=\"-70\" width=\"420\" height=\"140\" rx=\"20\" fill=\"#fffbe9\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"34\" font-family=\"Arial\" font-weight=\"900\" font-size=\"100\" text-anchor=\"middle\" fill=\"#1b1b1f\">KEVIN</text>",
+     "x": 540,
+     "y": 1720,
+     "escala": 1.0,
+     "mueve": [
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "texto": {
+    "en": "She looks at his name tag. He borrowed the uniform."
+   },
+   "destacar": {
+    "en": [
+     "name",
+     "borrowed"
+    ]
+   },
+   "camara": {
+    "zoom": [
+     1.0,
+     1.3
+    ],
+    "giro": [
+     0,
+     0
+    ],
+    "foco": [
+     540,
+     1700
+    ],
+    "golpes": []
+   },
+   "y_sub": 560
+  },
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 780,
+     "y": 1900,
+     "escala": 1.4,
+     "girar": true
+    },
+    {
+     "n": "toni_camarero",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 300,
+     "y": 1900,
+     "escala": 1.4
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "contador",
+     "valor": {
+      "en": "+$889"
+     },
+     "etiqueta": {
+      "en": "DAY 101 BALANCE"
+     },
+     "color": "#2a9d8f",
+     "y": 400
+    }
+   ],
+   "texto": {
+    "en": "\"Sure you are, Kevin,\" she says. And she tips him one dollar."
+   },
+   "destacar": {
+    "en": [
+     "Kevin,\"",
+     "dollar."
+    ]
+   }
+  }
+ ]
+}

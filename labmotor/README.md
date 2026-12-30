@@ -40,6 +40,9 @@ El dibujo de la frase 0 enseña LO QUE DICE el gancho, grande y raro (la mano gi
 frase 2 en el que ya se ve el problema (`ARRANQUE = at(2, .5)`). Mientras se dice el gancho, el vídeo enseña la frase 2 desde ese
 momento con el texto del gancho encima (`TX['hook']`). La primera casilla de la hoja es el fotograma 0: míralo.
 
+**El primer segundo se mueve** (30/12, modelos `ysi346` y `ysi349`): `plano(..., giro=(-6, 2), golpes=(.16, 1.1))` tuerce la cámara y la endereza, y da un temblor en
+cada segundo de `golpes`. Lo que no debe torcerse (contadores) va dentro de `fijo(fn)`. Se comprueba con `python3 motor/arranque.py hoja.jpg ysiNNN`.
+
 **Quitar una frase sin tocar la escena:** pon su texto a `""` en el episodio. No se dice ni se ve y las demás conservan su número.
 La frase 0 no se puede quitar.
 

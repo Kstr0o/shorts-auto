@@ -1,0 +1,510 @@
+{
+ "n": 121,
+ "formato": "toni",
+ "idiomas": [
+  "en"
+ ],
+ "tono_voz": "humor",
+ "musica": "epico",
+ "titulo_fijo": {
+  "en": "DAY 100"
+ },
+ "titulo": {
+  "en": "He Became a Millionaire. The Bank Wants It Back (Day 100) 💸"
+ },
+ "descripcion": {
+  "en": "Day 100 of 100. There is a million dollars in Toni's account, and he has it until midnight.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+ },
+ "tags": {
+  "en": [
+   "comedy",
+   "animation",
+   "toni",
+   "broke to millionaire",
+   "millionaire",
+   "bank",
+   "day 100"
+  ]
+ },
+ "originalidad": "The finale of the series: he makes the million, gives it back, and it was his. It answers the course he sold on day two.",
+ "gancho": {
+  "formula": "reto",
+  "porque": "El millon esta en la pantalla y la persona que se lo lleva esta en la puerta: las dos cosas a la vez.",
+  "descartados": [
+   "You are a millionaire until midnight.",
+   "The bank just made a mistake, and you are rich.",
+   "One million dollars, four hours.",
+   "He did it. And somebody is knocking.",
+   "A stranger just sent you a million dollars.",
+   "Would you give back a million dollars?",
+   "You have a million dollars. Do not touch it.",
+   "The richest four hours of your life.",
+   "Day one hundred, and the number has seven digits."
+  ]
+ },
+ "escenas": [
+  {
+   "fondo": "lab:09-pasillo-puerta",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 300,
+     "y": 2330,
+     "escala": 1.85,
+     "sudor": true,
+     "mueve": [
+      [
+       0,
+       0,
+       60,
+       -4
+      ],
+      [
+       0.2,
+       0,
+       -30,
+       3
+      ],
+      [
+       0.5,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "n": "banquero",
+     "expr": "enfadado",
+     "pose": "señala",
+     "x": 900,
+     "y": 2150,
+     "escala": 1.5,
+     "girar": true,
+     "mueve": [
+      [
+       0,
+       420,
+       0,
+       6
+      ],
+      [
+       0.35,
+       -20,
+       0,
+       -3
+      ],
+      [
+       0.5,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "dibujo",
+     "svg": "<rect x=\"-190\" y=\"-330\" width=\"380\" height=\"660\" rx=\"46\" fill=\"#25262b\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-160\" y=\"-290\" width=\"320\" height=\"580\" rx=\"24\" fill=\"#eafff3\"/><text x=\"0\" y=\"-150\" font-family=\"Arial\" font-weight=\"700\" font-size=\"44\" text-anchor=\"middle\" fill=\"#1b1b1f\">BALANCE</text><text x=\"0\" y=\"-40\" font-family=\"Arial\" font-weight=\"900\" font-size=\"52\" text-anchor=\"middle\" fill=\"#2a9d8f\">$1,000,888</text>",
+     "x": 640,
+     "y": 600,
+     "escala": 0.92,
+     "mueve": [
+      [
+       0,
+       -60,
+       160,
+       -16
+      ],
+      [
+       0.2,
+       0,
+       -20,
+       -6
+      ],
+      [
+       0.4,
+       0,
+       0,
+       -9
+      ],
+      [
+       2,
+       0,
+       -10,
+       -4
+      ]
+     ]
+    }
+   ],
+   "texto": {
+    "en": "There's a million dollars in your account. And a man from the bank is at your door."
+   },
+   "destacar": {
+    "en": [
+     "million",
+     "door."
+    ]
+   },
+   "camara": {
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "giro": [
+     -5,
+     4
+    ],
+    "foco": [
+     540,
+     950
+    ],
+    "golpes": [
+     0.2,
+     1.7
+    ]
+   },
+   "y_sub": 1560
+  },
+  {
+   "fondo": "lab:09-pasillo-puerta",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "enfadado",
+     "pose": "cruzado",
+     "x": 740,
+     "y": 2000,
+     "escala": 1.5,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "normal",
+     "x": 300,
+     "y": 2000,
+     "escala": 1.45
+    }
+   ],
+   "objetos": [],
+   "texto": {
+    "en": "\"It's a mistake,\" says the banker. \"We need it back by midnight.\""
+   },
+   "destacar": {
+    "en": [
+     "mistake,\"",
+     "midnight.\""
+    ]
+   },
+   "y_sub": 560
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "feliz",
+     "pose": "arriba",
+     "x": 540,
+     "y": 2150,
+     "escala": 1.7
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "1,000,000"
+     },
+     "y": 430,
+     "tam": 150,
+     "color": "#ffd60a"
+    }
+   ],
+   "texto": {
+    "en": "Day one hundred. He did it. He's a millionaire."
+   },
+   "destacar": {
+    "en": [
+     "did",
+     "millionaire."
+    ]
+   },
+   "camara": {
+    "zoom": [
+     1.0,
+     1.18
+    ],
+    "giro": [
+     0,
+     0
+    ],
+    "foco": [
+     540,
+     950
+    ],
+    "golpes": [
+     0.05
+    ]
+   },
+   "y_sub": 1560,
+   "sfx": "caja"
+  },
+  {
+   "fondo": "lab:09-pasillo-puerta",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "señala",
+     "x": 300,
+     "y": 2000,
+     "escala": 1.45
+    },
+    {
+     "n": "banquero",
+     "expr": "normal",
+     "pose": "cruzado",
+     "x": 760,
+     "y": 2000,
+     "escala": 1.5,
+     "girar": true
+    }
+   ],
+   "objetos": [],
+   "texto": {
+    "en": "\"Can I keep it until then?\" The banker looks at his watch. \"Four hours.\""
+   },
+   "destacar": {
+    "en": [
+     "keep",
+     "hours.\""
+    ]
+   },
+   "y_sub": 560
+  },
+  {
+   "fondo": "lab:127-tienda-ropa",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "enfadado",
+     "pose": "cruzado",
+     "x": 800,
+     "y": 1900,
+     "escala": 1.35,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "chulo",
+     "pose": "cruzado",
+     "x": 320,
+     "y": 1900,
+     "escala": 1.4,
+     "mueve": [
+      [
+       0,
+       -500,
+       0,
+       0
+      ],
+      [
+       0.6,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "objetos": [],
+   "texto": {
+    "en": "So he walks into the most expensive store in town. \"Just looking,\" he says. And for once, it's true."
+   },
+   "destacar": {
+    "en": [
+     "expensive",
+     "true."
+    ]
+   },
+   "y_sub": 560
+  },
+  {
+   "fondo": "lab:09-pasillo-puerta",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "normal",
+     "pose": "señala",
+     "x": 800,
+     "y": 2000,
+     "escala": 1.5,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "triste",
+     "pose": "señala",
+     "x": 280,
+     "y": 2000,
+     "escala": 1.45
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "dibujo",
+     "svg": "<rect x=\"-260.0\" y=\"-150.0\" width=\"520\" height=\"300\" rx=\"14\" fill=\"#fffbe9\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"-86.0\" font-family=\"Arial\" font-weight=\"700\" font-size=\"50\" text-anchor=\"middle\" fill=\"#1b1b1f\">I GIVE IT BACK</text><text x=\"0\" y=\"-18.0\" font-family=\"Arial\" font-weight=\"700\" font-size=\"50\" text-anchor=\"middle\" fill=\"#1b1b1f\"></text><text x=\"0\" y=\"50.0\" font-family=\"Arial\" font-weight=\"700\" font-size=\"50\" text-anchor=\"middle\" fill=\"#1b1b1f\">x Toni</text>",
+     "x": 540,
+     "y": 1330,
+     "escala": 1.1,
+     "mueve": [
+      [
+       0,
+       0,
+       400,
+       8
+      ],
+      [
+       0.3,
+       0,
+       0,
+       -3
+      ]
+     ]
+    }
+   ],
+   "texto": {
+    "en": "Midnight. He signs. And the million goes home without him."
+   },
+   "destacar": {
+    "en": [
+     "signs.",
+     "without"
+    ]
+   },
+   "y_sub": 560
+  },
+  {
+   "fondo": "lab:09-pasillo-puerta",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "feliz",
+     "pose": "señala",
+     "x": 800,
+     "y": 2000,
+     "escala": 1.5,
+     "girar": true
+    },
+    {
+     "n": "toni",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 280,
+     "y": 2000,
+     "escala": 1.45
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "dibujo",
+     "svg": "<rect x=\"-150.0\" y=\"-95.0\" width=\"300\" height=\"190\" rx=\"14\" fill=\"#fffbe9\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"-31.0\" font-family=\"Arial\" font-weight=\"700\" font-size=\"46\" text-anchor=\"middle\" fill=\"#1b1b1f\">TO: TONI</text>",
+     "x": 540,
+     "y": 1300,
+     "escala": 1.1,
+     "mueve": [
+      [
+       0,
+       260,
+       0,
+       10
+      ],
+      [
+       0.4,
+       0,
+       0,
+       -4
+      ]
+     ]
+    }
+   ],
+   "texto": {
+    "en": "\"You're an honest man,\" says the banker. And he gives him the note that came with the money."
+   },
+   "destacar": {
+    "en": [
+     "honest",
+     "note"
+    ]
+   },
+   "y_sub": 560
+  },
+  {
+   "fondo": "habitacion_noche",
+   "personajes": [
+    {
+     "n": "toni",
+     "expr": "sorpresa",
+     "pose": "normal",
+     "x": 540,
+     "y": 2480,
+     "escala": 1.9
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "dibujo",
+     "svg": "<rect x=\"-410.0\" y=\"-200.0\" width=\"820\" height=\"400\" rx=\"14\" fill=\"#fffbe9\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"-136.0\" font-family=\"Arial\" font-weight=\"700\" font-size=\"62\" text-anchor=\"middle\" fill=\"#1b1b1f\">Dear Toni,</text><text x=\"0\" y=\"-56.0\" font-family=\"Arial\" font-weight=\"700\" font-size=\"62\" text-anchor=\"middle\" fill=\"#1b1b1f\">I bought your course</text><text x=\"0\" y=\"24.0\" font-family=\"Arial\" font-weight=\"700\" font-size=\"62\" text-anchor=\"middle\" fill=\"#1b1b1f\">on day two. It worked.</text><text x=\"0\" y=\"104.0\" font-family=\"Arial\" font-weight=\"700\" font-size=\"62\" text-anchor=\"middle\" fill=\"#1b1b1f\">THIS IS YOUR HALF.</text>",
+     "x": 540,
+     "y": 760,
+     "escala": 1.1,
+     "mueve": [
+      [
+       0,
+       0,
+       300,
+       6
+      ],
+      [
+       0.3,
+       0,
+       0,
+       -2
+      ]
+     ]
+    }
+   ],
+   "texto": {
+    "en": "\"Dear Toni. I bought your course on day two. It worked. This is your half.\""
+   },
+   "destacar": {
+    "en": [
+     "course",
+     "worked.",
+     "half.\""
+    ]
+   },
+   "camara": {
+    "zoom": [
+     1.0,
+     1.16
+    ],
+    "giro": [
+     0,
+     0
+    ],
+    "foco": [
+     540,
+     800
+    ],
+    "golpes": []
+   },
+   "y_sub": 1640
+  }
+ ]
+}

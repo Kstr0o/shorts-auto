@@ -20,7 +20,7 @@
 > | Canal | Como se aplica |
 > |---|---|
 > | Laboratorios (Y si) | `ARRANQUE` en la escena y final en el nombre o el ultimo golpe (ver `labmotor/README.md`). La primera frase es algo que te pasa a TI (en nuestras curvas pierde 2-9 %), nunca un dato (13-20 %); "¿Y si...?" en la mitad como mucho (`GUION.md`). El consejo de salud va en la descripcion, nunca se quita. |
-> | Broke Toons (Toni) | Escena 0 = el sitio, las caras y el objeto de la escena donde se tuerce, contada con "you". Despues "That's Toni, day N" y que vende hoy. Modelos: `ep104`, `ep105`, `ep106`. El fotograma 0 lleva ya el objeto. |
+> | Broke Toons (Toni) | Escena 0 = el sitio, las caras y el objeto de la escena donde se tuerce, contada con "you". Sin presentarlo: el dia va en el cartel (cambio 30/12, `GUION.md` apartado 0). Modelos: `ep120`, `ep121`, `ep122`. El fotograma 0 lleva ya el objeto. |
 > | Historias Sin Blanca | Igual que hasta ahora ("you" y peligro desde el fotograma 0). La ultima frase es el ultimo golpe de la historia, no una pregunta. En los capitulos de los largos siguen valiendo los cortes a medias. |
 > | Stud Town | `LOTE.md` de roblox-videos, apartado del 22/12. |
 > | Ingenieria (PC del dueno) | Fotograma 0 = la maqueta fallando o a punto; primera frase en segunda persona con el objeto que tienes en casa; acaba en el remate. |
@@ -34,15 +34,15 @@
 >
 > | Canal | La idea de todos los guiones | Duracion | Dejar de hacer |
 > |---|---|---|---|
-> | El Laboratorio (es) | Que pasa dentro de TI con algo que ya te ha pasado (el chicle que te tragaste, la astilla que nunca salio, un chichon) | **10 de los 14 en 60-75 s** (220-265 palabras, 20-24 escenas); los otros 4, en 30-36 s como hasta ahora | paises, clima, ciudades, aparatos electronicos, cerebro y dormir |
-> | The Mad Maybe Lab (en) | Como hace su trabajo un aparato que usas cada dia, resuelto CON el espectador: solucion obvia, por que falla, arreglo, lo que rompe ese arreglo... y la solucion de verdad al final (como nota una maquina que tu moneda es falsa, por que se bloquean los carros del super) | **10 de los 14 en 75-120 s** (270-400 palabras, 24-32 escenas); los otros 4, en 30-36 s | traducir temas del Laboratorio, geografia, cerebro y dormir |
+> | El Laboratorio (es) | Que pasa dentro de TI con algo que ya te ha pasado (el chicle que te tragaste, la astilla que nunca salio, un chichon) | **7 escaleras de 35-50 s** (30/12, `GUION.md` apartado 0); 5 en 60-75 s (220-265 palabras, 20-24 escenas); 2 en 30-36 s | paises, clima, ciudades, aparatos electronicos, cerebro y dormir |
+> | The Mad Maybe Lab (en) | Como hace su trabajo un aparato que usas cada dia, resuelto CON el espectador: solucion obvia, por que falla, arreglo, lo que rompe ese arreglo... y la solucion de verdad al final (como nota una maquina que tu moneda es falsa, por que se bloquean los carros del super) | **7 escaleras de 35-50 s** (30/12, `GUION.md` apartado 0); 5 en 75-120 s (270-400 palabras, 24-32 escenas); 2 en 30-36 s | traducir temas del Laboratorio, geografia, cerebro y dormir |
 > | Historias Sin Blanca (en) | "I" ve u oye algo que nadie mas puede, y le toca a su familia (cuantas cenas te quedan con tu madre, una luz que se apaga con cada mentira de tu padre) | **75-100 s, historia ENTERA** (220-290 palabras) | las partes de los largos |
 > | Broke Toons (en) | Toni en un trabajo o una entrevista, con una logica absurda que encaja; dos personajes y frases muy cortas | 30-45 s, nunca mas | empezar el titulo por "Day N of 100"; Navidad, Halloween y demas temporada |
 > | Stud Town | `LOTE.md` de roblox-videos, apartado del 25/12 | | |
 > | Ingenieria (PC del dueno) | Alguien quiere evitar un problema en su casa y cada arreglo rompe otra cosa (te roban los paquetes de la puerta, un armario que se convierte en cuarto secreto) | 75-100 s | datos tecnicos sin nadie a quien le pase algo |
 >
-> - **Los 4 Shorts cortos de cada Laboratorio llevan la MISMA idea** que los largos: asi se compara solo la duracion. En el json,
->   `"formula": "larga"` o `"formula": "corta"`. Reparte los cortos por la semana, no todos juntos.
+> - **Los cortos de cada Laboratorio llevan la MISMA idea** que los largos: asi se compara solo la duracion. En el json,
+>   `"formula": "larga"`, `"formula": "corta"` o `"formula": "escalera"`. Reparte los cortos por la semana, no todos juntos.
 >   En el lote del 29/12 cuentan como cortos los que ya estaban escritos y sin planificar (ysi306 y ysi308 en ES, ysi314 y ysi315 en EN).
 > - **Voz larga probada el 25/12** (run 51843457971): 237 palabras en ES salen en 64 s y 267 en EN en 72 s, con parecido 1,0 y 0,996 y 27-39 min de
 >   maquina por video. Con 14 escenas, como en los cortos, cada dibujo se queda parado demasiado: por eso los largos llevan mas escenas.
@@ -54,7 +54,7 @@
 >   pueden reusar sus sitios y su reparto. Ya no hay anzuelos de reserva: los 4 se publican.
 >   `his035` ya estaba escrito con partes: quitarle `"partes": true` y cambiar sus 2 anzuelos por 4 Shorts de estos antes de planificarlo.
 > - **Broke Toons, titulo:** primero la situacion y el dia al final, entre parentesis: "He Wants a Refund for the Sandwich He Ate (Day 112)".
->   En el video, "That's Toni, day N" se queda donde estaba.
+>   En el video, el dia va en el cartel del saldo, no en la voz (30/12).
 > - **Titulos del Mad Maybe Lab:** valen tambien "How a [thing] Knows [X]", "Why [thing] [does X]" y "Where Do [things] Go?".
 > - **No repetirse sigue mandando:** misma idea no es mismo tema. Antes de escribir, buscar el mecanismo en `episodios/*.json`.
 > - **Cuando se juzga:** con los 10 primeros juntos, nunca con uno. Si alguno pasa de 5.000 vistas o la mediana del canal se triplica, 10 variaciones mas
@@ -290,7 +290,7 @@
 >   compara titulos: antes de escribir, busca tambien el MECANISMO en `episodios/*.json`, en los dos idiomas).
 >   Quemados (propuestos y no escritos, no reusar): ysi242-250, 252-267, 269, 271, 272, 274, 276, 277, 281, 284, 286, 287,
 >   289, 290, 295, 296, 300, 305, 307, 309, 310, 312, 313, 316, 317.
->   Escritos el 29/12 y en cola: ysi318-329 (ES), ysi333-344 (EN), ep110-119. Siguiente id libre: **ysi346**, **ep120** (dia 99, Toni empieza en +$688) e **his040** (ysi330-332 y ysi345 propuestos y no escritos, no reusar). La prueba `"prueba": "lista"` va en ysi268 (ES) y ysi301 (EN), lote del 22/12 (casillas: `lista()` en `labmotor/base.py`).
+>   Escritos el 29/12 y en cola: ysi318-329 (ES), ysi333-344 (EN), ep110-119. Escritos el 30/12 y SIN planificar, para el lote del 5/1 (cuentan dentro de sus 14): ysi346-348 (ES), ysi349-351 (EN) (solo ysi346 e ysi349 tienen ya la escena; las otras cuatro, por dibujar), ep120-122 (dias 99-101), his040_s1-_s3. Siguiente id libre: **ysi352**, **ep123** (dia 102, Toni empieza en +$889) e **his040** (el largo y su _s4) (ysi330-332 y ysi345 propuestos y no escritos, no reusar). La prueba `"prueba": "lista"` va en ysi268 (ES) y ysi301 (EN), lote del 22/12 (casillas: `lista()` en `labmotor/base.py`).
 >
 > **Y si (Laboratorio y Mad Maybe Lab):**
 > - Cada escena lleva `"dibujo"`: una linea con lo que se ve ("El prota apoya la mano en la sarten y luego se mira la ampolla").

@@ -1,6 +1,6 @@
 // Estilo plano: pinta un plano del guion (mismo formato que el motor 3D) en un lienzo 2D.
 // Devuelve donde queda la cabeza del primer personaje en pantalla, como el motor 3D, para simbolos, anillos y bocadillos.
-import {personaje, cabezaEn, alfa, OBJETOS} from './personaje.js';
+import {personaje, cabezaEn, alfa, caja, OBJETOS} from './personaje.js';
 import SITIOS, {esNoche} from './sitios.js';
 export {SITIOS, OBJETOS};
 
@@ -9,6 +9,30 @@ const azar = n => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x
 const PXM = 120;
 const ESC = 1.5;   // tamano de los personajes sobre las marcas   // pixeles por metro: andar (1,1 m/s) y correr (3,4 m/s) avanzan igual que en 3D
 const TINTE_HORA = {tarde: ['#ff9a50', 0.14], amanecer: ['#ff9ab0', 0.12], noche: ['#3a4080', 0.3], madrugada: ['#3a5a90', 0.24]};
+
+// valor en t de una lista de claves [[t, a, b, ...], ...] (para "mueve", "alfa" y la camara)
+function claves(K, t) {
+  if (t <= K[0][0]) return K[0].slice(1);
+  for (let i = 1; i < K.length; i++) if (t < K[i][0]) { const u = suave((t - K[i - 1][0]) / (K[i][0] - K[i - 1][0])); return K[i].slice(1).map((v, j) => (K[i - 1][j + 1] ?? 0) + (v - (K[i - 1][j + 1] ?? 0)) * u); }
+  return K.at(-1).slice(1);
+}
+// pinta aparte y pega de una vez con transparencia: sin esto se ven las piezas de dentro del personaje
+let hoja;
+function capa(g, alfa, dibuja) {
+  if (alfa <= 0) return;
+  hoja ||= document.createElement('canvas'); hoja.width = g.canvas.width; hoja.height = g.canvas.height;
+  const h = hoja.getContext('2d'); h.setTransform(g.getTransform()); dibuja(h);
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = alfa; g.drawImage(hoja, 0, 0);
+}
+// "numero": [[0, 10], [1.2, 7]]: contador encima de la cabeza; cada cambio da un salto. "numeroTxt": lo que cuenta
+function numero(g, a, t) {
+  const N = a.q.numero.filter(n => n[0] <= t).at(-1) || a.q.numero[0], k = 1 + 0.45 * Math.exp(-(t - N[0]) * 7) * (N[0] > 0), r = 34 * a.s, l = r * (0.75 + 0.45 * String(N[1]).length), x = a.cab[0], y = a.cab[1] - 62 * a.s * (a.c.k || 1) - r;
+  g.save(); g.translate(x, y); g.scale(k, k); g.textAlign = 'center'; g.textBaseline = 'middle';
+  caja(g, -l, -r, l * 2, r * 2, N[1] < 5 ? '#e8402e' : '#ffd23a', r * 0.35, 6);
+  g.fillStyle = N[1] < 5 ? '#ffffff' : '#232026'; g.font = `700 ${r * 1.7}px Fredoka`; g.fillText(N[1], 0, r * 0.1);
+  if (a.q.numeroTxt) { g.font = `700 ${r * 0.52}px Fredoka`; g.lineWidth = r * 0.2; g.strokeStyle = '#232026'; g.lineJoin = 'round'; g.strokeText(a.q.numeroTxt, 0, -r * 1.38); g.fillStyle = '#ffffff'; g.fillText(a.q.numeroTxt, 0, -r * 1.38); }
+  g.restore();
+}
 
 // quien sale, donde y mirando a quien
 function reparto(S, e, guion, t) {
@@ -19,12 +43,12 @@ function reparto(S, e, guion, t) {
   });
   // sin moverse, cada uno mira hacia los demas
   A.forEach(a => { if (a.vel || A.length < 2) return; const otros = A.filter(b => b !== a), mx = otros.reduce((s, b) => s + b.x, 0) / otros.length; if (Math.abs(mx - a.x) > 20) a.facing = mx > a.x ? 1 : -1; });
-  A.forEach(a => { a.o = {x: a.x, y: a.y, s: a.s, facing: a.facing, pose: a.q.pose, sentado: a.sentado, e: a.q.e, mira: a.q.mira, objeto: a.q.objeto, mano: a.q.mano, t, semilla: a.semilla}; a.cab = cabezaEn(a.c, a.o); });
+  A.forEach(a => { a.fija = {x: a.x, y: a.y, s: a.s, cab: cabezaEn(a.c, {x: a.x, y: a.y, s: a.s, facing: a.facing, pose: a.q.pose, sentado: a.sentado, t: 0})}; const [mx, my, mg, me] = claves(a.q.mueve || [[0, 0, 0]], t); a.x += mx; a.y += my; a.s *= me ?? 1; a.o = {giro: mg || 0, x: a.x, y: a.y, s: a.s, facing: a.facing, pose: a.q.pose, sentado: a.sentado, e: a.q.e, mira: a.q.mira, objeto: a.q.objeto, mano: a.q.mano, habla: a.q.habla, t, semilla: a.semilla}; a.cab = cabezaEn(a.c, a.o); });
   return A;
 }
 function encuadre(o, A, n) {
   if (!o.auto) return {x: o.x, y: o.y, z: o.z};
-  const [tipo, ids] = o.auto.split(':'), B = ids.split(',').map(id => A.find(a => a.q.id === id)).filter(Boolean);
+  const [tipo, ids] = o.auto.split(':'), B = ids.split(',').map(id => A.find(a => a.q.id === id)).filter(Boolean).map(a => a.q.mueve ? {...a, ...a.fija} : a);   // la camara no persigue lo que se mueve con "mueve"
   const a = B[0], k = (a.c.k || 1) * a.s;
   if (tipo === 'dos' && B[1]) { const dx = Math.abs(B[1].x - a.x), z = Math.max(1, Math.min(1.8, 1500 / (dx + 600))); return {x: (a.x + B[1].x) / 2, y: (a.cab[1] + B[1].cab[1]) / 2 + 150, z, dx}; }
   if (tipo === 'cara') return {x: a.cab[0] + a.facing * 60 * k * (n % 2 ? -1 : 1) * 0.5, y: a.cab[1] + 90 * k, z: 2.3 / k};
@@ -61,22 +85,29 @@ function ondas(g, x, y, r, t) {
 // p = plano de la linea de tiempo {e, ini, dur, eIni, o}; grado = ANIMOS[animo]
 export function pintar(g, p, t, guion, grado, W, H) {
   const e = p.e, S = SITIOS[e.sitio], te = t - p.eIni, tl = t - p.ini, k = suave(tl / p.dur) * 0.5 + (tl / p.dur) * 0.5;
-  const c = {hora: e.hora || 'noche', t, luz: e.luz, e}, A = reparto(S, e, guion, te);
+  const c = {hora: e.hora || 'noche', t, te, luz: e.luz, e}, A = reparto(S, e, guion, te);
   const cam = encuadre(p.o, A, p.o.n ?? Math.round(p.ini * 7)), lado = (Math.round(p.ini * 10) % 2 ? -1 : 1);
   if (H > W) { if (!p.o.auto && !p.o.fijo && A.length) cam.x = A.reduce((s, a) => s + a.x, 0) / A.length; cam.z *= p.o.auto ? 0.72 : p.o.fijo ? 1 : 0.85; if (cam.dx) cam.z = Math.max(0.64, Math.min(cam.z, 607 / (cam.dx + 230))); }   // 'dos' en vertical: caben los dos enteros
-  if (H > W && !p.o.fijo) cam.y = Math.max(cam.y, 760);   // en vertical los pies quedan por encima del subtitulo   // en vertical el encuadre sigue a los personajes
+  if (H > W && !p.o.fijo && p.o.auto && p.o.zoom) cam.y = (A.find(a => p.o.auto.endsWith(':' + a.q.id)) || A[0]).fija.cab[1] + 190 / (cam.z * p.o.zoom[1] * H / 1080);   // cara grande: la cabeza a un 40 % de alto
+  else if (H > W && !p.o.fijo) cam.y = Math.max(cam.y, 760);   // en vertical los pies quedan por encima del subtitulo   // en vertical el encuadre sigue a los personajes
   let z = cam.z * (H / 1080) * (1 + 0.06 * k), x = cam.x + lado * 24 * k, y = cam.y;
   const vw = W / z / 2, vh = H / z / 2;
   x = Math.max(vw - 300, Math.min(1920 + 300 - vw, x)); y = Math.max(vh - 350, Math.min(1080 + 300 - vh, y));
   const zoom = e.transicion === 'zoom' && te < 0.4 ? 1 + 0.18 * (1 - suave(te / 0.4)) : 1, tiembla = (e.transicion === 'rebobinar' || e.transicion === 'avance') ? (azar(Math.floor(t * 20)) - 0.5) * 14 : 0;
+  // del plano: "zoom" y "giro" son [de, a] y entran en 0,5 s (o en el tercer numero); "golpes": [t] temblores
+  const u = suave(tl / ((p.o.zoom || p.o.giro || [])[2] || 0.5)), giro = p.o.giro ? (p.o.giro[0] + (p.o.giro[1] - p.o.giro[0]) * u) * Math.PI / 180 : 0;
+  if (p.o.zoom) z *= p.o.zoom[0] + (p.o.zoom[1] - p.o.zoom[0]) * u;
+  const golpe = (p.o.golpes || []).reduce((s, b) => tl < b ? s : s + Math.exp(-(tl - b) * 9) * Math.sin((tl - b) * 70), 0) * 34;
   z *= zoom; y += Math.sin(t * 1.7) * 1.5;
-  g.save(); g.setTransform(z, 0, 0, z, W / 2 - x * z + tiembla, H / 2 - y * z);
+  g.save(); g.setTransform(1, 0, 0, 1, W / 2 + tiembla + golpe * 0.4, H / 2 + golpe); g.rotate(giro); g.scale(z, z); g.translate(-x, -y);
+  const M = g.getTransform();
   S.fondo(g, c);
   for (const q of (e.quien || []).filter(q => q.reflejo)) reflejo(g, S, q, guion.reparto?.[q.id] || {}, te);
-  [...A].sort((a, b) => a.y - b.y).forEach(a => { if (a.c.sombra) { g.save(); g.filter = 'brightness(0)'; g.globalAlpha = 0.82; } personaje(g, a.c, a.o); if (a.c.sombra) g.restore(); if (a.q.fx === 'ondas') ondas(g, a.cab[0], a.cab[1], 40 * a.s * (a.c.k || 1), te); });
+  [...A].sort((a, b) => a.fija.y - b.fija.y).forEach(a => { g.save(); if (a.c.sombra) { g.filter = 'brightness(0)'; g.globalAlpha = 0.82; } if (a.q.alfa) capa(g, claves(a.q.alfa, te)[0], h => personaje(h, a.c, a.o)); else personaje(g, a.c, a.o); g.restore(); if (a.q.fx === 'ondas') ondas(g, a.cab[0], a.cab[1], 40 * a.s * (a.c.k || 1), te); });
   S.delante?.(g, c);
+  A.forEach(a => { if (a.q.numero) numero(g, a, te); });
   g.restore();
-  const aPant = ([px, py]) => [(px - x) * z + W / 2 + tiembla, (py - y) * z + H / 2];
+  const aPant = ([px, py]) => { const q = M.transformPoint({x: px, y: py}); return [q.x, q.y]; };
   const cab = A[0] ? aPant(A[0].cab) : null;
   // hora, luz y sentimiento
   const th = TINTE_HORA[c.hora];

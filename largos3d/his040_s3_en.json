@@ -1,0 +1,509 @@
+{
+ "id": "his040_s3_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "formato": "vertical",
+ "formula": "escalera",
+ "estilo": "plano",
+ "titulo": "My Dog Said I Have Until Friday",
+ "descripcion": "He talked last night. Then he went back to being a dog.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "talking dog story",
+  "funny animated story",
+  "my dog talked"
+ ],
+ "originalidad": "El perro mete miedo una semana para librarse de que le corten las unas.",
+ "reparto": {
+  "ME": {
+   "color": "#5aa0e0",
+   "halo": "#ff7a2e",
+   "pelo": "corto",
+   "peloColor": "#8a4a20",
+   "k": 0.82
+  },
+  "DOG": {
+   "color": "#c98a4a",
+   "perro": "#d9964a",
+   "collar": "#d93a2f",
+   "k": 0.95
+  },
+  "VET": {
+   "color": "#f4f6fa",
+   "halo": "#fff",
+   "pelo": "mono",
+   "peloColor": "#e8e8ec",
+   "gabardina": "#ffffff",
+   "piernas": "#e8ecf4"
+  }
+ },
+ "gancho": {
+  "formula": "cuenta atras",
+  "porque": "Un perro enorme hablandote a la cara y una fecha limite.",
+  "descartados": [
+   "My dog wakes me up at three to say one word: run.",
+   "My dog can talk, and he only does it when he's scared.",
+   "Somebody's coming for my dog on Friday.",
+   "My dog told me to push the couch against the door.",
+   "My dog's been counting days. Out loud.",
+   "I took out the doorbell because my dog said so.",
+   "My dog won't eat. He says it's almost Friday.",
+   "My dog knows who's coming. She wears white.",
+   "My dog said my name last night, and then he said run."
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "dormitorio",
+   "hora": "tarde",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "DOG",
+     "en": "lado",
+     "pose": "quieto",
+     "e": "serio",
+     "habla": 1,
+     "mueve": [
+      [
+       0,
+       30,
+       14,
+       -8,
+       1
+      ],
+      [
+       0.22,
+       0,
+       0,
+       6,
+       1.1
+      ],
+      [
+       0.55,
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:DOG",
+     "zoom": [
+      1.5,
+      1.8,
+      0.3
+     ],
+     "giro": [
+      -9,
+      2
+     ],
+     "golpes": [
+      0.22
+     ]
+    }
+   ],
+   "texto": "My dog talked last night.",
+   "musica": "misterio"
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "tarde",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "DOG",
+     "en": "encima",
+     "pose": "quieto",
+     "e": "serio",
+     "habla": 1
+    },
+    {
+     "id": "ME",
+     "en": "lado",
+     "pose": "susto",
+     "e": "susto"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:DOG,ME"
+    },
+    {
+     "cam": "cara:DOG",
+     "zoom": [
+      1.4,
+      1.8
+     ]
+    }
+   ],
+   "texto": "He said: you've got until Friday."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "lado",
+     "pose": "quieto",
+     "e": "susto"
+    },
+    {
+     "id": "DOG",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:ME,DOG"
+    }
+   ],
+   "texto": "I said, what happens Friday? And he went back to being a dog."
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "DOG",
+     "en": "suelo",
+     "pose": "quieto",
+     "e": "serio",
+     "habla": 1
+    },
+    {
+     "id": "ME",
+     "en": "sofa2",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:DOG",
+     "zoom": [
+      1.4,
+      1.7
+     ]
+    }
+   ],
+   "texto": "Wednesday, he does it again. She's coming, he says. The lady in white.",
+   "transicion": "barrido",
+   "etiquetas": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "noche",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "izquierda",
+     "pose": "llevar",
+     "e": "miedo",
+     "mueve": [
+      [
+       0,
+       -60,
+       0,
+       0
+      ],
+      [
+       1.5,
+       -60,
+       0,
+       0
+      ],
+      [
+       2.6,
+       250,
+       20,
+       10
+      ],
+      [
+       3.2,
+       250,
+       20,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "DOG",
+     "en": "lado",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": {
+      "x": 930,
+      "y": 660,
+      "z": 0.72,
+      "fijo": true
+     }
+    }
+   ],
+   "texto": "So I take out the doorbell. I push the couch against the door.",
+   "transicion": "barrido",
+   "puerta": "cerrada",
+   "sofa": [
+    400,
+    710,
+    1.5,
+    2.6
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "encima",
+     "pose": "sentado",
+     "e": "miedo",
+     "objeto": "palo"
+    },
+    {
+     "id": "DOG",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:ME"
+    }
+   ],
+   "texto": "I sleep with a hockey stick."
+  },
+  {
+   "sitio": "salon",
+   "hora": "noche",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "DOG",
+     "en": "suelo",
+     "pose": "quieto",
+     "e": "miedo",
+     "habla": 1
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:DOG",
+     "zoom": [
+      1.3,
+      1.8,
+      2
+     ]
+    },
+    {
+     "cam": "medio:DOG"
+    }
+   ],
+   "texto": "Thursday, he won't eat. He just stares at the door. She always finds me, he says.",
+   "transicion": "barrido",
+   "etiquetas": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "dia",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "puerta",
+     "pose": "llevar",
+     "e": "miedo",
+     "objeto": "palo",
+     "mueve": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0.8,
+       0,
+       0,
+       0
+      ],
+      [
+       0.85,
+       -20,
+       -20,
+       -4
+      ],
+      [
+       1,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "DOG",
+     "en": "izquierda",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:DOG,ME",
+     "golpes": [
+      0.9,
+      1.4,
+      1.9
+     ]
+    }
+   ],
+   "texto": "Friday. Nine in the morning. Three knocks.",
+   "transicion": "flash",
+   "etiquetas": [
+    "FRIDAY"
+   ]
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "dia",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "VET",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "normal"
+    },
+    {
+     "id": "ME",
+     "en": "puerta",
+     "pose": "arriba",
+     "e": "susto",
+     "objeto": "palo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:VET,ME",
+     "giro": [
+      -6,
+      0
+     ]
+    },
+    {
+     "cam": "cara:VET"
+    }
+   ],
+   "texto": "I open it with the stick up. It's a woman, all in white.",
+   "puerta": "abierta",
+   "sofa": [
+    250,
+    250,
+    0,
+    1
+   ],
+   "transicion": "zoom"
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "dia",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "VET",
+     "en": "centro",
+     "pose": "saludar",
+     "e": "feliz",
+     "objeto": "maleta",
+     "mano": "izq"
+    },
+    {
+     "id": "DOG",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:VET,DOG"
+    }
+   ],
+   "texto": "Hi, she says. I'm here to do his nails.",
+   "puerta": "abierta",
+   "sofa": [
+    250,
+    250,
+    0,
+    1
+   ]
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "dia",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "serio"
+    },
+    {
+     "id": "DOG",
+     "en": "foto",
+     "pose": "quieto",
+     "e": "serio",
+     "habla": 1,
+     "mira": [
+      0,
+      -1
+     ]
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:ME",
+     "zoom": [
+      1.4,
+      1.5
+     ]
+    },
+    {
+     "cam": "cara:DOG",
+     "zoom": [
+      1.5,
+      1.8
+     ]
+    }
+   ],
+   "texto": "You could've said that. And he goes: you wouldn't have moved the couch.",
+   "sofa": [
+    330,
+    330,
+    0,
+    1
+   ]
+  }
+ ]
+}
