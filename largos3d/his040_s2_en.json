@@ -291,6 +291,9 @@
    "planos": [
     {
      "cam": "dos:ME,DAD"
+    },
+    {
+     "cam": "cara:ME"
     }
    ],
    "texto": "I let the air out of his tires. Fine, he says. I'll take the bus.",
@@ -484,6 +487,14 @@
      "golpes": [
       0.4
      ]
+    },
+    {
+     "cam": "cerca",
+     "zoom": [
+      1,
+      1.25,
+      2
+     ]
     }
    ],
    "texto": "At noon, my little brother goes. Now it's just me, waving, in an empty yard.",
@@ -532,6 +543,9 @@
      "golpes": [
       0.1
      ]
+    },
+    {
+     "cam": "medio:ME"
     }
    ],
    "texto": "Then the phone rings. It's Dad, and he's yelling. Get in the neighbor's car. Now.",
@@ -830,7 +844,7 @@
     }
    ],
    "texto": "And in the morning the photo's full again. And there's a foot in my face. It's about this big.",
-   "musica": "alegre"
+   "musica": "calido"
   }
  ]
 }

@@ -361,6 +361,9 @@
    "planos": [
     {
      "cam": "medio:ME"
+    },
+    {
+     "cam": "cara:ME"
     }
    ],
    "texto": "Now I eat in my room. There's a sign on my door: don't talk to me.",
@@ -570,6 +573,9 @@
    "planos": [
     {
      "cam": "dos:MOM,ME"
+    },
+    {
+     "cam": "mesa"
     }
    ],
    "texto": "We don't say a thing all night. It's the best talk we've ever had.",
