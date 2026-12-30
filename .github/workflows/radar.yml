@@ -1,0 +1,45 @@
+name: Radar de tendencias
+
+# Cada dia mira que formatos de Short estan naciendo (radar/radar.py, sin IA, solo datos publicos) y lo deja en la rama `radar`:
+# hoy.md (lo lee la tarea de Claude), estado.json.gz, formatos.json y hoja.jpg. No sube nada a ningun canal.
+on:
+  schedule:
+    - cron: '20 8 * * *'   # 09:20 Madrid (invierno), justo despues de reponerse la cuota
+  workflow_dispatch:
+    inputs:
+      orden:
+        description: 'barrer, hoja (portadas) o formatos (cambiar la lista vigilada)'
+        default: barrer
+      arg:
+        description: 'hoja: ids de video con comas. formatos: el JSON entero'
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency: radar
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: radar}
+      - run: |
+          git fetch origin radar && git worktree add -B radar ../radar-datos origin/radar \
+            || git worktree add --orphan -b radar ../radar-datos
+      - name: Radar
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          ORDEN: ${{ inputs.orden || 'barrer' }}
+          ARG: ${{ inputs.arg }}
+        run: |
+          [ "$ORDEN" = hoja ] && pip install -q pillow
+          python3 radar/radar.py "$ORDEN" ../radar-datos ${ARG:+"$ARG"}
+      - name: Guardar en la rama radar
+        run: |
+          cd ../radar-datos
+          git config user.name "shorts-bot" && git config user.email "shorts-bot@users.noreply.github.com"
+          git add -A && git commit -q -m "Radar $(date -u +%F)" || exit 0
+          git push origin radar

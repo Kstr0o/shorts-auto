@@ -1,0 +1,19 @@
+{
+ "_nota": "Radar de tendencias (radar/radar.py). Busquedas al dia = mercados x (categorias + 1) x paginas; cubo de 100 al dia compartido con originalidad.py y nicho.py.",
+ "tope_busquedas": 40,
+ "dias_barrido": 5,
+ "categorias": ["1", "20", "22", "24", "27", "28"],
+ "mercados": [
+  {"idioma": "en", "region": "US", "q": "animation", "paginas": 2},
+  {"idioma": "es", "region": "MX", "q": "animacion", "paginas": 1},
+  {"idioma": "pt", "region": "BR", "q": "animacao", "paginas": 1},
+  {"idioma": "hi", "region": "IN", "q": "3d animation", "paginas": 1}
+ ],
+ "vistas_exito": 1000000,
+ "dias_despegue": 21,
+ "mediana_dormido": 100000,
+ "max_subs": 500000,
+ "max_canales": 1500,
+ "canales_lleno": 15,
+ "max_lista": 80
+}
