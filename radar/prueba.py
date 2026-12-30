@@ -27,6 +27,12 @@ cs = list({v['c'] for v in S['videos'].values()})
 for r in H.map(lambda x: api('channels', part='snippet,statistics', id=x, maxResults=50), [','.join(cs[k:k+50]) for k in range(0, len(cs), 50)]):
     for c in r.get('items', []):
         t = c.get('statistics', {}); S['canales'][c['id']] = {'n': c['snippet']['title'], 'h': c['snippet'].get('customUrl'), 'pais': c['snippet'].get('country'), 'alta': c['snippet']['publishedAt'][:10], 'subs': int(t.get('subscriberCount', 0)), 'vistas': int(t.get('viewCount', 0)), 'nv': int(t.get('videoCount', 0))}
+if P.get('listas_max_subs'):
+    pq = [c for c, i in S['canales'].items() if i['subs'] <= P['listas_max_subs']]
+    ls = dict(zip(pq, H.map(lambda c: [i['contentDetails']['videoId'] for i in api('playlistItems', part='contentDetails', playlistId='UUSH' + c[2:], maxResults=50).get('items', [])], pq)))
+    S['listas'] = ls; todos = list(dict.fromkeys(i for l in ls.values() for i in l)); S['cortos'] = {}
+    for r in H.map(lambda x: api('videos', part='snippet,statistics', id=x, maxResults=50), [','.join(todos[k:k+50]) for k in range(0, len(todos), 50)]):
+        for v in r.get('items', []): S['cortos'][v['id']] = [v['snippet']['channelId'], v['snippet']['publishedAt'][:16], int(v.get('statistics', {}).get('viewCount', 0)), v['snippet']['title']]
 S['fuentes'] = dict(zip(P.get('fuentes', {}), H.map(web, P.get('fuentes', {}).values())))
 S['gasto'] = G; os.makedirs('radar/datos', exist_ok=True)
 json.dump(S, gzip.open(f"radar/datos/{P['salida']}.json.gz", 'wt'), ensure_ascii=False); print(G, len(S['videos']), len(S['canales']))
