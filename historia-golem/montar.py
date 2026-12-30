@@ -70,7 +70,7 @@ yy, xx = np.mgrid[0:H:4, 0:W:4].astype(np.float32); vin = 1 - .30 * np.clip(np.h
 def acaba(im, n, t):
     u = t - INI[n]
     if n == 'p01' and u < ACERCA: z = 1 + .12 * (u / ACERCA) ** 1.3; im = cv2.warpAffine(im, np.float32([[z, 0, W * .42 * (1 - z)], [0, z, H * .45 * (1 - z)]]), (W, H), flags=cv2.INTER_CUBIC)      # la camara se acerca durante el gancho
-    g = im.astype(np.float32) / 255; p = cv2.resize(g, (W // 4, H // 4), interpolation=cv2.INTER_AREA); l = p.max(2, keepdims=True); br = p * np.clip((l - .72) / .28, 0, 1); hondo = n in HONDO
+    g = im.astype(np.float32) / 255; g = g ** LUZ[n] if n in globals().get('LUZ', ()) else g; p = cv2.resize(g, (W // 4, H // 4), interpolation=cv2.INTER_AREA); l = p.max(2, keepdims=True); br = p * np.clip((l - .72) / .28, 0, 1); hondo = n in HONDO
     if hondo: br = np.maximum(br, p * .16)
     b = cv2.GaussianBlur(br, (0, 0), 4) * .55 + cv2.GaussianBlur(br, (0, 0), 14) * .55 + cv2.GaussianBlur(br, (0, 0), 34) * .35; b = cv2.resize(b, (W, H), interpolation=cv2.INTER_LINEAR); g = 1 - (1 - np.clip(g, 0, 1)) * (1 - np.clip(b * (.62 if n in SUAVE else .85), 0, 1))
     m = g.mean(2, keepdims=True); g = m + (g - m) * 1.10; g *= vin

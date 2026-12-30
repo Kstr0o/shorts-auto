@@ -10,7 +10,7 @@ def vida(n, u):
     """Corazones que le quedan a Steve en cada momento: (valor, segundos desde el ultimo cambio)."""
     q = u / DUR[n]
     if n == 'p01': return (9, u - .02) if u >= .02 else (10, 9)
-    if n == 'p08': return (9, u - .35) if u < _come8 + .75 else (10, u - _come8 - .75) if u < _come8 + 1. else (11, u - _come8 - 1.)
+    if n == 'p08': return (2, 9) if u < .35 else (1, u - .35) if u < _come8 + .75 else (2, u - _come8 - .75) if u < _come8 + 1. else (3, u - _come8 - 1.)
     if n == 'p09': return (3, 9) if u < .3 else (2, u - .3) if u < _a9 + .3 else (3, u - _a9 - .3) if u < _a9 + .55 else (4, u - _a9 - .55)
     if n == 'p10':
         j = max(k for k, c in enumerate(_c10[:-1]) if q >= c); v = 4 + j // 2; w = (q - _c10[j]) * DUR[n]; return (v - 1, w) if j % 2 == 0 else (v + 1, w)

@@ -4,6 +4,8 @@ CI = (.94, .89, .24); _o = DUR['p05'] - 2.37; NUM, LOGROS, HONDO, SUAVE, ACERCA 
 _tiro = [INI['p07'] + DUR['p07'] - .52, INI['p14'] + DUR['p14'] * .62]; _come = _t(17, True) - .30; _fin = _t(18, True) - .12          # cuando gasta cada bola, cuando muerde y cuando se abre la puerta al final
 # destellos: (plano, segundo, fuerza, color BGR, caida)
 FL = [('p01', .96, .22, (1., 1., 1.), .07), ('p05', _o, .30, CI, .10), ('p08', .10, .25, (1., 1., 1.), .08), ('p08', .44, .30, (.5, .8, 1.), .12), ('p09', 1.45, .30, (1., 1., 1.), .08), ('p15', .16, .25, (1., 1., 1.), .08), ('p15', DUR['p15'] - .32, .40, CI, .10), ('p16', .16, .35, (.55, .85, 1.), .14), ('p19', _fin - INI['p19'], .45, CI, .12)]
+# planos oscuros que se aclaran para que se lean en el movil (exponente: menos de 1 aclara)
+LUZ = dict(p03=.66, p07=.88, p09=.74, p10=.88, p11=.80, p12=.68, p13=.70, p14=.74, p15=.74, p19=.80)
 _h = {}
 def _mas(n, e): z = np.repeat(np.repeat(_png(n), e, 0), e, 1); return z[..., :3], z[..., 3]
 def EXTRA(im, n, u, t):
