@@ -12,16 +12,16 @@ Encuentra formatos de Short que están naciendo, antes de que se llenen. No adiv
 
 ## Regla del aviso
 
-Lo que se busca es algo nada explotado (pedido del 30/12/2026), así que manda el primer aviso.
+Lo que se busca es algo nada explotado o, si ya lo hacen unos pocos, con muchísima oportunidad (pedido del 30/12/2026).
 
-**Sin explotar (el bueno).** Sale en «Aciertan casi siempre»:
+**Sin explotar.** Sale en «Aciertan casi siempre»:
 
 1. Un canal nuevo o recién despertado con 6 de cada 10 Shorts por encima de 1 M (5 o más Shorts en 28 días).
 2. Sus vídeos comparten un formato que se puede describir en una frase. No vale si el éxito es de una persona, una película, un famoso o un producto.
 3. Comprobado con `buscar`, en inglés, en español y con otras palabras: como mucho otro canal lo repite con éxito.
 4. Lo podemos hacer nosotros con lo que hay (dibujo plano, LabMotor, Blender, bloques).
 
-**Subiendo.** Tres canales o más con el mismo formato, fase SUBIENDO y menos de 15. Ya lo copian: solo avisar si funciona en otro idioma y en inglés o español casi no está.
+**Poco explotado con mucha oportunidad.** Tres canales o más con el mismo formato, fase SUBIENDO y menos de 15. Es más seguro, porque ya no depende de un solo canal, pero ya lo copian: avisar si los que lo hacen repiten el acierto y con `buscar` se ve que en inglés o en español casi no está.
 
 ## Con qué se probó (30/12/2026)
 
