@@ -39,6 +39,7 @@
  },
  "musica": "misterio",
  "formula": "escalera",
+ "prueba": "bucle",
  "escenas": [
   {
    "texto": {
@@ -107,7 +108,7 @@
   },
   {
    "texto": {
-    "es": "Y sigues dentro del gato."
+    "es": "Y sigues dentro del gato. Menos mal que..."
    }
   }
  ]

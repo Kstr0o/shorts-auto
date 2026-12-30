@@ -27,6 +27,8 @@
 - **Broke Toons:** dos personas con ganas contrarias en el fotograma 0. Despues del gancho **no** se presenta a nadie ("That's Toni, day N" fuera de la voz): el dia va en el cartel del
   saldo. Modelos: `ep120`-`ep122`.
 - **Historias Sin Blanca:** tres de los 4 Shorts del proximo largo ya estan escritos (`his040_s1` a `_s3`, 35-50 s, con cuenta atras visible). Falta el `_s4` (75-100 s, como siempre) y el largo.
+- **Prueba, solo en 2 escaleras por Laboratorio (`"prueba": "bucle"`): la ultima frase se corta a medias y la completa la primera.** "Y sigues dentro del gato. Menos mal que..." / "Te
+  encoges a la mitad cada diez segundos." Se lee en voz alta seguido: si no encaja sola, no se fuerza. Sale de 3 Shorts de otro canal: pista, no prueba. Ya la llevan `ysi346`, `ysi348` e `ysi351`.
 - **Se juzga con 10 de cada tipo y a la misma edad.** Si las escaleras no pasan del 74 % visto o no ganan a las otras 7, se vuelve atras. Los guiones del 28/12 en adelante aun no tienen
   datos. Y ojo: mas % no asegura vistas (la relacion en nuestros canales es floja, 0,2-0,5).
 

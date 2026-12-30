@@ -100,7 +100,7 @@ def f11(t, u): tu(270, 470, .16, t, eyes=1); [dot(270 + 300 * cos(k * 2.4), 480 
 def f12(t, u):
     k = min(4, int(u * 5)); b = u * 5 - k; m = [.16, .32, .64, 1.1, 1.75][k] * (1 + .12 * sin(min(1, b * 3) * pi)); tu(270, 460 - 30 * m, m, t, scare=.4 + .15 * k); golpe(270, 470, 330 * m * (1 - b), t) if b < .3 else None; tu(270, 460 - 30 * m, m, t, scare=.4 + .15 * k) if b < .3 else None; altura(TX['sube'][k])
 def f13(t, u):
-    s = 1 + .05 * sin(t * 16) * u; oval(270, 760, 230 * s, 230 * s, G1, 8); oval(270, 780, 150 * s, 180 * s, GR); oval(270, 748, 140 * s, 128 * s, '#7a2c44', 8); m = lerp(.45, .8, e(u)); tu(270, 748 - 40 * m, m, t, scare=1, sit=1)
+    s = 1 + .05 * sin(t * 16) * u; oval(270, 760, 230 * s, 230 * s, G1, 8); oval(270, 780, 150 * s, 180 * s, GR); oval(270, 748, 140 * s, 128 * s, '#7a2c44', 8); m = lerp(.45, .8, e(u / .6)) * (1 - .5 * e((u - .72) / .28)); tu(270, 748 - 40 * m, m, t, scare=1, sit=1)
     for k in (-1, 1): a = 40 * abs(sin(t * 10 + k)); tube([(270 + k * 70, 760), (270 + k * (150 + a), 690 - a * .5)], GR, 60, 0); curve((270 + k * (120 + a), 660 - a), (270 + k * (190 + a), 680 - a), (270 + k * (180 + a), 740 - a), K, 7)
     gato(270 + 5 * sin(t * 31), 380, 1.12, t, 0, lerp(.1, 1, e(u / .3)), (0, .9), 1.05); stxt(*screen(270, 170), TX['miau'], 54, W_, 5) if u > .3 else None
 
