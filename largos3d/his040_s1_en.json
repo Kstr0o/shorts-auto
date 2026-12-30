@@ -1,0 +1,613 @@
+{
+ "id": "his040_s1_en",
+ "idioma": "en",
+ "tono_voz": "misterio",
+ "formato": "vertical",
+ "estilo": "plano",
+ "titulo": "My Mom Has Ten Words Left for Me",
+ "descripcion": "Everybody's got a number. She just used three of mine on breakfast.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "tags": [
+  "mom story",
+  "sad animated story",
+  "words left story"
+ ],
+ "originalidad": "Las palabras que le quedan a una madre para su hijo; el giro es que ella tambien veia las de el.",
+ "reparto": {
+  "ME": {
+   "color": "#5aa0e0",
+   "halo": "#ff7a2e",
+   "pelo": "corto",
+   "peloColor": "#8a4a20",
+   "k": 0.82
+  },
+  "MOM": {
+   "color": "#e86a9a",
+   "halo": "#fff",
+   "pelo": "largo",
+   "peloColor": "#8a4a20"
+  },
+  "BRO": {
+   "color": "#f0a03a",
+   "halo": "#fff",
+   "pelo": "cresta",
+   "peloColor": "#8a4a20",
+   "k": 0.66
+  }
+ },
+ "gancho": {
+  "formula": "cuenta atras",
+  "porque": "El contador esta encima de su cara desde el fotograma 0 y baja tres delante de ti.",
+  "descartados": [
+   "Tonight my mom said four of her last words to the dog.",
+   "My mom only gets ten more words with me."
+  ]
+ },
+ "escenas": [
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "encimera",
+     "pose": "llevar",
+     "e": "miedo",
+     "objeto": "huevos",
+     "mueve": [
+      [
+       0,
+       20,
+       10,
+       -8,
+       1
+      ],
+      [
+       0.3,
+       0,
+       0,
+       4,
+       1.08
+      ],
+      [
+       0.8,
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "numero": [
+      [
+       0,
+       10
+      ],
+      [
+       0.3,
+       10
+      ]
+     ],
+     "numeroTxt": "WORDS LEFT"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:MOM",
+     "zoom": [
+      1.3,
+      1.42,
+      0.35
+     ],
+     "giro": [
+      -8,
+      2
+     ],
+     "golpes": [
+      0.3
+     ]
+    }
+   ],
+   "texto": "My mom has ten words left for me.",
+   "musica": "misterio"
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "encimera",
+     "pose": "llevar",
+     "e": "triste",
+     "objeto": "huevos",
+     "numero": [
+      [
+       0,
+       10
+      ],
+      [
+       0.45,
+       9
+      ],
+      [
+       0.75,
+       8
+      ],
+      [
+       1.05,
+       7
+      ]
+     ],
+     "numeroTxt": "WORDS LEFT"
+    },
+    {
+     "id": "ME",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:MOM,ME",
+     "golpes": [
+      0.45,
+      0.75,
+      1.05
+     ]
+    }
+   ],
+   "texto": "She just used three on my eggs."
+  },
+  {
+   "sitio": "salon",
+   "hora": "tarde",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "sofa2",
+     "pose": "sentado",
+     "e": "serio"
+    },
+    {
+     "id": "BRO",
+     "en": "sofa",
+     "pose": "sentado",
+     "e": "feliz",
+     "numero": [
+      [
+       0,
+       4212
+      ]
+     ],
+     "numeroTxt": "FOR HIM"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:BRO,ME"
+    }
+   ],
+   "texto": "My brother's got thousands. I've got seven.",
+   "transicion": "barrido"
+  },
+  {
+   "sitio": "cocina",
+   "hora": "tarde",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "triste"
+    },
+    {
+     "id": "MOM",
+     "en": "encimera",
+     "pose": "quieto",
+     "e": "triste",
+     "numero": [
+      [
+       0,
+       7
+      ]
+     ],
+     "numeroTxt": "WORDS LEFT"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:MOM,ME"
+    }
+   ],
+   "texto": "So I stop talking to her. If I don't ask, she can't answer.",
+   "transicion": "barrido"
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "dia",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "centro",
+     "pose": "caido",
+     "e": "susto",
+     "mueve": [
+      [
+       0,
+       420,
+       -420,
+       300
+      ],
+      [
+       0.25,
+       300,
+       -330,
+       120
+      ],
+      [
+       0.5,
+       170,
+       -200,
+       -60
+      ],
+      [
+       0.75,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "planos": [
+    {
+     "cam": {
+      "x": 1230,
+      "y": 640,
+      "z": 0.8,
+      "fijo": true
+     },
+     "golpes": [
+      0.25,
+      0.5,
+      0.75
+     ]
+    }
+   ],
+   "texto": "Then I fall down the stairs.",
+   "transicion": "flash",
+   "escalones": 9
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "dia",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "centro",
+     "pose": "susto",
+     "e": "miedo",
+     "numero": [
+      [
+       0,
+       7
+      ],
+      [
+       1.5,
+       6
+      ],
+      [
+       1.75,
+       5
+      ],
+      [
+       2.0,
+       4
+      ]
+     ],
+     "numeroTxt": "WORDS LEFT",
+     "mueve": [
+      [
+       0,
+       500,
+       0,
+       10
+      ],
+      [
+       0.4,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:MOM",
+     "zoom": [
+      1.25,
+      1.42,
+      2
+     ],
+     "golpes": [
+      1.5,
+      1.75,
+      2.0
+     ]
+    }
+   ],
+   "texto": "And she comes running. Are you okay? Four."
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "encima",
+     "pose": "sentado",
+     "e": "triste",
+     "objeto": "huevos"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:ME"
+    }
+   ],
+   "texto": "Now I eat in my room. There's a sign on my door: don't talk to me.",
+   "etiquetas": [
+    "DON'T TALK TO ME"
+   ],
+   "transicion": "barrido",
+   "musica": "triste"
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "preocupado",
+     "numero": [
+      [
+       0,
+       4
+      ]
+     ],
+     "numeroTxt": "WORDS LEFT"
+    },
+    {
+     "id": "ME",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "susto"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "medio:MOM"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "And that night I hear her in the kitchen, practicing on an empty chair. Did I do something wrong?",
+   "transicion": "barrido"
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "triste",
+     "numero": [
+      [
+       0,
+       4
+      ]
+     ],
+     "numeroTxt": "WORDS LEFT"
+    },
+    {
+     "id": "ME",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "triste"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:MOM,ME"
+    },
+    {
+     "cam": "cara:ME"
+    }
+   ],
+   "texto": "So I tell her. Mom, you've got four words left. Please don't waste them on me."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "triste",
+     "mira": [
+      1,
+      -1
+     ],
+     "numero": [
+      [
+       0,
+       4
+      ]
+     ],
+     "numeroTxt": "WORDS LEFT"
+    },
+    {
+     "id": "ME",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "cara:MOM",
+     "zoom": [
+      1.2,
+      1.42,
+      2.5
+     ]
+    }
+   ],
+   "texto": "She isn't surprised. She's looking right above my head."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "noche",
+   "animo": "triste",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "susto",
+     "numero": [
+      [
+       0,
+       2
+      ],
+      [
+       0.1,
+       2
+      ]
+     ],
+     "numeroTxt": "FOR MOM"
+    },
+    {
+     "id": "MOM",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "triste",
+     "numero": [
+      [
+       0,
+       4
+      ],
+      [
+       0.5,
+       3
+      ],
+      [
+       0.8,
+       2
+      ]
+     ],
+     "numeroTxt": "FOR ME"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:ME,MOM",
+     "golpes": [
+      0.1
+     ]
+    }
+   ],
+   "texto": "You too, she says.",
+   "transicion": "zoom"
+  },
+  {
+   "sitio": "cocina",
+   "hora": "madrugada",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "feliz",
+     "numero": [
+      [
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "id": "ME",
+     "en": "silla2",
+     "pose": "sentado",
+     "e": "feliz",
+     "numero": [
+      [
+       0,
+       2
+      ]
+     ]
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:MOM,ME"
+    }
+   ],
+   "texto": "We don't say a thing all night. It's the best talk we've ever had.",
+   "musica": "triste"
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "alegre",
+   "quien": [
+    {
+     "id": "MOM",
+     "en": "encimera",
+     "pose": "senalar",
+     "e": "feliz",
+     "numero": [
+      [
+       0,
+       2
+      ]
+     ],
+     "mano": "izq",
+     "objeto": "huevos"
+    },
+    {
+     "id": "ME",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:MOM,ME"
+    }
+   ],
+   "texto": "In the morning she puts down my eggs. And she points.",
+   "transicion": "barrido"
+  }
+ ]
+}

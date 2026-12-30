@@ -80,13 +80,15 @@ export const OBJETOS = {
   venda: (g) => { ovalo(g, 0, 0, 14, 14, '#ffffff', 4); for (const d of [-5, 1, 7]) linea(g, [[-12, d + 3], [12, d - 3]], 2.4, '#b8b0a0'); ovalo(g, 3, -2, 4, 4, '#d9402e', 0); },
   bebe: (g) => { ovalo(g, 14, -6, 34, 17, '#ffe08a', 4); ovalo(g, 40, -20, 17, 16, '#ffffff', 4); for (const x of [36, 47]) ovalo(g, x, -21, 2.4, 3, '#1a1a1e', 0); },
   libro: (g) => { caja(g, -6, -36, 34, 42, '#8a2a2a', 3, 3.5); linea(g, [[-2, -32], [-2, 2]], 3, '#f2e6c8'); },
+  huevos: (g) => { ovalo(g, 20, 0, 52, 17, '#ffffff', 4); for (const x of [2, 38]) { ovalo(g, x, -6, 19, 9, '#fffdf4', 3); ovalo(g, x, -9, 8, 6, '#ffc22e', 2.5); } },
+  palo: (g) => { linea(g, [[0, 40], [10, -120], [40, -132]], 13, INK); linea(g, [[0, 40], [10, -120], [40, -132]], 7, '#d89a4a'); },
   regalo: (g) => { caja(g, -18, -44, 50, 44, '#e8402e', 4, 4); g.fillStyle = '#f4c233'; g.fillRect(2, -44, 10, 44); },
 };
 
 // ---------- caras ----------
 const CARAS = ['normal', 'feliz', 'preocupado', 'miedo', 'triste', 'serio', 'mueca', 'pensar', 'susto'];
 function cara(g, x, y, R, e, t, o) {
-  const fx = x + R * 0.36, ey = y - R * 0.06, mira = o.mira || [0, 0], par = ((t * 0.31 + (o.semilla || 0) * 0.37) % 1) < 0.035;
+  const fx = x + R * 0.36, ey = y - R * 0.06, mira = o.mira || [0, 0], par = ((t * 0.31 + 0.5 + (o.semilla || 0) * 0.37) % 1) < 0.035;   // +0.5: nadie empieza el video con los ojos cerrados
   const ojos = [fx - R * 0.26, fx + R * 0.32];
   g.fillStyle = INK; g.strokeStyle = INK; g.lineCap = 'round';
   ojos.forEach((ox, i) => {
@@ -98,8 +100,8 @@ function cara(g, x, y, R, e, t, o) {
   });
   // cejas (dicen mucho del animo)
   const cy0 = ey - R * 0.32, ceja = (ox, a, w = 0.15) => linea(g, [[ox - R * w, cy0 + a], [ox + R * w, cy0 - a]], R * 0.075, INK);
-  if (e === 'preocupado' || e === 'triste' || e === 'miedo') { ceja(ojos[0], -R * 0.07); ceja(ojos[1], R * 0.07); }
-  else if (e === 'serio' || e === 'mueca') { ceja(ojos[0], R * 0.08); ceja(ojos[1], -R * 0.08); }
+  if (e === 'preocupado' || e === 'triste' || e === 'miedo') { ceja(ojos[0], R * 0.07); ceja(ojos[1], -R * 0.07); }
+  else if (e === 'serio' || e === 'mueca') { ceja(ojos[0], -R * 0.08); ceja(ojos[1], R * 0.08); }
   else if (e === 'pensar') { ceja(ojos[0], 0); g.lineWidth = R * 0.07; g.beginPath(); g.arc(ojos[1], cy0 + R * 0.1, R * 0.15, Math.PI * 1.2, Math.PI * 1.8); g.stroke(); }
   else if (e === 'susto') ojos.forEach(ox => { g.lineWidth = R * 0.07; g.beginPath(); g.arc(ox, cy0 + R * 0.06, R * 0.15, Math.PI * 1.2, Math.PI * 1.8); g.stroke(); });
   else ojos.forEach(ox => ceja(ox, 0, 0.12));
@@ -137,7 +139,7 @@ function cabeza(g, c, x, y, R, e, t, o) {
     else if (tipo === 'largo' || tipo === 'coleta' || tipo === 'mono') { g.lineTo(x + R + 6, y - R * 0.3); g.quadraticCurveTo(x + R * 0.5, y - R * 0.78, x + R * 0.1, y - R * 0.56); g.quadraticCurveTo(x - R * 0.15, y - R * 0.2, x - R * 0.4, y + R * 0.18); }
     else { g.lineTo(x + R + 6, y - R * 0.44); for (const [a, b] of [[0.92, -0.56], [0.74, -0.36], [0.6, -0.54], [0.42, -0.32], [0.24, -0.52], [0.04, -0.3], [-0.16, -0.46], [-0.3, -0.05], [-0.5, 0.18]]) g.lineTo(x + R * a, y + R * b); }
     g.closePath(); g.fillStyle = pelo; g.fill(); trazo(g, 4.5);
-    g.strokeStyle = pd; g.lineWidth = 3; for (let i = 0; i < 3; i++) { g.beginPath(); g.moveTo(x - R * 0.6 + i * 14, y - R * 0.7 + i * 4); g.quadraticCurveTo(x - R * 0.4 + i * 14, y - R * 0.4, x - R * 0.5 + i * 12, y - R * 0.1); g.stroke(); }
+    g.strokeStyle = pd; g.lineWidth = 3; for (let i = 0; i < 3; i++) { g.beginPath(); g.moveTo(x - R * 0.62 + i * 13, y - R * 0.82 + i * 2); g.quadraticCurveTo(x - R * 0.56 + i * 13, y - R * 0.68, x - R * 0.68 + i * 13, y - R * 0.48); g.stroke(); }
     g.restore();
   }
   g.beginPath(); g.ellipse(x, y, R, R * 1.02, 0, 0, Math.PI * 2); trazo(g, LW);
@@ -154,10 +156,11 @@ function cabeza(g, c, x, y, R, e, t, o) {
 // ---------- el personaje entero ----------
 // o: {x, y, s (escala en pantalla), mira (1|-1), pose, objeto, mano, e, t, habla, mira, sombra}
 export function personaje(g, c, o) {
+  if (c.perro) return perro(g, c, o);
   const k = (c.k || 1) * (o.s ?? 1), f = o.facing ?? 1, t = o.t || 0, R = 40;
   const p = pose(o.pose, t, { sentado: o.sentado, semilla: o.semilla, nervios: o.e === 'miedo' ? 1.6 : 1 });
   const top = c.color || '#d93a2f', legs = c.piernas || '#3d64b0', zap = c.zapatos || '#f2f2f2';
-  g.save(); g.translate(o.x, o.y); g.scale(f * k, k);
+  g.save(); g.translate(o.x, o.y); g.rotate((o.giro || 0) * Math.PI / 180); g.scale(f * k, k);
   if (o.pose === 'caido') { g.translate(0, -8); g.rotate(-1.35); g.translate(60, 0); }
   if (o.sombra !== false && o.pose !== 'caido') { g.fillStyle = 'rgba(30,30,60,.16)'; g.beginPath(); g.ellipse(4, 4, 56, 10, 0, 0, Math.PI * 2); g.fill(); }
   const [hx, hy] = p.hom, [cx, cy] = p.cad;
@@ -184,9 +187,34 @@ export function personaje(g, c, o) {
   const hp = o.pose === 'caido' ? [o.x + 150 * f * k, o.y - 70 * k] : [o.x + p.cab[0] * f * k, o.y + (p.cab[1] - 10) * k];
   return { cabeza: hp, r: R * k, pies: [o.x, o.y] };
 }
+// "perro": color. Sentado (o de pie con pose "andar"/"correr"); la cabeza queda a la misma altura que mide cabezaEn
+function perro(g, c, o) {
+  const k = (c.k || 1) * (o.s ?? 1), f = o.facing ?? 1, t = o.t || 0, col = c.perro, osc = tono(col, -0.3), cla = tono(col, 0.55), e = o.e || 'normal', R = 46, [hx, hy] = PERRO, cola = Math.sin(t * (e === 'feliz' ? 16 : 5)) * 14, susto = e === 'miedo' || e === 'susto';
+  g.save(); g.translate(o.x, o.y); g.rotate((o.giro || 0) * Math.PI / 180); g.scale(f * k, k);
+  g.fillStyle = 'rgba(30,30,60,.16)'; g.beginPath(); g.ellipse(-6, 4, 78, 11, 0, 0, Math.PI * 2); g.fill();
+  linea(g, [[-52, -22], [-84, -40], [-92 + cola, -76]], 24, INK); linea(g, [[-52, -22], [-84, -40], [-92 + cola, -76]], 14, osc);
+  forma(g, [[-60, 0], [-66, -34], [-46, -78], [-14, -124], [28, -120], [40, -70], [36, 0]], col, 5, (g) => { g.fillStyle = cla; g.beginPath(); g.ellipse(30, -66, 24, 50, 0, 0, Math.PI * 2); g.fill(); });
+  ovalo(g, -30, -22, 32, 24, col, 5); ovalo(g, -8, -4, 26, 11, col, 4.5);
+  tubo(g, [[22, -70], [26, -34], [26, -6]], 19, col); ovalo(g, 34, -4, 19, 10, cla, 4.5);
+  caja(g, -16, -126, 54, 14, c.collar || '#d93a2f', 6, 4); ovalo(g, 26, -108, 9, 9, '#f4c233', 3.5);
+  // cabeza
+  const oy = susto ? -10 : 0;
+  ovalo(g, hx, hy, R * 1.05, R, col, LW);
+  forma(g, [[hx + 6, hy - 44], [hx + 30, hy - 40], [hx + 44, hy - 6], [hx + 26, hy + 20], [hx + 8, hy + 4]], cla, 0);
+  ovalo(g, hx + 40, hy + 18, 34, 24, cla, LW); ovalo(g, hx + 64, hy + 4, 12, 9, INK, 0);
+  forma(g, [[hx - 34, hy - 36], [hx - 60, hy - 30 + oy], [hx - 68, hy + 30 + oy * 3], [hx - 44, hy + 40 + oy * 3], [hx - 18, hy - 4]], osc, 4.5);
+  for (const [x, s] of [[hx + 2, 0.9], [hx + 34, 1]]) { const mira = o.mira || [0, 0], y = hy - 14; ovalo(g, x, y, (susto ? 13 : 10) * s, susto ? 15 : 12, '#ffffff', 3.5); ovalo(g, x + 2 + mira[0] * 4, y + mira[1] * 4, susto ? 4.5 : 6, susto ? 4.5 : 7, INK, 0); linea(g, e === 'serio' ? [[x - 11, y - 22], [x + 9, y - 16]] : [[x - 11, y - 17], [x + 9, y - 23]], 5, INK); }
+  const ab = o.habla ? Math.abs(Math.sin(t * 14)) * 15 + 3 : susto ? 12 : 0;
+  if (ab) ovalo(g, hx + 42, hy + 32, 16, ab, '#5a1a1e', 4); else { g.beginPath(); g.moveTo(hx + 22, hy + 28); g.quadraticCurveTo(hx + 42, hy + (e === 'feliz' ? 46 : 30), hx + 62, hy + 24); trazo(g, 4.5); }
+  if (e === 'feliz') ovalo(g, hx + 44, hy + 46, 9, 13, '#f07a8a', 3.5);
+  g.restore();
+  return { cabeza: [o.x + hx * f * k, o.y + hy * k], r: R * k, pies: [o.x, o.y] };
+}
+const PERRO = [22, -158];
 function zapato(g, p, col) { forma(g, [[p[0] - 12, p[1] - 14], [p[0] + 10, p[1] - 16], [p[0] + 28, p[1] - 8], [p[0] + 31, p[1] + 1], [p[0] - 14, p[1] + 1]], col, 4.5); }
 // donde queda la cabeza sin pintar (para colocar la camara antes de pintar)
 export function cabezaEn(c, o) {
   const k = (c.k || 1) * (o.s ?? 1), f = o.facing ?? 1, p = pose(o.pose, o.t || 0, { sentado: o.sentado, semilla: o.semilla });
+  if (c.perro) return [o.x + PERRO[0] * f * k, o.y + PERRO[1] * k];
   return o.pose === 'caido' ? [o.x + 150 * f * k, o.y - 70 * k] : [o.x + p.cab[0] * f * k, o.y + (p.cab[1] - 10) * k];
 }

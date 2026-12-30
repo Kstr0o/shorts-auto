@@ -134,6 +134,14 @@ const SITIOS = {
     marcas: {centro: [1180, 950, 1, -1], puerta: [640, 930, 1, 1], lado: [1290, 930, 1, -1], izquierda: [330, 900, 0.95, 1], derecha: [1560, 900, 0.95, -1], suelo: [640, 940, 1, 1, true], suelo2: [1230, 940, 1, -1, true], pie: [900, 950, 1, 1], foto: [780, 950, 1, -1]},
     camaras: {general: {x: 960, y: 560, z: 1}, puerta: {x: 940, y: 600, z: 1.4}, fotos: {x: 900, y: 420, z: 1.35}, foto1: {x: 430, y: 430, z: 1.8, fijo: true, ey: 0.6}, foto2: {x: 700, y: 430, z: 1.8, fijo: true, ey: 0.6}, foto3: {x: 970, y: 430, z: 1.8, fijo: true, ey: 0.6}, foto4: {x: 1240, y: 430, z: 1.8, fijo: true, ey: 0.6}, foto5: {x: 1510, y: 430, z: 1.8, fijo: true, ey: 0.6}, final: {x: 1440, y: 640, z: 0.92, fijo: true, ey: 0.41}, primeras: {x: 600, y: 640, z: 0.92, fijo: true, ey: 0.41}, escalera: {x: 1230, y: 640, z: 0.77, fijo: true}},
   },
+  // la foto de familia de la escalera, llenando el encuadre: los personajes van DENTRO del marco (marcas padre, madre, hijo, yo)
+  retrato: {
+    interior: true,
+    fondo(g, c) { cuarto(g, c, '#d9cba8', '#a87a52', {papel: true}); caja(g, 620, 170, 680, 620, '#bfe0f0', 0); ovalo(g, 1130, 300, 60, 60, '#ffe08a', 0); g.fillStyle = '#9ccf7a'; g.beginPath(); g.ellipse(960, 800, 520, 190, 0, 0, Math.PI * 2); g.fill(); },
+    delante(g, c) { g.fillStyle = '#d9cba8'; g.fillRect(0, 770, 1920, 560); g.fillRect(0, 0, 610, 1300); g.fillRect(1310, 0, 610, 1300); for (const [x, y, w, h] of [[580, 130, 760, 50], [580, 770, 760, 50], [580, 130, 50, 690], [1290, 130, 50, 690]]) caja(g, x, y, w, h, '#c8862e', 4); linea(g, [[620, 176], [1300, 176]], 5, '#f4c86a'); },
+    marcas: {bebe: [965, 1010, 1.3, -1], padre: [800, 830, 1.35, 1], madre: [1150, 850, 1.3, -1], hijo: [1090, 960, 1.3, -1], yo: [930, 990, 1.3, 1]},
+    camaras: {foto: {x: 960, y: 640, z: 0.78, fijo: true}, cerca: {x: 875, y: 610, z: 1.1, fijo: true}},
+  },
   dormitorio: {
     interior: true, cristal: [1260, 180, 380, 320],
     fondo(g, c) { cuarto(g, c, (c.e || {}).pared || '#b8c8e0', '#c89a6a', {papel: true}); PZ.ventana(g, c, 1260, 180, 380, 320, {cortina: '#e8a0a8'}); PZ.cuadro(g, c, 420, 200, 200, 150, '#e89a6a'); PZ.estanteria(g, c, 1720, 760, 200, 470); PZ.cama(g, c, 240, 860, {w: 560}); PZ.mesita(g, c, 150, 860); PZ.lampara(g, c, 150, 720); PZ.alfombra(g, c, 1050, 930, 560); PZ.puerta(g, c, -150, 760); },
