@@ -18,6 +18,7 @@ jobs:
           pip install -q pillow
           mkdir -p salida && [ -f radar/datos/estado.json.gz ] && cp radar/datos/estado.json.gz salida/ || cp radar/datos/semilla.json.gz salida/estado.json.gz
           ARG="$(jq -r .arg radar/pedido.json)"; python3 radar/radar.py "$(jq -r .orden radar/pedido.json)" salida ${ARG:+"$ARG"}
+          B="$(jq -r '.buscar // empty' radar/pedido.json)"; [ -n "$B" ] && python3 radar/radar.py buscar salida "$B"
           cp salida/* radar/datos/
           if [ "$(jq -r .entrantes radar/pedido.json)" = si ]; then python3 radar/entrantes.py; fi
       - run: |

@@ -12,6 +12,7 @@
  "vistas_exito": 1000000,
  "dias_despegue": 21,
  "mediana_dormido": 100000,
+ "acierto_solo": 0.6,
  "max_subs": 500000,
  "max_canales": 1500,
  "canales_lleno": 15,

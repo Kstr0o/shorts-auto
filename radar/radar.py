@@ -2,11 +2,13 @@
 
   python3 radar/radar.py barrer <carpeta>          barrido del dia -> <carpeta>/estado.json.gz, hoy.md
   python3 radar/radar.py hoja <carpeta> id1,id2    hoja con las portadas de esos videos -> <carpeta>/hoja.jpg
+  python3 radar/radar.py buscar <carpeta> "a|b"     quien mas hace eso en los ultimos 30 dias (1 busqueda por consulta) -> <carpeta>/buscar.md
   python3 radar/radar.py formatos <carpeta> <json>  cambia la lista de formatos vigilados (texto JSON) y rehace hoy.md
 
 Como funciona (medido el 30/12/2026 con 12 semanas y 202.000 Shorts, ver LEEME.md):
 1. Barrido: lo mas visto de los ultimos dias por categoria e idioma, sin palabras clave. Asi salen formatos que no buscabamos.
 2. De ahi se queda con los canales pequenos y nuevos y mira sus ultimos 50 Shorts. DESPEGA = 3 o mas Shorts de 1 M en 21 dias.
+   ACIERTA SOLO = ademas, 6 de cada 10 Shorts suyos pasan de 1 M: es el aviso mas temprano, antes de que nadie lo copie.
 3. Formatos vigilados (<carpeta>/formatos.json): cuantos canales distintos tienen un Short de 1 M cada semana, y en que fase estan.
    Reconocer que dos titulos son el mismo formato lo hace Claude leyendo hoy.md; aqui solo se cuenta.
 4. Juegos que entran nuevos en lo mas jugado de Steam y Roblox, y titulares de Know Your Meme.
@@ -127,8 +129,9 @@ def despegues(E):
         exitos = [x for x in vs if x[1] >= MILLON]
         nuevos = [x for x in exitos if (HOY - x[0]).days <= CFG['dias_despegue']]
         viejos = [x[1] for x in vs if (HOY - x[0]).days > CFG['dias_despegue'] + 7]
+        maduros = [x[1] >= MILLON for x in vs if 2 <= (HOY - x[0]).days <= 28]  # con menos de 2 dias aun no se sabe
         if len(nuevos) >= 3 and (not viejos or statistics.median(viejos) < CFG['mediana_dormido']):
-            sal.append({'id': c, **f, 'exitos': len(nuevos), 'total': len(vs), 'vistas': sum(x[1] for x in nuevos), 'primero': min(x[0] for x in exitos).isoformat(),
+            sal.append({'id': c, **f, 'exitos': len(nuevos), 'total': len(vs), 'aciertos': sum(maduros), 'maduros': len(maduros), 'vistas': sum(x[1] for x in nuevos), 'primero': min(x[0] for x in exitos).isoformat(),
                         'top': [(x[1], (re.sub(r'\s*#\S+', '', x[2]).strip() or x[2])[:90], x[3]) for x in sorted(nuevos, key=lambda x: -x[1])[:4]]})
     return sorted(sal, key=lambda d: d['primero'], reverse=True)
 
@@ -193,6 +196,11 @@ def informe(E, formatos, extra):
     for f in sorted(vigilados(E, formatos), key=lambda f: -sum(f['semanas'][-2:])):
         l.append(f'- **{f["nombre"]}**: {f["fase"]}. {f["semanas"]}, {f["n"]} canales, {f["videos"]} Shorts. ' +
                  ' | '.join(f'{x[2] / 1e6:.1f}M {x[3][:60]} ({x[4]})' for x in f['top']))
+    solos = [d for d in D if d['maduros'] >= 5 and d['aciertos'] >= CFG['acierto_solo'] * d['maduros']]
+    l += ['', f'## Aciertan casi siempre ({len(solos)}): mirar si alguien mas hace ese formato', '',
+          'canal (alta, pais, subs) | primer exito | Shorts de 1 M / Shorts de los ultimos 28 dias | sus mejores titulos', '']
+    l += [f'- {"NUEVO " if d in nuevos else ""}{d["n"][:30]} ({d["alta"]}, {d["pais"] or "?"}, {d["subs"] // 1000}K) | {d["primero"][5:]} | {d["aciertos"]}/{d["maduros"]} | ' +
+          ' | '.join(f'{v / 1e6:.1f}M {t} ({i})' for v, t, i in d['top']) for d in solos]
     l += ['', f'## Canales que despegan y no habian salido antes ({len(nuevos)})', '',
           'canal (alta, pais, subs) | primer exito | Shorts de 1 M en 21 dias / Shorts mirados | sus mejores titulos', '']
     for d in nuevos[:CFG['max_lista']]:
@@ -260,6 +268,22 @@ def hoja(carpeta, ids):
     lienzo.save(os.path.join(carpeta, 'hoja.jpg'), quality=82)
 
 
+def buscar(carpeta, consultas):
+    desde = (AHORA - dt.timedelta(days=30)).strftime('%Y-%m-%dT%H:%M:%SZ')
+    l = ['# Quien mas lo hace (ultimos 30 dias, por vistas)']
+    for q in consultas.split('|'):
+        r = api('search', part='snippet', type='video', q=q, order='viewCount', videoDuration='short', maxResults=50, publishedAfter=desde)
+        vs = [v for x in trozos(i['id']['videoId'] for i in r['items']) for v in api('videos', part='snippet,statistics', id=x, maxResults=50)['items']]
+        por = collections.defaultdict(list)
+        for v in vs:
+            por[v['snippet']['channelTitle']].append((int(v['statistics'].get('viewCount', 0)), html.unescape(v['snippet']['title'])[:90], v['id']))
+        l += ['', f'## {q}: {len(vs)} videos, {len(por)} canales, {sum(max(x)[0] >= MILLON for x in por.values())} con 1 M', '']
+        l += [f'- {c[:30]}: {len(x)} | {max(x)[0] / 1e6:.2f}M {max(x)[1]} ({max(x)[2]})' for c, x in sorted(por.items(), key=lambda z: -max(z[1])[0])[:20]]
+    md = '\n'.join(l) + '\n'
+    open(os.path.join(carpeta, 'buscar.md'), 'w', encoding='utf-8').write(md)
+    print(md)
+
+
 def formatos(carpeta, texto):
     F = json.loads(texto)
     for f in F:
@@ -270,4 +294,4 @@ def formatos(carpeta, texto):
 
 
 if __name__ == '__main__':
-    {'barrer': barrer, 'hoja': hoja, 'formatos': formatos}[sys.argv[1]](*sys.argv[2:])
+    {'barrer': barrer, 'hoja': hoja, 'buscar': buscar, 'formatos': formatos}[sys.argv[1]](*sys.argv[2:])
