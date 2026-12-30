@@ -3,6 +3,20 @@
   "canal_id": "UCcL56SAkRs-TVzwWPrclX3Q",
   "suscriptores": "30",
   "videos": {
+   "V7OYJv6Nrp8": {
+    "titulo": "$10,000 Every Day Someone Forgets You",
+    "publicado": "2026-12-30T16:00:35Z",
+    "privacidad": "public",
+    "programado": null,
+    "duracion": "PT7M16S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
    "R1WiKdkXIWE": {
     "titulo": "You Get Paid $1 Million to Live Alone in an Empty Town for 30 Days. (Part 4)",
     "publicado": "2026-12-30T11:00:34Z",
@@ -135,20 +149,6 @@
     "privacidad": "private",
     "programado": "2026-12-31T11:00:00Z",
     "duracion": "PT1M14S",
-    "vistas_publicas": 0,
-    "likes_publicos": 0,
-    "comentarios_publicos": 0,
-    "restringido_edad": false,
-    "estado_subida": "processed",
-    "rechazo": null,
-    "bloqueo_region": null
-   },
-   "V7OYJv6Nrp8": {
-    "titulo": "$10,000 Every Day Someone Forgets You",
-    "publicado": "2026-12-30T02:57:16Z",
-    "privacidad": "private",
-    "programado": "2026-12-30T16:00:00Z",
-    "duracion": "PT7M16S",
     "vistas_publicas": 0,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
@@ -3369,350 +3369,9 @@
      "engagedViews": 0
     }
    ],
-   "por_dia": [
-    {
-     "day": "2026-11-01",
-     "views": 0,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 0
-    },
-    {
-     "day": "2026-11-02",
-     "views": 0,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 0
-    },
-    {
-     "day": "2026-11-03",
-     "views": 0,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 0
-    },
-    {
-     "day": "2026-11-04",
-     "views": 0,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 0
-    },
-    {
-     "day": "2026-11-05",
-     "views": 0,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 0
-    },
-    {
-     "day": "2026-11-06",
-     "views": 0,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 0
-    },
-    {
-     "day": "2026-11-07",
-     "views": 0,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 0
-    },
-    {
-     "day": "2026-11-08",
-     "views": 0,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 0
-    },
-    {
-     "day": "2026-11-09",
-     "views": 0,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 0
-    },
-    {
-     "day": "2026-11-10",
-     "views": 0,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 0
-    },
-    {
-     "day": "2026-11-11",
-     "views": 0,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 0
-    },
-    {
-     "day": "2026-11-12",
-     "views": 1,
-     "subscribersGained": 1,
-     "estimatedMinutesWatched": 0
-    },
-    {
-     "day": "2026-11-13",
-     "views": 17,
-     "subscribersGained": 2,
-     "estimatedMinutesWatched": 2
-    },
-    {
-     "day": "2026-11-14",
-     "views": 11,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 2
-    },
-    {
-     "day": "2026-11-15",
-     "views": 2,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 0
-    },
-    {
-     "day": "2026-11-16",
-     "views": 10,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 0
-    },
-    {
-     "day": "2026-11-17",
-     "views": 3917,
-     "subscribersGained": 5,
-     "estimatedMinutesWatched": 740
-    },
-    {
-     "day": "2026-11-18",
-     "views": 523,
-     "subscribersGained": 1,
-     "estimatedMinutesWatched": 54
-    },
-    {
-     "day": "2026-11-19",
-     "views": 1201,
-     "subscribersGained": 1,
-     "estimatedMinutesWatched": 252
-    },
-    {
-     "day": "2026-11-20",
-     "views": 1894,
-     "subscribersGained": 6,
-     "estimatedMinutesWatched": 335
-    },
-    {
-     "day": "2026-11-21",
-     "views": 1080,
-     "subscribersGained": 2,
-     "estimatedMinutesWatched": 143
-    },
-    {
-     "day": "2026-11-22",
-     "views": 1289,
-     "subscribersGained": 4,
-     "estimatedMinutesWatched": 232
-    },
-    {
-     "day": "2026-11-23",
-     "views": 375,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 65
-    },
-    {
-     "day": "2026-11-24",
-     "views": 1005,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 212
-    },
-    {
-     "day": "2026-11-25",
-     "views": 211,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 51
-    },
-    {
-     "day": "2026-11-26",
-     "views": 61,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 14
-    },
-    {
-     "day": "2026-11-27",
-     "views": 36,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 6
-    },
-    {
-     "day": "2026-11-28",
-     "views": 538,
-     "subscribersGained": 1,
-     "estimatedMinutesWatched": 43
-    },
-    {
-     "day": "2026-11-29",
-     "views": 1075,
-     "subscribersGained": 3,
-     "estimatedMinutesWatched": 161
-    },
-    {
-     "day": "2026-11-30",
-     "views": 172,
-     "subscribersGained": 1,
-     "estimatedMinutesWatched": 21
-    },
-    {
-     "day": "2026-12-01",
-     "views": 65,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 5
-    },
-    {
-     "day": "2026-12-02",
-     "views": 240,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 20
-    },
-    {
-     "day": "2026-12-03",
-     "views": 1268,
-     "subscribersGained": 3,
-     "estimatedMinutesWatched": 264
-    },
-    {
-     "day": "2026-12-04",
-     "views": 1072,
-     "subscribersGained": 4,
-     "estimatedMinutesWatched": 156
-    },
-    {
-     "day": "2026-12-05",
-     "views": 774,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 120
-    },
-    {
-     "day": "2026-12-06",
-     "views": 210,
-     "subscribersGained": 1,
-     "estimatedMinutesWatched": 18
-    },
-    {
-     "day": "2026-12-07",
-     "views": 1104,
-     "subscribersGained": 1,
-     "estimatedMinutesWatched": 194
-    },
-    {
-     "day": "2026-12-08",
-     "views": 220,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 25
-    },
-    {
-     "day": "2026-12-09",
-     "views": 561,
-     "subscribersGained": 1,
-     "estimatedMinutesWatched": 38
-    },
-    {
-     "day": "2026-12-10",
-     "views": 1291,
-     "subscribersGained": 3,
-     "estimatedMinutesWatched": 144
-    },
-    {
-     "day": "2026-12-11",
-     "views": 88,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 20
-    },
-    {
-     "day": "2026-12-12",
-     "views": 241,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 72
-    },
-    {
-     "day": "2026-12-13",
-     "views": 46,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 8
-    },
-    {
-     "day": "2026-12-14",
-     "views": 64,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 17
-    },
-    {
-     "day": "2026-12-15",
-     "views": 66,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 29
-    },
-    {
-     "day": "2026-12-16",
-     "views": 66,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 20
-    },
-    {
-     "day": "2026-12-17",
-     "views": 37,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 16
-    },
-    {
-     "day": "2026-12-18",
-     "views": 80,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 66
-    },
-    {
-     "day": "2026-12-19",
-     "views": 490,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 287
-    },
-    {
-     "day": "2026-12-20",
-     "views": 1151,
-     "subscribersGained": 1,
-     "estimatedMinutesWatched": 722
-    },
-    {
-     "day": "2026-12-21",
-     "views": 153,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 165
-    },
-    {
-     "day": "2026-12-22",
-     "views": 36,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 23
-    },
-    {
-     "day": "2026-12-23",
-     "views": 19,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 5
-    },
-    {
-     "day": "2026-12-24",
-     "views": 24,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 6
-    },
-    {
-     "day": "2026-12-25",
-     "views": 560,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 76
-    },
-    {
-     "day": "2026-12-26",
-     "views": 66,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 9
-    },
-    {
-     "day": "2026-12-27",
-     "views": 26,
-     "subscribersGained": 0,
-     "estimatedMinutesWatched": 18
-    }
-   ],
+   "por_dia": {
+    "error": "<HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-30&metrics=views%2CsubscribersGained%2CestimatedMinutesWatc"
+   },
    "edad_genero": [
     {
      "ageGroup": "age13-17",
@@ -5159,7 +4818,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT40S",
-    "vistas_publicas": 5,
+    "vistas_publicas": 17,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -5299,7 +4958,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT35S",
-    "vistas_publicas": 227,
+    "vistas_publicas": 228,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -5313,7 +4972,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT33S",
-    "vistas_publicas": 22,
+    "vistas_publicas": 21,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -8208,7 +7867,7 @@
     },
     {
      "day": "2026-12-26",
-     "views": 1001,
+     "views": 1000,
      "subscribersGained": 0,
      "estimatedMinutesWatched": 225
     },
@@ -9750,7 +9409,7 @@
  },
  "YSI_ES": {
   "canal_id": "UC-BTDvSsSyoAyBqH6SI9lCQ",
-  "suscriptores": "135",
+  "suscriptores": "133",
   "videos": {
    "H323Tfv6CfA": {
     "titulo": "¿Y si al despertarte con fiebre tu cuarto pareciera diminuto? 🤒",
@@ -9758,8 +9417,8 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT40S",
-    "vistas_publicas": 754,
-    "likes_publicos": 14,
+    "vistas_publicas": 1187,
+    "likes_publicos": 12,
     "comentarios_publicos": 0,
     "restringido_edad": false,
     "estado_subida": "processed",
@@ -9870,7 +9529,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT36S",
-    "vistas_publicas": 1178,
+    "vistas_publicas": 1177,
     "likes_publicos": 12,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -9898,7 +9557,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT38S",
-    "vistas_publicas": 1207,
+    "vistas_publicas": 1208,
     "likes_publicos": 18,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -9912,7 +9571,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT38S",
-    "vistas_publicas": 1303,
+    "vistas_publicas": 1304,
     "likes_publicos": 19,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -9926,7 +9585,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT31S",
-    "vistas_publicas": 1244,
+    "vistas_publicas": 1246,
     "likes_publicos": 8,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -10010,7 +9669,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT33S",
-    "vistas_publicas": 1209,
+    "vistas_publicas": 1211,
     "likes_publicos": 17,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -10976,7 +10635,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT43S",
-    "vistas_publicas": 1298,
+    "vistas_publicas": 1299,
     "likes_publicos": 30,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -13303,9 +12962,9 @@
     },
     {
      "day": "2026-12-26",
-     "views": 2583,
+     "views": 2574,
      "subscribersGained": 3,
-     "estimatedMinutesWatched": 659
+     "estimatedMinutesWatched": 658
     },
     {
      "day": "2026-12-27",
@@ -14922,8 +14581,8 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT44S",
-    "vistas_publicas": 127,
-    "likes_publicos": 0,
+    "vistas_publicas": 1042,
+    "likes_publicos": 1,
     "comentarios_publicos": 1,
     "restringido_edad": false,
     "estado_subida": "processed",
@@ -15048,7 +14707,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT39S",
-    "vistas_publicas": 76,
+    "vistas_publicas": 108,
     "likes_publicos": 2,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -15062,7 +14721,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT36S",
-    "vistas_publicas": 1006,
+    "vistas_publicas": 1000,
     "likes_publicos": 5,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -15090,7 +14749,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT39S",
-    "vistas_publicas": 205,
+    "vistas_publicas": 208,
     "likes_publicos": 2,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -15104,7 +14763,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT37S",
-    "vistas_publicas": 913,
+    "vistas_publicas": 914,
     "likes_publicos": 15,
     "comentarios_publicos": 2,
     "restringido_edad": false,
@@ -17807,9 +17466,9 @@
     },
     {
      "day": "2026-12-26",
-     "views": 243,
+     "views": 236,
      "subscribersGained": 0,
-     "estimatedMinutesWatched": 60
+     "estimatedMinutesWatched": 58
     },
     {
      "day": "2026-12-27",
@@ -19440,7 +19099,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT41S",
-    "vistas_publicas": 1,
+    "vistas_publicas": 0,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -22264,34 +21923,11 @@
    ],
    "edad_genero": [],
    "paises": [],
-   "origen_trafico": [
-    {
-     "insightTrafficSourceType": "YT_SEARCH",
-     "views": 196
-    },
-    {
-     "insightTrafficSourceType": "EXT_URL",
-     "views": 52
-    },
-    {
-     "insightTrafficSourceType": "SHORTS",
-     "views": 17
-    },
-    {
-     "insightTrafficSourceType": "SUBSCRIBER",
-     "views": 4
-    },
-    {
-     "insightTrafficSourceType": "YT_CHANNEL",
-     "views": 4
-    },
-    {
-     "insightTrafficSourceType": "NO_LINK_OTHER",
-     "views": 0
-    }
-   ],
+   "origen_trafico": {
+    "error": "<HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-30&metrics=views&dimensions=insightTrafficSourceType&sort=-"
+   },
    "suscritos_o_no": {
-    "error": "<HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-30&metrics=views%2CaverageViewPercentage&dimensions=subscri"
+    "error": "<HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-30&metrics=views%2CaverageViewPercentage&dimensions=subscri"
    },
    "terminos_busqueda": [
     {
@@ -22487,7 +22123,7 @@
   "senales": {
    "pct_suscritos": null,
    "comentarios_por_mil": 0.0,
-   "pct_busqueda": 71.8,
+   "pct_busqueda": null,
    "terminos": [
     [
      "laiys birthday",
@@ -23806,7 +23442,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT43S",
-    "vistas_publicas": 1657,
+    "vistas_publicas": 1659,
     "likes_publicos": 8,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -23820,7 +23456,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT48S",
-    "vistas_publicas": 1175,
+    "vistas_publicas": 1176,
     "likes_publicos": 17,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -23834,7 +23470,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT49S",
-    "vistas_publicas": 1365,
+    "vistas_publicas": 1367,
     "likes_publicos": 21,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -24917,9 +24553,9 @@
     },
     {
      "day": "2026-12-26",
-     "views": 2771,
+     "views": 2766,
      "subscribersGained": 1,
-     "estimatedMinutesWatched": 738
+     "estimatedMinutesWatched": 737
     },
     {
      "day": "2026-12-27",
@@ -25919,8 +25555,22 @@
  },
  "ROBLOX": {
   "canal_id": "UC8OTRR9qpOneJ6ztlU7_MnQ",
-  "suscriptores": "29",
+  "suscriptores": "31",
   "videos": {
+   "5vVAfBqrw4g": {
+    "titulo": "Something Huge Is Knocking On Our Gate 🚪",
+    "publicado": "2026-12-30T16:00:18Z",
+    "privacidad": "public",
+    "programado": null,
+    "duracion": "PT57S",
+    "vistas_publicas": 875,
+    "likes_publicos": 23,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
    "sG635up_axs": {
     "titulo": "This House Shouldn't Walk (But It Does) 🏠",
     "publicado": "2026-12-30T06:18:12Z",
@@ -25955,20 +25605,6 @@
     "privacidad": "private",
     "programado": "2027-01-02T16:00:00Z",
     "duracion": "PT2M4S",
-    "vistas_publicas": 0,
-    "likes_publicos": 0,
-    "comentarios_publicos": 0,
-    "restringido_edad": false,
-    "estado_subida": "processed",
-    "rechazo": null,
-    "bloqueo_region": null
-   },
-   "5vVAfBqrw4g": {
-    "titulo": "Something Huge Is Knocking On Our Gate 🚪",
-    "publicado": "2026-12-30T03:46:53Z",
-    "privacidad": "private",
-    "programado": "2026-12-30T16:00:00Z",
-    "duracion": "PT57S",
     "vistas_publicas": 0,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
@@ -26039,7 +25675,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT56S",
-    "vistas_publicas": 1875,
+    "vistas_publicas": 1871,
     "likes_publicos": 45,
     "comentarios_publicos": 1,
     "restringido_edad": false,
@@ -26081,7 +25717,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT1M39S",
-    "vistas_publicas": 2131,
+    "vistas_publicas": 2133,
     "likes_publicos": 43,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -26856,9 +26492,9 @@
     },
     {
      "day": "2026-12-26",
-     "views": 1469,
+     "views": 1455,
      "subscribersGained": 4,
-     "estimatedMinutesWatched": 854
+     "estimatedMinutesWatched": 845
     },
     {
      "day": "2026-12-27",
@@ -27176,11 +26812,11 @@
   "comentarios_nuevos": [
    {
     "video": "jc-IjUmb2z0",
-    "error": "<HttpError 400 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&videoId=jc-IjUmb2z0&maxResults=100&order=time&tex"
-   },
-   {
-    "video": "WsqIHfu34EY",
-    "error": "<HttpError 400 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&videoId=WsqIHfu34EY&maxResults=100&order=time&tex"
+    "autor": "@MonteGetBait",
+    "texto": "P😊",
+    "likes": 0,
+    "fecha": "2026-12-29T17:00:18Z",
+    "respuestas": 0
    }
   ],
   "comentarios_resumen": {
@@ -27580,9 +27216,9 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT38S",
-    "vistas_publicas": 80,
-    "likes_publicos": 3,
-    "comentarios_publicos": 0,
+    "vistas_publicas": 1264,
+    "likes_publicos": 25,
+    "comentarios_publicos": 1,
     "restringido_edad": false,
     "estado_subida": "processed",
     "rechazo": null,
@@ -27650,8 +27286,8 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT44S",
-    "vistas_publicas": 6655,
-    "likes_publicos": 50,
+    "vistas_publicas": 7488,
+    "likes_publicos": 51,
     "comentarios_publicos": 0,
     "restringido_edad": false,
     "estado_subida": "processed",
@@ -28015,11 +27651,25 @@
    "terminos_busqueda": [],
    "trafico_por_video": {}
   },
-  "comentarios_nuevos": [],
+  "comentarios_nuevos": [
+   {
+    "video": "gnhbTfY12YQ",
+    "autor": "@Dipbaba99",
+    "texto": "Zombie bc it turns into zombie villager only in hard mode",
+    "likes": 0,
+    "fecha": "2026-12-30T16:24:27Z",
+    "respuestas": 0
+   }
+  ],
   "comentarios_resumen": {
-   "total": 0,
-   "sin_responder": 0,
-   "pendientes": []
+   "total": 1,
+   "sin_responder": 1,
+   "pendientes": [
+    {
+     "video": "gnhbTfY12YQ",
+     "texto": "Zombie bc it turns into zombie villager only in hard mode"
+    }
+   ]
   },
   "alcance": {
    "dias": 7,

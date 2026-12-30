@@ -158,7 +158,7 @@ Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados, i
 
 Moderacion: 0 videos con restriccion de edad, rechazo o bloqueo
 
-Programados: 10 (del 2026-12-30T16:00 al 2027-01-03T11:00 UTC)
+Programados: 9 (del 2026-12-30T19:01 al 2027-01-03T11:00 UTC)
 Comentarios de primer nivel: 2, sin responder: 1
 
 Comentarios nuevos: 0
@@ -306,7 +306,7 @@ Comentarios de primer nivel: 10, sin responder: 1
 Comentarios nuevos: 0
 
 ## El Laboratorio del Y Si
-Suscriptores: 135. Videos: 114.
+Suscriptores: 133. Videos: 114.
 
 ### Senales de crecimiento
 - Impresiones (miniaturas, ultimos 7 dias): 2135, CTR medio 2.2%. Si suben sin que suban las vistas, YouTube esta probando el video: mejorar titulo y miniatura.
@@ -612,7 +612,7 @@ Suscriptores: 1. Videos: 110.
 - Impresiones (miniaturas, ultimos 7 dias): 51, CTR medio 2.0%. Si suben sin que suban las vistas, YouTube esta probando el video: mejorar titulo y miniatura.
 - % de vistas de suscritos (la API no da "recurrentes"; es lo mas parecido): None%
 - Comentarios por cada 1.000 vistas: 0.0
-- % de vistas desde la busqueda de YouTube: 71.8% | buscan: "laiys birthday" (7), "asian jeff" (6), "asian jeff fortnite" (4), "n3on haircut" (4), "gta 6 kai cenat" (2), "jason goes to jail" (2), "lacy gym" (2), "lacy jail" (2), "n3on jumbotron" (2), "neon gets his haircut" (2)
+- % de vistas desde la busqueda de YouTube: None% | buscan: "laiys birthday" (7), "asian jeff" (6), "asian jeff fortnite" (4), "n3on haircut" (4), "gta 6 kai cenat" (2), "jason goes to jail" (2), "lacy gym" (2), "lacy jail" (2), "n3on jumbotron" (2), "neon gets his haircut" (2)
 - Destacados (>= 3x la mediana de 2 vistas): ninguno. Sacar pronto mas del mismo estilo (mismo nicho, formato, titulo y miniatura parecidos).
 
 % visto medio (ponderado por vistas): 71%. Objetivo Shorts: 80% o mas (lo ideal, mas de 100% = lo ven otra vez). Por debajo: 46 de 68 videos (marcados con *).
@@ -815,7 +815,7 @@ Comentarios de primer nivel: 0, sin responder: 0
 Comentarios nuevos: 0
 
 ## Stud Town Stories
-Suscriptores: 29. Videos: 30.
+Suscriptores: 31. Videos: 30.
 
 ### Senales de crecimiento
 - Impresiones (miniaturas, ultimos 7 dias): 752, CTR medio 1.2%. Si suben sin que suban las vistas, YouTube esta probando el video: mejorar titulo y miniatura.
@@ -859,14 +859,15 @@ Videos por vistas (vistas, % visto de media, likes, compartidos, subs ganados, i
 - My Star Was the Dimmest on the Ship ⭐ [2026-12-21T16:01]: 416 vistas, 106% visto, 13 likes, 0 compartidos, +0 subs, 90 impresiones, CTR 1.1%, 7% busqueda, se quedan 58%
 - My Snowman Was Warm. That Was the Problem ☃️ [2026-12-23T16:00]: 16 vistas, 145% visto, 0 likes, 0 compartidos, +0 subs, 44 impresiones, CTR 2.3%, 6% busqueda, se quedan 38%
 - * Your Hands Glow When You Find Your Person ✨ [2026-12-18T16:02]: 4 vistas, 19% visto, 0 likes, 0 compartidos, +0 subs, 39 impresiones, CTR 0.0%, se quedan 50%
-No pude leer los comentarios de 2 videos: <HttpError 400 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&videoId=jc-IjUmb2z0&maxResults=100&order=time&tex
 
 Moderacion: 0 videos con restriccion de edad, rechazo o bloqueo
 
-Programados: 7 (del 2026-12-30T16:00 al 2027-01-05T16:00 UTC)
+Programados: 6 (del 2026-12-31T16:01 al 2027-01-05T16:00 UTC)
 Comentarios de primer nivel: 4, sin responder: 1
 
-Comentarios nuevos: 0
+Comentarios nuevos: 1
+Triaje: preguntas 0, correcciones 0, cebo 0, elogios 1 (preguntas = contestar y apuntar como temas; correcciones = si tienen razon, reconocerlo; cebo = no contestar)
+- (You Float When Your Person Walks In 🎈) 'P😊' [0 likes]
 
 ## Overworld Untold
 Suscriptores: 3. Videos: 6.
@@ -882,9 +883,11 @@ Aun no hay analitica (YouTube tarda 1-2 dias en dar datos).
 Moderacion: 0 videos con restriccion de edad, rechazo o bloqueo
 
 Programados: 4 (del 2026-12-31T14:00 al 2027-01-03T14:00 UTC)
-Comentarios de primer nivel: 0, sin responder: 0
+Comentarios de primer nivel: 1, sin responder: 1
 
-Comentarios nuevos: 0
+Comentarios nuevos: 1
+Triaje: preguntas 0, correcciones 0, cebo 0, elogios 1 (preguntas = contestar y apuntar como temas; correcciones = si tienen razon, reconocerlo; cebo = no contestar)
+- (Who Killed This Villager?) 'Zombie bc it turns into zombie villager only in hard mode' [0 likes]
 
 ## The Podcast Clipper
 Error: 'items'
