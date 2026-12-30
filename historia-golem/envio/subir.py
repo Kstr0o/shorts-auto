@@ -4,6 +4,7 @@ El repo es publico: el video llega cifrado para envio/cert.pem (openssl cms) y s
 Para mandar uno (SOLO con el OK escrito del usuario para ese video):
   openssl cms -encrypt -binary -aes-256-cbc -outform DER -in X.mp4 -out historia-golem/envio/video.cms historia-golem/envio/cert.pem
   pedido.json: {"titulo", "descripcion", "publicar_a": "2026-12-31T14:00:00Z"}; subir los dos juntos y quitar video.cms despues.
+  Con "sustituye": id se sube aunque ese ya este programado con el mismo titulo y hora; el viejo se deja en privado a mano en Studio.
 Con pedido.json = {} solo comprueba a que canal apunta el permiso y como estan sus ultimos videos.
 """
 import json
@@ -40,6 +41,8 @@ if pedido:
                     '-in', os.path.join(AQUI, 'video.cms'), '-out', mp4], check=True)
     meta = os.path.join(os.environ['RUNNER_TEMP'], 'meta.json')
     json.dump({**pedido, 'idioma': 'en', 'categoria': 20}, open(meta, 'w', encoding='utf-8'))
+    if pedido.get('sustituye'):
+        subir.ya_programado = lambda *a: None
     subir.subir(mp4, meta, 'MINECRAFT', pedido['publicar_a'])
 else:
     lista = canal['contentDetails']['relatedPlaylists']['uploads']
