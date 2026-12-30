@@ -4,7 +4,7 @@ El repo es publico: el video llega cifrado para envio/cert.pem (openssl cms) y s
 Para mandar uno (SOLO con el OK escrito del usuario para ese video):
   openssl cms -encrypt -binary -aes-256-cbc -outform DER -in X.mp4 -out historia-golem/envio/video.cms historia-golem/envio/cert.pem
   pedido.json: {"titulo", "descripcion", "publicar_a": "2026-12-31T14:00:00Z"}; subir los dos juntos y quitar video.cms despues.
-Con pedido.json = {} solo comprueba a que canal apunta el permiso.
+Con pedido.json = {} solo comprueba a que canal apunta el permiso y como estan sus ultimos videos.
 """
 import json
 import os
@@ -25,7 +25,8 @@ podcasts_config.cargar(estado)
 cred = Credentials(None, refresh_token=os.environ['YT_TOKEN_MINECRAFT'], client_id=os.environ['YT_CLIENT_ID'],
                    client_secret=os.environ['YT_CLIENT_SECRET'], token_uri='https://oauth2.googleapis.com/token',
                    scopes=podcasts_config.SCOPES)  # falla aqui si el permiso guardado no deja subir
-canal = build('youtube', 'v3', credentials=cred).channels().list(part='snippet', mine=True).execute()['items'][0]
+yt = build('youtube', 'v3', credentials=cred)
+canal = yt.channels().list(part='snippet,contentDetails', mine=True).execute()['items'][0]
 print('canal:', canal['snippet']['title'], '| permiso de subida:', podcasts_config.SCOPES[0] in cred.granted_scopes)
 if canal['id'] != CANAL:
     sys.exit('el permiso no es de Overworld Untold: no subo nada')
@@ -40,3 +41,10 @@ if pedido:
     meta = os.path.join(os.environ['RUNNER_TEMP'], 'meta.json')
     json.dump({**pedido, 'idioma': 'en', 'categoria': 20}, open(meta, 'w', encoding='utf-8'))
     subir.subir(mp4, meta, 'MINECRAFT', pedido['publicar_a'])
+else:
+    lista = canal['contentDetails']['relatedPlaylists']['uploads']
+    ids = [i['contentDetails']['videoId'] for i in yt.playlistItems().list(part='contentDetails', playlistId=lista, maxResults=8).execute()['items']]
+    for v in yt.videos().list(part='snippet,status,contentDetails,processingDetails', id=','.join(ids)).execute()['items']:
+        e = v['status']
+        print('video:', v['id'], v['snippet']['title'], '|', e['privacyStatus'], e.get('publishAt'), '|', e['uploadStatus'], e.get('rejectionReason'),
+              v['processingDetails']['processingStatus'], '|', v['contentDetails']['duration'], v['contentDetails'].get('regionRestriction'), '|', repr(v['snippet']['description']))
