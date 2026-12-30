@@ -20,7 +20,9 @@ def linea(trozos, e):
 def pega(im, capa, x, y, op=1., esc=1.):
     c, al = capa
     if esc != 1: c, al = cv2.resize(c, None, fx=esc, fy=esc, interpolation=cv2.INTER_NEAREST if esc > 1.2 else cv2.INTER_LINEAR), cv2.resize(al, None, fx=esc, fy=esc)
-    h, w = al.shape; x0, y0 = int(x - w / 2), int(y - h / 2); a0, b0 = max(0, -x0), max(0, -y0); x1, y1 = min(W, x0 + w), min(H, y0 + h); z = al[b0:y1 - y0, a0:x1 - x0, None] * op; r = im[max(0, y0):y1, max(0, x0):x1]; r[:] = r * (1 - z) + c[b0:y1 - y0, a0:x1 - x0] * z
+    h, w = al.shape; x0, y0 = int(x - w / 2), int(y - h / 2); a0, b0 = max(0, -x0), max(0, -y0); x1, y1 = min(W, x0 + w), min(H, y0 + h)
+    if x0 >= W: return   # aun fuera de la pantalla
+    z = al[b0:y1 - y0, a0:x1 - x0, None] * op; r = im[max(0, y0):y1, max(0, x0):x1]; r[:] = r * (1 - z) + c[b0:y1 - y0, a0:x1 - x0] * z
 
 BL, AM, RO = (1., 1., 1.), (1 / 3, 1., 1.), (1 / 3, 1 / 3, 1.)      # colores del chat del juego en BGR: blanco, amarillo, rojo
 # grupos de 1 a 3 palabras que caben en una linea
