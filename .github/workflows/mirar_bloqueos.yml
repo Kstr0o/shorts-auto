@@ -1,6 +1,6 @@
 name: Mirar bloqueos (temporal)
 on: {push: {branches: [claude/project-thread-x3i1yk]}}
-permissions: {contents: write}
+permissions: {contents: read}
 jobs:
   mirar:
     runs-on: ubuntu-latest
@@ -15,7 +15,6 @@ jobs:
           YT_TOKEN_TONI_EN: ${{ secrets.YT_TOKEN_TONI_EN }}
           YT_TOKEN_YSI_ES: ${{ secrets.YT_TOKEN_YSI_ES }}
           YT_TOKEN_YSI_EN: ${{ secrets.YT_TOKEN_YSI_EN }}
-          GH_TOKEN: ${{ github.token }}
         run: |
           python3 - <<'P'
           import os, json
@@ -28,7 +27,5 @@ jobs:
               ids = [i['contentDetails']['videoId'] for i in yt.playlistItems().list(part='contentDetails', playlistId=l, maxResults=50).execute()['items']]
               for v in yt.videos().list(part='snippet,status,contentDetails', id=','.join(ids)).execute()['items']:
                   sal.append([c, v['id'], v['snippet']['title'], v['status'].get('publishAt'), v['status']['privacyStatus'], v['status']['uploadStatus'], v['status'].get('rejectionReason'), v['contentDetails'].get('duration'), v['contentDetails'].get('licensedContent'), {k: len(x) for k, x in v['contentDetails'].get('regionRestriction', {}).items()}])
-          json.dump(sal, open('bloqueos.json', 'w'), ensure_ascii=False, indent=0)
+          print('\n'.join('BLQ' + json.dumps(x, ensure_ascii=False) for x in sal))
           P
-          s=$(gh api "repos/$GITHUB_REPOSITORY/contents/bloqueos.json?ref=pruebas-lab" --jq .sha 2>/dev/null || true)
-          gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/bloqueos.json" -f message="Mirar bloqueos" -f branch=pruebas-lab -f content="$(base64 -w0 bloqueos.json)" ${s:+-f sha=$s} --jq .commit.sha
