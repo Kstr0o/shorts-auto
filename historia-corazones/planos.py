@@ -185,10 +185,16 @@ def m18(E, t, d):
         for q in (0, 1): E.pon(E.tej[q][k], P, g + 180 * v - 180 * n, e if q == n else 0)
 
 
-def p19(E): E.plano('ocaso', ('papel',), ('s',))
+def p19(E):
+    E.plano('ocaso', ('papel',), ('s',)); E.pluma.parent = None; E.tinta = []
+    for j in range(16):
+        q = .024; V = [(x, y, z) for x in (-q, q) for y in (-q, q) for z in (-.008, .008)]; m = bpy.data.meshes.new('tinta'); m.from_pydata(V, [], [(0, 1, 3, 2), (4, 6, 7, 5), (0, 4, 5, 1), (2, 3, 7, 6), (0, 2, 6, 4), (1, 5, 7, 3)]); m.materials.append(mc.material('block/black_concrete')); o = bpy.data.objects.new('tinta', m); o.location = trazo(j); bpy.context.scene.collection.objects.link(o); E.tinta.append(o)
+def trazo(j): return Vector((15.44 + .026 * j, 4.46 + .075 * math.sin(j * 1.9) * (1 - j / 24), 1.072))
 def m19(E, t, d):
     """Le tiemblan las tripas. Firma."""
-    z = de(E, 'p19', 18) + 1.15; s = E.s; k = en(t, z - .3, z); tr = math.sin(t * 38) * .8 * (1 - k); w = max(0, t - z); s.en(15.5, 3.40, 0, 90); s.pose(tor=(me(20, 34, k) + tr, 0), cab=(me(14, 12, k), tr), braI=(me(14, 20, k), me(-22, 6, k)), antI=(me(84, 20, k), 0), braD=(me(14, 64, k), me(-22, -14, k) + 9 * math.sin(w * 21) * (w > 0)), antD=(me(84, 18, k) + 5 * math.sin(w * 13), 0)); s.cara(pena=1, parp=me(.35, .2, k), boca=.35 * (1 - k)); E.pluma.hide_render = t < z - .15; E.pon(E.papel, (15.45, 4.38, 1.04), 8, 1.1, 90); foco(E.k1, (14.2, 5.8, 2.5), (15.5, 3.6, 1.4), 110, ORO, 1.2); foco(E.k2, (17.2, 2.2, 2.7), (15.5, 3.4, 1.5), 110, CIE, 1.4); q = su(t / d); E.mira((me(15.9, 15.7, q), me(6.1, 5.75, q), me(1.75, 1.95, q)), (15.5, me(3.5, 3.8, q), me(1.45, 1.25, q)), 22, me(4, -3, q))
+    z = de(E, 'p19', 18) + 1.15; s = E.s; k = en(t, z - .3, z); tr = math.sin(t * 38) * .8 * (1 - k); w = max(0, t - z); j = min(15, w / .036); s.en(15.5, 3.40, 0, 90); s.pose(tor=(me(20, 30, k) + tr, 0), cab=(me(14, 6, k), tr), braI=(me(14, 20, k), me(-22, 6, k)), antI=(me(84, 20, k), 0), braD=(me(14, 98, k), me(-22, -17, k) + 1.2 * (j - 9) * k), antD=(me(84, 6, k), 0)); s.cara(pena=1, parp=me(.35, .2, k), boca=.35 * (1 - k)); E.pon(E.papel, (15.62, 4.46, 1.04), 8, 1.1, 90)
+    for n, o in enumerate(E.tinta): o.hide_render = not (w > 0 and n <= j)
+    P = trazo(j); E.pluma.hide_render = t < z - .08; E.pluma.scale = (.66,) * 3; E.pluma.rotation_euler = (0, rad(-46), rad(-20)); E.pluma.location = P + E.pluma.rotation_euler.to_matrix() @ Vector((.09, 0, 0)) + Vector((.18, 0, .5 * (1 - k))); foco(E.k1, (14.2, 5.8, 2.5), (15.5, 3.6, 1.4), 110, ORO, 1.2); foco(E.k2, (17.2, 2.2, 2.7), (15.5, 3.4, 1.5), 110, CIE, 1.4); q = su(t / d); E.mira((me(15.9, 15.7, q), me(6.1, 5.75, q), me(1.75, 1.95, q)), (15.5, me(3.5, 3.8, q), me(1.45, 1.25, q)), 22, me(4, -3, q))
 
 
 def p20(E): E.plano('noche', ('pcasa0', 'pbak0', 'pbak1'), ('b',)); E.farol.hide_render = False
