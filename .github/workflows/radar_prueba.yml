@@ -1,0 +1,20 @@
+name: Radar de tendencias (pruebas, solo lectura)
+on:
+  push:
+    branches: [claude/project-thread-kryl48]
+    paths: ['radar/pedido.json']
+permissions:
+  contents: write
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: radar}
+      - env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+        run: python3 radar/prueba.py
+      - run: |
+          git config user.name "shorts-bot" && git config user.email "shorts-bot@users.noreply.github.com"
+          git add radar/datos && git commit -q -m "Radar: datos de prueba" && git push
