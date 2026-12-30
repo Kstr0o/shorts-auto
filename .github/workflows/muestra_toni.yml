@@ -7,7 +7,7 @@ on:
     paths: ['muestras/toni.txt']
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   lista:
@@ -44,3 +44,15 @@ jobs:
           name: muestra-${{ matrix.ep }}
           path: salida/*.mp4
           retention-days: 5
+  # el almacen de artefactos no se puede leer desde la sesion: los deja en esta misma rama
+  guardar:
+    needs: toni
+    if: ${{ always() }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: muestras, merge-multiple: true}
+      - run: |
+          git config user.name "shorts-bot" && git config user.email "shorts-bot@users.noreply.github.com"
+          git add -f muestras/*.mp4 && git commit -qm "Muestras de Broke Toons" && git pull -q --rebase origin ${{ github.ref_name }} && git push -q origin HEAD:${{ github.ref_name }}
