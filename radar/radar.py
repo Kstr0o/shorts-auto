@@ -129,7 +129,7 @@ def despegues(E):
         viejos = [x[1] for x in vs if (HOY - x[0]).days > CFG['dias_despegue'] + 7]
         if len(nuevos) >= 3 and (not viejos or statistics.median(viejos) < CFG['mediana_dormido']):
             sal.append({'id': c, **f, 'exitos': len(nuevos), 'total': len(vs), 'vistas': sum(x[1] for x in nuevos), 'primero': min(x[0] for x in exitos).isoformat(),
-                        'top': [(x[1], re.sub(r'\s*#\S+', '', x[2]).strip()[:90], x[3]) for x in sorted(nuevos, key=lambda x: -x[1])[:4]]})
+                        'top': [(x[1], (re.sub(r'\s*#\S+', '', x[2]).strip() or x[2])[:90], x[3]) for x in sorted(nuevos, key=lambda x: -x[1])[:4]]})
     return sorted(sal, key=lambda d: d['primero'], reverse=True)
 
 
