@@ -290,7 +290,7 @@
 >   compara titulos: antes de escribir, busca tambien el MECANISMO en `episodios/*.json`, en los dos idiomas).
 >   Quemados (propuestos y no escritos, no reusar): ysi242-250, 252-267, 269, 271, 272, 274, 276, 277, 281, 284, 286, 287,
 >   289, 290, 295, 296, 300, 305, 307, 309, 310, 312, 313, 316, 317.
->   Escritos el 29/12 y en cola: ysi318-329 (ES), ysi333-344 (EN), ep110-119. Escritos el 30/12 y SIN planificar, para el lote del 5/1 (cuentan dentro de sus 14): ysi346-348 (ES), ysi349-351 (EN), ep120-122 (dias 99-101), his040_s1-_s3. Siguiente id libre: **ysi352**, **ep123** (dia 102, Toni empieza en +$889) e **his040** (el largo y su _s4) (ysi330-332 y ysi345 propuestos y no escritos, no reusar). La prueba `"prueba": "lista"` va en ysi268 (ES) y ysi301 (EN), lote del 22/12 (casillas: `lista()` en `labmotor/base.py`).
+>   Escritos el 29/12 y en cola: ysi318-329 (ES), ysi333-344 (EN), ep110-119. Escritos el 30/12 y SIN planificar, para el lote del 5/1 (cuentan dentro de sus 14): ysi346-348 (ES), ysi349-351 (EN) (solo ysi346 e ysi349 tienen ya la escena; las otras cuatro, por dibujar), ep120-122 (dias 99-101), his040_s1-_s3. Siguiente id libre: **ysi352**, **ep123** (dia 102, Toni empieza en +$889) e **his040** (el largo y su _s4) (ysi330-332 y ysi345 propuestos y no escritos, no reusar). La prueba `"prueba": "lista"` va en ysi268 (ES) y ysi301 (EN), lote del 22/12 (casillas: `lista()` en `labmotor/base.py`).
 >
 > **Y si (Laboratorio y Mad Maybe Lab):**
 > - Cada escena lleva `"dibujo"`: una linea con lo que se ve ("El prota apoya la mano en la sarten y luego se mira la ampolla").
