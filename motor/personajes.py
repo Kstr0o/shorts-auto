@@ -100,6 +100,9 @@ def _brazo(lado, pose, ropa, piel):
     if pose == 'arriba' and lado == 1:
         d= f'M{hx},-385 L{hx+70},-520'
         mano= (hx + 76, -540)
+    elif pose == 'alto' and lado == 1:   # mano levantada del todo, por encima de la cabeza
+        d= f'M{hx},-385 L{hx+62},-560 L{hx+40},-730'
+        mano= (hx + 40, -756)
     elif pose == 'movil' and lado == 1:
         d= f'M{hx},-385 L{hx+30},-300 L{hx-10},-470'
         mano= (hx - 14, -490)
