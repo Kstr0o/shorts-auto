@@ -194,7 +194,7 @@ def m19(E, t, d):
 def p20(E): E.plano('noche', ('pcasa0', 'pbak0', 'pbak1'), ('b',)); E.farol.hide_render = False
 def m20(E, t, d):
     """De noche, el panadero abre su casa y sale luz de oro."""
-    a = d * .52; o = t >= a; E.guarda(E.pbak[0], not o); E.guarda(E.pbak[1], o); E.noche(t); b = E.b; k = min(1, t / (a - .1)); b.en(8.5, me(-.2, -3.7, k), 0, -90); w = math.sin(t * 9.5) * (k < 1); anda(b, t * 9.5, float(k < 1), braI=(46, 6), braD=(-16 * w, 5)); b.cara(); bombilla(E.puntos[7], (8.95, me(-.7, -4.2, k), 1.05), 26 * llama(t), ORO); foco(E.k3, (8.5, -6.2, 1.7), (8.5, -2, .6), 700 * en(t, a, a + .1), ORO, 1.2); foco(E.k2, (10.8, 1.6, 3.6), (8.5, -2.5, 1.2), 120, (150, 184, 255), 1.6); q = su(t / d); E.mira((me(9.5, 9.0, q), me(3.4, 1.0, q), me(2.0, 1.75, q)), (8.5, me(-2.5, -4.2, q), me(1.3, 1.2, q)), 22, me(-3, 1, q))
+    a = d * .52; o = t >= a; E.guarda(E.pbak[0], not o); E.guarda(E.pbak[1], o); E.noche(t); b = E.b; k = min(1, t / (a - .1)); b.en(me(8.5, 8.0, k), me(-.2, -2.95, k), 0, -90); w = math.sin(t * 9.5) * (k < 1); anda(b, t * 9.5, float(k < 1), braI=(46, 6), braD=(-16 * w, 5)); b.cara(); bombilla(E.puntos[7], (me(8.95, 8.45, k), me(-.7, -3.45, k), 1.05), 26 * llama(t), ORO); foco(E.k3, (8.5, -6.2, 1.7), (8.5, -2, .6), 700 * en(t, a, a + .1), ORO, 1.2); bombilla(E.puntos[6], (8.6, -5.2, 1.5), 4000 * en(t, a, a + .1), ORO); foco(E.k2, (10.8, 1.6, 3.6), (8.5, -2.5, 1.2), 120, (150, 184, 255), 1.6); q = su(t / d); E.mira((me(9.5, 10.0, q), me(3.4, 1.4, q), me(2.0, 1.75, q)), (8.5, me(-2.5, -4.2, q), me(1.3, 1.2, q)), 22, me(-3, 1, q))
 
 
 def p21(E): E.plano('noche', ('p1',), ('b',), True)
