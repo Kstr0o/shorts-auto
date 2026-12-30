@@ -1,0 +1,113 @@
+{
+ "serie": "ysi",
+ "idiomas": [
+  "en"
+ ],
+ "labmotor": {
+  "escena": "ysi350"
+ },
+ "titulo": {
+  "en": "How Long Do You Have in a Sinking Car? 🚗"
+ },
+ "descripcion": {
+  "en": "About a minute. Seat belt off, window open, everybody out, kids first. Not the door: the water holds it shut. And do not stop to call anyone until you are out.\n\n#Shorts #survival"
+ },
+ "tags": {
+  "en": [
+   "sinking car",
+   "survival",
+   "car",
+   "how it works"
+  ]
+ },
+ "originalidad": "A one minute countdown where the thing you do by instinct is the thing that wastes it, and it pays off after the end.",
+ "gancho": {
+  "formula": "reto",
+  "porque": "The clock is in the first line and the viewer is already making the mistake.",
+  "descartados": [
+   "What if your car went off a bridge?",
+   "Your car is floating. That is the bad news.",
+   "Your door will not open, and nobody locked it.",
+   "You are calling for help from the bottom of a lake.",
+   "Your feet just got wet inside your car.",
+   "The water is leaning on your door.",
+   "Sixty seconds, and you just wasted ten.",
+   "Your window is the only door left.",
+   "A sinking car gives you one chance."
+  ]
+ },
+ "musica": "tension",
+ "formula": "escalera",
+ "escenas": [
+  {
+   "texto": {
+    "en": "Your car just hit the water. You have one minute."
+   }
+  },
+  {
+   "texto": {
+    "en": "And you're about to spend it on the wrong thing."
+   }
+  },
+  {
+   "texto": {
+    "en": "You grab your phone and call for help. It's ringing."
+   }
+  },
+  {
+   "texto": {
+    "en": "The car floats, so it feels like you have time. You don't."
+   }
+  },
+  {
+   "texto": {
+    "en": "The engine is the heavy part. The nose tips down, and your feet get wet."
+   }
+  },
+  {
+   "texto": {
+    "en": "You push the door. It won't move. There's half a ton of water leaning on it."
+   }
+  },
+  {
+   "texto": {
+    "en": "It's still ringing."
+   }
+  },
+  {
+   "texto": {
+    "en": "But the window still works. The wires don't know they're wet yet."
+   }
+  },
+  {
+   "texto": {
+    "en": "A few more seconds, and the water reaches the glass, and that's stuck too."
+   }
+  },
+  {
+   "texto": {
+    "en": "So you drop the phone. Belt. Window. Out."
+   }
+  },
+  {
+   "texto": {
+    "en": "You kick away, and behind you, the taillights go under."
+   }
+  },
+  {
+   "texto": {
+    "en": "You're on the bank. You're soaked. You're fine."
+   }
+  },
+  {
+   "texto": {
+    "en": "And down at the bottom, somebody finally picks up."
+   }
+  },
+  {
+   "texto": {
+    "en": "\"Hello? What's your emergency?\""
+   }
+  }
+ ]
+}

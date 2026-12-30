@@ -1,0 +1,109 @@
+{
+ "serie": "ysi",
+ "idiomas": [
+  "en"
+ ],
+ "labmotor": {
+  "escena": "ysi351"
+ },
+ "titulo": {
+  "en": "What Happens If Both Plane Engines Quit? ✈️"
+ },
+ "descripcion": {
+  "en": "Nothing falls: an airliner becomes a glider. A small wind turbine drops out to power the controls, and every mile down buys about fifteen forward. In 2001 a plane with 306 people glided for nineteen minutes and landed in the Azores. Everybody lived.\n\n#Shorts #aviation"
+ },
+ "tags": {
+  "en": [
+   "plane",
+   "engine failure",
+   "glider",
+   "aviation",
+   "how it works"
+  ]
+ },
+ "originalidad": "A countdown by miles of height with a passenger who never stops chewing.",
+ "gancho": {
+  "formula": "te-esta-pasando",
+  "porque": "It is the fear everybody has in a window seat, and the height tells you how much is left.",
+  "descartados": [
+   "What if your plane ran out of fuel?",
+   "Your plane just became a glider.",
+   "The engines are off, and the captain is looking for an island.",
+   "You are six miles up in something with no engines.",
+   "It is very quiet on this plane.",
+   "The lights just died at thirty thousand feet.",
+   "Your captain gets one try.",
+   "A tiny propeller just fell out of your plane. Good.",
+   "How far can a plane fly with no engines?"
+  ]
+ },
+ "musica": "tension",
+ "formula": "escalera",
+ "escenas": [
+  {
+   "texto": {
+    "en": "Both engines just quit. You're six miles up."
+   }
+  },
+  {
+   "texto": {
+    "en": "And it's so quiet, you can hear somebody chewing."
+   }
+  },
+  {
+   "texto": {
+    "en": "You're waiting to fall. But you don't. You're in a glider now. A really fat one."
+   }
+  },
+  {
+   "texto": {
+    "en": "Five miles. The lights die, so a tiny propeller drops out of the belly, and the wind spins it."
+   }
+  },
+  {
+   "texto": {
+    "en": "It makes just enough power to steer."
+   }
+  },
+  {
+   "texto": {
+    "en": "Four. For every mile you drop, you get about fifteen forward."
+   }
+  },
+  {
+   "texto": {
+    "en": "Three. The captain needs something long and flat. He finds an island."
+   }
+  },
+  {
+   "texto": {
+    "en": "Two. Now he's too high. And a glider doesn't get a second try."
+   }
+  },
+  {
+   "texto": {
+    "en": "So he flies the whole plane in a circle, just to waste height."
+   }
+  },
+  {
+   "texto": {
+    "en": "One. Wheels down. Nothing pushes them. They just fall out."
+   }
+  },
+  {
+   "texto": {
+    "en": "Bang. The wheels lock, the tires go flat, and it stops."
+   }
+  },
+  {
+   "texto": {
+    "en": "This happened. Nineteen minutes with no engines, and everybody lived."
+   }
+  },
+  {
+   "texto": {
+    "en": "And somebody is still chewing."
+   }
+  }
+ ]
+}

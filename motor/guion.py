@@ -21,8 +21,12 @@ MUERTAS = re.compile(
     r"\blet'?s (look|see|go inside)|(^|[.!?] )(and |so )?(it'?s|this is) called\b|\busually lasts|\bgoes away on its own|"
     r"\b(it'?s|it is) (harmless|not dangerous)|\bso next time\b|\bdid you know|\bin short\b|\bthere'?s a reason)", re.I)
 PIDE = re.compile(r"\b(vota|s[ií]gueme|suscr[ií]bete|comenta|m[aá]ndaselo|follow|subscribe|vote|comment|part (two|2))\b", re.I)
+# "le paso a otro" en las frases 2 o 3 (30/12, 110 Shorts nuestros): del segundo 3 al 10 se queda el 60 %; en las escaleras, el 75 %
+CASO = re.compile(r"\b(1[89]|20)\d\d\b|\bmil novecientos|\bdos mil\b|\b(en|a) (un|una) (hombre|mujer|pueblo|chic[oa]|niñ[oa])\b|\b(le|les) pas[aó]\b|\bpas[oó] de verdad|"
+                  r"\bit happened to|\bin (nineteen|two thousand|twenty)\b|\ba (man|woman|girl|boy|town) (in|from)\b", re.I)
 # palabras del guion entero (duraciones de "UNA FORMULA POR CANAL" del README, con el ritmo real de cada voz)
 LARGO = {'ysi_es_larga': (220, 265), 'ysi_en_larga': (270, 400), 'ysi_es_corta': (90, 140), 'ysi_en_corta': (90, 140),
+         'ysi_es_escalera': (100, 150), 'ysi_en_escalera': (110, 160),
          'ep': (75, 125), 'his': (220, 290), 'his_largo': (1400, 1750)}
 
 
@@ -49,6 +53,8 @@ def revisar(clase, fr, d):
     av += [f'frase muerta: {f}' for f in fr if MUERTAS.search(f)]
     if fr[-1].endswith('?') or PIDE.search(fr[-1]):
         av.append(f'acaba en pregunta o peticion, no en golpe: {fr[-1]}')
+    if clase.startswith('ysi'):
+        av += [f'caso ajeno antes del segundo 10 (que siga pasandote a ti; el caso, al final): {f}' for f in fr[1:3] if CASO.search(f)]
     if clase == 'ep':
         memes, fx = [e['meme'] for e in d['escenas'] if e.get('meme')], [e['sfx'] for e in d['escenas'] if e.get('sfx')]
         av += [f'no existe: {x}' for x in memes if x not in sonido.MEMES] + [f'no existe: {x}' for x in fx if x not in sonido.EFECTOS_DUENO]

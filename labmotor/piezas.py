@@ -6,17 +6,29 @@ from base import *
 VERDE = '#7cd992'; ROJO = '#ff6b6b'; MORADO = '#8f5fc7'; SANGRE = '#d8434f'; HUESO = '#efe3c4'; ROSA = '#e48aa9'
 
 # ---------- montaje ----------
-def plano(fn, bg=None, osc=0., a=(270, 480, 1.), b=None, tit='', amarillo=False):
-    """fn(t, u) dibuja encima del fondo; la cámara va de a a b (x, y, zoom) durante la frase"""
-    return dict(fn=fn, bg=bg, osc=osc, a=a, b=b or (a[0], a[1], a[2] * 1.06), tit=tit, am=amarillo)
+def plano(fn, bg=None, osc=0., a=(270, 480, 1.), b=None, tit='', amarillo=False, giro=None, golpes=()):
+    """fn(t, u) dibuja encima del fondo; la cámara va de a a b (x, y, zoom) durante la frase.
+    giro = (grados al empezar, grados al acabar): cámara torcida. golpes = segundos del plano en que tiembla la cámara."""
+    return dict(fn=fn, bg=bg, osc=osc, a=a, b=b or (a[0], a[1], a[2] * 1.06), tit=tit, am=amarillo, giro=giro, golpes=golpes)
+
+_FIJO = []
+def fijo(fn):
+    """dibuja fn() lo último, encima de todo: los contadores no se tuercen ni tiemblan con la cámara"""
+    _FIJO.append(fn)
 
 def pelicula(planos, gancho):
     assert len(planos) == base.N, f'{len(planos)} planos para {base.N} frases'
     def frame(t):
         i, u, _ = phase(t); q = planos[i]
-        camset(*mix(q['a'], q['b'], e(u)))
+        T = t - base.marks[i]; tm = sum(math.exp(-(T - g) * 7) for g in q['golpes'] if T >= g)
+        x, y, z = mix(q['a'], q['b'], e(u)); z *= 1 + .05 * min(1, tm)
+        camset(x + 16 * tm * sin(T * 71), y + 20 * tm * cos(T * 83), z)
         im = background(fondo(q['bg'], q['osc']) if q['bg'] else dark()); canvas(im)
         q['fn'](t, u)
+        if q['giro']:
+            g = lerp(*q['giro'], e(u)); k = cos(math.radians(abs(g))) + 1.78 * sin(math.radians(abs(g))); w, h = 540 / k, 960 / k   # se agranda lo justo para que no asome el borde
+            im = im.rotate(g, Image.Resampling.BICUBIC).resize((1080, 1920), Image.Resampling.BICUBIC, box=(540 - w, 960 - h, 540 + w, 960 + h)); canvas(im)
+        while _FIJO: _FIJO.pop(0)()
         if i == 0: hook(gancho)
         elif q['tit']: stxt(270, 89, q['tit'], 38, Y if q['am'] else W_, 3)
         return im

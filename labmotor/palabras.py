@@ -5,7 +5,10 @@ os.environ.setdefault("HF_HUB_OFFLINE", "1")
 from faster_whisper import WhisperModel
 d, wav = sys.argv[1], sys.argv[2]; out = sys.argv[3] if len(sys.argv) > 3 else None; lang = sys.argv[4] if len(sys.argv) > 4 else 'es'
 frases = [l.strip() for l in open(os.path.join(d, 'guion.txt'), encoding='utf-8-sig') if l.strip()]
-def norm(s): return re.sub(r"[^a-záéíóúüñ0-9']", '', s.lower())
+NUM = {**dict(zip('zero one two three four five six seven eight nine ten eleven twelve'.split(), range(13))), **dict(zip('twenty thirty forty fifty sixty'.split(), range(20, 70, 10)))} if lang == 'en' else \
+      {**dict(zip('cero - dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince'.split(), range(16))), **dict(zip('veinte treinta cuarenta cincuenta sesenta'.split(), range(20, 70, 10)))}
+def norm(s):   # "treinta" y "30" son lo mismo: Whisper escribe unas veces la palabra y otras la cifra
+    s = re.sub(r"[^a-záéíóúüñ0-9']", '', s.lower()); return str(NUM.get(s, s))
 G = []
 for i, f in enumerate(frases):
     for w in f.split(): G.append([i, w])

@@ -1,0 +1,118 @@
+{
+ "serie": "ysi",
+ "idiomas": [
+  "en"
+ ],
+ "labmotor": {
+  "escena": "ysi349"
+ },
+ "titulo": {
+  "en": "What Happens When Every Elevator Cable Snaps? 🛗"
+ },
+ "descripcion": {
+  "en": "Most elevators hang from four to eight steel cables, and a single one can hold the whole car. If they all go, a thin extra rope measures the speed and two steel jaws grab the rails.\n\n#Shorts #howitworks"
+ },
+ "tags": {
+  "en": [
+   "elevator",
+   "cables",
+   "safety brake",
+   "how it works"
+  ]
+ },
+ "originalidad": "A countdown of cables with a second passenger who only knows one solution, and it is the last line too.",
+ "gancho": {
+  "formula": "te-esta-pasando",
+  "porque": "Everybody has imagined it inside an elevator, and the number says there are seven more to go.",
+  "descartados": [
+   "What if every elevator cable snapped at once?",
+   "Your elevator just dropped one foot.",
+   "There is a rope in here that is not holding you.",
+   "You are hanging from something thinner than your thumb.",
+   "Forty floors, one cable.",
+   "This elevator is about to lose its last cable.",
+   "Something above your head just went snap.",
+   "Your elevator knows it is falling before you do.",
+   "How many cables can an elevator lose?"
+  ]
+ },
+ "musica": "tension",
+ "formula": "escalera",
+ "escenas": [
+  {
+   "texto": {
+    "en": "Your elevator hangs from eight cables. One just snapped."
+   }
+  },
+  {
+   "texto": {
+    "en": "And the guy next to you starts hitting the lobby button."
+   }
+  },
+  {
+   "texto": {
+    "en": "Snap. Six left. And the floor doesn't even shake."
+   }
+  },
+  {
+   "texto": {
+    "en": "Because one cable is enough to hold this whole box, with everybody in it."
+   }
+  },
+  {
+   "texto": {
+    "en": "Snap. Snap. Snap. Three."
+   }
+  },
+  {
+   "texto": {
+    "en": "He hits it harder."
+   }
+  },
+  {
+   "texto": {
+    "en": "Snap. Two. Snap. One."
+   }
+  },
+  {
+   "texto": {
+    "en": "And you're still just hanging there. The other seven were spares."
+   }
+  },
+  {
+   "texto": {
+    "en": "Snap."
+   }
+  },
+  {
+   "texto": {
+    "en": "Now you're falling."
+   }
+  },
+  {
+   "texto": {
+    "en": "But there's one more rope, a skinny one. It never held you up. It just watches how fast you go."
+   }
+  },
+  {
+   "texto": {
+    "en": "You go a little too fast, and it grabs."
+   }
+  },
+  {
+   "texto": {
+    "en": "Two steel jaws come out from under your feet, and they bite the rails."
+   }
+  },
+  {
+   "texto": {
+    "en": "You stop between two floors. Nobody's hurt. Nobody's talking."
+   }
+  },
+  {
+   "texto": {
+    "en": "And he reaches over, and he hits the lobby button."
+   }
+  }
+ ]
+}
