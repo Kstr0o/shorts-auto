@@ -25,6 +25,13 @@
    "color": "#e86a9a",
    "halo": "#fff",
    "pelo": "largo",
+   "peloColor": "#8a4a20",
+   "barriga": true
+  },
+  "MOM2": {
+   "color": "#e86a9a",
+   "halo": "#fff",
+   "pelo": "largo",
    "peloColor": "#8a4a20"
   },
   "DAD": {
@@ -63,6 +70,7 @@
    "halo": "#fff",
    "pelo": "largo",
    "peloColor": "#8a4a20",
+   "barriga": true,
    "sombra": true
   },
   "BROS": {
@@ -291,22 +299,37 @@
     },
     {
      "id": "DAD",
-     "en": "acera",
-     "pose": "andar",
+     "en": "parada",
+     "pose": "quieto",
      "e": "serio",
-     "vel": 0.7
+     "mueve": [
+      [
+       0,
+       -430,
+       0
+      ]
+     ]
     }
    ],
    "planos": [
     {
-     "cam": "dos:ME,DAD"
+     "cam": {
+      "x": 920,
+      "y": 660,
+      "z": 0.72,
+      "fijo": true
+     }
     },
     {
      "cam": "cara:ME"
     }
    ],
    "texto": "I let the air out of his tires. Fine, he says. I'll take the bus.",
-   "transicion": "barrido"
+   "transicion": "barrido",
+   "coche": [
+    900,
+    960
+   ]
   },
   {
    "sitio": "retrato",
@@ -776,7 +799,7 @@
      "e": "feliz"
     },
     {
-     "id": "MOM",
+     "id": "MOM2",
      "en": "madre",
      "pose": "quieto",
      "e": "feliz"

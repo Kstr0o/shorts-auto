@@ -85,7 +85,7 @@ function ondas(g, x, y, r, t) {
 // p = plano de la linea de tiempo {e, ini, dur, eIni, o}; grado = ANIMOS[animo]
 export function pintar(g, p, t, guion, grado, W, H) {
   const e = p.e, S = SITIOS[e.sitio], te = t - p.eIni, tl = t - p.ini, k = suave(tl / p.dur) * 0.5 + (tl / p.dur) * 0.5;
-  const c = {hora: e.hora || 'noche', t, luz: e.luz, e}, A = reparto(S, e, guion, te);
+  const c = {hora: e.hora || 'noche', t, te, luz: e.luz, e}, A = reparto(S, e, guion, te);
   const cam = encuadre(p.o, A, p.o.n ?? Math.round(p.ini * 7)), lado = (Math.round(p.ini * 10) % 2 ? -1 : 1);
   if (H > W) { if (!p.o.auto && !p.o.fijo && A.length) cam.x = A.reduce((s, a) => s + a.x, 0) / A.length; cam.z *= p.o.auto ? 0.72 : p.o.fijo ? 1 : 0.85; if (cam.dx) cam.z = Math.max(0.64, Math.min(cam.z, 607 / (cam.dx + 230))); }   // 'dos' en vertical: caben los dos enteros
   if (H > W && !p.o.fijo && p.o.auto && p.o.zoom) cam.y = (A.find(a => p.o.auto.endsWith(':' + a.q.id)) || A[0]).fija.cab[1] + 190 / (cam.z * p.o.zoom[1] * H / 1080);   // cara grande: la cabeza a un 40 % de alto

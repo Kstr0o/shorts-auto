@@ -408,6 +408,14 @@
    ],
    "planos": [
     {
+     "cam": {
+      "x": 960,
+      "y": 680,
+      "z": 0.8,
+      "fijo": true
+     }
+    },
+    {
      "cam": "medio:MOM"
     },
     {
@@ -604,15 +612,14 @@
        0,
        2
       ]
-     ],
-     "mano": "izq",
-     "objeto": "huevos"
+     ]
     },
     {
      "id": "ME",
      "en": "silla1",
      "pose": "sentado",
-     "e": "feliz"
+     "e": "feliz",
+     "objeto": "huevos"
     }
    ],
    "planos": [

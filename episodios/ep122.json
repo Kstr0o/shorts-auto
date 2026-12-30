@@ -70,7 +70,7 @@
      ]
     },
     {
-     "n": "toni",
+     "n": "toni_camarero",
      "expr": "sorpresa",
      "pose": "normal",
      "x": 300,
@@ -199,7 +199,7 @@
      "girar": true
     },
     {
-     "n": "toni",
+     "n": "toni_camarero",
      "expr": "preocupado",
      "pose": "normal",
      "x": 300,
@@ -223,7 +223,7 @@
    "fondo": "restaurante",
    "personajes": [
     {
-     "n": "toni",
+     "n": "toni_camarero",
      "expr": "sorpresa",
      "pose": "señala",
      "x": 300,
@@ -302,7 +302,7 @@
    "fondo": "restaurante",
    "personajes": [
     {
-     "n": "toni",
+     "n": "toni_camarero",
      "expr": "normal",
      "pose": "señala",
      "x": 300,
@@ -344,7 +344,7 @@
      "girar": true
     },
     {
-     "n": "toni",
+     "n": "toni_camarero",
      "expr": "sorpresa",
      "pose": "normal",
      "x": 280,
@@ -383,7 +383,7 @@
    "fondo": "restaurante",
    "personajes": [
     {
-     "n": "toni",
+     "n": "toni_camarero",
      "expr": "feliz",
      "pose": "arriba",
      "x": 540,
@@ -411,9 +411,31 @@
      ]
     }
    ],
-   "objetos": [],
+   "objetos": [
+    {
+     "tipo": "dibujo",
+     "svg": "<path d=\"M-70,-110 L70,-110 L84,110 L-84,110 Z\" fill=\"#bfe9ff\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-78,0 L78,0 L84,110 L-84,110 Z\" fill=\"#5bbcf0\"/><path d=\"M78,-60 Q150,-50 140,20 Q130,70 82,60\" fill=\"none\" stroke=\"#1b1b1f\" stroke-width=\"16\"/>",
+     "x": 900,
+     "y": 1500,
+     "escala": 1.3,
+     "mueve": [
+      [
+       0,
+       -250,
+       -500,
+       0
+      ],
+      [
+       0.5,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
    "texto": {
-    "en": "Toni takes off his hat. He stands up straight. \"I'm him,\" he says. \"I'm Toni.\""
+    "en": "Toni puts down the water. He stands up straight. \"I'm him,\" he says. \"I'm Toni.\""
    },
    "destacar": {
     "en": [
@@ -444,7 +466,7 @@
    "fondo": "restaurante",
    "personajes": [
     {
-     "n": "toni",
+     "n": "toni_camarero",
      "expr": "triste",
      "pose": "normal",
      "x": 540,
@@ -507,7 +529,7 @@
      "girar": true
     },
     {
-     "n": "toni",
+     "n": "toni_camarero",
      "expr": "triste",
      "pose": "normal",
      "x": 300,

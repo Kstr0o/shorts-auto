@@ -108,7 +108,7 @@
    "objetos": [
     {
      "tipo": "dibujo",
-     "svg": "<rect x=\"-190\" y=\"-330\" width=\"380\" height=\"660\" rx=\"46\" fill=\"#25262b\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-160\" y=\"-290\" width=\"320\" height=\"580\" rx=\"24\" fill=\"#eafff3\"/><text x=\"0\" y=\"-150\" font-family=\"Arial\" font-weight=\"700\" font-size=\"44\" text-anchor=\"middle\" fill=\"#1b1b1f\">BALANCE</text><text x=\"0\" y=\"-40\" font-family=\"Arial\" font-weight=\"900\" font-size=\"66\" text-anchor=\"middle\" fill=\"#2a9d8f\">$1,000,888</text>",
+     "svg": "<rect x=\"-190\" y=\"-330\" width=\"380\" height=\"660\" rx=\"46\" fill=\"#25262b\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-160\" y=\"-290\" width=\"320\" height=\"580\" rx=\"24\" fill=\"#eafff3\"/><text x=\"0\" y=\"-150\" font-family=\"Arial\" font-weight=\"700\" font-size=\"44\" text-anchor=\"middle\" fill=\"#1b1b1f\">BALANCE</text><text x=\"0\" y=\"-40\" font-family=\"Arial\" font-weight=\"900\" font-size=\"52\" text-anchor=\"middle\" fill=\"#2a9d8f\">$1,000,888</text>",
      "x": 640,
      "y": 600,
      "escala": 0.92,
@@ -220,7 +220,7 @@
      "texto": {
       "en": "1,000,000"
      },
-     "y": 620,
+     "y": 430,
      "tam": 150,
      "color": "#ffd60a"
     }
@@ -251,7 +251,7 @@
      0.05
     ]
    },
-   "y_sub": 880,
+   "y_sub": 1560,
    "sfx": "caja"
   },
   {

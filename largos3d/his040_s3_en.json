@@ -201,54 +201,94 @@
    ]
   },
   {
-   "sitio": "salon",
+   "sitio": "pasillo_casa",
    "hora": "noche",
    "animo": "neutro",
    "quien": [
     {
      "id": "ME",
-     "en": "centro",
+     "en": "izquierda",
      "pose": "llevar",
      "e": "miedo",
-     "objeto": "palo",
      "mueve": [
       [
        0,
-       0,
+       -60,
        0,
        0
       ],
       [
-       0.3,
+       1.5,
        -60,
        0,
-       -8
+       0
       ],
       [
-       0.7,
+       2.6,
+       250,
        20,
-       0,
+       10
+      ],
+      [
+       3.2,
+       250,
+       20,
        0
       ]
      ]
     },
     {
      "id": "DOG",
-     "en": "suelo",
+     "en": "lado",
      "pose": "quieto",
      "e": "feliz"
     }
    ],
    "planos": [
     {
-     "cam": "dos:DOG,ME"
+     "cam": {
+      "x": 930,
+      "y": 660,
+      "z": 0.72,
+      "fijo": true
+     }
+    }
+   ],
+   "texto": "So I take out the doorbell. I push the couch against the door.",
+   "transicion": "barrido",
+   "puerta": "cerrada",
+   "sofa": [
+    400,
+    710,
+    1.5,
+    2.6
+   ]
+  },
+  {
+   "sitio": "dormitorio",
+   "hora": "noche",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "ME",
+     "en": "encima",
+     "pose": "sentado",
+     "e": "miedo",
+     "objeto": "palo"
     },
+    {
+     "id": "DOG",
+     "en": "pie",
+     "pose": "quieto",
+     "e": "feliz"
+    }
+   ],
+   "planos": [
     {
      "cam": "medio:ME"
     }
    ],
-   "texto": "So I take out the doorbell. I push the couch against the door. I sleep with a hockey stick.",
-   "transicion": "barrido"
+   "texto": "I sleep with a hockey stick."
   },
   {
    "sitio": "salon",
@@ -376,6 +416,12 @@
    ],
    "texto": "I open it with the stick up. It's a woman, all in white.",
    "puerta": "abierta",
+   "sofa": [
+    250,
+    250,
+    0,
+    1
+   ],
    "transicion": "zoom"
   },
   {
@@ -404,7 +450,13 @@
     }
    ],
    "texto": "Hi, she says. I'm here to do his nails.",
-   "puerta": "abierta"
+   "puerta": "abierta",
+   "sofa": [
+    250,
+    250,
+    0,
+    1
+   ]
   },
   {
    "sitio": "pasillo_casa",
@@ -445,7 +497,13 @@
      ]
     }
    ],
-   "texto": "You could've said that. And he goes: you wouldn't have moved the couch."
+   "texto": "You could've said that. And he goes: you wouldn't have moved the couch.",
+   "sofa": [
+    330,
+    330,
+    0,
+    1
+   ]
   }
  ]
 }

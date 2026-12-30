@@ -175,6 +175,7 @@ export function personaje(g, c, o) {
     (g) => { g.fillStyle = 'rgba(0,0,0,.18)'; g.fillRect(cx + 8, tp - 10, 50, bot - tp + 20); g.fillStyle = 'rgba(255,255,255,.18)'; g.fillRect(cx - 30, tp - 10, 9, bot - tp + 20); });
   if (largo) { forma(g, [[hx - 12, tp - 2], [hx + 12, tp - 2], [hx + 2, tp + 40]], top, 3.5); caja(g, cx - 30, cy - 8, 60, 10, tono(c.gabardina === true ? '#8a6a48' : c.gabardina, -0.3), 3, 3.5); }
   else { caja(g, cx - 26, bot - 12, 52, 12, tono(top, -0.25), 5, 4); forma(g, [[hx - 22, tp + 6], [hx - 30, tp - 12], [hx - 6, tp - 20], [hx + 14, tp - 8], [hx + 4, tp + 4]], tono(top, -0.12), 4); }
+  if (c.barriga) { ovalo(g, cx + 20, cy - 22, 35, 32, top, 5); caja(g, cx - 22, cy - 34, 34, 26, top, 6, 0); }
   if (c.corbata) forma(g, [[hx + 4, tp - 2], [hx + 12, tp - 2], [hx + 14, tp + 46], [hx + 8, tp + 56], [hx + 2, tp + 46]], c.corbata, 3.5);
   if (c.delantal) forma(g, [[hx - 16, tp + 26], [hx + 22, tp + 26], [cx + 26, bot + 6], [cx - 22, bot + 6]], c.delantal === true ? '#f4f0e6' : c.delantal, 4);
   // pierna y brazo de delante
