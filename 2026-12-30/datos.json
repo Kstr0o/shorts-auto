@@ -3,6 +3,20 @@
   "canal_id": "UCcL56SAkRs-TVzwWPrclX3Q",
   "suscriptores": "30",
   "videos": {
+   "R1WiKdkXIWE": {
+    "titulo": "You Get Paid $1 Million to Live Alone in an Empty Town for 30 Days. (Part 4)",
+    "publicado": "2026-12-30T11:00:34Z",
+    "privacidad": "public",
+    "programado": null,
+    "duracion": "PT2M16S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
    "hrrHFFkoe4E": {
     "titulo": "My Grandma Knits What Happens to Us Next",
     "publicado": "2026-12-30T09:35:20Z",
@@ -177,7 +191,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT2M22S",
-    "vistas_publicas": 2,
+    "vistas_publicas": 4,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -318,20 +332,6 @@
     "programado": null,
     "duracion": "PT1M49S",
     "vistas_publicas": 8,
-    "likes_publicos": 0,
-    "comentarios_publicos": 0,
-    "restringido_edad": false,
-    "estado_subida": "processed",
-    "rechazo": null,
-    "bloqueo_region": null
-   },
-   "R1WiKdkXIWE": {
-    "titulo": "You Get Paid $1 Million to Live Alone in an Empty Town for 30 Days. (Part 4)",
-    "publicado": "2026-12-25T16:01:20Z",
-    "privacidad": "private",
-    "programado": "2026-12-30T11:00:00Z",
-    "duracion": "PT2M16S",
-    "vistas_publicas": 0,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -4450,6 +4450,7 @@
     "guion": "episodios/his004.json",
     "gancho": "At three oh seven a.m., every screen on Earth turns red.",
     "formula": "sin-formula",
+    "fuga": "inicio",
     "pct_visto": 80.28,
     "vistas": 1144
    },
@@ -4481,6 +4482,7 @@
     "guion": "historias/his012_s6_en.json",
     "gancho": "Your dad hasn't said your name in 12 years.",
     "formula": "a-ti",
+    "fuga": "segunda frase",
     "pct_visto": 88.41,
     "vistas": 1057
    },
@@ -4507,6 +4509,7 @@
     "desliza_pct_por_punto": 0.7,
     "vs_parecidos": 0.5,
     "formula": "sin-formula (titulo)",
+    "fuga": "segunda frase",
     "pct_visto": 69.23,
     "vistas": 1024
    },
@@ -4533,6 +4536,7 @@
     "desliza_pct_por_punto": 0.77,
     "vs_parecidos": 0.64,
     "formula": "dato (titulo)",
+    "fuga": "segunda frase",
     "pct_visto": 44.62,
     "vistas": 1023
    },
@@ -4564,6 +4568,7 @@
     "guion": "episodios/ep010.json",
     "gancho": "Quedan cuarenta y ocho minutos de luces verdes.",
     "formula": "reloj",
+    "fuga": "segunda frase",
     "pct_visto": 37.45,
     "vistas": 1016
    },
@@ -4595,6 +4600,7 @@
     "guion": "episodios/ep015.json",
     "gancho": "Día 7.",
     "formula": "reloj",
+    "fuga": "final",
     "pct_visto": 59.77,
     "vistas": 1014
    },
@@ -4626,6 +4632,7 @@
     "guion": "episodios/his006.json",
     "gancho": "Day six.",
     "formula": "sin-formula",
+    "fuga": "segunda frase",
     "pct_visto": 85.34,
     "vistas": 1011
    },
@@ -4652,6 +4659,7 @@
     "desliza_pct_por_punto": 0.58,
     "vs_parecidos": 0.57,
     "formula": "a-ti (titulo)",
+    "fuga": "segunda frase",
     "pct_visto": 75.15,
     "vistas": 1010
    },
@@ -4678,6 +4686,7 @@
     "desliza_pct_por_punto": 0.77,
     "vs_parecidos": 0.49,
     "formula": "sin-formula (titulo)",
+    "fuga": "segunda frase",
     "pct_visto": 64.31,
     "vistas": 1004
    },
@@ -4709,6 +4718,7 @@
     "guion": "historias/his010_s5_en.json",
     "gancho": "You walked 3 hours to your mom's party.",
     "formula": "a-ti",
+    "fuga": "segunda frase",
     "pct_visto": 72,
     "vistas": 1004
    },
@@ -4740,6 +4750,7 @@
     "guion": "episodios/ep013.json",
     "gancho": "Día 5.",
     "formula": "reloj",
+    "fuga": "segunda frase",
     "pct_visto": 65.74,
     "vistas": 1002
    },
@@ -4766,6 +4777,7 @@
     "desliza_pct_por_punto": 0.71,
     "vs_parecidos": 0.52,
     "formula": "sin-formula (titulo)",
+    "fuga": "segunda frase",
     "pct_visto": 60.04999999999999,
     "vistas": 1001
    },
@@ -4797,6 +4809,7 @@
     "guion": "episodios/his002.json",
     "gancho": "Day 9.",
     "formula": "reloj",
+    "fuga": "final",
     "pct_visto": 59.03,
     "vistas": 979
    },
@@ -4828,6 +4841,7 @@
     "guion": "episodios/his005.json",
     "gancho": "His phone shows your name.",
     "formula": "a-ti",
+    "fuga": "segunda frase",
     "pct_visto": 70.27,
     "vistas": 941
    },
@@ -4859,8 +4873,279 @@
     "guion": "episodios/ep009.json",
     "gancho": "Se llama Marta.",
     "formula": "sin-formula",
+    "fuga": "segunda frase",
     "pct_visto": 92.91,
     "vistas": 916
+   },
+   "hkGJKHZtnMM": {
+    "duracion": 18,
+    "inicio": 1.428,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 13.3,
+    "caidas": [
+     {
+      "seg": 4.1,
+      "pierde_pct": 3.5
+     },
+     {
+      "seg": 5.2,
+      "pierde_pct": 3.2
+     },
+     {
+      "seg": 4.9,
+      "pierde_pct": 3.2
+     }
+    ],
+    "final_pct": 30.5,
+    "desliza_pct_por_punto": 0.67,
+    "vs_parecidos": 0.56,
+    "formula": "sin-formula (titulo)",
+    "fuga": "segunda frase",
+    "pct_visto": 75.24,
+    "vistas": 589
+   },
+   "7U-67mFnWMM": {
+    "duracion": 112,
+    "inicio": 1.121,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 3.2,
+    "caidas": [
+     {
+      "seg": 6.7,
+      "pierde_pct": 10.8
+     },
+     {
+      "seg": 7.8,
+      "pierde_pct": 6.5
+     },
+     {
+      "seg": 5.6,
+      "pierde_pct": 6.5
+     }
+    ],
+    "final_pct": 9.7,
+    "desliza_pct_por_punto": 0.84,
+    "vs_parecidos": 0.2,
+    "formula": "reloj (titulo)",
+    "fuga": "segunda frase",
+    "pct_visto": 33.61,
+    "vistas": 134
+   },
+   "DPX3aCaYIY0": {
+    "duracion": 107,
+    "inicio": 1.319,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 2.2,
+    "caidas": [
+     {
+      "seg": 6.4,
+      "pierde_pct": 9.3
+     },
+     {
+      "seg": 5.4,
+      "pierde_pct": 7.1
+     },
+     {
+      "seg": 10.7,
+      "pierde_pct": 5.9
+     }
+    ],
+    "final_pct": 21.0,
+    "desliza_pct_por_punto": 0.77,
+    "vs_parecidos": 0.67,
+    "formula": "reloj (titulo)",
+    "fuga": "segunda frase",
+    "pct_visto": 47.53,
+    "vistas": 469
+   },
+   "19FUY9oG4Bw": {
+    "duracion": 113,
+    "inicio": 1.098,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 1.8,
+    "caidas": [
+     {
+      "seg": 5.7,
+      "pierde_pct": 17.9
+     },
+     {
+      "seg": 4.5,
+      "pierde_pct": 12.5
+     },
+     {
+      "seg": 6.8,
+      "pierde_pct": 8.9
+     }
+    ],
+    "final_pct": 7.1,
+    "desliza_pct_por_punto": 0.94,
+    "vs_parecidos": 0.5,
+    "formula": "a-ti (titulo)",
+    "fuga": "segunda frase",
+    "pct_visto": 23.85,
+    "vistas": 112
+   },
+   "CTZVo8BbTDk": {
+    "duracion": 24,
+    "inicio": 1.059,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 0.0,
+    "caidas": [
+     {
+      "seg": 5.0,
+      "pierde_pct": 11.1
+     },
+     {
+      "seg": 4.6,
+      "pierde_pct": 11.1
+     },
+     {
+      "seg": 4.3,
+      "pierde_pct": 11.1
+     }
+    ],
+    "final_pct": 5.6,
+    "desliza_pct_por_punto": 1.09,
+    "vs_parecidos": 0.25,
+    "formula": "aviso (titulo)",
+    "fuga": "segunda frase",
+    "pct_visto": 47.52,
+    "vistas": 103
+   },
+   "O1in1XxM_PM": {
+    "duracion": 22,
+    "inicio": 1.267,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 6.6,
+    "caidas": [
+     {
+      "seg": 5.3,
+      "pierde_pct": 4.6
+     },
+     {
+      "seg": 4.6,
+      "pierde_pct": 4.6
+     },
+     {
+      "seg": 4.4,
+      "pierde_pct": 4.6
+     }
+    ],
+    "final_pct": 21.7,
+    "desliza_pct_por_punto": 0.84,
+    "vs_parecidos": 0.5,
+    "formula": "sin-formula (titulo)",
+    "fuga": "segunda frase",
+    "pct_visto": 63.95000000000001,
+    "vistas": 487
+   },
+   "HJ9d5iavV3I": {
+    "duracion": 26,
+    "inicio": 1.065,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 2.4,
+    "caidas": [
+     {
+      "seg": 5.2,
+      "pierde_pct": 7.3
+     },
+     {
+      "seg": 4.2,
+      "pierde_pct": 7.3
+     },
+     {
+      "seg": 6.5,
+      "pierde_pct": 6.1
+     }
+    ],
+    "final_pct": 6.1,
+    "desliza_pct_por_punto": 1.03,
+    "vs_parecidos": 0.24,
+    "formula": "sin-formula (titulo)",
+    "fuga": "segunda frase",
+    "pct_visto": 33.25,
+    "vistas": 349
+   },
+   "pb0M-C2G7fs": {
+    "duracion": 23,
+    "inicio": 1.171,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 8.3,
+    "caidas": [
+     {
+      "seg": 5.8,
+      "pierde_pct": 6.3
+     },
+     {
+      "seg": 7.8,
+      "pierde_pct": 6.2
+     },
+     {
+      "seg": 5.5,
+      "pierde_pct": 6.2
+     }
+    ],
+    "final_pct": 16.7,
+    "desliza_pct_por_punto": 0.87,
+    "vs_parecidos": 0.23,
+    "formula": "sin-formula (titulo)",
+    "fuga": "segunda frase",
+    "pct_visto": 55.06999999999999,
+    "vistas": 124
+   },
+   "XkX4VuFzluY": {
+    "duracion": 24,
+    "inicio": 1.364,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 6.7,
+    "caidas": [
+     {
+      "seg": 7.9,
+      "pierde_pct": 6.7
+     },
+     {
+      "seg": 7.4,
+      "pierde_pct": 6.7
+     },
+     {
+      "seg": 6.7,
+      "pierde_pct": 6.7
+     }
+    ],
+    "final_pct": 30.0,
+    "desliza_pct_por_punto": 0.73,
+    "vs_parecidos": 0.6,
+    "formula": "sin-formula (titulo)",
+    "fuga": "segunda frase",
+    "pct_visto": 66.78,
+    "vistas": 110
+   },
+   "vAizknpSz9M": {
+    "duracion": 25,
+    "inicio": 1.121,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 5.4,
+    "caidas": [
+     {
+      "seg": 4.8,
+      "pierde_pct": 9.5
+     },
+     {
+      "seg": 5.2,
+      "pierde_pct": 6.8
+     },
+     {
+      "seg": 5.5,
+      "pierde_pct": 5.4
+     }
+    ],
+    "final_pct": 10.8,
+    "desliza_pct_por_punto": 0.96,
+    "vs_parecidos": 0.29,
+    "formula": "sin-formula (titulo)",
+    "fuga": "segunda frase",
+    "pct_visto": 44.62,
+    "vistas": 169
    }
   }
  },
@@ -4868,6 +5153,20 @@
   "canal_id": "UCDBfo3EB4ZaHoRhsdhoPQuw",
   "suscriptores": "17",
   "videos": {
+   "vmUm_tn5zV0": {
+    "titulo": "He's the Translator. He Speaks One Language (Day 85) 🗣️",
+    "publicado": "2026-12-30T14:00:15Z",
+    "privacidad": "public",
+    "programado": null,
+    "duracion": "PT40S",
+    "vistas_publicas": 5,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
    "llJHeRN9P-s": {
     "titulo": "Elevator Operator in a One-Floor Building (Day 93) 🛗",
     "publicado": "2026-12-30T09:35:27Z",
@@ -4994,27 +5293,13 @@
     "rechazo": null,
     "bloqueo_region": null
    },
-   "vmUm_tn5zV0": {
-    "titulo": "He's the Translator. He Speaks One Language (Day 85) 🗣️",
-    "publicado": "2026-12-30T02:57:12Z",
-    "privacidad": "private",
-    "programado": "2026-12-30T14:00:00Z",
-    "duracion": "PT40S",
-    "vistas_publicas": 0,
-    "likes_publicos": 0,
-    "comentarios_publicos": 0,
-    "restringido_edad": false,
-    "estado_subida": "processed",
-    "rechazo": null,
-    "bloqueo_region": null
-   },
    "aVKdjwahxzc": {
     "titulo": "Day 84 of 100 to become a millionaire: a BARBER who knows ONE haircut ✂️",
     "publicado": "2026-12-29T23:00:08Z",
     "privacidad": "public",
     "programado": null,
     "duracion": "PT35S",
-    "vistas_publicas": 225,
+    "vistas_publicas": 227,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -5056,7 +5341,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT34S",
-    "vistas_publicas": 24,
+    "vistas_publicas": 25,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -8694,6 +8979,7 @@
     "guion": "episodios/ep003.json",
     "gancho": "Day 2.",
     "formula": "reloj",
+    "fuga": "final",
     "pct_visto": 58.43000000000001,
     "vistas": 1272
    },
@@ -8725,6 +9011,7 @@
     "guion": "episodios/ep001.json",
     "gancho": "This is Toni.",
     "formula": "sin-formula",
+    "fuga": "final",
     "pct_visto": 68.28,
     "vistas": 1232
    },
@@ -8756,6 +9043,7 @@
     "guion": "episodios/ep041.json",
     "gancho": "Day 28.",
     "formula": "reloj",
+    "fuga": "segunda frase",
     "pct_visto": 44.51,
     "vistas": 1027
    },
@@ -8787,6 +9075,7 @@
     "guion": "episodios/ep007.json",
     "gancho": "Saturday, seven p.m.",
     "formula": "sin-formula",
+    "fuga": "final",
     "pct_visto": 69.1,
     "vistas": 1007
    },
@@ -8818,6 +9107,7 @@
     "guion": "episodios/ep053.json",
     "gancho": "Day 38.",
     "formula": "reloj",
+    "fuga": "segunda frase",
     "pct_visto": 53.849999999999994,
     "vistas": 998
    },
@@ -8849,6 +9139,7 @@
     "guion": "episodios/ep093.json",
     "gancho": "You're returning an ugly sweater.",
     "formula": "reloj",
+    "fuga": "segunda frase",
     "pct_visto": 58.21000000000001,
     "vistas": 989
    },
@@ -8880,6 +9171,7 @@
     "guion": "episodios/ep051.json",
     "gancho": "Day 37.",
     "formula": "reloj",
+    "fuga": "final",
     "pct_visto": 67.69,
     "vistas": 931
    },
@@ -8906,6 +9198,7 @@
     "desliza_pct_por_punto": 0.79,
     "vs_parecidos": 0.57,
     "formula": "reloj (titulo)",
+    "fuga": "segunda frase",
     "pct_visto": 59.89,
     "vistas": 902
    },
@@ -8937,6 +9230,7 @@
     "guion": "episodios/ep015.json",
     "gancho": "Day 7.",
     "formula": "reloj",
+    "fuga": "final",
     "pct_visto": 60.65999999999999,
     "vistas": 887
    },
@@ -8968,6 +9262,7 @@
     "guion": "episodios/ep054.json",
     "gancho": "Day 39.",
     "formula": "reloj",
+    "fuga": "segunda frase",
     "pct_visto": 59.48,
     "vistas": 878
    },
@@ -8999,6 +9294,7 @@
     "guion": "episodios/ep002.json",
     "gancho": "It's the twenty-eighth.",
     "formula": "sin-formula",
+    "fuga": "final",
     "pct_visto": 77.26,
     "vistas": 850
    },
@@ -9030,6 +9326,7 @@
     "guion": "episodios/ep065.json",
     "gancho": "Day 48.",
     "formula": "reloj",
+    "fuga": "segunda frase",
     "pct_visto": 56.74,
     "vistas": 798
    },
@@ -9061,6 +9358,7 @@
     "guion": "episodios/ep030.json",
     "gancho": "Day 20: eight hours of snoring, 3 customers.",
     "formula": "reloj",
+    "fuga": "segunda frase",
     "pct_visto": 50.66,
     "vistas": 759
    },
@@ -9092,6 +9390,7 @@
     "guion": "episodios/ep081.json",
     "gancho": "Day 63.",
     "formula": "reloj",
+    "fuga": "segunda frase",
     "pct_visto": 69.63,
     "vistas": 711
    },
@@ -9123,15 +9422,350 @@
     "guion": "episodios/ep050.json",
     "gancho": "Day 36.",
     "formula": "reloj",
+    "fuga": "segunda frase",
     "pct_visto": 66.86,
     "vistas": 618
+   },
+   "gjGlFam8J2Q": {
+    "duracion": 34,
+    "inicio": 1.21,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 7.2,
+    "caidas": [
+     {
+      "seg": 6.1,
+      "pierde_pct": 7.2,
+      "se_decia": "escena 1: You have one job. Play dead. And you have the hiccups. That's Toni, day 80. He's in a movi"
+     },
+     {
+      "seg": 5.4,
+      "pierde_pct": 7.2,
+      "se_decia": "escena 1: You have one job. Play dead. And you have the hiccups. That's Toni, day 80. He's in a movi"
+     },
+     {
+      "seg": 5.1,
+      "pierde_pct": 7.2,
+      "se_decia": "escena 1: You have one job. Play dead. And you have the hiccups. That's Toni, day 80. He's in a movi"
+     }
+    ],
+    "final_pct": 18.8,
+    "desliza_pct_por_punto": 0.78,
+    "vs_parecidos": 0.28,
+    "guion": "episodios/ep102.json",
+    "gancho": "You have one job.",
+    "formula": "reloj",
+    "fuga": "segunda frase",
+    "pct_visto": 43.82,
+    "vistas": 114
+   },
+   "9KNTD4tbPOc": {
+    "duracion": 34,
+    "inicio": 1.225,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 9.2,
+    "caidas": [
+     {
+      "seg": 5.1,
+      "pierde_pct": 7.3,
+      "se_decia": "escena 1: You fell asleep at work. And you wake up in a stranger's bedroom. That's Toni, day 79. A s"
+     },
+     {
+      "seg": 5.4,
+      "pierde_pct": 6.4,
+      "se_decia": "escena 1: You fell asleep at work. And you wake up in a stranger's bedroom. That's Toni, day 79. A s"
+     },
+     {
+      "seg": 4.4,
+      "pierde_pct": 5.0,
+      "se_decia": "escena 1: You fell asleep at work. And you wake up in a stranger's bedroom. That's Toni, day 79. A s"
+     }
+    ],
+    "final_pct": 18.3,
+    "desliza_pct_por_punto": 0.8,
+    "vs_parecidos": 0.37,
+    "guion": "episodios/ep101.json",
+    "gancho": "You fell asleep at work.",
+    "formula": "reloj",
+    "fuga": "segunda frase",
+    "pct_visto": 47.71,
+    "vistas": 294
+   },
+   "Yspb6roqMKY": {
+    "duracion": 36,
+    "inicio": 1.196,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 9.9,
+    "caidas": [
+     {
+      "seg": 5.4,
+      "pierde_pct": 8.0,
+      "se_decia": "escena 1: Your customer hates the food. And you didn't even cook it. That's Toni, day 76. His restau"
+     },
+     {
+      "seg": 5.0,
+      "pierde_pct": 7.0,
+      "se_decia": "escena 1: Your customer hates the food. And you didn't even cook it. That's Toni, day 76. His restau"
+     },
+     {
+      "seg": 5.8,
+      "pierde_pct": 4.5,
+      "se_decia": "escena 1: Your customer hates the food. And you didn't even cook it. That's Toni, day 76. His restau"
+     }
+    ],
+    "final_pct": 18.9,
+    "desliza_pct_por_punto": 0.78,
+    "vs_parecidos": 0.46,
+    "guion": "episodios/ep099.json",
+    "gancho": "Your customer hates the food.",
+    "formula": "reloj",
+    "fuga": "segunda frase",
+    "pct_visto": 46.32,
+    "vistas": 303
+   },
+   "dYbLuF7-uHg": {
+    "duracion": 30,
+    "inicio": 1.377,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 7.5,
+    "caidas": [
+     {
+      "seg": 4.5,
+      "pierde_pct": 5.0,
+      "se_decia": "escena 1: Day 73. The mall hires Toni as Santa's elf. Twenty dollars. He has a cold."
+     },
+     {
+      "seg": 5.4,
+      "pierde_pct": 4.7,
+      "se_decia": "escena 1: Day 73. The mall hires Toni as Santa's elf. Twenty dollars. He has a cold."
+     },
+     {
+      "seg": 4.8,
+      "pierde_pct": 4.7,
+      "se_decia": "escena 1: Day 73. The mall hires Toni as Santa's elf. Twenty dollars. He has a cold."
+     }
+    ],
+    "final_pct": 24.4,
+    "desliza_pct_por_punto": 0.76,
+    "vs_parecidos": 0.6,
+    "guion": "episodios/ep095.json",
+    "gancho": "Day 73.",
+    "formula": "reloj",
+    "fuga": "segunda frase",
+    "pct_visto": 64.27,
+    "vistas": 495
+   },
+   "siQHQjdznSc": {
+    "duracion": 30,
+    "inicio": 1.191,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 5.2,
+    "caidas": [
+     {
+      "seg": 4.2,
+      "pierde_pct": 6.6,
+      "se_decia": "escena 1: Day 72. Toni is finally up thirty eight. A man pays thirty to wrap a car as a gift."
+     },
+     {
+      "seg": 5.7,
+      "pierde_pct": 6.1,
+      "se_decia": "escena 1: Day 72. Toni is finally up thirty eight. A man pays thirty to wrap a car as a gift."
+     },
+     {
+      "seg": 5.4,
+      "pierde_pct": 5.7,
+      "se_decia": "escena 1: Day 72. Toni is finally up thirty eight. A man pays thirty to wrap a car as a gift."
+     }
+    ],
+    "final_pct": 14.6,
+    "desliza_pct_por_punto": 0.9,
+    "vs_parecidos": 0.52,
+    "guion": "episodios/ep096.json",
+    "gancho": "Day 72.",
+    "formula": "reloj",
+    "fuga": "segunda frase",
+    "pct_visto": 44.66,
+    "vistas": 363
+   },
+   "T1V4RZN6QHY": {
+    "duracion": 26,
+    "inicio": 1.315,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 9.4,
+    "caidas": [
+     {
+      "seg": 4.4,
+      "pierde_pct": 7.3,
+      "se_decia": "escena 1: Day 71. A winter wedding hires a DJ. Forty dollars. Toni has one song."
+     },
+     {
+      "seg": 4.7,
+      "pierde_pct": 4.2,
+      "se_decia": "escena 1: Day 71. A winter wedding hires a DJ. Forty dollars. Toni has one song."
+     },
+     {
+      "seg": 8.6,
+      "pierde_pct": 3.1,
+      "se_decia": "escena 3: The cake comes in. Same song. The bouquet. Same song."
+     }
+    ],
+    "final_pct": 22.9,
+    "desliza_pct_por_punto": 0.77,
+    "vs_parecidos": 0.47,
+    "guion": "episodios/ep092.json",
+    "gancho": "Day 71.",
+    "formula": "reloj",
+    "fuga": "segunda frase",
+    "pct_visto": 63.06,
+    "vistas": 160
+   },
+   "0ZmLRDJOmgI": {
+    "duracion": 25,
+    "inicio": 1.315,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 11.3,
+    "caidas": [
+     {
+      "seg": 4.8,
+      "pierde_pct": 7.0,
+      "se_decia": "escena 2: First order. A two story house with a chimney."
+     },
+     {
+      "seg": 4.5,
+      "pierde_pct": 5.6,
+      "se_decia": "escena 2: First order. A two story house with a chimney."
+     },
+     {
+      "seg": 8.5,
+      "pierde_pct": 4.2,
+      "se_decia": "escena 3: Four walls. One roof. One wall tastes really good."
+     }
+    ],
+    "final_pct": 23.9,
+    "desliza_pct_por_punto": 0.74,
+    "vs_parecidos": 0.51,
+    "guion": "episodios/ep086.json",
+    "gancho": "Day 68.",
+    "formula": "reloj",
+    "fuga": "segunda frase",
+    "pct_visto": 60.43999999999999,
+    "vistas": 129
+   },
+   "JXa0A__S6XY": {
+    "duracion": 24,
+    "inicio": 1.359,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 9.4,
+    "caidas": [
+     {
+      "seg": 5.8,
+      "pierde_pct": 4.7,
+      "se_decia": "escena 2: People in warm countries order it online. Six jars sold."
+     },
+     {
+      "seg": 6.7,
+      "pierde_pct": 3.8,
+      "se_decia": "escena 2: People in warm countries order it online. Six jars sold."
+     },
+     {
+      "seg": 5.5,
+      "pierde_pct": 3.8,
+      "se_decia": "escena 2: People in warm countries order it online. Six jars sold."
+     }
+    ],
+    "final_pct": 29.2,
+    "desliza_pct_por_punto": 0.7,
+    "vs_parecidos": 0.57,
+    "guion": "episodios/ep082.json",
+    "gancho": "Day 64.",
+    "formula": "reloj",
+    "fuga": "segunda frase",
+    "pct_visto": 70.59,
+    "vistas": 174
+   },
+   "-VwDhePYW2Q": {
+    "duracion": 27,
+    "inicio": 1.163,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 7.0,
+    "caidas": [
+     {
+      "seg": 4.9,
+      "pierde_pct": 10.5,
+      "se_decia": "escena 1: Day 60. The bakery remembers his radio. They hire him. Taste tester. Ten dollars."
+     },
+     {
+      "seg": 4.3,
+      "pierde_pct": 8.8,
+      "se_decia": "escena 1: Day 60. The bakery remembers his radio. They hire him. Taste tester. Ten dollars."
+     },
+     {
+      "seg": 5.4,
+      "pierde_pct": 5.3,
+      "se_decia": "escena 2: His job is to taste one of each thing. To check the quality."
+     }
+    ],
+    "final_pct": 15.8,
+    "desliza_pct_por_punto": 0.86,
+    "vs_parecidos": 0.25,
+    "guion": "episodios/ep077.json",
+    "gancho": "Day 60.",
+    "formula": "reloj",
+    "fuga": "segunda frase",
+    "pct_visto": 49.08,
+    "vistas": 126
+   },
+   "HgUB-qvpSY8": {
+    "duracion": 27,
+    "inicio": 1.36,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 8.8,
+    "caidas": [
+     {
+      "seg": 5.1,
+      "pierde_pct": 5.9,
+      "se_decia": "escena 2: The pizza place. The bus company. The guy with the loud trumpet."
+     },
+     {
+      "seg": 4.9,
+      "pierde_pct": 3.9,
+      "se_decia": "escena 2: The pizza place. The bus company. The guy with the loud trumpet."
+     },
+     {
+      "seg": 4.3,
+      "pierde_pct": 3.9,
+      "se_decia": "escena 1: Day 58. Toni writes complaint letters for people. Three dollars. Very angry."
+     }
+    ],
+    "final_pct": 28.4,
+    "desliza_pct_por_punto": 0.7,
+    "vs_parecidos": 0.59,
+    "guion": "episodios/ep075.json",
+    "gancho": "Day 58.",
+    "formula": "reloj",
+    "fuga": "segunda frase",
+    "pct_visto": 66.37,
+    "vistas": 212
    }
   }
  },
  "YSI_ES": {
   "canal_id": "UC-BTDvSsSyoAyBqH6SI9lCQ",
-  "suscriptores": "133",
+  "suscriptores": "135",
   "videos": {
+   "H323Tfv6CfA": {
+    "titulo": "¿Y si al despertarte con fiebre tu cuarto pareciera diminuto? 🤒",
+    "publicado": "2026-12-30T12:00:16Z",
+    "privacidad": "public",
+    "programado": null,
+    "duracion": "PT40S",
+    "vistas_publicas": 754,
+    "likes_publicos": 14,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
    "U8YJh7vW88o": {
     "titulo": "¿Por qué el picante siempre quema dos veces? 🌶️",
     "publicado": "2026-12-30T09:35:11Z",
@@ -9230,27 +9864,13 @@
     "rechazo": null,
     "bloqueo_region": null
    },
-   "H323Tfv6CfA": {
-    "titulo": "¿Y si al despertarte con fiebre tu cuarto pareciera diminuto? 🤒",
-    "publicado": "2026-12-30T02:57:06Z",
-    "privacidad": "private",
-    "programado": "2026-12-30T12:00:00Z",
-    "duracion": "PT40S",
-    "vistas_publicas": 0,
-    "likes_publicos": 0,
-    "comentarios_publicos": 0,
-    "restringido_edad": false,
-    "estado_subida": "processed",
-    "rechazo": null,
-    "bloqueo_region": null
-   },
    "RrpPDWYN-L4": {
     "titulo": "¿Y si te salieran ronchas cada vez que sales de la ducha al frío? 🥶",
     "publicado": "2026-12-29T19:30:08Z",
     "privacidad": "public",
     "programado": null,
     "duracion": "PT36S",
-    "vistas_publicas": 1172,
+    "vistas_publicas": 1178,
     "likes_publicos": 12,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -9278,7 +9898,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT38S",
-    "vistas_publicas": 1205,
+    "vistas_publicas": 1207,
     "likes_publicos": 18,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -9306,7 +9926,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT31S",
-    "vistas_publicas": 1243,
+    "vistas_publicas": 1244,
     "likes_publicos": 8,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -13538,6 +14158,7 @@
     "guion": "episodios/ysi009.json",
     "gancho": "¿Qué pasaría si toda la humanidad saltara a la vez?",
     "formula": "pregunta",
+    "fuga": "final",
     "pct_visto": 75.41,
     "vistas": 2253
    },
@@ -13569,6 +14190,7 @@
     "guion": "episodios/ysi005.json",
     "gancho": "¿Qué pasaría si la Luna desapareciera esta misma noche?",
     "formula": "pregunta",
+    "fuga": "final",
     "pct_visto": 79.73,
     "vistas": 2059
    },
@@ -13600,6 +14222,7 @@
     "guion": "episodios/ysi251.json",
     "gancho": "¿Por qué bostezas cuando ves bostezar a alguien en clase?",
     "formula": "pregunta",
+    "fuga": "segunda frase",
     "pct_visto": 67.34,
     "vistas": 1840
    },
@@ -13631,6 +14254,7 @@
     "guion": "episodios/ysi004.json",
     "gancho": "¿Qué pasa si saltas a un agujero que atraviesa la Tierra entera?",
     "formula": "pregunta",
+    "fuga": "final",
     "pct_visto": 85.22,
     "vistas": 1761
    },
@@ -13662,6 +14286,7 @@
     "guion": "episodios/ysi056.json",
     "gancho": "¿Y si no parpadearas en todo un día?",
     "formula": "pregunta",
+    "fuga": "final",
     "pct_visto": 89.4,
     "vistas": 1719
    },
@@ -13688,6 +14313,7 @@
     "desliza_pct_por_punto": 0.59,
     "vs_parecidos": 0.6,
     "formula": "pregunta (titulo)",
+    "fuga": "inicio",
     "pct_visto": 71.95,
     "vistas": 1497
    },
@@ -13714,6 +14340,7 @@
     "desliza_pct_por_punto": 0.72,
     "vs_parecidos": 0.47,
     "formula": "pregunta (titulo)",
+    "fuga": "segunda frase",
     "pct_visto": 53.86,
     "vistas": 1491
    },
@@ -13745,6 +14372,7 @@
     "guion": "episodios/ysi011.json",
     "gancho": "Dejas de ducharte un año.",
     "formula": "sin-formula",
+    "fuga": "segunda frase",
     "pct_visto": 63.71,
     "vistas": 1488
    },
@@ -13771,6 +14399,7 @@
     "desliza_pct_por_punto": 0.68,
     "vs_parecidos": 0.53,
     "formula": "superlativo (titulo)",
+    "fuga": "segunda frase",
     "pct_visto": 58.87,
     "vistas": 1482
    },
@@ -13797,6 +14426,7 @@
     "desliza_pct_por_punto": 0.71,
     "vs_parecidos": 0.55,
     "formula": "pregunta (titulo)",
+    "fuga": "segunda frase",
     "pct_visto": 63.67,
     "vistas": 1480
    },
@@ -13828,6 +14458,7 @@
     "guion": "episodios/ysi002.json",
     "gancho": "¿Qué le pasa a tu cuerpo si dejas de beber agua?",
     "formula": "pregunta",
+    "fuga": "final",
     "pct_visto": 72.7,
     "vistas": 1455
    },
@@ -13859,6 +14490,7 @@
     "guion": "episodios/ysi008.json",
     "gancho": "¿Qué pasaría si la gravedad desapareciera durante cinco segundos?",
     "formula": "pregunta",
+    "fuga": "final",
     "pct_visto": 72.82,
     "vistas": 1420
    },
@@ -13890,6 +14522,7 @@
     "guion": "episodios/ysi133.json",
     "gancho": "¿Y si en tu colegio nadie pudiera parar de reír?",
     "formula": "pregunta",
+    "fuga": "segunda frase",
     "pct_visto": 79.63,
     "vistas": 1377
    },
@@ -13921,6 +14554,7 @@
     "guion": "episodios/ysi119.json",
     "gancho": "¿Y si una de tus manos empezara a hacer cosas sola?",
     "formula": "pregunta",
+    "fuga": "mitad",
     "pct_visto": 61.309999999999995,
     "vistas": 1346
    },
@@ -13952,8 +14586,329 @@
     "guion": "episodios/ysi279.json",
     "gancho": "¿Y si te despertaras con una mano que no puedes levantar?",
     "formula": "pregunta",
+    "fuga": "segunda frase",
     "pct_visto": 67.1,
     "vistas": 1331
+   },
+   "_aPsH1ptvZQ": {
+    "duracion": 31,
+    "inicio": 1.457,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 11.0,
+    "caidas": [
+     {
+      "seg": 4.3,
+      "pierde_pct": 3.7,
+      "se_decia": "escena 2: Te vas a la cama tranquilo, como siempre."
+     },
+     {
+      "seg": 5.0,
+      "pierde_pct": 2.6,
+      "se_decia": "escena 2: Te vas a la cama tranquilo, como siempre."
+     },
+     {
+      "seg": 30.1,
+      "pierde_pct": 2.5,
+      "se_decia": "escena 11: Por eso al despertar aparecen las marcas de los dientes."
+     }
+    ],
+    "final_pct": 28.6,
+    "desliza_pct_por_punto": 0.66,
+    "vs_parecidos": 0.58,
+    "guion": "episodios/ysi292.json",
+    "gancho": "¿Y si te mordieras la lengua dormido todas las noches?",
+    "formula": "pregunta",
+    "fuga": "segunda frase",
+    "pct_visto": 81.49,
+    "vistas": 1170
+   },
+   "NDX2frSgOXo": {
+    "duracion": 40,
+    "inicio": 1.236,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 6.8,
+    "caidas": [
+     {
+      "seg": 4.8,
+      "pierde_pct": 4.9,
+      "se_decia": "escena 2: Vas a salir y no encuentras tus gafas por ningún sitio."
+     },
+     {
+      "seg": 5.2,
+      "pierde_pct": 4.7,
+      "se_decia": "escena 2: Vas a salir y no encuentras tus gafas por ningún sitio."
+     },
+     {
+      "seg": 6.0,
+      "pierde_pct": 3.7,
+      "se_decia": "escena 2: Vas a salir y no encuentras tus gafas por ningún sitio."
+     }
+    ],
+    "final_pct": 20.5,
+    "desliza_pct_por_punto": 0.78,
+    "vs_parecidos": 0.48,
+    "guion": "episodios/ysi291.json",
+    "gancho": "¿Y si buscaras tus gafas por toda la casa llevándolas puestas?",
+    "formula": "pregunta",
+    "fuga": "segunda frase",
+    "pct_visto": 53.65,
+    "vistas": 1166
+   },
+   "u6SPmcsSvPo": {
+    "duracion": 40,
+    "inicio": 1.328,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 9.1,
+    "caidas": [
+     {
+      "seg": 5.6,
+      "pierde_pct": 4.7,
+      "se_decia": "escena 2: Estás en una fiesta, charlando con un amigo entre música y voces."
+     },
+     {
+      "seg": 4.8,
+      "pierde_pct": 4.7,
+      "se_decia": "escena 2: Estás en una fiesta, charlando con un amigo entre música y voces."
+     },
+     {
+      "seg": 5.2,
+      "pierde_pct": 3.0,
+      "se_decia": "escena 2: Estás en una fiesta, charlando con un amigo entre música y voces."
+     }
+    ],
+    "final_pct": 24.4,
+    "desliza_pct_por_punto": 0.71,
+    "vs_parecidos": 0.52,
+    "guion": "episodios/ysi288.json",
+    "gancho": "¿Y si oyeras tu nombre en una sala llena de ruido sin estar escuchando?",
+    "formula": "pregunta",
+    "fuga": "segunda frase",
+    "pct_visto": 65.78,
+    "vistas": 1280
+   },
+   "C-qRjVrKGCY": {
+    "duracion": 34,
+    "inicio": 1.503,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 10.8,
+    "caidas": [
+     {
+      "seg": 5.1,
+      "pierde_pct": 3.5,
+      "se_decia": "escena 2: Estás en pleno examen y hay un silencio total."
+     },
+     {
+      "seg": 4.4,
+      "pierde_pct": 3.5,
+      "se_decia": "escena 2: Estás en pleno examen y hay un silencio total."
+     },
+     {
+      "seg": 4.8,
+      "pierde_pct": 3.2,
+      "se_decia": "escena 2: Estás en pleno examen y hay un silencio total."
+     }
+    ],
+    "final_pct": 31.7,
+    "desliza_pct_por_punto": 0.61,
+    "vs_parecidos": 0.64,
+    "guion": "episodios/ysi280.json",
+    "gancho": "¿Y si te rugieran las tripas tan fuerte que lo oyera toda la clase?",
+    "formula": "pregunta",
+    "fuga": "segunda frase",
+    "pct_visto": 74.98,
+    "vistas": 1136
+   },
+   "aAeF-hubCrk": {
+    "duracion": 30,
+    "inicio": 1.329,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 12.6,
+    "caidas": [
+     {
+      "seg": 12.0,
+      "pierde_pct": 2.6,
+      "se_decia": "escena 5: Dentro del oído llega una ramita de un nervio muy largo: el vago."
+     },
+     {
+      "seg": 4.5,
+      "pierde_pct": 2.5,
+      "se_decia": "escena 2: Estás en el sofá, limpiándote la oreja con un bastoncillo."
+     },
+     {
+      "seg": 2.1,
+      "pierde_pct": 2.5,
+      "se_decia": "escena 1: ¿Y si tosieras cada vez que te limpias el oído?"
+     }
+    ],
+    "final_pct": 27.7,
+    "desliza_pct_por_punto": 0.67,
+    "vs_parecidos": 0.45,
+    "guion": "episodios/ysi278.json",
+    "gancho": "¿Y si tosieras cada vez que te limpias el oído?",
+    "formula": "pregunta",
+    "fuga": "mitad",
+    "pct_visto": 68.73,
+    "vistas": 1245
+   },
+   "673_vHclb2Q": {
+    "duracion": 33,
+    "inicio": 1.457,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 15.6,
+    "caidas": [
+     {
+      "seg": 4.3,
+      "pierde_pct": 4.1,
+      "se_decia": "escena 2: Son las tres de la mañana y te despiertas con ganas."
+     },
+     {
+      "seg": 1.3,
+      "pierde_pct": 3.7,
+      "se_decia": "escena 1: ¿Y si te desmayaras al levantarte por la noche a hacer pis?"
+     },
+     {
+      "seg": 2.3,
+      "pierde_pct": 2.6,
+      "se_decia": "escena 1: ¿Y si te desmayaras al levantarte por la noche a hacer pis?"
+     }
+    ],
+    "final_pct": 33.1,
+    "desliza_pct_por_punto": 0.56,
+    "vs_parecidos": 0.58,
+    "guion": "episodios/ysi268.json",
+    "gancho": "¿Y si te desmayaras al levantarte por la noche a hacer pis?",
+    "formula": "pregunta",
+    "fuga": "segunda frase",
+    "pct_visto": 77.18,
+    "vistas": 1203
+   },
+   "vCozPabN2jU": {
+    "duracion": 29,
+    "inicio": 1.453,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 7.4,
+    "caidas": [
+     {
+      "seg": 28.1,
+      "pierde_pct": 12.6,
+      "se_decia": "escena 8: Así que si ves un golpe y te encoges tú, quizá lo estés sintiendo en tu piel."
+     },
+     {
+      "seg": 4.6,
+      "pierde_pct": 3.5,
+      "se_decia": "escena 2: Le pasa a una o dos personas de cada cien, y es la sinestesia espejo-tacto."
+     },
+     {
+      "seg": 6.4,
+      "pierde_pct": 3.2,
+      "se_decia": "escena 2: Le pasa a una o dos personas de cada cien, y es la sinestesia espejo-tacto."
+     }
+    ],
+    "final_pct": 19.8,
+    "desliza_pct_por_punto": 0.81,
+    "vs_parecidos": 0.56,
+    "guion": "episodios/ysi230.json",
+    "gancho": "¿Y si sintieras en tu piel cada golpe que ves?",
+    "formula": "pregunta",
+    "fuga": "final",
+    "pct_visto": 81,
+    "vistas": 1304
+   },
+   "ejuPF4ira8E": {
+    "duracion": 30,
+    "inicio": 1.458,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 11.7,
+    "caidas": [
+     {
+      "seg": 5.1,
+      "pierde_pct": 5.6,
+      "se_decia": "escena 2: En dos mil doce, en el norte de Suecia, encontraron un coche enterrado junto a un bosque."
+     },
+     {
+      "seg": 4.8,
+      "pierde_pct": 2.6,
+      "se_decia": "escena 2: En dos mil doce, en el norte de Suecia, encontraron un coche enterrado junto a un bosque."
+     },
+     {
+      "seg": 1.5,
+      "pierde_pct": 2.5,
+      "se_decia": "escena 1: ¿Y si vivieras dos meses enterrado en tu coche bajo la nieve?"
+     }
+    ],
+    "final_pct": 32.4,
+    "desliza_pct_por_punto": 0.62,
+    "vs_parecidos": 0.63,
+    "guion": "episodios/ysi229.json",
+    "gancho": "¿Y si vivieras dos meses enterrado en tu coche bajo la nieve?",
+    "formula": "pregunta",
+    "fuga": "segunda frase",
+    "pct_visto": 76.52,
+    "vistas": 1024
+   },
+   "h2Tz9qzzWh4": {
+    "duracion": 30,
+    "inicio": 1.232,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 3.2,
+    "caidas": [
+     {
+      "seg": 5.4,
+      "pierde_pct": 4.8,
+      "se_decia": "escena 3: Unas glándulas de las axilas y la cara guardan un pigmento, la lipofuscina."
+     },
+     {
+      "seg": 4.8,
+      "pierde_pct": 4.6,
+      "se_decia": "escena 2: Pasa, aunque muy poco: es la cromhidrosis."
+     },
+     {
+      "seg": 6.3,
+      "pierde_pct": 4.5,
+      "se_decia": "escena 3: Unas glándulas de las axilas y la cara guardan un pigmento, la lipofuscina."
+     }
+    ],
+    "final_pct": 20.1,
+    "desliza_pct_por_punto": 0.86,
+    "vs_parecidos": 0.56,
+    "guion": "episodios/ysi228.json",
+    "gancho": "¿Y si tu sudor saliera de color azul?",
+    "formula": "pregunta",
+    "fuga": "segunda frase",
+    "pct_visto": 57.58,
+    "vistas": 1185
+   },
+   "GCJIIGuApx4": {
+    "duracion": 31,
+    "inicio": 1.939,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 8.3,
+    "caidas": [
+     {
+      "seg": 5.3,
+      "pierde_pct": 2.9,
+      "se_decia": "escena 3: En vez de quitarte tu corazón enfermo, te dejan el tuyo y conectan el nuevo a su lado."
+     },
+     {
+      "seg": 5.0,
+      "pierde_pct": 2.6,
+      "se_decia": "escena 3: En vez de quitarte tu corazón enfermo, te dejan el tuyo y conectan el nuevo a su lado."
+     },
+     {
+      "seg": 5.6,
+      "pierde_pct": 2.1,
+      "se_decia": "escena 3: En vez de quitarte tu corazón enfermo, te dejan el tuyo y conectan el nuevo a su lado."
+     }
+    ],
+    "final_pct": 49.2,
+    "desliza_pct_por_punto": 0.46,
+    "vs_parecidos": 0.64,
+    "guion": "episodios/ysi227.json",
+    "gancho": "¿Y si vivieras con dos corazones latiendo a la vez?",
+    "formula": "pregunta",
+    "fuga": "segunda frase",
+    "pct_visto": 124.71,
+    "vistas": 1108
    }
   }
  },
@@ -13961,6 +14916,20 @@
   "canal_id": "UCCNBHsaC8T0TLnqKWOnqmlQ",
   "suscriptores": "27",
   "videos": {
+   "uRuKczvwiX4": {
+    "titulo": "What if scratching your leg made your back itch? 🤔",
+    "publicado": "2026-12-30T14:00:35Z",
+    "privacidad": "public",
+    "programado": null,
+    "duracion": "PT44S",
+    "vistas_publicas": 127,
+    "likes_publicos": 0,
+    "comentarios_publicos": 1,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
    "LjlrbWNILu8": {
     "titulo": "What if your teeth hurt every time a plane took off? ✈️",
     "publicado": "2026-12-30T09:35:24Z",
@@ -14073,27 +15042,13 @@
     "rechazo": null,
     "bloqueo_region": null
    },
-   "uRuKczvwiX4": {
-    "titulo": "What if scratching your leg made your back itch? 🤔",
-    "publicado": "2026-12-30T02:57:09Z",
-    "privacidad": "private",
-    "programado": "2026-12-30T14:00:00Z",
-    "duracion": "PT44S",
-    "vistas_publicas": 0,
-    "likes_publicos": 0,
-    "comentarios_publicos": 0,
-    "restringido_edad": false,
-    "estado_subida": "processed",
-    "rechazo": null,
-    "bloqueo_region": null
-   },
    "TbTKovZL5PI": {
     "titulo": "What if your arm floated up on its own after you pushed against a wall? 💪",
     "publicado": "2026-12-29T23:00:23Z",
     "privacidad": "public",
     "programado": null,
     "duracion": "PT39S",
-    "vistas_publicas": 59,
+    "vistas_publicas": 76,
     "likes_publicos": 2,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -14121,7 +15076,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT38S",
-    "vistas_publicas": 1283,
+    "vistas_publicas": 1284,
     "likes_publicos": 13,
     "comentarios_publicos": 1,
     "restringido_edad": false,
@@ -14135,7 +15090,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT39S",
-    "vistas_publicas": 194,
+    "vistas_publicas": 205,
     "likes_publicos": 2,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -14247,7 +15202,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT36S",
-    "vistas_publicas": 1057,
+    "vistas_publicas": 1058,
     "likes_publicos": 9,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -17202,6 +18157,14 @@
   },
   "comentarios_nuevos": [
    {
+    "video": "uRuKczvwiX4",
+    "autor": "@KnuckleHead-e4p",
+    "texto": "WTF that is so weird! How dose it do that?",
+    "likes": 0,
+    "fecha": "2026-12-30T14:13:19Z",
+    "respuestas": 0
+   },
+   {
     "video": "qmsUwkrqYP4",
     "autor": "@luyolonkanyisobenjamin7768",
     "texto": "Reminds me about that one guy who was screaming",
@@ -17211,9 +18174,13 @@
    }
   ],
   "comentarios_resumen": {
-   "total": 14,
-   "sin_responder": 2,
+   "total": 15,
+   "sin_responder": 3,
    "pendientes": [
+    {
+     "video": "uRuKczvwiX4",
+     "texto": "WTF that is so weird! How dose it do that?"
+    },
     {
      "video": "qmsUwkrqYP4",
      "texto": "Reminds me about that one guy who was screaming"
@@ -17540,6 +18507,7 @@
     "guion": "episodios/how003.json",
     "gancho": "Why do some trucks have wheels that don't touch the road?",
     "formula": "aviso",
+    "fuga": "final",
     "pct_visto": 101.59,
     "vistas": 1848
    },
@@ -17571,6 +18539,7 @@
     "guion": "episodios/ysi001.json",
     "gancho": "What happens to your body if you stop sleeping?",
     "formula": "pregunta",
+    "fuga": "final",
     "pct_visto": 62.39,
     "vistas": 1367
    },
@@ -17602,6 +18571,7 @@
     "guion": "episodios/ysi199.json",
     "gancho": "Why does your laptop slow down when it gets hot?",
     "formula": "pregunta",
+    "fuga": "segunda frase",
     "pct_visto": 59,
     "vistas": 1347
    },
@@ -17633,6 +18603,7 @@
     "guion": "episodios/ysi123.json",
     "gancho": "Why is every day a tiny bit longer than it used to be?",
     "formula": "pregunta",
+    "fuga": "segunda frase",
     "pct_visto": 63.25999999999999,
     "vistas": 1335
    },
@@ -17664,6 +18635,7 @@
     "guion": "episodios/ysi011.json",
     "gancho": "You stop showering for a year.",
     "formula": "a-ti",
+    "fuga": "final",
     "pct_visto": 67.95,
     "vistas": 1298
    },
@@ -17695,6 +18667,7 @@
     "guion": "episodios/ysi153.json",
     "gancho": "Why do old CDs slowly rot?",
     "formula": "pregunta",
+    "fuga": "segunda frase",
     "pct_visto": 47.51,
     "vistas": 1269
    },
@@ -17726,6 +18699,7 @@
     "guion": "episodios/ysi004.json",
     "gancho": "What happens if you jump into a hole that goes all the way through the Earth?",
     "formula": "pregunta",
+    "fuga": "final",
     "pct_visto": 68.05,
     "vistas": 1248
    },
@@ -17757,6 +18731,7 @@
     "guion": "episodios/ysi010.json",
     "gancho": "How long would you last in space with no suit?",
     "formula": "pregunta",
+    "fuga": "final",
     "pct_visto": 69.25,
     "vistas": 1247
    },
@@ -17788,6 +18763,7 @@
     "guion": "episodios/how005.json",
     "gancho": "There is a six hundred sixty ton steel ball hanging inside this skyscraper.",
     "formula": "dato",
+    "fuga": "inicio",
     "pct_visto": 79.01,
     "vistas": 1238
    },
@@ -17819,6 +18795,7 @@
     "guion": "episodios/how002.json",
     "gancho": "Why do plane wings bend up at the tip?",
     "formula": "sin-formula",
+    "fuga": "inicio",
     "pct_visto": 92.11,
     "vistas": 1214
    },
@@ -17850,6 +18827,7 @@
     "guion": "episodios/how004.json",
     "gancho": "Your car should bounce like a trampoline after every bump.",
     "formula": "a-ti",
+    "fuga": "final",
     "pct_visto": 60.65999999999999,
     "vistas": 1190
    },
@@ -17881,6 +18859,7 @@
     "guion": "episodios/ysi115.json",
     "gancho": "What if you were missing a muscle and never knew?",
     "formula": "pregunta",
+    "fuga": "segunda frase",
     "pct_visto": 69.79,
     "vistas": 1188
    },
@@ -17912,6 +18891,7 @@
     "guion": "episodios/ysi009.json",
     "gancho": "What would happen if everyone on Earth jumped at the same time?",
     "formula": "pregunta",
+    "fuga": "segunda frase",
     "pct_visto": 71.15,
     "vistas": 1183
    },
@@ -17943,6 +18923,7 @@
     "guion": "episodios/ysi297.json",
     "gancho": "What if you jolted awake every night feeling like you fell off a cliff?",
     "formula": "pregunta",
+    "fuga": "final",
     "pct_visto": 69.11,
     "vistas": 1165
    },
@@ -17969,8 +18950,329 @@
     "desliza_pct_por_punto": 0.65,
     "vs_parecidos": 0.5,
     "formula": "pregunta (titulo)",
+    "fuga": "segunda frase",
     "pct_visto": 62.580000000000005,
     "vistas": 1137
+   },
+   "-pBhsSaV7GA": {
+    "duracion": 37,
+    "inicio": 1.39,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 7.5,
+    "caidas": [
+     {
+      "seg": 5.2,
+      "pierde_pct": 6.6,
+      "se_decia": "escena 2: It's a hot day, and you drink a slushie way too fast."
+     },
+     {
+      "seg": 36.3,
+      "pierde_pct": 6.4,
+      "se_decia": "escena 12: It's called brain freeze."
+     },
+     {
+      "seg": 5.5,
+      "pierde_pct": 5.5,
+      "se_decia": "escena 2: It's a hot day, and you drink a slushie way too fast."
+     }
+    ],
+    "final_pct": 21.7,
+    "desliza_pct_por_punto": 0.78,
+    "vs_parecidos": 0.56,
+    "guion": "episodios/ysi298.json",
+    "gancho": "What if every slushie gave you a headache behind your eyes for a minute?",
+    "formula": "pregunta",
+    "fuga": "segunda frase",
+    "pct_visto": 66.7,
+    "vistas": 675
+   },
+   "kj9e_U0vu8M": {
+    "duracion": 40,
+    "inicio": 1.446,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 20.2,
+    "caidas": [
+     {
+      "seg": 2.0,
+      "pierde_pct": 6.4,
+      "se_decia": "escena 1: What if the room spun every time you lay down in bed?"
+     },
+     {
+      "seg": 1.6,
+      "pierde_pct": 6.4,
+      "se_decia": "escena 1: What if the room spun every time you lay down in bed?"
+     },
+     {
+      "seg": 4.8,
+      "pierde_pct": 5.3,
+      "se_decia": "escena 2: It's bedtime, and you lie back on your pillow."
+     }
+    ],
+    "final_pct": 29.8,
+    "desliza_pct_por_punto": 0.52,
+    "vs_parecidos": 0.5,
+    "guion": "episodios/ysi285.json",
+    "gancho": "What if the room spun every time you lay down in bed?",
+    "formula": "pregunta",
+    "fuga": "inicio",
+    "pct_visto": 65.79,
+    "vistas": 121
+   },
+   "VeXuSbCE-cs": {
+    "duracion": 34,
+    "inicio": 1.4,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 9.7,
+    "caidas": [
+     {
+      "seg": 4.8,
+      "pierde_pct": 3.9,
+      "se_decia": "escena 2: You've been up late every night, with coffee after coffee."
+     },
+     {
+      "seg": 5.1,
+      "pierde_pct": 3.3,
+      "se_decia": "escena 2: You've been up late every night, with coffee after coffee."
+     },
+     {
+      "seg": 5.4,
+      "pierde_pct": 3.2,
+      "se_decia": "escena 2: You've been up late every night, with coffee after coffee."
+     }
+    ],
+    "final_pct": 28.6,
+    "desliza_pct_por_punto": 0.67,
+    "vs_parecidos": 0.57,
+    "guion": "episodios/ysi283.json",
+    "gancho": "What if your eyelid twitched on its own for a whole week?",
+    "formula": "pregunta",
+    "fuga": "segunda frase",
+    "pct_visto": 70.5,
+    "vistas": 219
+   },
+   "j77GIq1Q7P4": {
+    "duracion": 41,
+    "inicio": 1.362,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 9.4,
+    "caidas": [
+     {
+      "seg": 15.2,
+      "pierde_pct": 2.8,
+      "se_decia": "escena 5: Your skin has separate sensors for cold, for warmth, and for pain."
+     },
+     {
+      "seg": 6.1,
+      "pierde_pct": 2.8,
+      "se_decia": "escena 2: In class, the teacher asks you to rest your hand on a row of metal bars."
+     },
+     {
+      "seg": 5.7,
+      "pierde_pct": 2.8,
+      "se_decia": "escena 2: In class, the teacher asks you to rest your hand on a row of metal bars."
+     }
+    ],
+    "final_pct": 26.1,
+    "desliza_pct_por_punto": 0.69,
+    "vs_parecidos": 0.57,
+    "guion": "episodios/ysi282.json",
+    "gancho": "What if touching cool and warm bars together felt like burning?",
+    "formula": "pregunta",
+    "fuga": "mitad",
+    "pct_visto": 68.03,
+    "vistas": 1103
+   },
+   "Y6KxbFzJnTs": {
+    "duracion": 38,
+    "inicio": 1.503,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 11.9,
+    "caidas": [
+     {
+      "seg": 1.5,
+      "pierde_pct": 4.1,
+      "se_decia": "escena 1: What if you felt your phone buzz in your pocket, but it never did?"
+     },
+     {
+      "seg": 4.6,
+      "pierde_pct": 3.7,
+      "se_decia": "escena 2: You're in class, waiting for an important message."
+     },
+     {
+      "seg": 4.9,
+      "pierde_pct": 3.2,
+      "se_decia": "escena 2: You're in class, waiting for an important message."
+     }
+    ],
+    "final_pct": 34.4,
+    "desliza_pct_por_punto": 0.57,
+    "vs_parecidos": 0.66,
+    "guion": "episodios/ysi273.json",
+    "gancho": "What if you felt your phone buzz in your pocket, but it never did?",
+    "formula": "pregunta",
+    "fuga": "inicio",
+    "pct_visto": 77.57,
+    "vistas": 262
+   },
+   "LepVu3GS0to": {
+    "duracion": 36,
+    "inicio": 1.315,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 12.3,
+    "caidas": [
+     {
+      "seg": 4.3,
+      "pierde_pct": 4.0,
+      "se_decia": "escena 2: You're in the living room, and someone drops a pan behind you."
+     },
+     {
+      "seg": 5.0,
+      "pierde_pct": 3.9,
+      "se_decia": "escena 2: You're in the living room, and someone drops a pan behind you."
+     },
+     {
+      "seg": 1.4,
+      "pierde_pct": 3.4,
+      "se_decia": "escena 1: What if a sudden noise made you fall over stiff as a board?"
+     }
+    ],
+    "final_pct": 24.5,
+    "desliza_pct_por_punto": 0.69,
+    "vs_parecidos": 0.43,
+    "guion": "episodios/ysi270.json",
+    "gancho": "What if a sudden noise made you fall over stiff as a board?",
+    "formula": "pregunta",
+    "fuga": "segunda frase",
+    "pct_visto": 59.5,
+    "vistas": 1057
+   },
+   "f9i3kBO66YU": {
+    "duracion": 30,
+    "inicio": 1.423,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 17.2,
+    "caidas": [
+     {
+      "seg": 29.1,
+      "pierde_pct": 7.8,
+      "se_decia": "escena 8: So the ear she wears today first grew up inside her arm."
+     },
+     {
+      "seg": 0.9,
+      "pierde_pct": 3.6,
+      "se_decia": "escena 1: What if doctors grew you a new ear inside your arm?"
+     },
+     {
+      "seg": 0.6,
+      "pierde_pct": 3.6,
+      "se_decia": "escena 1: What if doctors grew you a new ear inside your arm?"
+     }
+    ],
+    "final_pct": 23.0,
+    "desliza_pct_por_punto": 0.66,
+    "vs_parecidos": 0.54,
+    "guion": "episodios/ysi236.json",
+    "gancho": "What if doctors grew you a new ear inside your arm?",
+    "formula": "pregunta",
+    "fuga": "final",
+    "pct_visto": 67.84,
+    "vistas": 1011
+   },
+   "EndC4in1cq4": {
+    "duracion": 34,
+    "inicio": 1.292,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 6.5,
+    "caidas": [
+     {
+      "seg": 4.8,
+      "pierde_pct": 4.2,
+      "se_decia": "escena 2: In 2007, in Yamba, Australia, foam piled up so high it buried the beach."
+     },
+     {
+      "seg": 4.4,
+      "pierde_pct": 3.9,
+      "se_decia": "escena 2: In 2007, in Yamba, Australia, foam piled up so high it buried the beach."
+     },
+     {
+      "seg": 6.1,
+      "pierde_pct": 2.7,
+      "se_decia": "escena 2: In 2007, in Yamba, Australia, foam piled up so high it buried the beach."
+     }
+    ],
+    "final_pct": 23.8,
+    "desliza_pct_por_punto": 0.76,
+    "vs_parecidos": 0.56,
+    "guion": "episodios/ysi235.json",
+    "gancho": "What if a wave of sea foam swallowed your street?",
+    "formula": "pregunta",
+    "fuga": "segunda frase",
+    "pct_visto": 60.72,
+    "vistas": 974
+   },
+   "IeySysMIgEQ": {
+    "duracion": 34,
+    "inicio": 1.684,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 6.3,
+    "caidas": [
+     {
+      "seg": 33.7,
+      "pierde_pct": 21.1,
+      "se_decia": "escena 8: So in Rotorua, the smell of rotten eggs is just the smell of home."
+     },
+     {
+      "seg": 10.9,
+      "pierde_pct": 2.7,
+      "se_decia": "escena 3: The city sits on volcanic ground, with hot springs and steam coming out of the earth."
+     },
+     {
+      "seg": 4.8,
+      "pierde_pct": 2.7,
+      "se_decia": "escena 2: In Rotorua, New Zealand, tens of thousands of people live with it."
+     }
+    ],
+    "final_pct": 19.5,
+    "desliza_pct_por_punto": 0.8,
+    "vs_parecidos": 0.63,
+    "guion": "episodios/ysi234.json",
+    "gancho": "What if your whole city smelled of rotten eggs every day?",
+    "formula": "pregunta",
+    "fuga": "final",
+    "pct_visto": 99.05,
+    "vistas": 344
+   },
+   "4rMCZDoNal4": {
+    "duracion": 36,
+    "inicio": 1.54,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 6.2,
+    "caidas": [
+     {
+      "seg": 4.7,
+      "pierde_pct": 5.2,
+      "se_decia": "escena 2: In 1971, two scientists flew four atomic clocks around the world on normal passenger plane"
+     },
+     {
+      "seg": 5.8,
+      "pierde_pct": 4.1,
+      "se_decia": "escena 2: In 1971, two scientists flew four atomic clocks around the world on normal passenger plane"
+     },
+     {
+      "seg": 5.4,
+      "pierde_pct": 4.1,
+      "se_decia": "escena 2: In 1971, two scientists flew four atomic clocks around the world on normal passenger plane"
+     }
+    ],
+    "final_pct": 35.1,
+    "desliza_pct_por_punto": 0.65,
+    "vs_parecidos": 0.66,
+    "guion": "episodios/ysi233.json",
+    "gancho": "What if every flight changed the time on your watch?",
+    "formula": "pregunta",
+    "fuga": "segunda frase",
+    "pct_visto": 88.68,
+    "vistas": 153
    }
   }
  },
@@ -21106,10 +22408,10 @@
   },
   "alcance": {
    "dias": 7,
-   "desde": "2026-12-22",
+   "desde": "2026-12-23",
    "por_video": {
     "cxIWXSnzxQ0": {
-     "impresiones": 4,
+     "impresiones": 5,
      "ctr": 0.0
     },
     "zn5ncO6O-Ks": {
@@ -21137,7 +22439,7 @@
      "ctr": 0.0
     },
     "6s9oteH620g": {
-     "impresiones": 2,
+     "impresiones": 4,
      "ctr": 0.0
     },
     "MXY4rxWagHA": {
@@ -21145,8 +22447,8 @@
      "ctr": 0.0
     },
     "Yvo9HxkvDXI": {
-     "impresiones": 4,
-     "ctr": 25.0
+     "impresiones": 6,
+     "ctr": 16.7
     },
     "7PaFZPw1ETo": {
      "impresiones": 4,
@@ -21169,15 +22471,15 @@
      "ctr": 0.0
     },
     "jUE9CPbiL5s": {
-     "impresiones": 3,
+     "impresiones": 1,
      "ctr": 0.0
     },
     "pRRigwMs_zU": {
-     "impresiones": 3,
-     "ctr": 33.3
+     "impresiones": 1,
+     "ctr": 0.0
     },
     "sejIOSS5N5A": {
-     "impresiones": 2,
+     "impresiones": 1,
      "ctr": 0.0
     }
    }
@@ -21588,14 +22890,911 @@
     "bloqueo_region": null
    }
   },
-  "analitica": {},
-  "publico": true,
+  "analitica": {
+   "por_video": [
+    {
+     "video": "sxSktEkvyag",
+     "views": 21,
+     "estimatedMinutesWatched": 3,
+     "averageViewDuration": 23,
+     "averageViewPercentage": 53.77000000000001,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "5EMaDwujcHE",
+     "views": 17,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 12,
+     "averageViewPercentage": 34.44,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "Ny5rfeCEzd0",
+     "views": 12,
+     "estimatedMinutesWatched": 1,
+     "averageViewDuration": 23,
+     "averageViewPercentage": 56.74,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "ZyUYFHwfYZs",
+     "views": 7,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 43,
+     "averageViewPercentage": 102.46,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "c75pd3_sXyk",
+     "views": 7,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 7,
+     "averageViewPercentage": 19.65,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "rWFvMWrRYXA",
+     "views": 7,
+     "estimatedMinutesWatched": 1,
+     "averageViewDuration": 18,
+     "averageViewPercentage": 52.59,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "rkl3VurN99s",
+     "views": 7,
+     "estimatedMinutesWatched": 1,
+     "averageViewDuration": 50,
+     "averageViewPercentage": 137.83,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "Wpo24nQQHaI",
+     "views": 6,
+     "estimatedMinutesWatched": 1,
+     "averageViewDuration": 14,
+     "averageViewPercentage": 42.84,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "YHmweoJahsE",
+     "views": 6,
+     "estimatedMinutesWatched": 1,
+     "averageViewDuration": 14,
+     "averageViewPercentage": 39.89,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "dwRpjIU6Njs",
+     "views": 6,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 12,
+     "averageViewPercentage": 34.4,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "CdUCrBgyB_0",
+     "views": 4,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 5,
+     "averageViewPercentage": 11.9,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "ssOWtgFVJzA",
+     "views": 4,
+     "estimatedMinutesWatched": 1,
+     "averageViewDuration": 44,
+     "averageViewPercentage": 110.06,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "4ZPFGbcqHnY",
+     "views": 3,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 0,
+     "averageViewPercentage": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "nSD9v55kN9U",
+     "views": 2,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 4,
+     "averageViewPercentage": 9.43,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "4vmnY0ITp3o",
+     "views": 1,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 3,
+     "averageViewPercentage": 8.89,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "IsAEEMjCFJ8",
+     "views": 1,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 0,
+     "averageViewPercentage": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "Rcm6s_M-_Tc",
+     "views": 1,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 5,
+     "averageViewPercentage": 12.950000000000001,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "oqYpcRbwJ64",
+     "views": 1,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 0,
+     "averageViewPercentage": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "xp0hfydPQNc",
+     "views": 1,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 8,
+     "averageViewPercentage": 16.88,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    }
+   ],
+   "por_video_enganchados": [
+    {
+     "video": "sxSktEkvyag",
+     "views": 21,
+     "engagedViews": 9
+    },
+    {
+     "video": "5EMaDwujcHE",
+     "views": 17,
+     "engagedViews": 1
+    },
+    {
+     "video": "Ny5rfeCEzd0",
+     "views": 12,
+     "engagedViews": 2
+    },
+    {
+     "video": "ZyUYFHwfYZs",
+     "views": 7,
+     "engagedViews": 1
+    },
+    {
+     "video": "c75pd3_sXyk",
+     "views": 7,
+     "engagedViews": 1
+    },
+    {
+     "video": "rWFvMWrRYXA",
+     "views": 7,
+     "engagedViews": 3
+    },
+    {
+     "video": "rkl3VurN99s",
+     "views": 7,
+     "engagedViews": 2
+    },
+    {
+     "video": "Wpo24nQQHaI",
+     "views": 6,
+     "engagedViews": 4
+    },
+    {
+     "video": "YHmweoJahsE",
+     "views": 6,
+     "engagedViews": 2
+    },
+    {
+     "video": "dwRpjIU6Njs",
+     "views": 6,
+     "engagedViews": 1
+    },
+    {
+     "video": "CdUCrBgyB_0",
+     "views": 4,
+     "engagedViews": 1
+    },
+    {
+     "video": "ssOWtgFVJzA",
+     "views": 4,
+     "engagedViews": 2
+    },
+    {
+     "video": "4ZPFGbcqHnY",
+     "views": 3,
+     "engagedViews": 0
+    },
+    {
+     "video": "nSD9v55kN9U",
+     "views": 2,
+     "engagedViews": 2
+    },
+    {
+     "video": "4vmnY0ITp3o",
+     "views": 1,
+     "engagedViews": 1
+    },
+    {
+     "video": "IsAEEMjCFJ8",
+     "views": 1,
+     "engagedViews": 0
+    },
+    {
+     "video": "Rcm6s_M-_Tc",
+     "views": 1,
+     "engagedViews": 1
+    },
+    {
+     "video": "oqYpcRbwJ64",
+     "views": 1,
+     "engagedViews": 0
+    },
+    {
+     "video": "xp0hfydPQNc",
+     "views": 1,
+     "engagedViews": 1
+    }
+   ],
+   "por_dia": [
+    {
+     "day": "2026-11-01",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-02",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-03",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-04",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-05",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-06",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-07",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-08",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-09",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-10",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-11",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-12",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-13",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-14",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-15",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-16",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-17",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-18",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-19",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-20",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-21",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-22",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-23",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-24",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-25",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-26",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-27",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-28",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-29",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-30",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-01",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-02",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-03",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-04",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-05",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-06",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-07",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-08",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-09",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-10",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-11",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-12",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-13",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-14",
+     "views": 7,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-15",
+     "views": 8,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 1
+    },
+    {
+     "day": "2026-12-16",
+     "views": 4,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-17",
+     "views": 2,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-18",
+     "views": 8,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-19",
+     "views": 8,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-20",
+     "views": 4,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-21",
+     "views": 10,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-22",
+     "views": 10,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 1
+    },
+    {
+     "day": "2026-12-23",
+     "views": 10,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 1
+    },
+    {
+     "day": "2026-12-24",
+     "views": 3,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-25",
+     "views": 4,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-26",
+     "views": 25,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 4
+    },
+    {
+     "day": "2026-12-27",
+     "views": 11,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 1
+    }
+   ],
+   "edad_genero": [],
+   "paises": [],
+   "origen_trafico": [
+    {
+     "insightTrafficSourceType": "YT_SEARCH",
+     "views": 104
+    },
+    {
+     "insightTrafficSourceType": "SHORTS",
+     "views": 8
+    },
+    {
+     "insightTrafficSourceType": "YT_OTHER_PAGE",
+     "views": 2
+    }
+   ],
+   "suscritos_o_no": {
+    "error": "<HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-30&metrics=views%2CaverageViewPercentage&dimensions=subscri"
+   },
+   "terminos_busqueda": [
+    {
+     "insightTrafficSourceDetail": "steel wheel",
+     "views": 2
+    },
+    {
+     "insightTrafficSourceDetail": "tank bed",
+     "views": 2
+    },
+    {
+     "insightTrafficSourceDetail": "extreme hillside homes",
+     "views": 1
+    },
+    {
+     "insightTrafficSourceDetail": "mountain buildings",
+     "views": 1
+    },
+    {
+     "insightTrafficSourceDetail": "pendulum clock sound",
+     "views": 1
+    },
+    {
+     "insightTrafficSourceDetail": "skinny house",
+     "views": 1
+    },
+    {
+     "insightTrafficSourceDetail": "underground house construction",
+     "views": 1
+    },
+    {
+     "insightTrafficSourceDetail": "weirdest house layouts",
+     "views": 1
+    },
+    {
+     "insightTrafficSourceDetail": "weirdest houses in the world",
+     "views": 1
+    }
+   ],
+   "trafico_por_video": {
+    "sxSktEkvyag": {
+     "YT_SEARCH": 19,
+     "SHORTS": 2
+    },
+    "5EMaDwujcHE": {
+     "YT_SEARCH": 15,
+     "SHORTS": 2
+    },
+    "Ny5rfeCEzd0": {
+     "YT_SEARCH": 8,
+     "YT_OTHER_PAGE": 2,
+     "SHORTS": 2
+    },
+    "ZyUYFHwfYZs": {
+     "YT_SEARCH": 7
+    },
+    "c75pd3_sXyk": {
+     "YT_SEARCH": 7
+    },
+    "rWFvMWrRYXA": {
+     "YT_SEARCH": 7
+    },
+    "rkl3VurN99s": {
+     "YT_SEARCH": 7
+    },
+    "Wpo24nQQHaI": {
+     "YT_SEARCH": 6
+    },
+    "YHmweoJahsE": {
+     "YT_SEARCH": 6
+    },
+    "dwRpjIU6Njs": {
+     "YT_SEARCH": 6
+    }
+   }
+  },
   "comentarios_nuevos": [],
   "comentarios_resumen": {
    "total": 0,
    "sin_responder": 0,
    "pendientes": []
-  }
+  },
+  "alcance": {
+   "dias": 7,
+   "desde": "2026-12-22",
+   "por_video": {
+    "4ZPFGbcqHnY": {
+     "impresiones": 14,
+     "ctr": 0.0
+    },
+    "4vmnY0ITp3o": {
+     "impresiones": 1,
+     "ctr": 0.0
+    },
+    "5EMaDwujcHE": {
+     "impresiones": 30,
+     "ctr": 0.0
+    },
+    "9R_vfSl88ig": {
+     "impresiones": 3,
+     "ctr": 0.0
+    },
+    "CdUCrBgyB_0": {
+     "impresiones": 48,
+     "ctr": 0.0
+    },
+    "FrHMSu7ouJ4": {
+     "impresiones": 7,
+     "ctr": 0.0
+    },
+    "IsAEEMjCFJ8": {
+     "impresiones": 16,
+     "ctr": 0.0
+    },
+    "Ny5rfeCEzd0": {
+     "impresiones": 3,
+     "ctr": 0.0
+    },
+    "PL_7bC40dSM": {
+     "impresiones": 5,
+     "ctr": 0.0
+    },
+    "Rcm6s_M-_Tc": {
+     "impresiones": 34,
+     "ctr": 0.0
+    },
+    "Wpo24nQQHaI": {
+     "impresiones": 3,
+     "ctr": 0.0
+    },
+    "WpzXpP7vjYE": {
+     "impresiones": 8,
+     "ctr": 0.0
+    },
+    "YHmweoJahsE": {
+     "impresiones": 22,
+     "ctr": 13.6
+    },
+    "ZyUYFHwfYZs": {
+     "impresiones": 28,
+     "ctr": 0.0
+    },
+    "c75pd3_sXyk": {
+     "impresiones": 130,
+     "ctr": 0.0
+    },
+    "dwRpjIU6Njs": {
+     "impresiones": 35,
+     "ctr": 0.0
+    },
+    "iGhZ-hinpP0": {
+     "impresiones": 3,
+     "ctr": 0.0
+    },
+    "nSD9v55kN9U": {
+     "impresiones": 5,
+     "ctr": 0.0
+    },
+    "njvLp5SUfo4": {
+     "impresiones": 10,
+     "ctr": 0.0
+    },
+    "oqYpcRbwJ64": {
+     "impresiones": 2,
+     "ctr": 0.0
+    },
+    "rWFvMWrRYXA": {
+     "impresiones": 9,
+     "ctr": 0.0
+    },
+    "rkl3VurN99s": {
+     "impresiones": 67,
+     "ctr": 0.0
+    },
+    "ssOWtgFVJzA": {
+     "impresiones": 5,
+     "ctr": 0.0
+    },
+    "sxSktEkvyag": {
+     "impresiones": 115,
+     "ctr": 0.9
+    },
+    "xp0hfydPQNc": {
+     "impresiones": 8,
+     "ctr": 0.0
+    }
+   }
+  },
+  "senales": {
+   "pct_suscritos": null,
+   "comentarios_por_mil": 0.0,
+   "pct_busqueda": 91.2,
+   "terminos": [
+    [
+     "steel wheel",
+     2
+    ],
+    [
+     "tank bed",
+     2
+    ],
+    [
+     "extreme hillside homes",
+     1
+    ],
+    [
+     "mountain buildings",
+     1
+    ],
+    [
+     "pendulum clock sound",
+     1
+    ],
+    [
+     "skinny house",
+     1
+    ],
+    [
+     "underground house construction",
+     1
+    ],
+    [
+     "weirdest house layouts",
+     1
+    ],
+    [
+     "weirdest houses in the world",
+     1
+    ]
+   ],
+   "mediana_vistas": 6,
+   "destacados": []
+  },
+  "retencion": {}
  },
  "ING_ES": {
   "canal_id": "UCRbF4VnfaxIaJoshVq5kUxg",
@@ -21607,7 +23806,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT43S",
-    "vistas_publicas": 1653,
+    "vistas_publicas": 1657,
     "likes_publicos": 8,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -21621,7 +23820,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT48S",
-    "vistas_publicas": 1174,
+    "vistas_publicas": 1175,
     "likes_publicos": 17,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -21980,19 +24179,1860 @@
     "bloqueo_region": null
    }
   },
-  "analitica": {},
-  "publico": true,
+  "analitica": {
+   "por_video": [
+    {
+     "video": "zraKVHr6tLQ",
+     "views": 1933,
+     "estimatedMinutesWatched": 678,
+     "averageViewDuration": 41,
+     "averageViewPercentage": 83.26,
+     "likes": 15,
+     "comments": 0,
+     "shares": 6,
+     "subscribersGained": 2
+    },
+    {
+     "video": "TFZSf80R0VQ",
+     "views": 1726,
+     "estimatedMinutesWatched": 439,
+     "averageViewDuration": 29,
+     "averageViewPercentage": 59.84,
+     "likes": 20,
+     "comments": 0,
+     "shares": 1,
+     "subscribersGained": 1
+    },
+    {
+     "video": "gOChR0Nl7QA",
+     "views": 1639,
+     "estimatedMinutesWatched": 441,
+     "averageViewDuration": 30,
+     "averageViewPercentage": 77.42,
+     "likes": 19,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 3
+    },
+    {
+     "video": "Mgpbx0XeQZ8",
+     "views": 1624,
+     "estimatedMinutesWatched": 561,
+     "averageViewDuration": 37,
+     "averageViewPercentage": 86.37,
+     "likes": 8,
+     "comments": 0,
+     "shares": 1,
+     "subscribersGained": 2
+    },
+    {
+     "video": "PuYR71qjgJg",
+     "views": 1307,
+     "estimatedMinutesWatched": 326,
+     "averageViewDuration": 30,
+     "averageViewPercentage": 61.919999999999995,
+     "likes": 20,
+     "comments": 0,
+     "shares": 2,
+     "subscribersGained": 2
+    },
+    {
+     "video": "cbEklBWx_vQ",
+     "views": 1295,
+     "estimatedMinutesWatched": 362,
+     "averageViewDuration": 28,
+     "averageViewPercentage": 61.260000000000005,
+     "likes": 16,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "Qw61wQbSyig",
+     "views": 1241,
+     "estimatedMinutesWatched": 193,
+     "averageViewDuration": 17,
+     "averageViewPercentage": 52.71,
+     "likes": 12,
+     "comments": 0,
+     "shares": 1,
+     "subscribersGained": 0
+    },
+    {
+     "video": "IrpzWaOroaE",
+     "views": 1211,
+     "estimatedMinutesWatched": 210,
+     "averageViewDuration": 17,
+     "averageViewPercentage": 48.84,
+     "likes": 19,
+     "comments": 0,
+     "shares": 1,
+     "subscribersGained": 0
+    },
+    {
+     "video": "s1B0K0HENEc",
+     "views": 1116,
+     "estimatedMinutesWatched": 570,
+     "averageViewDuration": 41,
+     "averageViewPercentage": 119.11,
+     "likes": 13,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 1
+    },
+    {
+     "video": "ZE2p97sJEKA",
+     "views": 1085,
+     "estimatedMinutesWatched": 237,
+     "averageViewDuration": 21,
+     "averageViewPercentage": 60.07,
+     "likes": 13,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "HMWIZVOBkiM",
+     "views": 1055,
+     "estimatedMinutesWatched": 311,
+     "averageViewDuration": 30,
+     "averageViewPercentage": 85.43,
+     "likes": 11,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "wTNMdLtFxzg",
+     "views": 1044,
+     "estimatedMinutesWatched": 225,
+     "averageViewDuration": 24,
+     "averageViewPercentage": 63.36999999999999,
+     "likes": 28,
+     "comments": 0,
+     "shares": 1,
+     "subscribersGained": 0
+    },
+    {
+     "video": "dur9hf9rKS4",
+     "views": 1014,
+     "estimatedMinutesWatched": 207,
+     "averageViewDuration": 18,
+     "averageViewPercentage": 48.51,
+     "likes": 15,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "C7P8V5go_gM",
+     "views": 993,
+     "estimatedMinutesWatched": 323,
+     "averageViewDuration": 32,
+     "averageViewPercentage": 67.81,
+     "likes": 12,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 1
+    },
+    {
+     "video": "itsloFzMQuo",
+     "views": 943,
+     "estimatedMinutesWatched": 184,
+     "averageViewDuration": 27,
+     "averageViewPercentage": 52.11,
+     "likes": 13,
+     "comments": 0,
+     "shares": 1,
+     "subscribersGained": 0
+    },
+    {
+     "video": "_PetKjE79G8",
+     "views": 653,
+     "estimatedMinutesWatched": 178,
+     "averageViewDuration": 27,
+     "averageViewPercentage": 63.7,
+     "likes": 15,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "i08jf5fvjVY",
+     "views": 598,
+     "estimatedMinutesWatched": 130,
+     "averageViewDuration": 25,
+     "averageViewPercentage": 64.41,
+     "likes": 5,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "LarzUMIQHmo",
+     "views": 37,
+     "estimatedMinutesWatched": 4,
+     "averageViewDuration": 22,
+     "averageViewPercentage": 60.17,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "Zc54W_Sv-Q8",
+     "views": 14,
+     "estimatedMinutesWatched": 3,
+     "averageViewDuration": 31,
+     "averageViewPercentage": 69.12,
+     "likes": 1,
+     "comments": 0,
+     "shares": 1,
+     "subscribersGained": 0
+    },
+    {
+     "video": "mG5vapaN8ac",
+     "views": 6,
+     "estimatedMinutesWatched": 1,
+     "averageViewDuration": 19,
+     "averageViewPercentage": 46.51,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "L2CxVu6w6Io",
+     "views": 5,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 5,
+     "averageViewPercentage": 12.82,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "qv4YU0ex3Ps",
+     "views": 3,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 0,
+     "averageViewPercentage": 0,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "3la4HME0T2Q",
+     "views": 2,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 10,
+     "averageViewPercentage": 24.76,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "E0dWxBF86DI",
+     "views": 2,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 0,
+     "averageViewPercentage": 2.28,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "aUwCmL0YTn4",
+     "views": 2,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 11,
+     "averageViewPercentage": 31.319999999999997,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    }
+   ],
+   "por_video_enganchados": [
+    {
+     "video": "zraKVHr6tLQ",
+     "views": 1933,
+     "engagedViews": 904
+    },
+    {
+     "video": "TFZSf80R0VQ",
+     "views": 1726,
+     "engagedViews": 801
+    },
+    {
+     "video": "gOChR0Nl7QA",
+     "views": 1639,
+     "engagedViews": 790
+    },
+    {
+     "video": "Mgpbx0XeQZ8",
+     "views": 1624,
+     "engagedViews": 794
+    },
+    {
+     "video": "PuYR71qjgJg",
+     "views": 1307,
+     "engagedViews": 569
+    },
+    {
+     "video": "cbEklBWx_vQ",
+     "views": 1295,
+     "engagedViews": 662
+    },
+    {
+     "video": "Qw61wQbSyig",
+     "views": 1241,
+     "engagedViews": 578
+    },
+    {
+     "video": "IrpzWaOroaE",
+     "views": 1211,
+     "engagedViews": 624
+    },
+    {
+     "video": "s1B0K0HENEc",
+     "views": 1116,
+     "engagedViews": 519
+    },
+    {
+     "video": "ZE2p97sJEKA",
+     "views": 1085,
+     "engagedViews": 533
+    },
+    {
+     "video": "HMWIZVOBkiM",
+     "views": 1055,
+     "engagedViews": 524
+    },
+    {
+     "video": "wTNMdLtFxzg",
+     "views": 1044,
+     "engagedViews": 505
+    },
+    {
+     "video": "dur9hf9rKS4",
+     "views": 1014,
+     "engagedViews": 548
+    },
+    {
+     "video": "C7P8V5go_gM",
+     "views": 993,
+     "engagedViews": 532
+    },
+    {
+     "video": "itsloFzMQuo",
+     "views": 943,
+     "engagedViews": 357
+    },
+    {
+     "video": "_PetKjE79G8",
+     "views": 653,
+     "engagedViews": 329
+    },
+    {
+     "video": "i08jf5fvjVY",
+     "views": 598,
+     "engagedViews": 272
+    },
+    {
+     "video": "LarzUMIQHmo",
+     "views": 37,
+     "engagedViews": 11
+    },
+    {
+     "video": "Zc54W_Sv-Q8",
+     "views": 14,
+     "engagedViews": 5
+    },
+    {
+     "video": "mG5vapaN8ac",
+     "views": 6,
+     "engagedViews": 3
+    },
+    {
+     "video": "L2CxVu6w6Io",
+     "views": 5,
+     "engagedViews": 1
+    },
+    {
+     "video": "qv4YU0ex3Ps",
+     "views": 3,
+     "engagedViews": 0
+    },
+    {
+     "video": "3la4HME0T2Q",
+     "views": 2,
+     "engagedViews": 1
+    },
+    {
+     "video": "E0dWxBF86DI",
+     "views": 2,
+     "engagedViews": 1
+    },
+    {
+     "video": "aUwCmL0YTn4",
+     "views": 2,
+     "engagedViews": 1
+    }
+   ],
+   "por_dia": [
+    {
+     "day": "2026-11-01",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-02",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-03",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-04",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-05",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-06",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-07",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-08",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-09",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-10",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-11",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-12",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-13",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-14",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-15",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-16",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-17",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-18",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-19",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-20",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-21",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-22",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-23",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-24",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-25",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-26",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-27",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-28",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-29",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-30",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-01",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-02",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-03",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-04",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-05",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-06",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-07",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-08",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-09",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-10",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-11",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-12",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-13",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-14",
+     "views": 4,
+     "subscribersGained": 1,
+     "estimatedMinutesWatched": 1
+    },
+    {
+     "day": "2026-12-15",
+     "views": 6,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 1
+    },
+    {
+     "day": "2026-12-16",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-17",
+     "views": 1,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-18",
+     "views": 6,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 1
+    },
+    {
+     "day": "2026-12-19",
+     "views": 12,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 1
+    },
+    {
+     "day": "2026-12-20",
+     "views": 17,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 1
+    },
+    {
+     "day": "2026-12-21",
+     "views": 4739,
+     "subscribersGained": 1,
+     "estimatedMinutesWatched": 1092
+    },
+    {
+     "day": "2026-12-22",
+     "views": 1469,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 283
+    },
+    {
+     "day": "2026-12-23",
+     "views": 2074,
+     "subscribersGained": 1,
+     "estimatedMinutesWatched": 725
+    },
+    {
+     "day": "2026-12-24",
+     "views": 2941,
+     "subscribersGained": 2,
+     "estimatedMinutesWatched": 834
+    },
+    {
+     "day": "2026-12-25",
+     "views": 3600,
+     "subscribersGained": 4,
+     "estimatedMinutesWatched": 941
+    },
+    {
+     "day": "2026-12-26",
+     "views": 2771,
+     "subscribersGained": 1,
+     "estimatedMinutesWatched": 738
+    },
+    {
+     "day": "2026-12-27",
+     "views": 2908,
+     "subscribersGained": 4,
+     "estimatedMinutesWatched": 969
+    }
+   ],
+   "edad_genero": [
+    {
+     "ageGroup": "age13-17",
+     "gender": "female",
+     "viewerPercentage": 1.2
+    },
+    {
+     "ageGroup": "age13-17",
+     "gender": "male",
+     "viewerPercentage": 3.8
+    },
+    {
+     "ageGroup": "age18-24",
+     "gender": "female",
+     "viewerPercentage": 2.5
+    },
+    {
+     "ageGroup": "age18-24",
+     "gender": "male",
+     "viewerPercentage": 7.5
+    },
+    {
+     "ageGroup": "age25-34",
+     "gender": "female",
+     "viewerPercentage": 9.7
+    },
+    {
+     "ageGroup": "age25-34",
+     "gender": "male",
+     "viewerPercentage": 20.4
+    },
+    {
+     "ageGroup": "age35-44",
+     "gender": "female",
+     "viewerPercentage": 6
+    },
+    {
+     "ageGroup": "age35-44",
+     "gender": "male",
+     "viewerPercentage": 15.5
+    },
+    {
+     "ageGroup": "age45-54",
+     "gender": "female",
+     "viewerPercentage": 2.8
+    },
+    {
+     "ageGroup": "age45-54",
+     "gender": "male",
+     "viewerPercentage": 11.3
+    },
+    {
+     "ageGroup": "age55-64",
+     "gender": "female",
+     "viewerPercentage": 1.6
+    },
+    {
+     "ageGroup": "age55-64",
+     "gender": "male",
+     "viewerPercentage": 9
+    },
+    {
+     "ageGroup": "age65-",
+     "gender": "female",
+     "viewerPercentage": 1.3
+    },
+    {
+     "ageGroup": "age65-",
+     "gender": "male",
+     "viewerPercentage": 7.4
+    }
+   ],
+   "paises": [
+    {
+     "country": "MX",
+     "views": 5349
+    },
+    {
+     "country": "US",
+     "views": 4409
+    },
+    {
+     "country": "AR",
+     "views": 1829
+    },
+    {
+     "country": "ES",
+     "views": 1415
+    },
+    {
+     "country": "CO",
+     "views": 1297
+    },
+    {
+     "country": "VE",
+     "views": 754
+    },
+    {
+     "country": "PE",
+     "views": 674
+    },
+    {
+     "country": "DO",
+     "views": 620
+    },
+    {
+     "country": "CL",
+     "views": 601
+    },
+    {
+     "country": "GT",
+     "views": 504
+    },
+    {
+     "country": "HN",
+     "views": 453
+    },
+    {
+     "country": "EC",
+     "views": 446
+    },
+    {
+     "country": "SV",
+     "views": 270
+    },
+    {
+     "country": "NI",
+     "views": 257
+    },
+    {
+     "country": "BO",
+     "views": 248
+    }
+   ],
+   "origen_trafico": [
+    {
+     "insightTrafficSourceType": "SHORTS",
+     "views": 19901
+    },
+    {
+     "insightTrafficSourceType": "YT_SEARCH",
+     "views": 530
+    },
+    {
+     "insightTrafficSourceType": "YT_OTHER_PAGE",
+     "views": 69
+    },
+    {
+     "insightTrafficSourceType": "YT_CHANNEL",
+     "views": 19
+    },
+    {
+     "insightTrafficSourceType": "SUBSCRIBER",
+     "views": 15
+    },
+    {
+     "insightTrafficSourceType": "EXT_URL",
+     "views": 5
+    },
+    {
+     "insightTrafficSourceType": "NO_LINK_OTHER",
+     "views": 4
+    }
+   ],
+   "suscritos_o_no": [
+    {
+     "subscribedStatus": "UNSUBSCRIBED",
+     "views": 20524,
+     "averageViewPercentage": 68.96
+    },
+    {
+     "subscribedStatus": "SUBSCRIBED",
+     "views": 19,
+     "averageViewPercentage": 71.44
+    }
+   ],
+   "terminos_busqueda": [
+    {
+     "insightTrafficSourceDetail": "plim plim",
+     "views": 20
+    },
+    {
+     "insightTrafficSourceDetail": "cumbias instrumentales",
+     "views": 10
+    },
+    {
+     "insightTrafficSourceDetail": "nacho y dagar",
+     "views": 5
+    },
+    {
+     "insightTrafficSourceDetail": "fruti novelas",
+     "views": 4
+    },
+    {
+     "insightTrafficSourceDetail": "vr 360",
+     "views": 4
+    },
+    {
+     "insightTrafficSourceDetail": "mamaguevo mamaguevo cancion",
+     "views": 3
+    },
+    {
+     "insightTrafficSourceDetail": "arta",
+     "views": 2
+    },
+    {
+     "insightTrafficSourceDetail": "caballos de campo",
+     "views": 2
+    },
+    {
+     "insightTrafficSourceDetail": "cachay",
+     "views": 2
+    },
+    {
+     "insightTrafficSourceDetail": "chop suey",
+     "views": 2
+    },
+    {
+     "insightTrafficSourceDetail": "cosas de terror",
+     "views": 2
+    },
+    {
+     "insightTrafficSourceDetail": "cómo se hace el agua",
+     "views": 2
+    },
+    {
+     "insightTrafficSourceDetail": "doomsday pelicula en español",
+     "views": 2
+    },
+    {
+     "insightTrafficSourceDetail": "el baron rojo",
+     "views": 2
+    },
+    {
+     "insightTrafficSourceDetail": "fede vigevani",
+     "views": 2
+    }
+   ],
+   "trafico_por_video": {
+    "zraKVHr6tLQ": {
+     "NO_LINK_OTHER": 0,
+     "SUBSCRIBER": 2,
+     "YT_CHANNEL": 1,
+     "YT_SEARCH": 18,
+     "YT_OTHER_PAGE": 10,
+     "EXT_URL": 2,
+     "SHORTS": 1900
+    },
+    "TFZSf80R0VQ": {
+     "NO_LINK_OTHER": 1,
+     "SUBSCRIBER": 2,
+     "YT_CHANNEL": 0,
+     "YT_SEARCH": 43,
+     "YT_OTHER_PAGE": 8,
+     "SHORTS": 1672
+    },
+    "gOChR0Nl7QA": {
+     "NO_LINK_OTHER": 0,
+     "SUBSCRIBER": 1,
+     "YT_CHANNEL": 2,
+     "YT_SEARCH": 59,
+     "YT_OTHER_PAGE": 3,
+     "SHORTS": 1574
+    },
+    "Mgpbx0XeQZ8": {
+     "NO_LINK_OTHER": 1,
+     "YT_SEARCH": 30,
+     "YT_OTHER_PAGE": 5,
+     "SHORTS": 1588
+    },
+    "PuYR71qjgJg": {
+     "NO_LINK_OTHER": 0,
+     "YT_SEARCH": 52,
+     "YT_OTHER_PAGE": 6,
+     "SHORTS": 1247
+    },
+    "cbEklBWx_vQ": {
+     "NO_LINK_OTHER": 0,
+     "YT_CHANNEL": 1,
+     "YT_SEARCH": 28,
+     "YT_OTHER_PAGE": 1,
+     "SHORTS": 1262
+    },
+    "Qw61wQbSyig": {
+     "NO_LINK_OTHER": 0,
+     "YT_CHANNEL": 2,
+     "YT_SEARCH": 14,
+     "YT_OTHER_PAGE": 8,
+     "SHORTS": 1217
+    },
+    "IrpzWaOroaE": {
+     "NO_LINK_OTHER": 0,
+     "YT_SEARCH": 24,
+     "YT_OTHER_PAGE": 6,
+     "SHORTS": 1181
+    },
+    "s1B0K0HENEc": {
+     "NO_LINK_OTHER": 2,
+     "YT_CHANNEL": 2,
+     "YT_SEARCH": 13,
+     "EXT_URL": 1,
+     "SHORTS": 1098
+    },
+    "ZE2p97sJEKA": {
+     "NO_LINK_OTHER": 0,
+     "SUBSCRIBER": 2,
+     "YT_CHANNEL": 1,
+     "YT_SEARCH": 29,
+     "YT_OTHER_PAGE": 6,
+     "SHORTS": 1047
+    }
+   }
+  },
   "comentarios_nuevos": [],
   "comentarios_resumen": {
    "total": 0,
    "sin_responder": 0,
    "pendientes": []
+  },
+  "alcance": {
+   "dias": 7,
+   "desde": "2026-12-22",
+   "por_video": {
+    "C7P8V5go_gM": {
+     "impresiones": 99,
+     "ctr": 3.0
+    },
+    "HMWIZVOBkiM": {
+     "impresiones": 50,
+     "ctr": 6.0
+    },
+    "IrpzWaOroaE": {
+     "impresiones": 44,
+     "ctr": 4.5
+    },
+    "LarzUMIQHmo": {
+     "impresiones": 260,
+     "ctr": 2.3
+    },
+    "Mgpbx0XeQZ8": {
+     "impresiones": 99,
+     "ctr": 2.0
+    },
+    "PuYR71qjgJg": {
+     "impresiones": 80,
+     "ctr": 0.0
+    },
+    "Qw61wQbSyig": {
+     "impresiones": 59,
+     "ctr": 3.4
+    },
+    "TFZSf80R0VQ": {
+     "impresiones": 94,
+     "ctr": 1.1
+    },
+    "ZE2p97sJEKA": {
+     "impresiones": 86,
+     "ctr": 4.7
+    },
+    "Zc54W_Sv-Q8": {
+     "impresiones": 19,
+     "ctr": 0.0
+    },
+    "_PetKjE79G8": {
+     "impresiones": 111,
+     "ctr": 4.5
+    },
+    "cbEklBWx_vQ": {
+     "impresiones": 70,
+     "ctr": 4.3
+    },
+    "dur9hf9rKS4": {
+     "impresiones": 33,
+     "ctr": 3.0
+    },
+    "gOChR0Nl7QA": {
+     "impresiones": 172,
+     "ctr": 0.6
+    },
+    "i08jf5fvjVY": {
+     "impresiones": 136,
+     "ctr": 0.0
+    },
+    "itsloFzMQuo": {
+     "impresiones": 31,
+     "ctr": 3.2
+    },
+    "qU53r8jhH-8": {
+     "impresiones": 15,
+     "ctr": 0.0
+    },
+    "s1B0K0HENEc": {
+     "impresiones": 103,
+     "ctr": 1.0
+    },
+    "wTNMdLtFxzg": {
+     "impresiones": 61,
+     "ctr": 3.3
+    },
+    "zraKVHr6tLQ": {
+     "impresiones": 60,
+     "ctr": 3.3
+    },
+    "aUwCmL0YTn4": {
+     "impresiones": 37,
+     "ctr": 0.0
+    },
+    "mG5vapaN8ac": {
+     "impresiones": 10,
+     "ctr": 10.0
+    },
+    "E0dWxBF86DI": {
+     "impresiones": 20,
+     "ctr": 0.0
+    },
+    "WzmdYrQp6N8": {
+     "impresiones": 7,
+     "ctr": 0.0
+    },
+    "L2CxVu6w6Io": {
+     "impresiones": 23,
+     "ctr": 0.0
+    },
+    "3la4HME0T2Q": {
+     "impresiones": 3,
+     "ctr": 0.0
+    },
+    "qv4YU0ex3Ps": {
+     "impresiones": 1,
+     "ctr": 0.0
+    }
+   }
+  },
+  "senales": {
+   "pct_suscritos": 0.1,
+   "comentarios_por_mil": 0.0,
+   "pct_busqueda": 2.6,
+   "terminos": [
+    [
+     "plim plim",
+     20
+    ],
+    [
+     "cumbias instrumentales",
+     10
+    ],
+    [
+     "nacho y dagar",
+     5
+    ],
+    [
+     "fruti novelas",
+     4
+    ],
+    [
+     "vr 360",
+     4
+    ],
+    [
+     "mamaguevo mamaguevo cancion",
+     3
+    ],
+    [
+     "arta",
+     2
+    ],
+    [
+     "caballos de campo",
+     2
+    ],
+    [
+     "cachay",
+     2
+    ],
+    [
+     "chop suey",
+     2
+    ]
+   ],
+   "mediana_vistas": 1014,
+   "destacados": []
+  },
+  "retencion": {
+   "zraKVHr6tLQ": {
+    "duracion": 50,
+    "inicio": 1.489,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 11.8,
+    "caidas": [
+     {
+      "seg": 1.0,
+      "pierde_pct": 3.9
+     },
+     {
+      "seg": 5.0,
+      "pierde_pct": 3.7
+     },
+     {
+      "seg": 4.5,
+      "pierde_pct": 3.5
+     }
+    ],
+    "final_pct": 33.4,
+    "desliza_pct_por_punto": 0.57,
+    "vs_parecidos": 0.71,
+    "formula": "sin-formula (titulo)",
+    "fuga": "inicio",
+    "pct_visto": 83.26,
+    "vistas": 1933
+   },
+   "TFZSf80R0VQ": {
+    "duracion": 49,
+    "inicio": 1.245,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 9.8,
+    "caidas": [
+     {
+      "seg": 4.4,
+      "pierde_pct": 5.3
+     },
+     {
+      "seg": 4.9,
+      "pierde_pct": 5.0
+     },
+     {
+      "seg": 1.0,
+      "pierde_pct": 3.8
+     }
+    ],
+    "final_pct": 22.6,
+    "desliza_pct_por_punto": 0.72,
+    "vs_parecidos": 0.5,
+    "formula": "sin-formula (titulo)",
+    "fuga": "segunda frase",
+    "pct_visto": 59.84,
+    "vistas": 1726
+   },
+   "gOChR0Nl7QA": {
+    "duracion": 39,
+    "inicio": 1.466,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 16.1,
+    "caidas": [
+     {
+      "seg": 1.2,
+      "pierde_pct": 5.8
+     },
+     {
+      "seg": 4.3,
+      "pierde_pct": 3.9
+     },
+     {
+      "seg": 0.8,
+      "pierde_pct": 3.5
+     }
+    ],
+    "final_pct": 36.1,
+    "desliza_pct_por_punto": 0.51,
+    "vs_parecidos": 0.64,
+    "formula": "sin-formula (titulo)",
+    "fuga": "inicio",
+    "pct_visto": 77.42,
+    "vistas": 1639
+   },
+   "Mgpbx0XeQZ8": {
+    "duracion": 43,
+    "inicio": 1.552,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 11.8,
+    "caidas": [
+     {
+      "seg": 1.3,
+      "pierde_pct": 3.7
+     },
+     {
+      "seg": 4.7,
+      "pierde_pct": 2.8
+     },
+     {
+      "seg": 4.3,
+      "pierde_pct": 2.8
+     }
+    ],
+    "final_pct": 35.1,
+    "desliza_pct_por_punto": 0.56,
+    "vs_parecidos": 0.69,
+    "formula": "sin-formula (titulo)",
+    "fuga": "inicio",
+    "pct_visto": 86.37,
+    "vistas": 1624
+   },
+   "PuYR71qjgJg": {
+    "duracion": 49,
+    "inicio": 1.295,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 8.3,
+    "caidas": [
+     {
+      "seg": 4.4,
+      "pierde_pct": 4.1
+     },
+     {
+      "seg": 6.4,
+      "pierde_pct": 3.7
+     },
+     {
+      "seg": 1.0,
+      "pierde_pct": 3.0
+     }
+    ],
+    "final_pct": 22.7,
+    "desliza_pct_por_punto": 0.73,
+    "vs_parecidos": 0.56,
+    "formula": "a-ti (titulo)",
+    "fuga": "segunda frase",
+    "pct_visto": 61.919999999999995,
+    "vistas": 1307
+   },
+   "cbEklBWx_vQ": {
+    "duracion": 46,
+    "inicio": 1.297,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 10.3,
+    "caidas": [
+     {
+      "seg": 5.5,
+      "pierde_pct": 5.8
+     },
+     {
+      "seg": 5.1,
+      "pierde_pct": 5.0
+     },
+     {
+      "seg": 4.6,
+      "pierde_pct": 4.4
+     }
+    ],
+    "final_pct": 24.5,
+    "desliza_pct_por_punto": 0.69,
+    "vs_parecidos": 0.57,
+    "formula": "sin-formula (titulo)",
+    "fuga": "segunda frase",
+    "pct_visto": 61.260000000000005,
+    "vistas": 1295
+   },
+   "Qw61wQbSyig": {
+    "duracion": 33,
+    "inicio": 1.249,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 8.7,
+    "caidas": [
+     {
+      "seg": 4.6,
+      "pierde_pct": 6.4,
+      "se_decia": "escena 1: Tus campos están cinco metros por encima del río y, sin agua, tu cosecha se secará."
+     },
+     {
+      "seg": 4.3,
+      "pierde_pct": 5.8,
+      "se_decia": "escena 1: Tus campos están cinco metros por encima del río y, sin agua, tu cosecha se secará."
+     },
+     {
+      "seg": 5.3,
+      "pierde_pct": 4.7,
+      "se_decia": "escena 2: Enrolla una espiral en un eje largo e inclinado, mete la punta de abajo en el río y hazlo "
+     }
+    ],
+    "final_pct": 20.4,
+    "desliza_pct_por_punto": 0.78,
+    "vs_parecidos": 0.53,
+    "guion": "episodios/cut054.json",
+    "gancho": "Tus campos están cinco metros por encima del río y, sin agua, tu cosecha se secará.",
+    "formula": "a-ti",
+    "fuga": "segunda frase",
+    "pct_visto": 52.71,
+    "vistas": 1241
+   },
+   "IrpzWaOroaE": {
+    "duracion": 35,
+    "inicio": 1.196,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 5.5,
+    "caidas": [
+     {
+      "seg": 7.0,
+      "pierde_pct": 4.8,
+      "se_decia": "escena 2: Primero, un muelle de acero se aplasta, y la rueda sube sin levantar todo el coche."
+     },
+     {
+      "seg": 4.5,
+      "pierde_pct": 4.7,
+      "se_decia": "escena 1: Tu coche pisa un bache y, sin nada más, botaría arriba y abajo cuatro o cinco veces."
+     },
+     {
+      "seg": 4.2,
+      "pierde_pct": 4.6,
+      "se_decia": "escena 1: Tu coche pisa un bache y, sin nada más, botaría arriba y abajo cuatro o cinco veces."
+     }
+    ],
+    "final_pct": 17.3,
+    "desliza_pct_por_punto": 0.84,
+    "vs_parecidos": 0.49,
+    "guion": "episodios/cut041.json",
+    "gancho": "Tu coche pisa un bache y, sin nada más, botaría arriba y abajo cuatro o cinco veces.",
+    "formula": "a-ti",
+    "fuga": "segunda frase",
+    "pct_visto": 48.84,
+    "vistas": 1211
+   },
+   "s1B0K0HENEc": {
+    "duracion": 35,
+    "inicio": 1.886,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 6.0,
+    "caidas": [
+     {
+      "seg": 4.5,
+      "pierde_pct": 2.7,
+      "se_decia": "escena 1: Un avión de setenta toneladas golpea la pista a doscientos cincuenta kilómetros por hora, "
+     },
+     {
+      "seg": 4.9,
+      "pierde_pct": 2.4,
+      "se_decia": "escena 1: Un avión de setenta toneladas golpea la pista a doscientos cincuenta kilómetros por hora, "
+     },
+     {
+      "seg": 6.0,
+      "pierde_pct": 2.1,
+      "se_decia": "escena 2: Antes de aterrizar, un actuador hidráulico saca cada pata de su hueco."
+     }
+    ],
+    "final_pct": 47.3,
+    "desliza_pct_por_punto": 0.51,
+    "vs_parecidos": 0.61,
+    "guion": "episodios/cut051.json",
+    "gancho": "Un avión de setenta toneladas golpea la pista a doscientos cincuenta kilómetros por hora, sobre solo tres patas.",
+    "formula": "sin-formula",
+    "fuga": "segunda frase",
+    "pct_visto": 119.11,
+    "vistas": 1116
+   },
+   "ZE2p97sJEKA": {
+    "duracion": 35,
+    "inicio": 1.302,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 7.9,
+    "caidas": [
+     {
+      "seg": 33.9,
+      "pierde_pct": 11.2,
+      "se_decia": "escena 7: Acabas de construir un freno de disco, y en 1953 ayudó a Jaguar a ganar Le Mans frenando m"
+     },
+     {
+      "seg": 5.2,
+      "pierde_pct": 4.8,
+      "se_decia": "escena 1: Pisas el freno a cien por hora, y tu coche tiene que perder toda esa velocidad en tres seg"
+     },
+     {
+      "seg": 4.5,
+      "pierde_pct": 4.5,
+      "se_decia": "escena 1: Pisas el freno a cien por hora, y tu coche tiene que perder toda esa velocidad en tres seg"
+     }
+    ],
+    "final_pct": 11.1,
+    "desliza_pct_por_punto": 0.89,
+    "vs_parecidos": 0.54,
+    "guion": "episodios/cut047.json",
+    "gancho": "Pisas el freno a cien por hora, y tu coche tiene que perder toda esa velocidad en tres segundos.",
+    "formula": "dato",
+    "fuga": "final",
+    "pct_visto": 60.07,
+    "vistas": 1085
+   },
+   "HMWIZVOBkiM": {
+    "duracion": 36,
+    "inicio": 1.504,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 6.6,
+    "caidas": [
+     {
+      "seg": 4.3,
+      "pierde_pct": 3.6,
+      "se_decia": "escena 1: Tu tren de mil toneladas no tiene volante, y aun así debe cambiar de vía sin pararse."
+     },
+     {
+      "seg": 6.1,
+      "pierde_pct": 2.5,
+      "se_decia": "escena 2: Dos cuchillas de acero afiladas, las agujas, se deslizan unos doce centímetros y se pegan "
+     },
+     {
+      "seg": 1.1,
+      "pierde_pct": 2.4,
+      "se_decia": "escena 1: Tu tren de mil toneladas no tiene volante, y aun así debe cambiar de vía sin pararse."
+     }
+    ],
+    "final_pct": 35.2,
+    "desliza_pct_por_punto": 0.64,
+    "vs_parecidos": 0.61,
+    "guion": "episodios/cut043.json",
+    "gancho": "Tu tren de mil toneladas no tiene volante, y aun así debe cambiar de vía sin pararse.",
+    "formula": "a-ti",
+    "fuga": "segunda frase",
+    "pct_visto": 85.43,
+    "vistas": 1055
+   },
+   "wTNMdLtFxzg": {
+    "duracion": 38,
+    "inicio": 1.349,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 12.5,
+    "caidas": [
+     {
+      "seg": 4.6,
+      "pierde_pct": 5.3,
+      "se_decia": "escena 1: Bajo el ala de un avión, unos álabes de metal giran en un gas más caliente que el que los "
+     },
+     {
+      "seg": 4.9,
+      "pierde_pct": 4.7,
+      "se_decia": "escena 1: Bajo el ala de un avión, unos álabes de metal giran en un gas más caliente que el que los "
+     },
+     {
+      "seg": 5.3,
+      "pierde_pct": 3.8,
+      "se_decia": "escena 1: Bajo el ala de un avión, unos álabes de metal giran en un gas más caliente que el que los "
+     }
+    ],
+    "final_pct": 25.6,
+    "desliza_pct_por_punto": 0.67,
+    "vs_parecidos": 0.58,
+    "guion": "episodios/cut053.json",
+    "gancho": "Bajo el ala de un avión, unos álabes de metal giran en un gas más caliente que el que los fundiría.",
+    "formula": "sin-formula",
+    "fuga": "segunda frase",
+    "pct_visto": 63.36999999999999,
+    "vistas": 1044
+   },
+   "dur9hf9rKS4": {
+    "duracion": 38,
+    "inicio": 1.206,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 3.5,
+    "caidas": [
+     {
+      "seg": 5.3,
+      "pierde_pct": 6.4,
+      "se_decia": "escena 1: Al cambiar de sentido, tu neumático de fuera recorre casi cinco metros más que el de dentr"
+     },
+     {
+      "seg": 5.7,
+      "pierde_pct": 5.0,
+      "se_decia": "escena 1: Al cambiar de sentido, tu neumático de fuera recorre casi cinco metros más que el de dentr"
+     },
+     {
+      "seg": 4.6,
+      "pierde_pct": 4.5,
+      "se_decia": "escena 1: Al cambiar de sentido, tu neumático de fuera recorre casi cinco metros más que el de dentr"
+     }
+    ],
+    "final_pct": 17.4,
+    "desliza_pct_por_punto": 0.86,
+    "vs_parecidos": 0.54,
+    "guion": "episodios/cut045.json",
+    "gancho": "Al cambiar de sentido, tu neumático de fuera recorre casi cinco metros más que el de dentro, con un solo motor.",
+    "formula": "a-ti",
+    "fuga": "segunda frase",
+    "pct_visto": 48.51,
+    "vistas": 1014
+   },
+   "C7P8V5go_gM": {
+    "duracion": 48,
+    "inicio": 1.318,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 8.4,
+    "caidas": [
+     {
+      "seg": 1.0,
+      "pierde_pct": 4.3
+     },
+     {
+      "seg": 6.2,
+      "pierde_pct": 3.6
+     },
+     {
+      "seg": 5.3,
+      "pierde_pct": 3.6
+     }
+    ],
+    "final_pct": 26.5,
+    "desliza_pct_por_punto": 0.69,
+    "vs_parecidos": 0.57,
+    "formula": "sin-formula (titulo)",
+    "fuga": "inicio",
+    "pct_visto": 67.81,
+    "vistas": 993
+   },
+   "itsloFzMQuo": {
+    "duracion": 53,
+    "inicio": 1.199,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 6.5,
+    "caidas": [
+     {
+      "seg": 5.3,
+      "pierde_pct": 7.7
+     },
+     {
+      "seg": 5.8,
+      "pierde_pct": 6.1
+     },
+     {
+      "seg": 4.8,
+      "pierde_pct": 5.4
+     }
+    ],
+    "final_pct": 14.7,
+    "desliza_pct_por_punto": 0.83,
+    "vs_parecidos": 0.49,
+    "formula": "sin-formula (titulo)",
+    "fuga": "segunda frase",
+    "pct_visto": 52.11,
+    "vistas": 943
+   },
+   "i08jf5fvjVY": {
+    "duracion": 39,
+    "inicio": 1.353,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 7.9,
+    "caidas": [
+     {
+      "seg": 5.1,
+      "pierde_pct": 3.8,
+      "se_decia": "escena 1: Un casco de acero de siete mil toneladas flota como un barco, y en un minuto puede desapar"
+     },
+     {
+      "seg": 7.8,
+      "pierde_pct": 3.5,
+      "se_decia": "escena 2: Arriba se abren unas válvulas, y el océano entra en grandes tanques de lastre a lo largo d"
+     },
+     {
+      "seg": 5.5,
+      "pierde_pct": 3.5,
+      "se_decia": "escena 1: Un casco de acero de siete mil toneladas flota como un barco, y en un minuto puede desapar"
+     }
+    ],
+    "final_pct": 23.9,
+    "desliza_pct_por_punto": 0.73,
+    "vs_parecidos": 0.58,
+    "guion": "episodios/cut049.json",
+    "gancho": "Un casco de acero de siete mil toneladas flota como un barco, y en un minuto puede desaparecer bajo las olas.",
+    "formula": "dato",
+    "fuga": "segunda frase",
+    "pct_visto": 64.41,
+    "vistas": 598
+   },
+   "_PetKjE79G8": {
+    "duracion": 43,
+    "inicio": 1.368,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 4.9,
+    "caidas": [
+     {
+      "seg": 5.2,
+      "pierde_pct": 7.6,
+      "se_decia": "escena 1: El motor de un coche convierte pequeñas explosiones en movimiento, miles de veces por minu"
+     },
+     {
+      "seg": 4.7,
+      "pierde_pct": 4.4,
+      "se_decia": "escena 1: El motor de un coche convierte pequeñas explosiones en movimiento, miles de veces por minu"
+     },
+     {
+      "seg": 5.6,
+      "pierde_pct": 3.8,
+      "se_decia": "escena 1: El motor de un coche convierte pequeñas explosiones en movimiento, miles de veces por minu"
+     }
+    ],
+    "final_pct": 28.2,
+    "desliza_pct_por_punto": 0.72,
+    "vs_parecidos": 0.64,
+    "guion": "episodios/cut039.json",
+    "gancho": "El motor de un coche convierte pequeñas explosiones en movimiento, miles de veces por minuto.",
+    "formula": "sin-formula",
+    "fuga": "segunda frase",
+    "pct_visto": 63.7,
+    "vistas": 653
+   }
   }
  },
  "ROBLOX": {
   "canal_id": "UC8OTRR9qpOneJ6ztlU7_MnQ",
   "suscriptores": "29",
   "videos": {
+   "sG635up_axs": {
+    "titulo": "This House Shouldn't Walk (But It Does) 🏠",
+    "publicado": "2026-12-30T06:18:12Z",
+    "privacidad": "private",
+    "programado": "2027-01-04T16:00:00Z",
+    "duracion": "PT1M39S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
+   "Mz22W2u-UXM": {
+    "titulo": "These Footprints Shouldn't Exist Yet (But They Do) 👣",
+    "publicado": "2026-12-30T06:13:26Z",
+    "privacidad": "private",
+    "programado": "2026-12-31T16:01:00Z",
+    "duracion": "PT1M42S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
+   "iiTXr03F_Fo": {
+    "titulo": "Nobody Would Stand Next To Me 🎹",
+    "publicado": "2026-12-30T03:47:00Z",
+    "privacidad": "private",
+    "programado": "2027-01-02T16:00:00Z",
+    "duracion": "PT2M4S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
+   "5vVAfBqrw4g": {
+    "titulo": "Something Huge Is Knocking On Our Gate 🚪",
+    "publicado": "2026-12-30T03:46:53Z",
+    "privacidad": "private",
+    "programado": "2026-12-30T16:00:00Z",
+    "duracion": "PT57S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
+   "uvsVXWzJlAk": {
+    "titulo": "The Sun Is Hiding Under My Bed ☀️",
+    "publicado": "2026-12-30T03:46:47Z",
+    "privacidad": "private",
+    "programado": "2027-01-05T16:00:00Z",
+    "duracion": "PT55S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
+   "jD5w4mcI0_U": {
+    "titulo": "These Footprints Shouldn't Exist Yet (But They Do) 👣",
+    "publicado": "2026-12-30T03:46:37Z",
+    "privacidad": "private",
+    "programado": null,
+    "duracion": "PT1M42S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
+   "RvWSQngLCw8": {
+    "titulo": "My Cloud Only Rains On Me 🌧️",
+    "publicado": "2026-12-30T03:46:18Z",
+    "privacidad": "private",
+    "programado": "2027-01-03T16:00:00Z",
+    "duracion": "PT56S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
+   "UGnUexsRW9Y": {
+    "titulo": "My Yawn Beat a Giant 🥱",
+    "publicado": "2026-12-30T03:46:16Z",
+    "privacidad": "private",
+    "programado": "2027-01-01T16:00:00Z",
+    "duracion": "PT55S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
    "jc-IjUmb2z0": {
     "titulo": "You Float When Your Person Walks In 🎈",
     "publicado": "2026-12-29T16:01:19Z",
@@ -22027,7 +26067,7 @@
     "privacidad": "public",
     "programado": null,
     "duracion": "PT1M35S",
-    "vistas_publicas": 1445,
+    "vistas_publicas": 1447,
     "likes_publicos": 23,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -22070,6 +26110,34 @@
     "programado": null,
     "duracion": "PT1M40S",
     "vistas_publicas": 17,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
+   "XEYVOrAtBvg": {
+    "titulo": "Never Win at This Carnival 🎪",
+    "publicado": "2026-12-23T01:28:08Z",
+    "privacidad": "private",
+    "programado": null,
+    "duracion": "PT2M4S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
+   "kjxhnxkwq2E": {
+    "titulo": "Every \"I'm Fine\" Makes You One Inch Shorter 📏",
+    "publicado": "2026-12-23T01:27:55Z",
+    "privacidad": "private",
+    "programado": null,
+    "duracion": "PT2M3S",
+    "vistas_publicas": 0,
     "likes_publicos": 0,
     "comentarios_publicos": 0,
     "restringido_edad": false,
@@ -22161,6 +26229,20 @@
     "rechazo": null,
     "bloqueo_region": null
    },
+   "uf8SGmVx6gM": {
+    "titulo": "Your Hands Glow When You Find Your Person ✨",
+    "publicado": "2026-12-17T01:35:36Z",
+    "privacidad": "private",
+    "programado": null,
+    "duracion": "PT1M39S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
    "PxfhNlsXuhY": {
     "titulo": "11 Boats Went Out. 12 Came Back 🌊",
     "publicado": "2026-12-16T18:21:45Z",
@@ -22174,18 +26256,931 @@
     "estado_subida": "processed",
     "rechazo": null,
     "bloqueo_region": null
+   },
+   "xdjZx234Rco": {
+    "titulo": "Your Shadow Shows the Hero You'll Become 🐈‍⬛",
+    "publicado": "2026-12-16T18:20:13Z",
+    "privacidad": "private",
+    "programado": null,
+    "duracion": "PT1M30S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
+   "zfactTdroWs": {
+    "titulo": "Your Candle Shows Who Would Miss You 🕯️",
+    "publicado": "2026-12-16T18:18:41Z",
+    "privacidad": "private",
+    "programado": null,
+    "duracion": "PT1M32S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
+   "KSsz1kWlSxg": {
+    "titulo": "The Volcano Sneezes Once a Year 🌋",
+    "publicado": "2026-12-16T18:17:15Z",
+    "privacidad": "private",
+    "programado": null,
+    "duracion": "PT2M26S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
+   "Y9U7HZWpE1s": {
+    "titulo": "Every Kid Gets a Dragon Egg. Mine Was a Rock 🐉",
+    "publicado": "2026-12-16T18:14:13Z",
+    "privacidad": "private",
+    "programado": null,
+    "duracion": "PT1M36S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
+   "uyM9Xn20b1w": {
+    "titulo": "My Star Was the Dimmest on the Ship ⭐",
+    "publicado": "2026-12-16T18:12:03Z",
+    "privacidad": "private",
+    "programado": null,
+    "duracion": "PT1M32S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
+   "uyK9qQtw25A": {
+    "titulo": "Your Hands Glow When You Find Your Person ✨",
+    "publicado": "2026-12-16T18:09:44Z",
+    "privacidad": "private",
+    "programado": null,
+    "duracion": "PT1M31S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
    }
   },
-  "analitica": {},
-  "publico": true,
+  "analitica": {
+   "por_video": [
+    {
+     "video": "nlIWEu4NxQE",
+     "views": 2130,
+     "estimatedMinutesWatched": 1550,
+     "averageViewDuration": 65,
+     "averageViewPercentage": 66.1,
+     "likes": 43,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 3
+    },
+    {
+     "video": "82ZE2vlBaqw",
+     "views": 1786,
+     "estimatedMinutesWatched": 1553,
+     "averageViewDuration": 85,
+     "averageViewPercentage": 90.01,
+     "likes": 37,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 4
+    },
+    {
+     "video": "cQUHuEZ_KhM",
+     "views": 1459,
+     "estimatedMinutesWatched": 835,
+     "averageViewDuration": 52,
+     "averageViewPercentage": 55.59,
+     "likes": 23,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 4
+    },
+    {
+     "video": "y-ltKHk7HNA",
+     "views": 1424,
+     "estimatedMinutesWatched": 1413,
+     "averageViewDuration": 87,
+     "averageViewPercentage": 58.03,
+     "likes": 33,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 3
+    },
+    {
+     "video": "9bP5IWoOH98",
+     "views": 1395,
+     "estimatedMinutesWatched": 840,
+     "averageViewDuration": 55,
+     "averageViewPercentage": 55.230000000000004,
+     "likes": 32,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 2
+    },
+    {
+     "video": "WsqIHfu34EY",
+     "views": 1328,
+     "estimatedMinutesWatched": 911,
+     "averageViewDuration": 59,
+     "averageViewPercentage": 60.97,
+     "likes": 50,
+     "comments": 1,
+     "shares": 0,
+     "subscribersGained": 7
+    },
+    {
+     "video": "qh9cpjc88Bk",
+     "views": 1314,
+     "estimatedMinutesWatched": 969,
+     "averageViewDuration": 65,
+     "averageViewPercentage": 66.31,
+     "likes": 29,
+     "comments": 2,
+     "shares": 0,
+     "subscribersGained": 5
+    },
+    {
+     "video": "PxfhNlsXuhY",
+     "views": 1141,
+     "estimatedMinutesWatched": 529,
+     "averageViewDuration": 42,
+     "averageViewPercentage": 49.62,
+     "likes": 10,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 3
+    },
+    {
+     "video": "U7Z2_O7-UZY",
+     "views": 416,
+     "estimatedMinutesWatched": 661,
+     "averageViewDuration": 103,
+     "averageViewPercentage": 105.69,
+     "likes": 13,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "T8Wp5D_-U0w",
+     "views": 16,
+     "estimatedMinutesWatched": 15,
+     "averageViewDuration": 145,
+     "averageViewPercentage": 145.17,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    },
+    {
+     "video": "3iS1GjXhIgk",
+     "views": 4,
+     "estimatedMinutesWatched": 0,
+     "averageViewDuration": 18,
+     "averageViewPercentage": 19.14,
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "subscribersGained": 0
+    }
+   ],
+   "por_video_enganchados": [
+    {
+     "video": "nlIWEu4NxQE",
+     "views": 2130,
+     "engagedViews": 1300
+    },
+    {
+     "video": "82ZE2vlBaqw",
+     "views": 1786,
+     "engagedViews": 991
+    },
+    {
+     "video": "cQUHuEZ_KhM",
+     "views": 1459,
+     "engagedViews": 828
+    },
+    {
+     "video": "y-ltKHk7HNA",
+     "views": 1424,
+     "engagedViews": 850
+    },
+    {
+     "video": "9bP5IWoOH98",
+     "views": 1395,
+     "engagedViews": 727
+    },
+    {
+     "video": "WsqIHfu34EY",
+     "views": 1328,
+     "engagedViews": 789
+    },
+    {
+     "video": "qh9cpjc88Bk",
+     "views": 1314,
+     "engagedViews": 722
+    },
+    {
+     "video": "PxfhNlsXuhY",
+     "views": 1141,
+     "engagedViews": 635
+    },
+    {
+     "video": "U7Z2_O7-UZY",
+     "views": 416,
+     "engagedViews": 242
+    },
+    {
+     "video": "T8Wp5D_-U0w",
+     "views": 16,
+     "engagedViews": 6
+    },
+    {
+     "video": "3iS1GjXhIgk",
+     "views": 4,
+     "engagedViews": 2
+    }
+   ],
+   "por_dia": [
+    {
+     "day": "2026-11-01",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-02",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-03",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-04",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-05",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-06",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-07",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-08",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-09",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-10",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-11",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-12",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-13",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-14",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-15",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-16",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-17",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-18",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-19",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-20",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-21",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-22",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-23",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-24",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-25",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-26",
+     "views": 61,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 2
+    },
+    {
+     "day": "2026-11-27",
+     "views": 7,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-28",
+     "views": 31,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 1
+    },
+    {
+     "day": "2026-11-29",
+     "views": 13,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-30",
+     "views": 18,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-01",
+     "views": 166,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 6
+    },
+    {
+     "day": "2026-12-02",
+     "views": 125,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 5
+    },
+    {
+     "day": "2026-12-03",
+     "views": 196,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 8
+    },
+    {
+     "day": "2026-12-04",
+     "views": 210,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 9
+    },
+    {
+     "day": "2026-12-05",
+     "views": 368,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 16
+    },
+    {
+     "day": "2026-12-06",
+     "views": 101,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 4
+    },
+    {
+     "day": "2026-12-07",
+     "views": 2,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-08",
+     "views": 1,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-09",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-10",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-11",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-12",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-13",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-14",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-15",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-16",
+     "views": 185,
+     "subscribersGained": 1,
+     "estimatedMinutesWatched": 94
+    },
+    {
+     "day": "2026-12-17",
+     "views": 2054,
+     "subscribersGained": 3,
+     "estimatedMinutesWatched": 1600
+    },
+    {
+     "day": "2026-12-18",
+     "views": 318,
+     "subscribersGained": 3,
+     "estimatedMinutesWatched": 244
+    },
+    {
+     "day": "2026-12-19",
+     "views": 1120,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 660
+    },
+    {
+     "day": "2026-12-20",
+     "views": 1417,
+     "subscribersGained": 6,
+     "estimatedMinutesWatched": 1052
+    },
+    {
+     "day": "2026-12-21",
+     "views": 443,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 319
+    },
+    {
+     "day": "2026-12-22",
+     "views": 1467,
+     "subscribersGained": 9,
+     "estimatedMinutesWatched": 1342
+    },
+    {
+     "day": "2026-12-23",
+     "views": 22,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 11
+    },
+    {
+     "day": "2026-12-24",
+     "views": 1722,
+     "subscribersGained": 4,
+     "estimatedMinutesWatched": 1508
+    },
+    {
+     "day": "2026-12-25",
+     "views": 2181,
+     "subscribersGained": 3,
+     "estimatedMinutesWatched": 1583
+    },
+    {
+     "day": "2026-12-26",
+     "views": 1469,
+     "subscribersGained": 4,
+     "estimatedMinutesWatched": 854
+    },
+    {
+     "day": "2026-12-27",
+     "views": 15,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 9
+    }
+   ],
+   "edad_genero": [
+    {
+     "ageGroup": "age13-17",
+     "gender": "female",
+     "viewerPercentage": 11.4
+    },
+    {
+     "ageGroup": "age13-17",
+     "gender": "male",
+     "viewerPercentage": 12
+    },
+    {
+     "ageGroup": "age18-24",
+     "gender": "female",
+     "viewerPercentage": 3.6
+    },
+    {
+     "ageGroup": "age18-24",
+     "gender": "male",
+     "viewerPercentage": 4
+    },
+    {
+     "ageGroup": "age25-34",
+     "gender": "female",
+     "viewerPercentage": 15.5
+    },
+    {
+     "ageGroup": "age25-34",
+     "gender": "male",
+     "viewerPercentage": 11.5
+    },
+    {
+     "ageGroup": "age35-44",
+     "gender": "female",
+     "viewerPercentage": 18.7
+    },
+    {
+     "ageGroup": "age35-44",
+     "gender": "male",
+     "viewerPercentage": 12.1
+    },
+    {
+     "ageGroup": "age45-54",
+     "gender": "female",
+     "viewerPercentage": 4.8
+    },
+    {
+     "ageGroup": "age45-54",
+     "gender": "male",
+     "viewerPercentage": 5.5
+    },
+    {
+     "ageGroup": "age55-64",
+     "gender": "female",
+     "viewerPercentage": 0.4
+    },
+    {
+     "ageGroup": "age55-64",
+     "gender": "male",
+     "viewerPercentage": 0.5
+    }
+   ],
+   "paises": [
+    {
+     "country": "US",
+     "views": 8097
+    },
+    {
+     "country": "GB",
+     "views": 494
+    },
+    {
+     "country": "IN",
+     "views": 480
+    },
+    {
+     "country": "ZA",
+     "views": 388
+    },
+    {
+     "country": "PH",
+     "views": 383
+    },
+    {
+     "country": "KE",
+     "views": 209
+    },
+    {
+     "country": "NG",
+     "views": 176
+    },
+    {
+     "country": "CA",
+     "views": 77
+    },
+    {
+     "country": "DE",
+     "views": 68
+    },
+    {
+     "country": "AU",
+     "views": 63
+    },
+    {
+     "country": "GH",
+     "views": 38
+    },
+    {
+     "country": "JM",
+     "views": 33
+    },
+    {
+     "country": "MY",
+     "views": 29
+    },
+    {
+     "country": "AE",
+     "views": 23
+    },
+    {
+     "country": "NZ",
+     "views": 23
+    }
+   ],
+   "origen_trafico": [
+    {
+     "insightTrafficSourceType": "SHORTS",
+     "views": 13220
+    },
+    {
+     "insightTrafficSourceType": "YT_SEARCH",
+     "views": 403
+    },
+    {
+     "insightTrafficSourceType": "YT_OTHER_PAGE",
+     "views": 39
+    },
+    {
+     "insightTrafficSourceType": "YT_CHANNEL",
+     "views": 31
+    },
+    {
+     "insightTrafficSourceType": "SUBSCRIBER",
+     "views": 2
+    },
+    {
+     "insightTrafficSourceType": "NO_LINK_OTHER",
+     "views": 1
+    },
+    {
+     "insightTrafficSourceType": "EXT_URL",
+     "views": 1
+    },
+    {
+     "insightTrafficSourceType": "PLAYLIST",
+     "views": 1
+    }
+   ],
+   "suscritos_o_no": [
+    {
+     "subscribedStatus": "UNSUBSCRIBED",
+     "views": 13695,
+     "averageViewPercentage": 64.97
+    },
+    {
+     "subscribedStatus": "SUBSCRIBED",
+     "views": 3,
+     "averageViewPercentage": 64.26
+    }
+   ],
+   "terminos_busqueda": [
+    {
+     "insightTrafficSourceDetail": "the heroes shadow full story",
+     "views": 10
+    },
+    {
+     "insightTrafficSourceDetail": "ai chihuahua",
+     "views": 4
+    },
+    {
+     "insightTrafficSourceDetail": "bad english",
+     "views": 4
+    },
+    {
+     "insightTrafficSourceDetail": "crunchy squishy",
+     "views": 4
+    },
+    {
+     "insightTrafficSourceDetail": "garden tower defense",
+     "views": 4
+    },
+    {
+     "insightTrafficSourceDetail": "i treated you bad michael jackson",
+     "views": 4
+    },
+    {
+     "insightTrafficSourceDetail": "music work",
+     "views": 4
+    },
+    {
+     "insightTrafficSourceDetail": "pee",
+     "views": 4
+    },
+    {
+     "insightTrafficSourceDetail": "primate",
+     "views": 4
+    },
+    {
+     "insightTrafficSourceDetail": "romanus song",
+     "views": 4
+    },
+    {
+     "insightTrafficSourceDetail": "salish matter",
+     "views": 4
+    },
+    {
+     "insightTrafficSourceDetail": "scary videos",
+     "views": 4
+    },
+    {
+     "insightTrafficSourceDetail": "shadow stud",
+     "views": 4
+    },
+    {
+     "insightTrafficSourceDetail": "shorts",
+     "views": 4
+    },
+    {
+     "insightTrafficSourceDetail": "soccer highlights",
+     "views": 4
+    }
+   ],
+   "trafico_por_video": {
+    "nlIWEu4NxQE": {
+     "NO_LINK_OTHER": 0,
+     "YT_CHANNEL": 5,
+     "YT_SEARCH": 60,
+     "YT_OTHER_PAGE": 17,
+     "SHORTS": 2048
+    },
+    "82ZE2vlBaqw": {
+     "NO_LINK_OTHER": 0,
+     "YT_CHANNEL": 3,
+     "YT_SEARCH": 50,
+     "YT_OTHER_PAGE": 9,
+     "SHORTS": 1724
+    },
+    "cQUHuEZ_KhM": {
+     "NO_LINK_OTHER": 0,
+     "SUBSCRIBER": 1,
+     "YT_CHANNEL": 1,
+     "YT_SEARCH": 28,
+     "YT_OTHER_PAGE": 1,
+     "SHORTS": 1414
+    },
+    "y-ltKHk7HNA": {
+     "NO_LINK_OTHER": 0,
+     "YT_CHANNEL": 2,
+     "YT_SEARCH": 51,
+     "YT_OTHER_PAGE": 3,
+     "EXT_URL": 1,
+     "SHORTS": 1367
+    },
+    "9bP5IWoOH98": {
+     "NO_LINK_OTHER": 0,
+     "YT_CHANNEL": 1,
+     "YT_SEARCH": 38,
+     "YT_OTHER_PAGE": 2,
+     "SHORTS": 1354
+    },
+    "WsqIHfu34EY": {
+     "NO_LINK_OTHER": 1,
+     "YT_CHANNEL": 4,
+     "YT_SEARCH": 47,
+     "EXT_URL": 0,
+     "PLAYLIST": 1,
+     "SHORTS": 1275
+    },
+    "qh9cpjc88Bk": {
+     "NO_LINK_OTHER": 0,
+     "SUBSCRIBER": 1,
+     "YT_CHANNEL": 3,
+     "YT_SEARCH": 38,
+     "YT_OTHER_PAGE": 4,
+     "SHORTS": 1268
+    },
+    "PxfhNlsXuhY": {
+     "NO_LINK_OTHER": 0,
+     "YT_SEARCH": 29,
+     "YT_OTHER_PAGE": 1,
+     "SHORTS": 1111
+    },
+    "U7Z2_O7-UZY": {
+     "NO_LINK_OTHER": 0,
+     "YT_CHANNEL": 3,
+     "YT_SEARCH": 29,
+     "YT_OTHER_PAGE": 1,
+     "SHORTS": 383
+    },
+    "T8Wp5D_-U0w": {
+     "YT_CHANNEL": 5,
+     "YT_SEARCH": 1,
+     "SHORTS": 10
+    }
+   }
+  },
   "comentarios_nuevos": [
    {
     "video": "jc-IjUmb2z0",
-    "autor": "@MonteGetBait",
-    "texto": "P😊",
-    "likes": 0,
-    "fecha": "2026-12-29T17:00:18Z",
-    "respuestas": 0
+    "error": "<HttpError 400 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&videoId=jc-IjUmb2z0&maxResults=100&order=time&tex"
+   },
+   {
+    "video": "WsqIHfu34EY",
+    "error": "<HttpError 400 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&videoId=WsqIHfu34EY&maxResults=100&order=time&tex"
    }
   ],
   "comentarios_resumen": {
@@ -22197,7 +27192,849 @@
      "texto": "P😊"
     }
    ]
+  },
+  "alcance": {
+   "dias": 7,
+   "desde": "2026-12-22",
+   "por_video": {
+    "3iS1GjXhIgk": {
+     "impresiones": 39,
+     "ctr": 0.0
+    },
+    "82ZE2vlBaqw": {
+     "impresiones": 80,
+     "ctr": 1.2
+    },
+    "9bP5IWoOH98": {
+     "impresiones": 38,
+     "ctr": 0.0
+    },
+    "PxfhNlsXuhY": {
+     "impresiones": 25,
+     "ctr": 0.0
+    },
+    "T8Wp5D_-U0w": {
+     "impresiones": 44,
+     "ctr": 2.3
+    },
+    "U7Z2_O7-UZY": {
+     "impresiones": 90,
+     "ctr": 1.1
+    },
+    "WKcZ_W5Q8HU": {
+     "impresiones": 9,
+     "ctr": 0.0
+    },
+    "WsqIHfu34EY": {
+     "impresiones": 128,
+     "ctr": 1.6
+    },
+    "cQUHuEZ_KhM": {
+     "impresiones": 52,
+     "ctr": 1.9
+    },
+    "nlIWEu4NxQE": {
+     "impresiones": 54,
+     "ctr": 3.7
+    },
+    "qh9cpjc88Bk": {
+     "impresiones": 69,
+     "ctr": 0.0
+    },
+    "y-ltKHk7HNA": {
+     "impresiones": 42,
+     "ctr": 2.4
+    },
+    "XEYVOrAtBvg": {
+     "impresiones": 27,
+     "ctr": 0.0
+    },
+    "kjxhnxkwq2E": {
+     "impresiones": 27,
+     "ctr": 0.0
+    },
+    "uf8SGmVx6gM": {
+     "impresiones": 3,
+     "ctr": 0.0
+    },
+    "GKcAUaJ1lns": {
+     "impresiones": 7,
+     "ctr": 0.0
+    },
+    "SWy1_jXMbB4": {
+     "impresiones": 7,
+     "ctr": 0.0
+    },
+    "ao1a37LFsJQ": {
+     "impresiones": 5,
+     "ctr": 0.0
+    },
+    "hR78EaifKWc": {
+     "impresiones": 6,
+     "ctr": 0.0
+    }
+   }
+  },
+  "senales": {
+   "pct_suscritos": 0.0,
+   "comentarios_por_mil": 0.2,
+   "pct_busqueda": 2.9,
+   "terminos": [
+    [
+     "the heroes shadow full story",
+     10
+    ],
+    [
+     "ai chihuahua",
+     4
+    ],
+    [
+     "bad english",
+     4
+    ],
+    [
+     "crunchy squishy",
+     4
+    ],
+    [
+     "garden tower defense",
+     4
+    ],
+    [
+     "i treated you bad michael jackson",
+     4
+    ],
+    [
+     "music work",
+     4
+    ],
+    [
+     "pee",
+     4
+    ],
+    [
+     "primate",
+     4
+    ],
+    [
+     "romanus song",
+     4
+    ]
+   ],
+   "mediana_vistas": 1328,
+   "destacados": []
+  },
+  "retencion": {
+   "nlIWEu4NxQE": {
+    "duracion": 99,
+    "inicio": 1.35,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 10.0,
+    "caidas": [
+     {
+      "seg": 1.0,
+      "pierde_pct": 6.4
+     },
+     {
+      "seg": 5.0,
+      "pierde_pct": 6.0
+     },
+     {
+      "seg": 5.9,
+      "pierde_pct": 4.0
+     }
+    ],
+    "final_pct": 34.8,
+    "desliza_pct_por_punto": 0.56,
+    "vs_parecidos": 0.73,
+    "formula": "dato (titulo)",
+    "fuga": "inicio",
+    "pct_visto": 66.1,
+    "vistas": 2130
+   },
+   "82ZE2vlBaqw": {
+    "duracion": 95,
+    "inicio": 1.593,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 11.8,
+    "caidas": [
+     {
+      "seg": 1.0,
+      "pierde_pct": 7.4
+     },
+     {
+      "seg": 5.7,
+      "pierde_pct": 4.4
+     },
+     {
+      "seg": 1.9,
+      "pierde_pct": 4.4
+     }
+    ],
+    "final_pct": 43.3,
+    "desliza_pct_por_punto": 0.44,
+    "vs_parecidos": 0.8,
+    "formula": "sin-formula (titulo)",
+    "fuga": "inicio",
+    "pct_visto": 90.01,
+    "vistas": 1786
+   },
+   "cQUHuEZ_KhM": {
+    "duracion": 95,
+    "inicio": 1.309,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 9.8,
+    "caidas": [
+     {
+      "seg": 1.0,
+      "pierde_pct": 6.0
+     },
+     {
+      "seg": 5.7,
+      "pierde_pct": 5.1
+     },
+     {
+      "seg": 4.8,
+      "pierde_pct": 4.5
+     }
+    ],
+    "final_pct": 28.9,
+    "desliza_pct_por_punto": 0.62,
+    "vs_parecidos": 0.67,
+    "formula": "aviso (titulo)",
+    "fuga": "inicio",
+    "pct_visto": 55.59,
+    "vistas": 1459
+   },
+   "y-ltKHk7HNA": {
+    "duracion": 151,
+    "inicio": 1.294,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 0.0,
+    "caidas": [
+     {
+      "seg": 1.5,
+      "pierde_pct": 6.4
+     },
+     {
+      "seg": 7.6,
+      "pierde_pct": 6.0
+     },
+     {
+      "seg": 6.0,
+      "pierde_pct": 5.5
+     }
+    ],
+    "final_pct": 27.2,
+    "desliza_pct_por_punto": 0.68,
+    "vs_parecidos": 0.73,
+    "formula": "sin-formula (titulo)",
+    "fuga": "inicio",
+    "pct_visto": 58.03,
+    "vistas": 1424
+   },
+   "9bP5IWoOH98": {
+    "duracion": 101,
+    "inicio": 1.312,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 4.7,
+    "caidas": [
+     {
+      "seg": 5.1,
+      "pierde_pct": 7.8
+     },
+     {
+      "seg": 6.1,
+      "pierde_pct": 6.2
+     },
+     {
+      "seg": 1.0,
+      "pierde_pct": 4.7
+     }
+    ],
+    "final_pct": 28.7,
+    "desliza_pct_por_punto": 0.65,
+    "vs_parecidos": 0.67,
+    "formula": "a-ti (titulo)",
+    "fuga": "segunda frase",
+    "pct_visto": 55.230000000000004,
+    "vistas": 1395
+   },
+   "WsqIHfu34EY": {
+    "duracion": 97,
+    "inicio": 1.3,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 9.2,
+    "caidas": [
+     {
+      "seg": 4.9,
+      "pierde_pct": 7.1
+     },
+     {
+      "seg": 1.0,
+      "pierde_pct": 6.0
+     },
+     {
+      "seg": 5.8,
+      "pierde_pct": 4.7
+     }
+    ],
+    "final_pct": 28.9,
+    "desliza_pct_por_punto": 0.63,
+    "vs_parecidos": 0.71,
+    "formula": "a-ti (titulo)",
+    "fuga": "segunda frase",
+    "pct_visto": 60.97,
+    "vistas": 1328
+   },
+   "qh9cpjc88Bk": {
+    "duracion": 99,
+    "inicio": 1.42,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 10.5,
+    "caidas": [
+     {
+      "seg": 5.0,
+      "pierde_pct": 7.2
+     },
+     {
+      "seg": 1.0,
+      "pierde_pct": 6.8
+     },
+     {
+      "seg": 5.9,
+      "pierde_pct": 6.6
+     }
+    ],
+    "final_pct": 34.7,
+    "desliza_pct_por_punto": 0.55,
+    "vs_parecidos": 0.77,
+    "formula": "sin-formula (titulo)",
+    "fuga": "segunda frase",
+    "pct_visto": 66.31,
+    "vistas": 1314
+   },
+   "PxfhNlsXuhY": {
+    "duracion": 85,
+    "inicio": 1.246,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 7.7,
+    "caidas": [
+     {
+      "seg": 5.1,
+      "pierde_pct": 7.2
+     },
+     {
+      "seg": 0.8,
+      "pierde_pct": 4.9
+     },
+     {
+      "seg": 6.8,
+      "pierde_pct": 4.7
+     }
+    ],
+    "final_pct": 23.0,
+    "desliza_pct_por_punto": 0.71,
+    "vs_parecidos": 0.58,
+    "formula": "sin-formula (titulo)",
+    "fuga": "segunda frase",
+    "pct_visto": 49.62,
+    "vistas": 1141
+   },
+   "U7Z2_O7-UZY": {
+    "duracion": 98,
+    "inicio": 1.773,
+    "corte_gancho_s": 3.0,
+    "pierde_gancho_pct": 6.1,
+    "caidas": [
+     {
+      "seg": 6.9,
+      "pierde_pct": 4.4
+     },
+     {
+      "seg": 4.9,
+      "pierde_pct": 4.4
+     },
+     {
+      "seg": 5.9,
+      "pierde_pct": 4.0
+     }
+    ],
+    "final_pct": 45.0,
+    "desliza_pct_por_punto": 0.49,
+    "vs_parecidos": 0.73,
+    "formula": "sin-formula (titulo)",
+    "fuga": "segunda frase",
+    "pct_visto": 105.69,
+    "vistas": 416
+   }
   }
+ },
+ "MINECRAFT": {
+  "canal_id": "UCspSnXxecv1Scf2XjEGDgNg",
+  "suscriptores": "3",
+  "videos": {
+   "gnhbTfY12YQ": {
+    "titulo": "Who Killed This Villager?",
+    "publicado": "2026-12-30T14:00:36Z",
+    "privacidad": "public",
+    "programado": null,
+    "duracion": "PT38S",
+    "vistas_publicas": 80,
+    "likes_publicos": 3,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
+   "O8OE90GhHBY": {
+    "titulo": "This Skeleton Always Misses",
+    "publicado": "2026-12-30T03:12:15Z",
+    "privacidad": "private",
+    "programado": "2027-01-03T14:00:00Z",
+    "duracion": "PT44S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
+   "z5lod_3TCNU": {
+    "titulo": "In This Village, You Pay With Your Hearts",
+    "publicado": "2026-12-30T03:11:24Z",
+    "privacidad": "private",
+    "programado": "2027-01-02T14:00:00Z",
+    "duracion": "PT37S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
+   "c8tyXXt6D8g": {
+    "titulo": "This Door Only Opens If You Make A Sound",
+    "publicado": "2026-12-30T03:10:44Z",
+    "privacidad": "private",
+    "programado": "2027-01-01T14:00:00Z",
+    "duracion": "PT36S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
+   "2RChBDpn9CQ": {
+    "titulo": "One Of These Villagers Is A Pillager",
+    "publicado": "2026-12-30T03:09:46Z",
+    "privacidad": "private",
+    "programado": "2026-12-31T14:00:00Z",
+    "duracion": "PT34S",
+    "vistas_publicas": 0,
+    "likes_publicos": 0,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   },
+   "n74-NDV391k": {
+    "titulo": "Your Golem Is Pushing Your House Off a Cliff",
+    "publicado": "2026-12-29T14:00:12Z",
+    "privacidad": "public",
+    "programado": null,
+    "duracion": "PT44S",
+    "vistas_publicas": 6655,
+    "likes_publicos": 50,
+    "comentarios_publicos": 0,
+    "restringido_edad": false,
+    "estado_subida": "processed",
+    "rechazo": null,
+    "bloqueo_region": null
+   }
+  },
+  "analitica": {
+   "por_video": [],
+   "por_video_enganchados": [],
+   "por_dia": [
+    {
+     "day": "2026-11-01",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-02",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-03",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-04",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-05",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-06",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-07",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-08",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-09",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-10",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-11",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-12",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-13",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-14",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-15",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-16",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-17",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-18",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-19",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-20",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-21",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-22",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-23",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-24",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-25",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-26",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-27",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-28",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-29",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-11-30",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-01",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-02",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-03",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-04",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-05",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-06",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-07",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-08",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-09",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-10",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-11",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-12",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-13",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-14",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-15",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-16",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-17",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-18",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-19",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-20",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-21",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-22",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-23",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-24",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-25",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-26",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "day": "2026-12-27",
+     "views": 0,
+     "subscribersGained": 0,
+     "estimatedMinutesWatched": 0
+    }
+   ],
+   "edad_genero": [],
+   "paises": [],
+   "origen_trafico": [],
+   "suscritos_o_no": {
+    "error": "<HttpError 400 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-11-01&endDate=2026-12-30&metrics=views%2CaverageViewPercentage&dimensions=subscri"
+   },
+   "terminos_busqueda": [],
+   "trafico_por_video": {}
+  },
+  "comentarios_nuevos": [],
+  "comentarios_resumen": {
+   "total": 0,
+   "sin_responder": 0,
+   "pendientes": []
+  },
+  "alcance": {
+   "dias": 7,
+   "desde": "2026-12-22",
+   "por_video": {}
+  },
+  "senales": {
+   "pct_suscritos": null,
+   "comentarios_por_mil": null,
+   "pct_busqueda": null,
+   "terminos": [],
+   "mediana_vistas": 0,
+   "destacados": []
+  },
+  "retencion": {}
  },
  "PODCASTS": {
   "error": "'items'"
