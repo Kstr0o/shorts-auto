@@ -22,7 +22,7 @@ soplo('p04', 0, d['p04'], 260, 420, -12); cruje('p04', .05, -8, .5); ev('p04', d
 L, G = d['p05'] * .34, d['p05'] * .62; soplo('p05', L - .05, G - L + .05, 500, 1500, -10); cruje('p05', L * .6, -11, .8); bocado('p05', G, -3); mastica('p05', G + .28, d['p05'], -11, .37)
 L = d['p06'] * .36; ev('p06', .05, 'liquid_lavapop', -9, .6); ev('p06', L - .02, 'random_pop', -4, .6); soplo('p06', L, .22, 1500, 700, -6); ev('p06', L + .20, 'dig_cloth1', -1, .8); ev('p06', L + .20, 'damage_hit2', -6, 1.1); grave('p06', L + .20, 120, 60, .2, -6); ev('p06', L + .62, 'dig_cloth3', -13, 1.3)
 # 7 el cerdo
-L, A, G = d['p07'] * .36, d['p07'] * .50, d['p07'] * .74; pasos_('p07', .03, A, -13, .24); ev('p07', .05, 'pig_say1', -9, 1.); cruje('p07', L * .5, -10, .6); ev('p07', L, 'dig_snow1', -5, .7); soplo('p07', A, G - A, 400, 1600, -8); ev('p07', A + .03, 'pig_say2', -7, 1.35); portazo('p07', G, -2); bocado('p07', G + .02, -5); ev('p07', A + .3, 'dig_gravel2', -10, .9)
+L, A7, G = d['p07'] * .36, d['p07'] * .50, d['p07'] * .74; pasos_('p07', .03, A7, -13, .24); ev('p07', .05, 'pig_say1', -9, 1.); cruje('p07', L * .5, -10, .6); ev('p07', L, 'dig_snow1', -5, .7); soplo('p07', A7, G - A7, 400, 1600, -8); ev('p07', A7 + .03, 'pig_say2', -7, 1.35); portazo('p07', G, -2); bocado('p07', G + .02, -5); ev('p07', A7 + .3, 'dig_gravel2', -10, .9)
 # 8 el eructo; 9 brota un piso
 G = d['p08'] * .42; ev('p08', G - .03, 'random_burp', 0, .55); ev('p08', G, 'random_burp', -4, .8); soplo('p08', G, .5, 300, 1200, -6); grave('p08', G, 80, 46, .6, -4)
 G = d['p09'] * .36; ev('p09', .02, 'dig_wood1', -14, .5); soplo('p09', 0, G, 200, 900, -12); piso('p09', G, 0, -1); ev('p09', G + .3, 'villager_hit2', -13, 1.1, -.3)
