@@ -1,0 +1,546 @@
+[
+{
+"quien": "nina",
+"texto": "Hi, Grandma!",
+"ini": 0.08,
+"fin": 1.08,
+"oido": "Hi, Grandma.",
+"pal": [
+[
+0.08,
+0.344,
+"Hi,"
+],
+[
+0.495,
+0.797,
+"Grandma."
+]
+]
+},
+{
+"quien": "operadora",
+"texto": "Sweetie, this is 911.",
+"ini": 1.2,
+"fin": 3.164,
+"oido": "Sweetie, this is 9 -1 -1.",
+"pal": [
+[
+1.2,
+1.644,
+"Sweetie,"
+],
+[
+1.83,
+1.959,
+"this"
+],
+[
+1.959,
+2.237,
+"is"
+],
+[
+2.237,
+2.644,
+"9"
+],
+[
+2.644,
+2.867,
+"-1"
+],
+[
+2.867,
+3.033,
+"-1."
+]
+]
+},
+{
+"quien": "nina",
+"texto": "I know.",
+"ini": 3.324,
+"fin": 4.511,
+"oido": "I know.",
+"pal": [
+[
+3.56,
+3.994,
+"I"
+],
+[
+3.994,
+4.258,
+"know."
+]
+]
+},
+{
+"quien": "hombre",
+"texto": "Just say goodnight.",
+"ini": 4.731,
+"fin": 5.972,
+"oido": "Just say goodnight.",
+"pal": [
+[
+4.731,
+4.959,
+"Just"
+],
+[
+4.959,
+5.227,
+"say"
+],
+[
+5.227,
+5.727,
+"goodnight."
+]
+]
+},
+{
+"quien": "nina",
+"texto": "Can you tell me the wolf story?",
+"ini": 6.722,
+"fin": 8.514,
+"oido": "Can you tell me the wolf story?",
+"pal": [
+[
+6.958,
+7.203,
+"Can"
+],
+[
+7.203,
+7.335,
+"you"
+],
+[
+7.335,
+7.524,
+"tell"
+],
+[
+7.524,
+7.637,
+"me"
+],
+[
+7.637,
+7.769,
+"the"
+],
+[
+7.769,
+7.977,
+"wolf"
+],
+[
+7.977,
+8.335,
+"story?"
+]
+]
+},
+{
+"quien": "operadora",
+"texto": "Is the wolf in your house?",
+"ini": 8.654,
+"fin": 9.751,
+"oido": "Is the wolf in your house?",
+"pal": [
+[
+8.654,
+8.786,
+"Is"
+],
+[
+8.786,
+8.879,
+"the"
+],
+[
+8.879,
+9.082,
+"wolf"
+],
+[
+9.082,
+9.212,
+"in"
+],
+[
+9.212,
+9.342,
+"your"
+],
+[
+9.342,
+9.638,
+"house?"
+]
+]
+},
+{
+"quien": "nina",
+"texto": "He's sitting on my bed.",
+"ini": 9.911,
+"fin": 11.427,
+"oido": "He's sitting on my bed.",
+"pal": [
+[
+10.147,
+10.486,
+"He's"
+],
+[
+10.486,
+10.656,
+"sitting"
+],
+[
+10.656,
+10.826,
+"on"
+],
+[
+10.826,
+10.958,
+"my"
+],
+[
+10.958,
+11.298,
+"bed."
+]
+]
+},
+{
+"quien": "hombre",
+"texto": "Put her on speaker.",
+"ini": 11.667,
+"fin": 12.848,
+"oido": "Put her on speaker.",
+"pal": [
+[
+11.667,
+11.835,
+"Put"
+],
+[
+11.835,
+11.96,
+"her"
+],
+[
+11.96,
+12.121,
+"on"
+],
+[
+12.121,
+12.603,
+"speaker."
+]
+]
+},
+{
+"quien": "abuela",
+"texto": "Hello, dear! Does the wolf have big teeth?",
+"ini": 13.398,
+"fin": 16.491,
+"oido": "Hello, dear. Does the wolf have big teeth?",
+"pal": [
+[
+13.398,
+13.67,
+"Hello,"
+],
+[
+13.837,
+14.059,
+"dear."
+],
+[
+14.633,
+15.152,
+"Does"
+],
+[
+15.152,
+15.3,
+"the"
+],
+[
+15.3,
+15.541,
+"wolf"
+],
+[
+15.541,
+15.763,
+"have"
+],
+[
+15.763,
+16.004,
+"big"
+],
+[
+16.004,
+16.355,
+"teeth?"
+]
+]
+},
+{
+"quien": "nina",
+"texto": "Just one. A long one.",
+"ini": 16.671,
+"fin": 18.932,
+"oido": "Just one, a long one,",
+"pal": [
+[
+16.907,
+17.341,
+"Just"
+],
+[
+17.341,
+17.756,
+"one,"
+],
+[
+17.982,
+18.265,
+"a"
+],
+[
+18.265,
+18.416,
+"long"
+],
+[
+18.416,
+18.756,
+"one,"
+]
+]
+},
+{
+"quien": "nina",
+"texto": "And he locked the mommy in the closet.",
+"ini": 19.052,
+"fin": 20.616,
+"oido": "and he locked the mommy in the closet.",
+"pal": [
+[
+19.052,
+19.132,
+"and"
+],
+[
+19.132,
+19.226,
+"he"
+],
+[
+19.226,
+19.433,
+"locked"
+],
+[
+19.433,
+19.584,
+"the"
+],
+[
+19.584,
+19.792,
+"mommy"
+],
+[
+19.792,
+19.962,
+"in"
+],
+[
+19.962,
+20.037,
+"the"
+],
+[
+20.037,
+20.471,
+"closet."
+]
+]
+},
+{
+"quien": "hombre",
+"texto": "That's not how it goes.",
+"ini": 20.876,
+"fin": 22.319,
+"oido": "That's not how it goes.",
+"pal": [
+[
+20.876,
+21.083,
+"That's"
+],
+[
+21.083,
+21.262,
+"not"
+],
+[
+21.262,
+21.458,
+"how"
+],
+[
+21.458,
+21.619,
+"it"
+],
+[
+21.619,
+21.941,
+"goes."
+]
+]
+},
+{
+"quien": "abuela",
+"texto": "In my story, the hunter's already at the door.",
+"ini": 22.739,
+"fin": 25.701,
+"oido": "In my story, the hunter's already at the door.",
+"pal": [
+[
+22.739,
+22.885,
+"In"
+],
+[
+22.885,
+23.107,
+"my"
+],
+[
+23.107,
+23.533,
+"story,"
+],
+[
+23.848,
+24.014,
+"the"
+],
+[
+24.014,
+24.422,
+"hunter's"
+],
+[
+24.422,
+24.903,
+"already"
+],
+[
+24.903,
+25.107,
+"at"
+],
+[
+25.107,
+25.199,
+"the"
+],
+[
+25.199,
+25.514,
+"door."
+]
+]
+},
+{
+"quien": "hombre",
+"texto": "Who's that?",
+"ini": 26.481,
+"fin": 27.274,
+"oido": "Who's that?",
+"pal": [
+[
+26.481,
+26.803,
+"Who's"
+],
+[
+26.803,
+27.089,
+"that?"
+]
+]
+},
+{
+"quien": "nina",
+"texto": "The end.",
+"ini": 28.424,
+"fin": 29.552,
+"oido": "The end.",
+"pal": [
+[
+28.66,
+29.15,
+"The"
+],
+[
+29.15,
+29.396,
+"end."
+]
+]
+},
+{
+"quien": "operadora",
+"texto": "911, what's your emergency?",
+"ini": 33.252,
+"fin": 35.361,
+"oido": "9 -1 -1, what's your emergency?",
+"pal": [
+[
+33.252,
+33.432,
+"9"
+],
+[
+33.432,
+33.599,
+"-1"
+],
+[
+33.599,
+33.803,
+"-1,"
+],
+[
+34.173,
+34.507,
+"what's"
+],
+[
+34.507,
+34.673,
+"your"
+],
+[
+34.673,
+35.081,
+"emergency?"
+]
+]
+}
+]
