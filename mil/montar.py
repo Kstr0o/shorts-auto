@@ -1,8 +1,8 @@
 # python mil/montar.py video_mudo.mp4 salida.mp4 [ancho]     color + espejo (los mayores, a la izquierda, como en el marcador) + marcador + subtitulos + mezcla de sonido
 import json, os, subprocess, sys; from PIL import Image, ImageDraw, ImageFont
-AQ = os.path.dirname(os.path.abspath(__file__)); V = AQ + '/voz/'; T = json.load(open(V + 'tiempos.json', encoding='utf-8')); B = json.load(open(V + 'planos.json')); ent, sal = sys.argv[1:3]; w = int(sys.argv[3]) if len(sys.argv) > 3 else 1080; h = w*16//9; k = w/1080
+AQ = os.path.dirname(os.path.abspath(__file__)); CASO = os.environ.get('MIL') or open(AQ + '/caso.txt').read().strip(); DC = f'{AQ}/{CASO}'; V = DC + '/voz/'; sys.path.insert(0, DC); from montaje import marcador as MARCA; T = json.load(open(V + 'tiempos.json', encoding='utf-8')); B = json.load(open(V + 'planos.json')); ent, sal = sys.argv[1:3]; w = int(sys.argv[3]) if len(sys.argv) > 3 else 1080; h = w*16//9; k = w/1080
 FN = lambda n, s: ImageFont.truetype(f'{AQ}/../assets/fuentes/{n}.ttf', max(6, int(s*k))); AM, AZ = (255, 176, 10), (28, 98, 240); COL = dict(narrador=(255, 255, 255), pequeno=(255, 206, 40), mayor=(120, 200, 255), papa=(150, 240, 130))
-TANTO1, TANTO2 = T[7]['ini'] + .18, T[11]['ini'] + .18; EXTRA = T[16]['ini']; FIN = B['p25'][1]
+MAR = MARCA(T, B); FIN = max(b for a, b in B.values())
 def trozos():       # de 1 a 3 palabras por rotulo
     S = []
     for q, f in enumerate(T):
@@ -14,15 +14,13 @@ def trozos():       # de 1 a 3 palabras por rotulo
     return [(a, min(b, S[i+1][0]) if i+1 < len(S) else FIN + 1, s, c) for i, (a, b, s, c) in enumerate(S)]
 S = trozos()
 def marcador(d, t):
-    if EXTRA <= t < B['p25'][0]:       # todos contra uno
-        izq, der, na, nb = 'TODOS', 'PAPÁ', '2000', '1'
-    else: izq, der, na, nb = 'MAYORES', 'PEQUEÑOS', '1' if TANTO1 <= t < B['p25'][0] else '0', '1' if TANTO2 <= t < B['p25'][0] else '0'
-    y0, y1 = 118*k, 226*k; x0, x1 = 60*k, w - 60*k; m = w/2; ca, cb = (AZ, AM) if izq != 'TODOS' else ((235, 110, 30), (30, 140, 60)); gol = lambda q: max(0, 1 - abs(t - q - .10)/.18) if q <= t < q + .3 else 0
+    izq, der, na, nb, ca, cb, *_ = next(x for x in reversed(MAR) if t >= x[6]); ca, cb = (AZ, AM) if ca is None else (ca, cb); ga, gb = ([x[6] for i, x in enumerate(MAR) if i and x[:2] == MAR[i-1][:2] and int(x[j]) > int(MAR[i-1][j])] for j in (2, 3))
+    y0, y1 = 118*k, 226*k; x0, x1 = 60*k, w - 60*k; m = w/2; gol = lambda G: max([0] + [1 - abs(t - q - .10)/.18 for q in G if q <= t < q + .3])
     d.rounded_rectangle((x0 - 7*k, y0 - 7*k, x1 + 7*k, y1 + 7*k), 40*k, fill=(255, 255, 255)); d.rounded_rectangle((x0, y0, m + 30*k, y1), 34*k, fill=ca); d.rounded_rectangle((m - 30*k, y0, x1, y1), 34*k, fill=cb); d.rectangle((m - 30*k, y0, m, y1), fill=ca); d.rectangle((m, y0, m + 30*k, y1), fill=cb)
     f = FN('Baloo2-ExtraBold', 66)
     for s, x, c in ((izq, (x0 + m - 118*k)/2, 0), (der, (x1 + m + 118*k)/2, 0)): b = d.textbbox((0, 0), s, font=f); d.text((x - (b[0]+b[2])/2, (y0+y1)/2 - (b[1]+b[3])/2), s, font=f, fill='white')
     a = 126 if na != '2000' else 176; d.rounded_rectangle((m - a*k, y0 - 14*k, m + a*k, y1 + 14*k), 34*k, fill=(22, 24, 38))
-    for s, x, e in ((na, m - (60 if na != '2000' else 62)*k, gol(TANTO1)), (nb, m + (60 if na != '2000' else 118)*k, gol(TANTO2)), ('-', m + (0 if na != '2000' else 66)*k, 0)): f = FN('Anton-Regular', (96 if s != '2000' else 84)*(1 + .9*e)); b = d.textbbox((0, 0), s, font=f); d.text((x - (b[0]+b[2])/2, (y0+y1)/2 - (b[1]+b[3])/2), s, font=f, fill=(255, 235, 90) if e or s == '-' else 'white')
+    for s, x, e in ((na, m - (60 if na != '2000' else 62)*k, gol(ga)), (nb, m + (60 if na != '2000' else 118)*k, gol(gb)), ('-', m + (0 if na != '2000' else 66)*k, 0)): f = FN('Anton-Regular', (96 if s != '2000' else 84)*(1 + .9*e)); b = d.textbbox((0, 0), s, font=f); d.text((x - (b[0]+b[2])/2, (y0+y1)/2 - (b[1]+b[3])/2), s, font=f, fill=(255, 235, 90) if e or s == '-' else 'white')
 def rotula(im, t):
     d = ImageDraw.Draw(im); marcador(d, t)
     for a, b, s, c in S:

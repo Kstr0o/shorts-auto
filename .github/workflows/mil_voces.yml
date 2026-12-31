@@ -9,13 +9,22 @@ permissions:
   contents: write
 
 jobs:
+  lee:
+    runs-on: ubuntu-latest
+    outputs: {quien: '${{ steps.p.outputs.quien }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: echo "quien=$(jq -c '[.frases[][0]] | unique' mil/$(jq -r .guion mil/voces.json).json)" >> "$GITHUB_OUTPUT"
+
   voz:
+    needs: lee
     runs-on: ubuntu-latest
     timeout-minutes: 90
     strategy:
       fail-fast: false
       matrix:
-        quien: [narrador, pequeno, mayor, papa]
+        quien: ${{ fromJSON(needs.lee.outputs.quien) }}
         tanda: [0, 1, 2]
     steps:
       - uses: actions/checkout@v4
@@ -24,7 +33,8 @@ jobs:
       - run: |
           sudo apt-get install -y -qq sox
           pip install -q --extra-index-url https://download.pytorch.org/whl/cpu qwen-tts faster-whisper soundfile
-      - run: python mil/voces.py ${{ matrix.quien }} ${{ matrix.tanda }} && mkdir nuevas && git ls-files -z -o -m mil/voz | xargs -0 -r cp -t nuevas
+      - run: |
+          python mil/voces.py ${{ matrix.quien }} ${{ matrix.tanda }}; mkdir nuevas; git ls-files -o 'mil/*/voz' | xargs -r cp -t nuevas
       - uses: actions/upload-artifact@v4
         with: {name: 'v-${{ matrix.quien }}-${{ matrix.tanda }}', path: nuevas, retention-days: 3, if-no-files-found: ignore}
 
@@ -33,8 +43,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with: {ref: '${{ github.ref_name }}'}       # la punta de la rama, no el commit que lo lanzo
       - uses: actions/download-artifact@v4
-        with: {pattern: v-*, path: mil/voz, merge-multiple: true}
+        with: {pattern: v-*, path: nuevas, merge-multiple: true}
       - run: |
           git config user.name bot && git config user.email bot@users.noreply.github.com
-          git add mil/voz && git commit -qm "Mil contra mil: voces [skip ci]" && git push -q
+          cp nuevas/* mil/$(jq -r '.guion | split("/")[0]' mil/voces.json)/voz/ && rm -r nuevas
+          git add mil && git commit -qm "Mil contra mil: voces [skip ci]" && git push -q

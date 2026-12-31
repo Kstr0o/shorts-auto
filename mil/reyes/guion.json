@@ -1,0 +1,39 @@
+{
+ "titulo": "1000 PAPÁS NOEL CONTRA 1000 REYES MAGOS",
+ "frases": [
+  ["narrador", "Mil Papás Noel contra mil Reyes Magos."],
+  ["narrador", "¿De qué bando eres?"],
+  ["narrador", "Ronda uno: llegar a tiempo."],
+  ["narrador", "Los Papás Noel llegan en Nochebuena."],
+  ["narrador", "Y los Reyes, doce días tarde."],
+  ["rey", "¡Es que había atasco!"],
+  ["narrador", "Uno a cero."],
+  ["narrador", "Ronda dos: el regalo."],
+  ["papanoel", "¡Jo, jo, jo! ¡Calcetines!"],
+  ["narrador", "Los Reyes le traen carbón."],
+  ["narrador", "Pero este carbón se come."],
+  ["narrador", "Uno a uno."],
+  ["narrador", "Ronda final: el roscón. A quien le toque el haba, paga."],
+  ["narrador", "Dos mil mordiscos a la vez."],
+  ["papanoel", "A mí no me ha tocado."],
+  ["rey", "A mí tampoco."],
+  ["narrador", "Ronda extra: alguien tira un caramelo."],
+  ["narrador", "Y aparecen mil abuelas con el paraguas del revés."],
+  ["abuela", "¡Quita, que es para mi nieto!"],
+  ["narrador", "Este año ganan las abuelas."],
+  ["narrador", "Y el año que viene, otra vez..."]
+ ],
+ "gritos": {
+  "papanoel": ["¡Jo, jo, jo! ¡A por ellos!", "¡Aaaaaaaah! ¡Que vienen las abuelas!", "¡Jo, jo, jo, jo, jo!"],
+  "rey": ["¡A la carga, mis camellos! ¡A por ellos!", "¡Aaaaaaaah! ¡Mi corona!", "¡Bieeeen! ¡Vivan los Reyes!"],
+  "abuela": ["¡Caramelos! ¡Caramelos! ¡Son míos!", "¡Aaaaah! ¡Aparta, aparta!", "¡Bieeeen! ¡Ay, qué alegría!"]
+ },
+ "voces": {
+  "papanoel": ["Papá Noel español de setenta años, voz muy grave, redonda y bonachona, risa enorme, acento castellano de España, comedia de dibujos animados.",
+               "Señor mayor español, gordo y simpático, voz ronca y profunda de abuelo de película, alegre y despistado, acento de España, dibujos animados."],
+  "rey": ["Rey mago español de sesenta años, voz teatral y pomposa de rey de cabalgata, muy digno pero pillado llegando tarde, acento castellano de España, comedia.",
+          "Señor español de cincuenta y cinco años, voz grave y engolada, agobiado y con prisa, poniendo excusas, acento de España, dibujos animados."],
+  "abuela": ["Abuela española de ochenta años, voz aguda, cascada y mandona, con muchísima energía, acento de pueblo de España, comedia de dibujos animados.",
+             "Señora mayor española, voz chillona y rasgada, gruñona pero adorable, gritando en una cabalgata, acento castellano de España."]
+ }
+}

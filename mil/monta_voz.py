@@ -1,11 +1,6 @@
-# Corta cada frase de la toma elegida y la coloca en la linea de tiempo: voz/voz.flac + voz/tiempos.json (frase, inicio, fin, palabras)
-import difflib, json, os, subprocess, unicodedata, numpy as np, soundfile as sf
-AQ = os.path.dirname(os.path.abspath(__file__)); V = AQ + '/voz/'; C = json.load(open(AQ + '/caso1.json', encoding='utf-8'))['frases']
-TOMA = dict(narrador='narrador_202', pequeno='pequeno_210', mayor='mayor_011', papa='papa_101'); VEL = dict(narrador=1.06, pequeno=1.0, mayor=1.0, papa=1.08)
-HUECO = [.06, .10, .12, .08, .12, .14, .36, .34, .42, .45, 1.45, .30, .42, .10, .90, 1.35, .20, .55, .80, .14]       # silencio antes de cada frase: los largos son para el chiste
-SUELTA = {2: 'caso1_r1_narrador_100', 3: 'caso1_r1_pequeno_100', 4: 'caso1_r1_narrador_100', 5: 'caso1_r1_narrador_100', 6: 'caso1_r1_mayor_000'}       # frase -> otra toma
-VEL_F = {6: 1.12}       # frase -> otra velocidad
-FIJA = {7: 11.198}       # frase -> segundo exacto en que empieza: desde aqui todo sigue donde estaba
+# Corta cada frase de la toma elegida (montaje.py del episodio) y la coloca en la linea de tiempo: voz/voz.flac + voz/tiempos.json (frase, inicio, fin, palabras)
+import difflib, json, os, subprocess, sys, unicodedata, numpy as np, soundfile as sf
+AQ = os.path.dirname(os.path.abspath(__file__)); CASO = os.environ.get('MIL') or open(AQ + '/caso.txt').read().strip(); DC = f'{AQ}/{CASO}'; V = DC + '/voz/'; C = json.load(open(DC + '/guion.json', encoding='utf-8'))['frases']; sys.path.insert(0, DC); from montaje import *
 NUM = {'0': 'cero', '1': 'uno', '2': 'dos'}; norm = lambda s: ''.join(NUM.get(c, c) for c in unicodedata.normalize('NFD', s.lower()) if c.isalnum())
 lee = lambda t: (sf.read(V + t + '.flac', dtype='float32'), json.load(open(V + t + '.json', encoding='utf-8')))
 def busca(P, obj):       # las palabras de la toma que mas se parecen a la frase

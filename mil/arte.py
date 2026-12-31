@@ -1,7 +1,7 @@
 # python mil/arte.py foto|banner salida.png ancho muestras     foto y banner del canal con los munecos de siempre (el banner lleva el titulo en el centro, donde lo ensena el movil)
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import bpy; bpy.ops.wm.read_factory_settings(use_empty=True)
-from planos import *; import planos as L; from base import cycles; from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageEnhance, ImageFilter
+os.environ['MIL'] = 'hermanos'; from comun import DC; sys.path.insert(0, DC); from planos import *; import planos as L; from base import cycles; from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageEnhance, ImageFilter
 que, sal, w, m = sys.argv[1], sys.argv[2], int(sys.argv[3]), int(sys.argv[4]); h = w if que == 'foto' else w*9//16
 e = bpy.context.scene; c = bpy.data.objects.new('cam', bpy.data.cameras.new('cam')); e.collection.objects.link(c); e.camera = c; cycles(w, h, m); e.view_settings.view_transform = 'AgX'; e.view_settings.look = 'AgX - Punchy'; e.view_settings.exposure = .6; S = L.Jardin(); S.limpia(); AZ, AM = (255, 176, 10), (28, 98, 240)
 if que == 'foto':       # frente con frente sobre los dos colores del marcador
