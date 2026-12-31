@@ -1,0 +1,29 @@
+name: Dos Mil Cabezones - subir y programar
+
+# Sube a Dos Mil Cabezones (@DosMilCabezones) lo que diga mil/subir.json: {"video": "reyes", "hora": "2027-01-01T13:00:00Z"} (hora en UTC).
+# El video ya montado esta en mil/listo/<video>.mp4.0, .1... y los textos en mil/<video>/ficha.json. Con "video": "" solo comprueba a que canal apunta el permiso.
+# Permiso de YouTube: el cifrado en la rama podcasts-nube (clipper/podcasts_config.py). Lo subido se ve en el log.
+on:
+  push:
+    branches: [claude/project-thread-kryl48]
+    paths: ['mil/subir.json']
+
+concurrency: mil-subir
+
+permissions:
+  contents: read
+
+jobs:
+  subir:
+    runs-on: ubuntu-latest
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: {ref: podcasts-nube, path: pn}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install -q google-api-python-client google-auth
+      - run: python mil/subir.py
