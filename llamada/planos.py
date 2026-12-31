@@ -145,7 +145,7 @@ def _(S, c, t, a, b): u = paso(t, a+.35, a+.95); S.monta(t, tel='cama', nx=2-3*u
 def _(S, c, t, a, b):
     S.monta(t, tel='cama', malo=False, poli=.5); u = 1-math.exp(-(t-a)*9); S.C['puerta'].rotation_euler.z = math.radians(-112*u + 9*math.sin((t-a)*22)*math.exp(-(t-a)*5)); S.L['pasillo'].data.energy = 420*u; bpy.data.materials['contraluz'].node_tree.nodes['Principled BSDF'].inputs['Emission Strength'].default_value = 3.2
     for k, q in enumerate(S.pol): q.location.x = (-2.55, -2.95)[k] + .62*paso(t, a+.1, b+.2); q.location.z = .02*abs(math.sin(t*9+k)); [setattr(o, 'hide_render', False) for o in q.children]
-    cam(c, t, a, b, (.10, -.92, 1.12), (-.12, -1.0, 1.12), (-2.0, -1.50, 1.12), (-2.0, -1.50, 1.12), 27, fst=5.6, pulso=3)
+    cam(c, t, a, b, (.06, -.90, 1.02), (-.22, -1.0, 1.05), (-2.0, -1.50, 1.36), (-2.0, -1.50, 1.42), 32, fst=5.6, pulso=3)
 @plano('p21', 'cuarto', ENTRA+.80, ENTRA+1.80)
 def _(S, c, t, a, b): S.monta(t, tel='cama', nx=0, ny=-6, eh=-4, ev=2, base={'eyemask_content': .6}, gesto={'mouth_smileclosed2': .8}, susto=paso(t, a-.1, a+.25), mb={'fm_scared': 1.2}, mg={'mouth_angry': .7}, mx=-4, my=-20, mh=-6, mv=6, poli=1.); cam(c, t, a, b, (-.06, -.98, 1.34), (.02, -.80, 1.36), (.40, .7, 1.46), (.43, .7, 1.47), 40, foco=(.46, .62, 1.42), fst=3.5)
 @plano('p22', 'cuarto', ENTRA+1.80, ENTRA+2.85)
