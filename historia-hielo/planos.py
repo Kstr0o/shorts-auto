@@ -64,14 +64,14 @@ def m05(E, t, d):
     """Te paras. Miras abajo, esperas... y no pasa nada."""
     s = E.s; X = 14.; k = sal(t / .42); x = me(X - 1.5, X, k); paso(E, t); s.en(x, 0, 0, 0); corre(s, t * 12, 1 - k, **(dict(tor=(me(15, 4, k), 0), cab=(me(-10, 40, en(t, .3, .6)) - 34 * en(t, d * .72, d * .88), 0), braI=(18 * k, 6 + 16 * k), braD=(18 * k, 6 + 16 * k), antI=14, antD=14)))
     s.cara(susto=.6 * (1 - en(t, d * .7, d * .85)), pena=.4 * k, boca=.35, mira=0); G = E.camino(x, t, 0, R=2.5, extra=lambda G, c: np.where((G >= 0) & (E.hi.r + .10 * np.hypot(c[:, 0] - X, c[:, 1]) < .62), 1, G)); E.botas(t, 1.6)
-    foco(E.k1, (X + 2.6, -2.4, 2.8), (X, 0, 1.2), 70, LUNA, 1.2); foco(E.k2, (X - 2.4, 2.2, 3.2), (X, 0, 1.3), 260, (140, 180, 255), 1.4); q = t / d; E.mira(Vector((X + me(2.7, 2.3, q), me(-1.5, -.9, q), me(.42, .55, q))) + temblor(t, .02 * (1 - k)), (X, 0, me(.85, 1.05, q)), 20, me(4, -2, q)); E.astro(E.luna, 168, 27)
+    foco(E.k1, (X + 2.6, -2.4, 2.8), (X, 0, 1.2), 70, LUNA, 1.2); foco(E.k2, (X - 2.4, 2.2, 3.2), (X, 0, 1.3), 260, (140, 180, 255), 1.4); q = t / d; r = su(q * 1.15); E.mira(Vector((X + me(2.2, 2.0, r), me(-1.6, -.7, r), me(.35, 1.25, r))) + temblor(t, .02 * (1 - k)), (X, 0, me(.28, 1.38, r)), me(20, 21, r), me(5, -3, r)); E.astro(E.luna, 168, 27)
 
 
-def p06(E): E.base('luna', SUP, ('s',))
+def p06(E): E.base('luna', SUP, ('s', 'z'))
 def m06(E, t, d):
-    """La camara sube: el camino llega hasta la orilla."""
-    s = E.s; X = 14.; q = sal(t / d); s.en(X, 0, 0, me(0, 172, en(t, .0, .35))); s.pose(braI=(10, 8), braD=(10, 8), cab=(-2, 0)); s.cara(susto=.5); paso(E, t); E.camino(X, t, 0, R=1.75, extra=lambda G, c: np.where((G >= 0) & (E.hi.r < .3), 1, G)); E.botas(t, 1.6)
-    ambiente(E, 'luna', sol=(200, 40)); foco(E.k1, (X + 3, -2.4, 4), (X, 0, 1), 130, LUNA, 1.4); foco(E.k2, (-18, -10, 12), (-14, 0, 0), 5200, (160, 196, 255), 6); E.mira((X + me(2.6, 7.6, q), me(-.9, -2.2, q), me(1.9, 9.0, q)), (me(X - 3, X - 7, q), me(0, -.3, q), me(1.0, 0, q)), 22, me(-4, 3, q)); E.astro(E.luna, 180, 14)
+    """La camara sube: el camino llega hasta la orilla. Muy al fondo ya anda alguien por el."""
+    s = E.s; X = 14.; q = .55 * sal(t / d) + .45 * t / d; z = E.z; w = math.sin(t * 6); z.en(-26 + 1.6 * t, .1, 0, 0); z.zombi(t, musI=26 * w, musD=-26 * w); s.en(X, 0, 0, me(0, 172, en(t, .0, .35))); s.pose(braI=(10, 8), braD=(10, 8), cab=(-2, 0)); s.cara(susto=.5); paso(E, t); E.camino(X, t, 0, R=1.75, extra=lambda G, c: np.where((G >= 0) & (E.hi.r < .3), 1, G)); E.botas(t, 1.6)
+    ambiente(E, 'luna', sol=(200, 40)); foco(E.k1, (X + 3, -2.4, 4), (X, 0, 1), 130, LUNA, 1.4); foco(E.k2, (-18, -10, 12), (-14, 0, 0), 5200, (160, 196, 255), 6); E.mira((X + me(2.6, 6.4, q), me(-.9, -2.4, q), me(1.9, 8.2, q)), (me(X - 3, X - 9, q), me(0, -.2, q), me(1.0, 0, q)), me(21, 25, q), me(-5, 4, q)); foco(E.k3, (-24, -5, 7), (-25, 0, .5), 900, (190, 214, 255), 2.); E.astro(E.luna, 180, 14)
 
 
 def p07(E): E.base('luna', SUP, ('s', 'z'))
@@ -133,7 +133,7 @@ def p14(E): E.base('sale', SUP, ('s',))
 def m14(E, t, d):
     """Sale el sol detras de ti y se te pasa el miedo... hasta que cruje el hielo."""
     s = E.s; q = t / d; k = en(t, d * .55, d * .75); s.en(XA, 0, 0, 0); s.pose(tor=(me(-2, 6, k), 0), cab=(me(-14, 40, k), 0), braI=(me(10, 24, k), 10 + 16 * k), braD=(me(10, 24, k), 10 + 16 * k)); s.cara(susto=.9 * k, boca=.4 * k, parp=.0); paso(E, t); E.botas(t, 1.2); r = max(0, t - d * .45) * 5; E.camino(XA, t, 0, R=2.5, extra=lambda G, c: np.where(G >= 0, np.clip(np.floor(r - 2.2 * E.hi.r), 0, 3), G))
-    ambiente(E, 'luna', 'sale', sal(q * 2.2), sol=(168, 9)); foco(E.k1, (XA + 2.8, -2.2, 2.8), (XA, 0, 1.3), me(40, 80, q), (255, 226, 200), 1.3); foco(E.k2, (XA - 2.4, 2., 2.8), (XA, 0, 1.4), 420 * sal(q * 1.6), (255, 190, 110), 1.2); foco(E.k3, (XA - 2.4, -2., 2.8), (XA, 0, 1.4), 300 * sal(q * 1.6), (255, 190, 110), 1.2); E.mira((XA + me(3.2, 2.7, q), me(.5, -.25, q), me(.55, .75, q)), (XA, 0, me(1.30, 1.05, q)), 20, me(-3, 2, q)); E.astro(E.solp, 170, me(1, 11, sal(q)))
+    ambiente(E, 'luna', 'sale', sal(q * 2.2), sol=(168, 9)); foco(E.k1, (XA + 2.8, -2.2, 2.8), (XA, 0, 1.3), me(40, 80, q), (255, 226, 200), 1.3); foco(E.k2, (XA - 2.4, 2., 2.8), (XA, 0, 1.4), 420 * sal(q * 1.6), (255, 190, 110), 1.2); foco(E.k3, (XA - 2.4, -2., 2.8), (XA, 0, 1.4), 300 * sal(q * 1.6), (255, 190, 110), 1.2); r = su((q - .30) / .62); E.mira(Vector((XA + me(2.1, 2.6, q), me(.75, -.45, q), me(1.30, 1.15, r))) + temblor(t, .02 * k), (XA, me(.10, 0, q), me(1.50, .55, r)), me(20, 21, q), me(-5, 3, q)); E.astro(E.solp, 170, me(1, 11, sal(q)))
 
 
 def p15(E): E.base('hondo', ('mar',), ('s', 'a'), tapa=.22)
