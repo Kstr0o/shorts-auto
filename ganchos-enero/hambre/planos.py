@@ -45,7 +45,7 @@ def p02(E): E.base('dia', ('mundo', 'casita', 'zanahoria', 'casa'), 'vb')
 def m02(E, t, d):
     """Tu vecino le da una zanahoria a su casita, como a un caballo, y ella la coge y se relame."""
     v = E.v; G = d * .46; k = en(t, G - .16, G + .04); a = me(26 * en(t, 0, .22), 5 + 7 * abs(math.sin(t * 13)), k); casita(E, t, abre=a, cae=me(3, 0, k), mira=(-.3, -.8), feliz=1, parp=.55 * k, q=1 - .03 * k * math.sin(t * 13)); fx_ = VX + 1.5 * .8
-    v.en(fx_ + .78, VY - .12, 0, 180); v.pose(braD=(me(74, 58, k), -6), antD=8, braI=(me(20, 96, en(t, G, G + .3)) + 9 * math.sin(t * 12) * k, 8), antI=10, tor=(8, 0), cab=(-14, 0)); v.cara(parp=.5 * k, boca=.3); p = E.mano(v, 'D'); z = E.zan; q = arco(p + Vector((-.10, 0, .06)), (fx_ - .55, VY, .95), en(t, G - .10, G + .10), .12); z.location = q; z.rotation_euler = (rad(180), rad(-45), 0); z.scale = (1.2 * (1 - en(t, G + .02, G + .12)) + .001,) * 3
+    v.en(fx_ + .78, VY - .12, 0, 180); v.pose(braD=(me(74, 58, k), -6), antD=8, braI=(me(20, 96, en(t, G, G + .3)) + 9 * math.sin(t * 12) * k, 8), antI=10, tor=(8, 0), cab=(-14, 58 * en(t, G + .05, G + .45))); v.cara(parp=.5 * k, boca=.3); p = E.mano(v, 'D'); z = E.zan; q = arco(p + Vector((-.10, 0, .06)), (fx_ - .55, VY, .95), en(t, G - .10, G + .10), .12); z.location = q; z.rotation_euler = (rad(180), rad(-45), 0); z.scale = (1.2 * (1 - en(t, G + .02, G + .12)) + .001,) * 3
     c = E.ca; c.pon(CX, 0, 0, 0, 1, 0, .97); c.cara((1, -.2), .45, .5); c.lengua(); quieto(E.b, 2.6, 5.2, 150, t)
     luz3(E, (fx_ + .3, VY), 1.6, 1.3); q = su(t / d); E.mira(Vector((me(-3.2, -3.6, q), me(3.3, 3.5, q), me(1.15, 1.25, q))) + temblor(t, .008), (fx_ + .05, VY, me(1.62, 1.58, q)), 21, me(-4, 1, q))
 
@@ -60,8 +60,8 @@ def m03(E, t, d):
 def p04(E): E.base('dia', ('mundo', 'casa'), 's')
 def m04(E, t, d):
     """Desde dentro de la boca: los dientes arriba y abajo, y tu en medio, tragando saliva."""
-    s, c = E.s, E.ca; a = me(5, 20, en(t, 0, d * .55)); c.pon(CX, 0, 0, 0, 1, a, 1, 0, .6 * math.sin(t * 5)); c.cara(); c.lengua(); quieto(s, FX + 2.7 + .25 * en(t, d * .4, d * .75), .0, 180, t, braI=(14, 16), braD=(14, 16), tor=(me(4, -12, en(t, d * .35, d * .7)), 0), cab=(-6, 4 * math.sin(t * 21) * en(t, d * .3, d * .5))); s.cara(susto=.9, pena=.9, boca=.5 * en(t, d * .4, d * .6))
-    E.babea(t + .4, [c.punto((-.32, y, 1 + .30 + 4.6 * math.tan(rad(a))), 'cu') for y in (-.98, 1.0)]); luz3(E, (FX + 2.6, 0), 1.2); foco(E.k4, (FX - 3.2, 0, 1.7), (FX - .3, 0, 1.4), 70, (255, 214, 196), .8); q = su(t / d); E.mira(Vector((me(FX - 3.5, FX - 3.0, q), .04, .92)) + temblor(t, .008), (FX + 2.7, 0, me(1.38, 1.44, q)), me(18, 20, q), me(3, -2, q))
+    s, c = E.s, E.ca; a = me(5, 20, en(t, 0, d * .55)); c.pon(CX, 0, 0, 0, 1, a, 1, 0, .6 * math.sin(t * 5)); c.cara(); c.lengua(); quieto(s, FX + 2.3 + .25 * en(t, d * .4, d * .75), .0, 180, t, braI=(14, 16), braD=(14, 16), tor=(me(4, -12, en(t, d * .35, d * .7)), 0), cab=(-6, 4 * math.sin(t * 21) * en(t, d * .3, d * .5))); s.cara(susto=.9, pena=.9, boca=.5 * en(t, d * .4, d * .6))
+    E.babea(t + .4, [c.punto((-.32, y, 1 + .30 + 4.6 * math.tan(rad(a))), 'cu') for y in (-.98, 1.0)]); luz3(E, (FX + 2.6, 0), 1.2); foco(E.k4, (FX - 3.2, 0, 1.7), (FX - .3, 0, 1.4), 70, (255, 214, 196), .8); q = su(t / d); E.mira(Vector((me(FX - 2.7, FX - 2.3, q), .04, 1.12)) + temblor(t, .008), (FX + 2.7, 0, me(1.38, 1.44, q)), me(18, 20, q), me(3, -2, q))
 
 
 def p05(E): E.base('dia', ('mundo', 'casa', 'pan', 'nubes'), 's')
@@ -87,11 +87,11 @@ def p07(E): E.base('dia', ('mundo', 'casa', 'nubes'), 'sc')
 def m07(E, t, d):
     """Empujas al cerdo; sale la alfombra, lo envuelve y adentro. Tu te quedas empujando el aire."""
     s, c, p = E.s, E.ca, E.c; L = d * .36; A = d * .50; G = d * .74; x = FX + me(2.75, 2.2, min(1, t / A)); k = en(t, L, A); v = en(t, A, G) ** 1.4; px = me(x, FX - 1.2, v); pz = .55 * math.sin(math.pi * min(1, v * 1.1)) * (v > 0) + .5 * v; w = math.sin(t * 13)
-    p.en(px, 0, pz, 180); p.raiz.scale = (me(1.25, .9, v),) * 3; p.pose(p0=16 * w, p1=-16 * w, p2=-16 * w, p3=16 * w, cab=(-14 + 20 * v, 10 * w * v), tor=(-20 * math.sin(math.pi * v), 0)); g = golpe(t, G, .3); a = me(34 * en(t, L * .5, L + .1), 0, en(t, G - .07, G + .06)); c.pon(CX, 0, 0, 0, 1, a, 1 - .10 * g + .02 * math.sin(t * 3), me(5 * k, 0, v)); c.cara((0, -.8), .55 * en(t, G, G + .1), 0, .9 * k * (1 - v), 1. * (t > G))
+    p.en(px, 0, pz, 180); p.raiz.scale = (me(1.25, .9, v),) * 3; p.pose(p0=16 * w, p1=-16 * w, p2=-16 * w, p3=16 * w, cab=(-14 + 20 * v, 46 * (1 - v) + 10 * w * v), tor=(-20 * math.sin(math.pi * v), 0)); g = golpe(t, G, .3); a = me(34 * en(t, L * .5, L + .1), 0, en(t, G - .07, G + .06)); c.pon(CX, 0, 0, 0, 1, a, 1 - .10 * g + .02 * math.sin(t * 3), me(5 * k, 0, v)); c.cara((0, -.8), .55 * en(t, G, G + .1), 0, .9 * k * (1 - v), 1. * (t > G))
     if L < t < G + .05: c.lengua((me(x + .05, px + .05, v) - FX, 0, me(.70, .95, v) + pz * .6), k, me(1.3, .5, k))
     else: c.lengua()
     f = en(t, A + .04, A + .34); s.en(x + .88 - .15 * f, 0, 0, 180); s.pose(cuerpo=me(16, 84, f), alto=me(-1, -8.5, f), braI=(me(76, 120, f), -4), braD=(me(76, 120, f), -4), antI=8, antD=8, musI=(me(26 + 20 * w, 0, f), 4), musD=(me(-26 - 20 * w, 0, f), 4), panI=-14, panD=-14, tor=(me(12, 0, f), 0), cab=(me(-12, -50, f), 0)); s.cara(enfado=.6 * (1 - f), susto=f, parp=.3 * (1 - f), boca=.4 + .4 * f)
-    E.nube_de(t - A - .28, (x + .5, 0, .05), .35); luz3(E, (FX + 1.4, 0), 2.0, 1.6); q = su(t / d); E.mira(Vector((FX + me(6.6, 6.0, q), me(-4.4, -3.9, q), me(1.1, 1.0, q))) + temblor(t, .01 + .10 * g), (FX + me(1.2, .8, q), .1, me(1.55, 1.75, q)), me(24, 23, q), me(-3, 2, q))
+    E.nube_de(t - A - .28, (x + .5, 0, .05), .35); luz3(E, (FX + 1.4, 0), 2.0, 1.6); q = su(t / d); E.mira(Vector((FX + me(5.0, 4.6, q), me(-5.4, -4.9, q), me(1.1, 1.0, q))) + temblor(t, .01 + .10 * g), (FX + me(2.0, 1.5, q), .1, me(1.50, 1.65, q)), me(24, 23, q), me(-3, 2, q))
 
 
 def p08(E): E.base('dia', ('mundo', 'casa', 'nubes'), 's')
@@ -153,7 +153,7 @@ def m14(E, t, d):
 def p15(E): E.base('dia', ('mundo', 'casa', 'casita', 'nubes'), '')
 def m15(E, t, d):
     """Se le echa encima con la boca abierta y se la traga entera."""
-    c = E.ca; G = d * .50; k = en(t, .0, G - .05); u = en(t, G - .06, G + .07); g = golpe(t, G + .04, .4); y = me(.4, 2.0, k); c.pon(CX + .9, y, .7 * math.sin(math.pi * min(1, t / G)), 84, 1, me(20, 62, en(t, 0, G * .7)) * (1 - u) + 5 * (1 + math.sin(t * 15)) * en(t, G + .2, G + .3), 1 - .12 * g, me(0, 10, k) * (1 - u), 0, TODO); c.cara((0, -.8), .6 * u, .9 * (1 - u), 0, u); c.lengua(); e = me(.80, .60, k); casita(E, t, CX + .9, me(VY - .4, VY - 1.8, k), 0, -90 + 0 * k, e, q=1.05, abre=22, mira=(0, .8), susto=1.); [setattr(o, 'hide_render', t > G + .02) for o in E.ve.raiz.children_recursive if t > G]
+    c = E.ca; G = d * .50; k = en(t, .0, G - .05); u = en(t, G - .06, G + .07); g = golpe(t, G + .04, .4); y = me(.4, 2.0, k); c.pon(CX + .3, y, .7 * math.sin(math.pi * min(1, t / G)), 66, 1, me(20, 62, en(t, 0, G * .7)) * (1 - u) + 5 * (1 + math.sin(t * 15)) * en(t, G + .2, G + .3), 1 - .12 * g, me(0, 10, k) * (1 - u), 0, TODO); c.cara((0, -.8), .6 * u, .9 * (1 - u), 0, u); c.lengua(); e = me(.80, .60, k); casita(E, t, CX + .9, me(VY - .4, VY - 1.8, k), 0, -90 + 0 * k, e, q=1.05, abre=22, mira=(0, .8), susto=1.); [setattr(o, 'hide_render', t > G + .02) for o in E.ve.raiz.children_recursive if t > G]
     w = max(0, t - G); E.ast.c.nada() if w == 0 else _ast(E, w, (CX + .9, VY - 2.2, 0)); E.nube_de(w - .02 if w > .02 else -1, (CX + .9, VY - 2.0, .1), 1.2)
     luz3(E, (CX + 2, VY - 2), 4.0, 2.4, h=2.); q = su(t / d); E.mira(Vector((CX + me(12.0, 11.2, q), me(3.8, 3.2, q), me(1.3, 1.6, q))) + temblor(t, .01 + .26 * g), (CX + 1.0, me(3.3, 2.8, q), me(3.8, 3.4, q)), 17, me(-3, 3, q))
 def _ast(E, u, c): P = E.ast.P.copy(); E.ast.P = P + np.array(c); E.ast.en(u); E.ast.P = P
@@ -169,15 +169,15 @@ def m16(E, t, d):
 def p17(E): E.base('dia', ('mundo', 'casa', 'cartel', 'nubes'), 's')
 def m17(E, t, d):
     """Clavas el cartel de SE VENDE de un golpe; la casa pone cara de no haber roto un plato."""
-    s, c = E.s, E.ca; G = d * .40; k = en(t, .05, G - .10); f = en(t, G - .10, G + .02); g = golpe(t, G, .3); c.pon(CX, 0, 0, 0, 1, 0, respira(t, .7) - .02 * g, 0, 0, TODO); c.cara((.9 * math.sin(t * 2.2 + 1), .9), .12, 0, .2, 1); c.lengua(); x = FX + 3.0; E.car.location = (x, .45, me(.30 + .55 * k, -.10, f)); E.car.rotation_euler = (rad(3 * math.sin(t * 40) * g), 0, rad(-6)); s.en(x - .05, -1.05, 0, me(60, 20, en(t, G + .1, G + .4))); z = en(t, G + .1, G + .35); s.pose(braI=(me(me(70, 150, k), 84, f), me(-8, 20, z)), antI=me(30, 10, f), braD=(me(me(70, 150, k), 60, f) * (1 - z) + 30 * z, me(-20, 40, z)), antD=(me(20, 96, z), -40 * z), tor=(me(-8 * k, 20, f) * (1 - z), 0), cab=(me(0, -6, z), 0)); s.cara(enfado=.4 * (1 - z), parp=.3 * z, boca=.35 * z)
-    E.nube_de(t - G, (x, .45, .05), .35); luz3(E, (x, 0), 1.7, 1.4); foco(E.k4, (FX + 5, -3, 5), (FX, 0, 2.6), 420, CAL, 2.); q = su(t / d); E.mira(Vector((x + me(4.6, 4.2, q), me(1.0, .6, q), me(1.75, 1.85, q))) + temblor(t, .008 + .08 * g), (x - .3, -.1, me(1.60, 1.65, q)), 24, me(-3, 2, q))
+    s, c = E.s, E.ca; G = d * .40; k = en(t, .05, G - .10); f = en(t, G - .10, G + .02); g = golpe(t, G, .3); c.pon(CX, 0, 0, 0, 1, 0, respira(t, .7) - .02 * g, 0, 0, TODO); c.cara((.9 * math.sin(t * 2.2 + 1), .9), .12, 0, .2, 1); c.lengua(); x = FX + 3.0; E.car.location = (x, .45, me(.30 + .55 * k, -.10, f)); E.car.rotation_euler = (rad(3 * math.sin(t * 40) * g), 0, rad(-6)); s.en(x - .05, -1.12, 0, me(60, 20, en(t, G + .1, G + .4))); z = en(t, G + .1, G + .35); s.pose(braI=(me(me(70, 150, k), 84, f) + 30 * z, me(-8, 12, z)), antI=me(30, 10, f), braD=(me(me(70, 150, k), 60, f) * (1 - z) + 30 * z, me(-20, 40, z)), antD=(me(20, 96, z), -40 * z), tor=(me(-8 * k, 20, f) * (1 - z), 0), cab=(me(0, -6, z), 0)); s.cara(enfado=.4 * (1 - z), parp=.3 * z, boca=.35 * z)
+    E.nube_de(t - G, (x, .45, .05), .35); luz3(E, (x, 0), 1.7, 1.4); foco(E.k4, (FX + 5, -3, 5), (FX, 0, 2.6), 420, CAL, 2.); q = su(t / d); E.mira(Vector((x + me(4.6, 4.2, q), me(1.0, .6, q), me(1.75, 1.85, q))) + temblor(t, .008 + .08 * g), (x - .3, .22, me(1.60, 1.65, q)), 19, me(-3, 2, q))
 
 
 def p18(E): E.base('dia', ('mundo', 'casa', 'esmeralda'), 'sn')
 def m18(E, t, d):
     """Una sola esmeralda cambia de mano."""
-    s, n = E.s, E.n; G = d * .45; k = en(t, 0, G); z = en(t, G + .02, d * .9); x = FX + 4.2; s.en(x, -.62, 0, 90); n.en(x + .02, .68, 0, -90); n.pose(braD=(me(50, 78, k) - 34 * z, -4), antD=8, braI=(14, 8), tor=(6 * k, 0), cab=(4, 0)); n.cara(boca=.5, parp=.2); s.pose(braD=(me(40, 74, k), -10), antD=me(20, 12, k) + 62 * z, braI=(12, 8), tor=(6 * k - 6 * z, 0), cab=(me(10, 14, z), 0)); s.cara(susto=.3 * z, boca=.3 + .3 * z)
-    a, b = E.mano(n), E.mano(s); E.esm.location = (a + Vector((.10, -.10, .20))).lerp(b + Vector((.10, .04, .22)), en(t, G - .06, G + .06)); E.esm.rotation_euler = (rad(180), 0, rad(90 + 22 * math.sin(t * 4))); c = E.ca; c.pon(CX, 0, 0, 0, 1, 0, respira(t), 0, 0, TODO); c.cara((1, -.6), .2, 0, 0, .5); c.lengua(); luz3(E, (x, 0), 1.3); q = su(t / d); E.mira(Vector((x + me(3.0, 2.5, q), me(-.35, -.1, q), me(1.45, 1.40, q))) + temblor(t, .006), (x, .03, me(1.42, 1.34, q)), 27, me(4, 0, q))
+    s, n = E.s, E.n; G = d * .45; k = en(t, 0, G); z = en(t, G + .02, d * .9); x = FX + 4.2; s.en(x, -.62, 0, 90); n.en(x + .02, .68, 0, -90); n.pose(braD=(me(50, 78, k) - 34 * z, -4), antD=8, braI=(14, 8), tor=(6 * k, 0), cab=(4, 34)); n.cara(boca=.5, parp=.2); s.pose(braD=(me(40, 74, k), -10), antD=me(20, 12, k) + 26 * z, braI=(12, 8), tor=(6 * k - 6 * z, 0), cab=(me(10, 14, z), -34)); s.cara(susto=.3 * z, boca=.3 + .3 * z)
+    a, b = E.mano(n), E.mano(s); E.esm.location = (a + Vector((.10, -.10, .20))).lerp(b + Vector((.10, .04, .22)), en(t, G - .06, G + .06)); E.esm.rotation_euler = (rad(180), 0, rad(90 + 22 * math.sin(t * 4))); c = E.ca; c.pon(CX, 0, 0, 0, 1, 0, respira(t), 0, 0, TODO); c.cara((1, -.6), .2, 0, 0, .5); c.lengua(); luz3(E, (x, 0), 1.3); q = su(t / d); E.mira(Vector((x + me(3.0, 2.5, q), me(-.35, -.1, q), me(1.45, 1.40, q))) + temblor(t, .006), (x, .03, me(1.42, 1.34, q)), 24, me(4, 0, q))
 
 
 def p19(E): E.base('dia', ('mundo', 'casa', 'nubes', 'cartel'), 'sn')

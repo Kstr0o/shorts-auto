@@ -38,9 +38,9 @@ def microcam(E, p, h, f, g=0., foc=None, ap=5.6): p, h = Vector(p), Vector(h); E
 def p01(E): E.base('dia', ('mundo', 'pan', 'nubes'), 'pabcd')
 def m01(E, t, d):
     """El panadero mengua delante de la camara y al bajar deja ver la arana enorme que tiene detras. Otros dos, ya diminutos, huyen."""
-    p = E.p; e = baja(t, -.35, 1.35, 1.12, .24, 4); E.tam(p, e); w = math.sin(t * 44); p.en(.012 * w, 0, 0, 0); p.pose(braI=(96 + 8 * w, 34), braD=(96 - 8 * w, 34), antI=50, antD=50, musI=(4 * w, 7), musD=(-4 * w, 7), tor=(-6, 5 * w), cab=(-4, 7 * w)); p.cara(susto=1, pena=1, boca=1)
-    h = en(t, .1, 1.3); arana(E, me(-2.5, -1.75, h), .05, 0, 1.75, f=t * 9, k=.35, alza=.55 + .45 * h + .05 * math.sin(t * 13), cuerpo=me(12, 26, h), cab=(me(4, 34, h), 4 * math.sin(t * 5)))
-    f = min(t, .5); E.pan.location = (.42, -.34 - .2 * f, max(.10, 1.05 + .6 * f - 6 * f * f) + .10 * abs(math.sin(max(0, t - .48) * 11)) * math.exp(-max(0, t - .48) * 5) * (t > .48)); E.pan.rotation_euler = (rad(72 * en(t, .1, .5)), rad(200 * f), .5)
+    p = E.p; e = baja(t, -.80, 1.30, 1.12, .24, 4); E.tam(p, e); w = math.sin(t * 44); p.en(.012 * w, -.12, 0, 0); p.pose(braI=(96 + 8 * w, 34), braD=(96 - 8 * w, 34), antI=50, antD=50, musI=(4 * w, 7), musD=(-4 * w, 7), tor=(-6, 5 * w), cab=(-4, 7 * w)); p.cara(susto=1, pena=1, boca=1)
+    h = en(t, -.5, 1.2); arana(E, me(-2.5, -1.75, h), me(.62, .10, h), me(-6, 0, h), 1.75, f=t * 9, k=.35, alza=.55 + .45 * h + .05 * math.sin(t * 13), cuerpo=me(12, 26, h), cab=(me(4, 34, h), 4 * math.sin(t * 5)))
+    f = min(t, .5); E.pan.location = (.42, -.62 - .2 * f, max(.10, 1.05 + .6 * f - 6 * f * f) + .10 * abs(math.sin(max(0, t - .48) * 11)) * math.exp(-max(0, t - .48) * 5) * (t > .48)); E.pan.rotation_euler = (rad(72 * en(t, .1, .5)), rad(200 * f), .5)
     for s, x, y, v, z, k in ((E.b, .5, .62, .5, .34, 0), (E.c, .3, -.60, .7, .20, 2), (E.d, -.7, 1.05, .4, .50, 4)): E.tam(s, z); s.en(x + v * t, y + .1 * v * t, .03 * abs(math.sin(t * 15 + k)), 8); corre(s, t * 26 + k, 1., braI=(150, 30), braD=(150, 30)); s.cara(susto=1, pena=.8, boca=.9)
     luz3(E, (0, 0), .9); foco(E.k4, (.8, -1.6, 1.4), (-1.6, 0, 1.0), 120, FRI, 1.4); q = en(t, 0, 1.45); E.mira(Vector((me(4.2, 3.0, q), me(-1.0, -.75, q), me(1.35, .42, q))) + temblor(t, .012), (-.2, 0, me(1.42, .74, q)), me(27, 30, q), me(-3, 2, q))
 
@@ -135,8 +135,8 @@ def p12(E): E.base('dia', ('mundo', 'briznas', 'chinas', 'flores', 'flor'), 'nq'
 def m12(E, t, d):
     """La flor sale arrancada hacia arriba, entra el sol y la gallina baja la cabeza hasta el nino."""
     _refugio(E, t, False); n = E.n; c = d * .24; k = en(t, c, c + .42); b = en(t, d * .52, d * .92); n.j['cab'].rotation_euler.y = rad(me(14, -36, en(t, c, c + .3))); n.cara(susto=1, pena=1, boca=en(t, c, c + .2)); E.tam(n, me(.092, .070, en(t, d * .5, d * .8)))
-    w = math.sin(t * 8); gallina(E, gx - .74, gy + .18, -10, 1.2, tor=me(me(58, -4, k), 60, b), cab=me(me(30, 0, k), 20, b) + 2 * w, gira=me(0, 12 * w, b), ala=30 * math.sin(math.pi * k), pI=5, pD=-5); bpy.context.view_layer.update(); H = E.ga.j['cab'].matrix_world @ Vector((5 * miedo.Q, 0, 2 * miedo.Q)); z = max(0, t - d * .52); E.flor.location = Vector((gx, gy, 0)).lerp(H - Vector((0, 0, .47)), k) + Vector((-.9 * z, -.5 * z, .6 * z - 2.4 * z * z)); E.flor.rotation_euler = (rad(26 * k + 300 * z), rad(-34 * k), .4); E.salta(t - c, (gx, gy, .01), .42)
-    luz3(E, (gx, gy), me(.75, 1.25, k), .36, h=.6); q = su(t / d); microcam(E, Vector((gx + me(1.0, .66, q), gy - me(.05, .16, q), me(.10, .075, q))) + temblor(t, .012 * golpe(t, c, .25)), (gx - .06, gy + .13, me(.24, me(.52, .13, b), k)), me(42, me(21, 36, b), k), me(-4, 4, q), me(.95, .62, q), 11)
+    w = math.sin(t * 8); gallina(E, gx - me(.74, 1.12, b), gy + .18, -10, 1.2, tor=me(me(58, -4, k), 40, b), cab=me(me(30, 0, k), 10, b) + 2 * w, gira=me(0, 12 * w, b), ala=30 * math.sin(math.pi * k), pI=5, pD=-5); bpy.context.view_layer.update(); H = E.ga.j['cab'].matrix_world @ Vector((5 * miedo.Q, 0, 2 * miedo.Q)); z = max(0, t - d * .40); E.flor.location = Vector((gx, gy, 0)).lerp(H - Vector((0, 0, .47)), k) + Vector((-.4 * z, -2.4 * z, .5 * z - 2.4 * z * z)); E.flor.rotation_euler = (rad(26 * k + 300 * z), rad(-34 * k), .4); E.salta(t - c, (gx, gy, .01), .42)
+    luz3(E, (gx, gy), me(.75, 1.25, k), .36, h=.6); q = su(t / d); microcam(E, Vector((gx + me(1.0, .66, q), gy - me(.05, .16, q), me(.10, .075, q))) + temblor(t, .012 * golpe(t, c, .25)), (gx - .06, gy + me(.13, .06, b), me(.24, me(.52, .20, b), k)), me(42, me(21, 29, b), k), me(-4, 4, q), me(.95, .62, q), 11)
 
 
 def _cara(E, t, tor=52, cab=18, x=-.95, **p): w = math.sin(t * 8); return gallina(E, gx + x, gy + .10, 0, 1.2, tor=tor, cab=cab + 2 * w, gira=5 * w, **{**dict(ala=8, pI=5, pD=-5), **p})

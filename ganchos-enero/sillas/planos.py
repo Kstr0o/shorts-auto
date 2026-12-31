@@ -152,7 +152,7 @@ def p15(E): E.base('alba', ('mundo', 'campana', 'sillas', 'quemados', 'bas'), 's
 def m15(E, t, d):
     """Su mano ya casi toca el respaldo; tu estas al fondo, diminuto."""
     E.corro([]); E.silla(0, 0, 0, 0); E.quema(QUEM[3:8]); k = en(t, .1, d * .7); viejo(E, -1.15, -.42, 14, t, 0, braI=(me(40, 74, k), -4), antI=6, tor=(26, 0), cab=(-18, me(0, -20, k))); E.v.cara(enfado=.5, mira=(-.4, 0)); s = E.s; s.en(6.2, .9, 0, 188); s.pose(tor=(20, 0), braI=(30, 16), braD=(-20, 16), antI=40, antD=40, musI=24, musD=-20, panD=-20, cab=(-14, 0)); s.cara(susto=.7, enfado=.5)
-    foco(E.k1, (-.4, 2., 2.4), (-.6, 0, 1.), 110, CAL, 1.); foco(E.k2, (-2.4, 1.2, 1.6), (-.9, 0, 1.1), 60, FRI, 1.2); foco(E.k4, (4.6, -.6, 2.8), (6.2, .9, 1.2), 160, CAL, 1.2); q = su(t / d); E.mira(Vector((me(-3.0, -2.8, q), me(.95, 1.10, q), me(1.45, 1.3, q))) + temblor(t, .006), (me(.6, .9, q), .02, me(1.02, 1.0, q)), 21, me(-4, 0, q))
+    foco(E.k1, (-.4, 2., 2.4), (-.6, 0, 1.), 110, CAL, 1.); foco(E.k2, (-2.4, 1.2, 1.6), (-.9, 0, 1.1), 60, FRI, 1.2); foco(E.k4, (4.6, -.6, 2.8), (6.2, .9, 1.2), 160, CAL, 1.2); q = su(t / d); E.mira(Vector((me(-3.0, -2.8, q), me(.95, 1.10, q), me(1.45, 1.3, q))) + temblor(t, .006), (me(.6, .9, q), -.16, me(1.02, 1.0, q)), 19.5, me(-4, 0, q))
 
 
 def p16(E): E.base('alba', ('mundo', 'campana', 'quemados', 'solp'), 's')
