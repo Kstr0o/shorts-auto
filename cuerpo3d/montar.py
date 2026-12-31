@@ -5,15 +5,16 @@ P = {n: (a, b) for n, a, b in K['planos']}; norm = lambda s: ''.join(c for c in 
 F = lambda s: ImageFont.truetype(AQ + '/../assets/fuentes/Baloo2-ExtraBold.ttf', max(8, int(s * k))); AM = (255, 214, 64)
 a, b = P['meses']; m = (b - a) / 3
 # (primer fotograma, ultimo, texto, plano, punto, desplazamiento del texto respecto al punto)
-R = [(W(4, 'bolsa'), W(4, 'bolsa') + 50, 'LA BOLSA', 'bolsa', 'pared', (330, -150)), (W(4, 'puntito'), P['bolsa'][1], 'EL PUNTO NEGRO', 'bolsa', 'punto', (400, -190)), (W(5, 'superficie'), W(5, 'revés') - 22, 'TU PIEL', 'tira', 'piel', (240, -210)), (W(5, 'revés') + 10, P['tira'][1], 'LA PARED DEL QUISTE', 'tira', 'pared', (330, 60)),
-     (P['fuera'][0] + 4, P['fuera'][1], 'TU PIEL', 'fuera', 'piel', (-330, -190)), (P['hacia'][0] + 2, P['hacia'][1], 'EL QUISTE', 'hacia', 'pared', (330, -60)), (W(9, 'bolsa'), W(9, 'bolsa') + 44, 'LA BOLSA', 'queda', 'pared', (330, -130))]
-C = [(round(a + m * i), round(a + m * (i + 1)) - 2, f'MES {i + 1}', 930) for i in range(3)] + [(W(8, 'piel'), P['muerta'][1], 'PIEL MUERTA', 905)]
+R = [(W(4, 'bolsa'), W(4, 'bolsa') + 50, 'LA BOLSA', 'bolsa', 'pared', (330, -150)), (W(4, 'puntito'), P['bolsa'][1], 'EL PUNTO NEGRO', 'bolsa', 'punto', (400, -190)),
+     (P['fuera'][0] + 4, P['fuera'][1], 'TU PIEL', 'fuera', 'piel', (-330, -190)), (W(9, 'bolsa'), W(9, 'bolsa') + 44, 'LA BOLSA', 'queda', 'pared', (330, -130))]
+# (primer fotograma, ultimo, texto, altura, tamano, color), centrados
+C = [(round(a + m * i), round(a + m * (i + 1)) - 2, f'MES {i + 1}', 930, 96, 'white') for i in range(3)] + [(W(5, 'superficie'), W(5, 'revés') - 26, 'TU PIEL', 930, 96, 'white'), (W(5, 'revés') - 8, P['tira'][1], 'LA PARED', 330, 96, 'white'), (P['hacia'][0] + 2, P['hacia'][1], 'EL QUISTE', 540, 96, 'white'), (W(8, 'piel'), P['muerta'][1], 'PIEL MUERTA', 905, 128, AM)]
 def texto(d, x, y, t, s, c, al=1.):
     f = F(s); q = d.textbbox((0, 0), t, font=f, stroke_width=int(7 * k)); d.text((x - (q[0] + q[2]) / 2, y - (q[1] + q[3]) / 2), t, font=f, fill=c, stroke_width=int(7 * k), stroke_fill=(12, 10, 16)); return (q[2] - q[0]) / 2, (q[3] - q[1]) / 2
 def rotula(im, n):
     d = ImageDraw.Draw(im)
-    for i, j, t, y in C:
-        if i <= n < j: texto(d, w / 2, y * k, t, (96 if t[0] == 'M' else 128) * (1 + .14 * max(0, 1 - (n - i) / 4)), 'white' if t[0] == 'M' else AM)
+    for i, j, t, y, s, c in C:
+        if i <= n < j: texto(d, w / 2, y * k, t, s * (1 + .14 * max(0, 1 - (n - i) / 4)), c)
     for i, j, t, pl, pt, (dx, dy) in R:
         if i <= n < j:
             u, v = K['pos'][str(n)][pt]; x, y = u * w, (1 - v) * h; e = min(1, (n - i + 1) / 5); tx, ty = x + dx * k * e, y + dy * k * e; d.line([(x, y), (tx, ty)], fill=(12, 10, 16), width=int(11 * k)); d.line([(x, y), (tx, ty)], fill='white', width=int(5 * k)); r = 11 * k; d.ellipse((x - r, y - r, x + r, y + r), fill=AM, outline=(12, 10, 16), width=max(1, int(3 * k)))
