@@ -1,0 +1,89 @@
+name: Llamadas, imagen del episodio (no sube nada)
+
+# Pinta los planos de llamada/planos.py repartidos en 20 maquinas y deja el video mudo en llamada/imagen/. Se lanza cambiando llamada/pedido.json.
+# Con "de": <numero de una ejecucion> en el pedido no pinta: vuelve a unir los fotogramas de aquella.
+# Con "de" y ademas "planos": "p03,p20" pinta solo esos planos y los pone encima de los de aquella ejecucion.
+on:
+  push:
+    branches: [claude/project-thread-kryl48]
+    paths: ['llamada/pedido.json']
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency: llamada
+
+jobs:
+  personajes:       # Blender Studio (CC-BY), se bajan una sola vez
+    runs-on: ubuntu-latest
+    outputs: {de: '${{ steps.p.outputs.de }}', planos: '${{ steps.p.outputs.planos }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: jq -r '"de=\(.de // "")", "planos=\(.planos // "")"' llamada/pedido.json >> "$GITHUB_OUTPUT"
+      - id: c
+        uses: actions/cache@v4
+        with: {path: rigs, key: rigs-llamada-1}
+      - if: steps.c.outputs.cache-hit != 'true'
+        run: |
+          B=https://studio.blender.org/download-source/files; mkdir -p rigs/rain rigs/ellie rigs/rex
+          curl -fsSL --retry 4 -o rigs/rain/rain.blend $B/ec/a3/eca33a5611bd4ac174e6e03c4e5f4c7d-4.blend
+          curl -fsSL --retry 4 -o rigs/ellie/ellie.blend $B/01/01a02cb0fed8e700b38bdaf7b4ef75df/01a02cb0fed8e700b38bdaf7b4ef75df.blend
+          curl -fsSL --retry 4 -o rigs/rex/rex.blend $B/cb/cb8d453b64a548d03bcee7671f83e599/cb8d453b64a548d03bcee7671f83e599.blend
+          ls -la rigs/*
+      - uses: actions/upload-artifact@v4
+        with: {name: rigs, path: rigs, retention-days: 1, compression-level: 0}
+
+  pinta:
+    needs: personajes
+    if: needs.personajes.outputs.de == '' || needs.personajes.outputs.planos != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [cuarto 0/17, cuarto 1/17, cuarto 2/17, cuarto 3/17, cuarto 4/17, cuarto 5/17, cuarto 6/17, cuarto 7/17, cuarto 8/17, cuarto 9/17, cuarto 10/17, cuarto 11/17, cuarto 12/17, cuarto 13/17, cuarto 14/17, cuarto 15/17, cuarto 16/17, central 0/3, central 1/3, central 2/3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - uses: actions/download-artifact@v4
+        with: {name: rigs, path: rigs}
+      - run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq libxrender1 libxi6 libxkbcommon0 libsm6 libice6 libgl1 libegl1 libxxf86vm1 libxfixes3
+          pip install -q bpy==5.2.6
+      - env:
+          RIGS: ${{ github.workspace }}/rigs
+          PARTE: ${{ matrix.parte }}
+          PLANOS: ${{ needs.personajes.outputs.planos }}
+        run: |
+          set -- $PARTE; P=$(jq -r '"\(.w) \(.h) \(.m) \(.paso)"' llamada/pedido.json)
+          for v in 1 2 3; do python llamada/render.py $1${PLANOS:+:$PLANOS} $P f $2 > log.txt 2>&1 && ok=1 && break; tail -5 log.txt; done; grep -E "HECHO|Error" log.txt | tail -40; [ -n "$ok" ]
+          echo "NOMBRE=$(echo $PARTE | tr ' /' '--')" >> "$GITHUB_ENV"
+      - uses: actions/upload-artifact@v4
+        with: {name: 'f-${{ env.NOMBRE }}', path: f, retention-days: 3, compression-level: 0}
+
+  une:
+    needs: [personajes, pinta]
+    if: ${{ !cancelled() && !failure() }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - if: needs.personajes.outputs.de != ''
+        uses: actions/download-artifact@v4
+        with: {pattern: f-*, path: f, merge-multiple: true, run-id: '${{ needs.personajes.outputs.de }}', github-token: '${{ github.token }}'}
+      - if: needs.pinta.result == 'success'
+        uses: actions/download-artifact@v4
+        with: {pattern: f-*, path: f, merge-multiple: true}
+      - env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          pip install -q --break-system-packages imageio-ffmpeg; FF=$(python3 -c 'import imageio_ffmpeg as i; print(i.get_ffmpeg_exe())')
+          W=$(jq .w llamada/pedido.json); N=$(jq .paso llamada/pedido.json); ls f | wc -l; mkdir -p llamada/imagen
+          $FF -nostdin -v error -y -framerate $((24 / N)) -pattern_type glob -i 'f/*.jpg' -c:v libx264 -crf 14 -preset slow -pix_fmt yuv420p llamada/imagen/caso1_$W.mp4; ls -la llamada/imagen
+          cd llamada/imagen; split -b 20M -d -a 1 caso1_$W.mp4 caso1_$W.mp4.; rm caso1_$W.mp4       # a trozos y por la API: el git de aqui se atasca bajando toda la historia
+          for f in *; do
+            U=repos/$GITHUB_REPOSITORY/contents/llamada/imagen/$f; S=$(gh api "$U?ref=$GITHUB_REF_NAME" --jq .sha 2>/dev/null) || S=
+            base64 -w0 "$f" > /tmp/b; jq -n --rawfile c /tmp/b --arg b "$GITHUB_REF_NAME" --arg m "Llamadas: imagen del caso 1 a $W [skip ci]" --arg s "$S" '{message: $m, branch: $b, content: $c} + (if $s != "" then {sha: $s} else {} end)' > /tmp/j
+            for i in 1 2 3; do gh api -X PUT "$U" --input /tmp/j --jq .content.path && break; sleep 5; done
+          done
