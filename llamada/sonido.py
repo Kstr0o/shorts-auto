@@ -22,7 +22,7 @@ tel = [(W(8, 2)-.05, F(8)+.05), (W(12, 5)-.05, F(12)+.05)]       # la operadora 
 limpia = A.copy(); T_ = np.zeros(N)
 for a, b in tel: x = trozo(a, b); limpia -= x; T_ += x
 T_ = fil(np.tanh(fil(T_, 420, 3300, 4)*7)/4.2, 380, 3600, 3)*1.25
-pon(0, limpia, 0); pon(0, T_, 0, .12); cu = sum(trozo(I(k)-.02, F(k)+.02) for k in (0, 2, 3, 4, 6, 7, 9, 10, 11, 13, 14)); pon(0, eco(cu, .5, 11)[:N], -17)
+pon(0, limpia, 0); pon(0, T_, 0, .12); VOZ = M.copy(); M[:] = 0; cu = sum(trozo(I(k)-.02, F(k)+.02) for k in (0, 2, 3, 4, 6, 7, 9, 10, 11, 13, 14)); pon(0, eco(cu, .5, 11)[:N], -17)
 # --- ambientes: central (murmullo y teclas) y cuarto (noche)
 central = [(F(0)+.06, F(1)+.08), (F(3)+.05, I(4)-.05), (F(4)+.05, F(5)+.07), (F(7)+.17, W(8, 2)-.05), (F(11)+.12, W(12, 5)-.05), (ENTRA+2.85, FIN)]
 mur = fil(ruido(FIN), 180, 900)*(1 + .5*np.sin(ej(FIN)*2*np.pi*3.1)*np.sin(ej(FIN)*2*np.pi*.7)); mur /= mur.std(); gr = fil(rng.standard_normal((N, 2)), 60, 420); gr /= gr.std()
@@ -44,8 +44,8 @@ def barrido(d, a, b, k=1.): t = ej(d); x = fil(ruido(d), a, b); return x*np.sin(
 t = ej(1.6); pon(SUSTO, np.sin(2*np.pi*(62*t - 9*t*t))*env(t, .01, 2.6), -8); q = ej(.9); pon(SUSTO-.02, sum(np.sin(2*np.pi*f*q*(1+.012*np.sin(2*np.pi*6*q)) + p)*env(q, .05, 3.4) for f, p in ((1244, 0), (1318, 1), (1479, 2)))/3, -27)       # se da cuenta
 t = ej(1.1); C12 = W(9, 2)-.05; pon(C12+.10, (sum(np.sin(2*np.pi*f*t)*a for f, a in ((2310, 1), (3470, .7), (5120, .5), (6890, .35)))*env(t, .012, 4.5) + .8*fil(ruido(1.1), 4500, 12000)*env(t, .05, 11))/2, -25, .3)       # brillo del cuchillo
 a = F(9)+.05
-for i in range(4): x = golpe(150 + 14*i, .22, 30, 1.2, 3600); pon(a + .1 + (i+.25)/2.6, x, -9.5 - (i % 2), .45); pon(a + .1 + (i+.25)/2.6, eco(x, .4, 11), -20, .45)
-m = A[int(I(5)*R):int(F(5)*R)]; m = np.interp(np.arange(0, len(m), .82), np.arange(len(m)), m); m = fil(m, 160, 430, 4); pon(a + .16, borde(m/np.abs(m).max()*.35, .03, .1), -7, .45)       # la madre, amordazada, dentro del armario
+for i in range(1, 5): x = golpe(150 + 14*i, .22, 30, .9, 2200); pon(a + .1 + (i+.25)/2.6, x, -13 + (i > 2)*2, .5); pon(a + .1 + (i+.25)/2.6, eco(x, .4, 11), -23, .5)
+m = A[int(I(5)*R):int(F(5)*R)]; m = np.interp(np.arange(0, len(m), .82), np.arange(len(m)), m); m = fil(m, 160, 430, 4); pon(a + .75, borde(m/np.abs(m).max()*.35, .03, .1), -12, .5)       # la madre, amordazada, dentro del armario
 t = ej(1.3); x = golpe(74, .9, 6.5, 1.5, 4200); pon(ENTRA, x, -1.5, -.3); pon(ENTRA, eco(x, 1.1, 5), -10, -.3); pon(ENTRA+.02, fil(ruido(.5), 700, 5200)*env(ej(.5), .001, 14), -14, -.3)
 for i in range(7): pon(ENTRA + .10 + rng.uniform(0, .42), fil(golpe(rng.uniform(190, 420), .09, 60, 1.2, 5000), 150), -19, rng.uniform(-.7, .2))
 pon(KNOCK[2]+.10, barrido(.25, 500, 3000), -28); pon(ENTRA-.32, barrido(.36, 300, 2600), -22)
@@ -66,5 +66,5 @@ for k in range(5): pon(L[k]-.15, acorde([n(m) for m in H[k]], L[k+1]-L[k]+.4, 65
 d = KNOCK[0]-F(11)-.1; pon(F(11)+.1, barrido(d, 200, 1500)*np.linspace(0, 1, int(d*R))**2, -26)
 pon(KNOCK[2]+.1, acorde([n(33), n(45), n(46)], ENTRA-KNOCK[2], 420, 3.), -24); pon(ENTRA+.8, acorde([n(41), n(53), n(60), n(64), n(69)], 2.3, 1500, .3), -25); pon(ENTRA+2.75, acorde([n(45), n(57), n(60), n(64)], FIN-ENTRA-2.75, 800, .3), -27)
 # --- acabado
-v = np.sqrt(np.convolve(A**2, np.ones(4800)/4800, 'same')); pico = np.abs(M).max(); M = np.tanh(M*1.15)/1.05; M[:int(.004*R)] *= np.linspace(0, 1, int(.004*R))[:, None]; M[-int(.01*R):] *= np.linspace(1, 0, int(.01*R))[:, None]
+v = np.sqrt(np.convolve(A**2, np.ones(7200)/7200, 'same')); M = VOZ + M*(1 - .42*np.clip(v/.05, 0, 1))[:, None]; pico = np.abs(M).max(); M = np.tanh(M*1.15)/1.05; M[:int(.004*R)] *= np.linspace(0, 1, int(.004*R))[:, None]; M[-int(.01*R):] *= np.linspace(1, 0, int(.01*R))[:, None]
 sf.write(V + 'mezcla.wav', M, R); print('mezcla', round(FIN, 2), 's, pico antes', round(pico, 2))

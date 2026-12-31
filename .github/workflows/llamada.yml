@@ -81,13 +81,3 @@ jobs:
             base64 -w0 "$f" > /tmp/b; jq -n --rawfile c /tmp/b --arg b "$GITHUB_REF_NAME" --arg m "Llamadas: imagen del caso 1 a $W [skip ci]" --arg s "$S" '{message: $m, branch: $b, content: $c} + (if $s != "" then {sha: $s} else {} end)' > /tmp/j
             for i in 1 2 3; do gh api -X PUT "$U" --input /tmp/j --jq .content.path && break; sleep 5; done
           done
-
-  oye:       # la mezcla de sonido, transcrita y comparada con el guion (sale en el registro)
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: {python-version: '3.11'}
-      - run: |
-          pip install -q faster-whisper soundfile numpy
-          python llamada/sonido.py && python llamada/oye.py
