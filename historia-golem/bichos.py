@@ -1,4 +1,4 @@
-# Zombi, creeper, cerdo y saqueador del juego, y el tinte de golpe (rojo) o de explosion (blanco).
+# Zombi, creeper, cerdo, saqueador y enderman del juego, y el tinte de golpe (rojo) o de explosion (blanco).
 import bpy, math
 import mc, seres
 from mc import pieza, vacio, lin
@@ -119,3 +119,20 @@ class Warden(Ser):
         for o, sg in zip(s.ant, (-1, 1)): o.rotation_euler = (0, 0, math.radians(g * sg))
     def costillas(s, g):
         for o, sg in zip(s.cos, (-1, 1)): o.rotation_euler = (0, 0, math.radians(g * sg))
+
+
+class Enderman(Ser):
+    """Medidas y textura del juego. cara(boca): al enfadarse la cabeza se le separa de la mandibula, como en el juego; luz: brillo de los ojos."""
+    miembros = ('braI', 'braD', 'antI', 'antD', 'musI', 'musD', 'panI', 'panD')
+    def __init__(s, nombre='enderman'):
+        t = 'entity/enderman/enderman'; M = [mc.material(t, nombre=nombre, rug=.6)]; W = dict(tw=64, th=32); s.raiz = vacio(nombre); s.alto = 29 * Q; s.cad = vacio(nombre + 'cad', s.raiz, (0, 0, s.alto)); s.j = {}
+        def pz(n, cj, piv, padre): o = pieza(nombre + n, cj, M, piv, padre, **W); s.j[n] = o; return o
+        tor = pz('tor', [(32, 16, -4, -9, -2, 8, 12, 4)], (0, 0, 0), s.cad); cab = s.j['cab'] = vacio(nombre + 'cab', tor, (0, 0, 8 * Q)); s.cra = pieza(nombre + 'cra', [(0, 0, -4, -8, -4, 8, 8, 8)], M, (0, 0, 0), cab, **W); pieza(nombre + 'man', [(0, 16, -4, -8, -4, 8, 8, 8, {'inf': -.5})], M, (0, 0, 0), cab, **W)
+        for n, sg in (('D', -1), ('I', 1)):
+            e = {'espejo': sg > 0}; b = pz('bra' + n, [(56, 0, -1, -2, -1, 2, 30, 2, {'corte': (0, 15), **e})], (5 * sg, -7, 0), tor); pz('ant' + n, [(56, 0, -1, -15, -1, 2, 30, 2, {'corte': (15, 30), 'inf': -.02, **e})], (0, 13, 0), b)
+            b = pz('mus' + n, [(56, 0, -1, 0, -1, 2, 30, 2, {'corte': (0, 15), **e})], (2 * sg, 0, 0), s.cad); pz('pan' + n, [(56, 0, -1, -15, -1, 2, 30, 2, {'corte': (15, 30), 'inf': -.02, **e})], (0, 15, 0), b)
+        s.mo = [mc.liso(nombre + 'o%d' % k, c, .5, 4.) for k, c in enumerate(((250, 121, 224), (250, 0, 204)))]; s.ojo = [placa(nombre + 'ojo%d' % c, 1, 1, s.mo[c in (1, 6)], s.cra, (4 * Q, (c - 3.5) * Q, 3.5 * Q), .06) for c in (0, 1, 2, 5, 6, 7)]
+        s.manoI = vacio(nombre + 'manoI', s.j['antI'], (0, 0, -14 * Q)); s.manoD = vacio(nombre + 'manoD', s.j['antD'], (0, 0, -14 * Q)); s.cara()
+    def cara(s, boca=0., luz=4., **k):
+        s.cra.location.z = 5 * Q * boca
+        for m in s.mo: m.node_tree.nodes['P'].inputs['Emission Strength'].default_value = luz
