@@ -271,7 +271,7 @@ def barrer(carpeta):
     nuevos = cortos(mirar, set(E['canales']))
     E['canales'] = {c: F[c] for c in mirar}
     limite = (HOY - dt.timedelta(days=90)).isoformat()
-    E['videos'] = {i: v for i, v in {**E['videos'], **nuevos}.items() if v[1] >= limite and v[0] in E['canales']}
+    E['videos'] = {i: v for i, v in {**E['videos'], **nuevos}.items() if v[1] >= limite and (v[0] in E['canales'] or v[2] >= MILLON)}  # los exitos se guardan siempre: cuentan para los formatos
     E['extra'] = juegos(E)
     guardar(carpeta, E, informe(E, leer_formatos(carpeta), E['extra']))
 

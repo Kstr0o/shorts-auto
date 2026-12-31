@@ -12,19 +12,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {sparse-checkout: radar}
-      - env:
-          YT_API_KEY: ${{ secrets.YT_API_KEY }}
-        run: |
-          pip install -q pillow
-          mkdir -p salida prueba; cp radar/datos/estado.json.gz salida/; cp radar/datos/estado.json.gz prueba/
-          if [ "$(jq -r .barrer radar/pedido.json)" = si ]; then  # barrido pequeno: hoy queda poca cuota
-            cp radar/config.json c.json
-            jq '.tope_busquedas=0|.max_canales=150|.paises=["DE","ES","JP"]' c.json > radar/config.json
-            python3 radar/radar.py barrer prueba > radar/datos/prueba_barrer.txt; cp c.json radar/config.json
-          fi
-          python3 radar/radar.py hoja salida "$(jq -r .hoja radar/pedido.json)"; cp salida/hoja.jpg radar/datos/; exit 0
-          python3 radar/radar.py buscar salida "$(jq -r .buscar radar/pedido.json)"
-          cp salida/hoja.jpg salida/buscar.md radar/datos/
       - run: |
+          git fetch origin radar && git worktree add -B radar ../radar-datos origin/radar \
+            || git worktree add --orphan -b radar ../radar-datos
+      - run: |
+          cp radar/datos/estado.json.gz ../radar-datos/
+          python3 radar/radar.py formatos ../radar-datos "$(cat radar/formatos.json)"
+      - name: Guardar en la rama radar
+        run: |
+          cd ../radar-datos
           git config user.name "shorts-bot" && git config user.email "shorts-bot@users.noreply.github.com"
-          git add radar/datos && git commit -q -m "Radar: datos de prueba" && git push
+          git checkout -q --orphan hoy  # un solo commit: el estado pesa 3 MB y cambia entero cada dia
+          git add -A && git commit -q -m "Radar $(date -u +%F)" && git push -f origin hoy:radar
