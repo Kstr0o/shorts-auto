@@ -18,7 +18,7 @@ prado('p04'); prado('p05'); ev('p04', .25, 'wolf_panting', -8, 1., 0, d['p04'] -
 # 6 el chat de noche
 soplo('p06', 0, d['p06'], 180, 420, -15); [ev('p06', .30 + .13 * k, 'random_wood_click', -19, 1.5 + .1 * (k % 3)) for k in range(4)]
 # 7 casi se cae
-a = .30; soplo('p07', 0, a, 200, 900, -12); tierra('p07', a, 12, -3, .5); grave('p07', a, 95, 28, 1.0, 0); ev('p07', a + .06, 'wolf_whine', 1, 1.12); m = de('p07', 5) + (de('p07', 5, True) - de('p07', 5)) * .62; ev('p07', m, 'random_pop', 2, .7); grave('p07', m, 70, 30, 1., 0); [late('p07', m + .15 + .4 * k, -3) for k in range(3)]
+a = .30; soplo('p07', 0, a, 200, 900, -12); tierra('p07', a, 12, -3, .5); grave('p07', a, 95, 28, 1.0, 0); ev('p07', a + .06, 'wolf_whine', 1, 1.12); m = de('p07', 5) + (de('p07', 5, True) - de('p07', 5)) * .62; ev('p07', m, 'random_pop', -2, .7); grave('p07', m, 70, 30, 1., -5); [late('p07', m + .15 + .4 * k, -3) for k in range(3)]
 # 8 cuarenta noches
 n = 7
 for j in range(1, 2 * n): u = d['p08'] / 1.02 * (1 - (1 - j / (2 * n)) ** (1 / 3)); ev('p08', u, 'random_wood_click', -7, 1.2 - .05 * (j % 2) * 4); soplo('p08', max(0, u - .08), .20, 500, 1800, -13, (-.4, .4)[j % 2])
