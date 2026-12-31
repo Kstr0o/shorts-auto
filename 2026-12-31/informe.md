@@ -341,13 +341,13 @@ Comentarios de primer nivel: 0, sin responder: 0
 Comentarios nuevos: 0
 
 ## Ingenieria a Fondo
-Error: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=UURbF4VnfaxIaJoshVq5kUxg&maxResults=50&key=AIzaSyCrZwNjk_-EoulRtcooFsM6Vr1-PhZWe-I&alt=json returned "The request cannot be completed because you have exceeded your <a href="/youtube
+Error: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=UURbF4VnfaxIaJoshVq5kUxg&maxResults=50&key=***&alt=json returned "The request cannot be completed because you have exceeded your <a href="/youtube
 
 ## Stud Town Stories
-Error: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=id%2Cstatistics%2CcontentDetails&id=UC8OTRR9qpOneJ6ztlU7_MnQ&key=AIzaSyCrZwNjk_-EoulRtcooFsM6Vr1-PhZWe-I&alt=json returned "The request cannot be completed because you have exceeded your <a href="/youtube/data/get
+Error: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=id%2Cstatistics%2CcontentDetails&id=UC8OTRR9qpOneJ6ztlU7_MnQ&key=***&alt=json returned "The request cannot be completed because you have exceeded your <a href="/youtube/data/get
 
 ## Overworld Untold
-Error: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=id%2Cstatistics%2CcontentDetails&id=UCspSnXxecv1Scf2XjEGDgNg&key=AIzaSyCrZwNjk_-EoulRtcooFsM6Vr1-PhZWe-I&alt=json returned "The request cannot be completed because you have exceeded your <a href="/youtube/data/get
+Error: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=id%2Cstatistics%2CcontentDetails&id=UCspSnXxecv1Scf2XjEGDgNg&key=***&alt=json returned "The request cannot be completed because you have exceeded your <a href="/youtube/data/get
 
 ## The Podcast Clipper
-Error: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=id%2Cstatistics%2CcontentDetails&id=UCaiRwlehZq8ha3ZR1hMjsLg&key=AIzaSyCrZwNjk_-EoulRtcooFsM6Vr1-PhZWe-I&alt=json returned "The request cannot be completed because you have exceeded your <a href="/youtube/data/get
+Error: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=id%2Cstatistics%2CcontentDetails&id=UCaiRwlehZq8ha3ZR1hMjsLg&key=***&alt=json returned "The request cannot be completed because you have exceeded your <a href="/youtube/data/get
