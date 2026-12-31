@@ -1,7 +1,7 @@
 # Corta cada frase de la toma elegida y la coloca en la linea de tiempo: voz/voz.flac + voz/tiempos.json (frase, inicio, fin, palabras)
 import json, os, subprocess, unicodedata, numpy as np, soundfile as sf
 AQ = os.path.dirname(os.path.abspath(__file__)); V = AQ + '/voz/'; C = json.load(open(AQ + '/caso1.json', encoding='utf-8'))['frases']
-TOMA = dict(narrador='narrador_202', pequeno='pequeno_210', mayor='mayor_011', papa='papa_000'); VEL = dict(narrador=1.06, pequeno=1.0, mayor=1.0, papa=1.08)
+TOMA = dict(narrador='narrador_202', pequeno='pequeno_210', mayor='mayor_011', papa='papa_101'); VEL = dict(narrador=1.06, pequeno=1.0, mayor=1.0, papa=1.08)
 HUECO = [.06, .10, .12, .08, .10, .10, .24, .34, .42, .45, 1.45, .30, .42, .10, .90, 1.35, .20, .55, .80, .14]       # silencio antes de cada frase: los largos son para el chiste
 NUM = {'0': 'cero', '1': 'uno', '2': 'dos'}; norm = lambda s: ''.join(NUM.get(c, c) for c in unicodedata.normalize('NFD', s.lower()) if c.isalnum())
 D = {q: (sf.read(V + t + '.flac', dtype='float32'), json.load(open(V + t + '.json', encoding='utf-8'))) for q, t in TOMA.items()}; it = {q: 0 for q in TOMA}; T = []; t = 0.; piezas = []
