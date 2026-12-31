@@ -1,4 +1,4 @@
-# Zombi, creeper, cerdo, saqueador y enderman del juego, y el tinte de golpe (rojo) o de explosion (blanco).
+# Zombi, creeper, cerdo, saqueador, enderman y perro del juego, y el tinte de golpe (rojo) o de explosion (blanco).
 import bpy, math
 import mc, seres
 from mc import pieza, vacio, lin
@@ -119,6 +119,27 @@ class Warden(Ser):
         for o, sg in zip(s.ant, (-1, 1)): o.rotation_euler = (0, 0, math.radians(g * sg))
     def costillas(s, g):
         for o, sg in zip(s.cos, (-1, 1)): o.rotation_euler = (0, 0, math.radians(g * sg))
+
+
+class Perro(Ser):
+    """El lobo domesticado del juego, con su collar. pose(sienta, cab, tor, p0..p3, cola, oreja): sienta de 0 (de pie) a 1; cola=(alzada, a los lados); oreja: cuanto las baja."""
+    PIE = dict(cab=((-1, 13.5, -7), 0), mel=((-1, 14, -3), 90), cu=((0, 14, 2), 90), cola=((-1, 12, 8), 36), p0=((-2.5, 16, 7), 0), p1=((.5, 16, 7), 0), p2=((-2.5, 16, -4), 0), p3=((.5, 16, -4), 0))
+    SEN = dict(cab=((-1, 13.5, -7), 0), mel=((-1, 16, -3), 72), cu=((0, 18, 0), 45), cola=((-1, 21, 6), 60), p0=((-2.5, 22.7, 2), -90), p1=((.5, 22.7, 2), -90), p2=((-2.49, 17, -4), -27), p3=((.51, 17, -4), -27))
+    def __init__(s, nombre='perro', collar=(200, 44, 38)):
+        t = 'entity/wolf/wolf_tame'; a = mc.pixeles(t).copy(); c = mc.pixeles('entity/wolf/wolf_collar'); q = c[..., 3] > 40; a[q] = [(*(int(v) * k // 255 for v, k in zip(p[:3], collar)), 255) for p in c[q]]; M = [mc.material(t, nombre=nombre, px=a, rug=.85)]; W = dict(tw=64, th=32); s.raiz = vacio(nombre); s.alto = 8 * Q; s.cad = vacio(nombre + 'cad', s.raiz, (0, 0, s.alto)); s.j = {}
+        for n, cj in dict(cab=[(0, 0, -2, -3, -2, 6, 6, 4), (0, 10, -.5, 0, -5, 3, 3, 4)], mel=[(21, 0, -3, -3, -3, 8, 6, 7)], cu=[(18, 14, -3, -2, -3, 6, 9, 6)], cola=[(9, 18, 0, 0, -1, 2, 8, 2)], **{'p%d' % k: [(0, 18, 0, 0, -1, 2, 8, 2)] for k in range(4)}).items(): s.j[n] = pieza(nombre + n, cj, M, (0, 0, 0), s.cad, **W)
+        s.ore = [pieza(nombre + 'ore%d' % k, [(16, 14, -1, -2, -.5, 2, 2, 1)], M, (x, -3, .5), s.j['cab'], **W) for k, x in enumerate((-1, 3))]; s.pose()
+    def pose(s, sienta=0., cab=0, tor=0, cola=(0, 0), oreja=0., **p):
+        cab = tuple(cab) + (0,) * (3 - len(cab)) if isinstance(cab, tuple) else (cab, 0, 0)
+        for n, o in s.j.items():
+            (a, g), (b, h) = s.PIE[n], s.SEN[n]; x, y, z = (u + (v - u) * sienta for u, v in zip(a, b)); o.location = (-z * Q, x * Q, (16 - y) * Q); r = g + (h - g) * sienta
+            if n == 'cab': o.rotation_euler = (math.radians(cab[2]), math.radians(cab[0]), math.radians(cab[1]))
+            elif n == 'cola': o.rotation_euler = (math.radians(cola[1]), math.radians(r + cola[0]), 0)
+            else: o.rotation_euler = (0, math.radians(r - p.get(n, 0) * (n[0] == 'p')), 0)
+        for o in s.ore: o.rotation_euler = (0, -math.radians(oreja), 0)
+        s.cad.location.z = s.alto
+    def cara(s, **k): pass
+    def anda(s, f, k=1., **p): w = 40 * k * math.sin(f); s.pose(p0=w, p1=-w, p2=-w, p3=w, **p)
 
 
 class Enderman(Ser):
