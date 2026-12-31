@@ -11,9 +11,9 @@ FRASES = ["In this village, if you look up, you fall up.", "And a little boy jus
           "There's another village up here. Upside down.", "Everyone who ever fell is still alive.", "But they have a rule too. Never look down.", "So nobody ever went home.", "And your rope only holds one.", "So you send her home.", "And her son looks up, to thank you."]
 PAUSA = [.2, .25, .3, .25, .2, .35, .25, .3, .3, .3, .3, .35, 0]
 BLOQUES = [(0, 2), (3, 5), (6, 9), (10, 12)]
-ENTRA = [0, (0, 1.75, 0), 1, 2, 3, (3, 2.3, 0), 4, 5, (5, 1.35, 0), (5, 2.75, 0), 6, 7, 8, (8, 1.7, 0), 9, 10, 11, 12, (12, 1.75, 0)]
+ENTRA = [0, (0, 1.20, 0), 1, 2, 3, (3, 1.25, 0), 4, 5, (5, 1.0, 0), (5, 2.42, 0), 6, 7, 8, (8, 1.08, 0), 9, 10, 11, 12, (12, 1.05, 0)]
 tiempos = lambda voz=None: comun.tiempos(FRASES, PAUSA, voz)
-cortes = lambda T: comun.cortes(T, ENTRA, .95)
+cortes = lambda T: comun.cortes(T, ENTRA, .6)
 construir = cielo.Cielo
 CAL, FRI, ROS, NAR = (255, 226, 190), (190, 214, 255), (255, 200, 236), (255, 184, 120)
 SUEL = .75                                                                        # segundo en que se le va el pie a la madre
@@ -142,7 +142,7 @@ def p11(E): E.base('arriba', ('mundo', 'otro', 'capa'), 'sabce')
 def m11(E, t, d):
     """Se pone de pie y la camara se aleja y gira: la aldea esta colgada del cielo y la suya queda debajo."""
     s = E.s; k = en(t, d * .30, d * .80); s.en(0, 0, 0, 0); s.pose(cab=(10, 44 * math.sin(t * 2.6)), tor=(6, 12 * math.sin(t * 2.6)), braI=(14, 14), braD=(14, 14), antI=20, antD=20); s.cara(susto=.8, mira=math.sin(t * 2.6)); _sube_cuerda(E, s, ALTO - 1); _vecino(E.a, -3.2, 1.3, 0, t); _vecino(E.b, -4.4, -1.2, 10, t, 2); _vecino(E.c, -6.5, .9, 0, t, 4); _vecino(E.e, -8.5, -.8, 0, t, 5)
-    luz3(E, (0, 0), 1., CAL, ROS); a, b = Vector((3.6, -1.0, 1.5)), Vector((17, -6, 11)); E.mira(a.lerp(b, k) + temblor(t, .01), Vector((0, 0, 1.2)).lerp(Vector((-9, 0, 19)), k), me(26, 17, k), 180 * su((t - d * .22) / (d * .62)))
+    luz3(E, (0, 0), 1., CAL, ROS); a, b = Vector((3.6, -1.0, 1.5)), Vector((17, -6, 11)); E.mira(a.lerp(b, k) + temblor(t, .01), Vector((0, 0, 1.2)).lerp(Vector((-9, 0, 15)), en(t, d * .52, d * .92)), me(26, 17, k), 180 * su((t - d * .22) / (d * .62)))
 
 
 def p12(E): E.base('arriba', ('mundo', 'otro', 'capa', 'zap1'), 'mabce'); E.calza(1, E.m, 'I')
