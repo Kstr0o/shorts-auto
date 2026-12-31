@@ -7,7 +7,7 @@ AQ = os.path.dirname(os.path.abspath(__file__)); CASO = os.environ.get('MIL') or
 suave = lambda x: (lambda x: x*x*(3-2*x))(max(0., min(1., x))); paso = lambda t, a, b: suave((t-a)/(b-a)); mez = lambda a, b, k: a + (b-a)*k; onda = lambda t, f, s=0.: sin(t*f*6.283 + s)*.6 + sin(t*f*1.73*6.283 + s*2.1)*.4
 rapido = lambda t, a, b: 1 - (1 - max(0., min(1., (t-a)/(b-a))))**3; hacia = lambda x, y, X, Y: np.degrees(np.arctan2(X-x, -(Y-y)))
 def mg(A, B, k): return {n: tuple(mez(np.array(A.get(n, CARA[n]), float), np.array(B.get(n, CARA[n]), float), k)) if isinstance(CARA[n], tuple) else mez(A.get(n, CARA[n]), B.get(n, CARA[n]), k) for n in {*A, *B}}       # mezcla dos gestos
-LET = dict(a=(.80, 1.), e=(.48, 1.12), i=(.26, 1.2), y=(.26, 1.2), o=(.62, .66), u=(.34, .5), m=(0, .9), b=(0, .9), p=(0, .9), f=(.12, 1.), v=(.12, 1.)); VIS = {q: [] for q in ('pequeno', 'mayor', 'papa')}
+LET = dict(a=(.80, 1.), e=(.48, 1.12), i=(.26, 1.2), y=(.26, 1.2), o=(.62, .66), u=(.34, .5), m=(0, .9), b=(0, .9), p=(0, .9), f=(.12, 1.), v=(.12, 1.)); VIS = {q: [] for q in {f['quien'] for f in T} - {'narrador'}}
 for f in T:
     if f['quien'] in VIS:
         for a, b, p in f['pal']:
@@ -20,7 +20,7 @@ def parpadea(t, g, C): p = max([0.] + [max(0., 1 - abs(t-c)/.09) for c in C]); r
 HC = dict(pequeno=dict(piel=PIEL[0], pelo=PELO[0], ropa=(1., .52, .005), ropa2=(1., .16, .01), pant=(.05, .13, .45)), mayor=dict(piel=(.90, .46, .29), pelo=PELO[2], ropa=(.015, .13, .85), ropa2=(.9, .9, .95), pant=(.03, .035, .07)), papa=dict(piel=(.92, .45, .28), pelo=(.07, .03, .015), ropa=(.05, .34, .14), ropa2=(.72, .05, .03), pant=(.10, .065, .05)))
 FIJO = dict(pequeno=('remolino', ('tirita', 'pecas', 'cinta')), mayor=('flequillo', ('cascos', 'cinta')), papa=('calvo', ()))
 class Escena:
-    def __init__(s): s.h = {q: objeto('h_' + q, bpy.data.meshes.new('vacia'), c, (0, 0, -99)) for q, c in HC.items()}; s.i = {}; s.suelto = []; s.P = Multitud('pequeno', 1000, 1); s.M = Multitud('mayor', 1000, 2)
+    def __init__(s, P='pequeno', M='mayor'): s.h = {q: objeto('h_' + q, bpy.data.meshes.new('vacia'), c, (0, 0, -99)) for q, c in HC.items()}; s.i = {}; s.suelto = []; s.P = Multitud(P, 1000, 1); s.M = Multitud(M, 1000, 2)
     def limpia(s): s.P.quita(); s.M.quita(); [setattr(o, 'hide_render', True) for o in [*s.h.values(), *s.suelto]]
     def ata(s, *o): s.suelto += o; return o[0] if len(o) == 1 else o
     def heroe(s, q, loc, giro, pose, gesto, extra=(), chorros=None, inc=0.):

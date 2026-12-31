@@ -5,17 +5,19 @@ from math import sin, cos, pi, radians
 V = lambda *a: np.array(a, float)
 def rot(p=0, y=0, r=0):        # cabeceo (adelante +), giro (a su izquierda +), balanceo; en grados
     p, y, r = map(radians, (p, y, r)); A = np.array([[1,0,0],[0,cos(p),-sin(p)],[0,sin(p),cos(p)]]); B = np.array([[cos(y),-sin(y),0],[sin(y),cos(y),0],[0,0,1]]); C = np.array([[cos(r),0,sin(r)],[0,1,0],[-sin(r),0,cos(r)]]); return B @ A @ C
-MATS = ['piel', 'pelo', 'ropa', 'ropa2', 'pant', 'blanco', 'negro', 'boca', 'lengua', 'suela', 'rosa', 'lagrima', 'gris', 'rojo']
+MATS = ['piel', 'pelo', 'ropa', 'ropa2', 'pant', 'blanco', 'negro', 'boca', 'lengua', 'suela', 'rosa', 'lagrima', 'gris', 'rojo', 'oro', 'lana']
 def material(n):
     m = bpy.data.materials.get('m_' + n)
     if m: return m
     m = bpy.data.materials.new('m_' + n); t = m.node_tree; b = t.nodes['Principled BSDF']; b.inputs['Roughness'].default_value = .42; b.inputs['Coat Weight'].default_value = .25; b.inputs['Coat Roughness'].default_value = .18
-    F = dict(blanco=(.95,.95,.95), negro=(.012,.010,.014), boca=(.16,.012,.02), lengua=(.85,.16,.18), suela=(.92,.92,.9), rosa=(.95,.32,.32), lagrima=(.25,.68,1.), gris=(.08,.085,.10), rojo=(.8,.04,.03))
+    F = dict(blanco=(.95,.95,.95), negro=(.012,.010,.014), boca=(.16,.012,.02), lengua=(.85,.16,.18), suela=(.92,.92,.9), rosa=(.95,.32,.32), lagrima=(.25,.68,1.), gris=(.08,.085,.10), rojo=(.8,.04,.03), oro=(1.,.62,.10), lana=(.93,.93,.95))
     if n in F: b.inputs['Base Color'].default_value = (*F[n], 1)
     else: a = t.nodes.new('ShaderNodeAttribute'); a.attribute_type = 'OBJECT'; a.attribute_name = n; t.links.new(a.outputs['Color'], b.inputs['Base Color'])
     if n in ('blanco', 'negro', 'lagrima'): b.inputs['Roughness'].default_value = .12
     if n == 'piel': b.inputs['Roughness'].default_value = .5; b.inputs['Coat Weight'].default_value = .1
     if n == 'pelo': b.inputs['Roughness'].default_value = .35
+    if n == 'oro': b.inputs['Metallic'].default_value = 1; b.inputs['Roughness'].default_value = .25
+    if n == 'lana': b.inputs['Roughness'].default_value = .95; b.inputs['Coat Weight'].default_value = 0
     return m
 # ---------- piezas: cada una devuelve (vertices, caras, material); las caras no dependen de la pose
 def rejilla(nu, nv, cu=False, cv=False):
@@ -85,6 +87,7 @@ def pelo(tipo, H, p, est, det=1.):
     if est == 'rapado': O.append(cascara(H, p, 1.045, fr(.66, -.15), n)); O += [mechon(S(x, .90, -.3), (.1, -.5, 1), H[2]*.26, H[0]*.26) for x in (-.36, 0, .36)]
     if est == 'calvo': O.append(cascara(H, p, 1.05, lambda a: .999 - 1.34*np.clip(-np.cos(a)*2.2 + .75, 0, 1), n)); O += [mechon(S(x, .985, 0), (d, -.2, 1), H[2]*.42, H[0]*.028, 7, cae=.05) for x, d in ((-.12, -.6), (0, .1), (.12, .7))]
     return O
+VISTE = {}       # tipo -> funcion(mete, e): ropa y complementos de los personajes de cada episodio
 def muneco(tipo, pose=None, gesto=None, est='remolino', det=1., extra=()):
     T = dict(TIPOS[tipo]); Q = {**POSE, **(pose or {})}; c = {**CARA, **(gesto or {})}; H = V(*T['cab'])*V(1, 1, Q['apl']); p = T['p']; O = []; G = rot(*Q['todo'])
     if 'pecas' in extra: T['pecas'] = 1
@@ -92,7 +95,7 @@ def muneco(tipo, pose=None, gesto=None, est='remolino', det=1., extra=()):
     n = lambda k: max(8, int(k*det)); mete = lambda X, R, t: [O.append((P @ R.T + t, F, m)) for P, F, m in X]
     cad = V(Q['cad'][0], Q['cad'][1], T['pierna'] + Q['alto']); Rt = rot(*Q['torso']); h = T['torso']; a, f = T['an'], T['fo']
     q, F = elipsoide((1, 1, 1), 2.5, n(24)); z = q[:, 2]
-    if tipo == 'papa': g = 1.0 - .16*np.clip(z, 0, 1) + .06*np.exp(-((z + .25)/.4)**2)
+    if tipo == 'papa' or 'barriga' in T: g = 1.0 - .16*np.clip(z, 0, 1) + .06*np.exp(-((z + .25)/.4)**2)
     else: g = 1.02 - .16*np.clip(z, -1, 1)
     B = np.stack([q[:, 0]*a*g, q[:, 1]*f*g, z*h*.56 + h*.46], 1); mete([(B, F, 'ropa')], Rt, cad)
     q2, F2 = elipsoide((a*1.04, f*1.05, h*.20 + .04), 2.3, n(22)); mete([(q2 + V(0, 0, -.005), F2, 'pant')], Rt, cad)
@@ -101,12 +104,13 @@ def muneco(tipo, pose=None, gesto=None, est='remolino', det=1., extra=()):
     if tipo == 'papa':
         for s in (-1, 1): t = np.linspace(-1, 1, 14); zz = h*.46 + t*h*.40; x = s*(.10 + .06*np.clip(t, 0, 1)); y = -f*1.05*(np.clip(1 - np.abs(x/a)**2.5 - np.abs(t*.72)**2.5, .02, 1))**.4*(1.0 - .10*np.clip(t, 0, 1) + .06*np.exp(-((t*.72 + .25)/.4)**2)); mete([(tubo(np.stack([x + 0*t, y, zz], 1), np.full(14, .020), 6) + ('ropa2',))], Rt, cad)
     for s, k_, g_ in ((-1, 'mi', 'gi'), (1, 'md', 'gd')):       # brazos: mano pedida respecto al hombro, en ejes del torso (x hacia fuera)
-        S_ = V(s*a*.86, 0, h*.86); m_ = V(*Q[k_]); m_ = V(s*(T['r_br']*1.3), -.02, -T['brazo']*.96) if not m_.any() else V(s*m_[0], m_[1], m_[2])*T['brazo']; M_ = S_ + m_; E_ = dos_huesos(S_, M_, T['brazo'], V(s*.8, *Q['codo'][1:])); C_ = curva(S_, E_, M_); r = np.linspace(1.12, .88, 9)*T['r_br']; k = 5 if tipo != 'mayor' else 9
-        X = [(elipsoide((T['r_br']*1.55,)*3, 2.2, n(12))[0] + S_ - V(s*T['r_br']*.35, 0, .0), elipsoide((1, 1, 1), 2.2, n(12))[1], 'ropa'), (tubo(C_, r*.96, n(10)) + ('piel',)), (tubo(C_[:k], r[:k]*1.28 + .004, n(12)) + ('ropa',))]; q3, F3 = elipsoide((T['mano'],)*3, 2.2, n(14)); d = C_[-1] - C_[-2]; d /= np.linalg.norm(d) + 1e-9; X.append((q3 + C_[-1] + d*T['mano']*.55, F3, 'piel')); L_ = np.cross(d, V(s, 0, 0)); L_ = L_/(np.linalg.norm(L_) + 1e-9); q4, F4 = elipsoide((T['mano']*.36,)*3, n=n(10)); X.append((q4 + C_[-1] + d*T['mano']*.65 + L_*T['mano']*.95*1, F4, 'piel')); mete(X, Rt, cad)
+        S_ = V(s*a*.86, 0, h*.86); m_ = V(*Q[k_]); m_ = V(s*(T['r_br']*1.3), -.02, -T['brazo']*.96) if not m_.any() else V(s*m_[0], m_[1], m_[2])*T['brazo']; M_ = S_ + m_; E_ = dos_huesos(S_, M_, T['brazo'], V(s*.8, *Q['codo'][1:])); C_ = curva(S_, E_, M_); r = np.linspace(1.12, .88, 9)*T['r_br']; k = 9 if tipo == 'mayor' or 'puno' in T else 5
+        X = [(elipsoide((T['r_br']*1.55,)*3, 2.2, n(12))[0] + S_ - V(s*T['r_br']*.35, 0, .0), elipsoide((1, 1, 1), 2.2, n(12))[1], 'ropa'), (tubo(C_, r*.96, n(10)) + ('piel',)), (tubo(C_[:k], r[:k]*1.28 + .004, n(12)) + ('ropa',))]; q3, F3 = elipsoide((T['mano'],)*3, 2.2, n(14)); d = C_[-1] - C_[-2]; d /= np.linalg.norm(d) + 1e-9; X.append((q3 + C_[-1] + d*T['mano']*.55, F3, 'piel')); L_ = np.cross(d, V(s, 0, 0)); L_ = L_/(np.linalg.norm(L_) + 1e-9); q4, F4 = elipsoide((T['mano']*.36,)*3, n=n(10)); X.append((q4 + C_[-1] + d*T['mano']*.65 + L_*T['mano']*.95*1, F4, 'piel')); T.get('puno') and X.append(tubo(C_[-3:-1], [T['r_br']*1.6]*2, n(12)) + (T['puno'],)); mete(X, Rt, cad)
         if k_ == 'mi': O_mi = Rt @ (C_[-1] + d*T['mano']*.55) + cad
         else: O_md = Rt @ (C_[-1] + d*T['mano']*.55) + cad
+    PIES = []
     for s, k_ in ((-1, 'pi'), (1, 'pd')):       # piernas: pie pedido respecto a su sitio en el suelo (lado, delante, alto) y cabeceo del pie
-        A_ = cad + V(s*a*.48, 0, 0); f_ = Q[k_]; B_ = V(s*a*.52 + f_[0], -f_[1], T['pie'][2]*1.0 + f_[2]); K_ = dos_huesos(A_, B_ + V(0, 0, T['pie'][2]*.6), T['pierna']*1.04, V(0, -1, .1)); C_ = curva(A_, K_, B_ + V(0, 0, T['pie'][2]*.6)); r = np.linspace(1.15, .85, 9)*T['r_pi']; pie_a = f_[3] if len(f_) > 3 else 0
+        A_ = cad + V(s*a*.48, 0, 0); f_ = Q[k_]; B_ = V(s*a*.52 + f_[0], -f_[1], T['pie'][2]*1.0 + f_[2]); K_ = dos_huesos(A_, B_ + V(0, 0, T['pie'][2]*.6), T['pierna']*1.04, V(0, -1, .1)); C_ = curva(A_, K_, B_ + V(0, 0, T['pie'][2]*.6)); r = np.linspace(1.15, .85, 9)*T['r_pi']; pie_a = f_[3] if len(f_) > 3 else 0; PIES.append(B_)
         k = 5 if tipo == 'pequeno' else 9; O.append(tubo(C_, r*.80, n(10)) + ('piel',)); O.append(tubo(C_[:k], r[:k]*1.18, n(12)) + ('pant',)); w, l, z_ = T['pie']; q5, F5 = elipsoide((w, l, z_), 2.6, n(14)); R5 = rot(pie_a, 0, 0); q5 = q5*V(1, 1, 1) + V(0, -l*.38, 0); O.append((q5 @ R5.T + B_, F5, 'ropa2')); q6 = q5.copy(); q6[:, 2] = np.minimum(q6[:, 2], -z_*.38)*1.04; q6[:, :2] *= 1.05; O.append((q6 @ R5.T + B_, F5, 'suela'))
     cu = Rt @ V(0, 0, h*.99 + T['cuello']) + cad; Rc = Rt @ rot(*Q['cab']); cc = Rc @ V(0, 0, H[2]*.93) + cu
     if T['cuello'] > 0 or tipo == 'papa': O.append(tubo([Rt @ V(0, 0, h*.88) + cad, cc - Rc @ V(0, 0, H[2]*.6)], [T['r_br']*1.35]*2, n(12)) + ('piel',))
@@ -121,6 +125,7 @@ def muneco(tipo, pose=None, gesto=None, est='remolino', det=1., extra=()):
         t = np.linspace(-.18, 1.18, 13)*pi; mete([(tubo(np.stack([np.cos(t)*a*.92, np.sin(t)*f*1.15 + .02, h*1.0 + .02 - .03*np.sin(t)], 1), np.full(13, .020), 8) + ('blanco',))] + [(elipsoide((.075, .05, .085), 2.4, n(16))[0] + V(s*a*.80, -f*.75, h*.99), elipsoide((1, 1, 1), 2.4, n(16))[1], 'rojo') for s in (-1, 1)], Rt, cad)
     if 'tirita' in extra: t = np.linspace(-1, 1, 9); R_ = H; k = lambda x, z_: np.stack([x*H[0], -(np.clip(1 - np.abs(x)**p - np.abs(z_)**p, .02, 1))**(1/p)*H[1]*1.03, z_*H[2]], 1); X.append((np.concatenate([k(.52 + .17*t, .44 + .10*t + d + 0*t) for d in (-.05, .05)]), [(i, i+1, i+10, i+9) for i in range(8)], 'rosa'))
     if 'flotador' in extra: t = np.linspace(0, 2*pi, 25); mete([(tubo(np.stack([np.cos(t)*(a + .11), np.sin(t)*(f + .13), 0*t + h*.18], 1), np.full(25, .095), n(14)) + ('rojo',))], rot(Q['torso'][0]*.5), cad); mete([(tubo(np.stack([np.cos(t[i:i+3])*(a + .11), np.sin(t[i:i+3])*(f + .13), 0*t[i:i+3] + h*.18], 1), np.full(3, .100), n(14)) + ('blanco',)) for i in range(1, 24, 4)], rot(Q['torso'][0]*.5), cad)
+    if tipo in VISTE: VISTE[tipo](mete, dict(T=T, Q=Q, c=c, h=h, a=a, f=f, H=H, p=p, n=n, Rt=Rt, cad=cad, Rc=Rc, cc=cc, est=est, extra=extra, pies=PIES, mi=O_mi, md=O_md))
     mete(X, Rc, cc); INFO.update(cabeza=G @ cc, Rc=G @ Rc, mi=G @ O_mi, md=G @ O_md, H=H); return [(P @ G.T, F, m) for P, F, m in O if len(F)]
 INFO = {}
 def malla(nombre, X):       # crea la malla la primera vez; despues solo mueve los vertices

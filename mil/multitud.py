@@ -32,14 +32,16 @@ _M = {}
 def _M_limpia(): _M.clear()
 def fotograma(clip, est, k, det=.95):
     if (clip, est, k, det) in _M: return _M[clip, est, k, det]
-    t, n, pose, g, ex = CLIP[clip]; X = muneco(t, pose(k/n), GESTO[g], est, det, (('chica',) if est in CHICA else ()) + ('cinta',) + tuple(ex))
+    t, n, pose, g, ex = CLIP[clip]; X = muneco(t, pose(k/n), GESTO[g], est, det, (('chica',) if est in CHICA else ()) + (('cinta',) if t in ('pequeno', 'mayor') else ()) + tuple(ex))
     if 'chorro' in ex: chorro(X, k/n)
     if 'mando' in ex: P, F = elipsoide((.115, .055, .034), 3.2, 12); X.append((P + (INFO['mi'] + INFO['md'])/2 + V(0, -.02, .02), F, 'blanco'))
     _M[clip, est, k, det] = malla(f'{clip}_{est}_{k}_{det}', X); return _M[clip, est, k, det]
 class Multitud:
     def __init__(s, tipo, n, sem=1):
         r = random.Random(sem); s.t, s.n = tipo, n; s.co = bpy.data.collections.new(f'multitud_{tipo}'); bpy.context.scene.collection.children.link(s.co); b = bpy.data.meshes.new('nada'); s.o, s.e = [], []; s.f = np.array([r.random() for _ in range(n)]); s.v = np.array([r.uniform(.9, 1.12) for _ in range(n)]); s.s = np.array([r.uniform(.92, 1.08) for _ in range(n)]); s.j = np.array([[r.uniform(-1, 1) for _ in range(4)] for _ in range(n)])
-        for i in range(n): a, c = r.choice(COL[tipo]); s.o.append(objeto(f'{tipo}{i}', b, dict(piel=r.choice(PIEL), pelo=r.choice(PELO), ropa=a, ropa2=c, pant=r.choice(PANT[tipo])), (0, 0, -99), 0, s.s[i], s.co)); s.e.append(r.choice(EST[tipo])); s.o[i].hide_render = True
+        for i in range(n):
+            if isinstance(COL[tipo][0], dict): q = dict(r.choice(COL[tipo])); s.e.append(q.pop('est')); s.o.append(objeto(f'{tipo}{i}', b, q, (0, 0, -99), 0, s.s[i], s.co)); s.o[i].hide_render = True; continue       # colores y peinado que van juntos
+            a, c = r.choice(COL[tipo]); s.o.append(objeto(f'{tipo}{i}', b, dict(piel=r.choice(PIEL), pelo=r.choice(PELO), ropa=a, ropa2=c, pant=r.choice(PANT[tipo])), (0, 0, -99), 0, s.s[i], s.co)); s.e.append(r.choice(EST[tipo])); s.o[i].hide_render = True
     def pon(s, clip, X, Y, Z=0., giro=0., t=0., ritmo=2.6, inc=None, det=.95, desde=0):       # clip: nombre, lista de nombres repartidos o uno por muneco; giro en grados
         X = np.asarray(X, float); m = len(X); Y, Z, G = (np.broadcast_to(np.asarray(q, float), m) for q in (Y, Z, giro)); C = [clip] if isinstance(clip, str) else clip
         for i in range(s.n):
