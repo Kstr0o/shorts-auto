@@ -35,10 +35,21 @@ def copia(s, nombre):
     return m[s.raiz]
 
 
+class Blanco(Jugador):
+    """Steve tal cual, con otra mirada. mal va de 0 (Steve) a 1 (el de los ojos blancos): ojos blancos enteros y sin pupila, cejas rectas, gordas y bajas hasta tapar el ojo por arriba, boca cerrada y cabeza algo gacha."""
+    def __init__(s, nombre): s.mal = 0.; s.ult = {}; super().__init__(nombre); s.ojo[1].data.materials[0] = s.ojo[0].data.materials[0]; s.cara()
+    def maldad(s, k): s.mal = k; s.cara(**s.ult)
+    def cara(s, **k):
+        s.ult = k; m = s.mal; f = {q: k.get(q, 0.) for q in ('susto', 'pena', 'enfado', 'parp', 'boca', 'mira')}; super().cara(**{q: me(v, .15 if q == 'susto' else 0, m) for q, v in f.items()})
+        for q, c in enumerate((2, 6)): sg = (-1, 1)[q]; o = s.cej[q]; o.location = o.location.lerp(Vector((4 * Q, (c - 4 - sg * .1) * Q, 4.36 * Q)), m); o.rotation_euler.x = me(o.rotation_euler.x, sg * .20, m); o.scale = (1 + .7 * m, 1 + .1 * m, 1 + .25 * m)
+        for o in s.iris or (): o.scale = (.001,) * 3 if m > .9 else (1, 1, o.scale.z)
+    def pose(s, **k): c = k.get('cab', 0); c = c if isinstance(c, tuple) else (c,); k['cab'] = (c[0] + 6 * s.mal,) + tuple(c[1:]); super().pose(**k)
+
+
 class Noche(casa.Casa):
     def construye(E):
         super().construye(); [s.ver(False) for s in E.gente.values()]
-        E.s = Jugador('steve'); E.h = Jugador('blanco'); E.gente = dict(s=E.s, h=E.h)
+        E.s = Blanco('steve'); E.h = Blanco('blanco'); E.gente = dict(s=E.s, h=E.h)
         for x in (E.s, E.h): x.mo = x.ojo[0].data.materials[0]; x.mi = x.iris[0].data.materials[0]; x.pi = tuple(x.mi.node_tree.nodes['P'].inputs['Base Color'].default_value)
         # antorchas del suelo, encendidas y apagadas, con su luz
         E.ant, E.apa, E.lan = [], [], []
@@ -65,7 +76,7 @@ class Noche(casa.Casa):
         E.lista = vacio('lista'); E.grupos['lista'] = E.lista; E.ren = []
         for k, v in enumerate(VERS): o = vacio('ren%d' % k, E.lista); letras('ver%d' % k, v, .0165, (255, 214, 64), o, .7).location = (0, 0, .155); letras('rem%d' % k, '- Removed Herobrine', .0118, (255, 255, 255), o, .7); E.ren.append(o)
         # los borrados: filas de ojos blancos, cada uno con su version
-        E.h.pose(braI=(4, 4), braD=(4, 4), cab=(6, 0)); E.ojosb(E.h, 1); E.filas = vacio('filas'); E.grupos['filas'] = E.filas; r = random.Random(3); E.nomb = []; k = 0
+        E.ojosb(E.h, 1); E.h.pose(braI=(4, 4), braD=(4, 4), cab=(-24, 0)); E.filas = vacio('filas'); E.grupos['filas'] = E.filas; r = random.Random(3); E.nomb = []; k = 0
         for fi in range(9):
             for co in range(-3 - fi // 2, 4 + fi // 2):
                 if fi == 0 and co == 0: continue
@@ -79,12 +90,12 @@ class Noche(casa.Casa):
         """El nombre que flota encima de un jugador, con su recuadro oscuro."""
         o = vacio('pl' + nombre); t = letras('lt' + nombre, texto, px, rgb, o, .8); w = max(v.co.y for v in t.data.vertices) - min(v.co.y for v in t.data.vertices); a = w / 2 + 2 * px
         me = bpy.data.meshes.new('fo' + nombre); me.from_pydata([(-.01, -a, -5 * px), (-.01, a, -5 * px), (-.01, a, 5 * px), (-.01, -a, 5 * px)], [], [(0, 1, 2, 3)]); me.materials.append(mc.liso('fo' + nombre, (6, 6, 10), .9, 0, .55)); q = bpy.data.objects.new('fo' + nombre, me); bpy.context.scene.collection.objects.link(q); q.parent = o; return o
-    def ojosb(E, s, k=1., luz=5.):
-        """k de 0 (ojos normales) a 1 (blancos que brillan)."""
-        p = s.mo.node_tree.nodes['P'].inputs; p['Emission Strength'].default_value = luz * k; i = s.mi.node_tree.nodes['P'].inputs; i['Emission Strength'].default_value = .1 + (luz - .1) * k
+    def ojosb(E, s, k=1., luz=8.):
+        """k de 0 (Steve) a 1 (ojos blancos que brillan y la mirada mala)."""
+        s.maldad(k); p = s.mo.node_tree.nodes['P'].inputs; p['Emission Strength'].default_value = luz * k; i = s.mi.node_tree.nodes['P'].inputs; i['Emission Strength'].default_value = .1 + (luz - .1) * k
         for q in ('Base Color', 'Emission Color'): i[q].default_value = tuple(me(a, b, k) for a, b in zip(s.pi, (.96, .96, .96, 1)))
     def base(E, *a, **k):
-        super().base(*a, **k); E.ojosb(E.s, 0); E.ojosb(E.h, 1); E.abre(0)
+        super().base(*a, **k); E.s.ult = {}; E.h.ult = {}; E.ojosb(E.s, 0); E.ojosb(E.h, 1); E.abre(0)
     def antorchas(E, t, on=(1, 1, 1, 1), k=1.):
         """Las cuatro de dentro; on: 1 encendida, 0 apagada."""
         for j in range(4):

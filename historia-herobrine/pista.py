@@ -6,19 +6,20 @@ def toc(p, t, db=0., pan=0.):
 def nota(p, t, s, db, inst='note_harp2'): ev(p, t, inst, db, 220 * 2 ** (s / 12) / 369.99, sale=.12)     # s semitonos sobre la
 def bosque(p, db=-17): ev(p, 0, 'fire_fire', db, .8, .3, d[p] + .05, 2400, .05)
 
-# 1 y 2 aporrea la ventana
-[toc('p01', t, 2 - 1.5 * (k > 0), (-.3, .3)[k % 2]) for k, t in enumerate((0, .30, .62, .92, 1.25)) if t < d['p01']]; bosque('p01'); grave('p01', 0, 90, 36, .7, -4); ev('p01', .16, 'random_break', -22, .6)
-[toc('p02', t, 1, (-.3, .3)[k % 2]) for k, t in enumerate((.02, .36, .70)) if t < d['p02']]; soplo('p02', 0, d['p02'], 200, 1200, -12); [late('p02', .1 + .42 * k, -8) for k in range(2)]
+# 1 y 2 un golpe con las dos manos en la ventana y se queda clavado; luego otro
+def palmas(p, t, db): toc(p, t, db, -.3); toc(p, t + .015, db - 2, .3)
+palmas('p01', 0, 3); bosque('p01'); grave('p01', 0, 90, 36, .7, -2); ev('p01', .16, 'random_break', -22, .6); soplo('p01', .35, d['p01'] - .35, 160, 900, -13); [late('p01', .42 + .40 * k, -7) for k in range(2)]
+palmas('p02', .46, 3); grave('p02', .46, 90, 36, .7, -2); soplo('p02', 0, d['p02'], 200, 1200, -12); [late('p02', .06 + .40 * k, -7) for k in range(3) if k != 1]
 # 3 la misma cara
 soplo('p03', 0, .35, 700, 2600, -10); nota('p03', .30, 0, -8, 'note_icechime'); nota('p03', .30, 1, -10, 'note_icechime'); ev('p03', .25, 'cave_cave14', -13, 1., 0, d['p03'], sale=.3)
 # 4 la lista pasa como una ruleta y se para
 c = de('p04', 3, True) * .56; n = 25; [ev('p04', c * (1 - (1 - k / n) ** (1 / 3)), 'random_click', -13 + 4 * k / n, 1.5 - .5 * k / n) for k in range(n)]; soplo('p04', 0, c, 2600, 400, -11); grave('p04', c, 100, 30, 1.1, 0); ev('p04', c, 'random_anvil_land', -13, .6); ev('p04', c + .05, 'cave_cave6', -11, .9, 0, d['p04'] - c, sale=.3); soplo('p04', c + .35, d['p04'] - c - .35, 180, 1500, -8)
 # 5 sigue ahi
-[toc('p05', t, 1.5, (-.3, .3)[k % 2]) for k, t in enumerate((.05, .28, .52, .78, 1.02, 1.30, 1.6)) if t < d['p05']]; bosque('p05')
+palmas('p05', .05, 2); bosque('p05'); soplo('p05', .4, d['p05'] - .4, 160, 1000, -12); [late('p05', .45 + .42 * k, -7) for k in range(int((d['p05'] - .45) / .42))]
 # 6 las antorchas
 [(ev('p06', t, 'random_fizz', -8, .9 + .08 * k, (-.3, .3, -.2, .2)[k]), grave('p06', t, 85 - 10 * k, 34, .6, -6 + 1.5 * k)) for k, t in enumerate(de('p06', 5) + (de('p06', 5, True) - de('p06', 5)) * q for q in (.18, .46, .66, .90))]; ev('p06', 0, 'fire_fire', -10, 1., 0, max(.3, de('p06', 5, True) * .9), None, .05)
-# 7 dentro
-ev('p07', .04, 'cave_cave1', -5, 1.15, 0, d['p07'] + .2, sale=.3); grave('p07', .05, 105, 28, 1.1, 2); soplo('p07', 0, d['p07'], 160, 1900, -7); [late('p07', .12 + .33 * k, -3) for k in range(int(d['p07'] / .33))]
+# 7 dentro: a oscuras y, al volver la luz, el golpe
+k = d['p07'] * .45; ev('p07', .02, 'cave_cave1', -8, 1.15, 0, d['p07'] + .2, sale=.3); soplo('p07', 0, k, 160, 2600, -7); grave('p07', k, 110, 26, 1.1, 3); ev('p07', k, 'random_anvil_land', -14, .55); [late('p07', .12 + .33 * j, -3) for j in range(int(d['p07'] / .33))]
 # 8 borrar el mundo
 k = d['p08'] - .30; ev('p08', k, 'random_click', 2, 1.); grave('p08', k, 90, 34, .5, -5); soplo('p08', 0, k, 300, 1500, -14); [late('p08', .05 + .36 * j, -8) for j in range(int(k / .36))]
 # 9 se deshace
@@ -36,4 +37,4 @@ while t < d['p15'] * .7: ev('p15', t, 'dig_grass%d' % rng.integers(1, 4), -7, 1.
 soplo('p15', 0, d['p15'] + .05, 250, 3000, -6)
 
 # musica: FIN = desde donde sube
-FIN = P['p09'][0]; musica(0, TOT, MU0, 0, .02, .06)
+FIN = P['p09'][0]; musica(0, TOT, max(0, 85. - FIN), 0, .02, .06)          # el golpe de la cancion (segundo 85) cae cuando se deshace el mundo
