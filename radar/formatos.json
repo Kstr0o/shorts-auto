@@ -1,0 +1,14 @@
+[
+ {"nombre": "Dos tipos de madre (pantalla partida con contador)", "patron": "two (kinds|types) of (moms|dads|parents)|which (mom|dad|mother|father) (did you have|raised you)|(moms|dads) who .* vs|(mam[aá]s|pap[aá]s) que .* vs|dos (tipos de )?mam[aá]s|qu[eé] mam[aá] te toc|dois tipos de m[aã]e"},
+ {"nombre": "1000 contra 1000 (multitudes con marcador)", "patron": "\\b1[.,]?000 .*\\b(vs|contra|x)\\b.*\\b1[.,]?000\\b"},
+ {"nombre": "Llamadas a emergencias en 3D", "patron": "notruf|\\b(911|112|999)\\b.*(call|operator|dispatch|anruf|llam)|(call|llam|dispatch).*\\b(911|112|999)\\b|emergencias"},
+ {"nombre": "Que boton pulsas (suelo que desaparece, perro)", "patron": "which (button|one) would you press"},
+ {"nombre": "Que harias tu? Emergencia con dos salidas", "patron": "aap kya karte|what would you do|qu[eé] har[ií]as|(utroge|karoge|jaoge|doge|rahoge|khologe|gaadi|gate).*(ya|\\?)"},
+ {"nombre": "Construir en un sitio imposible (3D)", "patron": "^¿?(how (do|would|could|can) (you|they|we) (build|cross|stop|pump|hang|demolish)|c[oó]mo (construir|construyen|derrubar)|constru(yendo|ir)|por qu[eé] .*constru)"},
+ {"nombre": "Un millon de jugadores en Minecraft", "patron": "(million|1[,.]?000[,.]?000|100[,.]?000|trillion|billion) (minecraft )?(players|villagers|zombies|creepers|steves|people)"},
+ {"nombre": "Que animal tiene mas fuerza (prueba comparada)", "patron": "(whose|which|who has|hangi|qual).*(claw|grip|bite|bites|pen[cç]e|garra|mordida)"},
+ {"nombre": "Que pasa si construyes un animal raro", "patron": "what if (you|we) (built|made|created|gave) an? "},
+ {"nombre": "X se convierte en Y secreto", "patron": "becomes? an? (secret|hidden|house|tunnel|bunker)|se convierte en un[a]? (casa|b[uú]nker|habitaci)"},
+ {"nombre": "Pueblo con una regla rara", "patron": "^(in (this|my|our) (town|city|village|world)|my town|everyone (in (this|my) (town|world|city)|lives on|is born with))|nessa cidade|en est[ea] (ciudad|pueblo|mundo)|di kota ini"},
+ {"nombre": "Aldea estilo Ghibli", "patron": "ghibli"}
+]
