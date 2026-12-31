@@ -1,0 +1,54 @@
+name: Cuerpo en 3D, imagen de la muestra (no sube nada)
+
+# Pinta los fotogramas de cuerpo3d/planos.py entre varias maquinas y deja el video mudo en cuerpo3d/imagen/. Se lanza cambiando cuerpo3d/pedido.json.
+# "solo": "abre,bolsa" pinta esos planos nada mas.
+on:
+  push:
+    branches: [claude/project-thread-qf7obv]
+    paths: ['cuerpo3d/pedido.json']
+
+permissions:
+  contents: write
+
+concurrency: cuerpo3d
+
+jobs:
+  pinta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 14        # deja maquinas libres para lo demas del repo
+      matrix:
+        parte: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq libxrender1 libxi6 libxkbcommon0 libsm6 libice6 libgl1 libegl1 libxxf86vm1 libxfixes3
+          pip install -q bpy==5.2.6 scipy
+      - run: |
+          P=$(jq -r '"\(.w) \(.h) \(.m) \(.paso)"' cuerpo3d/pedido.json); S=$(jq -r '.solo // ""' cuerpo3d/pedido.json)
+          for v in 1 2 3; do python cuerpo3d/render.py $P f ${{ matrix.parte }} 14 $S > log.txt 2>&1 && ok=1 && break; tail -5 log.txt; done; grep -E "HECHO|Error" log.txt | tail -120; [ -n "$ok" ]
+      - uses: actions/upload-artifact@v4
+        with: {name: 'c-${{ matrix.parte }}', path: f, retention-days: 3, compression-level: 0}
+
+  une:
+    needs: pinta
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: c-*, path: f, merge-multiple: true}
+      - env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          pip install -q --break-system-packages imageio-ffmpeg; FF=$(python3 -c 'import imageio_ffmpeg as i; print(i.get_ffmpeg_exe())')
+          ls f | wc -l; mkdir -p cuerpo3d/imagen; ls f | sort > cuerpo3d/imagen/lista.txt
+          $FF -nostdin -v error -y -framerate 24 -pattern_type glob -i 'f/*.jpg' -c:v libx264 -crf 14 -preset slow -pix_fmt yuv420p v.mp4; ls -la v.mp4
+          split -b 20M -d -a 1 v.mp4 cuerpo3d/imagen/v.mp4.        # a trozos y por la API, como llamada.yml
+          for f in cuerpo3d/imagen/*; do
+            U=repos/$GITHUB_REPOSITORY/contents/$f; S=$(gh api "$U?ref=$GITHUB_REF_NAME" --jq .sha 2>/dev/null) || S=
+            base64 -w0 "$f" > /tmp/b; jq -n --rawfile c /tmp/b --arg b "$GITHUB_REF_NAME" --arg m "Cuerpo 3D: imagen de la muestra [skip ci]" --arg s "$S" '{message: $m, branch: $b, content: $c} + (if $s != "" then {sha: $s} else {} end)' > /tmp/j
+            for i in 1 2 3; do gh api -X PUT "$U" --input /tmp/j --jq .content.path && break; sleep 5; done
+          done
