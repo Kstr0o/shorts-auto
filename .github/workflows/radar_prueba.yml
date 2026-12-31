@@ -22,7 +22,7 @@ jobs:
             jq '.tope_busquedas=0|.max_canales=150|.paises=["DE","ES","JP"]' c.json > radar/config.json
             python3 radar/radar.py barrer prueba > radar/datos/prueba_barrer.txt; cp c.json radar/config.json
           fi
-          python3 radar/radar.py hoja salida "$(jq -r .hoja radar/pedido.json)"
+          python3 radar/diag.py > radar/datos/diag.txt; exit 0
           python3 radar/radar.py buscar salida "$(jq -r .buscar radar/pedido.json)"
           cp salida/hoja.jpg salida/buscar.md radar/datos/
       - run: |
