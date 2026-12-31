@@ -10,7 +10,7 @@ FRASES = ["In this village, it rains on whoever lies.", "And your house is on fi
           "He says it was an accident.", "He says he's sorry.", "Now the whole village is looking at you. Do you forgive him?", "And you say yes."]
 PAUSA = [.2, .25, .25, .35, .35, .3, .35, .3, .3, .25, .35, .4, 0]
 BLOQUES = [(0, 1), (2, 4), (5, 7), (8, 10), (11, 12)]
-ENTRA = [0, (0, 1.35, 0), 1, 2, (2, 1.25, 0), (3, 1.3, 0), 4, (4, 1.25, 0), 5, (5, 1.95, 0), 6, (6, 1.3, 0), 7, 8, (8, 2.0, 0), 9, 10, 11, (11, 2.2, 0), 12]
+ENTRA = [0, (0, 1.10, 0), 1, 2, (2, .72, 0), (3, .82, 0), 4, (4, .69, 0), 5, (5, 1.18, 0), 6, (6, .68, 0), 7, 8, (8, 1.24, 0), 9, 10, 11, (11, 1.42, 0), 12]
 tiempos = lambda voz=None: comun.tiempos(FRASES, PAUSA, voz)
 cortes = lambda T: comun.cortes(T, ENTRA, .85)
 construir = mentira.Aldea
@@ -80,7 +80,7 @@ def m06(E, t, d):
     """Se cierra una nube en el agujero del tejado y el chaparron aplasta el fuego y a el."""
     G = .28; u = max(0, t - G); s = _valiente(E, t, 1 - .85 * en(u, 0, .25)); k = 1 - en(u, .15, 1.0); s.cara(susto=.6 * en(u, 0, .2) * (1 - en(u, .5, .8)), parp=.7 * en(u, .1, .25), pena=1, boca=.5 * en(u, 0, .2)); s.j['cab'].rotation_euler.y = rad(me(-10, 26, en(u, 0, .18)))
     ambiente(E, 'dia', 'nublado', en(t, 0, .4)); E.nube('nub1', (-11, 0), 5.7, me(.4, 2.3, sal(t / .35))); _dentro(E, t, k); E.moja((-11, 0), 1.6 * en(u, .1, .6)); E.va.en(E.cam, t, (-12.5, 0, .3), (.6, 2.2), 1.7, 1.2, .55 * en(u, .1, .5))
-    if u > 0: E.l2.en(t + 2, (-11, 0), 1.9, 5.8, en(u, 0, .12), 0, 2.02); E.chorrea(s, t)
+    if u > 0: E.l2.en(t + 2, (-11, 0), 1.45, 5.8, en(u, 0, .12), 0, 2.02); E.chorrea(s, t)
     foco(E.k1, (-9., 1.6, 2.6), (-11, 0, 1.3), 110, FRI, 1.); foco(E.k3, (-12.4, .4, 5.4), (-11, 0, 1), 300 * en(u, 0, .3), FRI, 1.6); q = su(t / d); E.mira(Vector((me(-8.5, -8.15, q), me(-.6, -.8, q), me(.55, .75, q))) + temblor(t, .012 + .05 * golpe(t, G)), (-11.1, 0, me(1.9, 1.35, en(t, G, G + .5))), 20, me(4, -2, q))
 
 
@@ -141,7 +141,7 @@ def p13(E): E.base('dia', ('mundo', 'nub1', 'charco', 'nubes', 'ruina'), 'sac')
 def m13(E, t, d):
     """Tu mejor amigo, seco bajo su porche, detras de una cortina de agua; la camara sube y encima de su tejado hay una nube negra."""
     _techo(E, t); _amigo(E, t); s = E.s; k = en(t, d * .30, d * .85); s.en(2.7, -.55, 0, 62); s.pose(cab=(me(0, -26, k), 0), tor=(-3, 0), braD=(12, 8), antD=20, braI=(10, 8)); c = E.c; quieto(c, .9, .6, 60, t); c.cara(susto=.6)
-    foco(E.k1, (6., .4, 2.6), (4, 3.9, 1.4), 170, CAL, 1.4); foco(E.k2, (2., .8, 1.6), (4, 3.9, 1.4), 80, FRI, 1.8); foco(E.k3, (4., 5.4, 2.7), (4, 3.6, 1.6), 60, FRI, 1.); E.mira(Vector((me(4.5, 4.9, k), me(-2.1, -6.6, k), me(1.25, 1.9, k))) + temblor(t, .008), (4., 4.2, me(1.42, 5.2, k)), me(29, 21, k), me(-2, 2, k))
+    foco(E.k1, (6., .4, 2.6), (4, 3.9, 1.4), 170, CAL, 1.4); foco(E.k2, (2., .8, 1.6), (4, 3.9, 1.4), 80, FRI, 1.8); foco(E.k3, (4., 5.4, 2.7), (4, 3.6, 1.6), 60, FRI, 1.); E.mira(Vector((me(4.4, 4.9, k), me(-.7, -6.6, k), me(1.3, 1.9, k))) + temblor(t, .008), (4., 4.2, me(1.5, 5.0, k)), me(25, 21, k), me(-2, 2, k))
 
 
 def p14(E): E.base('dia', ('mundo', 'nub1', 'charco', 'ruina'), 'sac')
@@ -205,7 +205,7 @@ def p20(E): E.base('dia', ('mundo', 'ruina', 'nub1', 'charco', 'nubes'), 'snbcd'
 def m20(E, t, d):
     """El mismo encuadre del principio: dices que si, se te hace una nube encima y empieza a llover."""
     s = E.s; G = d * .34; k = en(t, .02, .22) - en(t, .22, .42); u = max(0, t - G); s.en(0, 0, 0, 0); s.pose(cab=(26 * k - 24 * en(u, .1, .4) * (1 - en(u, .6, .9)), 0), tor=(3, 0), braI=(8, 6), braD=(8, 6), antI=18, antD=18); s.cara(pena=.7, susto=.7 * en(u, .1, .4), boca=.6 * k, mira=0, parp=parpadeo(t, .3)); E.nube('nub1', (0, 0), 3.25 + .03 * math.sin(t * 5), sal(t / (d * .4)))
-    corro(E, t, k=en(u, .0, .5)); w = en(u, 0, d - G); E.l1.en(t + 3, (0, 0), .92, 3.4, w ** 1.5, 0, 2.02) if u > 0 else None; E.moja((.05, 0), w); E.chorrea(s, t, w); luz3(E, (0, 0), 1.); E.mira(Vector((4.7, -1.5, 1.0)) + temblor(t, .012), (-.1, 0, 1.62), 25, -3)
+    corro(E, t, k=en(u, .0, .5)); w = en(u, 0, d - G); E.l1.en(t + 3, (0, 0), .92, 3.4, w ** .6, 0, 2.02) if u > 0 else None; E.moja((.05, 0), w); E.chorrea(s, t, w); luz3(E, (0, 0), 1.); E.mira(Vector((4.7, -1.5, 1.0)) + temblor(t, .012), (-.1, 0, 1.62), 25, -3)
 
 
 PLANOS = {'p%02d' % k: (globals()['p%02d' % k], globals()['m%02d' % k]) for k in range(1, 21)}

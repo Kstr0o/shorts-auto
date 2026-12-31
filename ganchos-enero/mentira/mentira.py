@@ -55,12 +55,16 @@ class Humo:
         r = s.r; f = (t / s.v + r[:, 0]) % 1; P = np.stack([c[0] + (r[:, 1] - .5) * 2 * R[0] + .5 * f, c[1] + (r[:, 2] - .5) * 2 * R[1] + .4 * f * (r[:, 3] - .5), c[2] + sube * s.v * f], 1); s.s.pon(cam, P, np.where(r[:, 4] < k, tam * (.45 + .9 * f) * np.minimum(1, (1 - f) * 4), 0), (f * 12).astype(int), np.floor(r[:, 5] * 4) * math.pi / 2)
 
 
+def camino(x, y): return -.0625 if x > -5 and -2 <= y < 2 else 0.                 # el camino de tierra es un dieciseisavo mas bajo
+
+
 def tu_casa(quemada=False):
     """x de -14 a -8, y de -3 a 3; la puerta mira a la calle (cara en x = -7)."""
-    M = Mundo(); r = random.Random(9)
+    M = Mundo(); r = random.Random(9); H = set()                                # H: lo que queda en pie (lo quemado no flota)
     def P(x, y, z, b, **k):
         if quemada:
-            if z >= 2 and r.random() < (.5 if z > 2 else .22): return
+            if z >= 2 and ((x, y, z - 1) not in H or r.random() < .22): return
+            H.add((x, y, z))
             b, k = (r.choice(('coal_block', 'coal_block', 'dark_oak_planks')), {}) if b != 'cobblestone' else (r.choice(('cobblestone', 'blackstone')), {})
         M.pon(x, y, z, b, **k)
     for x in range(-14, -7):
@@ -127,6 +131,7 @@ class Aldea(Escenario):
         al = lambda n, of, **k: seres.Aldeano(n, of, **k)
         E.s = bichos.Jugador(); E.a = al('amigo', 'farmer'); E.p = al('panadero', 'butcher'); E.b, E.c, E.d = al('vb', 'fisherman'), al('vc', 'mason', sombrero=False), al('vd', 'librarian'); E.n = al('nino', None, esc=.60, cabeza=1.18)
         E.gente = dict(s=E.s, a=E.a, p=E.p, b=E.b, c=E.c, d=E.d, n=E.n)
+        for q in E.gente.values(): q.en = lambda x, y, z=0, giro=0, en=q.en: en(x, y, z + camino(x, y), giro)
         E.pan = vacio('pan', E.p.manoD); item('panm', 'item/bread', E.pan, .72, (8, 8), 0); E.grupos['pan'] = E.pan
         E.mec = vacio('mechero'); item('mecm', 'item/flint_and_steel', E.mec, .5, (8, 8), 0); E.grupos['mechero'] = E.mec
         E.sueltos += [E.l1, E.l2, E.l3, E.gota, E.f1, E.f2, E.hu, E.va, E.as_]
@@ -138,7 +143,7 @@ class Aldea(Escenario):
 
     # ---------- ayudas ----------
     def nube(E, n, c, z=3.35, e=1.): o = E.grupos[n]; o.hide_render = e < .03; o.location = (c[0], c[1], z); o.scale = (max(.02, e),) * 3
-    def moja(E, c, k=1.): E.charco.hide_render = k < .03; E.charco.location = (c[0], c[1], .006); E.charco.scale = (max(.02, k), max(.02, k), 1)
+    def moja(E, c, k=1.): E.charco.hide_render = k < .03; E.charco.location = (c[0], c[1], .006 + camino(*c[:2])); E.charco.scale = (max(.02, k), max(.02, k), 1)
     def chorrea(E, s, t, k=1.):
         """Gotas que resbalan por la cara y se quedan colgando de la barbilla."""
         bpy.context.view_layer.update(); M = s.j['cab'].matrix_world; r = E.gr; f = (t * (.5 + r[:, 0]) + r[:, 1]) % 1; P = np.array([M @ Vector((4.35 * Q, (a - .5) * 7.4 * Q, (9.5 - 9.5 * b) * Q)) for a, b in zip(r[:, 2], f)]); E.gota.pon(P, np.where((r[:, 3] < k)[:, None], (.018, .020, .040), 0.))

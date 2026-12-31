@@ -205,7 +205,7 @@ def m21(E, t, d):
 def p22(E): E.base('tormenta', ('mundo', 'campana', 'nub', 'nuc', 'bas', 'sillas', 'quemados'), 'sv')
 def m22(E, t, d):
     """El encuadre del principio contigo en medio: detras, el viejo se va sentando y la nube se enciende encima de ti."""
-    s = E.s; E.corro([]); E.quema([(0, 0)]); k = su(t / (d * .95)); v = E.v; viejo(E, -2.0, 2.0, -45, t, me(.5, .9, k), alto=me(-3, -7.2, k), musI=(me(26, 84, k), 8), musD=(me(22, 84, k), 8)); v.cara(pena=1, parp=.5, boca=.4); g = en(t, d * .35, d * .62); s.en(0, 0, 0, me(180, 0, g)); s.pose(cab=(-26 * en(t, d * .60, d * .85), 0), tor=(2, 0), braI=(me(76, 60, g), 14), braD=(me(76, 60, g), 14), antI=20, antD=20); s.cara(susto=.6 + .4 * g, pena=1, boca=.6)
+    s = E.s; E.corro([]); E.quema([(0, 0)]); k = su(t / (d * .95)); v = E.v; viejo(E, -2.0, 2.0, -45, t, me(.5, .9, k), alto=me(-3, -7.2, k), musI=(me(26, 84, k), 8), musD=(me(22, 84, k), 8)); v.cara(pena=1, parp=.5, boca=.4); g = en(t, d * .35, d * .62); s.en(0, 0, 0, me(180, 0, g)); s.pose(cab=(-26 * en(t, d * .60, d * .85), 0), tor=(2, 0), braI=(me(30, 14, g), 12), braD=(me(76, 40, g), 14), antI=20, antD=20); s.cara(susto=.6 + .4 * g, pena=1, boca=.6)
     E.nube((0, 0), 4.0, 1.25, .15 + .85 * en(t, d * .4, d)); bombilla(E.b1, (.5, -.4, 3.2), 260 * en(t, d * .5, d), ELE); luz3(E, (0, 0), .8, ELE, FRI); foco(E.k4, (-.4, .9, 2.6), (-2.0, 2.0, .9), 150, CAL, 1.2); E.mira(Vector((4.8, -1.5, 1.0)) + temblor(t, .010 + .02 * k), (-.1, 0, 1.62), 25, -3)
 
 
