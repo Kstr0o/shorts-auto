@@ -1,0 +1,38 @@
+{
+ "titulo": "1000 HERMANOS MAYORES CONTRA 1000 PEQUEÑOS",
+ "frases": [
+  ["narrador", "Mil hermanos mayores contra mil pequeños."],
+  ["narrador", "¿De qué bando eres?"],
+  ["narrador", "Ronda uno: la consola."],
+  ["pequeno", "¡Voy ganando, voy ganando!"],
+  ["narrador", "Los pequeños se dejan los dedos."],
+  ["narrador", "Y nadie les dice que el mando está desenchufado."],
+  ["mayor", "Tú sigue, que vas genial."],
+  ["narrador", "Uno a cero."],
+  ["narrador", "Ronda dos: los pequeños sacan su arma secreta."],
+  ["mayor", "¡Pero si ni le he tocado!"],
+  ["narrador", "Mil llorando a la vez. Y solo ellos llevaban flotador."],
+  ["narrador", "Uno a uno."],
+  ["narrador", "Ronda final: el último trozo de pizza."],
+  ["narrador", "Dos mil hermanos van a por él."],
+  ["narrador", "Y la caja está vacía."],
+  ["papa", "¿Qué? Se estaba enfriando."],
+  ["narrador", "Ronda extra: dos mil hermanos contra un papá."],
+  ["papa", "¡Que era un trocito de nada!"],
+  ["narrador", "Por una vez, todos en el mismo equipo."],
+  ["narrador", "Hasta mañana, que toca..."]
+ ],
+ "gritos": {
+  "pequeno": ["¡Buaaaaaa! ¡Buaaaaaaa! ¡Buaaaaaa!", "¡Aaaaaaaah! ¡A por ellos!", "¡Eeeeeeh! ¡Bieeeen!"],
+  "mayor": ["¡Aaaaaaaah! ¡A por ellos!", "¡Que me lleva, que me lleva!", "¡Eeeeeeh! ¡Bieeeen!", "¡Papáááá!"],
+  "papa": ["¡Aaaaaaaaah! ¡Socorro!"]
+ },
+ "voces": {
+  "pequeno": ["Niño español de seis años, de Madrid, voz muy aguda, chillona y traviesa, eufórico y gritón, habla deprisa con acento de España.",
+              "Niña española de seis años, voz aguda y graciosa de dibujos animados, emocionadísima, acento castellano de España."],
+  "mayor": ["Chico adolescente español de quince años, voz de chaval que está cambiando, tono burlón y pasota, acento castellano de España, comedia de dibujos animados.",
+            "Adolescente español de dieciséis años, voz grave juvenil, sarcástico, un poco nasal, acento de Madrid, muy expresivo."],
+  "papa": ["Padre español de cuarenta y cinco años, voz grave, bonachona y torpe, habla con la boca llena haciéndose el inocente, acento castellano de España, comedia.",
+           "Señor español de cincuenta años, voz ronca y simpática de padre de dibujos animados, pillado con las manos en la masa, acento de España."]
+ }
+}

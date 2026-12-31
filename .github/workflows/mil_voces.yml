@@ -1,0 +1,32 @@
+name: Mil contra mil, voces (no sube nada)
+
+on:
+  push:
+    branches: [claude/project-thread-kryl48]
+    paths: ['mil/voces.py', 'mil/caso1.json', '.github/workflows/mil_voces.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        quien: [narrador, pequeno, mayor, papa]
+        tanda: [0, 1, 2]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: |
+          sudo apt-get install -y -qq sox
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu qwen-tts faster-whisper soundfile
+      - run: python mil/voces.py ${{ matrix.quien }} ${{ matrix.tanda }}
+      - name: Dejar en la rama
+        run: |
+          git config user.name bot && git config user.email bot@users.noreply.github.com
+          git add mil/voz && git commit -qm "Mil contra mil: voces ${{ matrix.quien }} ${{ matrix.tanda }} [skip ci]"
+          for i in $(seq 1 12); do git pull -q --rebase && git push -q && exit 0; sleep $((RANDOM % 15 + 3)); done; exit 1
