@@ -3,6 +3,7 @@ name: Mil contra mil, imagen del episodio (no sube nada)
 # Pinta los planos de mil/<episodio>/planos.py repartidos (el episodio es el de mil/caso.txt) en 20 maquinas y deja el video mudo en la release mil-imagen (<episodio>_<ancho>.mp4). Se lanza cambiando mil/pedido.json.
 # Con "de": <numero de una ejecucion> en el pedido no pinta: vuelve a unir los fotogramas de aquella.
 # Con "de" y ademas "planos": "p03,p20" pinta solo esos planos y los pone encima de los de aquella ejecucion.
+# Con "de", "planos": "todo" y "partes": [6,7] pinta solo las partes que fallaron en aquella.
 on:
   push:
     branches: [claude/project-thread-kryl48]
@@ -17,11 +18,11 @@ concurrency: mil
 jobs:
   lee:
     runs-on: ubuntu-latest
-    outputs: {de: '${{ steps.p.outputs.de }}', planos: '${{ steps.p.outputs.planos }}'}
+    outputs: {de: '${{ steps.p.outputs.de }}', planos: '${{ steps.p.outputs.planos }}', partes: '${{ steps.p.outputs.partes }}'}
     steps:
       - uses: actions/checkout@v4
       - id: p
-        run: jq -r '"de=\(.de // "")", "planos=\(.planos // "")"' mil/pedido.json >> "$GITHUB_OUTPUT"
+        run: jq -r '"de=\(.de // "")", "planos=\(.planos // "")", "partes=\(.partes // [range(20)])"' mil/pedido.json >> "$GITHUB_OUTPUT"
 
   pinta:
     needs: lee
@@ -32,7 +33,7 @@ jobs:
       fail-fast: false
       max-parallel: 15      # el tope gratis son 20 a la vez y se comparten con los otros hilos: subir a 15 solo si no hay nadie mas pintando
       matrix:
-        parte: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+        parte: ${{ fromJSON(needs.lee.outputs.partes) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
