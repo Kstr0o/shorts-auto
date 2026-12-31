@@ -1,0 +1,15 @@
+{
+ "titulo": "Retoque del caso 1: la ronda uno pasa de la consola al escondite",
+ "frases": [
+  ["narrador", "Ronda uno: el escondite."],
+  ["narrador", "Mil escondidos detrás del mismo árbol."],
+  ["narrador", "Y nadie los está buscando."],
+  ["pequeno", "¡Aquí no me encuentra nadie!"],
+  ["pequeno", "¡Chis! ¡Aquí no me encuentran!"],
+  ["mayor", "Qué paz. Luego echamos otra."],
+  ["mayor", "Qué silencio. ¿Echamos otra?"]
+ ],
+ "gritos": {},
+ "voces": {"pequeno": ["Niño español de seis años, de Madrid, voz muy aguda, chillona y traviesa, eufórico y gritón, habla deprisa con acento de España.", "Niña española de seis años, voz aguda y graciosa de dibujos animados, emocionadísima, acento castellano de España."],
+           "mayor": "mayor_011"}
+}
