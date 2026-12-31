@@ -33,6 +33,7 @@ def casa():
     for x, z in ((-2.1, 3.4), (2.1, 3.4), (-2.2, 1.6), (2.2, 1.6), (0, 3.8)): X += [caja((x, -3.0, z), (.74, .10, .66), 'blanco', 12), caja((x, -3.07, z), (.60, .08, .53), 'lagrima', 12), caja((x, -3.1, z), (.035, .10, .55), 'blanco', 8), caja((x, -3.1, z), (.62, .10, .035), 'blanco', 8)]
     return X
 def arbol(k): r = random.Random(k); return [(tubo([V(0, 0, -.2), V(.05, 0, 1.2), V(0, 0, 2.4)], [.34, .24, .2], 12)) + ('pelo',)] + [bola((r.uniform(-.8, .8), r.uniform(-.8, .8), 3. + r.uniform(-.4, 1.2)), r.uniform(1.0, 1.45), 'ropa', 20) for _ in range(6)]
+def arbolito(): return [(tubo([V(0, 0, -.1), V(.02, 0, .7), V(-.02, 0, 1.4), V(0, 0, 2.1)], [.060, .050, .045, .04], 12)) + ('pelo',), bola((0, 0, 2.35), (.42, .42, .40), 'ropa', 20), bola((.26, .05, 2.16), .24, 'ropa', 16), bola((-.25, -.04, 2.20), .26, 'ropa', 16)]       # un palo con cuatro hojas
 def jardin():       # campo de batalla: cesped, dos filas de casas, arboles y nubes
     r = random.Random(4); e = bpy.context.scene; e.world = cielo(f=.85); sol((50, 0, -38), 4.6); libre('suelo', [suelo(0, 160, cesped())])
     PAR = [(.95, .55, .32), (.95, .78, .36), (.45, .72, .88), (.93, .52, .55), (.62, .80, .48), (.80, .66, .92)]; TEJ = [(.62, .10, .05), (.12, .22, .50), (.45, .16, .07), (.10, .34, .30)]; me = libre('casa', casa(), (0, 0, -50)).data; ar = [libre(f'arbol{k}', arbol(k), (0, 0, -50)).data for k in range(3)]; k = 0

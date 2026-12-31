@@ -24,9 +24,17 @@ jobs:
       - run: |
           sudo apt-get install -y -qq sox
           pip install -q --extra-index-url https://download.pytorch.org/whl/cpu qwen-tts faster-whisper soundfile
-      - run: python mil/voces.py ${{ matrix.quien }} ${{ matrix.tanda }}
-      - name: Dejar en la rama
-        run: |
+      - run: python mil/voces.py ${{ matrix.quien }} ${{ matrix.tanda }} && mkdir nuevas && git ls-files -z -o -m mil/voz | xargs -0 -r cp -t nuevas
+      - uses: actions/upload-artifact@v4
+        with: {name: 'v-${{ matrix.quien }}-${{ matrix.tanda }}', path: nuevas, retention-days: 3, if-no-files-found: ignore}
+
+  guarda:       # un solo commit: con git pull en cada maquina tardaba diez minutos, por la historia del repo
+    needs: voz
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: v-*, path: mil/voz, merge-multiple: true}
+      - run: |
           git config user.name bot && git config user.email bot@users.noreply.github.com
-          git add mil/voz && git commit -qm "Mil contra mil: voces ${{ matrix.quien }} ${{ matrix.tanda }} [skip ci]" || exit 0       # personaje que no habla en este caso
-          for i in $(seq 1 12); do git pull -q --rebase && git push -q && exit 0; sleep $((RANDOM % 15 + 3)); done; exit 1
+          git add mil/voz && git commit -qm "Mil contra mil: voces [skip ci]" && git push -q

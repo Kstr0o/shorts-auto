@@ -35,12 +35,12 @@ def crujido(d=.16): x = np.zeros(int(d*R)); [x.__setitem__(slice(i, i+240), x[i:
 def tecla(): return fil(ruido(.03), 1500, 6500)*env(ej(.03), .0008, 200)
 def trueno(d, a=30, b=170): x = fil(ruido(d), a, b); return x/x.std()*.25
 def goma(d=.3, f=420): t = ej(d); s = np.sin(2*np.pi*np.cumsum(f + 90*np.sin(2*np.pi*7*t) + 160*t)/R); return fil(np.tanh(3*s)*.3 + .1*ruido(d), 300, 2600)*np.sin(np.pi*t/d)**1.5
+grillo = lambda: np.concatenate([np.sin(2*np.pi*4300*ej(.022))*np.sin(np.pi*ej(.022)/.022) if i % 2 == 0 else np.zeros(int(.016*R)) for i in range(7)])
 # ---------- instrumentos y secuenciador
 def marimba(m, d=.5): f = nota(m); t = ej(d); return (np.sin(2*np.pi*f*t)*np.exp(-t*8) + .35*np.sin(2*np.pi*4*f*t)*np.exp(-t*26) + .12*np.sin(2*np.pi*10*f*t)*np.exp(-t*60))*np.minimum(1, t/.002)
 def pizz(m, d=.4): f = nota(m); t = ej(d); return fil(sum(np.sin(2*np.pi*f*h*t)*np.exp(-t*(7+4*h))/h for h in range(1, 7)), 60, 4200)*np.minimum(1, t/.003)
 def sierra(m, d, br=1400, de=.004): f = nota(m); t = ej(d); return borde(fil(sum(2*((f*(1+q)*t + rng.random()) % 1) - 1 for q in (-de, 0, de))/3, 40, br), min(.02, d/4), min(.08, d/3))
 def metal(m, d, br=2600): x = sierra(m, d, br, .006); t = ej(d); return x*(np.minimum(1, t/.03)*(.75 + .25*np.exp(-t*6)))
-def chip(m, d, duty=.25, k=5): f = nota(m); t = ej(d); return np.where((f*t) % 1 < duty, 1., -1.)*np.exp(-t*k)*.5
 def cuerdas(ms, d, br=1500): x = np.stack([sum(sierra(m, d, br, .005 + .001*c) for m in ms)/len(ms) for c in (0, 1)], 1); return borde(x, min(.12, d/3), min(.25, d/3))
 def coro(ms, d): t = ej(d); x = sum(sum(np.sin(2*np.pi*nota(m)*h*t*(1 + q) + 2.5*np.sin(2*np.pi*5.2*t + q*900)*.12*h + rng.random()*6)*g for h, g in ((1, 1), (2, .55), (3, .32), (4, .1))) for m in ms for q in (-.003, .003)); return borde(x/len(ms)/3, .10, .35)
 bombo = lambda: golpe(54, .28, 13, .25, 1200); caja_ = lambda: fil(ruido(.18), 350, 7500)*env(ej(.18), .001, 24)*.8 + golpe(185, .18, 28, .1)*.5; plato = lambda k=70: fil(ruido(.07), 6500, 15000)*env(ej(.07), .001, k); palma = lambda: sum(np.pad(fil(ruido(.09), 900, 4200)*env(ej(.09), .001, 45), (round(o*R), round((.03-o)*R))) for o in (0, .012, .024))*.6; timbal = lambda f=72: golpe(f, .5, 7, .35, 900)
@@ -56,13 +56,14 @@ _ = None; X = True; NEG = 60/138       # negra
 P8 = NEG/2; sec(0, A('p03'), P8, [(lambda: timbal(66), [X, _, _, X, X, _, X, _], -9, 0), (lambda: timbal(92), [_, X, _, _, _, X, _, X], -13, .3), (caja_, [_, _, X, _, _, _, X, X], -17, -.2), (lambda m: metal(m, P8*1.8), [45, _, _, 45, 48, _, 47, _], -17, -.3), (lambda m: metal(m, P8*1.8), [52, _, _, 52, 55, _, 54, _], -19, .3)])
 pon(0, masa(GP, Z('p02')+.1, 70, .004, .3), 0, 0); pon(0, masa(GM, Z('p02')+.1, 70, .004, .3, (.68, .95)), -1, 0); pon(0, golpe(58, .7, 6, .8, 2500), -5); pon(.02, goma(.34, 330), -13, -.2); pon(.45, goma(.3, 420), -15, .2); pon(A('p01')+.16, aire(.6, 250, 3200, .3), -9)
 pon(A('p02')-.02, aire(.24, 700, 6000, .6), -8); pon(A('p02')+.18, pop(480), -9, -.3); pon(A('p02')+.25, pop(600), -9, .3)
-# 2. la consola: musiquita de 8 bits y mil mandos
-G8 = NEG/4*.98; FC = W(5, 5) + .12; M1 = [76, _, 79, _, 81, _, 79, 76, 74, _, 76, _, 72, _, _, _, 76, _, 79, _, 84, _, 83, 81, 79, _, 81, _, 79, _, _, _]; BJ = [48, 60, 48, 60, 48, 60, 48, 60, 45, 57, 45, 57, 43, 55, 43, 55]
-sec(A('p03'), FC, G8, [(lambda m: chip(m, .16), M1, -22, .15), (lambda m: chip(m-12, .12, .5, 9), M1[::-1], -30, -.3), (lambda m: chip(m, .12, .5, 12), BJ, -22, 0), (plato, [X, _], -29, .3), (bombo, [X, _, _, _], -16, 0), (caja_, [_, _, _, _, X, _, _, _], -22, 0)], 3)
-d = .5; t = ej(d); pon(FC, borde(fil(np.sign(np.sin(2*np.pi*np.cumsum(660*np.exp(-t*7) + 40)/R))*.3, 60, 3500), .002, .1)*np.linspace(1, .3, len(t)), -14, 0, 'musica')       # se apaga
-for a, b, c, db in ((A('p03'), A('p04'), 60, -27), (A('p04'), A('p05'), 24, -19), (A('p05'), A('p06'), 50, -25), (A('p06'), FC, 34, -28)):
-    for _k in range(int((b-a)*c)): pon(rng.uniform(a, b), tecla(), db + rng.uniform(-5, 3), rng.uniform(-.8, .8))
-pon(A('p03'), masa(BP, A('p04')-A('p03'), 24, .1, .2), -13); pon(A('p05'), masa(GP + BP, A('p06')-A('p05'), 30, .1, .2), -13); pon(A('p03')-.05, aire(.35, 400, 5000), -11); pon(A('p06')-.02, aire(FC - A('p06') + .1, 180, 2200, .8), -11); pon(FC, muelle(250, .42), -9); pon(FC, golpe(90, .25, 18, .4), -8)
+# 2. el escondite: de puntillas, risitas y, cuando se hace de noche, grillos y un buho
+a, b, c, d = A('p03'), A('p04'), A('p05'), A('p06'); e = A('p07'); PU = [57, _, 60, _, 63, 62, 60, _, 57, _, 60, _, 64, _, 63, _]
+sec(a, d, NEG/2, [(lambda m: pizz(m, .35), PU, -6, 0), (lambda m: marimba(m + 24, .3), [_, 57, _, _, _, 60, _, _], -19, .3), (plato, [_, X], -28, -.2)])
+pon(a - .05, aire(.35, 400, 5000), -10); pon(a, masa(BP, b - a + .1, 60, .02, .3, (.95, 1.3)), -6); [pon(rng.uniform(a, b), golpe(rng.uniform(110, 210), .06, 60, .8, 2600), -20, rng.uniform(-.8, .8)) for _k in range(int((b-a)*60))]; pon(a + .47, pop(420), -11, .2)
+pon(b - .02, aire(.22, 700, 6000, .6), -10); pon(b + .10, muelle(320, .3), -13, -.2); pon(b + .55, goma(.35, 300), -18)
+pon(c - .02, aire(.9, 220, 3800, .55), -4); [pon(c + .12 + .062*k, marimba(m, .5), -15, -.6 + .075*k, 'musica') for k, m in enumerate((57, 60, 62, 64, 67, 69, 72, 74, 76, 79, 81, 84, 86, 88, 91, 93))]; pon(c + .2, masa(BP, d - c - .2, 40, .5, .15, (1.05, 1.35)), -15)
+pon(d - .02, aire(.9, 160, 2400, .5), -7); [pon(d + .55*k**.72/6, tecla(), -9 - .5*k, .3*(-1)**k) for k in range(12)]; pon(d + .3, cuerdas((45, 52, 57, 60), e - d - .3, 700), -13, 0, 'musica'); [pon(q, grillo(), -15, s) for q, s in ((d + .62, -.5), (d + .84, .5), (d + 1.06, -.5), (d + 1.28, .5)) if q < e - .1]
+t = ej(.5); [pon(d + .95 + q, np.sin(2*np.pi*np.cumsum(f + 14*np.sin(2*np.pi*6*t))/R)*np.sin(np.pi*t/.5)**1.5*g, -17, .4) for q, f, g in ((0, 350, .6), (.24, 330, 1.))]
 # 3. el mayor, tan tranquilo
 sec(A('p07'), A('p08'), NEG/2, [(lambda m: pizz(m, .4), [40, _, 43, 44, 45, _, 44, 43], -7, 0), (plato, [_, X], -27, .2)])
 for q in (.04, F(6) - A('p07') + .02, F(6) - A('p07') + .16): pon(A('p07') + q, crujido(.10), -17, .1)
@@ -88,7 +89,7 @@ a, b = A('p15'), A('p16'); pon(a, coro((60, 64, 67, 72, 76), b - a - .25), -9, 0
 a, b, c = A('p16'), A('p17'), A('p18'); pon(a, borde(trueno(b-a+.1, 30, 240), .05, .1), 4); pon(a, masa(GP, b - a + .08, 70, .02, .1), 1); pon(a, masa(GM, b - a + .08, 70, .02, .1, (.68, .95)), 0); [pon(rng.uniform(a, b), fil(golpe(rng.uniform(80, 160), .08, 50, .8, 2500), 90), -17, rng.uniform(-.9, .9)) for _k in range(int((b-a)*70))]; sec(a, b, NEG/4, [(lambda: timbal(62), [X, _, X, X], -8, 0), (caja_, [_, X, _, X], -17, 0), (lambda m: metal(m, NEG/3), [45, 45, 48, 45, 50, 45, 52, 45], -16, 0)])
 d = c - b; pon(b - .02, aire(d + .1, 90, 900, .75), -1); x = masa(GP + GM, d, 50, .05, .1, (.5, .7)); pon(b, fil(x, 60, 700), -1); pon(b, golpe(44, .8, 5, .3, 500), -3); pon(b + .42, golpe(44, .8, 5, .3, 500), -4)       # camara lenta
 pon(c + .08, aire(.45, 500, 5200, .25), -7); pon(c + .08, pop(260, .12), -9); pon(c + .52, golpe(66, .8, 5, .3, 900), -4)
-grillo = lambda: np.concatenate([np.sin(2*np.pi*4300*ej(.022))*np.sin(np.pi*ej(.022)/.022) if i % 2 == 0 else np.zeros(int(.016*R)) for i in range(7)]); [pon(c + .72 + .42*i, grillo(), -21, -.4) for i in range(2)]
+[pon(c + .72 + .42*i, grillo(), -21, -.4) for i in range(2)]
 b = A('p18b'); [pon(b + .02 + q, metal(m, d, 2400), -4, 0, 'musica') for q, d, m in ((0, .16, 58), (.19, .16, 57), (.38, .42, 56))]
 # 7. papa
 a = A('p19'); [pon(q, crujido(.13), 3, .1) for q in np.arange(a + .02, I(15) - .16, .19)]; pon(I(15) - .13, goma(.10, 700), -17); sec(I(15) + .30, A('p20'), NEG/2, [(lambda m: pizz(m, .35), [45, _, 48, 47, 46, _, 45, _], -7, 0)]); [pon(a + q, np.sin(2*np.pi*np.cumsum(f + 900*np.sin(2*np.pi*22*ej(.11)))/R)*np.sin(np.pi*ej(.11)/.11)**2, -29, .6) for q, f in ((.12, 3300), (.27, 3700), (1.25, 3400), (1.42, 3000))]       # pajaritos
