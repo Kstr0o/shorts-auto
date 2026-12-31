@@ -4,7 +4,7 @@ TIPOS.update(
  cachas=dict(pierna=.42, torso=.60, an=.37, fo=.23, cab=(.265, .25, .275), p=2.8, brazo=.56, r_br=.080, musculo=.75, manga=2, r_pi=.056, mano=.100, pie=(.10, .17, .070), cuello=.02, ojo_x=.34, ojo_z=.08, ojo_a=.215, ojo_b=.225, pup=.125, ceja_g=.064, boca_z=-.46, boca_a=.32, nariz=.12, nariz_z=-.15),
  vago=dict(pierna=.34, torso=.56, an=.31, fo=.31, cab=(.31, .285, .30), p=2.5, brazo=.46, r_br=.064, r_pi=.088, mano=.088, pie=(.105, .17, .080), cuello=-.01, ojo_x=.34, ojo_z=.06, ojo_a=.225, ojo_b=.245, pup=.130, ceja_g=.050, boca_z=-.47, boca_a=.28, nariz=.13, nariz_z=-.16, mofletes=1, barriga=1, puno='lana'))
 def disco(c, r, a, m): return [caja(c, (a, r, r), m, 2.0, 22)]
-def barra(e): c = (e['mi'] + e['md'])/2; X = [(tubo([c + V(x, 0, 0) for x in (-1.25, 0, 1.25)], [.030]*3, 10)) + ('gris',)]; return X + sum([disco(c + V(s*x, 0, 0), r, .055, m) for s in (-1, 1) for x, r, m in ((.80, .40, 'rojo'), (.93, .33, 'oro'), (1.05, .26, 'lagrima'))], [])
+def barra(e): c = (e['mi'] + e['md'])/2; X = [(tubo([c + V(x, 0, 0) for x in (-1.0, 0, 1.0)], [.030]*3, 10)) + ('gris',)]; return X + sum([disco(c + V(s*x, 0, 0), r, .055, m) for s in (-1, 1) for x, r, m in ((.66, .36, 'rojo'), (.78, .30, 'oro'), (.89, .24, 'lagrima'))], [])
 def pesas(e): return sum([[(tubo([e[k] + V(-.16, 0, 0), e[k] + V(.16, 0, 0)], [.028]*2, 8)) + ('gris',), caja(e[k] + V(-.20, 0, 0), (.055, .13, .13), 'negro', 2.6, 12), caja(e[k] + V(.20, 0, 0), (.055, .13, .13), 'negro', 2.6, 12)] for k in ('mi', 'md')], [])
 def mando_(e): c = (e['mi'] + e['md'])/2 + V(0, -.03, .02); return [caja(c, (.20, .035, .065), 'negro', 5., 18)] + [bola(c + V(-.14 + .056*i, -.036, .018*(-1)**i), .016, m, 8) for i, m in enumerate(('rojo', 'oro', 'lagrima', 'blanco', 'blanco', 'blanco'))]
 def bolsa(e): c = e['mi'] + V(.04, -.06, .06); return [caja(c, (.13, .075, .17), 'rojo', 3., 16), caja(c + V(0, -.012, -.01), (.10, .072, .085), 'oro', 2.4, 14)] + [bola(c + V(x, y, .17), (.050, .035, .020), 'oro', 8) for x, y in ((-.05, .01), (.03, -.02), (.06, .03))] + [bola(e['md'] + V(0, -.05, .07), (.055, .020, .045), 'oro', 10)]
@@ -12,7 +12,7 @@ def bote_(c, k=1.): return [caja(c, (.125*k, .125*k, .15*k), 'bote', 3.2, 18), c
 LLEVA = dict(barra=barra, pesas=pesas, mando=mando_, bolsa=bolsa, bote=lambda e: bote_((e['mi'] + e['md'])/2 + V(0, -.03, .0)))
 def lleva(mete, e): [mete(LLEVA[x](e), np.eye(3), V(0, 0, 0)) for x in e['extra'] if x in LLEVA]
 def v_cachas(mete, e):       # camiseta de tirantes: pecho y cinta en la cabeza
-    S = tronco(e); X = [bola(S(.40, np.array([s*.42]), .90)[0], (.135, .085, .105), 'ropa', 16) for s in (-1, 1)] + [aro(e, -.66, .040, 1.05, 'negro')]; mete(X, e['Rt'], e['cad']); lleva(mete, e)
+    S = tronco(e); X = [caja(S(.40, np.array([s*.40]), .93)[0], (.150, .040, .105), 'ropa', 3.2, 16) for s in (-1, 1)] + [aro(e, -.66, .040, 1.05, 'negro')]; mete(X, e['Rt'], e['cad']); lleva(mete, e)
 def v_vago(mete, e):       # pijama con botones y solapas, y pompon en las zapatillas
     S = tronco(e); mete([bola(S(z, np.zeros(1), 1.03)[0], (.026, .016, .026), 'blanco', 8) for z in (-.45, -.15, .15)] + [(tubo([S(.80, np.array([s*.75]), 1.03)[0], S(.62, np.array([s*.36]), 1.07)[0], S(.36, np.array([s*.05]), 1.05)[0]], [.040, .040, .026], 8)) + ('lana',) for s in (-1, 1)], e['Rt'], e['cad']); mete([bola(q + V(0, -.15, .075), .042, 'lana', 10) for q in e['pies']], np.eye(3), V(0, 0, 0)); lleva(mete, e)
 VISTE.update(cachas=v_cachas, vago=v_vago); MATS.append('bote'); _material = MU.material
