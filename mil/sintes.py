@@ -59,6 +59,8 @@ def triunfo(t, tono_=0):
 def confeti(t): pon(t, pop(300, .12), -5); pon(t, fil(ruido(.3), 1500, 9000)*env(ej(.3), .001, 14), -14)
 def pasos(a, b, n, db=-18): [pon(rng.uniform(a, b), fil(golpe(rng.uniform(90, 170), .07, 55, .9, 2600), 90), db, rng.uniform(-.9, .9)) for _k in range(int((b-a)*n))]
 def gritos(q, g): return [n for n in (f'guion_{q}_g{g}_{k}' for k in ('00', '01', '10', '11', '20', '21')) if os.path.exists(V + n + '.flac')]
-def mezcla():       # la musica y el griterio se apartan cuando alguien habla
-    e = np.sqrt(np.convolve(v**2, np.ones(5760)/5760, 'same')); g = np.clip(e/.045, 0, 1); g = np.convolve(g, np.ones(2400)/2400, 'same')[:, None]; vo = BUS['voz']; r = np.stack([eco(vo[:, 0], .35, 14)[:N]]*2, 1); vz = fil(vo, 85, None); M = vz*1.25 + r*.05 + BUS['musica']*.85*(1 - .62*g) + BUS['efectos']*.72*(1 - .80*g); pico = np.abs(M).max(); M = np.tanh(M*1.35)/1.12; k = int(.003*R); M[:k] *= np.linspace(.3, 1, k)[:, None]; M[-k:] *= np.linspace(1, .3, k)[:, None]
+def mezcla():       # la musica y el griterio se apartan de principio a fin de cada frase, y los finales flojos de la voz se levantan
+    g = np.zeros(N)
+    for f in T: g[max(0, int((f['ini'] - .06)*R)):int((f['fin'] + .03)*R)] = 1.
+    g = np.convolve(g, np.ones(2400)/2400, 'same')[:, None]; e = np.sqrt(np.convolve(v**2, np.ones(2400)/2400, 'same')); k = np.where(e > .006, np.clip((.09/np.maximum(e, .006))**.55, 1, 2.6), 1.); k = np.convolve(k, np.ones(2400)/2400, 'same')[:, None]; vo = BUS['voz']*k; r = np.stack([eco(vo[:, 0], .35, 14)[:N]]*2, 1); vz = fil(vo, 85, None); M = vz*1.25 + r*.05 + BUS['musica']*.85*(1 - .70*g) + BUS['efectos']*.72*(1 - .90*g); pico = np.abs(M).max(); M = np.tanh(M*1.35)/1.12; k = int(.003*R); M[:k] *= np.linspace(.3, 1, k)[:, None]; M[-k:] *= np.linspace(1, .3, k)[:, None]
     sf.write(V + 'mezcla.flac', M, R); print('mezcla', round(FIN, 2), 's, pico antes', round(pico, 2))
