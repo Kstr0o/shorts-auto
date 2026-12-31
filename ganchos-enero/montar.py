@@ -51,7 +51,7 @@ def subtitulo(im, t):
             j = max([n for n, q in enumerate(g['p']) if q[0] - .04 <= t] or [0])
             if (k, j) not in _l: _l[(k, j)] = linea_sub([(q[2].upper() + (' ' if n < len(g['p']) - 1 else ''), AMS if n == j else BL) for n, q in enumerate(g['p'])])
             u = min(1, (t - g['i']) / .10); pega(im, _l[(k, j)], W / 2, H * globals().get('ALTO', {}).get(next((n for n, a, b in C if a / FPS <= t < b / FPS), ''), .715), 1., .82 + .18 * (1 + 1.6 * (u - 1) ** 3 + .6 * (u - 1) ** 2) if u < 1 else 1.); return
-# lo propio de cada historia: NUM numeros grandes, FL destellos, LOGROS avisos, HONDO planos bajo el agua, SUAVE planos con menos resplandor, ACERCA segundos de zoom del gancho, ALTO {plano: altura del subtitulo}, EXTRA(imagen, plano, segundo del plano, segundo) dibuja lo demas
+# lo propio de cada historia: NUM numeros grandes, FL destellos, LOGROS avisos, HONDO planos bajo el agua, SUAVE planos con menos resplandor, ACERCA segundos de zoom del gancho, CORTES {plano: cambios de encuadre}, ALTO {plano: altura del subtitulo}, EXTRA(imagen, plano, segundo del plano, segundo) dibuja lo demas
 exec(compile(open(os.path.join(os.environ.get('HISTORIA') or os.path.dirname(os.path.abspath(__file__)), 'estilo.py'), encoding='utf-8').read(), 'estilo.py', 'exec'))
 # numeros grandes, como un titulo del juego
 _n = {}
@@ -81,6 +81,8 @@ yy, xx = np.mgrid[0:H:4, 0:W:4].astype(np.float32); vin = 1 - .30 * np.clip(np.h
 def acaba(im, n, t):
     u = t - INI[n]
     if n == 'p01' and u < ACERCA: z = 1 + .12 * (u / ACERCA) ** 1.3; im = cv2.warpAffine(im, np.float32([[z, 0, W * .42 * (1 - z)], [0, z, H * .45 * (1 - z)]]), (W, H), flags=cv2.INTER_CUBIC)      # la camara se acerca durante el gancho
+    k = [q for q in globals().get('CORTES', {}).get(n, ()) if q[0] <= u]      # cambia de encuadre dentro del plano: (segundo, zoom, centro x, centro y); con zoom, se acerca un poco mas mientras dura
+    if k and k[-1][1] > 1: a, z, cx, cy = k[-1]; z *= 1 + .035 * (u - a); im = cv2.warpAffine(im, np.float32([[z, 0, min(0, max(W * (1 - z), W * (.5 - z * cx)))], [0, z, min(0, max(H * (1 - z), H * (.46 - z * cy)))]]), (W, H), flags=cv2.INTER_CUBIC)
     g = im.astype(np.float32) / 255; g = g ** LUZ[n] if n in globals().get('LUZ', ()) else g; p = cv2.resize(g, (W // 4, H // 4), interpolation=cv2.INTER_AREA); l = p.max(2, keepdims=True); br = p * np.clip((l - .72) / .28, 0, 1); hondo = n in HONDO
     if hondo: br = np.maximum(br, p * .16)
     b = cv2.GaussianBlur(br, (0, 0), 4) * .55 + cv2.GaussianBlur(br, (0, 0), 14) * .55 + cv2.GaussianBlur(br, (0, 0), 34) * .35; b = cv2.resize(b, (W, H), interpolation=cv2.INTER_LINEAR); g = 1 - (1 - np.clip(g, 0, 1)) * (1 - np.clip(b * (.62 if n in SUAVE else .85), 0, 1))

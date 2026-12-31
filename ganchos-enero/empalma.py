@@ -1,7 +1,7 @@
 # Cambia las primeras frases de un Short sin tocar lo demas: une la voz nueva del gancho con la voz ya montada y corre los tiempos un numero entero de fotogramas.
 # Uso: python empalma.py plan.json carpeta_voz_vieja guion_viejo.json carpeta_salida
 # plan.json: {"frases": [[k, texto, wav, [[ini, fin, palabra], ...]], ...]  las nuevas, en orden, con sus palabras en segundos dentro de cada wav,
-#   "pausas": [segundos despues de cada una], "desde": plano viejo que sigue al gancho, "frase_desde": su primera frase, "orden": [planos viejos que quedan, en su orden nuevo] (sin el, todos los que siguen),
+#   "pausas": [segundos despues de cada una], "desde": plano viejo que sigue al gancho, "frase_desde": su primera frase, "orden": [planos viejos que quedan, en su orden nuevo] (sin el, todos los que siguen), "recorta": fotogramas que sobran al final,
 #   "corte": [frase del gancho, palabra tras la que cae el golpe, silencio total que se deja ahi] o null}
 import sys, json, os, numpy as np, soundfile as sf
 plan, V, G, S = json.load(open(sys.argv[1], encoding='utf-8')), sys.argv[2], json.load(open(sys.argv[3], encoding='utf-8')), sys.argv[4]; os.makedirs(S, exist_ok=True)
@@ -16,6 +16,7 @@ for (k, texto, wav, ps), pausa in zip(plan['frases'], plan['pausas']):
 f0 = plan['frase_desde']; N = round((t - (FR[f0][0] - O / 30)) * 30); q = int(.03 * sr); fin = max(f for _, _, f in C)                     # el plano que sigue entra con el mismo margen de siempre
 sigue = [next(c for c in C if c[0] == n) for n in plan['orden']] if plan.get('orden') else [c for c in C if c[1] >= O]; corre, C2, n = {}, [], N          # "orden": los planos viejos que quedan, en su orden nuevo
 for nom_, i, f in sigue: C2.append([nom_, n, n + f - i]); corre.update({k: (n - i) / 30 for k, u in enumerate(FR) if i / 30 <= u[0] < f / 30}); n += f - i
+if plan.get('recorta'): C2[-1][2] -= plan['recorta']                         # fotogramas quietos que sobran al final
 largo = int((n / 30 + (len(viejo) / sr - fin / 30 if sigue[-1][2] == fin else 0)) * sr); y = np.zeros(largo, np.float32)
 for (_, i, f), (_, j, _) in zip(sigue, C2):                                # cada trozo entra y sale en 30 ms: dos seguidos suman justo lo de antes
     m = viejo[int(i / 30 * sr) - q:None if f == fin else int(f / 30 * sr)].copy(); m[:q] *= np.linspace(0, 1, q)

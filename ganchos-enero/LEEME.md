@@ -4,7 +4,7 @@ Cada carpeta sustituye los archivos del mismo nombre en `historia-<nombre>/` del
 
 | historia | planos a renderizar | voz | plan de `empalma.py` |
 |---|---|---|---|
-| esqueleto | p01 | gancho nuevo | desde p07, frase_desde 6, planos [p01], pausas [.35], orden p07, p02, p08 … p20 (salen p03, p04, p05 y p06) |
+| esqueleto | p01 | gancho nuevo | desde p07, frase_desde 6, planos [p01], pausas [.35], orden p07, p02, p08 … p20 (salen p03, p04, p05 y p06), recorta 24 |
 | herobrine | p01 | gancho nuevo | desde p02, frase_desde 1, planos [p01], pausas [.20] |
 | enderman | p01, p02 | gancho nuevo | desde p03, frase_desde 2, planos [p01, p02], pausas [.18, .22] |
 | hielo | p01, p16 | la de siempre | no hace falta |

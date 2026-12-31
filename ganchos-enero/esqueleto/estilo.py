@@ -7,3 +7,5 @@ LUZ = dict(p01=.85, p03=.74, p04=.80, p05=.80, p06=.88, p07=.90, p09=.80, p10=.8
 # avisos de logro: (plano, segundo, duracion, titulo, texto, icono, color del titulo)
 LOGROS = [('p07', .20, DUR['p07'] - .25, 'Advancement Made!', 'Worst Shot Ever', 'item/arrow', (0, 1., 1.)), ('p20', G['frases'][-1][1] - .30 - INI['p20'], 9, 'Challenge Complete!', 'Never Missed Once', 'item/arrow', (1., .53, 1.))]
 HONDO = (); SUAVE = ('p02', 'p19'); ACERCA = 0
+_d = lambda n, *q: [(DUR[n] * t, z, x, y) for t, z, x, y in q]
+CORTES = dict(p08=_d('p08', (0, 1.42, .32, .50), (.27, 1, .5, .5)), p14=_d('p14', (.60, 1.40, .62, .40)), p18=_d('p18', (.36, 1.40, .66, .36), (.54, 1, .5, .5)), p19=_d('p19', (.40, 1.25, .62, .40), (.76, 1, .5, .5)), p20=[(1.0, 1.38, .66, .42), (1.65, 1, .5, .5)])
