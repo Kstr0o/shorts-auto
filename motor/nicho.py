@@ -28,6 +28,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(AQUI)
 sys.path.insert(0, AQUI)
 import ganchos  # noqa: E402
+from errores import texto  # noqa: E402
 
 CORTO_S = 180  # hasta 3 min cuenta como Short
 
@@ -134,7 +135,7 @@ def ranking(api, cfg):
                 api.detalles([r['id'] for r in res])
                 api.subidas_de([r['canal'] for r in res], int(cfg.get('subidas_por_canal', 30)))
             except Exception as e:  # cuota o red: se apunta y se sigue
-                errores.append(f'"{b["q"]}": {str(e)[:120]}')
+                errores.append(f'"{b["q"]}": {texto(e)[:120]}')
                 continue
             for r in res:
                 v = api.videos.get(r['id'])
