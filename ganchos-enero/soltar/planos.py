@@ -11,7 +11,7 @@ FRASES = ["In this village, you can't let go of anything you grab.", "So you hav
           "And your neighbor gives you a hand.", "And you take it."]
 PAUSA = [.25, .3, .3, .3, .35, .3, .4, .35, .3, .35, .3, 0]
 BLOQUES = [(0, 1), (2, 3), (4, 5), (6, 7), (8, 9), (10, 11)]
-ENTRA = [0, (0, 1.55, 0), (0, 2.45, 0), 1, (1, 1.45, 0), 2, 3, 4, (4, 1.15, 0), 5, (5, .95, 0), (5, 2.0, 0), 6, 7, (7, 1.35, 0), 8, (8, 1.05, 0), 9, 10, 11, (11, .55, 0)]
+ENTRA = [0, (0, 1.05, 0), (0, 1.65, 0), 1, (1, .98, 0), 2, 3, 4, (4, 1.08, 0), 5, (5, .64, 0), (5, 1.40, 0), 6, 7, (7, .87, 0), 8, (8, .70, 0), 9, 10, 11, (11, .47, 0)]
 tiempos = lambda voz=None: comun.tiempos(FRASES, PAUSA, voz)
 cortes = lambda T: comun.cortes(T, ENTRA, .5)
 construir = soltar.Soltar
@@ -45,7 +45,7 @@ def p02(E): E.base('dia', ('mundo', 'puerta'), 'pb')
 def m02(E, t, d):
     """El panadero se vuelve a saludar y la puerta que lleva pegada a la mano barre al pescador."""
     p, b = E.p, E.b; G = d * .42; g = me(88, -62, en(t, d * .06, G + .16)); p.en(0, 0, 0, g); p.pose(braD=(82, 4), antD=6, braI=(me(20, 140, en(t, 0, .2)), 20), antI=16, tor=(4, 0), cab=(0, 10), musI=8, musD=-8); p.cara(susto=.1, boca=.4); h = E.mano(p); a = rad(g); E.puerta.location = (h.x - .04 * math.cos(a), h.y - .04 * math.sin(a), h.z - 1.02); E.puerta.rotation_euler = (0, 0, a)
-    u = max(0, t - G); x = 1.62 - .30 * min(t, G) / G; y = -.45; b.en(x + 1.0 * u, y - 2.4 * u, .05 * abs(math.sin(t * 12)) * (u == 0) + max(0, 2.6 * u - 5.0 * u * u), 176); (anda(b, t * 13, 1., braD=(110, 10), antD=20) if u == 0 else cae(b, x + 2.4 * u, y - 1.3 * u, max(0, 2.6 * u - 4.4 * u * u), 176 - 200 * u, t, -70 * en(u, 0, .25), 1.)); b.cara(susto=en(t, G - .04, G), boca=en(t, G - .04, G), parp=.2)
+    u = max(0, t - G); x = 1.62 - .30 * min(t, G) / G; y = -.45; b.en(x + 1.0 * u, y - 2.4 * u, .05 * abs(math.sin(t * 12)) * (u == 0) + max(0, 2.6 * u - 5.0 * u * u), 176); (anda(b, t * 13, 1., braD=(110, 10), antD=20) if u == 0 else cae(b, x + 2.4 * u, y - 1.3 * u, max(0, 2.6 * u - 4.4 * u * u), 176 - 200 * u, t, -70 * en(u, 0, .25), min(1., u * 4 + .25))); b.cara(susto=en(t, G - .04, G), boca=en(t, G - .04, G), parp=.2)
     luz3(E, (.4, -.2), 1.); q = su(t / d); E.mira(Vector((me(1.9, 1.6, q), me(-5.0, -4.7, q), 1.3)) + temblor(t, .008 + .10 * golpe(t, G, .3)), (.80, 0, 1.22), 36, me(3, -3, q))
 
 
@@ -78,9 +78,9 @@ def m06(E, t, d):
     """A ras de suelo: tu pie se engancha en el yunque del herrero y te vas de morros con los brazos dando vueltas."""
     s = E.s; G = d * .34; u = max(0, t - G); E.yunque.location = (.02, 0, -.0625); E.yunque.rotation_euler = (0, 0, rad(90)); f = en(u, 0, d - G)
     if u == 0: s.en(-1.35 + 2.3 * t, -.46, 0, 0); anda(s, t * 12, 1., braI=(160, 14), braD=(160, 14), cab=(-10, 0))
-    else: s.en(-1.35 + 2.3 * G + 1.15 * f, -.46, .55 * math.sin(math.pi * min(1, f * .8)) * .7, 0); w = t * 17; v = en(u, 0, .22); s.pose(cuerpo=74 * f, braI=(me(160, 120 + 70 * math.sin(w), v), me(14, 34, v)), braD=(me(160, 120 - 70 * math.sin(w), v), me(14, 34, v)), musI=(me(20, -34, f), 6), musD=(me(-20, -6, f), 6), panI=-30, panD=-50 * f, tor=(0, 0), cab=(-34 * f, 0))
+    else: s.en(-1.35 + 2.3 * G + 1.15 * f, -.46, .55 * math.sin(math.pi * min(1, f * .8)) * .7, 0); w = t * 17; v = en(u, 0, .22); s.pose(cuerpo=74 * f, braI=(me(160, 120 + 70 * math.sin(w), v), me(14, 34, v)), braD=(me(160, 30 - 60 * math.sin(w), v), me(14, 40, v)), musI=(me(20, -34, f), 6), musD=(me(-20, -6, f), 6), panI=-30, panD=-50 * f, tor=(0, 0), cab=(-34 * f, 0))
     s.cara(susto=en(t, G, G + .08), boca=en(t, G, G + .08), pena=.5); h = E.h; quieto(h, -.55, 1.25, -40, t, 1, braI=(56, -8), braD=(56, -8), cab=(16, 0)); h.cara(susto=en(t, G, G + .1), boca=.5)
-    E.nube_de(u, (-.4, 0, .1), .35) if u > 0 else None; luz3(E, (.2, 0), 1.); q = su(t / d); E.mira(Vector((me(1.5, 2.1, q), me(-3.3, -3.1, q), me(.35, .50, q))) + temblor(t, .008 + .09 * golpe(t, G, .3)), (me(-.30, .35, q), 0, me(.85, .95, f)), me(35, 37, q), me(-8, 4, q))
+    E.nube_de(u, (-.4, 0, .1), .35) if u > 0 else None; luz3(E, (.2, 0), 1.); q = su(t / d); E.mira(Vector((me(1.5, 2.1, q), me(-3.3, -3.1, q), me(.35, .50, q))) + temblor(t, .008 + .09 * golpe(t, G, .3)), (me(-.30, .45, q), 0, me(.90, 1.10, f)), me(29, 27, q), me(-8, 4, q))
 
 
 def caja(E): E.otros.location = (-.2, 0, 0)
@@ -205,7 +205,7 @@ def m19(E, t, d):
     s, v = E.s, E.v; k = en(t, .10, d * .50); sentado(s, .55, 0, t, braD=(60, 34), antD=30); s.raiz.rotation_euler.z = math.pi; h = E.mano(s); E.gallina(h, 20, tor=3 * math.sin(t * 5), cab=10 * math.sin(t * 4), gira=24 * math.sin(t * 3), ala=8 + 6 * max(0, math.sin(t * 22)) * (t > d * .6))
     for o in [s.j['cab']] + list(s.j['cab'].children_recursive): o.hide_render = True                     # la camara son tus ojos
     v.en(me(-2.0, -1.5, k), .16, 0, -2); v.pose(tor=(me(4, 30, k), 0), cab=(me(0, -6, k), 0), braD=(me(10, 82, k), -10), antD=me(20, 2, k), braI=(me(8, -14, k), 12), antI=30, musI=(-12 * k, 5), musD=(14 * k, 5)); v.cara(boca=.45, susto=.12, parp=parpadeo(t, d * .62))
-    quieto(E.p, -2.7, 1.15, -18, t, 1); quieto(E.n, -2.4, -1.05, 18, t, 2, braI=(140 + 14 * math.sin(t * 12), 20), braD=(140 - 14 * math.sin(t * 12), 20)); E.n.cara(boca=.8, parp=.4); luz3(E, (-.4, 0), 1.); q = su(t / d); E.mira(Vector((me(.75, .66, q), me(-.06, 0, q), me(.92, .98, q))) + temblor(t, .008), (-1.2, .06, me(1.10, 1.16, q)), 24, me(5, -2, q))
+    quieto(E.p, -2.7, 1.15, -18, t, 1); quieto(E.n, -2.4, -1.05, 18, t, 2, braI=(140 + 14 * math.sin(t * 12), 20), braD=(140 - 14 * math.sin(t * 12), 20)); E.n.cara(boca=.8, parp=.4); luz3(E, (-.4, 0), 1.); q = su(t / d); E.mira(Vector((me(1.05, .95, q), me(-.06, 0, q), me(.92, .98, q))) + temblor(t, .008), (-1.2, .10, me(1.20, 1.28, q)), 21, me(5, -2, q))
 
 
 def p20(E): E.base('dia', ('mundo',), 'sv')

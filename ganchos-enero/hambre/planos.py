@@ -8,11 +8,11 @@ from hambre import CX, VX, VY, Q, rad
 
 FRASES = ["In this village, you have to feed your house.", "And yours hasn't eaten in three days.", "So you throw it some bread. It throws it back.", "So you bring it a pig.", "It burps. And it grows a second floor.", "So you feed it everything you have.",
           "Now it's the biggest house in the village.", "And you're out of food.", "So it eats the neighbor's house.", "And then it looks at you.", "So you sell it. Cheap.", "And the new guy asks, what's the catch?"]
-PAUSA = [.25, .35, .3, .3, .3, .3, .35, .35, .35, .4, .3, 0]
+PAUSA = [.25, .35, .3, .6, .3, .3, .35, .5, .6, .65, .5, 0]
 BLOQUES = [(0, 1), (2, 3), (4, 5), (6, 7), (8, 9), (10, 11)]
-ENTRA = [0, (0, 1.35, 0), 1, (1, 1.2, 0), 2, (2, 1.75, 0), 3, 4, (4, .75, 0), 5, (5, 1.15, 0), 6, 7, 8, (8, .95, 0), 9, 10, (10, 1.0, 0), 11, (11, 1.25, 0)]
+ENTRA = [0, (0, .90, 0), 1, (1, .65, 0), 2, (2, .80, 0), 3, 4, (4, .65, 0), 5, (5, .56, 0), 6, 7, (8, -.2, 0), (8, .48, 0), 9, (10, -.4, 0), (10, .55, 0), 11, (11, .84, 0)]
 tiempos = lambda voz=None: comun.tiempos(FRASES, PAUSA, voz)
-cortes = lambda T: comun.cortes(T, ENTRA, .5)
+cortes = lambda T: comun.cortes(T, ENTRA, .7)
 construir = hambre.Hambre
 CAL, FRI, NAR = (255, 226, 190), (190, 214, 255), (255, 170, 100)
 FX = CX + 2.5                                                                    # la fachada de tu casa
