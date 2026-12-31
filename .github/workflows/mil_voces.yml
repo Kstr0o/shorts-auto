@@ -40,6 +40,7 @@ jobs:
 
   guarda:       # un solo commit: con git pull en cada maquina tardaba diez minutos, por la historia del repo
     needs: voz
+    if: ${{ !cancelled() }}       # si falla una maquina, se guardan las tomas de las demas
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

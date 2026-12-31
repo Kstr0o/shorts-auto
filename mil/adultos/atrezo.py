@@ -26,4 +26,4 @@ def cama(col='ropa'):       # cabecera en +y; el que duerme mira al techo; 1,1 x
 def vela(): return [(tubo([V(0, 0, 0), V(0, 0, .32)], [.045, .045], 10)) + ('lana',), bola((0, 0, .43), (.035, .035, .075), mat('llama', (1., .55, .10), .5, 14.), 10)]
 def termo_gigante():       # de pie, 4 de alto; la columna es aparte (nace en z = 0 y se estira en z)
     X = [caja((0, 0, 2.2), (.42, .16, 2.2), 'lana', 4., 26), bola((0, -.02, .25), (.60, .30, .60), 'rojo', 22), caja((0, -.13, 2.4), (.15, .06, 1.75), mat('canal', (.62, .68, .76), .3), 5, 16)]; return X + [caja((.27, -.15, .95 + .27*k), (.07 if k % 2 else .11, .03, .018), 'negro', 6, 8) for k in range(12)], [(tubo([V(0, -.17, 0), V(0, -.17, 1.)], [.095, .095], 14)) + ('rojo',)]
-def podio(): return [caja((0, 0, .35), (.95, .70, .35), 'oro', 8, 24), caja((-1.35, .05, .20), (.55, .60, .20), 'lana', 8, 20), caja((1.35, .05, .14), (.55, .60, .14), 'lana', 8, 20)]
+def podio(): return [caja((0, 0, .35), (.95, .70, .35), mat('podio', (1., .62, .05), .45, coat=.3), 8, 24), caja((-1.35, .05, .20), (.55, .60, .20), 'lana', 8, 20), caja((1.35, .05, .14), (.55, .60, .14), 'lana', 8, 20)]
