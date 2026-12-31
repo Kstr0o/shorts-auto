@@ -41,11 +41,11 @@ class Cuarto:
     def monta(s, t, nx=0, ny=0, nz=0, eh=0, ev=0, base=None, gesto=None, tel='oreja', mano=None, malo=True, mx=0, my=0, mz=0, mh=-5, mv=5, mb=None, mg=None, inc=0., brazo='hombro', mano2=None, cuchillo=None, gota=None, poli=0., parp=(), susto=0.):
         n, m = s.n, s.m; up = bpy.context.view_layer.update; n.reposo(); m.reposo()
         n.r.location = (-.05 + .004*onda(t, .5, 1), .58, CAMA+.06-.71 + .004*onda(t, .33, 0)); p = parpadeo(t, parp); B = dict(base or {'eyemask_scared': .9, 'eyemask_concerned': .35}); B = {k: w*(1-p) for k, w in B.items()}; B['eyemask_closed'] = max(p, B.get('eyemask_closed', 0))
-        cara(n, 'nina', t, B, gesto or {'mouth_smileclosed': .85}); n.gira('FK-Head', 2+nx+.8*onda(t, .45, 2), 5+ny+1.*onda(t, .37, 5), 3+nz); n.mezcla({'hand_fist': .6}, LADO['R']); n.mezcla({'hand_relax': 1}, LADO['L'])
+        cara(n, 'nina', t, B, gesto or {'mouth_smileclosed': .85}); n.gira('FK-Head', 2+nx+.8*onda(t, .45, 2), 5+ny+1.*onda(t, .37, 5), 3+nz); n.mezcla({'hand_fist': .75}, LADO['R']); n.mezcla({'hand_relax': 1}, LADO['L'])
         c, f, i, u = n.ejes(); ear = n.donde('CTR-Ear.R'); T_ = s.tel
         if tel == 'oreja':
             T_.location = ear - i*.032 + f*.05 - u*.045; T_.rotation_euler = (f*-1).to_track_quat('Y', 'Z').to_euler(); [T_.rotation_euler.rotate_axis(a, math.radians(g)) for a, g in (('X', -22), ('Z', 90), ('Y', -8))]
-            n.mano('R', ear - i*.072 + f*.03 - u*.15, u + i*.12 + f*.1, i, (-.5, .45, .55))
+            n.mano('R', ear - i*.070 + f*.095 - u*.115, u*.75 - f*.65 + i*.05, i*1 - f*.35, (-.5, .45, .55))
         else: T_.location = (.06, .02, CAMA+.125); T_.rotation_euler = [math.radians(a) for a in (-82, 0, 24)]; n.mano('R', (-.20, .33, CAMA+.17), (.6, -.6, -.1), (0, 0, -1), (-.6, .6, .7))
         n.mano('L', mano or (.10, .34, CAMA+.17), (-.6, -.5, -.1), (0, 0, -1), (.5, .6, .7)); n.ojos(9*0 + eh, ev)
         s.gota.hide_render = gota is None

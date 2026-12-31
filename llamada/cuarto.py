@@ -23,6 +23,7 @@ def telefono(m=None):       # inalambrico antiguo: sin pantalla, para que nadie 
     b = bpy.data.objects.new('telefono', None); esc().collection.objects.link(b); c = mat('tel', (.82, .80, .74), .35); k = mat('tel_b', (.1, .1, .12), .4)
     P = [caja('t1', (0,0,0), (.05, .03, .19), c, .012), cil('t2', (0,-.012,.07), .02, .02, c, rot=(90,0,0)), cil('t3', (0,-.012,-.07), .02, .02, c, rot=(90,0,0)), cil('ant', (.018,.004,.125), .005, .07, k)]
     P += [caja('b', ((i-1)*.013, -.0165, .028-.014*j), (.009, .005, .009), k, .002) for i in range(3) for j in range(4)] + [bola('led', (0, -.017, .043), .004, mat('led', (.1,.1,.1), emi=((.2, 1, .35), 6)))]
+    [setattr(p, 'use_smooth', True) for p in P[0].data.polygons]; [setattr(m, 'harden_normals', True) for m in P[0].modifiers if m.type == 'BEVEL']
     for o in P: o.parent = b
     return b
 def oso(loc, rot=0, k=1.):
