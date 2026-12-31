@@ -1,5 +1,5 @@
 {
- "_nota": "Radar de tendencias (radar/radar.py). Busquedas al dia = mercados x (categorias + 1) x paginas; cubo de 100 al dia compartido con originalidad.py y nicho.py.",
+ "_nota": "Radar de tendencias (radar/radar.py). Busquedas al dia = mercados x (categorias + 1) x paginas; cubo de 100 al dia compartido con originalidad.py y nicho.py. Unidades: ~1 por pais, categoria y pagina de la lista, y ~2 por canal mirado.",
  "tope_busquedas": 50,
  "dias_barrido": 5,
  "categorias": ["1", "20", "22", "24", "27", "28"],
