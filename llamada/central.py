@@ -33,7 +33,7 @@ def central():
     for _ in range(9): bola('aviso', (.1 + R.uniform(-1.5, 1.5), 2.10, 1.65 + R.uniform(-.6, .6)), .03, R.choice([ro, am, ve]), seg=12)
     for x, y, r in ((-1.5, 1.2, 12), (1.45, 1.3, -14), (-2.2, .4, 30), (2.2, .5, -28)): caja('mon', (x, y, 1.05), (.62, .04, .38), n, .01, (0, 0, r)); caja('pan', (x, y-.024, 1.05), (.58, .006, .34), az, 0, (0, 0, r)); caja('mesa2', (x, y-.1, .70), (1.1, .5, .04), d); [caja('txt', (x-.12+R.uniform(-.05,.05), y-.03, 1.17-.05*k), (R.uniform(.12,.3), .004, .012), li, 0, (0,0,r)) for k in range(5)]
     for x, r in ((-.52, 38), (.52, -38)): caja('mon', (x, -.52, 1.0), (.56, .03, .35), n, .01, (0, 0, r+180)); 
-    L = dict(pant=luz('pant', 'AREA', (0, -.95, 1.15), 11, (.45, .72, 1.), .9, (0, 0, 1.3)), cal=luz('cal', 'AREA', (1.3, -.6, 2.1), 34, (1., .78, .58), .7, (0, 0, 1.35)), con=luz('con', 'AREA', (-1.2, 1.1, 2.0), 46, (.25, .55, 1.), .7, (0, 0, 1.4)))
+    L = dict(pant=luz('pant', 'AREA', (0, -.95, 1.15), 15, (.45, .72, 1.), .9, (0, 0, 1.3)), cal=luz('cal', 'AREA', (1.3, -.6, 2.1), 48, (1., .78, .58), .7, (0, 0, 1.35)), con=luz('con', 'AREA', (-1.2, 1.1, 2.0), 46, (.25, .55, 1.), .7, (0, 0, 1.4)))
     return L
 def gestos(a):       # poses propias de la operadora, con los mismos mandos que usa su biblioteca
     def p(**k):

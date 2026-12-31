@@ -2,7 +2,7 @@
 import json, os, numpy as np, soundfile as sf
 AQ = os.path.dirname(os.path.abspath(__file__)); V = AQ + '/voz/caso1/'; T = json.load(open(V + 'tiempos.json')); R = 48000; rng = np.random.default_rng(7)
 I = lambda k: T[k]['ini']; F = lambda k: T[k]['fin']; W = lambda k, n: T[k]['pal'][n][0]
-KNOCK = [F(12)+.12, F(12)+.30, F(12)+.48]; ENTRA = F(14)+.18; FIN = F(15)+.06; N = int(FIN*R); M = np.zeros((N, 2)); SUSTO = F(3)+.12; ALIVIO = ENTRA+1.95
+KNOCK = [F(12)+.12, F(12)+.30, F(12)+.48]; ENTRA = F(14)+.18; FIN = F(15)+.06; N = int(FIN*R); M = np.zeros((N, 2)); SUSTO = F(3)+.12
 def fil(x, a=None, b=None, p=2):       # paso banda suave por frecuencias
     X = np.fft.rfft(x, axis=0); f = np.fft.rfftfreq(len(x), 1/R) + 1e-9; g = np.ones_like(f)
     if a: g /= np.sqrt(1 + (a/f)**(2*p))
@@ -64,7 +64,7 @@ n = lambda m: 440*2**((m-69)/12)
 pon(0, acorde([n(57), n(60), n(64)], F(3)+.4, 700), -29); L = [SUSTO, I(6)-.1, W(8, 2)-.05, F(9)+.05, F(11)+.12, KNOCK[0]-.02]; H = [[45, 57, 58], [45, 57, 58, 64], [44, 56, 59, 65], [43, 55, 58, 64, 67], [42, 54, 60, 66, 69]]
 for k in range(5): pon(L[k]-.15, acorde([n(m) for m in H[k]], L[k+1]-L[k]+.4, 650 + 260*k, 2.2 + .7*k), -31 + k*.8)
 d = KNOCK[0]-F(11)-.1; pon(F(11)+.1, barrido(d, 200, 1500)*np.linspace(0, 1, int(d*R))**2, -26)
-pon(KNOCK[2]+.1, acorde([n(33), n(45), n(46)], ENTRA-KNOCK[2], 420, 3.), -24); pon(ENTRA+.95, acorde([n(41), n(53), n(60), n(64), n(69)], 2.3, 1500, .3), -25); pon(ENTRA+2.75, acorde([n(45), n(57), n(60), n(64)], FIN-ENTRA-2.75, 800, .3), -27)
+pon(KNOCK[2]+.1, acorde([n(33), n(45), n(46)], ENTRA-KNOCK[2], 420, 3.), -24); pon(ENTRA+.8, acorde([n(41), n(53), n(60), n(64), n(69)], 2.3, 1500, .3), -25); pon(ENTRA+2.75, acorde([n(45), n(57), n(60), n(64)], FIN-ENTRA-2.75, 800, .3), -27)
 # --- acabado
 v = np.sqrt(np.convolve(A**2, np.ones(4800)/4800, 'same')); pico = np.abs(M).max(); M = np.tanh(M*1.15)/1.05; M[:int(.004*R)] *= np.linspace(0, 1, int(.004*R))[:, None]; M[-int(.01*R):] *= np.linspace(1, 0, int(.01*R))[:, None]
 sf.write(V + 'mezcla.wav', M, R); print('mezcla', round(FIN, 2), 's, pico antes', round(pico, 2))

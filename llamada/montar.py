@@ -10,9 +10,9 @@ def trozos():       # de 1 a 3 palabras por rotulo, con el texto del guion y los
         for i, p in enumerate(P):
             if G[-1] and (len(G[-1]) == 3 or len(' '.join(P[j] for j in G[-1] + [i])) > 15 or P[G[-1][-1]][-1] in '.?!' or (P[G[-1][-1]][-1] == ',' and len(' '.join(P)) > 15)): G.append([])
             G[-1].append(i)
-        for j, g in enumerate(G): S.append((0 if not S else f['ini'] if j == 0 else ini[g[0]], ini[G[j+1][0]] if j+1 < len(G) else f['fin']+.10, ' '.join(P[i] for i in g), COL[f['quien']]))
+        for j, g in enumerate(G): S.append((0 if not S else f['ini'] if j == 0 else ini[g[0]], ini[G[j+1][0]] if j+1 < len(G) else f['fin']+.04, ' '.join(P[i] for i in g), COL[f['quien']]))
     return [(a, min(b, S[i+1][0]) if i+1 < len(S) else b, s, c) for i, (a, b, s, c) in enumerate(S)]
-S = trozos() + [(LLEGA + .18*i, LLEGA + .18*(i+1) + (.35 if i == 2 else 0), ' '.join(['KNOCK']*(i+1)), (255, 255, 255)) for i in range(3)]
+S = trozos() + [(LLEGA + .18*i, LLEGA + .18*(i+1) + (.10 if i == 2 else 0), ' '.join(['KNOCK']*(i+1)), (255, 255, 255)) for i in range(3)]
 def pildora(d, t, fondo, tam=84):
     f = FN('Anton-Regular', tam); b = d.textbbox((0, 0), t, font=f); a = (b[2]-b[0])/2 + 40*k; y = 112*k; m = tam*.72*k; d.rounded_rectangle((w/2-a, y, w/2+a, y+2*m), 22*k, fill=fondo); d.text((w/2-(b[0]+b[2])/2, y+m-(b[1]+b[3])/2), t, font=f, fill='white')
 def rotula(im, t):
