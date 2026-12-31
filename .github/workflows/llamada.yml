@@ -71,9 +71,9 @@ jobs:
       - uses: actions/download-artifact@v4
         with: {pattern: f-*, path: f, merge-multiple: true, run-id: '${{ needs.personajes.outputs.de || github.run_id }}', github-token: '${{ github.token }}'}
       - run: |
-          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg
+          pip install -q --break-system-packages imageio-ffmpeg; FF=$(python3 -c 'import imageio_ffmpeg as i; print(i.get_ffmpeg_exe())')
           W=$(jq .w llamada/pedido.json); N=$(jq .paso llamada/pedido.json); ls f | wc -l; mkdir -p llamada/imagen
-          ffmpeg -v error -y -framerate $((24 / N)) -pattern_type glob -i 'f/*.jpg' -c:v libx264 -crf 14 -preset slow -pix_fmt yuv420p llamada/imagen/caso1_$W.mp4; ls -la llamada/imagen
+          $FF -nostdin -v error -y -framerate $((24 / N)) -pattern_type glob -i 'f/*.jpg' -c:v libx264 -crf 14 -preset slow -pix_fmt yuv420p llamada/imagen/caso1_$W.mp4; ls -la llamada/imagen
           git config user.name bot; git config user.email bot@users.noreply.github.com
           git add llamada/imagen; git commit -qm "Llamadas: imagen del caso 1 a $W [skip ci]"
           for i in $(seq 1 8); do git pull -q --rebase && git push -q && exit 0; sleep $((RANDOM % 10 + 3)); done; exit 1
