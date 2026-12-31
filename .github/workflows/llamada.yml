@@ -2,6 +2,7 @@ name: Llamadas, imagen del episodio (no sube nada)
 
 # Pinta los planos de llamada/planos.py repartidos en 20 maquinas y deja el video mudo en llamada/imagen/. Se lanza cambiando llamada/pedido.json.
 # Con "de": <numero de una ejecucion> en el pedido no pinta: vuelve a unir los fotogramas de aquella.
+# Con "de" y ademas "planos": "p03,p20" pinta solo esos planos y los pone encima de los de aquella ejecucion.
 on:
   push:
     branches: [claude/project-thread-kryl48]
@@ -16,11 +17,11 @@ concurrency: llamada
 jobs:
   personajes:       # Blender Studio (CC-BY), se bajan una sola vez
     runs-on: ubuntu-latest
-    outputs: {de: '${{ steps.p.outputs.de }}'}
+    outputs: {de: '${{ steps.p.outputs.de }}', planos: '${{ steps.p.outputs.planos }}'}
     steps:
       - uses: actions/checkout@v4
       - id: p
-        run: echo "de=$(jq -r '.de // ""' llamada/pedido.json)" >> "$GITHUB_OUTPUT"
+        run: jq -r '"de=\(.de // "")", "planos=\(.planos // "")"' llamada/pedido.json >> "$GITHUB_OUTPUT"
       - id: c
         uses: actions/cache@v4
         with: {path: rigs, key: rigs-llamada-1}
@@ -36,7 +37,7 @@ jobs:
 
   pinta:
     needs: personajes
-    if: needs.personajes.outputs.de == ''
+    if: needs.personajes.outputs.de == '' || needs.personajes.outputs.planos != ''
     runs-on: ubuntu-latest
     timeout-minutes: 340
     strategy:
@@ -55,9 +56,10 @@ jobs:
       - env:
           RIGS: ${{ github.workspace }}/rigs
           PARTE: ${{ matrix.parte }}
+          PLANOS: ${{ needs.personajes.outputs.planos }}
         run: |
           set -- $PARTE; P=$(jq -r '"\(.w) \(.h) \(.m) \(.paso)"' llamada/pedido.json)
-          for v in 1 2 3; do python llamada/render.py $1 $P f $2 > log.txt 2>&1 && ok=1 && break; tail -5 log.txt; done; grep -E "HECHO|Error" log.txt | tail -40; [ -n "$ok" ]
+          for v in 1 2 3; do python llamada/render.py $1${PLANOS:+:$PLANOS} $P f $2 > log.txt 2>&1 && ok=1 && break; tail -5 log.txt; done; grep -E "HECHO|Error" log.txt | tail -40; [ -n "$ok" ]
           echo "NOMBRE=$(echo $PARTE | tr ' /' '--')" >> "$GITHUB_ENV"
       - uses: actions/upload-artifact@v4
         with: {name: 'f-${{ env.NOMBRE }}', path: f, retention-days: 3, compression-level: 0}
@@ -68,8 +70,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        with: {pattern: f-*, path: f, merge-multiple: true, run-id: '${{ needs.personajes.outputs.de || github.run_id }}', github-token: '${{ github.token }}'}
+      - if: needs.personajes.outputs.de != ''
+        uses: actions/download-artifact@v4
+        with: {pattern: f-*, path: f, merge-multiple: true, run-id: '${{ needs.personajes.outputs.de }}', github-token: '${{ github.token }}'}
+      - if: needs.pinta.result == 'success'
+        uses: actions/download-artifact@v4
+        with: {pattern: f-*, path: f, merge-multiple: true}
       - env: {GH_TOKEN: '${{ github.token }}'}
         run: |
           pip install -q --break-system-packages imageio-ffmpeg; FF=$(python3 -c 'import imageio_ffmpeg as i; print(i.get_ffmpeg_exe())')
