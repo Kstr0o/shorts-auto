@@ -53,6 +53,15 @@ class Soga:
         s.o.por(P)
 
 
+def tizna(s, mat):
+    """Chamusca a alguien: todo negro menos los ojos, que se adelantan para que no los tape la ropa."""
+    for o in s.raiz.children_recursive:
+        if o.type == 'MESH' and o not in s.bl + s.vd: o.data = o.data.copy(); [o.data.materials.__setitem__(k, mat) for k in range(len(o.data.materials))]
+    c = s.cara
+    def cara(**k): c(**k); [setattr(o.location, 'x', x) for L, x in ((s.bl, 4.7 * Q), (s.vd, 4.85 * Q), (s.par, 5. * Q)) for o in L]
+    s.cara = cara
+
+
 class Plaza(Escenario):
     def construye(E):
         M = aldea.aldea(arboles=170); rnd = random.Random(5)
@@ -80,7 +89,9 @@ class Plaza(Escenario):
         # gente: doce vecinos, el que cae al principio y tu
         al = lambda n, of, **k: seres.Aldeano(n, of, **k); E.s = bichos.Jugador(); E.p = al('panadero', 'butcher'); E.m = al('ella', 'cleric', sombrero=False); E.v = al('viejo', None, esc=.95); E.n = al('nino', None, esc=.60, cabeza=1.18)
         E.b, E.c, E.d, E.e, E.f = al('vb', 'fisherman'), al('vc', 'mason', sombrero=False), al('vd', 'librarian'), al('ve', 'farmer'), al('vf', 'shepherd'); E.g, E.h, E.i, E.k = al('vg', 'armorer', sombrero=False), al('vh', 'fletcher'), al('vi', 'cartographer', sombrero=False), al('vk', 'toolsmith', sombrero=False)
-        E.gente = dict(s=E.s, p=E.p, m=E.m, v=E.v, n=E.n, b=E.b, c=E.c, d=E.d, e=E.e, f=E.f, g=E.g, h=E.h, i=E.i, k=E.k)
+        E.z = al('tiznado', 'butcher'); tizna(E.z, mc.liso('hollin', (30, 28, 30), .95))
+        fx.TEX['coal_block'] = ('block/coal_block',) * 3 + (None,); q = a.uniform(-1, 1, (70, 3)); E.cen = fx.Estallido('cen', ['coal_block'] * 70, q * (.24, .24, .85) + (0, 0, .92), q[:, [1, 2, 0]] * (.5, .5, .4), a.uniform(.10, .21, 70), 5, 9., True, 0.)
+        E.gente = dict(z=E.z, s=E.s, p=E.p, m=E.m, v=E.v, n=E.n, b=E.b, c=E.c, d=E.d, e=E.e, f=E.f, g=E.g, h=E.h, i=E.i, k=E.k)
         pe, fl = mc.liso('pelo', (112, 58, 26), .9), mc.liso('flor', (240, 86, 130), .7, .1); ca = E.m.j['cab']; P = lambda s, n, w, h, m, l, g: placa(n, w, h, m, s, tuple(q * Q for q in l), g)
         P(ca, 'pe1', 9, 11, pe, (-5.2, 0, 4.2), 3); P(ca, 'pe2', 9, 1.2, pe, (-5, 0, 10.3), 8.6); [P(ca, 'pe%d' % (4 + k), 1., 8, pe, (-4.6, 4.5 * k, 5.6), 6) for k in (-1, 1)]; P(ca, 'flo', 2.4, 2.4, fl, (2, 4.6, 8), 2.4)
         bl = mc.liso('cana', (238, 238, 234), .95, .05); cv = E.v.j['cab']; P(cv, 'ba1', 8.2, 5.2, bl, (3.2, 0, -1.6), 1.6); P(cv, 'ba2', 5, 3, bl, (3.0, 0, -5), 1.4); P(cv, 'big', 6, 1.2, bl, (4., 0, 1.5), 1.2); [P(cv, 'la%d' % k, 1., 4, bl, (-3.6, 4.3 * k, 4.4), 6) for k in (-1, 1)]; P(cv, 'nuca', 8.6, 4, bl, (-5., 0, 4.4), 1.4)
@@ -88,7 +99,7 @@ class Plaza(Escenario):
         pa, pb = mc.liso('paja', (222, 184, 92), .9), mc.liso('cinta', (150, 44, 36), .9); E.som = vacio('som'); P(E.som, 'so1', 15, 1, pa, (-7.5, 0, .5), 15); P(E.som, 'so2', 8.4, 4, pa, (-4.2, 0, 3), 8.4); P(E.som, 'so3', 8.8, 1.2, pb, (-4.4, 0, 1.6), 8.8); E.grupos['som'] = E.som
         E.bas = vacio('bas'); P(E.bas, 'ba', 1.3, 15, mc.liso('palo', (92, 60, 34), .9), (-.65, 0, 7.5), 1.3); E.grupos['bas'] = E.bas
         E.hac = vacio('hacha', E.v.manoD); item('hacm', 'item/iron_axe', E.hac, 1.15); E.grupos['hacha'] = E.hac; E.pan = vacio('pan'); item('panm', 'item/bread', E.pan, .8, (8, 8), 0); E.grupos['pan'] = E.pan
-        E.sueltos += [E.ray, E.hu.s, E.puf.s, E.pol.s, E.rom.c, E.gota, *E.so]
+        E.sueltos += [E.cen.c, E.ray, E.hu.s, E.puf.s, E.pol.s, E.rom.c, E.gota, *E.so]
 
     def base(E, amb, ver=(), gente=(), sillas=None):
         super().base(amb, ver, gente)

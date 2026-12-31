@@ -9,8 +9,8 @@ def rayo_(p, t, db=-3): ev(p, t, 'random_explode1', db - 3, 1.5, 0, .5); ev(p, t
 def cruje(p, a, n, dt, db=-9, tn=.8): [ev(p, a + dt * k, 'dig_wood%d' % (1 + k % 4), db - .8 * (k % 3), tn + .07 * (k % 4), (-.3, .3)[k % 2], .15) for k in range(n)]
 
 # 1 y 2 el rayo y el sombrero
-rayo_('p01', 0, -5); ev('p01', .02, 'villager_hit1', -10, .9); ev('p01', .52, 'random_fizz', -9, .7); soplo('p01', .5, .5, 900, 300, -12)
-tela('p02', .02, -4, .8); tela('p02', .24, -9, 1.); ev('p02', .3, 'random_fizz', -14, .6); soplo('p02', 0, d['p02'], 300, 260, -18)
+rayo_('p01', 0, -5); ev('p01', .02, 'villager_hit1', -10, .9); ev('p01', .28, 'random_fizz', -10, .7); [ev('p01', .86 + .06 * k, 'dig_gravel%d' % (1 + k), -10 - k, 1.2, (-.2, .2)[k % 2], .2) for k in range(3)]
+tela('p02', .03, -13, .8); soplo('p02', 0, d['p02'], 300, 260, -18)
 # 3 y 4 las sillas y tu
 soplo('p03', 0, d['p03'], 1400, 300, -12); [nota('p03', .08 + d['p03'] * .75 * k / 11, (0, 3, 7)[k % 3] + 12 * (k // 6), -17, 'note_hat' if k % 2 else 'note_harp2') for k in range(12)]
 k = d['p04'] * .42; tela('p04', k, -6, 1.); nota('p04', k + .12, 1, -7); nota('p04', k + .12, 7, -9); grave('p04', k + .12, 90, 40, .6, -5)

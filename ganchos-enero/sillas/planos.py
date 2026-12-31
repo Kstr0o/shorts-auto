@@ -29,21 +29,28 @@ def viejo(E, x, y, g, t, k=0., **p):
 ELLOS = 'bcdefghik'
 
 
-def p01(E): E.base('tormenta', ('mundo', 'campana', 'sillas', 'nub', 'nuc', 'som', 'quemados'), 'pbcdefg')
+def _sentados(E, t, **p):
+    """Los que ya se han sentado: seis al fondo y dos pegados al que cae, agarrados a su silla."""
+    E.corro(range(1, 11)); E.silla(0, -.75, -1.08, 6); E.silla(11, -.75, 1.10, -6)
+    for i, (s, n) in enumerate(((E.h, 0), (E.k, 11), (E.b, 6), (E.c, 5), (E.d, 7), (E.e, 4), (E.f, 8), (E.g, 3))): E.sienta(s, n, t, i, **p); s.cara(susto=1, pena=.6, boca=.5 * (i > 1))
+
+
+CAE = .86                                                                         # segundo de p01 en que el chamuscado se deshace
+def p01(E): E.base('tormenta', ('mundo', 'campana', 'sillas', 'nub', 'nuc', 'som', 'quemados'), 'pzbcdefghk')
 def m01(E, t, d):
-    """Un rayo parte al unico que sigue de pie; los demas, sentados y agarrados a la silla."""
-    p = E.p; E.corro(range(1, 11)); E.quema([(0, 0)]); E.nube((0, 0), 4.0, 1.25, .9 * golpe(t, 0, .5)); k = E.cae(t, (0, 0), 4.1, 3, 1.95); q = en(t, .42, .70); w = math.sin(t * 70) * (1 - q)
-    p.en(0, 0, .10 * (1 - en(t, .25, .42)), 0); p.pose(braI=(150 + 6 * w, 40), braD=(150 - 6 * w, 40), antI=20, antD=20, musI=(6 * w, 16), musD=(-6 * w, 16), tor=(-10 + 26 * q, 0), cab=(-20 + 40 * q, 8 * w)); p.cara(susto=1, pena=1, boca=1); p.ver(t < .66); h = min(t, .95); E.som.location = (-.25 - .5 * h, .35 * h, 1.98 + 3.6 * h - 4.5 * h * h); E.som.rotation_euler = (rad(260 * h), rad(-60 * h), 0); E.ens(E.som, True); E.hu.en(E.cam, t + 3, (0, 0, .5), (.3, .3), 1.3, .8, .75); E.puf.en(E.cam, t - .52)
-    for i, (s, n) in enumerate(((E.b, 6), (E.c, 5), (E.d, 7), (E.e, 4), (E.f, 8), (E.g, 3))): E.sienta(s, n, t, i, tor=(-9, 0), cab=(-6, 0)); s.cara(susto=1, pena=.6, boca=.5)
-    luz3(E, (0, 0), .8, ELE, FRI); foco(E.k4, (-1.4, .2, 3.6), (-4, 0, .8), 160 + 260 * k, ELE, 1.5); q = su(t / d); E.mira(Vector((me(4.8, 4.3, q), me(-1.5, -1.25, q), me(1.0, 1.1, q))) + temblor(t, .012 + .07 * golpe(t, 0, .4)), (-.1, 0, me(1.62, 1.45, q)), 25, me(-3, 0, q))
+    """Todos sentados menos uno: le cae el rayo, se queda negro, parpadea y se deshace en carbon. El sombrero cae encima."""
+    p, z = E.p, E.z; _sentados(E, t, tor=(-4, 0)); E.quema([(0, 0)]); E.nube((0, 0), 4.0, 1.25, .9 * golpe(t, 0, .5)); k = E.cae(t, (0, 0), 4.1, 3, 1.95); w = math.sin(t * 70); n = t >= .27; p.ver(not n); z.ver(n and t < CAE); u = en(t, .30, .52)
+    for s in (p, z): s.en(0, 0, .10 * (1 - en(t, .14, .27)), 0); s.pose(braI=(me(150, 34, u) + 6 * w * (1 - u), me(40, 30, u)), braD=(me(150, 34, u) - 6 * w * (1 - u), me(40, 30, u)), antI=20, antD=20, musI=(6 * w * (1 - u), 12), musD=(-6 * w * (1 - u), 12), tor=(me(-10, 4, u), 0), cab=(me(-20, 0, u), 8 * w * (1 - u))); s.cara(susto=1, pena=me(1, .3, u), boca=1 - n, **(dict(parp=1. * (.56 < t < .63 or .70 < t < .77)) if s is z else {}))
+    h = min(t, CAE + .3); v = max(0, t - CAE); y = 2.0 + 1.1 * math.sin(math.pi * min(1, t / .80)) * (t < .80); E.som.location = (0, 0, max(.52, y - .02 - 4.5 * v * v)); E.som.rotation_euler = (rad(360 * su(min(1, t / .80))), 0, rad(18 * min(1, v * 4))); E.ens(E.som, True); E.cen.en(t - CAE)
+    if n: E.hu.en(E.cam, t + 3, (0, 0, max(.5, 2.0 - 3 * v)), (.12, .12), .7, .26, .4)
+    luz3(E, (0, 0), 1., ELE, FRI); foco(E.k4, (-1.4, .2, 3.6), (-4, 0, .8), 160 + 260 * k, ELE, 1.5); q = su(t / d); E.mira(Vector((me(4.9, 4.4, q), me(-.7, -.45, q), me(1.15, 1.25, q))) + temblor(t, .012 + .07 * golpe(t, 0, .4)), (-.2, 0, me(1.55, 1.25, q)), me(24, 25, q), me(-3, 0, q))
 
 
-def p02(E): E.base('tormenta', ('mundo', 'sillas', 'som', 'quemados', 'campana'), 'bcdefg')
+def p02(E): E.base('tormenta', ('mundo', 'sillas', 'som', 'quemados', 'campana'), 'bcdefghk')
 def m02(E, t, d):
-    """Queda su sombrero, humeando en el suelo; nadie suelta la silla."""
-    E.corro(range(1, 11)); E.quema([(0, 0)]); b = abs(math.sin(min(1, t / .26) * math.pi)) * .16 * (t < .26); E.som.location = (0, 0, .02 + b); E.som.rotation_euler = (rad(14 * (t < .26)), 0, rad(20 + 60 * min(t, .26))); E.hu.en(E.cam, t + 2, (0, 0, .15), (.18, .18), .9, .42, .6)
-    for i, (s, n) in enumerate(((E.b, 6), (E.c, 5), (E.d, 7), (E.e, 4), (E.f, 8), (E.g, 3))): E.sienta(s, n, t, i, tor=(-4, 0), cab=(14, 0)); s.cara(susto=.8, pena=.8, parp=parpadeo(t, .3 + .07 * i))
-    foco(E.k1, (1.6, 1.4, 2.2), (0, 0, .2), 70, NAR, .8); foco(E.k2, (-1.6, -.6, 2.8), (-3.6, 0, .9), 170, FRI, 1.6); q = su(t / d); E.mira(Vector((me(2.5, 2.1, q), me(-.7, -.5, q), me(.34, .42, q))), (-.6, 0, me(.52, .60, q)), me(26, 29, q), 3)
+    """Queda un monton de carbon con su sombrero encima; nadie suelta la silla."""
+    _sentados(E, t, tor=(-2, 0), cab=(14, 0)); E.quema([(0, 0)]); b = abs(math.sin(min(1, t / .26) * math.pi)) * .10 * (t < .26); E.cen.en(1.4 + t); E.som.location = (0, 0, .34 + b); E.som.rotation_euler = (rad(10), rad(-6), rad(20 + 40 * min(t, .26))); E.hu.en(E.cam, t + 2, (0, 0, .5), (.10, .10), .6, .20, .3)
+    foco(E.k1, (1.6, 1.4, 2.2), (0, 0, .2), 90, NAR, .8); foco(E.k2, (-1.2, -.6, 2.8), (-1.6, 0, .9), 170, FRI, 1.6); foco(E.k3, (2.4, -1.6, 2.4), (-.7, 0, .9), 120, ELE, 1.4); q = su(t / d); E.mira(Vector((me(2.9, 2.5, q), me(-.6, -.4, q), me(.62, .70, q))), (-.4, 0, me(.72, .78, q)), me(22, 24, q), 3)
 
 
 DOCE = 'mbcdefghiknv'
@@ -66,7 +73,7 @@ def m04(E, t, d):
 def p05(E): E.base('dia', ('mundo', 'campana', 'nubes'), 'bcd')
 def m05(E, t, d):
     """La campana, sola, se pone a sonar; debajo, las cabezas se giran y echan a correr."""
-    E.campanada(t - .06); [(quieto(z, x, y, me(180, g, en(t, .18, .32)), t, i), z.cara(susto=en(t, .1, .2), boca=.6 * en(t, .1, .2))) for i, (z, x, y, g) in enumerate(((E.b, -5.3, -.95, -40), (E.c, -5.0, 1.75, 20), (E.d, -7.4, .5, 60)))]
+    E.campanada(t - .06); [(quieto(z, x, y, me(180, g, en(t, .18, .32)), t, i), z.cara(susto=en(t, .1, .2), boca=.6 * en(t, .1, .2))) for i, (z, x, y, g) in enumerate(((E.b, -5.3, -.95, -40), (E.c, -5.0, 1.75, 20), (E.d, -7.4, 1.6, 30)))]
     for z in (E.b, E.c, E.d): z.raiz.location.z = .12 * abs(math.sin(max(0, t - .3) * 14))
     foco(E.k1, (-3.2, -1.6, 4.2), (-5.5, .5, 2.6), 160, CAL, 1.); foco(E.k3, (-7.4, 1.4, 3.6), (-5.5, .5, 2.6), 130, FRI, 1.); q = su(t / d); E.mira(Vector((me(-1.5, -2.0, q), me(-.2, .1, q), me(1.6, 1.8, q))) + temblor(t, .01 + .05 * golpe(t, .14, .5)), (-5.4, .5, me(2.35, 2.45, q)), 24, me(-8, 5, q))
 
@@ -109,14 +116,14 @@ def p09(E): E.base('ocaso', ('mundo', 'campana', 'sillas', 'quemados', 'solp'), 
 def m09(E, t, d):
     """Al atardecer siguen todos sentados, atados a la silla."""
     E.corro(QUEDAN); E.quema([(1.75, .95), (0, 0), (-1.4, 1.6), (.5, -1.9)]); atados(E, t, ((E.s, 0), (E.b, 2), (E.c, 3), (E.d, 10), (E.e, 9), (E.f, 5), (E.g, 6), (E.h, 7)), tor=(8, 0), cab=(12, 0)); [z.cara(pena=.7, parp=.35) for z in (E.b, E.c, E.d, E.e, E.f, E.g, E.h)]; E.s.cara(pena=.8, parp=.3); E.s.j['braI'].rotation_euler.y = rad(-20)
-    luz3(E, (1.5, 0), .8, NAR, FRI); q = su(t / d); E.mira((me(-1.8, -.4, q), me(-7.0, -6.4, q), me(4.6, 3.8, q)), (0, .1, .35), 21, me(-3, 2, q))
+    luz3(E, (1.5, 0), 1.7, CAL, FRI); foco(E.k4, (0, 0, 6), (0, 1.5, .5), 420, CAL, 3.); q = su(t / d); E.mira((me(-1.8, -.4, q), me(-7.0, -6.4, q), me(4.6, 3.8, q)), (0, .1, .35), 21, me(-3, 2, q))
 
 
 def p10(E): E.base('ocaso', ('mundo', 'sillas', 'pan', 'campana'), 'bcd')
 def m10(E, t, d):
     """Un pan en el suelo, a un palmo de los dedos, y no llega."""
     b = E.b; E.corro(QUEDAN); k = .5 + .5 * math.sin(t * 7); E.sienta(b, 10, t, 0, tor=(46 + 5 * k, 0), cab=(-34, 0), braD=(88 + 6 * k, 0), antD=2, braI=(-30, 16), antI=30); bpy.context.view_layer.update(); E.so[0].ata(E.sil[10].matrix_world); b.cara(pena=1, susto=.4, boca=.5); a = rad(300); c, e = -math.cos(a), -math.sin(a); x, y = E.sil[10].location.x, E.sil[10].location.y; P = (x + 1.75 * c + .2, y + 1.75 * e, .06); E.pan.location = P; E.pan.rotation_euler = (rad(90), 0, rad(50)); E.sienta(E.c, 9, t, 1); E.c.cara(pena=.6); E.sienta(E.d, 0, t, 2); E.d.cara(pena=.6)
-    foco(E.k1, (P[0] + 1.2, P[1] + .3, 1.8), (x + c, y + e, .6), 80, NAR, 1.); foco(E.k2, (P[0] - 1.4, P[1] + 1.2, 1.4), (x + c, y + e, .6), 45, FRI, 1.2); q = su(t / d); E.mira((x + 1.0 * c + me(2.9, 2.5, q) * -e * (-1), y + 1.0 * e + me(2.9, 2.5, q) * -c, me(.62, .55, q)), (x + 1.35 * c, y + 1.35 * e, me(.62, .55, q)), 22, me(4, 0, q))
+    foco(E.k1, (P[0] + 1.2, P[1] + .3, 1.8), (x + c, y + e, .6), 80, NAR, 1.); foco(E.k2, (P[0] - 1.4, P[1] + 1.2, 1.4), (x + c, y + e, .6), 45, FRI, 1.2); q = su(t / d); E.mira((x + 1.0 * c + me(2.9, 2.5, q) * -e * (-1), y + 1.0 * e + me(2.9, 2.5, q) * -c, me(.62, .55, q)), (x + 1.0 * c, y + 1.0 * e, me(.66, .60, q)), 16.5, me(4, 0, q))
 
 
 def p11(E): E.base('noche', ('mundo', 'sillas', 'estrellas', 'luna', 'campana'), 'scdef')
@@ -184,7 +191,7 @@ def p19(E): E.base('tormenta', ('mundo', 'nub', 'nuc'), 'sv')
 def m19(E, t, d):
     """Desde el suelo: las dos caras miran a la nube, que se queda quieta encima."""
     s = E.s; E.nube((0, 0), 5.0, 1.7, .2 + .25 * abs(math.sin(t * 9))); s.en(.62, 0, 0, 180); s.pose(cab=(-34, 0), tor=(0, 0), braI=(10, 12), braD=(10, 12)); s.cara(susto=.9, pena=.4, boca=.2); E.v.en(-.70, 0, 0, 0); E.v.pose(cab=(-34, 0), tor=(8, 0), braI=(10, 8), braD=(10, 8)); E.v.cara(susto=.8, boca=.3)
-    foco(E.k1, (.4, -1.8, 1.2), (0, 0, 1.8), 90, CAL, 1.2); foco(E.k2, (-.4, 1.8, 1.4), (0, 0, 1.8), 60, FRI, 1.2); bombilla(E.b2, (0, 0, 4.2), 90, ELE); q = su(t / d); E.mira((me(.12, -.05, q), me(-2.5, -2.3, q), .45), (0, .05, me(1.95, 2.05, q)), 20, me(-5, 3, q))
+    foco(E.k1, (.4, -1.8, 1.2), (0, 0, 1.8), 90, CAL, 1.2); foco(E.k2, (-.4, 1.8, 1.4), (0, 0, 1.8), 60, FRI, 1.2); bombilla(E.b2, (0, 0, 4.2), 90, ELE); q = su(t / d); E.mira((me(.12, -.05, q), me(-2.5, -2.3, q), .45), (0, .05, me(1.75, 1.85, q)), 13, me(-5, 3, q))
 
 
 def p20(E): E.base('dia', ('mundo', 'nub', 'nuc', 'estrellas', 'luna', 'solp', 'campana', 'bas', 'sillas'), 'sv')
