@@ -68,7 +68,7 @@ def m04(E, t, d):
     luz3(E, (0, 0), 1.); q = en(t, .12, d); E.mira(Vector((2.1, -.35, me(1.72, .72, q))) + temblor(t, .008), (0, 0, me(1.60, .62, q)), 27, me(0, -5, q))
 
 
-def p05(E): E.base('dia', ('mundo',), 'sa')
+def p05(E): E.base('dia', ('mundo',), 'sa'); E.cam.data.clip_start = 1.22
 def m05(E, t, d):
     """De lado: corres con todo lo que dan tus piernas y ella, alta como un caballo, te sigue sin esfuerzo."""
     s = E.s; X = 4.2 * t - 3.2; e = .36; E.tam(s, e); s.en(X, .45, .05 * abs(math.sin(t * 17)), 2); corre(s, t * 34, 1.1, cab=(-4, 22 * math.sin(t * 7) - 24)); s.cara(susto=1, pena=.8, boca=.8); j = abs(math.sin(t * 8)); arana(E, X - me(1.75, 1.35, t / d), .1, -4, 1.7, z=.06 * j, f=t * 21, k=1.15, cab=(18, 0), alza=.35 * max(0, math.sin(t * 8)), cuerpo=6 * j); E.pol.en(E.cam, t - .05)
@@ -93,10 +93,10 @@ def m07(E, t, d):
 def p08(E): E.base('dia', ('mundo', 'briznas', 'chinas', 'flores'), 'sq')
 def m08(E, t, d):
     """El pico cae del cielo y revienta la tierra a un palmo; te tiras hacia la camara."""
-    s = E.s; c = d * .36; e = .135; E.tam(s, e); k = en(t, c - .08, c + .28); r = en(t, c + .45, d); X = gx - .30 + .30 * k + .24 * r; h = .10 * math.sin(math.pi * k); s.en(X, gy + .03, h, 0); f = t * 30
-    if t < c - .08: tiembla(s, X, gy + .03, 0, t, cab=(-34 * en(t, 0, .25), 0), braI=(30, 20), braD=(30, 20))
+    s = E.s; c = d * .36; e = .135; E.tam(s, e); k = en(t, c - .24, c + .04); r = en(t, c + .45, d); X = gx - .30 + .30 * k + .24 * r; h = .10 * math.sin(math.pi * k); s.en(X, gy + .03, h, 0); f = t * 30
+    if t < c - .24: tiembla(s, X, gy + .03, 0, t, cab=(-34 * en(t, 0, .25), 0), braI=(30, 20), braD=(30, 20))
     else: corre(s, f, r, braI=(me(120, 50, r), 30), braD=(me(120, 50, r), 30), tor=(me(38, 14, r), 0), cab=(-20, 0))
-    s.cara(susto=1, pena=.8, boca=1); a = en(t, c - .20, c) * (1 - .72 * en(t, c + .22, c + .60)); w = math.sin(t * 11); gallina(E, gx - .98, gy + .02, 0, 1.15, tor=me(6, 74, a), cab=me(8, 26, a) + 4 * w, gira=8 * w * (1 - a), ala=26 * a + 6 * w, pI=6, pD=-8); E.salta(t - c, (gx - .36, gy + .02, .01))
+    s.cara(susto=1, pena=.8, boca=1); a = en(t, c - .20, c) * (1 - .72 * en(t, c + .22, c + .60)); w = math.sin(t * 11); gallina(E, gx - 1.10, gy + .02, 0, 1.15, tor=me(6, 74, a), cab=me(8, 26, a) + 4 * w, gira=8 * w * (1 - a), ala=26 * a + 6 * w, pI=6, pD=-8); E.salta(t - c, (gx - .48, gy + .02, .01))
     luz3(E, (gx - .3, gy), 1.1, .36, h=.6); q = su(t / d); microcam(E, Vector((gx + me(.95, .80, q), gy - .20, me(.09, .12, q))) + temblor(t, .002 + .03 * golpe(t, c, .3)), (gx - .34, gy + .02, me(.38, .22, en(t, c - .22, c + .12))), 44, me(-3, 3, q), .95)
 
 
@@ -194,7 +194,8 @@ def m19(E, t, d):
     """Desde tus ojos: tu mano con el nino, un tejado y en la calle toda la aldea mirando hacia arriba."""
     s = E.s; q = su(t / d); E.tam(s, 9.5); s.en(*ALTO, 0, -84); s.pose(braD=(50 + 2 * math.sin(t * 2), 6), antD=50, braI=(18, 12), antI=30, tor=(10, 0), cab=(34, 0)); _palma(E, -84 + 30 * math.sin(t * 2)); [setattr(o, 'hide_render', True) for o in [s.j['cab']] + list(s.j['cab'].children_recursive)]; E.n.pose(cab=(30, 0), tor=(16, 0), braI=(20, 14), braD=(20, 14)); E.n.cara(susto=.6)
     for i, (z, x, y) in enumerate(((E.p, -4.4, .1), (E.b, -5.6, .9), (E.c, -3.2, -.9), (E.d, -6.7, -.5), (E.e, -2.4, .8), (E.f, -5.4, -1.3), (E.g, -7.6, .9))): quieto(z, x, y, 92, t, i, cab=(-46, 0), tor=(-14, 0), braI=(me(8, 130, en(t, .2 + .08 * i, .5 + .08 * i)), 24), braD=(8, 8)); z.cara(susto=en(t, .2 + .08 * i, .4 + .08 * i), boca=.7 * en(t, .3 + .08 * i, .5 + .08 * i))
-    foco(E.k4, (ALTO[0] + 4, ALTO[1] - 2, 19.), (ALTO[0], ALTO[1] - 4, 11.), 1500, CAL, 3.); E.mira(Vector((ALTO[0] + .4, ALTO[1] - me(3.0, 3.4, q), me(18.6, 17.4, q))), (me(-5.2, -5.0, q), me(2.2, .8, q), 0), me(50, 32, q), me(5, -2, q))
+    foco(E.k4, (ALTO[0] + 4, ALTO[1] - 2, 19.), (ALTO[0], ALTO[1] - 4, 11.), 1500, CAL, 3.); E.mira(Vector((-5.0, me(2.9, 2.4, q), me(15.5, 13.0, q))), (-5.0, me(-1.0, -.7, q), 0), me(34, 33, q), me(6, -3, q))
+
 
 
 def p20(E): E.base('dia', ('mundo', 'nubes', 'pan'), 'spbcd')

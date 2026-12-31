@@ -42,4 +42,10 @@ grave('p19', 0, 50, 46, d['p19'], -5); ev('p19', .15, 'weather_thunder3', -12, .
 cruje('p22', .1, 4, .3, -9, .6); [late('p22', .1 + .42 * k, -6 + 1.2 * k) for k in range(int((d['p22'] - .2) / .42))]; soplo('p22', d['p22'] * .35, d['p22'] * .64, 160, 2600, -5); grave('p22', d['p22'] * .4, 44, 70, d['p22'] * .58, -3)
 
 # musica: la subida fuerte de la cancion cae en el hachazo (p17); SUBE = segundo de la cancion en que sube
-SUBE = 0.; FIN = P['p17'][0] + d['p17'] * .40; musica(0, TOT, max(0, SUBE - FIN), 0, .02, .05)
+SUBE = 47.04; FIN = P['p17'][0] + d['p17'] * .40; musica(0, TOT, max(0, SUBE - FIN), 0, .02, .05)
+
+# hueco para la voz: baja efectos y musica solo donde tapaban una palabra (segundo inicial, final, dB)
+def hueco(a, b, db):
+    t = np.arange(len(FX)) / SR; g = np.interp(t, [a - .06, a, b, b + .12], [0, 1, 1, 0])
+    for X, k in ((FX, 1), (MU, .5)): X *= (10 ** (db * k * np.interp(np.arange(len(X)) / SR, t, g) / 20))[:, None].astype(X.dtype)
+for h in ((16.88, 17.1, -7), (20.18, 20.6, -6)): hueco(*h)

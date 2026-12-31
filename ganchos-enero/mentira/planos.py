@@ -40,7 +40,7 @@ def _senala(E, t, k=1.):
         w = 3 * math.sin(t * 9 + f); quieto(s, x, y, g, t, f, tor=(-3, 0), cab=(-2, 0), braD=(84 + w, -4), antD=3, braI=(10, 8)); s.cara(enfado=.9, boca=.35 + .3 * abs(math.sin(t * 9 + f)), parp=parpadeo(t, .6 + f * .2))
 def m01(E, t, d):
     """Un solo hombre bajo un chaparron, con sol en toda la calle: niega con la cabeza y todos se apartan."""
-    _panadero(E, t); _senala(E, t); E.l1.en(t + 3, (0, 0), .80, 3.1, 1., 0, 2.12); luz3(E, (.3, 0), 1.9, CAL, CAL); foco(E.k4, (3.4, -1.2, 2.6), (0, 0, 1.6), 150, CAL, 1.); q = su(t / d); E.mira(Vector((me(3.9, 3.3, q), me(-.9, -.6, q), me(1.35, 1.45, q))) + temblor(t, .012), (-.1, 0, me(1.72, 1.80, q)), 25, me(-3, 0, q))
+    _panadero(E, t, 98, 1.1); bpy.context.view_layer.update(); M = E.pan.matrix_world.copy(); _panadero(E, t); bpy.context.view_layer.update(); M.translation = (-.30, -.47, .98 + .02 * math.sin(t * 13)); E.pan.matrix_world = M; _senala(E, t); E.l1.en(t + 3, (0, 0), .80, 3.1, 1., 0, 2.12); luz3(E, (.3, 0), 1.9, CAL, CAL); foco(E.k4, (3.4, -1.2, 2.6), (0, 0, 1.6), 150, CAL, 1.); q = su(t / d); E.mira(Vector((me(3.9, 3.3, q), me(-.9, -.6, q), me(1.35, 1.45, q))) + temblor(t, .012), (-.1, 0, me(1.72, 1.80, q)), 25, me(-3, 0, q))
 
 
 def p02(E): E.base('dia', MAL + ('pan',), 'pnbcd')
