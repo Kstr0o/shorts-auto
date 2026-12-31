@@ -96,9 +96,11 @@ SUELO = (-6.35, -.55)
 def p08(E): E.base('dia', ('mundo', 'ruina', 'mechero', 'charco'), 's')
 def m08(E, t, d):
     """En la ceniza de la puerta hay un mechero: tu mano lo levanta y te lo acerca a la cara."""
-    s = E.s; g = en(t, .22, .42); k = en(t, .5, d * .92); s.en(SUELO[0] - .62, SUELO[1] + .10, 0, -10); s.pose(alto=-5.8, musI=80, panI=-94, musD=-10, panD=-80, tor=(me(44, 20, k), 0), cab=(me(10, 16, k), 0), braD=(me(46, 58, max(g * .2, k)), -8), antD=me(4, 40, k), braI=(30, 8), antI=30); s.cara(susto=.8 * en(t, .3, .6), pena=.4, enfado=.6 * k)
-    if t < .42: E.deja((SUELO[0], SUELO[1], .05), (90, 0, 30))
-    else: E.da(s, 'D', (50 * k, 60, 90), (.05, .03, -.02))
+    s = E.s; g = en(t, .22, .42); k = en(t, .5, d * .92); s.en(SUELO[0] - .62, SUELO[1] + .10, 0, -10); s.pose(alto=-5.8, musI=80, panI=-94, musD=-10, panD=-80, tor=(me(44, 20, k), 0), cab=(me(10, 16, k), 0), braD=(me(me(14, 46, en(t, 0, .28)), 58, max(g * .2, k)), -8), antD=me(4, 40, k), braI=(30, 8), antI=30); s.cara(susto=.8 * en(t, .3, .6), pena=.4, enfado=.6 * k)
+    E.deja((SUELO[0], SUELO[1], .05), (90, 0, 30)); u = en(t, .26, .46)
+    if u > 0:
+        bpy.context.view_layer.update(); A = E.mec.matrix_world.copy(); E.da(s, 'D', (50 * k, 60, 90), (.05, .03, -.02)); bpy.context.view_layer.update(); B = E.mec.matrix_world.copy()
+        if u < 1: E.mec.parent = None; E.mec.matrix_world = A.lerp(B, u)
     E.moja(SUELO, .5); E.hu.en(E.cam, t + 9, (-10.5, 0, 1.), (2., 2.), 1.6, 1.2, .4); foco(E.k1, (SUELO[0] + 1.6, SUELO[1] - 1.6, 2.2), (*SUELO, .5), 120, CAL, 1.); foco(E.k2, (SUELO[0] + 1.6, SUELO[1] + 1.6, 1.2), (*SUELO, .5), 50, FRI, 1.4)
     q = su(t / d); E.mira(Vector((SUELO[0] + me(1.35, 1.7, q), SUELO[1] - me(.75, .6, q), me(.42, 1.0, k))) + temblor(t, .006), (SUELO[0] - me(.02, .30, k), SUELO[1], me(.10, .98, k)), me(27, 30, q), me(-6, 0, q))
 
