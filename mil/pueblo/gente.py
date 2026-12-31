@@ -1,7 +1,7 @@
 # La gente del pueblo, la de la ciudad y las vecinas. Las vecinas son las abuelas del duelo de los Reyes, de luto; los demas salen del hombre del duelo de hombres contra mujeres.
 from cosas import *; import muneco as MU, mundo as MN, importlib.util as IU
 def trae(d): s = IU.spec_from_file_location(f'gente_{d}', f'{AQ}/{d}/gente.py'); m = IU.module_from_spec(s); s.loader.exec_module(m); return m
-trae('reyes'); AD = trae('adultos')
+RY = trae('reyes'); AD = trae('adultos')
 TIPOS.update(paisano=dict(TIPOS['hombre'], pierna=.42, torso=.54, an=.30, fo=.25, nariz=.165, barriga=1), urbano=dict(TIPOS['hombre'], pierna=.54, torso=.50, an=.225, fo=.17, r_br=.054, r_pi=.070, mano=.078, nariz=.10), vecina=dict(TIPOS['abuela']))
 PROPIOS = dict(paja=((.92, .66, .22), .9), pan=((.80, .44, .12), .7), carton=((.62, .36, .15), .8), tomate=((.85, .035, .02), .25), rabo=((.10, .40, .06), .6), pantalla=((.35, .75, 1.), .2), corbata=((.80, .05, .08), .5), madera_c=((.62, .36, .13), .75)); MATS.extend(PROPIOS); _material = MU.material
 material = lambda n: mat('m_' + n, *PROPIOS[n], *((1.2,) if n == 'pantalla' else ())) if n in PROPIOS else _material(n)
