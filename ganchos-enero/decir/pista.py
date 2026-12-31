@@ -4,17 +4,17 @@ def nota(p, t, s, db, inst='note_harp2'): ev(p, t, inst, db, 220 * 2 ** (s / 12)
 def pasos_(p, a, b, db=-12, paso_=.26, tn=1.1, que='step_gravel', n=2):
     t = a
     while t < b: ev(p, t, '%s%d' % (que, rng.integers(1, n + 1)), db, tn, 0, .16); t += paso_
-def gato(p, t, db=-9, tn=1.15, pan=0.): ev(p, t, 'mob_cat_meow%d' % rng.integers(1, 5), db, tn, pan, .45)
+def gato(p, t, db=-9, tn=1.15, pan=0.): ev(p, t, 'cat_meow%d' % rng.integers(1, 5), db, tn, pan, .45)
 def plof(p, t, db=-8, pan=0.): tela(p, t, db, .9, pan); ev(p, t, 'random_pop', db - 6, .7, pan)          # un gato que cae
 def cascos(p, L, db=-5): [ev(p, t, 'step_wood%d' % (1 + k % 2), db, .8, (-.2, .2)[k % 2], .2) for k, t in enumerate(L)]
-def rugido(p, t, db=-4, tn=1., dur=1.4): ev(p, t, 'mob_enderdragon_growl1', db, tn, 0, dur, sale=.35)
+def rugido(p, t, db=-4, tn=1., dur=1.4): ev(p, t, 'enderdragon_growl1', db, tn, 0, dur, sale=.35)
 
 # 1 y 2 llueven gatos
-[plof('p01', t, -9, pan) for t, pan in ((.10, -.4), (.22, .5), (.34, .4), (.46, -.5), (.70, -.3), (.86, -.2))]; gato('p01', .02, -8, 1.2); gato('p01', .62, -13, 1.4, .5)
+[plof('p01', t, -15, pan) for t, pan in ((.22, .5), (.46, -.5), (.86, -.2))]; gato('p01', 0, -9, 1.2)
 soplo('p02', 0, d['p02'], 300, 1500, -9); gato('p02', d['p02'] * .30, -10, 1.35); plof('p02', d['p02'] - .03, -4)
 # 3 y 4 el que lo dijo, y el perro
 [plof('p03', t, -14, pan) for t, pan in ((.25, .4), (.70, -.4), (1.0, .3), (1.25, -.3))]; gato('p03', .3, -16, 1.3, .5)
-G = d['p04'] * .30; soplo('p04', 0, G, 1400, 400, -8); tela('p04', G, -2, .6); grave('p04', G, 120, 42, .4, -1); ev('p04', G + .06, 'mob_wolf_bark1', -7, 1.1, .1, .4); ev('p04', G + .03, 'villager_hit2', -12, .8)
+G = d['p04'] * .30; soplo('p04', 0, G, 1400, 400, -8); tela('p04', G, -2, .6); grave('p04', G, 120, 42, .4, -1); ev('p04', G + .06, 'classic_bark1', -7, 1.1, .1, .4); ev('p04', G + .03, 'villager_hit2', -12, .8)
 # 5 las manos a la boca
 [(tela('p05', .14 + .11 * i, -5, 1.5, (-.5, .3, 0, -.2, .4)[i]), nota('p05', .14 + .11 * i, (0, 3, 5, 7, 12)[i], -12)) for i in range(5)]; [ev('p05', t, 'random_wood_click', -16, 1.8) for t in (.95, 1.15)]
 # 6 a 8 llegas, tienes hambre, se te tiran encima
@@ -22,11 +22,11 @@ pasos_('p06', .05, d['p06'], -10, .285, 1.1); gato('p06', .35, -17, 1.2, -.5); [
 [tela('p07', t, -15, .8) for t in np.arange(.1, d['p07'], .24)]; pasos_('p07', d['p07'] * .5, d['p07'], -13, .16, 1.2)
 soplo('p08', 0, d['p08'], 240, 1300, -8); ev('p08', .05, 'villager_hit3', -12, .8, .4)
 # 9 a 11 el caballo
-ev('p09', .10, 'random_pop', -2, .55); grave('p09', .10, 140, 46, .35, -3); cascos('p09', (.12, .30), -4); ev('p09', .55, 'mob_horse_breathe1', -7, 1., -.2, .5)
+ev('p09', .10, 'random_pop', -2, .55); grave('p09', .10, 140, 46, .35, -3); cascos('p09', (.12, .30), -4); ev('p09', .55, 'horse_breathe1', -7, 1., -.2, .5)
 G = d['p10'] * .40; soplo('p10', 0, G, 300, 900, -12); cascos('p10', (G,), -2); ev('p10', G, 'random_glass2', -4, 1.2, 0, .5); grave('p10', G, 110, 50, .25, -4)
-[ev('p11', t, 'random_eat%d' % (1 + k % 3), -11, .8, -.3, .2) for k, t in enumerate(np.arange(.08, d['p11'], .42))]
+[ev('p11', t, 'horse_eat%d' % (1 + k % 3), -11, .8, -.3, .2) for k, t in enumerate(np.arange(.08, d['p11'], .42))]
 # 12 y 13 el dragon
-[soplo('p12', d['p12'] * q, .34, 200, 700, -7 + 3 * k) for k, q in enumerate((.05, .38, .70))]; grave('p12', d['p12'] * .4, 38, 60, d['p12'] * .6, -5); [ev('p12', d['p12'] * q, 'mob_enderdragon_wings%d' % (1 + k), -12 + 3 * k, 1., 0, .4) for k, q in enumerate((.05, .38, .70))]
+[soplo('p12', d['p12'] * q, .34, 200, 700, -7 + 3 * k) for k, q in enumerate((.05, .38, .70))]; grave('p12', d['p12'] * .4, 38, 60, d['p12'] * .6, -5); [ev('p12', d['p12'] * q, 'enderdragon_wings%d' % (1 + k), -12 + 3 * k, 1., 0, .4) for k, q in enumerate((.05, .38, .70))]
 G = d['p13'] * .22; ev('p13', G, 'random_explode1', -4, .7, 0, .8); grave('p13', G, 90, 26, .9, 1); cascos('p13', (G + .02, G + .32), -8); rugido('p13', G + .30, -9, 1.05)
 # 14 a 16 prometes, cremallera, tiras
 [ev('p14', t, 'random_fizz', -15, 2.2, pan, .16) for t, pan in ((.06, -.5), (.22, .5), (.40, 0))]
