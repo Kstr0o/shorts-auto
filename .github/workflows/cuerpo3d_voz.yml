@@ -1,0 +1,37 @@
+name: Cuerpo en 3D, voz (no sube nada)
+
+on:
+  push:
+    branches: [claude/project-thread-qf7obv]
+    paths: ['cuerpo3d/guion.json', 'cuerpo3d/voz.py', '.github/workflows/cuerpo3d_voz.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        tanda: [0, 1, 2]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: |
+          sudo apt-get install -y -qq sox
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu qwen-tts faster-whisper soundfile
+      - run: python cuerpo3d/voz.py ${{ matrix.tanda }}
+      - name: Dejar en la rama
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          for f in cuerpo3d/voz/t${{ matrix.tanda }}*; do
+            U=repos/$GITHUB_REPOSITORY/contents/$f; base64 -w0 "$f" > /tmp/b
+            for i in $(seq 1 10); do
+              S=$(gh api "$U?ref=$GITHUB_REF_NAME" --jq .sha 2>/dev/null) || S=
+              jq -n --rawfile c /tmp/b --arg b "$GITHUB_REF_NAME" --arg m "Cuerpo 3D: voz $f [skip ci]" --arg s "$S" '{message: $m, branch: $b, content: $c} + (if $s != "" then {sha: $s} else {} end)' > /tmp/j
+              gh api -X PUT "$U" --input /tmp/j --jq .content.path && break; sleep $((RANDOM % 8 + 2))
+            done
+          done
