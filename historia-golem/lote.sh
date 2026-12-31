@@ -5,9 +5,10 @@ R="$(cd "$(dirname "$0")/.." && pwd)"; CL="$(cd "$R/.." && pwd)"; paso=$1; shift
 copia() {   # historia: motor + lo suyo, todo en la misma carpeta
   D="$CL/short-$1"; mkdir -p "$D"; cp "$R"/historia-golem/{efectos,mc,mundo,render,seres,voz,comun,bichos,aldea}.py "$R"/historia-golem/{lanza,voz}.sh "$D/"
   [ "$1" = caso ] && cp "$R/historia-esqueleto/pozo.py" "$D/"
+  [ "$1" = herobrine ] && cp "$R/historia-zombi/casa.py" "$D/"
   cp "$R/historia-$1"/*.py "$D/"; }
 if [ "$paso" = voces ]; then
-  for h in "$@"; do copia $h; [ -f "$D/voz/tiempos.json" ] || { bash "$D/voz.sh" tomas; bash "$D/voz.sh" resto & }; done; wait
+  for h in "$@"; do copia $h; [ -f "$D/voz/tiempos.json" ] || { bash "$D/voz.sh" tomas; if [ -n "$SEGUIDO" ]; then bash "$D/voz.sh" resto; else bash "$D/voz.sh" resto & fi; }; done; wait
   for h in "$@"; do D="$CL/short-$h"; echo "== $h"; tail -n 2 "$D/tomas.log"; cat "$D/monta.log"; done
 else
   for h in "$@"; do copia $h; done

@@ -10,6 +10,7 @@ NUM = {'1': 'one', '2': 'two', '3': 'three'}
 def norm(s): return [NUM.get(w, w) for w in re.sub(r"[^a-z0-9 ]", '', s.lower().replace('-', ' ').replace('’', "'")).split()]
 
 
+TANDA = int(os.environ.get('TANDA', 4))          # tomas a la vez: con menos gasta menos memoria
 def tomas(K):
     import torch, ctypes
     from qwen_tts import Qwen3TTSModel
@@ -22,8 +23,8 @@ def tomas(K):
     threading.Thread(target=vigila, daemon=True).start(); torch.cuda.set_per_process_memory_fraction(.78)
     ref = os.environ['REF_VOZ']; m = Qwen3TTSModel.from_pretrained(os.environ['QWEN_DIR'], device_map='cuda:0', dtype=torch.bfloat16); p = m.create_voice_clone_prompt(ref_audio=ref, ref_text=open(ref[:-4] + '.txt', encoding='utf-8').read().strip())
     for b, (i, f) in enumerate(B):
-        for k in range(0, K, 4):
-            ts = [t for t in range(k, min(K, k + 4)) if not os.path.exists(f'{D}/b{b}_{t}.wav')]
+        for k in range(0, K, TANDA):
+            ts = [t for t in range(k, min(K, k + TANDA)) if not os.path.exists(f'{D}/b{b}_{t}.wav')]
             if not ts: continue
             torch.manual_seed(7 + 101 * k + b); W, sr = m.generate_voice_clone(text=[' '.join(F[i:f + 1])] * len(ts), language='English', voice_clone_prompt=p)
             for t, w in zip(ts, W):
