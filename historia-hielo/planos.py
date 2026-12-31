@@ -26,14 +26,15 @@ def nada_(a, t, k=1., **p):
 
 def _bucle(E, t):
     """El mar cortado: tu arriba, corriendo; el hielo se rompe pegado a tus talones; el, debajo. Lo comparten el primer plano y el ultimo (alli con t negativo)."""
-    s, a = E.s, E.a; x = 2. + E.v * t; f = t * 14; paso(E, t); E.botas(t); s.en(x, 0, .05 * abs(math.cos(f)), 0); corre(s, f, cab=(-6, 26)); s.cara(susto=.75, boca=.45); E.camino(x, t, cola=-.50, R=2.2, corte=-1)
-    a.en(x - .75, -.9, -2.62 + .10 * math.sin(t * 3), -24); nada_(a, t); a.cara(); E.brillo(1.); E.burbujas(t, (x - 1.6, -.5, -3.), 2.2, .5, .10, -1.)
+    s, a = E.s, E.a; x = 2. + E.v * t; f = t * 14; k = su(t / 1.2)                    # k: en el primer plano se te va acercando
+    paso(E, t); E.botas(t); s.en(x, 0, .05 * abs(math.cos(f)), 0); corre(s, f, cab=(-6, 26)); s.cara(susto=.75, boca=.45); E.camino(x, t, cola=-.50 - .12 * k, R=2.2, corte=-1)
+    a.en(x - me(.75, .30, k), -.9, me(-2.62, -2.30, k) + .10 * math.sin(t * 3), -24); nada_(a, t, cuerpo=me(74, 48, k), braD=(150 + 24 * k - 16 * math.sin(t * 7), 10), cab=(-62 + 20 * k, 6 * math.sin(t * 2))); a.cara(); E.brillo(1.); E.burbujas(t, (x - 1.6, -.5, -3.), 2.2, .5, .10, -1.)
     foco(E.k1, (x + 2.6, -4.6, 3.6), (x, 0, 1.), 190, (255, 244, 224), 1.6); foco(E.k2, (x + .9, -3.6, -1.6), (x - .5, -.9, -2.2), 130, CIAN, 1.2); E.ray.f.outputs[0].default_value = .45; E.ray.en(E.cam, (x, 2.5, -.1), 5, (.35, -.05, -1), t); return x
 CAM0 = lambda x, q: ((x + me(1.2, .9, q), -5.9, me(.35, .15, q)), (x + me(-.35, -.6, q), 0, me(-.66, -.78, q)))
 
 
 def p01(E): E.base('dia', LADO + ('telon', 'rayos'), ('s', 'a'), velo=(.10, .75))
-def m01(E, t, d): x = _bucle(E, t); q = t / d; c, h = CAM0(x, q); E.mira(Vector(c) + temblor(t, .03), h, 21, me(-4, 0, su(q * 2)))
+def m01(E, t, d): x = _bucle(E, t); q = t / d; c, h = CAM0(x, q); E.mira(Vector(c) + temblor(t, .03 + .03 * q), h, me(21, 24, su(q)), me(-4, 2, su(q)))
 
 
 def p02(E): E.base('dia', SUP, ('s',))
