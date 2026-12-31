@@ -32,6 +32,8 @@ import re
 import sys
 import unicodedata
 
+from errores import texto
+
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REGISTRO = os.path.join(RAIZ, 'lote', 'originalidad.json')
 RESUMEN = os.path.join(RAIZ, 'lote', 'originalidad.md')
@@ -184,7 +186,7 @@ def comprobar(propuestas, datos_dir, con_api=True):
                 try:
                     res = buscar(yt, q, idi)
                 except Exception as e:  # cuota agotada o red: no se inventa nada
-                    r['motivos'].append(f'busqueda {idi} fallo: {str(e)[:120]}')
+                    r['motivos'].append(f'busqueda {idi} fallo: {texto(e)[:120]}')
                     r['fuera'][idi] = None
                     continue
                 busquedas += 1

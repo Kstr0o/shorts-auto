@@ -63,6 +63,7 @@ RET_MAX= 15           # videos por canal (los mas vistos, con MIN_VISTAS o mas) 
 RET_NUEVOS= 10        # y ademas los ultimos publicados (con MIN_VISTAS o mas), para ver la fuga de lo nuevo
 RAIZ= os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(RAIZ, 'motor'))
+from errores import texto  # noqa: E402
 import ganchos  # noqa: E402  (formulas de gancho, sin IA)
 
 
@@ -129,7 +130,7 @@ def analitica(ya, hoy):
         try:
             salida[nombre]= tabla(ya.reports().query(**base, **q).execute())
         except Exception as e:  # con canales nuevos algunas consultas aun no devuelven nada
-            salida[nombre]= {'error': str(e)[:200]}
+            salida[nombre]= {'error': texto(e)[:200]}
     # origen del trafico de los videos mas vistos, uno a uno (la API no cruza video x origen en una sola consulta)
     salida['trafico_por_video']= {}
     filas= salida.get('por_video')
@@ -186,7 +187,7 @@ def alcance(cred, dias=7):
             d['impresiones']= int(d['impresiones'])
         return {'dias': len(informes), 'desde': informes[-1]['startTime'][:10], 'por_video': por_video}
     except Exception as e:  # API sin activar en Google Cloud, permisos, etc.: no rompe el resto del informe
-        msg= str(e)[:200]
+        msg= texto(e)[:200]
         if 'has not been used' in msg or 'disabled' in msg or 'SERVICE_DISABLED' in msg:
             msg= 'falta activar la "YouTube Reporting API" en Google Cloud (mismo proyecto que la Analytics API)'
         return {'error': msg}
@@ -288,7 +289,7 @@ def retencion(ya, hoy, filas, videos, por_titulo):
                                         metrics='audienceWatchRatio,relativeRetentionPerformance',
                                         dimensions='elapsedVideoTimeRatio', filters=f'video=={vid}').execute(num_retries=3))  # la API da algun 500 suelto
         except Exception as e:
-            out[vid]= {'error': str(e)[:160]}
+            out[vid]= {'error': texto(e)[:160]}
             continue
         a= analizar_curva([(x['elapsedVideoTimeRatio'], x['audienceWatchRatio'], x.get('relativeRetentionPerformance'))
                            for x in r], dur)
@@ -366,7 +367,7 @@ def comentarios(yt, videos, desde):
             r= (LECTOR or yt).commentThreads().list(part='snippet', videoId=vid, maxResults=100, order='time',
                                         textFormat='plainText').execute()
         except Exception as e:
-            nuevos.append({'video': vid, 'error': str(e)[:150]})
+            nuevos.append({'video': vid, 'error': texto(e)[:150]})
             continue
         for t in r['items']:
             c= t['snippet']['topLevelComment']['snippet']
@@ -561,7 +562,7 @@ def main(carpeta):
                 filas= todo[canal]['analitica'].get('por_video')
                 todo[canal]['retencion']= retencion(ya, hoy, filas, videos, POR_TITULO) if isinstance(filas, list) else {}
             except Exception as e:
-                todo[canal]= {'error': str(e)[:300]}
+                todo[canal]= {'error': texto(e)[:300]}
             print(canal, 'ok' if 'error' not in todo[canal] else todo[canal]['error'])
         else:
             print('sin token:', canal)
@@ -577,7 +578,7 @@ def main(carpeta):
                           'comentarios_nuevos': comentarios(LECTOR, videos, desde),
                           'comentarios_resumen': resumen_comentarios(LECTOR, videos, info['id'])}
         except Exception as e:
-            todo[canal]= {'error': str(e)[:300]}
+            todo[canal]= {'error': texto(e)[:300]}
         print(canal, '(publico)', 'ok' if 'error' not in todo[canal] else todo[canal]['error'])
     json.dump(todo, open(f'{carpeta}/{hoy}/datos.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     open(f'{carpeta}/{hoy}/informe.md', 'w', encoding='utf-8').write(informe_md(hoy, todo))
