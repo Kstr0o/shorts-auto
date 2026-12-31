@@ -1,0 +1,36 @@
+{
+ "titulo": "1000 DEL GIMNASIO CONTRA 1000 DEL SOFÁ",
+ "frases": [
+  ["narrador", "Mil del gimnasio contra mil del sofá."],
+  ["narrador", "¿De cuáles eres tú?"],
+  ["narrador", "Ronda uno: levantar peso."],
+  ["narrador", "Los del gimnasio, un coche."],
+  ["narrador", "Los del sofá..."],
+  ["vago", "¡No puedo más!"],
+  ["narrador", "Uno a cero."],
+  ["narrador", "Ronda dos: subir la escalera."],
+  ["cachas", "¡Ayer hice pierna!"],
+  ["narrador", "Los del sofá, en ascensor."],
+  ["narrador", "Uno a uno."],
+  ["narrador", "Ronda final: abrir un bote."],
+  ["cachas", "¡Esto está soldado!"],
+  ["narrador", "Un golpecito..."],
+  ["vago", "Ya está."],
+  ["narrador", "Dos a uno."],
+  ["narrador", "Ronda extra: dos de enero."],
+  ["narrador", "Dos mil en el gimnasio."],
+  ["narrador", "Tres de enero..."],
+  ["narrador", "Gana el sofá."],
+  ["narrador", "Pero el lunes, el lunes empiezan..."]
+ ],
+ "gritos": {
+  "cachas": ["¡Vamos! ¡Una más, una más!", "¡Aaaaaaaah! ¡Mis piernas!", "¡Bieeeen! ¡Eso es, equipo!"],
+  "vago": ["¡A por ellos! Bueno, luego.", "¡Aaaaaaaah! ¡Qué cansancio!", "¡Bieeeen! ¡Pizza para todos!"]
+ },
+ "voces": {
+  "cachas": ["Hombre español de treinta años, culturista, voz muy grave y potente, chulo y motivado, hablando con todas sus fuerzas, acento castellano de España, comedia de dibujos animados.",
+             "Entrenador de gimnasio español, voz ronca y enérgica, dramático y exagerado, acento de España, dibujos animados."],
+  "vago": ["Hombre español de treinta y cinco años, voz nasal, floja y perezosa, siempre cansado, quejica y gracioso, acento castellano de España, comedia de dibujos animados.",
+           "Chico español de veinticinco años, voz adormilada y lenta de recién levantado, melodramático, acento de España, dibujos animados."]
+ }
+}
