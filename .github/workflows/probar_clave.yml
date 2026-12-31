@@ -1,0 +1,21 @@
+name: Probar clave de YouTube (no sube nada)
+# Una consulta de 1 unidad con YT_API_KEY. Solo escribe si funciona o el motivo del fallo, nunca la clave.
+on:
+  push:
+    branches: [claude/project-thread-cn48sd]
+    paths: ['.github/workflows/probar_clave.yml']
+permissions: {}
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    env:
+      YT_API_KEY: ${{ secrets.YT_API_KEY }}
+    steps:
+      - run: |
+          curl -s "https://www.googleapis.com/youtube/v3/videos?part=id&id=n74-NDV391k" -H "x-goog-api-key: $YT_API_KEY" > r.json
+          python3 -c "
+          import json
+          e=json.load(open('r.json')).get('error')
+          m='FUNCIONA' if not e else 'FALLA %s %s'%(e.get('code'),[x.get('reason') for x in e.get('details',[])+e.get('errors',[]) if x.get('reason')])
+          print('::notice title=clave::'+m)"
