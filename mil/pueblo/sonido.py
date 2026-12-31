@@ -17,7 +17,7 @@ pon(0, masa(PU, Z('p01')+.1, 70, .004, .3, (.9, 1.15)), -7, -.2); pon(0, masa(CI
 # 2. aparcar
 a, b, c, d, e, f = [A(p) for p in ('p03', 'p04', 'p05', 'p06', 'p07', 'p08')]
 pon(a - .05, aire(.3, 300, 4000), -11); sec(a, b, P8, [(lambda m: pizz(m, .4), [45, _, 45, 48, _, 45, 50, 51], -10, 0), (caja_, [_, X], -18, 0)]); pon(a, motor(b - a, 13, 62), -12, -.4); pon(a + .15, pito(.12), -14, .4); pon(a + .33, pito(.30), -14, .4)
-sec(b, c, P8/2, [(tecla, [X, _], -16, .3), (lambda m: pizz(m, .2), [57, 58, 57, 58, 59, 60, 59, 60], -13, 0)]); ladr(b, c - .2, 16, -15); pon(b, motor(c - b, 34, 90)*.6, -17)
+sec(b, c, P8/2, [(tecla, [X, _], -16, .3), (lambda m: pizz(m, .2), [57, 58, 57, 58, 59, 60, 59, 60], -17, 0)]); ladr(b, c - .2, 16, -15); pon(b, motor(c - b, 34, 90)*.6, -17)
 ladr(c, d - .1, 9, -20); tension(c, d - .1, (45, 51), -17); pon(c + .02, goma(.22, 500), -14, 0)
 sec(d, e, NEG, [(lambda m: pizz(m, .5), [52, 59, 57, 59], -12, 0)]); pon(d, motor(e - d, 10, 58)*np.linspace(.5, 1, int((e - d)*R)), -7)
 pon(e - .16, borde(cae(.40, 1300, 300), .02, .02), -14); q = e + .26; pon(q, golpe(46, .8, 5, .8, 1600), -4); pon(q, crujido(), -9); [pon(q + .05 + .06*k, crujido(.12), -14 - 2*k, .3*(-1)**k) for k in range(4)]; [pon(F(6) + .06 + .10*k, palma(), -10, .2*(-1)**k) for k in range(2)]
@@ -25,21 +25,21 @@ confeti(f - .02); triunfo(f); pon(f, masa(PU_f, A('p09') - f + .15, 60, .02, .3,
 # 3. el pan
 a, b, c, d, e, f = [A(p) for p in ('p09', 'p10', 'p11', 'p12', 'p13', 'p14')]
 sec(a, b, P8, [(lambda m: pizz(m, .3), [57, 58, 59, 60, 61, 62, 63, 64], -12, 0), (tecla, [X, X], -16, .3)]); tension(a, b, (45, 52), -17); pon(a + .1, campana(88, .5), -15, 0)
-sec(b, c, P8/2, [(lambda m: pizz(m, .2), [57, 57, 64, 57, 60, 57, 63, 57], -11, 0), (lambda: timbal(80), [X, _, _, X], -13, 0)]); pasos(b, c, 70, -14); [pon(u, aire(.18, 700, 6000, .3), -12, rng.uniform(-.7, .7)) for u in np.arange(b + .1, c - .1, .21)]
+sec(b, c, P8/2, [(lambda m: pizz(m, .2), [57, 57, 64, 57, 60, 57, 63, 57], -17, 0), (lambda: timbal(80), [X, _, _, X], -17, 0)]); pasos(b, c, 70, -17); [pon(u, aire(.18, 700, 6000, .3), -12, rng.uniform(-.7, .7)) for u in np.arange(b + .1, c - .1, .21)]
 pon(c - .02, borde(metal(38, .5), .01, .2), -11, 0, 'musica'); sec(c + .3, d, NEG, [(lambda m: pizz(m, .5), [45, _, 44, _], -13, 0)]); q = I(10) + .10; pon(q, aire(.26, 300, 3500, .5), -7); [pon(q + .03 + .008*k, fil(ruido(.10), 300, 3000)*env(ej(.10), .004, 40), -15, rng.uniform(-.9, .9)) for k in range(26)]; pon(q + .24, borde(cuerdas((56, 57, 62), max(.4, d - q - .3), 2200), .01, .1), -13, 0, 'musica')
-pon(d + .02, goma(.30, 620), -10, .1); pon(F(11) + .05, goma(.22, 520), -11, .1); sec(d + .1, e - .1, NEG, [(lambda m: marimba(m, .7), [60, 64, 67, 64], -17, .2)])
+pon(F(11) + .04, goma(.30, 620), -10, .1); sec(d + .1, e - .1, NEG, [(lambda m: marimba(m, .7), [60, 64, 67, 64], -17, .2)])
 confeti(e - .02); triunfo(e, -3); pon(e, masa(CI_f, f - e + .15, 60, .02, .3, (.9, 1.15)), -11)
 # 4. la puerta
 a, b, c, d, e = [A(p) for p in ('p14', 'p15', 'p16', 'p17', 'p18')]
 sec(a, b, NEG, [(lambda: timbal(62), [X, _, X, X], -11, 0)]); tension(a, b, (45, 52), -16); pon(a + .15, golpe(120, .3, 12, .6, 1500), -10, .4)
-for k in range(7): q = I(14) + .22 + .19*k; pon(q, candado(), -5, -.15); pon(q, marimba(60 + k, .3), -14, 0, 'musica')
+for k in range(7): q = I(14) + .22 + .19*k; pon(q, candado(), -8, -.15); pon(q, marimba(60 + k, .3), -14, 0, 'musica')
 pon(I(14) + .22 + 1.2, borde(metal(57, .28), .01, .1), -14, 0, 'musica'); pon(b, viento(c - b), -20)
 q = I(15); pon(c + .05, ronca(max(.4, q - c - .25)), -9, -.2); [pon(u, grillo(), -20, .5) for u in np.arange(c + .2, q - .2, .42)]; pon(q - .16, crujido(.14), -9, .2); pon(q - .12, aire(.20, 500, 6000, .8), -7); pon(q + .02, pop(480), -5, .2); pon(q, borde(cuerdas((45, 51, 57, 63), .5, 2600), .005, .2), -10, 0, 'musica'); [pon(q + .20 + .012*k, pop(rng.uniform(380, 700), .07), -17, rng.uniform(-.9, .9)) for k in range(20)]
 confeti(d - .02); triunfo(d); pon(d, masa(PU_f, e - d + .15, 70, .02, .3, (.85, 1.1)), -11); [pon(u, plaf(), -16, rng.uniform(-.8, .8)) for u in np.arange(d + .15, e, .13)]
 # 5. agosto, todos al pueblo; y en la ciudad, la paloma
 a, b, c, d, e = [A(p) for p in ('p18', 'p19', 'p20', 'p21', 'p22')]
-sec(a, c - .05, P8, [(lambda: timbal(66), [X, _, _, X, X, _, X, _], -9, 0), (palma, [_, _, X, _], -13, -.3), (lambda m: metal(m, P8*1.8), [57, _, 60, 57, 62, _, 60, 57], -17, .2)]); pasos(a, b, 60, -15); [pon(u, fil(ruido(.3), 200, 1400)*np.sin(np.pi*ej(.3)/.3)*.5, -15, rng.uniform(-.8, .8)) for u in np.arange(a, b, .22)]
-pon(b, golpe(44, .8, 5, .8, 1500), -5); pon(b, masa(PU_f + CI_f, c - b, 80, .02, .05, (.85, 1.2)), -7)
+sec(a, c - .05, P8, [(lambda: timbal(66), [X, _, _, X, X, _, X, _], -12, 0), (palma, [_, _, X, _], -13, -.3), (lambda m: metal(m, P8*1.8), [57, _, 60, 57, 62, _, 60, 57], -17, .2)]); pasos(a, b, 60, -15); [pon(u, fil(ruido(.3), 200, 1400)*np.sin(np.pi*ej(.3)/.3)*.5, -15, rng.uniform(-.8, .8)) for u in np.arange(a, b, .22)]
+pon(b, golpe(44, .8, 5, .8, 1500), -9); pon(F(18) - .02, masa(PU_f + CI_f, c - F(18) + .02, 80, .03, .05, (.85, 1.2)), -6)
 pon(c, viento(d - c), -8); pon(c + .02, tono(paloma(), 1.), -13, 0); [pon(u, fil(ruido(.10), 1200, 5000)*np.sin(np.pi*ej(.10)/.10)*.3, -15, .5 - .6*(u - c)) for u in np.arange(c + .15, d - .1, .29)]
 confeti(d - .02); triunfo(d); pon(F(19) + .10, paloma(), -7); pon(d + .3, coro((65, 69, 72, 77), .9), -15, 0, 'musica')
 # 6. en septiembre, otra vez: enlaza con el primer segundo
