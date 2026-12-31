@@ -82,8 +82,8 @@ def m06(E, t, d):
 def p07(E): E.base('noche', PRADO + NOCHE, ('p',))
 def m07(E, t, d):
     """De noche, el borde se desmorona bajo sus patas y casi se cae. (Es lo que te imaginas; el mensaje lo pone el montaje.)"""
-    a = d * .42; k = en(t, a, a + .16); v = en(t, a + .30, a + .7); p = sentado(E, t, me(40, 58, k) - 10 * v, 0, 14 * k * (1 - v), 20 * math.sin(t * 14) * k, 40 * k); p.raiz.location.x += .14 * k; p.raiz.rotation_euler.y = rad(16 * k * (1 - .4 * v)); u = max(0, t - a); E.terrones(-.62 - 5 * u * u if u > 0 else -.62, u * 2)
-    foco(E.k1, (3.0, -1.4, 2.6), (0, 1, .5), 90, CIELO, 1.); foco(E.k2, (-2.6, 2.8, 2.6), (0, 1, .5), 210, FRIO, .8); foco(E.k3, (-2.0, -1.8, 2.2), (0, 1, .5), 120, FRIO, .8); q = t / d; g = golpe(t, a, .3); E.mira(Vector((me(3.3, 2.5, q), me(-1.2, -.6, q), me(1.35, 1.2, q))) + temblor(t, .06 * g), (me(.3, .2, q), 1, me(.35, .32, q)), me(25, 28, q), me(-5, 3, q)); E.astro(E.luna, 160, 26)
+    a = .30; k = en(t, a, a + .62); v = en(t, a + .85, a + 1.35); r = math.sin(t * 9); p = sentado(E, t, me(38, 56, k) - 14 * v + 3 * r * (1 - k), 5 * r * (1 - k), (3 + 11 * k * (1 - v)) * math.sin(t * 10), 14 * r + 30 * k); p.raiz.location.x += .15 * k - .07 * v + .012 * math.sin(t * 38) * k * (1 - v); p.raiz.rotation_euler.y = rad(16 * k * (1 - .6 * v)); u = max(0, t - .16); E.terrones(-.62 - 2.6 * u * u, u * 1.6)
+    foco(E.k1, (3.0, -1.4, 2.6), (0, 1, .5), 90, CIELO, 1.); foco(E.k2, (-2.6, 2.8, 2.6), (0, 1, .5), 210, FRIO, .8); foco(E.k3, (-2.0, -1.8, 2.2), (0, 1, .5), 120, FRIO, .8); q = t / d; g = k * (1 - v); E.mira(Vector((me(3.3, 2.5, q), me(-1.2, -.6, q), me(1.35, 1.2, q))) + temblor(t, .014 * g), (me(.3, .2, q), 1, me(.35, .32, q)), me(25, 28, q), me(-5, 3, q)); E.astro(E.luna, 160, 26)
 
 
 def p08(E): E.base('noche', CASA + NOCHE + ('solp',), ('s',))
