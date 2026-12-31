@@ -15,4 +15,3 @@ def matojo():       # bola de ramas secas de radio 0,5
     r = np.random.default_rng(2); m = mat('matojo', (.62, .40, .16), .9); X = []
     for _ in range(34): n = r.normal(size=3); n /= np.linalg.norm(n); u = np.cross(n, r.normal(size=3)); u /= np.linalg.norm(u); w = np.cross(n, u); t = np.linspace(0, r.uniform(3, 6), 14); k = r.uniform(.34, .50); X.append(tubo(np.outer(np.cos(t)*k, u) + np.outer(np.sin(t)*k, w) + np.outer(.06*np.sin(3*t), n), np.full(14, .013), 5) + (m,))
     return X
-def corona(r=.30): t = np.linspace(0, 2*pi, 41)[:-1]; al = .16 + .20*np.abs(2*((t*5/(2*pi)) % 1) - 1); return [banda([np.stack([q*np.sin(t), -q*np.cos(t), z], 1) for q, z in ((r*.92, 0*t), (r, al), (r*.95, al), (r*.86, 0*t))]) + ('oro',)] + [bola((r*sin(k*2*pi/5), -r*cos(k*2*pi/5), .39), .040, 'rojo', 10) for k in range(5)]

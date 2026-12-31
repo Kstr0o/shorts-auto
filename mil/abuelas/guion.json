@@ -7,7 +7,7 @@
   ["narrador", "Tu madre, un plato."],
   ["narrador", "Tu abuela..."],
   ["abuela", "¡Estás en los huesos!"],
-  ["narrador", "Uno a cero."],
+  ["narrador", "Punto para las abuelas."],
   ["narrador", "Ronda dos: buscar tu chaqueta."],
   ["nieto", "¡Que no está!"],
   ["madre", "¿Y como vaya yo y la encuentre?"],
@@ -16,7 +16,7 @@
   ["narrador", "Ronda final: darte dinero."],
   ["madre", "¿Te crees que soy un banco?"],
   ["abuela", "Toma, y no se lo digas a tu madre."],
-  ["narrador", "Dos a uno."],
+  ["narrador", "Ganan las abuelas."],
   ["narrador", "Ronda extra: el nieto dice algo."],
   ["nieto", "Abuela, no como carne."],
   ["abuela", "¿Y jamón?"],
@@ -24,15 +24,20 @@
   ["narrador", "Y ahora, a ver quién friega todo esto..."]
  ],
  "gritos": {
-  "madre": ["¡A por ellas! ¡Vamos!", "¡Aaaaaaaah! ¡Que no come carne!", "¡Bieeeen! ¡Eso es!"],
-  "abuela": ["¡A comer! ¡Venga, a comer!", "¡Ay, ay, ay, que me da algo!", "¡Bieeeen! ¡Ay, qué alegría!"]
+  "madre": [
+   "¡A por ellas! ¡Vamos!",
+   "¡Aaaaaaaah! ¡Que no come carne!",
+   "¡Bieeeen! ¡Eso es!"
+  ],
+  "abuela": [
+   "¡A comer! ¡Venga, a comer!",
+   "¡Ay, ay, ay, que me da algo!",
+   "¡Bieeeen! ¡Ay, qué alegría!"
+  ]
  },
  "voces": {
-  "madre": ["Madre española de cuarenta años, voz potente y clara, mandona, amenazante y muy graciosa, acento castellano de España, comedia de dibujos animados.",
-            "Mujer española de cuarenta y cinco años, voz grave con mucho carácter, harta de todo, sarcástica, acento de España, dibujos animados."],
-  "abuela": ["Abuela española de ochenta años, voz aguda, cascada y mandona, con muchísima energía y mucho cariño, acento de pueblo de España, comedia de dibujos animados.",
-             "Señora mayor española, voz rasgada y adorable, exagerada, hablando a su nieto, acento castellano de España."],
-  "nieto": ["Niño español de nueve años, voz aguda y quejica, gracioso, acento castellano de España, comedia de dibujos animados.",
-            "Chico español de once años, voz de niño, impaciente y descarado, acento de España, dibujos animados."]
+  "madre": ["Madre española de cuarenta años, voz potente y clara, mandona, amenazante y muy graciosa, acento castellano de España, comedia de dibujos animados.", "Mujer española de cuarenta y cinco años, voz grave con mucho carácter, harta de todo, sarcástica, acento de España, dibujos animados."],
+  "abuela": ["Abuela española de ochenta años, voz aguda, cascada y mandona, con muchísima energía y mucho cariño, acento de pueblo de España, comedia de dibujos animados.", "Señora mayor española, voz rasgada y adorable, exagerada, hablando a su nieto, acento castellano de España."],
+  "nieto": ["Niño español de nueve años, voz aguda y quejica, gracioso, acento castellano de España, comedia de dibujos animados.", "Chico español de once años, voz de niño, impaciente y descarado, acento de España, dibujos animados."]
  }
 }

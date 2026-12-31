@@ -17,6 +17,7 @@ def sillon(): return [caja((0, .06, .24), (1.05, .44, .24), 'ropa', 5., 28), caj
 def podio(): m = mat('podio', (1., .50, .02), .35, coat=.4); return [caja((0, 0, .35), (.95, .60, .35), m, 16, 28), caja((-1.45, .05, .23), (.50, .52, .23), 'lana', 16, 24), caja((1.45, .05, .15), (.50, .52, .15), 'lana', 16, 24)]
 def calendario():       # hoja de pared de 2,2 x 2,4, de pie en z = 0
     return [caja((0, 0, 1.2), (1.1, .06, 1.2), 'lana', 14., 24), caja((0, -.03, 2.08), (1.12, .08, .34), 'rojo', 14., 24)] + [(tubo([V(x, -.02, 2.34), V(x, -.12, 2.50), V(x, .06, 2.56)], [.05]*3, 8)) + ('gris',) for x in (-.6, .6)]
+def corona(r=.30): t = np.linspace(0, 2*pi, 41)[:-1]; al = .16 + .20*np.abs(2*((t*5/(2*pi)) % 1) - 1); return [banda([np.stack([q*np.sin(t), -q*np.cos(t), z], 1) for q, z in ((r*.92, 0*t), (r, al), (r*.95, al), (r*.86, 0*t))]) + ('oro',)] + [bola((r*sin(k*2*pi/5), -r*cos(k*2*pi/5), .39), .040, 'rojo', 10) for k in range(5)]
 # ---------- planos que se repiten. P es el bando de x < 0 y M el de x > 0
 def bandos(S, t, cl, dy=1.0, dx=1.3, r=2.2, e=(.86, .86), sep=.84): X, Y = bloque(25, 40, e[0], sep, S.P.j); S.P.pon(cl[0], -dx - 12.4*e[0] + X, dy + Y, 0, 60, t, r); X, Y = bloque(25, 40, e[1], sep, S.M.j); S.M.pon(cl[1], dx + 12.4*e[1] + X, dy + Y, 0, -60, t, r)
 def lados(S, t, cl, y=1.9, x=8.0, g=25, col=14, e=(.95, .98), r=2.): X, Y = bloque(col, 40, e[0], .95, S.P.j); S.P.pon(cl[0], X - x, y + Y, 0, g, t, r); X, Y = bloque(col, 40, e[1], .95, S.M.j); S.M.pon(cl[1], X + x + .4, y + Y, 0, -g, t, r)

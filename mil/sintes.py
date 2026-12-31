@@ -51,6 +51,14 @@ def sec(t0, t1, paso, pistas, db=0.):       # pistas: (funcion(nota) -> sonido, 
             if m is not None: x = np.asarray(g(m) if m is not True else g()); l = int((t1 - t0 - i*paso)*R); pon(t0 + i*paso, borde(x[:l], .001, .02) if len(x) > l > 2000 else x[:max(l, 0)], db + vol, pan, 'musica')
             i += 1
 _ = None; X = True; NEG = 60/138       # negra
+# ---------- lo que se repite en todos los duelos
+def campana(m, d=1.4): f = nota(m); t = ej(d); return sum(g*np.sin(2*np.pi*f*h*t)*np.exp(-t*k) for h, g, k in ((1, 1, 2.2), (2.0, .6, 3), (2.76, .45, 4), (5.4, .25, 7), (8.9, .12, 12)))*np.minimum(1, t/.002)*.5
+def cae(d, a=1500, b=420): t = ej(d); return np.sin(2*np.pi*np.cumsum(a + (b - a)*(t/d)**1.3)/R)*np.sin(np.pi*np.minimum(1, t/d*1.02 + .02))**.4*.5       # silbido de algo que cae
+def triunfo(t, tono_=0):
+    for q, d, ms in ((0, .13, (60, 64, 67)), (.15, .13, (60, 64, 67)), (.30, .62, (65, 69, 72))): [pon(t + q, metal(m + tono_, d + .08, 3200), -17, p, 'musica') for m, p in zip(ms, (-.4, 0, .4))]; pon(t + q, bombo(), -9, 0, 'musica'); pon(t + q, caja_(), -15, 0, 'musica')
+def confeti(t): pon(t, pop(300, .12), -5); pon(t, fil(ruido(.3), 1500, 9000)*env(ej(.3), .001, 14), -14)
+def pasos(a, b, n, db=-18): [pon(rng.uniform(a, b), fil(golpe(rng.uniform(90, 170), .07, 55, .9, 2600), 90), db, rng.uniform(-.9, .9)) for _k in range(int((b-a)*n))]
+def gritos(q, g): return [n for n in (f'guion_{q}_g{g}_{k}' for k in ('00', '01', '10', '11', '20', '21')) if os.path.exists(V + n + '.flac')]
 def mezcla():       # la musica y el griterio se apartan cuando alguien habla
     e = np.sqrt(np.convolve(v**2, np.ones(5760)/5760, 'same')); g = np.clip(e/.045, 0, 1); g = np.convolve(g, np.ones(2400)/2400, 'same')[:, None]; vo = BUS['voz']; r = np.stack([eco(vo[:, 0], .35, 14)[:N]]*2, 1); vz = fil(vo, 85, None); M = vz*1.25 + r*.05 + BUS['musica']*.85*(1 - .62*g) + BUS['efectos']*.72*(1 - .80*g); pico = np.abs(M).max(); M = np.tanh(M*1.35)/1.12; k = int(.003*R); M[:k] *= np.linspace(.3, 1, k)[:, None]; M[-k:] *= np.linspace(1, .3, k)[:, None]
     sf.write(V + 'mezcla.flac', M, R); print('mezcla', round(FIN, 2), 's, pico antes', round(pico, 2))
