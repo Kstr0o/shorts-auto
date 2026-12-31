@@ -37,7 +37,7 @@ class Gallina:
 
 class Cielo(Escenario):
     def construye(E):
-        M = aldea(arboles=170); E.mundo = M.malla('mundo'); E.otro = E.mundo.copy(); E.otro.name = 'otro'; E.sc.collection.objects.link(E.otro); E.otro.rotation_euler = (math.pi, 0, 0); E.otro.location = (0, 0, ALTO)
+        M = aldea(arboles=170); E.mundo = M.malla('mundo'); E.mundo.location.z = .0625; E.otro = E.mundo.copy(); E.otro.name = 'otro'; E.sc.collection.objects.link(E.otro); E.otro.rotation_euler = (math.pi, 0, 0); E.otro.location = (0, 0, ALTO - .0625)      # el camino es un dieciseisavo mas bajo: asi los pies lo tocan
         r = random.Random(4); nu = lambda n, m: [(r.uniform(-46, 46), r.uniform(-40, 40), r.uniform(-2.2, 2.2), r.uniform(5, 13), r.uniform(5, 13), r.uniform(1.4, 2.6)) for _ in range(n)]
         E.blanco = mc.liso('nubeb', (250, 248, 252), .95, .22, conniebla=True); E.capa = cajas('capa', nu(46, 0), E.blanco); E.capa.location = (0, 0, ALTO / 2)
         E.bocado = cajas('bocado', [(r.gauss(0, 1.6), r.gauss(0, 1.6), r.gauss(0, 1.3), *(r.uniform(.9, 2.2) for _ in range(3))) for _ in range(34)], E.blanco)       # la nube que atraviesas

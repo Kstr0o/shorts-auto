@@ -60,7 +60,7 @@ class Plaza(Escenario):
             for y in range(-8, 9):
                 for z in range(0, 9): (abs(x) < 7 and abs(y) < 7) and M.quita(x, y, z)
                 if M.b.get((x, y, 0), ('',))[0] in ('short_grass', 'poppy', 'dandelion', 'cornflower', 'oxeye_daisy'): M.quita(x, y, 0)
-                if x * x + y * y < 34: M.pon(x, y, -1, 'dirt_path' if rnd.random() < .82 else 'gravel')
+                if x * x + y * y < 34: M.pon(x, y, -1, 'packed_mud' if rnd.random() < .82 else 'gravel')
         for y in (-1, 1): [M.pon(-6, y, z, 'oak_fence', **valla()) for z in range(3)]
         for y in (-1, 0, 1): M.pon(-6, y, 3, 'oak_slab', type='bottom', waterlogged='false')
         E.mundo = M.malla('mundo'); E.cam_ = mc.campana(None, (-5.5, .5, 2.98)); E.cam_.scale = (1.7,) * 3; E.grupos.update(mundo=E.mundo, campana=E.cam_)
