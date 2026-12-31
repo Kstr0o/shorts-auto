@@ -34,7 +34,7 @@ jobs:
           sudo apt-get install -y -qq sox
           pip install -q --extra-index-url https://download.pytorch.org/whl/cpu qwen-tts faster-whisper soundfile
       - run: |
-          python mil/voces.py ${{ matrix.quien }} ${{ matrix.tanda }}; mkdir nuevas; git ls-files -o 'mil/*/voz' | xargs -r cp -t nuevas
+          python mil/voces.py ${{ matrix.quien }} ${{ matrix.tanda }}; mkdir nuevas; git ls-files -o 'mil/*/voz/*' | xargs -r cp -t nuevas
       - uses: actions/upload-artifact@v4
         with: {name: 'v-${{ matrix.quien }}-${{ matrix.tanda }}', path: nuevas, retention-days: 3, if-no-files-found: ignore}
 
