@@ -11,7 +11,7 @@ FRASES = ["In this village, the last one to sit dies.", "There are twelve chairs
           "Because if nobody sits, nobody's last.", "One day. Two days. Three.", "But he's very old.", "And if he sits before you do..."]
 PAUSA = [.25, .3, .3, .3, .3, .3, .25, .3, .35, .3, .25, .2, 0]
 BLOQUES = [(0, 1), (2, 3), (4, 5), (6, 8), (9, 10), (11, 12)]
-ENTRA = [0, (0, 1.6, 0), 1, (1, 1.35, 0), 2, (2, 1.0, 0), (2, 2.0, 0), 3, 4, (4, 1.6, 0), (4, 2.5, 0), 5, 6, (6, 1.6, 0), 7, 8, (8, 1.1, 0), 9, (9, 1.5, 0), 10, 11, 12]
+ENTRA = [0, (0, 1.12, 0), 1, (1, .86, 0), 2, (2, .77, 0), (2, 1.44, 0), 3, 4, (4, 1.30, 0), (4, 1.98, 0), 5, 6, (6, .93, 0), 7, 8, (8, .72, 0), 9, (9, 1.05, 0), 10, 11, 12]
 tiempos = lambda voz=None: comun.tiempos(FRASES, PAUSA, voz)
 cortes = lambda T: comun.cortes(T, ENTRA, .5)
 construir = sillas.Plaza
