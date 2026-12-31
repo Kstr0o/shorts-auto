@@ -48,5 +48,5 @@ jobs:
         with: {pattern: v-*, path: nuevas, merge-multiple: true}
       - run: |
           git config user.name bot && git config user.email bot@users.noreply.github.com
-          cp nuevas/* mil/$(jq -r '.guion | split("/")[0]' mil/voces.json)/voz/ && rm -r nuevas
+          D=mil/$(jq -r '.guion | split("/")[0]' mil/voces.json)/voz; mkdir -p $D && cp nuevas/* $D/ && rm -r nuevas
           git add mil && git commit -qm "Mil contra mil: voces [skip ci]" && git push -q
