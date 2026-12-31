@@ -1,0 +1,72 @@
+name: Mil contra mil, imagen del episodio (no sube nada)
+
+# Pinta los planos de mil/planos.py repartidos en 20 maquinas y deja el video mudo en mil/imagen/. Se lanza cambiando mil/pedido.json.
+# Con "de": <numero de una ejecucion> en el pedido no pinta: vuelve a unir los fotogramas de aquella.
+# Con "de" y ademas "planos": "p03,p20" pinta solo esos planos y los pone encima de los de aquella ejecucion.
+on:
+  push:
+    branches: [claude/project-thread-kryl48]
+    paths: ['mil/pedido.json']
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency: mil
+
+jobs:
+  lee:
+    runs-on: ubuntu-latest
+    outputs: {de: '${{ steps.p.outputs.de }}', planos: '${{ steps.p.outputs.planos }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: jq -r '"de=\(.de // "")", "planos=\(.planos // "")"' mil/pedido.json >> "$GITHUB_OUTPUT"
+
+  pinta:
+    needs: lee
+    if: needs.lee.outputs.de == '' || needs.lee.outputs.planos != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq libxrender1 libxi6 libxkbcommon0 libsm6 libice6 libgl1 libegl1 libxxf86vm1 libxfixes3
+          pip install -q bpy==5.2.6 pillow
+      - env:
+          PLANOS: ${{ needs.lee.outputs.planos }}
+        run: |
+          P=$(jq -r '"\(.w) \(.h) \(.m) \(.paso)"' mil/pedido.json)
+          for v in 1 2 3; do python mil/render.py ${PLANOS:-todo} $P f ${{ matrix.parte }}/20 > log.txt 2>&1 && ok=1 && break; tail -5 log.txt; done; grep -E "HECHO|Error" log.txt | tail -60; [ -n "$ok" ]
+      - uses: actions/upload-artifact@v4
+        with: {name: 'f-${{ matrix.parte }}', path: f, retention-days: 3, compression-level: 0}
+
+  une:
+    needs: [lee, pinta]
+    if: ${{ !cancelled() && !failure() }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - if: needs.lee.outputs.de != ''
+        uses: actions/download-artifact@v4
+        with: {pattern: f-*, path: f, merge-multiple: true, run-id: '${{ needs.lee.outputs.de }}', github-token: '${{ github.token }}'}
+      - if: needs.pinta.result == 'success'
+        uses: actions/download-artifact@v4
+        with: {pattern: f-*, path: f, merge-multiple: true}
+      - env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          pip install -q --break-system-packages imageio-ffmpeg; FF=$(python3 -c 'import imageio_ffmpeg as i; print(i.get_ffmpeg_exe())')
+          W=$(jq .w mil/pedido.json); N=$(jq .paso mil/pedido.json); ls f | wc -l; mkdir -p mil/imagen
+          $FF -nostdin -v error -y -framerate $((24 / N)) -pattern_type glob -i 'f/*.jpg' -c:v libx264 -crf 14 -preset slow -pix_fmt yuv420p mil/imagen/caso1_$W.mp4; ls -la mil/imagen
+          cd mil/imagen; split -b 20M -d -a 1 caso1_$W.mp4 caso1_$W.mp4.; rm caso1_$W.mp4       # a trozos y por la API: el git de aqui se atasca bajando toda la historia
+          for f in *; do
+            U=repos/$GITHUB_REPOSITORY/contents/mil/imagen/$f; S=$(gh api "$U?ref=$GITHUB_REF_NAME" --jq .sha 2>/dev/null) || S=
+            base64 -w0 "$f" > /tmp/b; jq -n --rawfile c /tmp/b --arg b "$GITHUB_REF_NAME" --arg m "Mil contra mil: imagen a $W [skip ci]" --arg s "$S" '{message: $m, branch: $b, content: $c} + (if $s != "" then {sha: $s} else {} end)' > /tmp/j
+            for i in 1 2 3; do gh api -X PUT "$U" --input /tmp/j --jq .content.path && break; sleep 5; done
+          done
