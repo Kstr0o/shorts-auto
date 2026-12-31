@@ -91,7 +91,7 @@ def m07(E, t, d):
     if L < t < G + .05: c.lengua((me(x + .05, px + .05, v) - FX, 0, me(.70, .95, v) + pz * .6), k, me(1.3, .5, k))
     else: c.lengua()
     f = en(t, A + .04, A + .34); s.en(x + .88 - .15 * f, 0, 0, 180); s.pose(cuerpo=me(16, 84, f), alto=me(-1, -8.5, f), braI=(me(76, 120, f), -4), braD=(me(76, 120, f), -4), antI=8, antD=8, musI=(me(26 + 20 * w, 0, f), 4), musD=(me(-26 - 20 * w, 0, f), 4), panI=-14, panD=-14, tor=(me(12, 0, f), 0), cab=(me(-12, -50, f), 0)); s.cara(enfado=.6 * (1 - f), susto=f, parp=.3 * (1 - f), boca=.4 + .4 * f)
-    E.nube_de(t - A - .28, (x + .5, 0, .05), .35); luz3(E, (FX + 1.4, 0), 2.0, 1.6); q = su(t / d); E.mira(Vector((FX + me(5.0, 4.6, q), me(-5.4, -4.9, q), me(1.1, 1.0, q))) + temblor(t, .01 + .10 * g), (FX + me(2.0, 1.5, q), .1, me(1.50, 1.65, q)), me(24, 23, q), me(-3, 2, q))
+    E.nube_de(t - A - .28, (x + .5, 0, .05), .35); luz3(E, (FX + 1.4, 0), 2.0, 1.6); q = su(t / d); E.mira(Vector((FX + me(5.0, 4.6, q), me(-5.4, -4.9, q), me(1.1, 1.0, q))) + temblor(t, .01 + .10 * g), (FX + me(1.7, 1.1, q), .1, me(1.55, 1.75, q)), me(24, 23, q), me(-3, 2, q))
 
 
 def p08(E): E.base('dia', ('mundo', 'casa', 'nubes'), 's')
@@ -155,7 +155,7 @@ def m15(E, t, d):
     """Se le echa encima con la boca abierta y se la traga entera."""
     c = E.ca; G = d * .50; k = en(t, .0, G - .05); u = en(t, G - .06, G + .07); g = golpe(t, G + .04, .4); y = me(.4, 2.0, k); c.pon(CX + .3, y, .7 * math.sin(math.pi * min(1, t / G)), 66, 1, me(20, 62, en(t, 0, G * .7)) * (1 - u) + 5 * (1 + math.sin(t * 15)) * en(t, G + .2, G + .3), 1 - .12 * g, me(0, 10, k) * (1 - u), 0, TODO); c.cara((0, -.8), .6 * u, .9 * (1 - u), 0, u); c.lengua(); e = me(.80, .60, k); casita(E, t, CX + .9, me(VY - .4, VY - 1.8, k), 0, -90 + 0 * k, e, q=1.05, abre=22, mira=(0, .8), susto=1.); [setattr(o, 'hide_render', t > G + .02) for o in E.ve.raiz.children_recursive if t > G]
     w = max(0, t - G); E.ast.c.nada() if w == 0 else _ast(E, w, (CX + .9, VY - 2.2, 0)); E.nube_de(w - .02 if w > .02 else -1, (CX + .9, VY - 2.0, .1), 1.2)
-    luz3(E, (CX + 2, VY - 2), 4.0, 2.4, h=2.); q = su(t / d); E.mira(Vector((CX + me(12.0, 11.2, q), me(3.8, 3.2, q), me(1.3, 1.6, q))) + temblor(t, .01 + .26 * g), (CX + 1.0, me(3.3, 2.8, q), me(3.8, 3.4, q)), 17, me(-3, 3, q))
+    luz3(E, (CX + 2, VY - 2), 4.0, 2.4, h=2.); q = su(t / d); E.mira(Vector((CX + me(11.0, 10.6, q), me(3.6, 3.2, q), me(1.3, 1.6, q))) + temblor(t, .01 + .26 * g), (CX + 1.0, me(3.0, 2.8, q), me(3.3, 3.3, q)), 16, me(-3, 3, q))
 def _ast(E, u, c): P = E.ast.P.copy(); E.ast.P = P + np.array(c); E.ast.en(u); E.ast.P = P
 
 
@@ -169,8 +169,8 @@ def m16(E, t, d):
 def p17(E): E.base('dia', ('mundo', 'casa', 'cartel', 'nubes'), 's')
 def m17(E, t, d):
     """Clavas el cartel de SE VENDE de un golpe; la casa pone cara de no haber roto un plato."""
-    s, c = E.s, E.ca; G = d * .40; k = en(t, .05, G - .10); f = en(t, G - .10, G + .02); g = golpe(t, G, .3); c.pon(CX, 0, 0, 0, 1, 0, respira(t, .7) - .02 * g, 0, 0, TODO); c.cara((.9 * math.sin(t * 2.2 + 1), .9), .12, 0, .2, 1); c.lengua(); x = FX + 3.0; E.car.location = (x, .45, me(.30 + .55 * k, -.10, f)); E.car.rotation_euler = (rad(3 * math.sin(t * 40) * g), 0, rad(-6)); s.en(x - .05, -1.12, 0, me(60, 20, en(t, G + .1, G + .4))); z = en(t, G + .1, G + .35); s.pose(braI=(me(me(70, 150, k), 84, f) + 30 * z, me(-8, 12, z)), antI=me(30, 10, f), braD=(me(me(70, 150, k), 60, f) * (1 - z) + 30 * z, me(-20, 40, z)), antD=(me(20, 96, z), -40 * z), tor=(me(-8 * k, 20, f) * (1 - z), 0), cab=(me(0, -6, z), 0)); s.cara(enfado=.4 * (1 - z), parp=.3 * z, boca=.35 * z)
-    E.nube_de(t - G, (x, .45, .05), .35); luz3(E, (x, 0), 1.7, 1.4); foco(E.k4, (FX + 5, -3, 5), (FX, 0, 2.6), 420, CAL, 2.); q = su(t / d); E.mira(Vector((x + me(4.6, 4.2, q), me(1.0, .6, q), me(1.75, 1.85, q))) + temblor(t, .008 + .08 * g), (x - .3, .22, me(1.60, 1.65, q)), 19, me(-3, 2, q))
+    s, c = E.s, E.ca; G = d * .40; k = en(t, .05, G - .10); f = en(t, G - .10, G + .02); g = golpe(t, G, .3); c.pon(CX, 0, 0, 0, 1, 0, respira(t, .7) - .02 * g, 0, 0, TODO); c.cara((.9 * math.sin(t * 2.2 + 1), .9), .12, 0, .2, 1); c.lengua(); x = FX + 3.0; E.car.location = (x, .45, me(.30 + .55 * k, -.10, f)); E.car.rotation_euler = (rad(3 * math.sin(t * 40) * g), 0, rad(-6)); s.en(x - .05, -1.24, 0, me(60, 20, en(t, G + .1, G + .4))); z = en(t, G + .1, G + .35); s.pose(braI=(me(me(70, 150, k), 84, f) + 30 * z, me(-8, 12, z)), antI=me(30, 10, f), braD=(me(me(70, 150, k), 60, f) * (1 - z) + 30 * z, me(-20, 40, z)), antD=(me(20, 96, z), -40 * z), tor=(me(-8 * k, 20, f) * (1 - z), 0), cab=(me(0, -6, z), 0)); s.cara(enfado=.4 * (1 - z), parp=.3 * z, boca=.35 * z)
+    E.nube_de(t - G, (x, .45, .05), .35); luz3(E, (x, 0), 1.7, 1.4); foco(E.k4, (FX + 5, -3, 5), (FX, 0, 2.6), 420, CAL, 2.); q = su(t / d); E.mira(Vector((x + me(4.6, 4.2, q), me(1.0, .6, q), me(1.75, 1.85, q))) + temblor(t, .008 + .08 * g), (x - .3, .10, me(1.60, 1.65, q)), 17.5, me(-3, 2, q))
 
 
 def p18(E): E.base('dia', ('mundo', 'casa', 'esmeralda'), 'sn')

@@ -80,7 +80,7 @@ def m06(E, t, d):
     if u == 0: s.en(-1.35 + 2.3 * t, -.46, 0, 0); anda(s, t * 12, 1., braI=(160, 14), braD=(160, 14), cab=(-10, 0))
     else: s.en(-1.35 + 2.3 * G + 1.15 * f, -.46, .55 * math.sin(math.pi * min(1, f * .8)) * .7, 0); w = t * 17; v = en(u, 0, .22); s.pose(cuerpo=74 * f, braI=(me(160, 120 + 70 * math.sin(w), v), me(14, 34, v)), braD=(me(160, 30 - 60 * math.sin(w), v), me(14, 40, v)), musI=(me(20, -34, f), 6), musD=(me(-20, -6, f), 6), panI=-30, panD=-50 * f, tor=(0, 0), cab=(-34 * f, 0))
     s.cara(susto=en(t, G, G + .08), boca=en(t, G, G + .08), pena=.5); h = E.h; quieto(h, -.55, 1.25, -40, t, 1, braI=(56, -8), braD=(56, -8), cab=(16, 0)); h.cara(susto=en(t, G, G + .1), boca=.5)
-    E.nube_de(u, (-.4, 0, .1), .35) if u > 0 else None; luz3(E, (.2, 0), 1.); q = su(t / d); E.mira(Vector((me(1.5, 2.1, q), me(-3.3, -3.1, q), me(.35, .50, q))) + temblor(t, .008 + .09 * golpe(t, G, .3)), (me(-.30, .45, q), 0, me(.90, 1.10, f)), me(29, 27, q), me(-8, 4, q))
+    E.nube_de(u, (-.4, 0, .1), .35) if u > 0 else None; luz3(E, (.2, 0), 1.); q = su(t / d); E.mira(Vector((me(1.5, 2.1, q), me(-3.3, -3.1, q), me(.35, .50, q))) + temblor(t, .008 + .09 * golpe(t, G, .3)), (me(-.30, .75, q), 0, me(.90, 1.10, f)), me(29, 25, q), me(-8, 4, q))
 
 
 def caja(E): E.otros.location = (-.2, 0, 0)
