@@ -13,7 +13,7 @@ def bucle(p, dur, t0=0.):
     fondo(p, 0, dur + .1, -12); mar_(p, -15)
 
 # 1 corres, el hielo se rompe detras y el sale, te agarra la bota y te sueltas de un tiron
-bucle('p01', d['p01']); soplo('p01', .10, .38, 200, 2600, -7); ev('p01', .42, 'liquid_heavy_splash', -1, 1.1); rompe('p01', .46, 1, .7, -.3); grave('p01', .50, 118, 30, .9, 3); ev('p01', .50, 'zombie_say1', -2, 1.15, -.3); ev('p01', .52, 'damage_hit2', -3, 1.); [ev('p01', .62 + .14 * k, 'dig_cloth%d' % (1 + k), -11, 1.2, -.2) for k in range(4)]; ev('p01', 1.18, 'damage_hit1', -5, 1.2); soplo('p01', 1.18, .3, 2400, 500, -9); ev('p01', 1.22, 'underwater_enter1', -9, 1.1, -.3); grave('p01', 0, 95, 30, .9, -6); ev('p01', .10, 'additions_bass_whale1', -10, .8, sale=.4, bus=AGUA, dur=d['p01'])
+bucle('p01', d['p01']); soplo('p01', .10, .38, 200, 2600, -7); ev('p01', .42, 'liquid_heavy_splash', -5, 1.1); rompe('p01', .46, 1, .7, -.3); grave('p01', .50, 118, 30, .9, 3); ev('p01', .50, 'zombie_say1', -8, 1.15, -.3); ev('p01', .52, 'damage_hit2', -3, 1.); [ev('p01', .62 + .14 * k, 'dig_cloth%d' % (1 + k), -11, 1.2, -.2) for k in range(4)]; ev('p01', 1.18, 'damage_hit1', -5, 1.2); soplo('p01', 1.18, .3, 2400, 500, -9); ev('p01', 1.22, 'underwater_enter1', -9, 1.1, -.3); grave('p01', 0, 95, 30, .9, -6); ev('p01', .10, 'additions_bass_whale1', -10, .8, sale=.4, bus=AGUA, dur=d['p01'])
 # 2 las botas congelan
 corre_('p02', 10, -3); mar_('p02'); cruje('p02', .05, 9, d['p02'] - .2, -8); [ev('p02', .02 + .314 * k, 'note_icechime', -13, 1.2 + .12 * k, (-.3, .3)[k % 2], .5, sale=.3) for k in range(int(d['p02'] / .314))]
 # 3 se rompe tras de ti
@@ -27,7 +27,7 @@ soplo('p06', 0, d['p06'], 220, 1500, -9); mar_('p06', -20); grave('p06', d['p06'
 # 9 y 10 la antorcha y las grietas
 b = .42; soplo('p09', 0, b, 600, 2200, -11); ev('p09', b, 'dig_wood1', -3, 1.2); ev('p09', b, 'fire_ignite', -5, 1.); ev('p09', b + .1, 'fire_fire', -13, 1., 0, d['p09'] + d['p10'] - b, sale=.2); ev('p09', .75, 'zombie_say3', -5, .9, -.2); cruje('p09', b + .35, 4, max(.2, d['p09'] - b - .4), -11); cruje('p10', 0, 14, d['p10'], -3); grave('p10', 0, 60, 45, d['p10'] + .3, -5); soplo('p10', 0, d['p10'] + .08, 260, 2600, -9)
 # 11 se abre y cae a plomo
-b = .10; [rompe('p11', b + .05 * k, 2 - 2 * k, .6 + .1 * k, (0, -.4, .4)[k % 3]) for k in range(4)]; grave('p11', b, 115, 26, 1.3, 3); ev('p11', b + .12, 'liquid_heavy_splash', 0, .8); ev('p11', b + .10, 'zombie_hurt1', -4, .8); ev('p11', b + .45, 'underwater_enter1', -2, .9); fondo('p11', b + .4, d['p11'] - b - .3, -8); ev('p11', b + .5, 'additions_bubbles1', -5, .9, 0, bus=AGUA)
+b = .10; [rompe('p11', b + .05 * k, 2 - 2 * k, .6 + .1 * k, (0, -.4, .4)[k % 3]) for k in range(4)]; grave('p11', b, 115, 26, 1.3, 3); ev('p11', b + .12, 'liquid_heavy_splash', -6, .8); ev('p11', b + .10, 'zombie_hurt1', -10, .8); ev('p11', b + .45, 'underwater_enter1', -7, .9); fondo('p11', b + .4, d['p11'] - b - .3, -8); ev('p11', b + .5, 'additions_bubbles1', -5, .9, 0, bus=AGUA)
 # 12 el fondo, casi en silencio
 fondo('p12', -.1, d['p12'] + d['p13'] + .1, -4); [late('p12', .15 + .62 * k, -2 - k, .75) for k in range(int(d['p12'] / .62))]; ev('p12', .1, 'additions_bubbles3', -11, .9, 0, bus=AGUA); ev('p12', d['p12'] * .35, 'zombie_say1', -7, .6, 0, bajo=700)
 # 13 cambia
