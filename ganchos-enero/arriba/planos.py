@@ -142,7 +142,7 @@ def p11(E): E.base('arriba', ('mundo', 'otro', 'capa'), 'sabce')
 def m11(E, t, d):
     """Se pone de pie y la camara se aleja y gira: la aldea esta colgada del cielo y la suya queda debajo."""
     s = E.s; k = en(t, d * .30, d * 1.0); s.en(0, 0, 0, 0); s.pose(cab=(10, 44 * math.sin(t * 2.6)), tor=(6, 12 * math.sin(t * 2.6)), braI=(14, 14), braD=(14, 14), antI=20, antD=20); s.cara(susto=.8, mira=math.sin(t * 2.6)); _sube_cuerda(E, s, ALTO - 1); _vecino(E.a, -3.2, 1.3, 0, t); _vecino(E.b, -4.4, -1.2, 10, t, 2); _vecino(E.c, -6.5, .9, 0, t, 4); _vecino(E.e, -8.5, -.8, 0, t, 5)
-    luz3(E, (0, 0), 1., CAL, ROS); a, b = Vector((3.6, -1.0, 1.5)), Vector((12.5, -4.6, 7.6)); E.mira(a.lerp(b, k) + temblor(t, .01), Vector((0, 0, 1.2)).lerp(Vector((-5, 0, 4)), en(t, d * .45, d * 1.0)), me(26, 18, k), 180 * su((t - d * .22) / (d * .62)))
+    luz3(E, (0, 0), 1., CAL, ROS); a, b = Vector((3.6, -1.0, 1.5)), Vector((13.0, -.9, 7.4)); E.mira(a.lerp(b, k) + temblor(t, .01), Vector((0, 0, 1.2)).lerp(Vector((-5, 0, 4)), en(t, d * .45, d * 1.0)), me(26, 18, k), 180 * su((t - d * .22) / (d * .62)))
 
 
 def p12(E): E.base('arriba', ('mundo', 'otro', 'capa', 'zap1'), 'mabce'); E.calza(1, E.m, 'I')
