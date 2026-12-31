@@ -45,4 +45,4 @@ ev('p19', .08, 'villager_haggle2', -13, 1.05); pasos_('p19', .05, d['p19'], -15,
 G = d['p20'] * .74; cruje('p20', d['p20'] * .16, -8, .5); soplo('p20', d['p20'] * .2, G - d['p20'] * .2, 160, 700, -11); ev('p20', G - .03, 'dig_snow1', -5, .7); portazo('p20', G + .06, -1); ev('p20', G + .10, 'villager_hit1', -7, 1.15); [bocado('p20', t, -7) for t in np.arange(G + .30, d['p20'], .42)]
 
 # musica: la subida fuerte de la cancion cae cuando brota el primer piso (p09); SUBE = segundo de la cancion en que sube
-SUBE = 0.; FIN = P['p09'][0] + d['p09'] * .36; musica(0, TOT, max(0, SUBE - FIN), 0, .02, .05)
+SUBE = 70.; FIN = P['p09'][0] + d['p09'] * .36; musica(0, TOT, max(0, SUBE - FIN), 0, .02, .05)
