@@ -30,7 +30,7 @@ jobs:
     timeout-minutes: 340
     strategy:
       fail-fast: false
-      max-parallel: 17       # el tope gratis son 20 a la vez: deja sitio a las voces, a las subidas y a los otros canales
+      max-parallel: 5       # el tope gratis son 20 a la vez y se comparten con los otros hilos: subir a 15 solo si no hay nadie mas pintando
       matrix:
         parte: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
     steps:
