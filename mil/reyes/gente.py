@@ -1,8 +1,8 @@
 # Papas Noel, Reyes Magos, abuelas con paraguas, el nino que espera y los camellos. Se suman a los tipos de muneco.py y a los clips de multitud.py.
 from comun import *; import muneco as MU, multitud as MT
 TIPOS.update(
- papanoel=dict(pierna=.34, torso=.66, an=.40, fo=.36, cab=(.335, .305, .315), p=2.5, brazo=.56, r_br=.082, r_pi=.105, mano=.105, pie=(.125, .20, .085), cuello=-.02, ojo_x=.31, ojo_z=.17, ojo_a=.19, ojo_b=.22, pup=.12, ceja_g=.062, boca_z=-.40, boca_a=.25, boca_h=.58, nariz=.19, nariz_z=-.09, mofletes=1, barriga=1, puno='lana'),
- rey=dict(pierna=.50, torso=.56, an=.27, fo=.21, cab=(.295, .275, .31), p=2.6, brazo=.55, r_br=.066, r_pi=.075, mano=.085, pie=(.095, .17, .065), cuello=.02, ojo_x=.33, ojo_z=.13, ojo_a=.215, ojo_b=.235, pup=.128, ceja_g=.052, boca_z=-.42, boca_a=.26, boca_h=.60, nariz=.12, nariz_z=-.12, puno='oro'),
+ papanoel=dict(pierna=.34, torso=.66, an=.40, fo=.36, cab=(.335, .305, .315), p=2.5, brazo=.56, r_br=.082, r_pi=.105, mano=.105, pie=(.125, .20, .085), cuello=-.02, ojo_x=.31, ojo_z=.09, ojo_a=.19, ojo_b=.22, pup=.12, ceja_g=.062, boca_z=-.40, boca_a=.25, boca_h=.58, nariz=.19, nariz_z=-.13, mofletes=1, barriga=1, puno='lana'),
+ rey=dict(pierna=.50, torso=.56, an=.27, fo=.21, cab=(.295, .275, .31), p=2.6, brazo=.55, r_br=.066, r_pi=.075, mano=.085, pie=(.095, .17, .065), cuello=.02, ojo_x=.33, ojo_z=.07, ojo_a=.215, ojo_b=.235, pup=.128, ceja_g=.052, boca_z=-.42, boca_a=.26, boca_h=.60, nariz=.12, nariz_z=-.15, puno='oro'),
  abuela=dict(pierna=.26, torso=.42, an=.25, fo=.22, cab=(.275, .258, .265), p=2.6, brazo=.40, r_br=.052, r_pi=.055, mano=.070, pie=(.080, .13, .055), cuello=-.01, ojo_x=.36, ojo_z=.06, ojo_a=.235, ojo_b=.255, pup=.125, ceja_g=.030, boca_z=-.52, boca_a=.30, nariz=.13, nariz_z=-.20, mofletes=1, puno='lana'))
 def contorno(t, z, H, p, g): k = (np.abs(np.sin(t))**p + np.abs(np.cos(t))**p)**(-1/p)*(1 - min(.98, abs(z))**p)**(1/p)*g; return np.sin(t)*k*H[0], -np.cos(t)*k*H[1]       # la cabeza (o el tronco) a la altura z, inflada g
 def banda(filas, cierra=True, n=33):       # superficie por filas de puntos
@@ -34,16 +34,16 @@ def bigote(H, T, abre, largo=.60, g=.13, m='pelo'):       # dos puntas desde deb
     z = T['nariz_z'] - .13; return [mechon_(H, s, z, largo, g) + (m,) for s in (-1, 1)]
 def mechon_(H, s, z, l, g): t = np.linspace(0, 1, 9); x = s*(.03 + l*t); zz = z - .10*np.sin(t*pi*.9) + .16*t**3; y = -(np.clip(1 - np.abs(x)**2.5 - np.abs(zz)**2.5, .05, 1))**.4*1.07; return tubo(np.stack([x*H[0], y*H[1], zz*H[2]], 1), H[2]*g*np.sqrt(np.clip(1.02 - t**1.8, .02, 1)), 9)
 def gorro(H, n, m='ropa', cae=1.):       # gorro de Papa Noel con borde y borla
-    t = np.linspace(0, 2*pi, 33); x, y = contorno(t, .52, H, 2.5, 1.10); X = [tubo(np.stack([x, y, 0*t + (.50 - .06*np.cos(t))*H[2]], 1), np.full(33, .062), 10) + ('lana',)]
-    C = np.array([(0, .02, .50), (0, .04, .86), (.03, .08, 1.18), (.14, .14, 1.44), (.38, .20, 1.56), (.66, .25, 1.44), (.88, .28, 1.14)])*np.array([H[0]*cae, H[1], H[2]]); R = np.array([1.04, .93, .74, .54, .38, .25, .15])*H[0]; X.append(tubo(C, R, max(12, n)) + (m,)); q, F = elipsoide((H[0]*.27,)*3, 2., 14); X.append((q + C[-1] + V(H[0]*cae*.08, 0, -H[2]*.16), F, 'lana')); return X
+    t = np.linspace(0, 2*pi, 33); x, y = contorno(t, .60, H, 2.5, 1.12); X = [tubo(np.stack([x, y, 0*t + (.63 - .05*np.cos(t))*H[2]], 1), np.full(33, .062), 10) + ('lana',)]
+    C = np.array([(0, .02, .62), (0, .04, .94), (.03, .08, 1.24), (.14, .14, 1.50), (.38, .20, 1.62), (.66, .25, 1.50), (.88, .28, 1.20)])*np.array([H[0]*cae, H[1], H[2]]); R = np.array([1.04, .93, .74, .54, .38, .25, .15])*H[0]; X.append(tubo(C, R, max(12, n)) + (m,)); q, F = elipsoide((H[0]*.27,)*3, 2., 14); X.append((q + C[-1] + V(H[0]*cae*.08, 0, -H[2]*.16), F, 'lana')); return X
 def corona(H, n):       # aro con ocho picos, bolas y piedras
     t = np.linspace(0, 2*pi, 65)[:-1]; alto = .30 + .34*np.abs(2*((t*8/(2*pi)) % 1) - 1); L = []
-    for g, z in ((1.09, .46 + 0*t), (1.13, .46 + alto), (1.07, .46 + alto), (1.03, .50 + 0*t)): x, y = contorno(t, .50, H, 2.6, g); L.append(np.stack([x, y, z*H[2]], 1))
-    X = [banda(L) + ('oro',)]; x, y = contorno(t, .50, H, 2.6, 1.10); X.append(tubo(np.stack([x, y, 0*t + .50*H[2]], 1)[list(range(64)) + [0]], np.full(65, .026), 8) + ('oro',))
-    for i in range(8): j = i*8; P, F = elipsoide((H[0]*.085,)*3, 2., 10); X.append((P + V(x[j]*1.03, y[j]*1.03, (.46 + .66)*H[2]), F, 'oro')); j = i*8 + 4; P, F = elipsoide((H[0]*.075, H[0]*.075, H[2]*.10), 2., 10); X.append((P + V(x[j]*1.04, y[j]*1.04, .62*H[2]), F, 'rojo' if i % 2 else 'lagrima'))
-    q, F = elipsoide((H[0]*.98, H[1]*.98, H[2]*.52), 2.4, n); X.append((q + V(0, 0, H[2]*.52), F, 'ropa2')); return X
+    for g, z in ((1.09, .60 + 0*t), (1.13, .60 + alto), (1.07, .60 + alto), (1.03, .64 + 0*t)): x, y = contorno(t, .60, H, 2.6, g); L.append(np.stack([x, y, z*H[2]], 1))
+    X = [banda(L) + ('oro',)]; x, y = contorno(t, .60, H, 2.6, 1.10); X.append(tubo(np.stack([x, y, 0*t + .64*H[2]], 1)[list(range(64)) + [0]], np.full(65, .026), 8) + ('oro',))
+    for i in range(8): j = i*8; P, F = elipsoide((H[0]*.085,)*3, 2., 10); X.append((P + V(x[j]*1.03, y[j]*1.03, (.60 + .66)*H[2]), F, 'oro')); j = i*8 + 4; P, F = elipsoide((H[0]*.075, H[0]*.075, H[2]*.10), 2., 10); X.append((P + V(x[j]*1.04, y[j]*1.04, .76*H[2]), F, 'rojo' if i % 2 else 'lagrima'))
+    q, F = elipsoide((H[0]*.98, H[1]*.98, H[2]*.52), 2.4, n); X.append((q + V(0, 0, H[2]*.62), F, 'ropa2')); return X
 def v_papanoel(mete, e):
-    H, T, h, n = e['H'], e['T'], e['h'], e['n']; S = tronco(e); t = np.linspace(-1, 1, 9); B = [aro(e, -.72, .062, 1.03, 'lana'), aro(e, .86, .070, .84, 'lana')]
+    H, T, h, n = e['H'], e['T'], e['h'], e['n']; S = tronco(e); t = np.linspace(-1, 1, 9); B = [aro(e, -.70, .075, 1.09, 'lana'), aro(e, .86, .070, .84, 'lana')]
     w = np.linspace(0, 2*pi, 41); B.append(banda([S(-.34 + d*.10, w, 1.035 if abs(d) < .9 else 1.0) for d in (-1, -.8, .8, 1)]) + ('negro',)); q, F = elipsoide((.105, .030, .085), 5., 16); y = S(-.34, np.zeros(1), 1.04)[0]; B.append((q + y, F, 'oro')); q, F = elipsoide((.066, .032, .050), 5., 14); B.append((q + y + V(0, -.006, 0), F, 'negro'))
     B.append(tubo(np.array([S(z, np.zeros(1), 1.02)[0] for z in np.linspace(-.18, .84, 9)]), np.full(9, .046), 8) + ('lana',)); mete(B, e['Rt'], e['cad'])
     mete(barba(H, 'nube', e['c']['abre']) + bigote(H, T, 0, .62, .15) + gorro(H, n(26)), e['Rc'], e['cc'])
