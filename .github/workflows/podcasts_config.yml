@@ -13,9 +13,9 @@ on:
         description: 'direccion de 127.0.0.1 tras autorizar (vacio = solo imprimir el enlace)'
         default: ''
       canal:
-        description: 'en = A Deeper Look, es = Ingenieria a Fondo, roblox = Stud Town, minecraft = Overworld Untold (estos dos, solo lectura)'
+        description: 'en = A Deeper Look, es = Ingenieria a Fondo, cabezones = Dos Mil Cabezones, roblox = Stud Town, minecraft = Overworld Untold (estos dos, solo lectura)'
         type: choice
-        options: ['en', 'es', 'roblox', 'minecraft']
+        options: ['en', 'es', 'cabezones', 'roblox', 'minecraft']
         default: 'en'
       enlace_firstpress:
         description: 'enlace de la carpeta de episodios de First Press (Dropbox), opcional'

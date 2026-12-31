@@ -6,6 +6,7 @@ es publico:
                                acepta; el navegador acaba en una pagina de error de 127.0.0.1: esa direccion lleva el codigo)
   youtube <direccion o codigo> cambia el codigo por el token de subida -> yt_token.enc
   enlace es / youtube <direccion> es  lo mismo para el canal en espanol (Ingenieria a Fondo, @IngenieriaAFondo3D) -> yt_token_es.enc
+  enlace cabezones / youtube <direccion> cabezones  permiso de subida de Dos Mil Cabezones (@DosMilCabezones) -> yt_token_cabezones.enc
   enlace|youtube ... roblox / minecraft  permiso de SOLO LECTURA de Stud Town y Overworld Untold, para las estadisticas
   fuente <clave> <enlace>      guarda el enlace de la carpeta de episodios de una campana -> fuentes.enc
   entorno                      (Actions) deja el token en $GITHUB_ENV como YT_TOKEN_PODCASTS_EN, el nombre que usa el lote
@@ -25,6 +26,7 @@ REDIRECT = 'http://127.0.0.1:8765'
 # canal -> (archivo del token, variable de entorno, nombre que se elige en la pantalla de Google)
 CANALES = {'en': ('yt_token.enc', 'YT_TOKEN_PODCASTS', 'A Deeper Look Into Engineering (@DeeperLook3D)'),
            'es': ('yt_token_es.enc', 'YT_TOKEN_PODCASTS_ES', 'Ingeniería a Fondo (@IngenieriaAFondo3D)'),
+           'cabezones': ('yt_token_cabezones.enc', 'YT_TOKEN_CABEZONES', 'Dos Mil Cabezones (@DosMilCabezones)'),
            # solo para leer estadisticas (motor/estadisticas.py): no pueden subir nada
            'roblox': ('yt_token_roblox.enc', 'YT_TOKEN_ROBLOX', 'Stud Town Stories'),
            'minecraft': ('yt_token_minecraft.enc', 'YT_TOKEN_MINECRAFT', 'Overworld Untold (@OverworldUntold)')}
