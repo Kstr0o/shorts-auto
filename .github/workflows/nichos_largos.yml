@@ -1,0 +1,19 @@
+name: Nichos de videos largos
+on:
+  push:
+    branches: [claude/project-thread-qf7obv]
+    paths: [nichos_largos/consultas.txt]
+permissions:
+  contents: write
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+        run: python3 nichos_largos/buscar.py "$(cat nichos_largos/consultas.txt)" nichos_largos/resultado.json
+      - run: |
+          git config user.name "shorts-bot" && git config user.email "shorts-bot@users.noreply.github.com"
+          git add nichos_largos/resultado.json && git commit -q -m "Resultado de nichos" && git push
