@@ -1,7 +1,7 @@
 # Que toma de voz va en cada frase, los silencios y lo que dice el marcador en cada momento
-TOMA = dict(narrador='guion_narrador_000', madre='guion_madre_000', abuela='guion_abuela_000', nieto='guion_nieto_000'); VEL = dict(narrador=1.06, madre=1.0, abuela=1.0, nieto=1.0)
+TOMA = dict(narrador='guion_narrador_102', madre='guion_madre_001', abuela='guion_abuela_000', nieto='guion_nieto_001'); VEL = dict(narrador=1.06, madre=1.0, abuela=1.0, nieto=1.0)
 HUECO = [.06, .10, .30, .15, .40, .95, .25, .55, .40, .45, .80, .40, .55, .50, .35, .45, .55, .45, 1.35, .45, .70]       # silencio antes de cada frase: los largos son para el chiste
-SUELTA = {}       # frase -> otra toma
+SUELTA = {0: 'guion_narrador_201', 4: 'guion_narrador_201', 18: 'guion_abuela_101'}       # frase -> otra toma
 VEL_F = {}       # frase -> otra velocidad
 FIJA = {}
 def marcador(T, B):       # (izquierda, derecha, tantos, tantos, color izquierda, color derecha, desde que segundo)
