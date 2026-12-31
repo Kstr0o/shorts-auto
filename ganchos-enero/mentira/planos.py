@@ -55,9 +55,9 @@ def m03(E, t, d):
     foco(E.k1, (1.6, -2.6, 3.), (-1.6, -.3, 1.4), 160, FRI, 2.); q = su(t / d); E.mira(Vector((me(2.6, 1.5, q), me(-1.5, -1.1, q), me(1.05, 1.25, q))) + temblor(t, .02), (-7.5, .1, me(2.7, 2.9, q)), me(23, 25, q), me(-3, 1, q))
 
 
-def _dentro(E, t, k=1., sin=()):
+def _dentro(E, t, k=1., sin=(), hueco=1.):
     """Luz del incendio visto desde dentro."""
-    m = np.full(len(E.f2.L), float(k)); m[list(sin)] = 0; E.f2.en(t, m); E.f1.en(t, k); E.ascuas(t, (-11, 0, .2), 2., 4., k); [bombilla(b, p, e * llama(t, i) * (.12 + .88 * k), NAR) for i, (b, p, e) in enumerate(((E.b1, (-12.3, 1.3, 1.2), 150), (E.b2, (-12.3, -1.6, 1.2), 150), (E.b3, (-9.4, 2., 1.0), 90), (E.b4, (-9.4, -2., 1.0), 90)))]
+    m = np.full(len(E.f2.L), float(k)); m[list(sin)] = 0; E.f2.en(t, m); E.f1.en(t, np.array([k * (hueco if -13 < x < -9 and abs(y - .5) < 2.5 else 1) for x, y, *_ in E.f1.L])); E.ascuas(t, (-11, 0, .2), 2., 4., k); [bombilla(b, p, e * llama(t, i) * (.12 + .88 * k), NAR) for i, (b, p, e) in enumerate(((E.b1, (-12.3, 1.3, 1.2), 150), (E.b2, (-12.3, -1.6, 1.2), 150), (E.b3, (-9.4, 2., 1.0), 90), (E.b4, (-9.4, -2., 1.0), 90)))]
 def p04(E): E.base('dia', ('mundo', 'casa'), 's')
 def m04(E, t, d):
     """Desde dentro: entra corriendo por la puerta entre las llamas, con el brazo delante de la cara."""
@@ -79,7 +79,7 @@ def p06(E): E.base('dia', ('mundo', 'casa', 'nub1', 'charco'), 's')
 def m06(E, t, d):
     """Se cierra una nube en el agujero del tejado y el chaparron aplasta el fuego y a el."""
     G = .28; u = max(0, t - G); s = _valiente(E, t, 1 - .85 * en(u, 0, .25)); k = 1 - en(u, .15, 1.0); s.cara(susto=.6 * en(u, 0, .2) * (1 - en(u, .5, .8)), parp=.7 * en(u, .1, .25), pena=1, boca=.5 * en(u, 0, .2)); s.j['cab'].rotation_euler.y = rad(me(-10, 26, en(u, 0, .18)))
-    ambiente(E, 'dia', 'nublado', en(t, 0, .4)); E.nube('nub1', (-11, 0), 5.7, me(.4, 2.3, sal(t / .35))); _dentro(E, t, k); E.moja((-11, 0), 1.6 * en(u, .1, .6)); E.va.en(E.cam, t, (-12.5, 0, .3), (.6, 2.2), 1.7, 1.2, .55 * en(u, .1, .5))
+    ambiente(E, 'dia', 'nublado', en(t, 0, .4)); E.nube('nub1', (-11, 0), 5.7, me(.4, 2.3, sal(t / .35))); _dentro(E, t, k, hueco=0.); E.moja((-11, 0), 1.6 * en(u, .1, .6)); E.va.en(E.cam, t, (-12.5, 0, .3), (.6, 2.2), 1.7, 1.2, .55 * en(u, .1, .5))
     if u > 0: E.l2.en(t + 2, (-11, 0), 1.45, 5.8, en(u, 0, .12), 0, 2.02); E.chorrea(s, t)
     foco(E.k1, (-9., 1.6, 2.6), (-11, 0, 1.3), 110, FRI, 1.); foco(E.k3, (-12.4, .4, 5.4), (-11, 0, 1), 300 * en(u, 0, .3), FRI, 1.6); q = su(t / d); E.mira(Vector((me(-8.5, -8.15, q), me(-.6, -.8, q), me(.55, .75, q))) + temblor(t, .012 + .05 * golpe(t, G)), (-11.1, 0, me(1.9, 1.35, en(t, G, G + .5))), 20, me(4, -2, q))
 
