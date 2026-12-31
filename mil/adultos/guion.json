@@ -1,0 +1,37 @@
+{
+ "titulo": "1000 HOMBRES CONTRA 1000 MUJERES",
+ "frases": [
+  ["narrador", "Mil hombres contra mil mujeres."],
+  ["narrador", "¿Con quién vas?"],
+  ["narrador", "Ronda uno: encontrar el hotel."],
+  ["narrador", "Las mujeres preguntan."],
+  ["narrador", "Los hombres llevan seis horas."],
+  ["hombre", "¡Que no estoy perdido!"],
+  ["narrador", "Uno a cero."],
+  ["narrador", "Ronda dos: vestirse."],
+  ["mujer", "¡No tengo nada que ponerme!"],
+  ["narrador", "Ellos la huelen..."],
+  ["hombre", "Esta vale."],
+  ["narrador", "Uno a uno."],
+  ["narrador", "Ronda final: treinta y siete de fiebre."],
+  ["narrador", "Ellas, como si nada."],
+  ["narrador", "Ellos..."],
+  ["hombre", "Decidle a mi madre que la quiero."],
+  ["narrador", "Dos a uno."],
+  ["narrador", "Ronda extra: una cucaracha."],
+  ["narrador", "Dos mil valientes."],
+  ["narrador", "Y la cucaracha vuela."],
+  ["narrador", "Gana la cucaracha."],
+  ["narrador", "Y ahora, a ver quién la mata..."]
+ ],
+ "gritos": {
+  "hombre": ["¡A por ellas! ¡Vamos, vamos!", "¡Aaaaaaaah! ¡Que vuela! ¡Que vuela!", "¡Bieeeen! ¡Toma, toma!"],
+  "mujer": ["¡A por ellos! ¡Vamos, chicas!", "¡Aaaaaaaah! ¡Que vuela! ¡Quítamela!", "¡Bieeeen! ¡Eso es, chicas!"]
+ },
+ "voces": {
+  "hombre": ["Hombre español de cuarenta años, voz grave de tío normal, muy digno y cabezota, exagerado y dramático, acento castellano de España, comedia de dibujos animados.",
+             "Hombre español de treinta y cinco años, voz rasgada y potente, orgulloso y melodramático, acento de España, dibujos animados."],
+  "mujer": ["Mujer española de treinta y cinco años, voz clara y potente, desesperada y muy expresiva, acento castellano de España, comedia de dibujos animados.",
+            "Mujer española de cuarenta años, voz grave con mucho carácter, indignada y graciosa, acento de España, dibujos animados."]
+ }
+}
