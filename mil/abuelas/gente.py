@@ -1,16 +1,19 @@
 # Madres, abuelas y el nieto. La abuela viene del duelo de los Reyes y la madre es la mujer del duelo de hombres contra mujeres, con delantal.
-from cosas import *; import muneco as MU, multitud as MT, importlib.util as IU
+from cosas import *; import muneco as MU, mundo as MN, importlib.util as IU
 def trae(d): s = IU.spec_from_file_location(f'gente_{d}', f'{AQ}/{d}/gente.py'); m = IU.module_from_spec(s); s.loader.exec_module(m); return m
 trae('reyes'); AD = trae('adultos')
 TIPOS.update(madre=dict(TIPOS['mujer']), nieto=dict(TIPOS['pequeno']), gordo=dict(TIPOS['pequeno'], an=.40, fo=.37, torso=.42, r_br=.075, r_pi=.095, brazo=.30, cab=(.335, .29, .275), barriga=1))
-def brocoli(c, k=1.): v = mat('brocoli', (.06, .34, .05), .8); return [(tubo([V(*c), V(*c) + V(0, 0, .06*k)], [.022*k, .030*k], 8)) + (mat('tallo', (.42, .62, .18), .7),)] + [bola(V(*c) + V(.030*cos(a)*k, .030*sin(a)*k, .078*k), .034*k, v, 8) for a in (0, 2.1, 4.2)] + [bola(V(*c) + V(0, 0, .10*k), .036*k, v, 8)]
+PROPIOS = dict(brocoli=((.06, .34, .05), .8), tallo=((.42, .62, .18), .7), croqueta=((.66, .30, .05), .85), billete=((.12, .50, .20), .6), jamon=((.42, .12, .035), .35), corte=((.78, .10, .08), .4), chaq=((1., .50, .01), .6)); MATS.extend(PROPIOS); _material = MU.material
+material = lambda n: mat('m_' + n, *PROPIOS[n]) if n in PROPIOS else _material(n)
+MU.material = MN.material = material
+def brocoli(c, k=1.): v = 'brocoli'; return [(tubo([V(*c), V(*c) + V(0, 0, .06*k)], [.022*k, .030*k], 8)) + ('tallo',)] + [bola(V(*c) + V(.030*cos(a)*k, .030*sin(a)*k, .078*k), .034*k, v, 8) for a in (0, 2.1, 4.2)] + [bola(V(*c) + V(0, 0, .10*k), .036*k, v, 8)]
 def plato(c, r=.20, lleno=True): c = V(*c); t = np.linspace(0, 2*pi, 25); return [caja(c, (r, r, .014), 'lana', 2., 20), (tubo(np.stack([c[0] + r*np.sin(t), c[1] - r*np.cos(t), 0*t + c[2] + .022], 1), np.full(25, .014), 6)) + ('blanco',)] + (sum([brocoli(c + V(x, y, .01), 1.0) for x, y in ((-.05, .02), (.06, -.03))], []) if lleno else [])
-CROQ = lambda: mat('croqueta', (.66, .30, .05), .85)
+CROQ = lambda: 'croqueta'
 def fuente(c): c = V(*c); r = random.Random(4); return plato(c, .24, False) + [caja(c + V(r.uniform(-.13, .13), r.uniform(-.13, .13), .035 + .045*(i//6)), (.055, .034, .034), CROQ(), 2.4, 10) for i in range(16)] + [bola(c + V(0, 0, .16), .05, CROQ(), 8)]
-def billetes(c, k=1.): c = V(*c); v = mat('billete', (.12, .50, .20), .6); return [(tubo([c + V(-.10*k, 0, 0), c + V(.10*k, 0, 0)], [.050*k, .050*k], 14)) + (v,), (tubo([c + V(-.02*k, 0, 0), c + V(.02*k, 0, 0)], [.054*k, .054*k], 14)) + ('rojo',)]
+def billetes(c, k=1.): c = V(*c); v = 'billete'; return [(tubo([c + V(-.10*k, 0, 0), c + V(.10*k, 0, 0)], [.050*k, .050*k], 14)) + (v,), (tubo([c + V(-.02*k, 0, 0), c + V(.02*k, 0, 0)], [.054*k, .054*k], 14)) + ('rojo',)]
 def jamon(c=(0, 0, 0), k=1., g=0.):       # tumbado, con la pezuna hacia x > 0; 1,1 de largo
-    m, p = mat('jamon', (.42, .12, .035), .35, coat=.6), mat('corte', (.78, .10, .08), .4, coat=.4); R = rot(0, 0, g); X = [tubo([V(-.44, 0, .01), V(-.30, 0, .03), V(-.10, 0, .02), V(.12, 0, 0), V(.32, 0, 0), V(.50, 0, .02)], [.15, .185, .17, .105, .055, .050], 18) + (m,), caja((-.30, -.13, .07), (.19, .075, .115), p, 2.6, 18), caja((.585, 0, .02), (.075, .045, .050), 'negro', 2.6, 12)] + [(tubo([V(-.44 + .10*i, -.205, .05 + .07*sin(i*2.)), V(-.38 + .10*i, -.207, .10 + .05*sin(i))], [.008, .008], 5)) + ('lana',) for i in range(3)]; return [((P*k) @ R.T + V(*c), F, q) for P, F, q in X]
-LL = dict(plato=lambda e: plato((e['mi'] + e['md'])/2 + V(0, -.10, .03)), fuente=lambda e: fuente((e['mi'] + e['md'])/2 + V(0, -.12, .03)), chaqueta=lambda e: AD.camiseta((e['mi'] + e['md'])/2 + V(0, -.05, .03), 1.15, mat('chaq', (1., .50, .01), .6)), zapa=lambda e: AD.zapatilla(e), rollo=lambda e: billetes(e['md'] + V(0, -.07, .05), 1.15), jamon=lambda e: jamon((e['mi'] + e['md'])/2 + V(0, -.12, .05), .95, 12), paraguas=lambda e: [])
+    m, p = 'jamon', 'corte'; R = rot(0, 0, g); X = [tubo([V(-.44, 0, .01), V(-.30, 0, .03), V(-.10, 0, .02), V(.12, 0, 0), V(.32, 0, 0), V(.50, 0, .02)], [.15, .185, .17, .105, .055, .050], 18) + (m,), caja((-.30, -.13, .07), (.19, .075, .115), p, 2.6, 18), caja((.585, 0, .02), (.075, .045, .050), 'negro', 2.6, 12)] + [(tubo([V(-.44 + .10*i, -.205, .05 + .07*sin(i*2.)), V(-.38 + .10*i, -.207, .10 + .05*sin(i))], [.008, .008], 5)) + ('lana',) for i in range(3)]; return [((P*k) @ R.T + V(*c), F, q) for P, F, q in X]
+LL = dict(plato=lambda e: plato((e['mi'] + e['md'])/2 + V(0, -.10, .03)), fuente=lambda e: fuente((e['mi'] + e['md'])/2 + V(0, -.12, .03)), chaqueta=lambda e: AD.camiseta((e['mi'] + e['md'])/2 + V(0, -.05, .03), 1.15, 'chaq'), zapa=lambda e: AD.zapatilla(e), rollo=lambda e: billetes(e['md'] + V(0, -.07, .05), 1.15), jamon=lambda e: jamon((e['mi'] + e['md'])/2 + V(0, -.12, .05), .95, 12), paraguas=lambda e: [])
 def lleva(mete, e): [mete(LL[x](e), np.eye(3), V(0, 0, 0)) for x in e['extra'] if x in LL]
 _madre, _abuela = VISTE['mujer'], VISTE['abuela']
 def v_madre(mete, e):       # delantal con peto encima del vestido

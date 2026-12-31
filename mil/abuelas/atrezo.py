@@ -21,17 +21,17 @@ def armario():       # abierto hacia -y; 2,3 de ancho y 2,6 de alto; con ropa de
     for i, x in enumerate((-.88, -.68, -.48, .52, .70, .88)): X += [caja((x, .1, 1.72), (.075, .26, .46), mat(f'ropa{i % 5}', C[i % 5], .8), 3., 16)]
     r = random.Random(3); X += [caja((r.uniform(-.8, .8), r.uniform(-.2, .3), .20 + .1*(i % 3)), (.28, .20, .10), mat(f'ropa{i % 5}', C[i % 5], .8), 2.4, 14) for i in range(9)]; return X
 def percha(): return [(tubo([V(0, 0, .10), V(.05, 0, .17), V(0, 0, .22)], [.014]*3, 6)) + ('gris',), (tubo([V(-.24, 0, -.03), V(0, 0, .10), V(.24, 0, -.03)], [.016]*3, 6)) + ('gris',)]
-def chaqueta(k=1.): m = mat('chaq', (1., .50, .01), .6); return AD.camiseta((0, 0, 0), k, m) + [(tubo([V(0, -.05*k, -.02*k), V(0, -.075*k, -.44*k)], [.012*k]*2, 6)) + ('lana',)]
+def chaqueta(k=1.): m = 'chaq'; return AD.camiseta((0, 0, 0), k, m) + [(tubo([V(0, -.05*k, -.02*k), V(0, -.075*k, -.44*k)], [.012*k]*2, 6)) + ('lana',)]
 def prendas(): return [[(P, F, mat(f'pr{i}', c, .8)) for P, F, m in AD.camiseta((0, 0, .2), 1.)] for i, c in enumerate(((.10, .30, .80), (.85, .10, .15), (.10, .55, .30), (.90, .88, .80)))]
 def monedero(): m = mat('monedero', (.55, .03, .08), .4, coat=.4); return [caja((0, 0, .11), (.17, .07, .13), m, 2.6, 18), caja((0, 0, -.015), (.145, .055, .03), 'negro', 2.4, 14), (tubo([V(-.16, 0, 0), V(-.10, -.06, -.01), V(.10, -.06, -.01), V(.16, 0, 0)], [.018]*4, 8)) + ('oro',), (tubo([V(-.16, 0, 0), V(-.10, .06, -.01), V(.10, .06, -.01), V(.16, 0, 0)], [.018]*4, 8)) + ('oro',)]       # boca abajo y abierto
 def polilla(f):       # alas = sin(f)
     m, m2 = mat('polilla', (.70, .60, .46), .8), mat('polilla2', (.46, .36, .24), .8); h = radians(50*sin(2*pi*f)); X = [bola((0, 0, 0), (.022, .055, .022), m2, 10), bola((-.018, -.055, .018), .014, 'blanco', 8), bola((.018, -.055, .018), .014, 'blanco', 8), bola((-.018, -.067, .018), .007, 'negro', 6), bola((.018, -.067, .018), .007, 'negro', 6)]
     for s in (-1, 1): X += [(tubo([V(s*.01, -.05, .02), V(s*.04, -.09, .06)], [.004, .003], 5)) + (m2,)]; P, F = elipsoide((.085, .070, .006), 2.4, 14); R = rot(0, 0, 0); P = P + V(s*.085, .01, 0); P = np.stack([P[:, 0]*cos(h), P[:, 1], np.abs(P[:, 0])*sin(h) + P[:, 2]], 1); X.append((P, F, m))
     return X
-def billete(): v = mat('billete', (.12, .50, .20), .6); return [caja((0, 0, 0), (.17, .085, .006), v, 10., 14), caja((0, 0, .002), (.05, .05, .007), mat('billete2', (.62, .85, .60), .6), 2., 12)]
+def billete(): v = 'billete'; return [caja((0, 0, 0), (.17, .085, .006), v, 10., 14), caja((0, 0, .002), (.05, .05, .007), mat('billete2', (.62, .85, .60), .6), 2., 12)]
 def cajon(): w = mat('madera', (.40, .17, .05), .5, coat=.3); return [caja((0, 0, .20), (.42, .34, .20), w, 10., 22)] + [caja((0, -.345, z), (.40, .012, .045), mat('fondo', (.16, .065, .02), .7), 8., 12) for z in (.10, .30)]
 def micro(e): c = e['md'] + V(0, -.02, .10); return [(tubo([c - V(0, 0, .10), c], [.022, .026], 8)) + ('negro',), bola(c + V(0, 0, .05), .050, 'gris', 12)]
-LL['micro'] = micro; LL['loncha'] = lambda e: [caja(e['md'] + V(0, -.03, .07), (.075, .012, .10), mat('corte', (.78, .10, .08), .4, coat=.4), 2.4, 12)]
+LL['micro'] = micro; LL['loncha'] = lambda e: [caja(e['md'] + V(0, -.03, .07), (.075, .012, .10), 'corte', 2.4, 12)]
 def platos(n, sem, sucio=True):       # torre de platos torcida
     r = random.Random(sem); X = []; x = y = 0.
     for i in range(n):

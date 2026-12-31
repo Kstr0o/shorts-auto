@@ -1,7 +1,7 @@
 # Corta cada frase de la toma elegida (montaje.py del episodio) y la coloca en la linea de tiempo: voz/voz.flac + voz/tiempos.json (frase, inicio, fin, palabras)
 import difflib, json, os, subprocess, sys, unicodedata, numpy as np, soundfile as sf
 AQ = os.path.dirname(os.path.abspath(__file__)); CASO = os.environ.get('MIL') or open(AQ + '/caso.txt').read().strip(); DC = f'{AQ}/{CASO}'; V = DC + '/voz/'; C = json.load(open(DC + '/guion.json', encoding='utf-8'))['frases']; sys.path.insert(0, DC); from montaje import *
-NUM = {'0': 'cero', '1': 'uno', '2': 'dos'}; norm = lambda s: ''.join(NUM.get(c, c) for c in unicodedata.normalize('NFD', s.lower()) if c.isalnum())
+NUM = {'0': 'cero', '1': 'uno', '2': 'dos', '3': 'tres'}; norm = lambda s: ''.join(NUM.get(c, c) for c in unicodedata.normalize('NFD', s.lower().replace('1000', 'mil').replace('000', 'mil')) if c.isalnum())
 lee = lambda t: (sf.read(V + t + '.flac', dtype='float32'), json.load(open(V + t + '.json', encoding='utf-8')))
 def busca(P, obj):       # las palabras de la toma que mas se parecen a la frase
     O = []
