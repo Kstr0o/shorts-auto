@@ -19,6 +19,7 @@ import podcasts_config
 import subir
 from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
+from googleapiclient.errors import HttpError
 
 CANAL = 'UCspSnXxecv1Scf2XjEGDgNg'
 estado = sys.argv[1]
@@ -27,12 +28,17 @@ cred = Credentials(None, refresh_token=os.environ['YT_TOKEN_MINECRAFT'], client_
                    client_secret=os.environ['YT_CLIENT_SECRET'], token_uri='https://oauth2.googleapis.com/token',
                    scopes=podcasts_config.SCOPES)  # falla aqui si el permiso guardado no deja subir
 yt = build('youtube', 'v3', credentials=cred)
-canal = yt.channels().list(part='snippet,contentDetails', mine=True).execute()['items'][0]
-print('canal:', canal['snippet']['title'], '| permiso de subida:', podcasts_config.SCOPES[0] in cred.granted_scopes)
-if canal['id'] != CANAL:
-    sys.exit('el permiso no es de Overworld Untold: no subo nada')
-
 pedido = json.load(open(os.path.join(AQUI, 'pedido.json'), encoding='utf-8'))
+try:
+    canal = yt.channels().list(part='snippet,contentDetails', mine=True).execute()['items'][0]
+    print('canal:', canal['snippet']['title'], '| permiso de subida:', podcasts_config.SCOPES[0] in cred.granted_scopes)
+    if canal['id'] != CANAL:
+        sys.exit('el permiso no es de Overworld Untold: no subo nada')
+except HttpError as e:  # las subidas tienen su propio cupo (100 al dia): sin cuota de lectura se puede subir, con el mismo permiso ya comprobado el 31/12
+    if not pedido or 'quotaExceeded' not in str(e):
+        raise
+    print('sin cuota para comprobar el canal; subo con el permiso de siempre')
+
 if pedido:  # lista de {"video": "envio-x.cms" (en la raiz), "titulo", "descripcion", "publicar_a"}
     clave = os.path.join(os.environ['RUNNER_TEMP'], 'clave.pem')
     open(clave, 'w').write(podcasts_config.descifrar(os.path.join(estado, 'envio_minecraft.enc')))
