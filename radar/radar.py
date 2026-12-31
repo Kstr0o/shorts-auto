@@ -6,9 +6,10 @@
   python3 radar/radar.py formatos <carpeta> <json>  cambia la lista de formatos vigilados (texto JSON) y rehace hoy.md
 
 Como funciona (medido el 30/12/2026 con 12 semanas y 202.000 Shorts, ver LEEME.md):
-1. Barrido: lo mas visto de los ultimos dias por categoria e idioma, sin palabras clave. Asi salen formatos que no buscabamos.
+1. Barrido, sin palabras clave: lo mas visto de los ultimos dias por categoria (busqueda) y la lista de lo mas popular de 30 paises.
+   La busqueda devuelve lo mundial aunque se le pida un idioma; lo que solo pega en un pais sale en la lista.
 2. De ahi se queda con los canales pequenos y nuevos y mira sus ultimos 50 Shorts. DESPEGA = 3 o mas Shorts de 1 M en 21 dias.
-   ACIERTA SOLO = ademas, 6 de cada 10 Shorts suyos pasan de 1 M: es el aviso mas temprano, antes de que nadie lo copie.
+   ACIERTA SOLO = ademas, 6 de sus 10 ultimos Shorts pasan de 1 M: es el aviso mas temprano, antes de que nadie lo copie.
 3. Formatos vigilados (<carpeta>/formatos.json): cuantos canales distintos tienen un Short de 1 M cada semana, y en que fase estan.
    Reconocer que dos titulos son el mismo formato lo hace Claude leyendo hoy.md; aqui solo se cuenta.
 4. Juegos que entran nuevos en lo mas jugado de Steam y Roblox, y titulares de Know Your Meme.
@@ -116,14 +117,14 @@ def fichas(ids):
     for r in HILOS.map(lambda x: api('channels', part='snippet,statistics', id=x, maxResults=50), trozos(ids)):
         for c in r['items']:
             s = c['snippet']
-            sal[c['id']] = {'n': s['title'], 'alta': s['publishedAt'][:10], 'pais': s.get('country'), 'hechos': int(c['statistics'].get('videoCount', 0)), 'subs': int(c['statistics'].get('subscriberCount', 0))}
+            sal[c['id']] = {'n': s['title'], 'alta': s['publishedAt'][:10], 'pais': s.get('country'), 'hechos': int(c['statistics'].get('videoCount', 0)), 'vistas': int(c['statistics'].get('viewCount', 0)), 'subs': int(c['statistics'].get('subscriberCount', 0))}
     return sal
 
 
-def cortos(canales):
-    """{id: [canal, fecha, vistas, titulo]} de los ultimos 50 Shorts de cada canal (lista UUSH)."""
+def cortos(canales, conocidos):
+    """{id: [canal, fecha, vistas, titulo]} de los ultimos 50 Shorts de cada canal (lista UUSH); 20 si ya se miro antes."""
     listas = HILOS.map(lambda c: [i['contentDetails']['videoId'] for i in
-                                  api('playlistItems', part='contentDetails', playlistId='UUSH' + c[2:], maxResults=50)['items']], canales)
+                                  api('playlistItems', part='contentDetails', playlistId='UUSH' + c[2:], maxResults=20 if c in conocidos else 50)['items']], canales)
     sal = {}
     for r in HILOS.map(lambda x: api('videos', part='snippet,statistics', id=x, maxResults=50), trozos(i for l in listas for i in l)):
         for v in r['items']:
@@ -146,9 +147,9 @@ def despegues(E):
         exitos = [x for x in vs if x[1] >= MILLON]
         nuevos = [x for x in exitos if (HOY - x[0]).days <= CFG['dias_despegue']]
         viejos = [x[1] for x in vs if (HOY - x[0]).days > CFG['dias_despegue'] + 7]
-        maduros = [x[1] >= MILLON for x in vs if 2 <= (HOY - x[0]).days <= 28]  # con menos de 2 dias aun no se sabe
+        maduros = [x[1] >= MILLON for x in sorted(vs) if (HOY - x[0]).days >= 2][-10:]  # con menos de 2 dias aun no se sabe
         if len(nuevos) >= 3 and (not viejos or statistics.median(viejos) < CFG['mediana_dormido']):
-            sal.append({'id': c, **f, 'exitos': len(nuevos), 'total': len(vs), 'aciertos': sum(maduros), 'maduros': len(maduros), 'vistas': sum(x[1] for x in nuevos), 'primero': min(x[0] for x in exitos).isoformat(),
+            sal.append({'id': c, **f, 'aciertos': sum(maduros), 'maduros': len(maduros), 'primero': min(x[0] for x in exitos).isoformat(),
                         'top': [(x[1], (re.sub(r'\s*#\S+', '', x[2]).strip() or x[2])[:90], x[3]) for x in sorted(nuevos, key=lambda x: -x[1])[:4]]})
     return sorted(sal, key=lambda d: d['primero'], reverse=True)
 
@@ -214,15 +215,21 @@ def informe(E, formatos, extra):
         l.append(f'- **{f["nombre"]}**: {f["fase"]}. {f["semanas"]}, {f["n"]} canales, {f["videos"]} Shorts. ' +
                  ' | '.join(f'{x[2] / 1e6:.1f}M {x[3][:60]} ({x[4]})' for x in f['top']))
     solos = [d for d in D if d['maduros'] >= 5 and d['aciertos'] >= CFG['acierto_solo'] * d['maduros']]
-    l += ['', f'## Aciertan casi siempre ({len(solos)}): mirar si alguien mas hace ese formato', '',
-          'canal (alta, pais, subs) | primer exito | Shorts de 1 M / Shorts de los ultimos 28 dias | sus mejores titulos', '']
-    l += [f'- {"NUEVO " if d in nuevos else ""}{d["n"][:30]} ({d["alta"]}, {d["pais"] or "?"}, {d["subs"] // 1000}K) | {d["primero"][5:]} | {d["aciertos"]}/{d["maduros"]} | ' +
-          ' | '.join(f'{v / 1e6:.1f}M {t} ({i})' for v, t, i in d['top']) for d in solos]
-    l += ['', f'## Canales que despegan y no habian salido antes ({len(nuevos)})', '',
-          'canal (alta, pais, subs) | primer exito | Shorts de 1 M en 21 dias / Shorts mirados | sus mejores titulos', '']
-    for d in nuevos[:CFG['max_lista']]:
-        l.append(f'- {d["n"][:30]} ({d["alta"]}, {d["pais"] or "?"}, {d["subs"] // 1000}K) | {d["primero"][5:]} | {d["exitos"]}/{d["total"]} | ' + ' | '.join(f'{v / 1e6:.1f}M {t} ({i})' for v, t, i in d['top']))
-        E['avisados'][d['id']] = HOY.isoformat()
+    for d in solos:
+        E['solos'].setdefault(d['id'], HOY.isoformat())
+    hoy = [d for d in solos if E['solos'][d['id']] == HOY.isoformat()]
+    fila = lambda d, n: (f'- {d["n"][:30]} ({d["alta"]}, {d["pais"] or "?"}, {d["subs"] // 1000}K) | {d["primero"][5:]} | {d["aciertos"]}/{d["maduros"]} | ' +
+                         ' | '.join(f'{v / 1e6:.1f}M {t} ({i})' for v, t, i in d['top'][:n]))
+    l += ['', f'## Aciertan casi siempre, nuevos hoy ({len(hoy)}): mirar si alguien mas hace ese formato', '',
+          'canal (alta, pais, subs) | primer exito | Shorts de 1 M / ultimos 10 Shorts con 2 dias o mas | sus mejores titulos', '']
+    l += [fila(d, 4) for d in hoy]
+    l += ['', f'## Aciertan casi siempre, ya vistos otros dias ({len(solos) - len(hoy)})', '']
+    l += [fila(d, 1) for d in solos if d not in hoy]
+    nuevos = sorted((d for d in nuevos if d not in solos), key=lambda d: -d['aciertos'] / max(d['maduros'], 1))
+    l += ['', f'## Despegan y no habian salido antes ({len(nuevos)}, los {CFG["max_lista"]} que mas aciertan)', '']
+    l += [fila(d, 2) for d in nuevos[:CFG['max_lista']]]
+    for d in D:
+        E['avisados'].setdefault(d['id'], HOY.isoformat())
     return '\n'.join(l + ['', '## Juegos y memes', ''] + extra) + '\n'
 
 
@@ -231,7 +238,7 @@ def informe(E, formatos, extra):
 def cargar(carpeta):
     r = os.path.join(carpeta, 'estado.json.gz')
     E = json.load(gzip.open(r, 'rt', encoding='utf-8')) if os.path.exists(r) else {}
-    return {'canales': {}, 'videos': {}, 'avisados': {}, **E}
+    return {'canales': {}, 'videos': {}, 'avisados': {}, 'solos': {}, **E}
 
 
 def leer_formatos(carpeta):
@@ -250,9 +257,9 @@ def barrer(carpeta):
     E = cargar(carpeta)
     vistos, lista = barrido(), populares()
     F = fichas(vistos + lista + list(E['canales']))
-    # de la lista por paises, solo canales jovenes: son miles y mirar cada uno cuesta 2 unidades
+    # de la lista por paises, solo canales jovenes que ya puedan tener 3 Shorts de 1 M: son miles y mirar cada uno cuesta 2 unidades
     joven = (HOY - dt.timedelta(days=CFG['dias_joven'])).isoformat()
-    vistos += [c for c in lista if c in F and (F[c]['alta'] >= joven or F[c]['hechos'] <= CFG['videos_joven'])]
+    vistos += [c for c in lista if c in F and F[c]['vistas'] >= 3 * MILLON and (F[c]['alta'] >= joven or F[c]['hechos'] <= CFG['videos_joven'])]
     # pequenos; los conocidos se siguen mirando 60 dias desde su ultimo exito, primero los que lo tienen mas reciente
     ultimo = collections.defaultdict(str)
     for c, f, v, t in E['videos'].values():
@@ -260,10 +267,11 @@ def barrer(carpeta):
             ultimo[c] = max(ultimo[c], f)
     vivos = sorted((c for c in E['canales'] if ultimo[c] >= (HOY - dt.timedelta(days=60)).isoformat()), key=ultimo.get, reverse=True)
     print('de la busqueda y las listas:', len(set(vistos)), '| conocidos:', len(vivos))
-    mirar = [c for c in dict.fromkeys(vistos + vivos) if c in F and F[c]['subs'] <= CFG['max_subs']][:CFG['max_canales']]
+    mirar = [c for c in dict.fromkeys([d['id'] for d in despegues(E)] + vistos + vivos) if c in F and F[c]['subs'] <= CFG['max_subs']][:CFG['max_canales']]
+    nuevos = cortos(mirar, set(E['canales']))
     E['canales'] = {c: F[c] for c in mirar}
     limite = (HOY - dt.timedelta(days=90)).isoformat()
-    E['videos'] = {i: v for i, v in {**E['videos'], **cortos(mirar)}.items() if v[1] >= limite and v[0] in E['canales']}
+    E['videos'] = {i: v for i, v in {**E['videos'], **nuevos}.items() if v[1] >= limite and v[0] in E['canales']}
     E['extra'] = juegos(E)
     guardar(carpeta, E, informe(E, leer_formatos(carpeta), E['extra']))
 
