@@ -46,7 +46,7 @@ class Noche(casa.Casa):
             for l, n, p in ((E.ant, 'torch', {}), (E.apa, 'redstone_torch', dict(lit='false'))): o = bloque('%s%d' % (n, k), {(0, 0, 0): (n, p)}, None, (x - .5, y - .5, .07)); l.append(o); E.grupos['%s%d' % ('ant' if l is E.ant else 'apa', k)] = o
             E.lan.append(mundo.luz('lan%d' % k, 'POINT', 0, (1, 1, 1), .08)); E.lan[k].location = (x, y, .84)
         E.techo = [mundo.luz('techo%d' % k, 'POINT', 0, (1, 1, 1), .25) for k in (0, 1)]; E.techo[0].location = (-3.2, 1.6, 3.4); E.techo[1].location = (-5.8, -.6, 3.4); E.puntos += E.lan + E.techo
-        E.hu = [fx.Polvo('hu%d' % k, 9, np.zeros((9, 3)), np.random.default_rng(k).normal(0, .10, (9, 3)) + (0, 0, .35), .24, 1.1, (170, 170, 180), 6 + k, .6, 0, None, .35) for k in range(4)]
+        E.hu = [fx.Polvo('hu%d' % k, 9, np.zeros((9, 3)), np.random.default_rng(k).normal(0, .10, (9, 3)) + (0, 0, .35), .24, 1.1, (170, 170, 180), 6 + k, .6, .35, None, .35) for k in range(4)]
         # los dos ventanales: marco claro, brillos en las esquinas y el cristal, que solo refleja
         ma = mc.liso('marco', (206, 230, 236), .35); cr = bpy.data.materials.new('cristal'); cr.use_nodes = True; n = mc.N(cr.node_tree); n('ShaderNodeOutputMaterial', {0: n('ShaderNodeMixShader', {0: .07, 1: n('ShaderNodeBsdfTransparent').outputs[0], 2: n('ShaderNodeBsdfGlossy', {'Roughness': .06}).outputs[0]}).outputs[0]})
         def cajas(nombre, L, mat):
@@ -70,7 +70,7 @@ class Noche(casa.Casa):
             for co in range(-3 - fi // 2, 4 + fi // 2):
                 if fi == 0 and co == 0: continue
                 c = copia(E.h, 'f%d_%d' % (fi, co)); c.parent = E.filas; c.location = (-1.7 * fi - r.uniform(0, .25), 1.15 * co + (.55 if fi % 2 else 0) + r.uniform(-.08, .08), r.uniform(-.05, .05)); c.rotation_euler.z = rad(r.uniform(-7, 7))
-                if fi < 3: v = VERS[(k * 7) % len(VERS)]; k += 1; o = E.placa(v, 'n%d' % k, .026); o.parent = E.filas; o.location = Vector(c.location) + Vector((0, 0, 2.22))
+                if fi < 3: v = VERS[(k * 7) % len(VERS)]; k += 1; o = E.placa(v, 'n%d' % k, .026); o.parent = E.filas; o.location = Vector(c.location) + Vector((0, 0, 2.22)); E.nomb.append(o)
         E.tu = E.placa('You', 'tu', .034, (255, 255, 85)); E.grupos['tu'] = E.tu
         for l in E.areas + E.puntos: l.visible_glossy = False          # que no se vean las lamparas reflejadas en el cristal
         E.sueltos += [E.cu] + [h.s for h in E.hu]

@@ -34,7 +34,7 @@ def m01(E, t, d):
     _uno(E, t); s, h = E.s, E.h; g = golpea(h, t, .0, .30, .62, .92, 1.25, 1.55); h.cara(boca=.5 + .4 * math.sin(t * 9), susto=.35)
     a = en(t, .16, .40); s.pose(cab=(me(6, -2, a), 14 * en(t, .85, 1.2), 0), tor=(4 - 4 * a, 0), **SENT); s.cara(susto=.95 * a, boca=.35 * a, mira=.95 * en(t, .5, .75), parp=parpadeo(t, .12))
     foco(E.k1, (-3.3, .7, 2.3), (-1.8, 1.9, 1.25), 30, CALIDO, .7); foco(E.k2, (.9, .5, 2.9), (.0, 2., 1.85), 70, (176, 200, 255), .6); foco(E.k3, (-1.0, 3.2, 2.7), (-.2, 2., 1.8), 14, (220, 232, 255), .5); k = temblor(t, .03 * g); q = t / d
-    E.mira(Vector((me(-3.30, -3.12, sal(q)), me(1.96, 2.0, q), me(1.52, 1.56, q))) + k, Vector((-.2, me(2.0, 1.98, q), me(1.56, 1.60, q))) + k, me(23, 26, su(q)), me(-4, 1, q))
+    E.mira(Vector((me(-3.30, -3.12, sal(q)), me(1.96, 2.0, q), me(1.52, 1.56, q))) + k, Vector((-.2, me(2.0, 1.98, q), me(1.20, 1.24, q))) + k, me(23, 26, su(q)), me(-4, 1, q))
 
 
 def p02(E): E.base('noche', CASA + CIELO, ('h',))
@@ -55,8 +55,8 @@ def p04(E): E.base('nada', ('lista', 'estrellas'), ('h',))
 def m04(E, t, d):
     """La lista de cambios pasa a toda velocidad, version a version, y se para en la ultima; detras se abren sus ojos."""
     n = len(noche.VERS); T = E.T[3]; i0 = E.ini['p04']; c = (T[1] - i0) * .56; u = sal(t / c); pos = me(1.0, n - 1, u); fin = en(t, c * .80, c); g = golpe(t, c, .3)
-    for k, o in enumerate(E.ren): o.location = (1.5, 0, 1.30 + (pos - k) * .36); e = 1 + .10 * g if k == n - 1 else 1 - fin; o.scale = (max(.001, e),) * 3; o.hide_render = e < .01
-    h = E.h; r = en(t, c, c + .30); h.en(.95, 0, me(-.05, .10, r), 0); h.pose(cab=(me(16, 2, r), 0), braI=(4, 4), braD=(4, 4)); h.cara(); h.ver(t > c * .8); E.ojosb(h, 1, 6. * r + .02); foco(E.k1, (3.0, -1.6, 3.0), (1, 0, 1.6), 40 * r, FRIO, .7); foco(E.k2, (-.6, 1.6, 2.8), (1, 0, 1.6), 70 * r, FRIO, .7)
+    for k, o in enumerate(E.ren): u_ = k == n - 1; o.location = (1.5, 0, 1.30 + (pos - k) * .36 + (0 if u_ else 2.2 * fin * fin)); o.scale = (.94 + (.08 * g if u_ else 0),) * 3; [setattr(x, 'hide_render', not u_ and fin > .97) for x in o.children]
+    h = E.h; r = en(t, c, c + .30); z = su((t - c - .35) / max(.3, d - c - .35)); h.en(me(.95, 2.15, z), 0, me(-.05, .10, r), 0); h.pose(cab=(me(16, 2, r) - 4 * z, 0, 9 * z), braI=(4, 4), braD=(4, 4)); h.cara(); h.ver(t > c * .8); E.ojosb(h, 1, 6. * r + .02); foco(E.k1, (3.9, -1.7, 3.0), (1.6, 0, 1.6), 60 * r, BLANCO, .7); foco(E.k2, (-.6, 1.6, 2.8), (1, 0, 1.6), 70 * r, FRIO, .7)
     q = t / d; E.mira(Vector((me(3.95, 3.80, q), me(.10, 0, q), me(1.44, 1.52, q))) + temblor(t, .03 * g), (0, 0, me(1.62, 1.56, q)), 24, me(4, 0, q))
 
 
@@ -73,14 +73,14 @@ def m06(E, t, d):
     T = E.T[5]; f = lambda q: me(T[0], T[1], q) - E.ini['p06']; b = [f(.18), f(.46), f(.66), f(.90)]; on = [t < q for q in b]; E.antorchas(t, on, 1.1); s = E.s; s.en(-1.85, .55, 0, 180); k = sum(en(t, q, q + .14) for q in b[:3]); s.pose(tor=(-5 * k / 3, 0), cab=(me(8, 14, k / 3), me(-8, 8, k / 3)), braI=(10 + 14 * k, 6), braD=(10 + 14 * k, 6)); s.cara(susto=.4 + .2 * k, boca=.15 * k)
     h = E.h; h.ver(t < b[1]); h.en(-.02, 1.62, .1, 180); h.cara()
     for j, (x, y) in enumerate(noche.ANT): E.hu[j].s.o.location = (x, y, .75); E.hu[j].en(E.cam, t - b[j])
-    foco(E.k2, (-1.2, 3.4, 2.9), (-3, 1, 0), 26, FRIO, .5); foco(E.k1, (-4.2, -1.8, 2.9), (-1.9, .55, 1.4), 22, FRIO, .8); ambiente(E, 'noche', 'dentro', en(t, b[2], b[3])); q = t / d; E.mira((me(-6.75, -6.1, q), me(.42, .60, q), me(.98, 1.16, q)), (-1.85, me(.72, .62, q), me(1.18, 1.24, q)), me(25, 29, q), me(-4, 3, q))
+    foco(E.k2, (-1.2, 3.4, 2.9), (-3, 1, 0), 26, FRIO, .5); foco(E.k1, (-4.2, -1.8, 2.9), (-1.9, .55, 1.4), 22, FRIO, .8); ambiente(E, 'noche', 'dentro', en(t, b[2], b[3])); foco(E.k3, (-3.6, 3.2, 3.2), (-1.85, .55, 1.5), 60 * en(t, b[3], b[3] + .08), FRIO, .7); q = t / d; E.mira((me(-6.75, -6.1, q), me(.42, .60, q), me(.98, 1.16, q)), (-1.85, me(.72, .62, q), me(1.18, 1.24, q)), me(25, 29, q), me(-4, 3, q))
 
 
 def p07(E): E.base('dentro', CASA + PU + CIELO, ('s', 'h'))
 def m07(E, t, d):
     """El mismo encuadre del principio, pero a oscuras y con el dentro."""
     s, h = E.s, E.h; s.en(-3.0, .52, -.42, 180); a = en(t, .04, .12); z = sal(t / d); h.en(me(-1.55, -2.15, z), .74, me(.10, .16, z), 180); h.pose(cab=(me(12, 4, z), 0), braI=(me(4, 40, z), 10), braD=(4, 8)); h.cara(); E.ojosb(h, 1, 6.5 * a); s.pose(cab=(0, 16 * en(t, .35, .6)), braI=(10, 4), braD=(10, 4)); s.cara(susto=1, boca=.4, mira=.95 * en(t, .15, .35))
-    foco(E.k1, (-4.6, -.8, 2.2), (-3.1, .5, 1.3), 24, BLANCO, .7); foco(E.k2, (-1.0, -1.4, 2.9), (-2.0, .7, 1.8), 60, FRIO, .6); foco(E.k3, (-2.6, 2.9, 2.8), (-2.6, .6, 1.6), 50, (120, 156, 255), .6); q = t / d; E.mira((me(-4.75, -4.55, q), .56, 1.52), (-1.8, .62, me(1.58, 1.62, q)), me(23, 26, q), me(-3, 2, q))
+    foco(E.k1, (-4.6, -.8, 2.2), (-3.1, .5, 1.3), 24, BLANCO, .7); foco(E.k2, (-1.0, -1.4, 2.9), (-2.0, .7, 1.8), 60, FRIO, .6); foco(E.k3, (-2.6, 2.9, 2.8), (-2.6, .6, 1.6), 50, (120, 156, 255), .6); q = t / d; E.mira((me(-4.75, -4.55, q), .56, 1.52), (-1.8, .62, me(1.28, 1.32, q)), me(23, 26, q), me(-3, 2, q))
 
 
 def p08(E): E.base('dentro', CASA + PU + CIELO, ('h',))
@@ -107,20 +107,22 @@ def m10(E, t, d):
 def p11(E): E.base('nada', ('estrellas',), ('s',))
 def m11(E, t, d):
     """Tu cara, muy cerca: los ojos se te quedan en blanco."""
-    s = E.s; f = E.T[9][1] - E.ini['p11']; k = en(t, max(.05, f - .42), f - .08); s.en(0, 0, .05 * math.sin(t * 2), 0); s.pose(cab=(me(-4, 5, k), me(6, 0, k), 4 * math.sin(t * 1.5)), braI=(20, 40), braD=(20, 40)); s.cara(susto=me(1., .1, k), boca=.3 * (1 - k)); E.ojosb(s, k, 6.)
+    s = E.s; k = en(t, d * .20, d * .60); s.en(0, 0, .05 * math.sin(t * 2), 0); s.pose(cab=(me(-4, 5, k), me(6, 0, k), 4 * math.sin(t * 1.5)), braI=(20, 40), braD=(20, 40)); s.cara(susto=me(1., .1, k), boca=.3 * (1 - k)); E.ojosb(s, k, 6.)
     foco(E.k1, (1.8, -1.7, 2.5), (0, 0, 1.7), me(36, 30, k), mz((255, 234, 212), FRIO, k), .8); foco(E.k2, (-1.2, 1.5, 2.5), (0, 0, 1.7), 60, (110, 146, 255), .8); q = t / d; E.mira((me(2.15, 1.55, su(q)), me(.16, 0, q), 1.72), (0, 0, me(1.70, 1.70, q)), 27, me(4, 0, q))
 
 
 def p12(E): E.base('nada', ('filas', 'estrellas'), ('s',))
 def m12(E, t, d):
     """La camara se aleja: no eres el unico. Filas y filas, cada uno con la version en la que lo borraron."""
-    s = E.s; E.ojosb(s, 1); s.en(0, 0, 0, 0); s.pose(braI=(4, 4), braD=(4, 4), cab=(5, 0)); s.cara(); q = sal(t / d); foco(E.k1, (6.5, -4.5, 7.5), (-3, 0, 1), 1500, (190, 210, 255), 3.); foco(E.k2, (-12, 6, 9), (-5, 0, 1), 2600, (96, 136, 255), 4.); foco(E.k3, (2.4, 1.6, 2.6), (0, 0, 1.6), 40, BLANCO, .8)
+    for o in E.nomb: o.scale = (1, 1, 1)
+    s = E.s; E.ojosb(s, 1); s.en(0, 0, 0, 0); s.pose(braI=(4, 4), braD=(4, 4), cab=(5, 0)); s.cara(); q = 1 - (1 - t / d) ** 2; foco(E.k1, (6.5, -4.5, 7.5), (-3, 0, 1), 1500, (190, 210, 255), 3.); foco(E.k2, (-12, 6, 9), (-5, 0, 1), 2600, (96, 136, 255), 4.); foco(E.k3, (2.4, 1.6, 2.6), (0, 0, 1.6), 40, BLANCO, .8)
     E.mira((me(1.7, 6.6, q), me(0, .5, q), me(1.74, 5.6, q)), (me(0, -3.4, q), 0, me(1.72, 1.0, q)), me(27, 25, q), me(0, -4, q))
 
 
 def p13(E): E.base('nada', ('filas', 'estrellas', 'tu'), ('s',))
 def m13(E, t, d):
     """Y el nuevo, con su cartel, eres tu."""
+    for o in E.nomb: o.scale = (.001 if abs(o.location.y) < .9 or o.location.x < -1 else 1,) * 3          # sin numeros detras del cartel
     s = E.s; E.ojosb(s, 1); k = en(t, d * .30, d * .30 + .16); s.en(0, 0, 0, 0); s.pose(braI=(4, 4), braD=(4, 4), cab=(me(12, -2, en(t, .1, .5)), 0)); s.cara(); E.tu.location = (0, 0, 2.24); E.tu.scale = (max(.001, k * (1 + .5 * golpe(t, d * .30 + .1, .2))),) * 3; foco(E.k1, (3.2, -2.6, 3.4), (0, 0, 1.5), 150, BLANCO, 1.2); foco(E.k2, (-6, 4, 6), (-2, 0, 1), 700, (96, 136, 255), 3.); foco(E.k3, (3.5, 2.5, 4.0), (-2, .5, 1.4), 200, (150, 180, 255), 2.)
     q = t / d; E.mira((me(3.6, 2.9, su(q)), me(-.6, -.2, q), me(1.72, 1.86, q)), (0, me(.05, 0, q), me(1.70, 1.76, q)), 24, me(4, -1, q))
 
@@ -135,8 +137,8 @@ def m14(E, t, d):
 def p15(E): E.base('noche', CASA + CIELO, ('s', 'h'))
 def m15(E, t, d):
     """Por encima de tu hombro blanco: dentro hay alguien de espaldas, tranquilo. Corres, levantas la mano, y al tocar el cristal vuelve a empezar."""
-    _uno(E, t); s, h = E.s, E.h; k = sal(t / (d * .72)); h.en(me(2.6, -.02, k), me(1.75, 2.02, k), .16 * k, 180); r = en(t, d * .30, d * .74); f = en(t, d - .13, d); w = math.sin(t * 15) * (1 - k); h.pose(braI=(me(20, 150, r) - 30 * f + 40 * w, 16), braD=(me(20, 150, r) - 40 * w, 16), musI=(-46 * w, 2), musD=(46 * w, 2), tor=(10 * (1 - k) + 5, 0), cab=(-4, 0)); h.cara(boca=.8, susto=.5); s.pose(cab=(6, 4 * math.sin(t * 2)), tor=(4, 0), **SENT)
-    E.lampara(1.5); foco(E.k1, (-3.2, .8, 2.7), (-1.6, 1.9, 1.3), 30, CALIDO, .7); foco(E.k2, (2.9, -.4, 3.0), (h.raiz.location.x, 1.9, 1.6), 90, FRIO, .9); foco(E.k3, (-1.4, 3.2, 2.4), (.4, 1.9, 1.7), 30, CALIDO, .6); q = su(t / d); E.mira((me(4.4, 1.75, q), me(1.45, .62, q), me(1.85, 2.10, q)), (-1.6, me(1.95, 2.12, q), me(1.62, 1.42, q)), me(24, 26, q), me(3, -2, q)); E.astro(E.luna, 176, 28)
+    _uno(E, t); s, h = E.s, E.h; k = sal(t / (d * .72)); h.en(me(2.6, -.02, k), me(1.75, 2.02, k), .16 * k, 180); r = en(t, d * .30, d * .74); f = en(t, d - .13, d); w = math.sin(t * 15) * (1 - k); h.pose(braD=(me(20, 150, r) - 40 * f - 40 * w, 16), braI=(me(20, 46, en(t, d - .30, d)) + 40 * w, 8), musI=(-46 * w, 2), musD=(46 * w, 2), tor=(10 * (1 - k) + 5, 0), cab=(-4, 0)); h.cara(boca=.8, susto=.5); s.pose(cab=(6, 4 * math.sin(t * 2)), tor=(4, 0), **SENT)
+    E.lampara(1.5); foco(E.k1, (-3.2, .8, 2.7), (-1.6, 1.9, 1.3), 30, CALIDO, .7); foco(E.k2, (2.9, -.4, 3.0), (h.raiz.location.x, 1.9, 1.6), 90, FRIO, .9); foco(E.k3, (-1.4, 3.2, 2.4), (.4, 1.9, 1.7), 30, CALIDO, .6); foco(E.k4, (-.8, 1.1, 2.7), (-1.65, 1.92, 1.35), 26, (255, 240, 220), .4); q = su(t / d); E.mira((me(4.4, 1.75, q), me(1.45, .55, q), me(1.85, 2.24, q)), (-1.6, me(1.95, 1.98, q), me(1.62, 1.36, q)), me(24, 26, q), me(3, -2, q)); E.astro(E.luna, 176, 28)
 
 
 PLANOS = {'p%02d' % (k + 1): (globals()['p%02d' % (k + 1)], globals()['m%02d' % (k + 1)]) for k in range(len(ENTRA))}
