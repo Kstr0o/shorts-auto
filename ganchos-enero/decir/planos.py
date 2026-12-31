@@ -214,7 +214,7 @@ def m20(E, t, d):
     """Levantas el cartel. El fuego se queda a un palmo; del cielo cae un gato, y otro, y vuelta a empezar."""
     s = E.s; k = en(t, 0, .22); E.cremallera(1, 10); E.escribe(3); G = d * .58; v = en(t, G - .1, G + .15); s.en(-.10, 0, 0, 0); r = golpe(t, G, .25); s.pose(braI=(me(70, 148, k) - 10 * r, -8), braD=(me(70, 148, k) - 10 * r, -8), antI=8, antD=8, tor=(-3, 0), cab=(me(6, -4, k), 0)); s.cara(susto=.9, pena=me(1, .2, v), parp=parpadeo(t, G + .3)); p = _lleva(E, s, .36); E.car.rotation_euler = (0, 0, rad(2 * math.sin(t * 11) * (1 - v))); z = E.car.location.z + .92
     _posa(E, t, -4, -4.7, 1.0, cue=(-34, -22, 16, 30, 24), jaw=me(56, 12, v), cab=-8 + 14 * v); bpy.context.view_layer.update(); b = E.d.boca.matrix_world.translation; f = 1 - v; E.fuego(t, b, (1, 0, -.35), 1.8, f, .7, .62); bombilla(E.b1, b + Vector((.7, 0, 0)), 560 * f * llama(t), NAR)
-    E.cae(0, t, p.x, 0, G, 0, h=z, v=6.); [E.cae(i, t, x, y, G + tl, g, v=6.) for i, (x, y, tl, g) in enumerate(((.8, .85, .18, 30), (.7, -.9, .34, -40), (-1.0, 1.2, .26, 0), (-1.2, -1.1, .12, 20), (-2.4, .8, .4, 0), (-2.6, -.9, .3, 0), (1.2, .2, .62, 0)), 1)]
+    E.cae(0, t, p.x, 0, G, 0, h=z, v=6.); [E.cae(i, t, x, y, G + tl, g, v=6.) for i, (x, y, tl, g) in enumerate(((.4, 1.30, .18, 30), (.4, -1.35, .34, -40), (-1.0, 1.2, .26, 0), (-1.2, -1.1, .12, 20), (-2.4, .8, .4, 0), (-2.6, -.9, .3, 0), (1.4, -.85, .62, 0)), 1)]
     quieto(E.b, -1.5, 1.45, -30, t, 0, **TAPA); E.b.cara(susto=1); quieto(E.c, -1.6, -1.5, 30, t, 1, **TAPA); E.c.cara(susto=1)
     luz3(E, (0, 0), 1.25); foco(E.k4, (2.6, -.6, 2.6), (0, 0, 2.2), 90, CAL, 1.); q = su(t / d); E.mira(Vector((me(3.9, 4.4, q), me(-.5, -.8, q), me(1.35, 1.15, q))) + temblor(t, .01), (0, .10, me(1.95, 2.05, q)), 23, me(2, -3, q))
 
