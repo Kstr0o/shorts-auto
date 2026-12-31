@@ -38,5 +38,5 @@ pasos_('p19', .04, d['p19'], -10, .35, 1.); arrastre('p19', 0, d['p19'], -12); k
 soplo('p20', 0, d['p20'], 700, 180, -11); [ev('p20', t, 'step_gravel1', -14, 1.4, 0, .1) for t in np.arange(.05, d['p20'] * .8, .17)]; nota('p20', d['p20'] * .7, -5, -11)
 ojo('p21', d['p21'] * .20, -8); late('p21', d['p21'] * .1, -8); despega('p21', d['p21'] * .42, d['p21'] * .58, -7)
 
-# musica: el golpe fuerte de la cancion cae cuando sales corriendo (p14); SUBE = segundo de la cancion en que entra fuerte
-SUBE = 0.; musica(0, TOT, max(0, SUBE - P['p14'][0]), 0, .02, .05)
+# musica: "Danse Macabre" entra fuerte en el segundo 22,75; se empieza ahi para que se oiga desde el primer fotograma (antes va casi en silencio)
+musica(0, TOT, 22.6, 0, .02, .05)
