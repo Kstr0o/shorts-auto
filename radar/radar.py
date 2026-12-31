@@ -18,6 +18,7 @@ import collections
 import datetime as dt
 import gzip
 import html
+import itertools
 import json
 import os
 import re
@@ -94,12 +95,28 @@ def barrido():
     return canales
 
 
+def populares():
+    """Ids de canal con un Short de medio millon o mas en la lista de lo mas popular de cada pais.
+
+    No gasta busquedas y es local de verdad: la busqueda devuelve lo mas visto del mundo aunque se le pida aleman."""
+    def lista(pc):
+        sal, p = [], {'part': 'snippet,statistics,contentDetails', 'chart': 'mostPopular', 'regionCode': pc[0], 'videoCategoryId': pc[1], 'maxResults': 50}
+        while True:
+            r = api('videos', **p)
+            sal += [v['snippet']['channelId'] for v in r['items']
+                    if segundos(v['contentDetails'].get('duration')) <= 181 and int(v['statistics'].get('viewCount', 0)) >= MILLON / 2]
+            if not r.get('nextPageToken'):
+                return sal
+            p['pageToken'] = r['nextPageToken']
+    return [c for l in HILOS.map(lista, itertools.product(CFG['paises'], CFG['categorias_lista'])) for c in l]
+
+
 def fichas(ids):
     sal = {}
     for r in HILOS.map(lambda x: api('channels', part='snippet,statistics', id=x, maxResults=50), trozos(ids)):
         for c in r['items']:
             s = c['snippet']
-            sal[c['id']] = {'n': s['title'], 'alta': s['publishedAt'][:10], 'pais': s.get('country'), 'subs': int(c['statistics'].get('subscriberCount', 0))}
+            sal[c['id']] = {'n': s['title'], 'alta': s['publishedAt'][:10], 'pais': s.get('country'), 'hechos': int(c['statistics'].get('videoCount', 0)), 'subs': int(c['statistics'].get('subscriberCount', 0))}
     return sal
 
 
@@ -231,14 +248,18 @@ def guardar(carpeta, E, md):
 
 def barrer(carpeta):
     E = cargar(carpeta)
-    vistos = barrido()
-    F = fichas(vistos + list(E['canales']))
-    # pequenos; los conocidos se siguen mirando 60 dias desde su ultimo exito
+    vistos, lista = barrido(), populares()
+    F = fichas(vistos + lista + list(E['canales']))
+    # de la lista por paises, solo canales jovenes: son miles y mirar cada uno cuesta 2 unidades
+    joven = (HOY - dt.timedelta(days=CFG['dias_joven'])).isoformat()
+    vistos += [c for c in lista if c in F and (F[c]['alta'] >= joven or F[c]['hechos'] <= CFG['videos_joven'])]
+    # pequenos; los conocidos se siguen mirando 60 dias desde su ultimo exito, primero los que lo tienen mas reciente
     ultimo = collections.defaultdict(str)
     for c, f, v, t in E['videos'].values():
         if v >= MILLON:
             ultimo[c] = max(ultimo[c], f)
-    vivos = [c for c in E['canales'] if ultimo[c] >= (HOY - dt.timedelta(days=60)).isoformat()]
+    vivos = sorted((c for c in E['canales'] if ultimo[c] >= (HOY - dt.timedelta(days=60)).isoformat()), key=ultimo.get, reverse=True)
+    print('de la busqueda y las listas:', len(set(vistos)), '| conocidos:', len(vivos))
     mirar = [c for c in dict.fromkeys(vistos + vivos) if c in F and F[c]['subs'] <= CFG['max_subs']][:CFG['max_canales']]
     E['canales'] = {c: F[c] for c in mirar}
     limite = (HOY - dt.timedelta(days=90)).isoformat()

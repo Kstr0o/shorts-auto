@@ -12,12 +12,16 @@
   {"idioma": "fr", "region": "FR", "q": "animation", "paginas": 1},
   {"idioma": "ja", "region": "JP", "q": "アニメーション", "paginas": 1}
  ],
+ "paises": ["US", "GB", "CA", "AU", "DE", "FR", "IT", "ES", "MX", "AR", "CO", "BR", "PT", "IN", "PK", "ID", "PH", "VN", "TH", "JP", "KR", "TR", "PL", "NL", "SE", "RO", "SA", "EG", "ZA", "RU"],
+ "categorias_lista": ["1", "15", "23", "24", "26", "28"],
+ "dias_joven": 120,
+ "videos_joven": 100,
  "vistas_exito": 1000000,
  "dias_despegue": 21,
  "mediana_dormido": 100000,
  "acierto_solo": 0.6,
  "max_subs": 500000,
- "max_canales": 1500,
+ "max_canales": 2200,
  "canales_lleno": 15,
  "max_lista": 80
 }
