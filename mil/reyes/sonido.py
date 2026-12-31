@@ -1,4 +1,4 @@
-# Musica y efectos de los Papas Noel contra los Reyes Magos. Deja voz/mezcla.wav
+# Musica y efectos de los Papas Noel contra los Reyes Magos. Deja voz/mezcla.flac
 import os, sys; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); from sintes import *; from sintes import _
 G = lambda q, g, L=('00', '01', '10', '11', '20', '21'): [n for n in (f'guion_{q}_g{g}_{k}' for k in L) if os.path.exists(V + n + '.flac')]
 PN, RY, AB = G('papanoel', 0), G('rey', 0), G('abuela', 0); PN_a, RY_a = G('papanoel', 1), G('rey', 1); JO, RY_f, AB_f = G('papanoel', 2), G('rey', 2), G('abuela', 2)

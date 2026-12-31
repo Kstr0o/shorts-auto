@@ -1,5 +1,5 @@
 # Que toma de voz va en cada frase, los silencios y lo que dice el marcador en cada momento
-TOMA = dict(narrador='guion_narrador_202', hombre='guion_hombre_001', mujer='guion_mujer_001'); VEL = dict(narrador=1.06, hombre=1.0, mujer=1.0)
+TOMA = dict(narrador='guion_narrador_000', hombre='guion_hombre_010', mujer='guion_mujer_101'); VEL = dict(narrador=1.06, hombre=1.0, mujer=1.0)
 HUECO = [.06, .10, .30, .10, .50, .30, .25, .70, .35, .75, .75, .45, .70, .30, .45, .70, .55, .60, .75, .50, 1.55, .85]       # silencio antes de cada frase: los largos son para el chiste
 SUELTA = {}       # frase -> otra toma
 VEL_F = {}       # frase -> otra velocidad

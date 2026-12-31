@@ -30,7 +30,7 @@ def rotula(im, t):
     return im
 if __name__ == '__main__':
     fps = 24; L = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', ent, '-vf', f'fps={fps},scale={w}:{h}:flags=lanczos,hflip,eq=saturation=1.35:contrast=1.06', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE)
-    E = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{w}x{h}', '-r', str(fps), '-i', '-', '-i', V + 'mezcla.wav', '-af', 'pan=stereo|c0=c1|c1=c0,loudnorm=I=-14:TP=-1.2:LRA=9,aresample=48000', '-c:v', 'libx264', '-crf', '19', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', '-shortest', sal], stdin=subprocess.PIPE)
+    E = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{w}x{h}', '-r', str(fps), '-i', '-', '-i', V + 'mezcla.flac', '-af', 'pan=stereo|c0=c1|c1=c0,loudnorm=I=-14:TP=-1.2:LRA=9,aresample=48000', '-c:v', 'libx264', '-crf', '19', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', '-shortest', sal], stdin=subprocess.PIPE)
     i = 0
     while len(b := L.stdout.read(w*h*3)) == w*h*3: E.stdin.write(rotula(Image.frombytes('RGB', (w, h), b), i/fps).tobytes()); i += 1
     E.stdin.close(); E.wait(); print(i, 'fotogramas')

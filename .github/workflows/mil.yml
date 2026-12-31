@@ -1,6 +1,6 @@
 name: Mil contra mil, imagen del episodio (no sube nada)
 
-# Pinta los planos de mil/<episodio>/planos.py repartidos (el episodio es el de mil/caso.txt) en 20 maquinas y deja el video mudo en mil/imagen/. Se lanza cambiando mil/pedido.json.
+# Pinta los planos de mil/<episodio>/planos.py repartidos (el episodio es el de mil/caso.txt) en 20 maquinas y deja el video mudo en la release mil-imagen (<episodio>_<ancho>.mp4). Se lanza cambiando mil/pedido.json.
 # Con "de": <numero de una ejecucion> en el pedido no pinta: vuelve a unir los fotogramas de aquella.
 # Con "de" y ademas "planos": "p03,p20" pinta solo esos planos y los pone encima de los de aquella ejecucion.
 on:
@@ -64,9 +64,5 @@ jobs:
           pip install -q --break-system-packages imageio-ffmpeg; FF=$(python3 -c 'import imageio_ffmpeg as i; print(i.get_ffmpeg_exe())')
           W=$(cat mil/caso.txt)_$(jq .w mil/pedido.json); N=$(jq .paso mil/pedido.json); ls f | wc -l; mkdir -p mil/imagen
           $FF -nostdin -v error -y -framerate $((24 / N)) -pattern_type glob -i 'f/*.jpg' -c:v libx264 -crf 14 -preset slow -pix_fmt yuv420p mil/imagen/$W.mp4; ls -la mil/imagen
-          cd mil/imagen; split -b 20M -d -a 1 $W.mp4 $W.mp4.; rm $W.mp4       # a trozos y por la API: el git de aqui se atasca bajando toda la historia
-          for f in *; do
-            U=repos/$GITHUB_REPOSITORY/contents/mil/imagen/$f; S=$(gh api "$U?ref=$GITHUB_REF_NAME" --jq .sha 2>/dev/null) || S=
-            base64 -w0 "$f" > /tmp/b; jq -n --rawfile c /tmp/b --arg b "$GITHUB_REF_NAME" --arg m "Mil contra mil: imagen a $W [skip ci]" --arg s "$S" '{message: $m, branch: $b, content: $c} + (if $s != "" then {sha: $s} else {} end)' > /tmp/j
-            for i in 1 2 3; do gh api -X PUT "$U" --input /tmp/j --jq .content.path && break; sleep 5; done
-          done
+          gh release view mil-imagen >/dev/null 2>&1 || gh release create mil-imagen --prerelease --target "$GITHUB_REF_NAME" -t "Mil contra mil: imagen sin montar" -n "Videos mudos a medio hacer; los usa mil/montar.py."       # fuera del git, que si no engorda 100 MB por video
+          for i in 1 2 3; do gh release upload mil-imagen mil/imagen/$W.mp4 --clobber && break; sleep 5; done

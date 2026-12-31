@@ -1,4 +1,4 @@
-# Musica y efectos de los hermanos mayores contra los pequenos. Deja voz/mezcla.wav
+# Musica y efectos de los hermanos mayores contra los pequenos. Deja voz/mezcla.flac
 import os, sys; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); from sintes import *; from sintes import _
 GP, GM = ['pequeno_g1_00', 'pequeno_g1_01', 'pequeno_g1_20', 'pequeno_g1_21'], ['mayor_g0_00', 'mayor_g0_01', 'mayor_g0_11', 'mayor_g0_21']; LL = ['pequeno_g0_00', 'pequeno_g0_01', 'pequeno_g0_20', 'pequeno_g0_21']; BP, BM = ['pequeno_g2_01', 'pequeno_g2_20', 'pequeno_g1_20'], ['mayor_g2_01', 'mayor_g2_11', 'mayor_g2_21']
 # 1. los dos bandos: tambores de guerra

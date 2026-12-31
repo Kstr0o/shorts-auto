@@ -53,4 +53,4 @@ def sec(t0, t1, paso, pistas, db=0.):       # pistas: (funcion(nota) -> sonido, 
 _ = None; X = True; NEG = 60/138       # negra
 def mezcla():       # la musica y el griterio se apartan cuando alguien habla
     e = np.sqrt(np.convolve(v**2, np.ones(5760)/5760, 'same')); g = np.clip(e/.045, 0, 1); g = np.convolve(g, np.ones(2400)/2400, 'same')[:, None]; vo = BUS['voz']; r = np.stack([eco(vo[:, 0], .35, 14)[:N]]*2, 1); vz = fil(vo, 85, None); M = vz*1.25 + r*.05 + BUS['musica']*.85*(1 - .62*g) + BUS['efectos']*.72*(1 - .80*g); pico = np.abs(M).max(); M = np.tanh(M*1.35)/1.12; k = int(.003*R); M[:k] *= np.linspace(.3, 1, k)[:, None]; M[-k:] *= np.linspace(1, .3, k)[:, None]
-    sf.write(V + 'mezcla.wav', M, R); print('mezcla', round(FIN, 2), 's, pico antes', round(pico, 2))
+    sf.write(V + 'mezcla.flac', M, R); print('mezcla', round(FIN, 2), 's, pico antes', round(pico, 2))

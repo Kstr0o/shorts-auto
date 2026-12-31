@@ -1,7 +1,8 @@
 name: Dos Mil Cabezones - subir y programar
 
 # Sube a Dos Mil Cabezones (@DosMilCabezones) lo que diga mil/subir.json: {"video": "reyes", "hora": "2027-01-01T13:00:00Z"} (hora en UTC).
-# El video ya montado esta en mil/listo/<video>.mp4.0, .1... y los textos en mil/<video>/ficha.json. Con "video": "" solo comprueba a que canal apunta el permiso.
+# Lo monta aqui con mil/montar.py (la imagen sale de la release mil-imagen y el sonido de mil/<video>/voz/mezcla.flac) y coge los textos de mil/<video>/ficha.json.
+# Con "video": "" solo comprueba a que canal apunta el permiso.
 # Permiso de YouTube: el cifrado en la rama podcasts-nube (clipper/podcasts_config.py). Lo subido se ve en el log.
 on:
   push:
@@ -25,5 +26,13 @@ jobs:
         with: {ref: podcasts-nube, path: pn}
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
-      - run: pip install -q google-api-python-client google-auth
-      - run: python mil/subir.py
+      - run: pip install -q google-api-python-client google-auth pillow
+      - env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          export MIL=$(jq -r .video mil/subir.json)
+          if [ -n "$MIL" ]; then
+            which ffmpeg || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg; }
+            if ls mil/imagen/${MIL}_1080.mp4.*; then cat mil/imagen/${MIL}_1080.mp4.* > i.mp4; else gh release download mil-imagen -p "${MIL}_1080.mp4" -O i.mp4; fi
+            python mil/montar.py i.mp4 mil/v.mp4; ffprobe -v error -show_entries stream=width,height,nb_frames,duration mil/v.mp4
+          fi
+          python mil/subir.py
