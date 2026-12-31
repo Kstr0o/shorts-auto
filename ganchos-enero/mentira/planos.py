@@ -147,7 +147,7 @@ def m13(E, t, d):
 def p14(E): E.base('dia', ('mundo', 'nub1', 'charco', 'ruina'), 'sac')
 def m14(E, t, d):
     """Lo sacas de un tiron por la muneca a traves de la cortina de agua."""
-    s, a = E.s, E.a; G = d * .28; u = sal((t - G) / (d * .5)); y = me(3.7, .15, u); _techo(E, t); tir = en(t, G * .4, G); s.en(4.05, y - 1.42, 0, 90 - 0); w = t * 15 * (t > G); s.pose(braD=(me(82, 84, u), -8), antD=6, braI=(me(82, 84, u), -8), antI=6, tor=(me(4, -24, tir), 0), cab=(6, 0), musI=30 * math.cos(w) * (u < .98), musD=-30 * math.cos(w) * (u < .98)); s.cara(enfado=1, boca=.4)
+    s, a = E.s, E.a; G = d * .28; u = en(t, G - .08, G + d * .5); y = me(3.7, .15, u); _techo(E, t); tir = en(t, G * .4, G); s.en(4.05, y - 1.42, 0, 90 - 0); w = t * 15 * (t > G); s.pose(braD=(me(82, 84, u), -8), antD=6, braI=(me(82, 84, u), -8), antI=6, tor=(me(4, -24, tir), 0), cab=(6, 0), musI=30 * math.cos(w) * (u < .98), musD=-30 * math.cos(w) * (u < .98)); s.cara(enfado=1, boca=.4)
     a.en(4.0, y, .06 * abs(math.sin(w * .6)) * (u < .98), -90); a.pose(braI=(me(30, 92, tir), -10), braD=(me(30, 92, tir), -10), antI=8, antD=8, tor=(me(-4, 26, u) * (1 - .6 * en(u, .9, 1)), 0), cab=(-14, 0), musI=-34 * math.cos(w) * (u < .98), musD=34 * math.cos(w) * (u < .98)); a.cara(susto=1, pena=1, boca=.9); quieto(E.c, 1.1, .5, 40, t); E.c.cara(susto=.6)
     foco(E.k1, (6.4, .2, 2.8), (4, 1.6, 1.3), 190, CAL, 1.5); foco(E.k2, (2., -.8, 1.8), (4, 1.6, 1.3), 90, FRI, 1.8); q = su(t / d); E.mira(Vector((me(7.6, 7.2, q), me(1.1, -.9, q), me(1.15, 1.2, q))) + temblor(t, .012 + .05 * golpe(t, G)), (4., me(2.7, -.55, su(u)), 1.12), 21, me(4, -2, q))
 
@@ -187,7 +187,7 @@ def p18(E): E.base('dia', ('mundo', 'nubes', 'ruina'), 'snpbcd')
 def m18(E, t, d):
     """Todos giran la cabeza hacia ti a la vez; tu, en medio."""
     P = ((E.n, 1.0, .95, 0), (E.p, 2.1, 1.3, 1), (E.b, 2.5, .1, 2), (E.c, 2.2, -1.2, 3), (E.d, 1.1, -1.35, 4))
-    for i, (s, x, y, f) in enumerate(P): g = math.degrees(math.atan2(-y, -x)); k = sal((t - .22 - .05 * i) / .16); quieto(s, x, y, me(g + (70 if y > 0 else -70), g, k), t, f, cab=(4, me(30 if y > 0 else -30, 0, k)), tor=(3, 0)); s.cara(enfado=.35 * k, susto=.1, parp=parpadeo(t, .9 + .04 * i))
+    for i, (s, x, y, f) in enumerate(P): g = math.degrees(math.atan2(-y, -x)); k = en(t, .10 + .05 * i, .46 + .05 * i); quieto(s, x, y, me(g + (70 if y > 0 else -70), g, k), t, f, cab=(4, me(30 if y > 0 else -30, 0, k)), tor=(3, 0)); s.cara(enfado=.35 * k, susto=.1, parp=parpadeo(t, .9 + .04 * i))
     s = E.s; q = su(t / d); s.en(0, 0, 0, 0); s.pose(cab=(6, 34 * math.sin(t * 3.4)), tor=(4, 8 * math.sin(t * 3.4)), braI=(10, 8), braD=(10, 8), antI=24, antD=24); luz3(E, (1.4, 0), .5); foco(E.k1, (-.8, 1.8, 3.2), (1.9, 0, 1.4), 200, CAL, 1.6); foco(E.k2, (-.8, -2.4, 2.4), (1.9, 0, 1.4), 120, FRI, 1.8)
     E.mira(Vector((me(-2.0, -1.5, q), me(-1.6, -1.4, q), me(2.3, 2.1, q))) + temblor(t, .008), (1.6, .05, 1.22), 19, me(-3, 1, q))
 

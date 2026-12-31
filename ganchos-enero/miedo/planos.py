@@ -11,7 +11,7 @@ FRASES = ["In this village, the more scared you are, the smaller you get.", "And
           "And the whole village looks up at you.", "And they all start to shrink."]
 PAUSA = [.2, .3, .3, .3, .35, .3, .35, .35, .3, .35, .3, 0]
 BLOQUES = [(0, 1), (2, 3), (4, 5), (6, 7), (8, 9), (10, 11)]
-ENTRA = [0, (0, 2.1, 0), 1, 2, (2, .9, 0), 3, (3, 1.2, 0), 4, (4, 1.6, 0), 5, (5, 1.1, 0), 6, 7, (7, 1.5, 0), 8, 9, (9, 1.5, 0), (9, 2.4, 0), 10, 11]
+ENTRA = [0, (0, 1.55, 0), 1, 2, (2, .58, 0), 3, (3, .86, 0), 4, (4, 1.10, 0), 5, (5, 1.0, 0), 6, 7, (7, .90, 0), 8, 9, (9, 1.60, 0), (9, 2.46, 0), 10, 11]
 tiempos = lambda voz=None: comun.tiempos(FRASES, PAUSA, voz)
 cortes = lambda T: comun.cortes(T, ENTRA, .35)
 construir = miedo.Miedo
@@ -136,7 +136,7 @@ def m12(E, t, d):
     """La flor sale arrancada hacia arriba, entra el sol y la gallina baja la cabeza hasta el nino."""
     _refugio(E, t, False); n = E.n; c = d * .24; k = en(t, c, c + .42); b = en(t, d * .52, d * .92); n.j['cab'].rotation_euler.y = rad(me(14, -36, en(t, c, c + .3))); n.cara(susto=1, pena=1, boca=en(t, c, c + .2)); E.tam(n, me(.092, .070, en(t, d * .5, d * .8)))
     w = math.sin(t * 8); gallina(E, gx - .74, gy + .18, -10, 1.2, tor=me(me(58, -4, k), 60, b), cab=me(me(30, 0, k), 20, b) + 2 * w, gira=me(0, 12 * w, b), ala=30 * math.sin(math.pi * k), pI=5, pD=-5); bpy.context.view_layer.update(); H = E.ga.j['cab'].matrix_world @ Vector((5 * miedo.Q, 0, 2 * miedo.Q)); z = max(0, t - d * .52); E.flor.location = Vector((gx, gy, 0)).lerp(H - Vector((0, 0, .47)), k) + Vector((-.9 * z, -.5 * z, .6 * z - 2.4 * z * z)); E.flor.rotation_euler = (rad(26 * k + 300 * z), rad(-34 * k), .4); E.salta(t - c, (gx, gy, .01), .42)
-    luz3(E, (gx, gy), me(.75, 1.25, k), .36, h=.6); q = su(t / d); microcam(E, Vector((gx + me(1.0, .66, q), gy - me(.05, .16, q), me(.10, .075, q))) + temblor(t, .012 * golpe(t, c, .25)), (gx - .06, gy + .13, me(.24, me(.36, .11, b), k)), 42, me(-4, 4, q), me(.95, .62, q), 11)
+    luz3(E, (gx, gy), me(.75, 1.25, k), .36, h=.6); q = su(t / d); microcam(E, Vector((gx + me(1.0, .66, q), gy - me(.05, .16, q), me(.10, .075, q))) + temblor(t, .012 * golpe(t, c, .25)), (gx - .06, gy + .13, me(.24, me(.52, .13, b), k)), me(42, me(21, 36, b), k), me(-4, 4, q), me(.95, .62, q), 11)
 
 
 def _cara(E, t, tor=52, cab=18, x=-.95, **p): w = math.sin(t * 8); return gallina(E, gx + x, gy + .10, 0, 1.2, tor=tor, cab=cab + 2 * w, gira=5 * w, **{**dict(ala=8, pI=5, pD=-5), **p})
@@ -161,7 +161,7 @@ def p15(E): E.base('dia', ('mundo', 'briznas', 'chinas', 'flores'), 'sq')
 def m15(E, t, d):
     """A la altura de los ojos de la gallina: tu cabeza asoma por abajo, sube y sigue subiendo hasta mirarla desde arriba."""
     s = E.s; e = me(.15, .62, en(t, .1, d * .95) ** 1.15); E.tam(s, e); s.en(gx - .20 + .20 * e, gy + .10, 0, 180); k = en(t, d * .5, d * .8); s.pose(braI=(6, 9), braD=(6, 9), antI=16, antD=16, tor=(-3, 0), cab=(me(-24, 26, en(t, d * .25, d * .9)), 0)); s.cara(susto=.35 * (1 - k), enfado=.35 * k, parp=parpadeo(t, d * .42), pena=.3 * (1 - k)); v = en(t, d * .3, d * .9); _cara(E, t, me(0, -14, v), me(0, -34, v), me(-.80, -.86, v), ala=10 + 10 * v)
-    luz3(E, (gx - .1, gy, .2), 1.2, .5, h=.6); q = su(t / d); microcam(E, (gx - me(.95, 1.10, q), gy - me(1.30, 1.45, q), me(.40, .62, q)), (gx - .30, gy + .1, me(.42, .74, q)), me(35, 45, q), me(0, 3, q), 1.7, 8)
+    luz3(E, (gx - .1, gy, .2), 1.2, .5, h=.6); q = su(t / d); microcam(E, (gx - me(.95, 1.10, q), gy - me(1.30, 1.45, q), me(.40, .62, q)), (gx - .34, gy + .1, me(.56, .84, q)), me(26, 34, q), me(0, 3, q), 1.7, 8)
 
 
 def p16(E): E.base('dia', ('mundo', 'briznas', 'flores'), 'sqn')
@@ -176,7 +176,7 @@ def p17(E): E.base('dia', ('mundo',), 'sa')
 def m17(E, t, d):
     """La arana vuelve a la carga y se topa con la punta de tu bota."""
     s = E.s; q = su(t / d); E.tam(s, me(2.6, 3.4, q)); s.en(-1.55, .1, 0, 0); s.pose(musI=(0, 5), musD=(0, 5), braI=(4, 8), braD=(4, 8)); c = d * .42; b = golpe(t, c, .35) if t >= c else 0; x = me(2.6, -.10, min(1, t / c) ** 1.2) + .75 * sal((t - c) / .4) * (t >= c); arana(E, x, .32, 176, 1.5, z=.30 * math.sin(math.pi * max(0, min(1, (t - c) / .4))), f=t * 24, k=1.1 if t < c else .5, cuerpo=0 if t < c else 38 * en(t, c, c + .2) * (1 - .5 * en(t, c + .4, c + .7)), alza=.9 * en(t, c, c + .15), cab=(-10, 0)); E.pol.en(E.cam, t - c)
-    foco(E.k1, (2.6, 2.2, 3.2), (0, .1, .5), 260, CAL, 1.8); foco(E.k2, (1.6, -2., 2.), (0, .1, .6), 120, FRI, 1.8); foco(E.k3, (-3.6, -1.8, 4.), (-.6, 0, 1.), 200, FRI, 1.4); E.mira(Vector((me(4.6, 4.9, q), me(5.3, 5.1, q), me(.65, .55, q))) + temblor(t, .008 + .06 * golpe(t, c, .3)), (.10, .1, me(1.10, 1.30, q)), 37, me(-5, -1, q))
+    foco(E.k1, (2.6, 2.2, 3.2), (0, .1, .5), 260, CAL, 1.8); foco(E.k2, (1.6, -2., 2.), (0, .1, .6), 120, FRI, 1.8); foco(E.k3, (-3.6, -1.8, 4.), (-.6, 0, 1.), 200, FRI, 1.4); E.mira(Vector((me(3.6, 3.9, q), me(5.9, 5.7, q), me(.60, .50, q))) + temblor(t, .008 + .06 * golpe(t, c, .3)), (-.30, .1, me(2.35, 2.85, q)), me(24, 23, q), me(-5, -1, q))
 
 
 def p18(E): E.base('dia', ('mundo', 'nubes'), 'snbc')
@@ -202,7 +202,7 @@ def m20(E, t, d):
     """El mismo encuadre del principio: tu bota cae detras del panadero, todos menguan y el vuelve a empezar."""
     s = E.s; E.tam(s, 7.6); c = d * .30; b = 1 - en(t, c - .28, c); s.en(-4.9, 1.0, 0, 0); s.pose(musD=(26 * b, 3), musI=(-6 * b, 3), braI=(4, 8), braD=(4, 8)); p = E.p; e = baja(t, c + .1, d, 1.34, 1.13, 3); E.tam(p, e); w = math.sin(t * 44); k = en(t, c, c + .25); p.en(.012 * w * k + .10 * golpe(t, c, .3) * (t >= c), 0, .10 * math.sin(math.pi * max(0, min(1, (t - c) / .22))), me(150, 0, en(t, c * .2, c + .05))); p.pose(braI=(me(10, 96, k) + 8 * w * k, me(8, 34, k)), braD=(me(60, 96, k) - 8 * w * k, me(8, 34, k)), antI=me(16, 50, k), antD=50, musI=(4 * w * k, 7), musD=(-4 * w * k, 7), tor=(me(-12, -6, k), 5 * w * k), cab=(me(-34, -4, k), 7 * w * k)); p.cara(susto=1, pena=1, boca=me(.4, 1, k))
     bpy.context.view_layer.update(); H = p.manoD.matrix_world.translation; E.pan.location = (H.x + .10, H.y, H.z); E.pan.rotation_euler = (0, 0, .5)
-    for z, x, y, f, a, x0, y0 in ((E.b, .5, .62, .34, 0, -.7, 1.7), (E.c, .3, -.60, .20, 2, -.9, -1.55), (E.d, -.7, 1.05, .50, 4, -1.9, 1.1)): E.tam(z, baja(t, c + .05, d, 1., f, 3)); r = en(t, c + .1, c + .5); u = en(t, c + .1, d); x, y = me(x0, x, u), me(y0, y, u); quieto(z, x, y, me(180, 8, r), t, a, cab=(me(-40, 0, r), 0), tor=(-6, 0)); r > .5 and corre(z, t * 26 + a, .5, braI=(150, 30), braD=(150, 30)); z.cara(susto=1, pena=.8, boca=.9)
+    for z, x, y, f, a, x0, y0 in ((E.b, .5, .62, .34, 0, -.7, 1.7), (E.c, .3, -.60, .20, 2, -.9, -1.55), (E.d, -.7, 1.05, .50, 4, -1.9, 1.1)): E.tam(z, baja(t, c + .05, d, 1., f, 3)); r = en(t, c + .1, c + .5); u = en(t, c + .1, d); x, y = me(x0, x, u), me(y0, y, u); quieto(z, x, y, me(180, 8, r), t, a, cab=(me(-40, 0, r), 0), tor=(-6, 0)); r > 0 and corre(z, t * 26 + a, .5 * r, braI=(me(8, 150, r), me(7, 30, r)), braD=(me(8, 150, r), me(7, 30, r)), tor=(me(-6, 16, r), 0), cab=(me(-40, -6, r), 0)); z.cara(susto=1, pena=.8, boca=.9)
     E.pol.en(E.cam, t - c); luz3(E, (0, 0), .9); foco(E.k4, (.8, -1.6, 1.4), (-1.6, 0, 1.0), 120, FRI, 1.4); q = su(t / d); E.mira(Vector((me(5.6, 4.2, q), me(-1.3, -1.0, q), me(1.0, 1.35, q))) + temblor(t, .012 + .09 * golpe(t, c, .4)), (-.2, 0, me(1.75, 1.42, q)), me(34, 27, q), me(3, -3, q))
 
 

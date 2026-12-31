@@ -152,7 +152,7 @@ def p15(E): E.base('alba', ('mundo', 'campana', 'sillas', 'quemados', 'bas'), 's
 def m15(E, t, d):
     """Su mano ya casi toca el respaldo; tu estas al fondo, diminuto."""
     E.corro([]); E.silla(0, 0, 0, 0); E.quema(QUEM[3:8]); k = en(t, .1, d * .7); viejo(E, -1.15, -.42, 14, t, 0, braI=(me(40, 74, k), -4), antI=6, tor=(26, 0), cab=(-18, me(0, -20, k))); E.v.cara(enfado=.5, mira=(-.4, 0)); s = E.s; s.en(6.2, .9, 0, 188); s.pose(tor=(20, 0), braI=(30, 16), braD=(-20, 16), antI=40, antD=40, musI=24, musD=-20, panD=-20, cab=(-14, 0)); s.cara(susto=.7, enfado=.5)
-    foco(E.k1, (-.4, 2., 2.4), (-.6, 0, 1.), 110, CAL, 1.); foco(E.k2, (-2.4, 1.2, 1.6), (-.9, 0, 1.1), 60, FRI, 1.2); foco(E.k4, (4.6, -.6, 2.8), (6.2, .9, 1.2), 160, CAL, 1.2); q = su(t / d); E.mira(Vector((me(-2.5, -2.2, q), me(.55, .75, q), me(1.35, 1.2, q))) + temblor(t, .006), (me(.6, .9, q), .12, me(.98, .95, q)), 23, me(-4, 0, q))
+    foco(E.k1, (-.4, 2., 2.4), (-.6, 0, 1.), 110, CAL, 1.); foco(E.k2, (-2.4, 1.2, 1.6), (-.9, 0, 1.1), 60, FRI, 1.2); foco(E.k4, (4.6, -.6, 2.8), (6.2, .9, 1.2), 160, CAL, 1.2); q = su(t / d); E.mira(Vector((me(-3.0, -2.8, q), me(.95, 1.10, q), me(1.45, 1.3, q))) + temblor(t, .006), (me(.6, .9, q), .02, me(1.02, 1.0, q)), 21, me(-4, 0, q))
 
 
 def p16(E): E.base('alba', ('mundo', 'campana', 'quemados', 'solp'), 's')
@@ -165,7 +165,7 @@ def m16(E, t, d):
 def p17(E): E.base('alba', ('mundo', 'campana', 'sillas', 'hacha', 'quemados'), 'sv')
 def m17(E, t, d):
     """No se sienta: levanta un hacha y la parte en dos."""
-    v, s = E.v, E.s; G = d * .40; E.corro([]); E.silla(0, 0, 0, 20); E.quema(QUEM[3:8]); u = en(t, .0, G * .55); k = en(t, G - .09, G); E.rompe(t - G, 0); a = me(30, 172, u) * (1 - k) + 40 * k; v.en(-1.05, 0, 0, 0); v.pose(braD=(a, -6), antD=10, braI=(a, -10), antI=10, tor=(me(-14 * u, 34, k), 0), cab=(me(-6, -16, k), 0), musI=14 * k, musD=-16 * k); v.cara(enfado=1, boca=.8 * (1 - k) * u); E.hac.rotation_euler = (0, rad(20), 0)
+    v, s = E.v, E.s; G = d * .40; E.corro([]); E.silla(0, 0, 0, 20); E.quema(QUEM[3:8]); u = en(t, .0, G * .55); k = en(t, G - .16, G + .02); E.rompe(t - G, 0); a = me(30, 172, u) * (1 - k) + 40 * k; v.en(-1.05, 0, 0, 0); v.pose(braD=(a, -6), antD=10, braI=(a, -10), antI=10, tor=(me(-14 * u, 34, k), 0), cab=(me(-6, -16, k), 0), musI=14 * k, musD=-16 * k); v.cara(enfado=1, boca=.8 * (1 - k) * u); E.hac.rotation_euler = (0, rad(20), 0)
     x = me(2.6, 1.15, sal(t / (G + .1))); g = en(t, G, G + .15); s.en(x, .25, 0, 184); w = t * 19; f = 1 - g; corre(s, w, f, tor=(me(16, -16, g), 0), braI=(me(20, 70, g), me(6, 40, g)), braD=(me(20, 70, g), me(6, 40, g))); s.cara(susto=g, enfado=.5 * f, boca=.8); E.pol.P = E.pie * (1, 1, .4); E.pol.en(E.cam, t - G)
     foco(E.k1, (1.2, -2.6, 3.), (0, 0, 1.), 190, CAL, 1.4); foco(E.k2, (-1.6, -2.2, 1.6), (0, 0, 1.), 80, FRI, 1.6); foco(E.k3, (-.4, 2.4, 3.2), (0, 0, 1.2), 180, FRI, 1.); q = su(t / d); E.mira(Vector((me(.35, .1, q), me(-5.4, -4.7, q), me(1.0, 1.1, q))) + temblor(t, .008 + .07 * golpe(t, G)), (me(-.15, .05, q), 0, me(1.3, 1.2, q)), 24, me(-4, 2, q))
 
