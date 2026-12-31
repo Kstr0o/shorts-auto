@@ -1,0 +1,38 @@
+{
+ "titulo": "1000 SOLTEROS CONTRA 1000 PAREJAS",
+ "frases": [
+  ["narrador", "Mil solteros contra mil parejas."],
+  ["narrador", "¿De cuáles eres tú?"],
+  ["narrador", "Ronda uno: la funda del edredón."],
+  ["narrador", "Las parejas, un segundo."],
+  ["narrador", "Los solteros..."],
+  ["soltero", "¿Por dónde se sale?"],
+  ["narrador", "Uno a cero."],
+  ["narrador", "Ronda dos: elegir la cena."],
+  ["novia", "Me da igual."],
+  ["novio", "¿Pizza?"],
+  ["novia", "No."],
+  ["narrador", "Uno a uno."],
+  ["narrador", "Ronda final: dormir."],
+  ["narrador", "Los solteros, a sus anchas."],
+  ["novio", "¿Me das un poco de manta?"],
+  ["novia", "No."],
+  ["narrador", "Ganan los solteros."],
+  ["narrador", "Ronda extra: llega el perro."],
+  ["narrador", "Y se queda la cama."],
+  ["narrador", "Gana el perro."],
+  ["narrador", "Y ahora, a ver quién lo saca..."]
+ ],
+ "gritos": {
+  "soltero": ["¡A por ellos! ¡Libertad!", "¡Aaaaaaaah! ¡No veo nada!", "¡Bieeeen! ¡Toda para mí!"],
+  "novia": ["¡Vamos, cariño! ¡A por ellos!", "¡Aaaaaaaah! ¡Mi cama!", "¡Bieeeen! ¡Te quiero!"]
+ },
+ "voces": {
+  "soltero": ["Chico español de veinticinco años, voz clara y aguda, despistado y agobiado, muy gracioso, acento castellano de España, comedia de dibujos animados.",
+              "Hombre español de treinta años, voz nasal, torpe y dramático, acento de España, dibujos animados."],
+  "novio": ["Hombre español de treinta años, voz grave y suave, prudente y con miedo a molestar, muy gracioso, acento castellano de España, comedia de dibujos animados.",
+            "Chico español de veintiocho años, voz temblorosa y educada, sumiso, acento de España, dibujos animados."],
+  "novia": ["Mujer española de veintiocho años, voz dulce que se vuelve seca y cortante, muy graciosa, acento castellano de España, comedia de dibujos animados.",
+            "Mujer española de treinta años, voz con mucho carácter, borde y rotunda, acento de España, dibujos animados."]
+ }
+}

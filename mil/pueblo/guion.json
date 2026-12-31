@@ -1,0 +1,38 @@
+{
+ "titulo": "1000 DEL PUEBLO CONTRA 1000 DE LA CIUDAD",
+ "frases": [
+  ["narrador", "Mil del pueblo contra mil de la ciudad."],
+  ["narrador", "¿Tú de dónde eres?"],
+  ["narrador", "Ronda uno: aparcar."],
+  ["narrador", "En la ciudad, tres horas."],
+  ["urbano", "¡Ese se va, ese se va!"],
+  ["narrador", "En el pueblo..."],
+  ["paisano", "Aquí mismo."],
+  ["narrador", "Uno a cero."],
+  ["narrador", "Ronda dos: ir a por el pan."],
+  ["narrador", "En la ciudad, un minuto."],
+  ["narrador", "En el pueblo..."],
+  ["vecina", "¿Y tú de quién eres?"],
+  ["narrador", "Uno a uno."],
+  ["narrador", "Ronda final: cerrar la puerta."],
+  ["narrador", "En la ciudad, siete candados."],
+  ["vecina", "¡Que te traigo tomates!"],
+  ["narrador", "Gana el pueblo."],
+  ["narrador", "Ronda extra: agosto."],
+  ["narrador", "Todos al pueblo."],
+  ["narrador", "Gana la paloma."],
+  ["narrador", "Y en septiembre, otra vez..."]
+ ],
+ "gritos": {
+  "paisano": ["¡A por ellos, paisanos!", "¡Aaaaaaaah! ¡Que vienen los de fuera!", "¡Bieeeen! ¡Viva el pueblo!"],
+  "urbano": ["¡Vamos, vamos, que llego tarde!", "¡Aaaaaaaah! ¡No hay cobertura!", "¡Bieeeen! ¡Eso es!"]
+ },
+ "voces": {
+  "paisano": ["Hombre español de sesenta años, voz grave y ronca de campo, tranquilo y socarrón, muy gracioso, acento de pueblo de Castilla, comedia de dibujos animados.",
+              "Agricultor español de cincuenta y cinco años, voz rota y potente, calmado, con sorna, acento castellano de España, dibujos animados."],
+  "urbano": ["Hombre español de treinta años, voz aguda y muy nerviosa, estresado, hablando rapidísimo, acento de Madrid, comedia de dibujos animados.",
+             "Oficinista español de treinta y cinco años, histérico y melodramático, voz clara, acento castellano de España, dibujos animados."],
+  "vecina": ["Señora mayor de pueblo española, setenta y cinco años, cotilla, voz aguda y cascada, curiosa y con muchísima energía, acento castellano de España, comedia de dibujos animados.",
+             "Vecina española de setenta años, voz potente y chillona, alegre y entrometida, acento de pueblo de España, dibujos animados."]
+ }
+}
