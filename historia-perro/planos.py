@@ -72,7 +72,7 @@ def m05(E, t, d):
 def p06(E): E.base('dentro', CASA + NOCHE, ('s',))
 def m06(E, t, d):
     """De noche, en la cama, sin dormir. La luz del chat en la cara."""
-    s = acostado(E, .92); s.pose(tor=(78, 0), cab=(6, 0), braI=(10, 8), braD=(10, 8), antI=(16, 0), antD=(16, 0)); r = math.sin(t * 1.4); s.j['cab'].rotation_euler.z = rad(5 * r); s.cara(susto=.25, pena=.7, parp=parpadeo(t, .5, 1.5)); foco(E.k1, (-5.35, 2.9, 1.0), (-6.2, 3.5, 1.45), 9 + .8 * math.sin(t * 9), (176, 214, 255), .5); foco(E.k2, (-3.6, 1.2, 3.0), (-6.3, 3.4, 1.0), 26, FRIO, .8); foco(E.k3, (-7.3, 2.0, 2.6), (-6.3, 3.5, 1.3), 24, FRIO, .5); q = t / d; E.mira((me(-4.55, -4.9, q), me(2.55, 2.85, q), me(1.35, 1.40, q)), (-6.2, 3.45, me(1.22, 1.34, q)), me(24, 27, q), me(3, -1, q)); E.astro(E.luna, 180, 30)
+    s = acostado(E, .92); s.pose(tor=(78, 0), cab=(6, 0), braI=(10, 8), braD=(10, 8), antI=(16, 0), antD=(16, 0)); r = math.sin(t * 1.4); s.j['cab'].rotation_euler.z = rad(5 * r); s.cara(susto=.25, pena=.7, parp=parpadeo(t, .5, 1.5)); foco(E.k1, (-5.35, 2.9, 1.0), (-6.2, 3.5, 1.45), 9 + .8 * math.sin(t * 9), (176, 214, 255), .5); foco(E.k2, (-3.6, 1.2, 3.0), (-6.3, 3.4, 1.0), 26, FRIO, .8); foco(E.k3, (-7.3, 2.0, 2.6), (-6.3, 3.5, 1.3), 24, FRIO, .5); q = t / d; E.mira((me(-4.55, -4.9, q), me(2.55, 2.85, q), me(1.35, 1.40, q)), (-6.2, me(3.48, 3.66, q), me(1.22, 1.36, q)), me(24, 26, q), me(3, -1, q)); E.astro(E.luna, 180, 30)
 
 
 def p07(E): E.base('noche', PRADO + NOCHE, ('p',))
@@ -87,7 +87,7 @@ def m08(E, t, d):
     """Cuarenta noches en segundo y medio: el sol y la luna pasan por encima de la casa y tu no te mueves del escalon."""
     n = 7; u = sal(t / d * 1.02) * n if d else 0; f = u % 1; dia = f < .5; s = E.s; s.en(1.05, .5, -.42, 0); s.pose(musI=(86, 8), musD=(86, 8), panI=-70, panD=-70, braI=(44, 8), braD=(44, 8), antI=(50, 0), antD=(50, 0), tor=(10, 0), cab=(12, 14 * math.sin(int(u) * 2.1))); s.cara(pena=.8, susto=.1)
     k = math.sin(math.pi * (f * 2 % 1)); ambiente(E, 'noche' if not dia else 'oro', 'noche' if not dia else 'dia', k if dia else 0, sol=(180 if dia else 160, 12 + 50 * k)); alt = -14 + 78 * (1 - (f * 2 % 1)); E.astro(E.solp if dia else E.luna, 168, alt); E.fuera(1 if not dia else .2)
-    foco(E.k1, (4.0, -1.6, 2.6), (1, .5, 1), 170, CALIDO if dia else CIELO, 1.2); q = t / d; E.mira((me(12.6, 9.4, su(q)), me(-3.0, -1.9, q), me(1.5, 1.35, q)), (0, me(.3, .5, q), me(2.7, 1.9, q)), me(22, 25, q), me(-3, 1, q))
+    foco(E.k1, (4.0, -1.6, 2.6), (1, .5, 1), 330, CALIDO if dia else CIELO, 1.2); q = t / d; E.mira((me(7.4, 5.4, su(q)), me(-2.2, -1.2, q), me(1.7, 1.3, q)), (0, me(.3, .5, q), me(2.7, 1.7, q)), me(17, 20, q), me(-3, 1, q))
 
 
 def p09(E): E.base('oro', CASA + ('nubes',), ('s',))
