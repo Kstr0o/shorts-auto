@@ -34,5 +34,5 @@ bisagra('p18', .05, -9, .5, 1.); [nota('p18', t, s, -12) for t, s in ((.1, 3), (
 ev('p19', .0, 'random_door_open', 1, .28, 0, 1.8, sale=.4); grave('p19', .1, 48, 28, 1.6, 2); soplo('p19', .1, d['p19'] - .15, 500, 120, -3); ev('p19', .5, 'villager_hit2', -11, 1.1, -.4, .4); ev('p19', .7, 'villager_hit4', -12, 1.2, .4, .4)
 
 # musica: al abrir; se corta con la rendija; vuelve con el monton y se corta al dormirse; vuelve con la aldea pequena y se corta con el palo; vuelve con la tapa del cielo
-musica(0, P['p03'][0] + .5, 0, 0, .0, .05); musica(P['p06'][0], P['p07'][0], 8, 0, .0, .15); musica(P['p09'][0], P['p14'][0] + .36, 14, -1, .03, .03); musica(P['p19'][0], TOT, 0, 0, .05, .0)
+musica(0, P["p03"][0] + .5, 3.0, 0, .0, .05); musica(P['p06'][0], P['p07'][0], 8, 0, .0, .15); musica(P['p09'][0], P['p14'][0] + .36, 14, -1, .03, .03); musica(P["p19"][0], TOT, 3.0, 0, .05, .0)
 FIN = P['p19'][0]
