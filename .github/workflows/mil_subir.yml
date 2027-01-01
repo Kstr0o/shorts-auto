@@ -2,7 +2,7 @@ name: Dos Mil Cabezones - subir y programar
 
 # Sube a Dos Mil Cabezones (@DosMilCabezones) lo que diga mil/subir.json: {"video": "reyes", "hora": "2027-01-01T13:00:00Z"} (hora en UTC).
 # Lo monta aqui con mil/montar.py (la imagen sale de la release mil-imagen y el sonido de mil/<video>/voz/mezcla.flac) y coge los textos de mil/<video>/ficha.json.
-# Con "video": "" solo comprueba a que canal apunta el permiso.
+# Con "video": "" no sube nada: comprueba el permiso y saca los numeros del canal y de los rivales (mil/numeros.py).
 # Permiso de YouTube: el cifrado en la rama podcasts-nube (clipper/podcasts_config.py). Lo subido se ve en el log.
 on:
   push:
@@ -35,4 +35,4 @@ jobs:
             if ls mil/imagen/${MIL}_1080.mp4.*; then cat mil/imagen/${MIL}_1080.mp4.* > i.mp4; else gh release download mil-imagen -p "${MIL}_1080.mp4" -O i.mp4; fi
             python mil/montar.py i.mp4 mil/v.mp4; ffprobe -v error -show_entries stream=width,height,nb_frames,duration mil/v.mp4
           fi
-          python mil/subir.py
+          python mil/subir.py; [ -n "$MIL" ] || PYTHONPATH=clipper python -c "import podcasts_config, runpy; podcasts_config.cargar('pn'); runpy.run_path('mil/numeros.py')"
