@@ -152,10 +152,11 @@ def m14(E, t, d):
 
 def p15(E): E.base('dia', ('mundo', 'casa', 'casita', 'nubes'), '')
 def m15(E, t, d):
-    """Se le echa encima con la boca abierta y se la traga entera."""
-    c = E.ca; G = d * .50; k = en(t, .0, G - .05); u = en(t, G - .06, G + .07); g = golpe(t, G + .04, .4); y = me(.4, 2.0, k); c.pon(CX + .3, y, .7 * math.sin(math.pi * min(1, t / G)), 66, 1, me(20, 62, en(t, 0, G * .7)) * (1 - u) + 5 * (1 + math.sin(t * 15)) * en(t, G + .2, G + .3), 1 - .12 * g, me(0, 10, k) * (1 - u), 0, TODO); c.cara((0, -.8), .6 * u, .9 * (1 - u), 0, u); c.lengua(); e = me(.80, .60, k); casita(E, t, CX + .9, me(VY - .4, VY - 1.8, k), 0, -90 + 0 * k, e, q=1.05, abre=22, mira=(0, .8), susto=1.); [setattr(o, 'hide_render', t > G + .02) for o in E.ve.raiz.children_recursive if t > G]
-    w = max(0, t - G); E.ast.c.nada() if w == 0 else _ast(E, w, (CX + .9, VY - 2.2, 0)); E.nube_de(w - .02 if w > .02 else -1, (CX + .9, VY - 2.0, .1), 1.2)
-    luz3(E, (CX + 2, VY - 2), 4.0, 2.4, h=2.); q = su(t / d); E.mira(Vector((CX + me(11.0, 10.6, q), me(3.6, 3.2, q), me(1.3, 1.6, q))) + temblor(t, .01 + .26 * g), (CX + 1.0, me(3.0, 2.8, q), me(3.3, 3.3, q)), 16, me(-3, 3, q))
+    """Se le echa encima con la boca abierta y se la traga entera, vistas las dos de cara."""
+    c = E.ca; G = d * .55; k = en(t, .0, G - .05); u = en(t, G - .06, G + .07); g = golpe(t, G + .04, .4); a = rad(42); H = Vector((CX - .8, me(-.6, 1.3, k), .6 * math.sin(math.pi * min(1, t / G)))); c.pon(*H, 42, 1, me(24, 60, en(t, 0, G * .6)) * (1 - u) + 5 * (1 + math.sin(t * 15)) * en(t, G + .2, G + .3), 1 - .12 * g, me(0, 9, k) * (1 - u), 0, TODO); c.cara((.5, -.8), .5 * u, .9 * (1 - u), 0, u); c.lengua()
+    B = Vector((CX - .8, 1.3, 0)) + Vector((math.cos(a), math.sin(a), 0)) * 3.1; z = en(t, G * .55, G); P = Vector((CX + 2.0, 5.5, 0)).lerp(B + Vector((0, 0, .5)), z); casita(E, t, P.x, P.y, P.z, me(-52, -60, z), me(.80, .58, z), q=1.05 - .1 * z, abre=me(8, 26, k), cae=me(-4, -12, k) * (1 - z), lado=3 * math.sin(t * 44) * (1 - z), mira=(-.8, .5), susto=1.); [setattr(o, 'hide_render', t > G + .02) for o in E.ve.raiz.children_recursive if t > G]
+    w = max(0, t - G); E.ast.c.nada() if w == 0 else _ast(E, w, (B.x, B.y, 0)); E.nube_de(w - .02 if w > .02 else -1, (B.x, B.y, .1), 1.2)
+    luz3(E, (CX + 2.5, 3.5), 4.0, 2.4, h=2.); q = su(t / d); E.mira(Vector((CX + me(10.8, 10.2, q), me(3.3, 2.6, q), me(1.2, 1.5, q))) + temblor(t, .01 + .26 * g), (CX + 1.0, me(2.9, 2.3, q), me(3.3, 3.2, q)), 14.5, me(-3, 3, q))
 def _ast(E, u, c): P = E.ast.P.copy(); E.ast.P = P + np.array(c); E.ast.en(u); E.ast.P = P
 
 
