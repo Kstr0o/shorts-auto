@@ -128,9 +128,9 @@ def m13(E, t, d):
 def p14(E): E.base('dia', CALLE + ZAN, 'fps')
 def m14(E, t, d):
     """Las casas se levantan y se tumban hacia atras; todos resbalan cuesta abajo hacia la camara."""
-    E.hincha(me(.5, 1.25, sal(t / d)), (-9., 0.), 19., 6.5); w = math.sin(t * 19); x = me(-3.2, -.6, su(t / d))
+    E.hincha(me(.4, 1.25, sal(t / d)), (-9., me(0, -6., t / d)), 19., 8.); w = math.sin(t * 19); x = me(-3.2, -.6, su(t / d))
     for i, (q_, dx, y, g) in enumerate(((E.f, -.4, -1.35, 14), (E.p, -1.2, 1.25, -14))): zanco(q_, x + dx, y, g, t * 2, i, .5, braI=(60, 90 + 16 * w), antI=10, braD=(60, 90 - 16 * w), antD=10, tor=(-14, 0, 9 * w), musI=(34, 6), musD=(20, 6), cab=(6, 0)); q_.cara(susto=1, boca=1)
-    s = E.s; xs = x + .9; s.en(xs, .0, 0, 0); s.pose(alto=-7.5, musI=(84, 14), musD=(84, 14), panI=-10, panD=-16, tor=(-16, 0), braI=(120, 50 + 10 * w), braD=(120, 50 - 10 * w), antI=10, antD=10, cab=(10, 0)); s.cara(susto=1, boca=1); luz3(E, (x + .4, 0, E.zs(x + .4, 0)), 1.3, 1.1); q = su(t / d); c = (me(4.4, 5.2, q), me(.8, .2, q)); E.mira(Vector((*c, _sobre(E, *c, me(1.9, 2.2, q)))) + temblor(t, .03), (x - .6, 0, _sobre(E, x - .6, 0, me(1.9, 1.7, q))), 22, me(5, -3, q))
+    s = E.s; xs = x + .9; s.en(xs, .0, 0, 0); s.pose(alto=-7.5, musI=(84, 14), musD=(84, 14), panI=-10, panD=-16, tor=(-16, 0), braI=(120, 50 + 10 * w), braD=(120, 50 - 10 * w), antI=10, antD=10, cab=(10, 0)); s.cara(susto=1, boca=1); luz3(E, (x + .4, 0, E.zs(x + .4, 0)), 1.3, 1.1); q = su(t / d); c = (me(4.4, 5.2, q), me(.8, .2, q)); E.mira(Vector((*c, _sobre(E, *c, me(1.9, 2.2, q)))) + temblor(t, .03), (x - .6, 0, _sobre(E, x - .6, 0, me(2.1, 1.9, q))), 19, me(8, -14, q))
 
 
 # ---------- nunca fue un suelo ----------
@@ -171,7 +171,7 @@ def m19(E, t, d):
 def p20(E): E.base('dia', ('mundo', 'nubes') + ZAN + ('nota0', 'nota1', 'nota2'), 'pg')
 def m20(E, t, d):
     """Muy, muy bajito: el panadero canta con el dedo en los labios y la gallina en la cabeza."""
-    k = en(t, .05, .35); p = _coro(E, t, -2., .0, 180, 'p', 0, .15, braD=(me(50, 84, k), me(22, -16, k)), antD=me(50, 84, k), braI=(24, 10), antI=30, tor=(-2, 0, 3), cab=(4, 0, 5 * math.sin(t * 3))); bpy.context.view_layer.update(); M = p.j['cab'].matrix_world; E.alza['g'] = 0; [setattr(o, 'hide_render', True) for o in E.zan['g']]; E.g.raiz.location = M @ Vector((0, 0, .62)); E.g.raiz.rotation_euler = M.to_euler(); E.g.pose(cab=-6, ala=4, pI=0, pD=0); E.notas(t, [(-2.5, -.12, 2.95)], .5, .7, .5, (-.5, .0), 3); luz3(E, (-2., 0, 1.2), 1.1, .9, sx=-1); q = su(t / d); E.mira((me(-5.0, -4.6, q), me(-.5, -.1, q), me(2.9, 2.95, q)), (-2., .02, me(3.05, 3.12, q)), 25, me(-3, 2, q))
+    k = en(t, .05, .35); p = _coro(E, t, -2., .0, 180, 'p', 0, .15, braD=(me(50, 64, k), me(22, -28, k)), antD=me(50, 78, k), braI=(24, 10), antI=30, tor=(-2, 0, 3), cab=(4, 0, 5 * math.sin(t * 3))); bpy.context.view_layer.update(); M = p.j['cab'].matrix_world; E.alza['g'] = 0; [setattr(o, 'hide_render', True) for o in E.zan['g']]; E.g.raiz.location = M @ Vector((0, 0, .62)); E.g.raiz.rotation_euler = M.to_euler(); E.g.pose(cab=-6, ala=4, pI=0, pD=0); E.notas(t, [(-2.5, -.12, 2.95)], .5, .7, .5, (-.5, .0), 3); luz3(E, (-2., 0, 1.2), 1.1, .9, sx=-1); q = su(t / d); E.mira((me(-5.0, -4.6, q), me(-.5, -.1, q), me(2.9, 2.95, q)), (-2., .02, me(3.20, 3.27, q)), 22, me(-3, 2, q))
 
 
 def p21(E): E.base('dia', CALLE + ZAN + ('cabeza',) + tuple('nota%d' % k for k in range(6)), 'sfpb')
@@ -196,7 +196,7 @@ def m23(E, t, d):
         z = 2.0 + .56 + .14 - .75 - .0625 + .22 * math.sin(math.pi * k); s.en(-1.15 + .30 * k, .34, z, 90); s.raiz.location.z = z; s.pose(cuerpo=-90, braI=(6, 4), braD=(6, 4), antI=10, antD=10, cab=(me(26, 0, k), 0)); s.raiz.rotation_euler = (0, 0, rad(90)); s.cad.rotation_euler = (rad(0), rad(-90), 0); s.cad.rotation_mode = 'XYZ'; s.cad.rotation_euler = (Matrix.Rotation(rad(150 * k), 4, 'X') @ Matrix.Rotation(rad(-90), 4, 'Y')).to_euler(); s.cara(parp=1, boca=.15)
     else: tumbado(E, me(-.25, .55, u), .05, me(40, 0, u), me(2.0, 1.35, u), cuerpo=me(80, 64, u), cab=(-58, 0), braI=(112 + 12 * w, 44), braD=(112 - 12 * w, 44), antI=20, antD=20, musI=(-14 + 12 * w, 16), musD=(-14 - 12 * w, 16), panI=-40, panD=-26); s.cara(susto=u, boca=u)
     luz3(E, (.2, 0), 1.2); q = su(t / (d * .8))
-    if u <= 0: E.mira((me(3.3, 2.7, q), me(-.5, .1, q), me(4.2, 3.9, q)), (-.95, .05, me(2.55, 2.62, q)), 24, me(3, -2, q))
+    if u <= 0: E.mira((me(3.3, 2.7, q), me(-.5, .1, q), me(4.2, 3.9, q)), (-.95, me(.02, -.22, q), me(2.55, 2.62, q)), 22, me(3, -2, q))
     else: E.mira((5.1, .9, 1.15), (-.4, 0, 1.75), 24, -4)                             # la misma camara con la que empieza el video
 
 

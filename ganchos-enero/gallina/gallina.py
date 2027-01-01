@@ -1,7 +1,7 @@
 # La aldea donde te despiertas en el cuerpo de otro: la calle de olvido, una gallina con tu pelo y tus ojos, y tu cuerpo con el hacha.
 import sys, os; A_ = os.path.dirname(os.path.abspath(__file__)); [sys.path.append(os.path.join(A_, '..', q)) for q in ('historia-golem', 'historia-olvido', 'olvido', 'historia-reloj', 'reloj', 'historia-pensar', 'pensar')]
 import bpy, math, random, numpy as np
-from mathutils import Vector
+from mathutils import Vector, Matrix
 import mc, seres, bichos, olvido, comun
 from mc import vacio
 from seres import Q, rad, placa
@@ -44,7 +44,7 @@ class Cuerpos(olvido.Olvido):
         pj = [mc.liso('paja%d' % k, c, .95) for k, c in enumerate(((222, 186, 96), (202, 164, 78)))]; E.som = cajas('sombrero', [(-1 * Q, 0, 4.4 * Q, 15 * Q, 15 * Q, 1 * Q), (-1 * Q, 0, 6 * Q, 8.4 * Q, 8.4 * Q, 3 * Q), (-1 * Q, 0, 5.1 * Q, 8.8 * Q, 8.8 * Q, .8 * Q)], pj + [mc.liso('cinta', (170, 50, 40), .8)], [0, 1, 2]); E.som.parent = E.w.j['cab']
         ve = [mc.liso('hierb%d' % k, c, .9) for k, c in enumerate(((96, 156, 60), (120, 180, 74)))]; E.hib = cajas('hierbaboca', [(5.2 * Q, (k - 3) * .8 * Q, (1.0 + .5 * (k % 2)) * Q, 3.4 * Q, .5 * Q, .5 * Q) for k in range(7)], ve); E.hib.parent = E.f.j['cab']
         # el hacha en tu mano y la sonrisa de tu cara
-        E.hac = vacio('hacha', E.s.manoD); item('hacham', 'item/iron_axe', E.hac, 1.5); cb = E.s.j['cab']; ng, di = mc.liso('bocas', (40, 14, 16), .9), mc.liso('dientes', (246, 244, 236), .4, .1)
+        E.hac = vacio('hacha'); item('hacham', 'item/iron_axe', E.hac, 1.2, (4.5, 12.), 0); cb = E.s.j['cab']; ng, di = mc.liso('bocas', (40, 14, 16), .9), mc.liso('dientes', (246, 244, 236), .4, .1)
         E.son = vacio('sonrisa', cb, (4.06 * Q, 0, 1.45 * Q)); cajas('sonm', [(0, (k - 3) * .8 * Q, .16 * (abs(k - 3) ** 1.6) * Q, .3 * Q, .84 * Q, (1.5 - .22 * abs(k - 3)) * Q) for k in range(7)] + [(.1 * Q, (k - 2) * .8 * Q, (.35 + .14 * abs(k - 2) ** 1.6) * Q, .3 * Q, .72 * Q, .62 * Q) for k in range(5)], [ng, di], [0] * 7 + [1] * 5).parent = E.son
         # el cartel: SUNDAY y un pollo asado; y el mismo con un pan
         for n, tx in (('cartel', 'item/cooked_chicken'), ('cartelpan', 'item/bread')):
@@ -72,6 +72,10 @@ class Cuerpos(olvido.Olvido):
 
     # ---------- ayudas ----------
     def arma(E, si): [setattr(o, 'hide_render', not si) for o in E.hac.children_recursive]
+    def empuna(E, lado=0., fuera=(0, 0, 0), g=0.):
+        """El hacha en tu mano derecha, de plano hacia la camara (que mira desde +x, girada g): mango vertical y filo hacia fuera. lado: cuanto se tumba, en grados, hacia la izquierda de la imagen."""
+        c, s, a = math.cos(rad(g)), math.sin(rad(g)), rad(45 + lado); y = Vector((-s, c, 0)); z = Vector((0, 0, 1)); r = y * math.cos(a) + z * math.sin(a); u = z * math.cos(a) - y * math.sin(a); n = (-u).cross(r)
+        E.hac.matrix_world = Matrix.Translation(E.mano(E.s, 'D') + Vector(fuera)) @ Matrix((r, n, -u)).transposed().to_4x4()
     def sonrie(E, k):
         """Sonrisa de dientes, de 0 a 1."""
         for o in E.son.children: o.hide_render = k < .03
