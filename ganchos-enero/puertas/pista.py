@@ -9,7 +9,7 @@ def cierra_(p, t, db=-2, tn=.85): ev(p, t, 'random_door_close', db, tn, 0, .5); 
 def tiza(p, t, db=-10, pan=0.): [ev(p, t + .05 * i, 'dig_stone%d' % (1 + i % 4), db - 2 * (i % 2), 2.2, pan, .06) for i in range(2)]
 
 # 1 a 3 el dragon, el mar, el apuro
-ev('p01', .0, 'enderdragon_growl1', -5, 1.1, .2, .8); grave('p01', 0, 70, 44, .6, -6); pasos_('p01', .05, .55, -12, .12, .9); cierra_('p01', .62, 0, .8); tela('p01', .80, -9)
+ev('p01', .0, 'enderdragon_growl1', -5, 1.1, .2, .8); grave('p01', 0, 70, 44, .6, -6); pasos_('p01', .05, .78, -12, .12, .9); ev('p01', .22, 'dig_wood2', -5, .7, .1, .3); ev('p01', .44, 'dig_wood3', -4, .6, .1, .3); cierra_('p01', .84, 0, .8); tela('p01', 1.0, -9)
 abre_('p02', .12); ev('p02', .30, 'liquid_water', -8, .8, .2, d['p02'] - .3); [ev('p02', .5 + .13 * k, 'random_pop', -14, 1.2 + .2 * k, .3) for k in range(3)]
 pasos_('p03', .05, d['p03'], -9, .175, 1.3); [tela('p03', t, -14, 1.5) for t in np.arange(.1, d['p03'] - .1, .35)]
 # 4 a 6 mar, desierto, banera

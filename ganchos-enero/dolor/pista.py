@@ -11,7 +11,7 @@ def llanto(p, a, b, db=-12):
 def arpegio(p, a, L, db=-11, cada=.24): [nota(p, a + cada * k, s, db - (k % 2)) for k, s in enumerate(L) if a + cada * k < d[p] + .2]
 
 # 1 a 3 el salto de todos; quien ha sido
-[ev('p01', .0, 'villager_hit%d' % k, -3 - k, tn, pan, .5) for k, tn, pan in ((1, 1., 0), (2, 1.2, -.4), (3, .85, .4))]; ev('p01', .0, 'random_successful_hit', -8, .9); grave('p01', 0, 130, 46, .3, -2); [tela('p01', .36 + .03 * k, -7, .8) for k in range(3)]
+[ev('p01', .0, 'villager_hit%d' % k, -3 - k, tn, pan, .5) for k, tn, pan in ((1, 1., 0), (2, 1.2, -.4), (3, .85, .4))]; ev('p01', .0, 'random_successful_hit', -8, .9); grave('p01', 0, 130, 46, .3, -2); [tela('p01', .36 + .03 * k, -7, .8) for k in range(3)]; [ev('p01', .86, 'villager_hit%d' % k, -5 - k, tn, pan, .5) for k, tn, pan in ((3, 1.1, .2), (1, 1.3, -.4), (4, .9, .4))]; ev('p01', .86, 'dig_wood1', -4, .8); grave('p01', .86, 120, 46, .3, -3)
 [tela('p02', t, -12, 1.6) for t in np.arange(.1, d['p02'] - .2, .2)]
 G = d['p03'] * .45; tela('p03', .05, -14, 1.4); nota('p03', .2, 13, -14, 'note_bell'); ev('p03', G, 'villager_hit1', -1, 1.25, 0, .6); [ev('p03', G + .03, 'villager_hit%d' % k, -11, tn, pan, .5) for k, tn, pan in ((2, 1.1, -.5), (3, .9, .5))]; soplo('p03', max(0, G - .1), .3, 300, 1600, -9)
 # 4 a 8 la lana

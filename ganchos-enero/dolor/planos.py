@@ -30,8 +30,11 @@ def ay(E, n, x, y, g, t, t0=0., f=0.):
 
 
 def _todos(E, t, d, t0=0.):
-    """Los cuatro dan el mismo salto a la vez, en rojo."""
-    for i, (n, x, y, g) in enumerate((('s', .15, -.10, 4), ('b', -1.15, -1.05, 12), ('f', -1.05, .98, -12), ('v', -2.5, .25, 0))): ay(E, n, x, y, g, t, t0, i * 1.3)
+    """Los cuatro dan el mismo salto a la vez, en rojo. Y otra vez: ahora, la cabeza."""
+    B = t0 + .86; h = en(t, B - .20, B + .02)
+    for i, (n, x, y, g) in enumerate((('s', .15, -.10, 4), ('b', -1.15, -1.05, 12), ('f', -1.05, .98, -12), ('v', -2.5, .25, 0))):
+        ay(E, n, x, y, g, t, t0, i * 1.3)
+        if h > 0: s = E.gente[n]; u = t - B; w = math.sin(u * 30 + i) * golpe(u, 0, .6); J = n == 's'; s.raiz.location.z += max(0., .40 * math.sin(min(math.pi, max(0., u / .46 * math.pi)))); s.pose(braI=(me(-38, 158 if J else 150, h), me(4, -16, h)), antI=me(34, 50 if J else 30, h), braD=(me(-38, 158 if J else 150, h), me(4, -16, h)), antD=me(34, 50 if J else 30, h), tor=(me(-12, 12, h), 5 * w), cab=(me(-16, 14, h), 6 * w, 5 * w), musI=(6, 10), musD=(-6, 10)); s.cara(susto=.9 * (1 - h), pena=.6 + .4 * h, boca=1, parp=.8 * h); E.duele(n, t, B) if u >= 0 else None
     luz3(E, (-.4, 0), 1.2); q = su(t / d); E.mira(Vector((me(5.3, 4.5, q), me(-.5, .15, q), me(1.0, 1.35, q))) + temblor(t, .02 * golpe(t, t0, .3)), (-.3, .0, me(1.36, 1.30, q)), 24, me(-4, 2, q))
 def p01(E): E.base('dia', CALLE, 'sbfv')
 def m01(E, t, d): _todos(E, t, d)

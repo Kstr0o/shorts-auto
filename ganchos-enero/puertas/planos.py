@@ -10,7 +10,7 @@ FRASES = ["In this village, a door never opens to the same place twice.", "And y
           "And then, one night, it opens by itself.", "And it's him. With a beard.", "He's been opening doors, too.", "So you hug him. And behind you, the door goes click."]
 PAUSA = [.2, .3, .3, .4, .5, .35, .5, .35, .4, .35, 0]
 BLOQUES = [(0, 1), (2, 3), (4, 5), (6, 7), (8, 9), (10, 10)]
-ENTRA = [0, (0, 1.30, 0), 1, 2, (2, .75, 0), (2, 1.50, 0), 3, (3, 1.0, 0), 4, (4, 1.55, 0), 5, (5, 1.60, 0), 6, (6, .90, 0), 7, (7, 1.30, 0), 8, (8, .75, 0), 9, 10, (10, 1.15, 0), (10, 2.60, 0)]
+ENTRA = [0, (0, 1.42, 0), 1, 2, (2, .75, 0), (2, 1.50, 0), 3, (3, 1.0, 0), 4, (4, 1.55, 0), 5, (5, 1.60, 0), 6, (6, .90, 0), 7, (7, 1.30, 0), 8, (8, .75, 0), 9, 10, (10, 1.15, 0), (10, 2.60, 0)]
 tiempos = lambda voz=None: comun.tiempos(FRASES, PAUSA, voz)
 cortes = lambda T: comun.cortes(T, ENTRA, .9)
 construir = puertas.Puertas
@@ -33,7 +33,7 @@ def peces(E, t, x=-7.35, mira=0.):
 # ---------- detras de tu puerta ----------
 def _arranque(E, t, d):
     """La cabeza del dragon ha salido por tu puerta. Empujas la hoja contra su morro hasta que se mete, das el portazo y te quedas de espaldas a la puerta."""
-    s = E.s; G = .62; k = en(t, .06, G); z_ = math.sin(t * 26) * (1 - k); E.abre(me(.62, 0, min(1, k * 1.0) ** 2) if t < G else 0); E.dragon(me(-5.55, -7.9, k ** 1.5), t, 34 + 8 * math.sin(t * 14) * (1 - k), cab=3 * z_, z=-1.12); v_ = en(t, G - .04, G + .42)
+    s = E.s; G = .84; k = .50 * en(t, .02, .22) - .46 * en(t, .24, .46) + .96 * en(t, .50, G); z_ = math.sin(t * 26) * (1 - k); E.abre(.62 * (1 - k ** 2) if t < G else 0); E.dragon(me(-5.55, -7.9, k ** 1.5), t, 34 + 8 * math.sin(t * 14) * (1 - k), cab=3 * z_, z=-1.12); v_ = en(t, G - .04, G + .40)
     s.en(me(me(-5.95, -6.2, k), -6.25, v_), me(me(-1.0, -.35, k), .5, v_), 0, me(me(118, 150, k), 0, v_)); s.pose(braI=(me(80, 20, v_), me(-4, 34, v_)), antI=me(16, 6, v_), braD=(me(80, 20, v_), me(-4, 34, v_)), antD=me(16, 6, v_), tor=(me(26, -4, v_), 0), cab=(me(-10, -4, v_), me(-58, 0, v_)), musI=me(36, 4, v_), panI=me(-10, -6, v_), musD=me(-32, 4, v_), panD=me(-18, -6, v_)); s.cara(susto=1, pena=.7, boca=me(.9, .5, v_), mira=-.5 * (1 - v_))
     foco(E.k1, (-2.6, 2.6, 4.2), (-6.4, .2, 1.1), 260, CAL, 1.6); foco(E.k2, (-2.8, -2.6, 2.4), (-6.2, -.2, 1.1), 130, FRI, 2.); bombilla(E.b1, (-7.6, .5, 1.9), 60 * (1 - .9 * k), MOR); q = su(t / d)
     E.mira(Vector((me(-1.3, -1.9, q), me(.0, .35, q), me(1.45, 1.5, q))) + temblor(t, .016 * (1 - k) + .05 * golpe(t, G, .2) * (t > G)), (-6.2, me(-.12, .30, q), me(1.10, 1.15, q)), 24, me(-5, 1, q))
