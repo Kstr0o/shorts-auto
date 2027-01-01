@@ -40,3 +40,9 @@ pasos_('p21', .03, .4, -10, .18, .9, 'step_wood', 4); ev('p21', .15, 'villager_y
 # musica: "Hyperfun" desde el primer golpe; se corta en seco cuando te despiertas llorando y vuelve cuando la mesa esta llena
 musica(0, P['p09'][0], 0, 0, .0, .03); musica(P['p20'][0], TOT, 0, 0, .03, .05)
 FIN = P['p20'][0]
+
+# huecos en efectos y musica para que se oiga cada palabra (medido con tapa.py)
+def hueco(a, b, db):
+    t = np.arange(len(FX)) / SR; g = np.interp(t, [a - .06, a, b, b + .12], [0, 1, 1, 0])
+    for X, k in ((FX, 1), (MU, .6)): X *= (10 ** (db * k * g / 20))[:, None].astype(X.dtype)
+for h in ((4.81, 4.97, -9), (6.27, 6.5, -5), (9.95, 10.15, -7), (22.29, 22.53, -4), (24.31, 24.49, -3)): hueco(*h)

@@ -56,6 +56,7 @@ def m04(E, t, d):
     """Corres hacia la camara con una torre de lana en brazos que no te deja ver."""
     s = E.s; a = t * 15; w = math.sin(a); x = -2.2 + 1.15 * t; s.en(x, 0, 0, 0); anda(s, a, 1.1, braI=(84, -8), antI=14, braD=(84, -8), antD=14, tor=(-10, 3 * w), cab=(0, -34 * math.cos(t * 3), 8)); s.cara(susto=.3, boca=.4, enfado=.4)
     for k, o in enumerate(E.rol): o.location = (x + .74, (.34, -.34, .0)[k], (1.02, 1.02, .44)[k] + .04 * abs(w)); o.rotation_euler = (rad(4 * w), 0, rad((5, -6, 2)[k]))
+    bpy.context.view_layer.update(); M = s.j['cab'].matrix_world; o.location = M @ Vector((0, 0, .83 + .03 * abs(w))); o.rotation_euler = M.to_euler(); o.rotation_euler.x += rad(4 * w)     # el tercero, en equilibrio en la cabeza
     luz3(E, (x, 0), 1.2); q = su(t / d); E.mira((x + me(4.2, 3.7, q), me(.7, .3, q), me(1.2, 1.4, q)), (x + .2, -.08, me(1.16, 1.22, q)), 24, me(3, -3, q))
 def p05(E): E.base('dia', CALLE + ('lanacasa', 'lanapuerta'), 's')
 def m05(E, t, d):
