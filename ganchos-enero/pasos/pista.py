@@ -28,7 +28,7 @@ pisa('p12', 6.5, 8, -5, 1.05, -.5); soplo('p12', 0, d['p12'], 300, 1200, -9)
 pisa('p13', 6, 2, -5, 1.1, -.5, 0, .24); soplo('p13', .1, .4, 400, 1800, -6); ev('p13', .14, 'random_levelup', -11, 1.4, 0, .7, sale=.2); ev('p13', min(.64, d['p13'] - .05), 'step_gravel1', -4, .8, 0, .2)
 pisa('p14', 4.2, 0, -5, 1.15, -.5); [ev('p14', t, 'dig_wood%d' % (1 + k % 3), -11, 2.1, (-.4, .4)[k % 2], .05) for k, t in enumerate(np.arange(.05, d['p14'] * .55, math.pi / 15))]; ev('p14', d['p14'] * .6, 'villager_hit2', -8, 1., -.4, .4); ev('p14', d['p14'] * .68, 'villager_hit4', -9, 1.15, .4, .4)
 # 15 a 17 nueve, cuatro, oh no
-pisa('p15', 5.5, -2, -4, 1.3, -1.); pisa('p16', 4.5, -6, -4, 1.5, -1.); ev('p17', .02, 'random_pop', -4, .9, 0, .2); grave('p17', .05, 85, 36, .6, -5); nota('p17', .45, 0, -9); nota('p17', .6, -4, -9)
+pisa('p15', 4., -2, -4, 1.3, -1.); pisa('p16', 3.5, -6, -4, 1.5, -1.); ev('p17', .02, 'random_pop', -4, .9, 0, .2); grave('p17', .05, 85, 36, .6, -5); nota('p17', .45, 0, -9); nota('p17', .6, -4, -9)
 # 18 a 21 el bebe, nadie se mueve, y la gallina
 [ev('p18', t, 'villager_hit%d' % k, -11, 1. + .1 * k, pan, .3) for t, k, pan in ((.05, 1, -.5), (.2, 2, .5), (.35, 3, 0))]; ev('p18', .55, 'chicken_say3', -16, 2.2, 0, .25)
 late('p19', .05, -6); late('p19', .62, -5, 1.05) if d['p19'] > .8 else None; late('p19', 1.15, -4, 1.1) if d['p19'] > 1.3 else None

@@ -32,10 +32,10 @@ ev('p10', .30, 'dig_snow1', -4, .8, 0, .2); ev('p10', .34, 'dig_wood2', -5, .7, 
 ev('p13', .0, 'random_break', -1, .8, 0, .4); ev('p13', .03, 'dig_wood1', 0, .6, 0, .3); ev('p13', .08, 'villager_hit4', -4, 1.75, 0, .6, sale=.3); soplo('p13', .05, min(1.1, d['p13']), 1600, 250, -5); ev('p13', min(1.15, d['p13'] - .1), 'damage_fallbig', -9, .7, 0, .4)
 # 14 y 15 ni trepar ni cuerda
 [ev('p14', t, 'dig_stone%d' % (1 + k % 3), -8, 1.4, 0, .12) for k, t in enumerate(np.arange(.1, d['p14'] - .1, .3))]; ev('p14', .3, 'villager_no3', -9, 1.8, 0, .5)
-[tela('p15', t, -9, 1.3) for t in np.arange(.05, .75, .12)]; ev('p15', .80, 'random_bow', -7, .6, 0, .3); ev('p15', .95, 'villager_no1', -10, .9, -.2, .6); nota('p15', .8, -2, -10); nota('p15', 1.05, -5, -10)
+[tela('p15', t, -9, 1.3) for t in np.arange(.05, .62, .12)]; ev('p15', .66, 'random_bow', -7, .6, 0, .3); ev('p15', .74, 'villager_no1', -10, .9, -.2, .6); nota('p15', .66, -2, -10); nota('p15', .84, -5, -10)
 # 16 y 17 el pez, otra vez
 ev('p16', .05, 'random_door_open', -5, .9, 0, .3); ev('p16', .2, 'dig_snow1', -4, 1., 0, .2); arpegio('p16', .30, (0, 4, 7, 12), -7, .07); soplo('p16', .2, .3, 400, 1500, -9)
-resbala('p17', .28, -2); ev('p17', .30, 'villager_hit3', -9, 1., 0, .4); culazo('p17', .84, 2); ev('p17', 1.1, 'dig_snow1', 0, .8, 0, .25); ev('p17', 1.1, 'liquid_lavapop', -4, .9, 0, .12)
+resbala('p17', .28, -2); ev('p17', .30, 'villager_hit3', -9, 1., 0, .4); culazo('p17', .84, 2); ev('p17', .96, 'dig_snow1', 0, .8, 0, .25); ev('p17', .96, 'liquid_lavapop', -4, .9, 0, .12)
 # 18 a 20 la risa de abajo
 ev('p18', .05, 'liquid_lavapop', -14, .6, .3, .15); [nota('p18', t, s, -13, 'note_bell') for t, s in ((.35, 7), (.62, 8), (.9, 9)) if t < d['p18'] * .48]; ev('p18', d['p18'] * .5, 'horse_breathe1', -8, 2.1, 0, .25); jaja('p18', d['p18'] * .60, d['p18'], -7, 1.9, .12)
 jaja('p19', 0, d['p19'], -5, 1.85, .12); globo('p19', 0, d['p19'] * .9, -7); arpegio('p19', .1, (0, 4, 7, 12, 16, 19), -9, .12)

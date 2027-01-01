@@ -16,6 +16,13 @@ EC = 1.22                                                                       
 GI = 16.                                                                        # cuantas veces mas grande es el de fuera
 
 
+def brillo():
+    """La luz de dentro: un resplandor que va del naranja de los bordes al amarillo del centro."""
+    m = luce('oro', (255, 214, 120), 1.); nt = m.node_tree; N = nt.nodes.new; co, ma, gr, ra = N('ShaderNodeTexCoord'), N('ShaderNodeMapping'), N('ShaderNodeTexGradient'), N('ShaderNodeValToRGB'); gr.gradient_type = 'SPHERICAL'; e = 1 / (8.6 * Q); ma.inputs['Scale'].default_value = (e, e, 0); c = ra.color_ramp; c.elements[0].position, c.elements[0].color = .05, (.30, .07, .006, 1); c.elements[1].position, c.elements[1].color = .95, (1., .70, .24, 1); k = c.elements.new(.5); k.color = (.95, .33, .04, 1)
+    for a, b in ((co.outputs['Object'], ma.inputs['Vector']), (ma.outputs[0], gr.inputs[0]), (gr.outputs['Fac'], ra.inputs[0]), (ra.outputs[0], nt.nodes['P'].inputs['Emission Color'])): nt.links.new(a, b)
+    nt.nodes['P'].inputs['Emission Strength'].default_value = 1.7; return m
+
+
 class Cofre:
     """Cofre del juego, hueco, mirando a +x, con su tapa y un fondo que brilla."""
     def __init__(s, n, padre=None, luz=None):
@@ -37,18 +44,25 @@ class Aldea(olvido.Olvido):
         def grupo(n, loc=(0, 0, 0)): G[n] = vacio(n, None, loc); return G[n]
         E.w, E.g, E.i = Vaca(), miedo.Gallina('galc'), bichos.Jugador('gigante'); E.gente.update(w=E.w, g=E.g, i=E.i)
         for n in 'wg': q = E.gente[n]; q.en = lambda x, y, z=0, giro=0, en=q.en: en(x, y, z + (camino(x, y) if z < .5 and x < 100 else 0), giro)
-        or_ = luce('oro', (255, 214, 120), 5.); E.cof = Cofre('mio', None, or_); G['cofre'] = E.cof.r; E.otr = [Cofre('otro%d' % k) for k in range(3)]; [G.__setitem__('otro%d' % k, c.r) for k, c in enumerate(E.otr)]
+        or_ = brillo(); E.cof = Cofre('mio', None, or_); G['cofre'] = E.cof.r; E.otr = [Cofre('otro%d' % k) for k in range(3)]; [G.__setitem__('otro%d' % k, c.r) for k, c in enumerate(E.otr)]
         # la calle en pequeno, dentro del cofre: tu casa, un trozo de camino, dos arboles, un cofrecito y tu
         v = E.min = grupo('mini'); C = mc.Mundo()
-        for x in range(-17, 7):
-            for y in range(-9, 9):
+        for x in range(-17, 8):
+            for y in range(-12, 12):
                 if not (-15 < x < -7 and -4 < y < 4): C.pon(x, y, -1, 'dirt_path' if -2 <= y < 2 and x > -8 else 'grass_block', **({} if -2 <= y < 2 and x > -8 else dict(snowy='false')))
         for x, y, f in ((-3, 4, 'poppy'), (1, -4, 'dandelion'), (2, 5, 'oxeye_daisy'), (-5, -5, 'short_grass'), (0, 6, 'short_grass'), (4, -6, 'poppy')): C.pon(x, y, 0, f)
         import mundo
-        for x, y, h in ((-3, -7, 4), (-4, 7, 5), (3, 7, 4)): mundo.roble(C, x, y, 0, h, r, 'oak_leaves', 'oak_log')
-        C.malla('minis', padre=v)
-        for o in [o for o in list(E.casa.children) if o.name.startswith('casa0') and abs(o.location.y) < 1][:1]: c = o.copy(); bpy.context.scene.collection.objects.link(c); c.parent = v
-        for y in (-2, 2): cajas('minluz%d' % y, [(-7.52, y + .5, 1.5, .10, .96, .96)], [luce('luzvm', (255, 190, 96), 3.)]).parent = v
+        for x, y, h in ((4, -9, 3), (4, 10, 3)): mundo.roble(C, x, y, 0, h, r, 'oak_leaves', 'oak_log')
+        C.malla('minis', padre=v); C = mc.Mundo()
+        for x in range(-13, -9):
+            C.pon(x, 0, 6, 'spruce_slab', type='bottom', waterlogged='false')
+            for i in (2, 3): [C.pon(x, y, 2 + i, 'spruce_stairs', facing=f, half='bottom', shape='straight', waterlogged='false') for y, f in ((-4 + i, 'north'), (4 - i, 'south'))]
+        te = C.malla('tejado', padre=E.casa)                                    # tapa el agujero que dejo la casa de otro video
+        for y in (10, -10): q = te.copy(); bpy.context.scene.collection.objects.link(q); q.parent = E.casa; q.location = (0, y, 0)
+        for o in [o for o in list(E.casa.children) if o.name.startswith('casa0') and abs(o.location.y) < 1][:1]: 
+            for k, (x, y, g, e) in enumerate(((-11, 0, 0, 1), (-5.4, -8.8, 66, .74), (-6.0, 8.8, -68, .74))):
+                p = vacio('minic%d' % k, v, (x, y, 0)); p.rotation_euler.z = rad(g); p.scale = (e,) * 3; c = o.copy(); bpy.context.scene.collection.objects.link(c); c.parent = p; c.location = (11, 0, 0); c = te.copy(); bpy.context.scene.collection.objects.link(c); c.parent = p; c.location = (11, 0, 0)
+                for u in (-2, 2): cajas('minluz%d%d' % (k, u), [(3.48, u + .5, 1.5, .10, .96, .96)], [luce('luzvm', (255, 190, 96), 3.)]).parent = p
         E.mic = Cofre('micro', v, or_); E.mim = bichos.Jugador('mini'); E.mim.raiz.parent = v; E.mif = seres.Aldeano('minif', 'farmer'); E.mif.raiz.parent = v
         for o in (E.mim, E.mif): o.pose(); o.cara()
         # el cofre de fuera: paredes de tabla y tapa, gigantes

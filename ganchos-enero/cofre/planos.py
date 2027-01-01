@@ -7,9 +7,9 @@ import comun
 from cofre import Q, rad, EC, GI
 
 FRASES = ["In this village, nobody opens their chest.", "And yours is already open.", "Just a crack. And there's a light on in there.", "So the whole street piles on top of it.", "And you wait until they're all asleep.", "And you look.", "It's a village. A tiny one.", "With a tiny chest. And a tiny you, looking in.", "So you poke him.", "And something pokes you.", "You look up. And it's you.", "So you close the lid. Slowly. Slowly.", "Because yours is closing, too."]
-PAUSA = [.2, .3, .35, .35, .3, .45, .35, .35, .45, .55, .6, .35, 0]
+PAUSA = [.2, .3, .35, .35, .3, .45, .6, .35, .45, .55, .9, .35, 0]
 BLOQUES = [(0, 1), (2, 3), (4, 5), (6, 7), (8, 9), (10, 10), (11, 12)]
-ENTRA = [0, (0, 1.15, 0), 1, 2, (2, .95, 0), 3, 4, 5, 6, (6, .95, 0), 7, (7, 1.2, 0), 8, 9, 10, (10, .85, 0), 11, (11, 1.4, 0), 12]
+ENTRA = [0, (0, 1.15, 0), 1, 2, (2, .95, 0), 3, 4, 5, 6, (6, .95, 0), 7, (7, 1.2, 0), 8, 9, 10, (10, .62, 0), 11, (11, 1.4, 0), 12]
 tiempos = lambda voz=None: comun.tiempos(FRASES, PAUSA, voz)
 cortes = lambda T: comun.cortes(T, ENTRA, .45)
 construir = cofre.Aldea
@@ -80,7 +80,7 @@ def m08(E, t, d):
 def p09(E): E.base('ocaso', CALLE + ('cofre', 'mini'), '')
 def m09(E, t, d):
     """Dentro del cofre: tu casa, tu calle y sus ventanas encendidas, del tamano de un juguete."""
-    z = .30; E.cof.en(0, 0, 0, 90, 1., 1.5); E.cof.f.hide_render = True; E.replica(t, .22, 0, z, 0, .049); q = su(t / d); foco(E.k1, (.9, .7, 2.6), (0, 0, z), 46, ORO, .5); foco(E.k2, (1.4, -.9, 1.9), (0, 0, z), 26, FRI, .8); foco(E.k3, (-.9, .2, 1.9), (0, 0, z), 30, ALB, .5); E.mira((me(1.75, 1.05, q), me(.35, .05, q), me(2.15, 1.35, q)), (me(.0, -.10, q), .0, me(.50, .46, q)), 26, me(8, -2, q))
+    z = .30; E.cof.en(0, 0, 0, 90, 1., 1.5); E.cof.f.hide_render = True; E.replica(t, .22, 0, z, 0, .049); q = su(t / d); foco(E.k1, (.9, .7, 2.6), (0, 0, z), 92, ORO, .5); foco(E.k2, (1.4, -.9, 1.9), (0, 0, z), 52, FRI, .8); foco(E.k3, (-.9, .2, 1.9), (0, 0, z), 50, ALB, .5); E.mira((me(1.45, .95, q), me(.35, .05, q), me(2.45, 1.85, q)), (me(.0, -.14, q), .0, me(.46, .40, q)), 26, me(8, -2, q))
 def tilt(E, p, h, f, g, ap=.6):
     """Camara alta con poco fondo enfocado: la calle parece una maqueta."""
     E.mira(p, h, f, g); c = E.cam.data.dof; c.use_dof = True; c.focus_distance = (Vector(p) - Vector(h)).length; c.aperture_fstop = ap
@@ -107,11 +107,11 @@ def m12(E, t, d):
 def p13(E): E.base('ocaso', CALLE + ('cofre', 'mini', 'palop'), 's')
 def m13(E, t, d):
     """Con un palito, desde arriba, le das en la espalda al de dentro."""
-    z = .30; k = en(t, .12, .34) * (1 - .55 * en(t, .40, .58)) + .55 * en(t, .62, .78); E.cof.en(0, 0, 0, 90, 1., 1.5); E.cof.f.hide_render = True; E.replica(t, .22, 0, z, 0, .049); g = .25 * golpe(t, .34, .2); E.mim.raiz.rotation_euler.y = rad(30 * g * 3); p = E.mim.raiz.matrix_world.translation; E.pap.location = (.195, .02, me(z + .34, z + .105, k)); E.pap.rotation_euler = (rad(-14), rad(-16), 0); E.s.en(0, 0, -60); foco(E.k1, (.9, .7, 2.6), (0, 0, z), 46, ORO, .5); foco(E.k2, (1.4, -.9, 1.9), (0, 0, z), 28, FRI, .8); foco(E.k3, (-.9, .2, 1.9), (0, 0, z), 30, ALB, .5); q = su(t / d); E.mira((me(.82, .74, q), me(-.14, .04, q), me(1.36, 1.26, q)), (.13, .0, me(.40, .39, q)), 34, me(-5, 2, q))
+    z = .30; k = en(t, .12, .34) * (1 - .55 * en(t, .40, .58)) + .55 * en(t, .62, .78); E.cof.en(0, 0, 0, 90, 1., 1.5); E.cof.f.hide_render = True; E.replica(t, .22, 0, z, 0, .049); g = .25 * golpe(t, .34, .2); E.mim.raiz.rotation_euler.y = rad(30 * g * 3); p = E.mim.raiz.matrix_world.translation; E.pap.location = (.195, .02, me(z + .34, z + .105, k)); E.pap.rotation_euler = (rad(-14), rad(-16), 0); E.s.en(0, 0, -60); foco(E.k1, (.9, .7, 2.6), (0, 0, z), 80, ORO, .5); foco(E.k2, (1.4, -.9, 1.9), (0, 0, z), 46, FRI, .8); foco(E.k3, (-.9, .2, 1.9), (0, 0, z), 30, ALB, .5); q = su(t / d); E.mira((me(.82, .74, q), me(-.14, .04, q), me(1.36, 1.26, q)), (.13, .0, me(.40, .39, q)), 34, me(-5, 2, q))
 def p14(E): E.base('ocaso', GIG + ('cofre', 'palog'), 's')
 def m14(E, t, d):
     """Un palo enorme baja del cielo y te da a ti en la espalda."""
-    k = en(t, .10, .36); b = en(t, .50, .80); g = en(t, .31, .42) * golpe(max(t, .42), .42, .25); _tuyo(E, t, 1, fu=.6, tor=(34 + 30 * g, 0), cab=(20 - 46 * en(t, .36, .48), 0), braI=(58, 12 + 50 * g), braD=(58, 12 + 50 * g)); E.s.raiz.location.z -= .10 * g; E.s.cara(susto=1, boca=en(t, .34, .42), parp=parpadeo(t, .38)); E.pag.location = (-.62, .05, me(6.5, 1.55, k) + 1.3 * b); E.pag.rotation_euler = (rad(-9), rad(-13), 0); luz3(E, (.1, 0), 1.25, 1.3, ALB, FRI, h=1.3); q = su(t / d); E.mira((me(5.2, 4.6, q), me(.6, .2, q), me(1.3, 1.15, q)), (-.1, .0, me(1.60, 1.55, q)), 22, me(3, -3, q) + 2 * g * math.sin(t * 50))
+    k = en(t, .10, .36); b = en(t, .50, .80); g = en(t, .31, .42) * golpe(max(t, .42), .42, .25); _tuyo(E, t, 1, fu=.6, tor=(34 + 30 * g, 0), cab=(20 - 46 * en(t, .34, .58), 0), braI=(58, 12 + 50 * g), braD=(58, 12 + 50 * g)); E.s.raiz.location.z -= .10 * g; E.s.cara(susto=1, boca=en(t, .34, .42), parp=parpadeo(t, .38)); E.pag.location = (-.62, .05, me(6.5, 1.55, k) + 1.3 * b); E.pag.rotation_euler = (rad(-9), rad(-13), 0); luz3(E, (.1, 0), 1.25, 1.3, ALB, FRI, h=1.3); q = su(t / d); E.mira((me(5.2, 4.6, q), me(.6, .2, q), me(1.3, 1.15, q)), (-.1, .0, me(1.60, 1.55, q)), 22, me(3, -3, q) + 2 * g * math.sin(t * 50))
 
 
 # ---------- eres tu ----------
@@ -122,7 +122,7 @@ def m15(E, t, d):
 def p16(E): E.base('ocaso', GIG + ('cofre',), 'si')
 def m16(E, t, d):
     """Por encima del tejado, enorme, tu propia cara, mirandote."""
-    k = en(t, .0, .5); E.gigante(t, -24, 0, me(-7, 1.5, k)); E.i.cara(susto=.8, boca=.3 * en(t, .7, .9), mira=0); s = E.s; E.abre_cofre(t + 3, 3.6, 0, .9); s.en(2.5, .0, 0, 180); s.pose(cab=(-40, 0), tor=(-4, 0), braI=(12, 14), antI=10, braD=(12, 14), antD=10); luz3(E, (2.5, 0), 1., 1., ALB, FRI, h=1.4); foco(E.b1 if 0 else E.k4, (2, 6, 12), (-20, 0, 22), 9000, ORO, 6.); q = su(t / d); E.mira((me(9.6, 9.0, q), me(-.6, .2, q), .7), (-2., .0, me(5.2, 6.4, q)), 17, me(-3, 2, q))
+    k = en(t, .0, .5); E.gigante(t, -24, 0, me(-7, 1.5, k)); E.i.cara(susto=.8, boca=.3 * en(t, .7, .9), mira=0); s = E.s; E.abre_cofre(t + 3, 3.6, 0, .9); s.en(2.5, .0, 0, 180); s.pose(cab=(-40, 0), tor=(-4, 0), braI=(12, 14), antI=10, braD=(12, 14), antD=10); luz3(E, (2.5, 0), 1., 1., ALB, FRI, h=1.4); foco(E.b1 if 0 else E.k4, (2, 6, 12), (-20, 0, 22), 9000, ORO, 6.); q = su(t / d); E.mira((me(9.6, 9.0, q), me(-.6, .2, q), .7), (-2., .0, me(4.4, 5.1, q)), 17, me(-3, 2, q))
 
 
 # ---------- la tapa ----------
@@ -137,9 +137,9 @@ def m18(E, t, d):
 def p19(E): E.base('ocaso', GIG + ('cofre', 'tapag'), 'sfpb')
 def m19(E, t, d):
     """Sobre toda la aldea baja una tapa del tamano del cielo. Solo queda una raya de luz."""
-    k = su(t / (d * .95)); E.tap.rotation_euler.x = rad(me(74, 11, k)); E.abre_cofre(t + 3, 3.4, 0, me(.5, .12, k)); s = E.s; s.en(2.3, .0, 0, 180); s.pose(cab=(-36, 0), tor=(-4, 0), braI=(40, 10), antI=10, braD=(40, 10), antD=10); w = math.sin(t * 17)
+    k = su(t / (d * .95)); E.tap.rotation_euler.x = rad(me(74, 11, k)); E.abre_cofre(t + 3, 3.4, 0, me(.20, .06, k)); s = E.s; s.en(2.3, .0, 0, 180); s.pose(cab=(-36, 0), tor=(-4, 0), braI=(40, 10), antI=10, braD=(40, 10), antD=10); w = math.sin(t * 17)
     for n, x, y, g in (('f', -.5, -2.1, 150), ('p', -.8, 2.0, 205), ('b', -2.6, -.6, 170)): r = E.gente[n]; r.en(x, y, 0, g); r.pose(cab=(-36, 0), braI=(70, 120 + 5 * w), antI=100, braD=(70, 120 - 5 * w), antD=100)
-    luz3(E, (1, 0), me(1.2, .8, k), 1.5, ALB, FRI, h=1.6); q = su(t / d); E.mira((me(9.4, 8.6, q), me(-.8, .2, q), .75), (-2., .0, me(5.4, 4.6, q)), 17, me(3, -1, q))
+    luz3(E, (1, 0), me(1.2, .8, k), 1.5, ALB, FRI, h=1.6); q = su(t / d); E.mira((me(9.4, 8.6, q), me(-.8, .2, q), .75), (-2., .0, me(4.6, 4.0, q)), 17, me(3, -1, q))
 
 
 def _dos(m):

@@ -7,9 +7,9 @@ import comun
 from risa import Q, rad, Z, FONDO
 
 FRASES = ["In this village, if you laugh, you float away.", "And the baker just slipped on a fish.", "So everybody bites their lip.", "And then, somebody snorts.", "Nine people gone. One fish.", "So you ban jokes. And birthdays. And fish.", "And for ten years, nobody smiles.", "Until a little kid falls down the mine.", "Too deep to climb. Too deep for a rope.", "So you go and get the fish.", "And down in the dark, somebody giggles.", "And up she comes.", "And now, everybody's laughing."]
-PAUSA = [.2, .35, .3, .45, .35, .35, .45, .4, .35, .55, .3, .4, 0]
+PAUSA = [.3, .35, .3, .45, .35, .35, .45, .4, .35, 1.15, .3, .4, 0]
 BLOQUES = [(0, 1), (2, 3), (4, 5), (6, 7), (8, 9), (10, 12)]
-ENTRA = [0, (0, 1.30, 0), 1, 2, 3, 4, (4, 1.0, 0), 5, (5, 1.0, 0), (5, 1.9, 0), 6, 7, (7, 1.3, 0), 8, (8, 1.1, 0), 9, (9, .95, 0), 10, 11, 12]
+ENTRA = [0, (0, 1.15, 0), 1, 2, 3, 4, (4, 1.0, 0), 5, (5, .90, 0), (5, 1.60, 0), 6, 7, (7, .85, 0), 8, (8, 1.1, 0), 9, (9, .80, 0), 10, 11, 12]
 tiempos = lambda voz=None: comun.tiempos(FRASES, PAUSA, voz)
 cortes = lambda T: comun.cortes(T, ENTRA, .30)
 construir = risa.Risa
@@ -60,8 +60,8 @@ def m05(E, t, d):
     """De cerca: el pescador se pone rojo, se le escapa por la nariz... y los pies se le levantan del suelo."""
     k = en(t, d * .50, d * .58); z = .9 * en(t, d * .56, d + .35)
     if k < .5: E.aguanta('b', 0, -.1, 0, t, 1.3)
-    else: E.carcajada('b', 0, -.1, z, 0, t)
-    E.hincha(dict(b=(1.15 + .12 * math.sin(t * 30)) * (1 - k), f=1)); E.aguanta('f', -.9, .72, -20, t, 1, 1); E.f.cara(susto=1, mira=(-1, 0), pena=.5); luz3(E, (.2, 0), 1., .95, h=1.5); q = su(t / d); E.mira((me(2.9, 2.7, q), me(-.35, .1, q), me(1.35, 1.3, q)), (.0, .08, 1.42 + .6 * z), 24, me(-3, 3, q)); E.rie(t, (.45, -.1, 1.45 + z), .75 * k, 8)
+    else: q, u = en(t, d * .54, d * .54 + .35), math.sin(t * 7); E.carcajada('b', 0, -.1, z, 0, t, musI=((40 + 34 * u) * q, 10 * q), musD=((40 - 34 * u) * q, 10 * q))
+    E.hincha(dict(b=(1.15 + .12 * math.sin(t * 30)) * (1 - k), f=1)); E.aguanta('f', -.9, .72, -20, t, 1, 1); E.f.cara(susto=1, mira=(-1, 0), pena=.5); luz3(E, (.2, 0), 1., .95, h=1.5); q = su(t / d); E.mira((me(2.9, 2.7, q), me(-.35, .1, q), me(1.35, 1.3, q)), (.0, .08, 1.42 + .6 * z), 24, me(-3, 3, q)); E.rie(t, (.30, -.1, 2.02 + z), .52 * k, 8)
 
 
 # ---------- nueve menos ----------
@@ -80,7 +80,7 @@ def _cartel(E, x=0., y=0., z=1.65): v = E.grupos['cartel']; v.location = (x, y, 
 def p08(E): E.base('dia', CALLE + ('cartel',), 'sf')
 def m08(E, t, d):
     """Cartel: HA HA, la tarta y el pez. Tachas las risas de un brochazo."""
-    _cartel(E, -.9, .42, 1.62); k = en(t, .25, .45); s = E.s; s.en(.15, -1.05, 0, 128); s.pose(braD=(me(60, 118, k), 20), antD=me(70, 14, k), braI=(10, 8), antI=20, cab=(-10, -30), tor=(0, me(-14, 10, k))); s.cara(enfado=.9); E.tacha(0, t - .40); luz3(E, (-.6, 0), 1.2, 1.1, h=1.6); q = su(t / d); E.mira((me(4.6, 4.0, q), me(.2, -.05, q), 1.4), (-.8, -.30, me(1.40, 1.44, q)), 24, me(3, -1, q)); quieto(E.f, -2.2, 1.55, -30, t); E.f.cara(pena=.9)
+    _cartel(E, -.9, .42, 1.62); k = en(t, .25, .45); s = E.s; s.en(.15, -.98, 0, 128); s.pose(braD=(me(60, 118, k), 20), antD=me(70, 14, k), braI=(10, 8), antI=20, cab=(-10, -30), tor=(0, me(-14, 10, k))); s.cara(enfado=.9); E.tacha(0, t - .40); luz3(E, (-.6, 0), 1.2, 1.1, h=1.6); q = su(t / d); E.mira((me(5.0, 4.6, q), me(.5, .25, q), 1.4), (-.8, -.06, me(1.40, 1.44, q)), 24, me(3, -1, q)); quieto(E.f, -2.2, 1.55, -30, t); E.f.cara(pena=.9)
 def p09(E): E.base('dia', CALLE + ('mesita', 'tarta'), 'sn')
 def m09(E, t, d):
     """Cumpleanos: la nina iba a soplar las velas. Le quitas la tarta."""
@@ -104,7 +104,7 @@ def m11(E, t, d):
 def p12(E): E.base('dia', PRADO + ('tablon',), 'n')
 def m12(E, t, d):
     """La nina cruza dando saltitos por encima del pozo. La tabla cruje."""
-    u = t / d; x = me(-2.9, .1, u); n = E.n; w = math.sin(t * 14); n.en(*zz(x, 0, .10 * (abs(x) < 1.75) + .16 * abs(math.sin(t * 7)) * (1 - en(u, .8, .95))), 0); n.pose(musI=(40 * w, 2), musD=(-40 * w, 2), braI=(-30 * w, 24), braD=(30 * w, 24), antI=20, antD=20, cab=(8, 0)); n.cara(pena=.4, parp=.2, susto=en(u, .8, .95)); E.grupos['tablon'].location = Z + Vector((0, 0, -.06 * en(u, .8, 1.))); luz3(E, zz(0, 0, 0), 1.2, 1.1, h=.9); q = su(u); E.mira(zz(me(3.9, 3.1, q), me(1.1, .4, q), me(2.1, 1.8, q)), zz(-.5, .0, me(.45, .35, q)), 24, me(3, -2, q))
+    u = t / d; x = me(-2.1, .1, u); n = E.n; w = math.sin(t * 14); n.en(*zz(x, 0, .10 * (abs(x) < 1.75) + .16 * abs(math.sin(t * 7)) * (1 - en(u, .8, .95))), 0); n.pose(musI=(40 * w, 2), musD=(-40 * w, 2), braI=(-30 * w, 24), braD=(30 * w, 24), antI=20, antD=20, cab=(8, 0)); n.cara(pena=.4, parp=.2, susto=en(u, .8, .95)); E.grupos['tablon'].location = Z + Vector((0, 0, -.06 * en(u, .8, 1.))); luz3(E, zz(0, 0, 0), 1.2, 1.1, h=.9); q = su(u); E.mira(zz(me(3.9, 3.1, q), me(1.1, .4, q), me(2.1, 1.8, q)), zz(-.5, .0, me(.45, .35, q)), 24, me(3, -2, q))
 def p13(E): E.base('dia', PRADO + ('rotos',), 'n')
 def m13(E, t, d):
     """Desde arriba: cae, cada vez mas pequena, hasta que no se ve."""
@@ -120,7 +120,7 @@ def m14(E, t, d):
 def p15(E): E.base('dia', ('prado', 'nubes', 'cuerda'), 'sfp')
 def m15(E, t, d):
     """Desde dentro: tres caras asomadas al borde y una cuerda que baja... y se queda corta."""
-    k = en(t, .05, .75); w = math.sin(t * 9); s = E.s; s.en(*zz(-1.95, 0, 0), 0); s.pose(alto=-2.5, musI=(50, 12), panI=-70, musD=(20, 12), panD=-60, tor=(58, 0), cab=(8 + 4 * w, 0), braI=(66 + 16 * math.sin(t * 16) * (1 - k), -4), antI=6, braD=(66 - 16 * math.sin(t * 16) * (1 - k), -4), antD=6); s.cara(pena=1, susto=.6, boca=.5 * k); h = E.mano(s, 'D'); g = E.grupos['cuerda']; g.location = (h.x, h.y + .06, h.z); g.rotation_euler = (rad(4 * w * k), rad(3 * w), 0); E.cue.scale.z = me(.10, .80, k)
+    k = en(t, .05, .64); w = math.sin(t * 9); s = E.s; s.en(*zz(-1.95, 0, 0), 0); s.pose(alto=-2.5, musI=(50, 12), panI=-70, musD=(20, 12), panD=-60, tor=(58, 0), cab=(8 + 4 * w, 0), braI=(66 + 16 * math.sin(t * 16) * (1 - k), -4), antI=6, braD=(66 - 16 * math.sin(t * 16) * (1 - k), -4), antD=6); s.cara(pena=1, susto=.6, boca=.5 * k); h = E.mano(s, 'D'); g = E.grupos['cuerda']; g.location = (h.x, h.y + .06, h.z); g.rotation_euler = (rad(4 * w * k), rad(3 * w), 0); E.cue.scale.z = me(.10, .80, k)
     for n, y, a in (('f', 1.0, -20), ('p', -1.05, 20)): r = E.gente[n]; r.en(*zz(-1.9, y, 0), a); r.pose(alto=-1, tor=(50, 0), cab=(12, 0), braI=(30, 6), antI=60, braD=(30, 6), antD=60); r.cara(pena=1, susto=.7, boca=.3)
     foco(E.k1, zz(.9, .6, -3.2), zz(-1.2, 0, .8), 210, CAL, 1.); foco(E.k2, zz(.6, -.8, -8.5), zz(-.6, 0, -4), 120, FRI, 1.); q = su(t / d); E.mira(zz(1.1, me(.5, .2, q), me(-6.6, -7.4, q)), zz(-.75, .0, me(-1.4, -2.2, q)), 20, me(-4, 4, q))
 
@@ -129,11 +129,11 @@ def m15(E, t, d):
 def p16(E): E.base('dia', CALLE + ('barrilab', 'pez'), 's')
 def m16(E, t, d):
     """Abres el barril. Sacas el pez y lo levantas como una espada."""
-    k = en(t, .18, .48); w = math.sin(t * 30) * (1 - k); E.grupos['barrilab'].location = (.55, -.45, -.0625); s = E.s; s.en(-.15, .0, 0, me(-14, 0, k)); s.pose(braD=(me(54, 172, k), me(4, 8, k)), antD=me(20, 6, k), braI=(14, 12), antI=60, tor=(me(30, -4, k), 0), cab=(me(10, -12, k), 0)); s.cara(enfado=.7 * k, susto=.15); h = E.mano(s, 'D'); E.pez.location = (h.x + .04, h.y, h.z + .30 * k); E.pez.rotation_euler = (rad(me(20, -45, k)), 0, rad(90)); E.pez.scale = (1.15,) * 3; luz3(E, (.1, 0), 1.3, 1.1, h=1.5); foco(E.k4, (-2.2, .0, 2.8), (0, 0, 2.3), 130 * k, (255, 220, 140), .8); q = su(t / d); E.mira((me(3.7, 3.2, q), me(.3, -.1, q), .85), (.0, -.06, me(1.35, 1.66, q)), 24, me(-4, 3, q))
+    k = en(t, .18, .48); w = math.sin(t * 30) * (1 - k); E.grupos['barrilab'].location = (.55, -.45, -.0625); s = E.s; s.en(-.15, .0, 0, me(-14, 0, k)); s.pose(braD=(me(54, 172, k), me(4, 8, k)), antD=me(20, 6, k), braI=(14, 12), antI=60, tor=(me(30, -4, k), 0), cab=(me(10, -12, k), 0)); s.cara(enfado=.7 * k, susto=.15); h = E.mano(s, 'D'); E.pez.location = (h.x + .04, h.y, h.z + .30 * k); E.pez.rotation_euler = (0, rad(me(0, 45, k)), rad(90)); E.pez.scale = (1.15,) * 3; luz3(E, (.1, 0), 1.3, 1.1, h=1.5); foco(E.k4, (-2.2, .0, 2.8), (0, 0, 2.3), 130 * k, (255, 220, 140), .8); q = su(t / d); E.mira((me(3.7, 3.2, q), me(.3, -.1, q), .85), (.0, -.06, me(1.35, 1.66, q)), 24, me(-4, 3, q))
 def p17(E): E.base('dia', ('prado', 'nubes', 'pez'), 'sfp')
 def m17(E, t, d):
     """En el borde del pozo: respiras hondo... y te resbalas con el pez a proposito."""
-    a = en(t, .0, .25); k = en(t, .28, .52); c = en(t, .56, .84); s = E.s; z = .75 * math.sin(math.pi * min(1, max(0, (t - .28) / .56))) if t < .84 else 0; s.en(*zz(-3.0 + .25 * a, .0, z), 0); s.pose(alto=-9.6 * c, musI=(me(30 * (1 - a), 118, k) - 26 * c, 6 + 16 * c), panI=-20 * (1 - c), musD=(me(0, 96, k) - 8 * c, 6 + 16 * c), panD=-10, braI=(30, 20 + 120 * k - 60 * c), antI=20, braD=(30, 20 + 120 * k - 60 * c), antD=20, tor=(-46 * k + 50 * c, 0), cab=(-10 * k + 6 * c, 0)); s.cara(susto=.9 * k, boca=.9 * k * (1 - .4 * c)); j = en(t, .30, 1.1); E.pez.location = mv(zz(-2.45, .05, .06), zz(-2.72, .0, 1.25), j) + Vector((0, 0, 1.2 * math.sin(math.pi * j))); E.pez.rotation_euler = (rad(90 * (1 - k)), rad(720 * j), rad(90))
+    a = en(t, .0, .25); k = en(t, .28, .52); c = en(t, .56, .84); s = E.s; z = .75 * math.sin(math.pi * min(1, max(0, (t - .28) / .56))) if t < .84 else 0; s.en(*zz(-3.0 + .25 * a, .0, z), 0); s.pose(alto=-9.6 * c, musI=(me(30 * (1 - a), 118, k) - 26 * c, 6 + 16 * c), panI=-20 * (1 - c), musD=(me(0, 96, k) - 8 * c, 6 + 16 * c), panD=-10, braI=(30, 20 + 120 * k - 60 * c), antI=20, braD=(30, 20 + 120 * k - 60 * c), antD=20, tor=(-46 * k + 50 * c, 0), cab=(-10 * k + 6 * c, 0)); s.cara(susto=.9 * k, boca=.9 * k * (1 - .4 * c)); j = en(t, .30, .96); E.pez.location = mv(zz(-2.45, .05, .06), zz(-2.72, .0, 1.25), j) + Vector((0, 0, 1.2 * math.sin(math.pi * j))); E.pez.rotation_euler = (rad(90 * (1 - k)), rad(720 * j), rad(90))
     for n, y, g in (('f', 1.35, -16), ('p', -1.4, 16)): r = E.gente[n]; quieto(r, Z.x - 3.9, Z.y + y, g, t, z=Z.z); r.cara(susto=.9 * k, boca=.4 * k)
     luz3(E, zz(-2.8, 0, 0), 1.3, 1.1, h=1.); q = su(t / d); E.mira(zz(me(1.6, 1.0, q), me(.5, .1, q), 1.0), zz(-2.9, .0, me(1.02, .84, q)), 24, me(3, -2, q))
 

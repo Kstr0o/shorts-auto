@@ -41,7 +41,7 @@ class Pasos(olvido.Olvido):
         E.pnl = cajas('panal', [(0, 0, .6 * Q, 5.2 * Q, 9. * Q, 4.4 * Q), (0, 0, 2.4 * Q, 5.6 * Q, 9.4 * Q, .8 * Q)], [mc.liso('panalm', (250, 250, 252), .9, .1), mc.liso('panalb', (150, 200, 250), .9)], [0, 1]); E.pnl.parent = E.s.cad
         # el viejo y el cerdo, con sus barbas
         E.bav = barba('barbav', E.v.j['cab'], M['blanco'], 3.6, 1.6); E.bav.scale.z = .95; cajas('cejav', [(4.4 * Q, s * 2. * Q, 5. * Q, .9 * Q, 2.6 * Q, 1.1 * Q) for s in (-1, 1)], [M['blanco'][0]]).parent = E.bav.parent; bpy.data.objects['cejav'].name = 'cejav'
-        E.bac = barba('barbac', E.c.j['cab'], M['blanco'], 7., -3.4, 7); cajas('cejac', [(8.2 * Q, s * 2.9 * Q, 1.9 * Q, .7 * Q, 2.4 * Q, 1. * Q) for s in (-1, 1)], [M['blanco'][1]]).parent = E.bac
+        E.bac = barba('barbac', E.c.j['cab'], M['blanco'], 7., -3.4, 7); cj = vacio('cejac', E.c.j['cab']); cajas('cejacm', [(8.3 * Q, s * 2.9 * Q, 2.4 * Q, .7 * Q, 2.4 * Q, 1. * Q) for s in (-1, 1)], [M['blanco'][1]]).parent = cj; E.cec = cj
         # numeros de la edad: blancos, o rojos desde los 80
         E.dig = vacio('edad'); G['edad'] = E.dig; E.cif = {}
         for col, rgb in (('b', (255, 250, 236)), ('r', (255, 70, 48))):
@@ -49,12 +49,13 @@ class Pasos(olvido.Olvido):
                 for n in range(10):
                     v = vacio('c%s%d%d' % (col, p, n), E.dig); o = letras('cf%s%d%d' % (col, p, n), str(n), .07, rgb, v, 1.6); w = letras('cs%s%d%d' % (col, p, n), str(n), .07, (16, 12, 18), v); w.location = (-.012, .035, -.04); E.cif[col, p, n] = (v, o, w)
         E.dig2 = vacio('cien'); G['cien'] = E.dig2; o = letras('cienl', '100', .09, (255, 70, 48), E.dig2, 1.6); w = letras('ciens', '100', .09, (16, 12, 18), E.dig2); w.location = (-.012, .035, -.035)
+        E.dig3 = vacio('noventa'); G['noventa'] = E.dig3; o = letras('novl', '90', .07, (255, 70, 48), E.dig3, 1.6); w = letras('novs', '90', .07, (16, 12, 18), E.dig3); w.location = (-.012, .035, -.04)
         # lapida, pala y mecedora
         v = grupo('lapida'); tabla('lapm', [(0, 0, .55, .24, .90, 1.1, 0), (0, 0, 1.16, .24, .62, .16, 0), (0, 0, .05, .42, 1.1, .12, 1), (.75, 0, .02, 1.3, .95, .10, 2)], [la('stone'), la('cobblestone'), la('dirt')]).parent = v; o = letras('lapl', 'STEVE', .026, (40, 40, 44), v); o.location = (.13, 0, .72)
         E.pla = vacio('pala'); item('palam', 'item/iron_shovel', E.pla, 1.2, (4, 12), 45); G['pala'] = E.pla
         v = grupo('mecedora'); tabla('mecm', [(0, 0, .52, .80, .84, .10, 0), (-.40, 0, 1.0, .10, .84, 1.0, 0)] + [(a, b, .30, .10, .10, .46, 1) for a in (-.32, .32) for b in (-.34, .34)] + [(.05, b * 1.24, .82, .76, .10, .08, 1) for b in (-.34, .34)] + [(.34, b * 1.24, .66, .08, .08, .30, 1) for b in (-.34, .34)] + [(x, b, .06 + .10 * abs(x) ** 2 * 1.2, .30, .10, .09, 1) for x in (-.56, -.28, 0, .28, .56) for b in (-.34, .34)], [la('oak_planks'), la('spruce_planks')]).parent = v; E.mec = v
     def base(E, amb, ver=(), gente=()):
-        super().base(amb, ver, gente); E.bac.scale.z = .01; E.ens(E.bac, False); E.mec.rotation_euler = (0, 0, 0)
+        super().base(amb, ver, gente); E.bac.scale.z = .01; E.ens(E.bac, False); E.ens(E.cec, False); E.mec.rotation_euler = (0, 0, 0)
         for n in 'sgcv': E.gente[n].raiz.scale = (1, 1, 1)
         E.cn = 's' in gente; E.anos(30) if E.cn else None
 
@@ -67,6 +68,7 @@ class Pasos(olvido.Olvido):
         for k in CANAS: si = k == co; E.ens(E.bar[k], si and n > 31); E.ens(E.pel[k], si and n >= 42); E.ens(E.big[k], si and n >= 46); E.bar[k].scale = (1, .8 + .2 * min(1, L), max(.02, L)); E.bar[k].rotation_euler.y = rad(sopla)
         for o in E.cjs: o.hide_render = n < 62
         E.lam.hide_render = E.col.hide_render = n >= 17; E.pnl.hide_render = n > 2.5
+    def encara(E, o, e): c = E.cam.location; o.rotation_euler = (0, 0, math.atan2(c[1] - o.location.y, c[0] - o.location.x)); o.scale = (e,) * 3
     def edad(E, n, p, e=1., pop=0.):
         """El numero n encima de p, mirando a la camara. pop: 1 recien cambiado."""
         n = int(n); t = str(n); col = 'r' if n >= 80 else 'b'; E.dig.location = p; c = E.cam.location; E.dig.rotation_euler = (0, 0, math.atan2(c[1] - p[1], c[0] - p[0])); E.dig.scale = (e * (1 + .28 * pop),) * 3
