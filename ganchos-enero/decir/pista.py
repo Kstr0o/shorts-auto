@@ -24,7 +24,7 @@ soplo('p08', 0, d['p08'], 240, 1300, -8); ev('p08', .05, 'villager_hit3', -12, .
 # 9 a 11 el caballo
 ev('p09', .10, 'random_pop', -2, .55); grave('p09', .10, 140, 46, .35, -3); cascos('p09', (.12, .30), -4); ev('p09', .55, 'horse_breathe1', -7, 1., -.2, .5)
 G = d['p10'] * .40; soplo('p10', 0, G, 300, 900, -12); cascos('p10', (G,), -2); ev('p10', G, 'random_glass2', -4, 1.2, 0, .5); grave('p10', G, 110, 50, .25, -4)
-[ev('p11', t, 'horse_eat%d' % (1 + k % 3), -11, .8, -.3, .2) for k, t in enumerate(np.arange(.08, d['p11'], .42))]
+[ev('p11', t, 'random_eat%d' % (1 + k % 3), -11, .8, -.3, .2) for k, t in enumerate(np.arange(.08, d['p11'], .42))]
 # 12 y 13 el dragon
 [soplo('p12', d['p12'] * q, .34, 200, 700, -7 + 3 * k) for k, q in enumerate((.05, .38, .70))]; grave('p12', d['p12'] * .4, 38, 60, d['p12'] * .6, -5); [ev('p12', d['p12'] * q, 'enderdragon_wings%d' % (1 + k), -12 + 3 * k, 1., 0, .4) for k, q in enumerate((.05, .38, .70))]
 G = d['p13'] * .22; ev('p13', G, 'random_explode1', -4, .7, 0, .8); grave('p13', G, 90, 26, .9, 1); cascos('p13', (G + .02, G + .32), -8); rugido('p13', G + .30, -9, 1.05)
@@ -41,3 +41,4 @@ tela('p20', .08, -5, .8); soplo('p20', 0, d['p20'] * .5, 900, 180, -9); G = d['p
 
 # musica: "Pixel Peeker Polka - faster" suena fuerte desde el primer golpe
 musica(0, TOT, 0, 0, .0, .05)
+FIN = P['p13'][0] + d['p13'] * .22       # cuando cae el dragon, la musica sube

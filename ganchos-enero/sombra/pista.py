@@ -41,3 +41,9 @@ ojo('p21', d['p21'] * .20, -8); late('p21', d['p21'] * .1, -8); despega('p21', d
 # musica: "Danse Macabre" entra fuerte en el segundo 22,75; se empieza ahi para que se oiga desde el primer fotograma (antes va casi en silencio)
 musica(0, TOT, 22.6, 0, .02, .05)
 FIN = P['p13'][0]       # a partir de aqui, cuando todo es sombra, la musica sube
+
+# hueco para la voz: baja efectos y musica solo donde apretaban una palabra (segundo inicial, final, dB)
+def hueco(a, b, db):
+    t = np.arange(len(FX)) / SR; g = np.interp(t, [a - .06, a, b, b + .12], [0, 1, 1, 0])
+    for X, k in ((FX, 1), (MU, .5)): X *= (10 ** (db * k * np.interp(np.arange(len(X)) / SR, t, g) / 20))[:, None].astype(X.dtype)
+for h in ((2.12, 3.4, -5), (4.9, 5.4, -5), (7.7, 8.35, -4), (12.65, 13.0, -4), (22.45, 23.35, -4)): hueco(*h)
