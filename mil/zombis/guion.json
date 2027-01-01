@@ -1,0 +1,36 @@
+{
+ "titulo": "1000 ZOMBIS CONTRA 1000 FANTASMAS",
+ "frases": [
+  ["narrador", "Mil zombis contra mil fantasmas."],
+  ["narrador", "¿Quién da más miedo?"],
+  ["narrador", "Ronda uno: cruzar una puerta."],
+  ["narrador", "Los fantasmas, un segundo."],
+  ["narrador", "Los zombis..."],
+  ["fantasma", "¡Que pone tirar!"],
+  ["narrador", "Punto para los fantasmas."],
+  ["narrador", "Ronda dos: comerse un bocadillo."],
+  ["fantasma", "¡Otra vez al suelo!"],
+  ["zombi", "Perdón."],
+  ["narrador", "Uno a uno."],
+  ["narrador", "Ronda final: dar un susto."],
+  ["zombi", "Uy, mi brazo."],
+  ["fantasma", "¡Bu!"],
+  ["narrador", "Ganan los fantasmas."],
+  ["narrador", "Ronda extra: llega tu madre."],
+  ["madre", "¡Mis sábanas!"],
+  ["narrador", "Gana tu madre."],
+  ["narrador", "Y cuando se sequen..."]
+ ],
+ "gritos": {
+  "zombi": ["¡Aaargh! ¡Cerebros!", "¡Aaaaaaaah! ¡Mi pierna!", "¡Bieeeen! ¡Qué rico!"],
+  "fantasma": ["¡Uuuuuuuh! ¡A por ellos!", "¡Aaaaaaaah! ¡La lavadora no!", "¡Bieeeen! ¡Uuuuh!"]
+ },
+ "voces": {
+  "zombi": ["Hombre español de cuarenta años, voz muy grave, ronca y rota de zombi de dibujos animados, pero educadísimo y tímido, muy gracioso, acento castellano de España.",
+            "Zombi de dibujos animados, voz cavernosa y lenta, buenazo y avergonzado, acento de España, comedia infantil."],
+  "fantasma": ["Chico español travieso, voz aguda, ligera y burlona de fantasma de dibujos animados, muy gracioso, acento castellano de España, comedia infantil.",
+               "Fantasma de dibujos animados, voz aflautada y chillona, impaciente y teatral, acento de España."],
+  "madre": ["Mujer española de cuarenta y cinco años, madre enfadadísima, voz potente y con carácter, muy graciosa, acento castellano de España, comedia de dibujos animados.",
+            "Madre española de cincuenta años, voz aguda y fuerte, indignada, acento de España, dibujos animados."]
+ }
+}
