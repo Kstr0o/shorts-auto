@@ -8,9 +8,9 @@ from decir import Q, rad
 
 FRASES = ["In this village, whatever you say comes true.", "Somebody said it's raining cats and dogs.", "So now nobody talks.", "But you just got here. And you're so hungry, you could eat a horse.", "And now there's a horse. On your plate.",
           "So you say, great. What's next, a dragon?", "And next is a dragon.", "So you promise. My lips are sealed.", "And now you can't open your mouth.", "And the dragon can.", "So you grab a sign. And you write,", "let's start over."]
-PAUSA = [.25, .3, .35, .35, .4, .35, .4, .3, .35, .4, .2, 0]
+PAUSA = [.25, .3, .35, .35, .4, .35, .4, .3, .35, .4, .6, 0]
 BLOQUES = [(0, 1), (2, 3), (4, 5), (6, 7), (8, 9), (10, 11)]
-ENTRA = [0, (0, 1.05, 0), 1, (1, 1.30, 0), 2, 3, (3, .95, 0), (3, 2.2, 0), 4, (4, 1.05, 0), 5, (5, 1.15, 0), 6, 7, (7, .85, 0), 8, 9, 10, (10, .85, 0), 11]
+ENTRA = [0, (0, 1.03, 0), 1, (1, 1.10, 0), 2, 3, (3, .73, 0), (3, 1.90, 0), 4, (4, .72, 0), 5, (5, .71, 0), 6, 7, (7, .66, 0), 8, 9, 10, (10, .70, 0), 11]
 tiempos = lambda voz=None: comun.tiempos(FRASES, PAUSA, voz)
 cortes = lambda T: comun.cortes(T, ENTRA, .8)
 construir = decir.Decir
