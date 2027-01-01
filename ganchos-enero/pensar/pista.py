@@ -47,3 +47,8 @@ soplo('p19', max(0, d['p19'] - .3), .3, 300, 1500, -11)
 # musica: "Quirky Dog" desde el primer golpe; se aparta cuando te aprendes la cancion (suena solo la de la aldea), silencio cuando se callan y vuelve, como si nada, con "Act normal"
 musica(0, EMPIEZA, 0, 0, .0, .25); musica(P['p18'][0] + .12, TOT, 0, 0, .02, .05)
 FIN = P['p18'][0] + .12
+# huecos en efectos y musica para que se oiga cada palabra (medido con tapa.py)
+def hueco(a, b, db):
+    t = np.arange(len(FX)) / SR; g = np.interp(t, [a - .06, a, b, b + .12], [0, 1, 1, 0])
+    for X, k in ((FX, 1), (MU, .6)): X *= (10 ** (db * k * g / 20))[:, None].astype(X.dtype)
+for h in ((1.65, 2.05, -3), (8.80, 9.1, -24), (10.25, 10.5, -6), (15.75, 16.1, -3), (22.05, 22.4, -3)): hueco(*h)

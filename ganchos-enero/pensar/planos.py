@@ -103,7 +103,9 @@ def m09(E, t, d):
 def p10(E): E.base('dia', CALLE, 'sp')
 def m10(E, t, d):
     """Por la calle, marcando el paso, con una cancion en la cabeza. Muy satisfecho."""
-    s = E.s; a = late(t); x = -2.6 + .9 * t; s.en(x, 0, 0, 0); anda(s, t * 9, .9, braI=(30 + 30 * a, 20), antI=70, braD=(30 - 30 * a, 20), antD=70, cab=(0, 0, 12 * a), tor=(0, 8 * a)); s.cara(parp=.45, boca=.3 + .2 * a, susto=.1); E.piensa(0, t, s, 'nota', 1. + .08 * abs(a), giro=8 * a); p = E.p; quieto(p, -3.4, 1.35, -14, t, 0, braI=(40, 40), antI=90, cab=(0, 10)); p.cara(enfado=.6, mira=(-.5, 0)); luz3(E, (x, 0), 1.2); E.mira((x + 3.9, me(-.6, .1, su(t / d)), 1.35), (x - .1, .04, 1.95), 24, me(-3, 2, su(t / d)))
+    s = E.s; a = late(t); x = -2.6 + .9 * t; s.en(x, 0, 0, 0); anda(s, t * 9, .9, braI=(30 + 30 * a, 20), antI=70, braD=(30 - 30 * a, 20), antD=70, cab=(0, 0, 12 * a), tor=(0, 8 * a)); s.cara(parp=.45, boca=.3 + .2 * a, susto=.1); E.piensa(0, t, s, 'nota', 1. + .08 * abs(a), giro=8 * a); p = E.p; quieto(p, -3.4, 1.35, -14, t, 0, braI=(40, 40), antI=90, cab=(0, 10)); p.cara(enfado=.6, mira=(-.5, 0)); luz3(E, (x, 0), 1.2); u = (t - 1.) / (d - 1.)
+    if u < 0: E.mira((x + 3.9, me(-.6, -.25, su(t)), 1.35), (x - .1, .04, 1.95), 24, me(-3, 0, su(t)))
+    else: E.mira((x + me(2.75, 2.4, su(u)), me(1.25, .9, su(u)), me(1.35, 1.45, su(u))), (x, .0, me(1.84, 1.90, su(u))), 25, me(5, -2, su(u)))     # corte: 'and you think it all day'
 
 
 def p11(E): E.base('dia', CALLE, 'spbfg')

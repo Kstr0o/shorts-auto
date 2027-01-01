@@ -125,7 +125,7 @@ def m15(E, t, d):
 def p16(E): E.base('luna', NOCHE, 's')
 def m16(E, t, d):
     """La luz te da en la cara. Abres un ojo; luego los dos."""
-    s = E.s; k = en(t, .1, .5); u = en(t, .35, .8); E.barba('s', 1); s.en(-4.5, -.35, 0, 0); s.pose(musI=(84, 12), panI=-66, musD=(84, 12), panD=-66, alto=-7.6, braI=(44, -10), antI=30, braD=(44, -10), antD=30, tor=(me(14, 2, u), 0), cab=(me(26, -4, u), me(10, 42, u), me(8, 0, u))); s.cara(parp=1 - u, susto=u, pena=.6, boca=.5 * u, mira=.8 * u); foco(E.k1, (-5.4, 2.3, 1.7), (-4.4, -.3, 1.1), 130 * k, ORO, .5); foco(E.k2, (-2.0, -2.0, 2.4), (-4.4, -.3, 1.), 46, LUN, 1.4); foco(E.k4, (-2.7, 1.2, 1.5), (-4.4, -.3, 1.2), 30 * k, ORO, .8); q = su(t / d); E.mira((me(-2.4, -2.7, q), me(-.1, -.2, q), me(1.05, 1.15, q)), (-4.5, -.33, me(1.04, 1.14, q)), 26, me(3, -1, q))
+    s = E.s; k = en(t, -.22, .30); u = en(t, .30, .72); E.barba('s', 1); s.en(-4.5, -.35, 0, 0); s.pose(musI=(84, 12), panI=-66, musD=(84, 12), panD=-66, alto=-7.6, braI=(44, -10), antI=30, braD=(44, -10), antD=30, tor=(me(14, 2, u), 0), cab=(me(26, -4, u), me(10, 42, u), me(8, 0, u))); s.cara(parp=1 - u, susto=u, pena=.6, boca=.5 * u, mira=.8 * u); foco(E.k1, (-5.4, 2.3, 1.7), (-4.4, -.3, 1.1), 130 * k, ORO, .5); foco(E.k2, (-2.0, -2.0, 2.4), (-4.4, -.3, 1.), 90, LUN, 1.4); foco(E.k4, (-2.7, 1.2, 1.5), (-4.4, -.3, 1.2), 30 * k, ORO, .8); q = su(t / d); E.mira((me(-2.4, -2.7, q), me(-.1, -.2, q), me(1.05, 1.15, q)), (-4.5, -.33, me(1.04, 1.14, q)), 26, me(3, -1, q))
 
 
 def p17(E): E.base('luna', NOCHE + RAY + ('claro',), 'h')
