@@ -74,7 +74,7 @@ class Dolor(olvido.Olvido):
         if k < .3: E.gota[n].nada(); return
         bpy.context.view_layer.update(); M = s.j['cab'].matrix_world; r = E.gr; f = (t * (1.5 + .5 * r[:, 0]) + r[:, 1]) % 1; sg = np.where(r[:, 2] < .5, -1, 1); B = np.array([M @ Vector((4.6 * Q, 2 * g * Q, -1.4 * Q)) for g in (-1, 1)]); b = B[(sg > 0).astype(int)]; dr = np.array((M.to_3x3() @ Vector((1, 0, 0))).normalized()); la = np.array((M.to_3x3() @ Vector((0, 1, 0))).normalized())
         u = f * .55; E.gota[n].pon(b + dr * (.5 * u)[:, None] * (.6 + r[:, 3:4]) + la * (sg * .35 * u * r[:, 3])[:, None] - np.array((0, 0, 1)) * (.5 * 9 * u ** 2)[:, None], np.where((r[:, 1] < k)[:, None], (.055 + .03 * r[:, 3])[:, None] * np.ones(3), 0.))
-    def duele(E, n, t, t0=0.): tinte(E.gente[n], (255, 40, 40), .62 * (1 - en(t, t0 + .28, t0 + .42)) if t >= t0 else 0.)
+    def duele(E, n, t, t0=0.): tinte(E.gente[n], (255, 36, 36), .24 * (1 - en(t, t0 + .28, t0 + .42)) if t >= t0 else 0.)
     def silla(E, k, x, y, g, z=0.): v = E.sil[k]; v.location = (x, y, z); v.rotation_euler = (0, 0, rad(g))
     def sienta(E, s, k, t=0., f=0., **p):
         """Sienta a s en la silla k."""

@@ -34,7 +34,7 @@ pasos_('p10', .05, d['p10'], -15, .35); tararea('p10', (), -6, 0)
 pasos_('p11', .05, d['p11'], -13, .35); tararea('p11', (('villager_idle1', -.3), ('villager_idle3', .3)), -6)
 tararea('p12', (('cow_say1', 0.),), -6)
 # 13 a 15 se callan
-G = d['p13'] * .66; tararea('p13', (('villager_idle1', -.3), ('villager_idle2', 0.), ('villager_idle3', .3)), -8, 1, P['p13'][0] + G); [globo('p13', G + .2 + .05 * i, -13, .6, (-.3, 0, .3)[i]) for i in range(3)]; grave('p13', G, 70, 40, .6, -6)
+G = d['p13'] * .74; tararea('p13', (('villager_idle1', -.3), ('villager_idle2', 0.), ('villager_idle3', .3)), -8, 1, P['p13'][0] + G); [globo('p13', G + .2 + .05 * i, -13, .6, (-.3, 0, .3)[i]) for i in range(3)]; grave('p13', G, 70, 40, .6, -6)
 tela('p14', .15, -14, .8); grave('p14', .1, 44, 44, d['p14'], -12)
 [(globo('p15', t, -7, .5, (-.3, 0, .3)[i]), nota('p15', t, -12 - i, -10)) for i, t in enumerate((.55, .80, 1.0))]; soplo('p15', .1, d['p15'] * .8, 120, 500, -14)
 # 16 y 17 tu cara

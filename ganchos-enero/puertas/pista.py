@@ -21,7 +21,7 @@ ev('p07', .15, 'chicken_say1', -9, 1.05, 0, .5); ev('p07', .05, 'villager_idle2'
 ev('p08', .05, 'cow_say1', -6, 1., -.2, .8); [tela('p08', t, -9, 1.) for t in np.arange(.17, d['p08'] - .1, .35)]
 # 9 y 10 el viento y el portazo
 pasos_('p09', .1, d['p09'] - .2, -12, .4); soplo('p09', d['p09'] * .35, d['p09'] * .65, 300, 1500, -7)
-G = d['p10'] * .56; soplo('p10', 0, G, 500, 2200, -8); pasos_('p10', .05, G, -8, .13, 1.); cierra_('p10', G, 1, .7); grave('p10', G, 90, 34, .7, -1); tela('p10', G + .04, -6, .8)
+G = d['p10'] * .80; soplo('p10', 0, G, 500, 2200, -8); pasos_('p10', .05, G, -8, .13, 1.); cierra_('p10', G, 1, .7); grave('p10', G, 90, 34, .7, -1); tela('p10', G + .04, -6, .8)
 # 11 y 12 no es el
 for p, f in (('p11', .74), ('p12', .70)): abre_(p, .05, -4); cierra_(p, d[p] * f + .14, -3, .95)
 ev('p11', .24, 'villager_hit2', -6, 1.4, .2, .5); ev('p11', .26, 'liquid_splash', -9, 1.2, .2, .4); ev('p12', .24, 'enderdragon_growl1', -9, 1.3, .2, .6)

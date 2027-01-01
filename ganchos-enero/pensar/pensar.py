@@ -38,13 +38,14 @@ class Nube:
         for j in range(8): ca[4][j] = C_ if 0 < j < 7 else S_; ca[5][j] = (B_, V_)[j in (2, 5)] if j in (1, 2, 5, 6) else S_
         for i in range(5, 10):
             for j in range(2 if i > 6 else 3, 6 if i > 6 else 5): ca[i][j] = (168, 112, 90) if i < 9 else (140, 88, 70)
-        P('nariz', ca, .088); P('tu', de_textura('entity/player/wide/steve', 8, 16, 8, 16), .105); P('diamante', de_textura('item/diamond', 0, 16, 0, 16), .062)
+        P('nariz', ca, .088); s.na = cajas(n + 'z', [(.13, 0, -.16, .22, .24, .46)], [mc.liso('narizota', (150, 88, 66), .9)], [0]); s.na.parent = s.v['nariz']; P('tu', de_textura('entity/player/wide/steve', 8, 16, 8, 16), .105); P('diamante', de_textura('item/diamond', 0, 16, 0, 16), .062)
         N_ = (60, 60, 200); no = ['..111111', '..111111', '..1....1', '..1....1', '.11...11', '111..111', '11...11.']; P('nota', [[N_ if c == '1' else None for c in f] for f in no], .10)
         P('puntos', [[(60, 60, 70), None, None, (60, 60, 70), None, None, (60, 60, 70)]], .12); s.nada()
-    def nada(s): [setattr(o, 'hide_render', True) for o in s.v.values()]
+    def nada(s): [setattr(o, 'hide_render', True) for o in (*s.v.values(), s.na)]
     def en(s, cam, pos, que, t=0., esc=1., negra=False, giro=0.):
         c = cam.location; s.o.location = (pos[0], pos[1], pos[2] + .03 * math.sin(t * 2.6 + pos[1])); s.o.rotation_euler = (rad(giro), 0, math.atan2(c[1] - pos[1], c[0] - pos[0])); s.o.scale = (max(.001, esc),) * 3
         for k, o in s.v.items(): o.hide_render = k not in (que, 'n' if negra else 'b') or esc < .02
+        s.na.hide_render = s.v['nariz'].hide_render
 
 
 class Pensar(olvido.Olvido):

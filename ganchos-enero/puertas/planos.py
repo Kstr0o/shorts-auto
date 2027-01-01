@@ -10,7 +10,7 @@ FRASES = ["In this village, a door never opens to the same place twice.", "And y
           "And then, one night, it opens by itself.", "And it's him. With a beard.", "He's been opening doors, too.", "So you hug him. And behind you, the door goes click."]
 PAUSA = [.2, .3, .3, .4, .5, .35, .5, .35, .4, .35, 0]
 BLOQUES = [(0, 1), (2, 3), (4, 5), (6, 7), (8, 9), (10, 10)]
-ENTRA = [0, (0, 1.42, 0), 1, 2, (2, .75, 0), (2, 1.50, 0), 3, (3, 1.0, 0), 4, (4, 1.55, 0), 5, (5, 1.60, 0), 6, (6, .90, 0), 7, (7, 1.30, 0), 8, (8, .75, 0), 9, 10, (10, 1.15, 0), (10, 2.60, 0)]
+ENTRA = [0, (0, 1.42, 0), 1, (2, -.25, 0), (2, .46, 0), (2, 1.06, 0), 3, (3, .95, 0), 4, (4, 1.12, 0), 5, (5, 1.60, 0), 6, (6, .85, 0), (7, .22, 0), (7, 1.20, 0), (8, -.25, 0), (8, .42, 0), 9, 10, (10, .85, 0), (10, 2.62, 0)]
 tiempos = lambda voz=None: comun.tiempos(FRASES, PAUSA, voz)
 cortes = lambda T: comun.cortes(T, ENTRA, .9)
 construir = puertas.Puertas
@@ -57,7 +57,7 @@ def p04(E): E.base('mar', ('marco', 'arena', 'algas', 'pez0', 'pez1', 'pez2', 'p
 def m04(E, t, d):
     """Mar: abres al fondo del oceano y se te pone el pelo... los carrillos llenos de aire."""
     s = E.s; k = en(t, 0, .22); w = math.sin(t * 8); E.abre2(k); s.en(V.x - .1, V.y, V.z, 0); s.pose(braI=(me(40, 20, k) + 10 * w, 50), antI=20, braD=(me(40, 20, k) - 10 * w, 50), antD=20, cab=(4 * w, 10 * w), tor=(8, 4 * w)); s.cara(susto=1, pena=.4, boca=.15, mira=.8 * math.sin(t * 7))
-    for i, o in enumerate(E.pez): o.location = v(.9 + .3 * i, -1.5 + 2.3 * t * (1 if i % 2 else .7) + .55 * i - .6, .55 + .58 * i); o.rotation_euler = (0, 0, rad(90 + 20 * math.sin(t * 12 + i)))
+    for i, o in enumerate(E.pez): o.location = v(.9 + .3 * i, -1.5 + 2.3 * t * (1 if i % 2 else .7) + .55 * i - .6, (.42, .88, 2.28, 2.52)[i]); o.rotation_euler = (0, 0, rad(90 + 20 * math.sin(t * 12 + i)))
     E.burbujea(t, v(.5, 0, .9)); luz3(E, V, 1.5, 1.1, (190, 240, 255), (80, 170, 240)); q = su(t / d); E.mira(v(me(4.6, 3.9, q), me(-.5, .1, q), me(1.1, 1.4, q)), v(0, .02, 1.45), 24, me(-6, 4, q))
 def p05(E): E.base('desierto', ('marco', 'arena', 'cactus', 'nubes'), 's')
 def m05(E, t, d):
@@ -85,11 +85,11 @@ def m08(E, t, d):
 def p09(E): E.base('dia', CALLE + ('claro',), 'sh')
 def m09(E, t, d):
     """Sales a por algo; tu hermano te dice adios desde dentro. Se levanta viento, y la puerta se mueve."""
-    s, h = E.s, E.h; w = math.sin(t * 11); k = en(t, d * .45, d); E.abre(1 - .45 * k ** 2); E.viento(t, me(.5, 2.4, en(t, .2, d))); h.en(-7.3, .5, 0, 0); h.pose(braD=(158, 16 + 16 * w), antD=8, braI=(8, 8), cab=(0, 0, 5 * w)); h.cara(susto=.2, boca=.7); x = -5.5 + .8 * t; s.en(x, 1.36, 0, 8); anda(s, t * 7.5, .8, cab=(0, me(6, -14, k), 0)); s.cara(susto=me(.1, .9, k), pena=.5 * k, mira=me(0, -.6, k)); foco(E.k1, (-2.2, 2.8, 4.), (-6.2, .6, 1.2), 250, CAL, 1.6); foco(E.k2, (-2.6, -2.4, 2.4), (-6.2, .5, 1.2), 130, FRI, 2.); q = su(t / d); E.mira(Vector((me(-.9, -1.3, q), me(-.3, .2, q), me(1.3, 1.45, q))) + temblor(t, .012 * k), (-6.0, me(.72, .84, q), 1.22), 24, me(3, -3, q))
+    s, h = E.s, E.h; w = math.sin(t * 11); k = en(t, d * .45, d); E.abre(1 - .45 * k ** 2); E.viento(t, me(.5, 2.4, en(t, .2, d))); h.en(-7.3, .5, 0, 0); h.pose(braD=(158, 16 + 16 * w), antD=8, braI=(8, 8), cab=(0, 0, 5 * w)); h.cara(susto=.2, boca=.7); x = -5.5 + .8 * t; s.en(x, 1.36, 0, 8); anda(s, t * 7.5, .8, cab=(0, me(6, -14, k), 0)); s.cara(susto=me(.1, .9, k), pena=.5 * k, mira=me(0, -.6, k)); foco(E.k1, (-2.2, 2.8, 4.), (-6.2, .6, 1.2), 250, CAL, 1.6); foco(E.k2, (-2.6, -2.4, 2.4), (-6.2, .5, 1.2), 130, FRI, 2.); q = su(t / d); E.mira(Vector((me(-.9, -1.3, q), me(-.3, .2, q), me(1.3, 1.45, q))) + temblor(t, .012 * k), (-6.0, me(.86, 1.10, q), 1.22), 24, me(3, -3, q))
 def p10(E): E.base('dia', CALLE + ('claro',), 'sh')
 def m10(E, t, d):
     """La cara de tu hermano por la rendija, cada vez mas estrecha. Te lanzas. Portazo."""
-    s, h = E.s, E.h; G = d * .56; k = min(1, max(0, t / G)); E.abre(.58 * (1 - k ** 2.2)); E.viento(t + 2, 2.6); h.en(-7.55, .62, 0, 0); h.pose(braD=(me(40, 86, k), me(20, -4, k)), antD=me(40, 6, k), braI=(30, 20), antI=40, tor=(10 * k, 0), cab=(0, 6)); h.cara(susto=1, pena=1, boca=.8 * k); u = en(t, G - .30, G + .04); s.en(me(-4.3, -6.15, u), me(-.55, .46, u), 0, me(150, 180, u)); corre(s, t * 18, 1 - u, braI=(me(40, 96, u), me(20, 16, u)), antI=me(40, 4, u), braD=(me(40, 96, u), me(20, 16, u)), antD=me(40, 4, u)); s.cara(susto=1); b = golpe(t, G, .25) * (t > G)
+    s, h = E.s, E.h; G = d * .80; k = min(1, max(0, t / G)); E.abre(.58 * (1 - k ** 2.2)); E.viento(t + 2, 2.6); h.en(-7.55, .62, 0, 0); h.pose(braD=(me(40, 86, k), me(20, -4, k)), antD=me(40, 6, k), braI=(30, 20), antI=40, tor=(10 * k, 0), cab=(0, 6)); h.cara(susto=1, pena=1, boca=.8 * k); u = en(t, G - .30, G + .04); s.en(me(-4.3, -6.15, u), me(-.55, .46, u), 0, me(150, 180, u)); corre(s, t * 18, 1 - u, braI=(me(40, 96, u), me(20, 16, u)), antI=me(40, 4, u), braD=(me(40, 96, u), me(20, 16, u)), antD=me(40, 4, u)); s.cara(susto=1); b = golpe(t, G, .25) * (t > G)
     foco(E.k1, (-2.6, 2.6, 4.), (-6.6, .5, 1.3), 230, CAL, 1.6); foco(E.k2, (-3., -2.2, 2.4), (-6.6, .5, 1.3), 120, FRI, 2.); q = su(t / d); E.mira(Vector((me(-4.1, -3.3, q), me(2.1, 1.9, q), me(1.55, 1.6, q))) + temblor(t, .006 + .06 * b), (-7.0, me(.72, .62, q), me(1.38, 1.22, q)), 25, me(-4, 2, q))
 
 

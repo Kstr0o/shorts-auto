@@ -10,7 +10,7 @@ FRASES = ["In this village, when one person gets hurt, everybody feels it.", "An
           "So you go door to door. Is it you? Is it you?", "And in the last house, there's an old man, and two chairs.", "So you sit in the other one.", "And the whole village stops crying.", "That's why nobody ever moves away."]
 PAUSA = [.2, .35, .3, .4, .35, .3, .45, .5, .5, .45, 0]
 BLOQUES = [(0, 1), (2, 3), (4, 5), (6, 7), (8, 9), (10, 10)]
-ENTRA = [0, (0, 1.45, 0), 1, 2, (2, 1.45, 0), (2, 2.05, 0), (2, 2.70, 0), 3, 4, (4, 1.15, 0), 5, (5, 1.25, 0), 6, (6, 1.10, 0), (6, 1.90, 0), 7, (7, 2.0, 0), 8, 9, 10, (10, 1.30, 0)]
+ENTRA = [0, (0, 1.45, 0), 1, 2, (2, 1.50, 0), (2, 2.16, 0), (2, 2.77, 0), 3, 4, (4, 1.15, 0), 5, (5, 1.18, 0), 6, (6, 1.05, 0), (6, 1.80, 0), 7, (7, 1.74, 0), 8, 9, 10, (10, 1.30, 0)]
 tiempos = lambda voz=None: comun.tiempos(FRASES, PAUSA, voz)
 cortes = lambda T: comun.cortes(T, ENTRA, .9)
 construir = dolor.Dolor
@@ -118,7 +118,7 @@ def _llama(E, t, n, pon):
 def p14(E): E.base('luna', NOCHE + ('vela',), 'sb')
 def m14(E, t, d): _llama(E, t, 'b', 0); q = su(t / d); E.mira((me(-3.2, -3.8, q), me(.3, .45, q), me(1.55, 1.5, q)), (-7.0, me(.30, .34, q), 1.32), 24, me(-3, 1, q))
 def p15(E): E.base('luna', NOCHE + ('vela', 'ovillo'), 'sp')
-def m15(E, t, d): _llama(E, t, 'p', 1); E.p.pose(braI=(0, 88), antI=10, braD=(0, 88), antD=10, cab=(-4, 22 * math.sin(t * 15) * en(t, .22, .35))); E.llora('p', 1, t); q = su(t / d); E.mira((me(-3.2, -3.8, q), me(.9, .5, q), me(1.3, 1.45, q)), (-7.0, me(.44, .40, q), 1.28), 24, me(3, -1, q))
+def m15(E, t, d): _llama(E, t, 'p', 1); E.p.en(-6.72, .5, 0, 0); E.p.pose(braI=(0, 88), antI=10, braD=(0, 88), antD=10, cab=(-4, 22 * math.sin(t * 15) * en(t, .22, .35))); E.llora('p', 1, t); q = su(t / d); E.mira((me(-3.2, -3.8, q), me(.9, .5, q), me(1.3, 1.45, q)), (-7.0, me(.44, .40, q), 1.28), 24, me(3, -1, q))
 
 
 # ---------- la ultima casa ----------
@@ -128,7 +128,7 @@ def _mesa(E, t, k=1.):
 def p16(E): E.base('cuarto', ULT, 'v')
 def m16(E, t, d):
     """Un viejo a la mesa, dos tazas, dos sillas. Una esta vacia. El tambien llora, sin hacer ruido."""
-    _mesa(E, t); v = E.v; k = en(t, d * .55, d * .9); E.sienta(v, 0, t, 0, braI=(46, -12), antI=34, braD=(46, -12), antD=34, tor=(14, 0), cab=(me(18, 6, k), me(-30, -24, k))); v.cara(pena=1, parp=me(.55, .25, k), mira=(0, -.4)); E.llora('v', .8, t); q = su(t / d); E.mira(q3(me(6.0, 5.2, q), me(.5, .1, q), me(1.9, 1.7, q)), q3(-1.1, me(-.02, 0, q), me(1.16, 1.12, q)), 24, me(2, 0, q))
+    _mesa(E, t); v = E.v; k = en(t, d * .55, d * .9); E.sienta(v, 0, t, 0, braI=(46, -12), antI=34, braD=(46, -12), antD=34, tor=(14, 0), cab=(me(16, 2, k), me(-44, -58, k))); v.cara(pena=1, parp=me(.5, .2, k), mira=(0, -.4)); E.llora('v', .8, t); foco(E.k4, q3(1.6, -.2, 1.7), q3(-1.0, -1.2, 1.25), 95, VEL, 1.0); q = su(t / (d * .85)); E.mira(q3(me(5.0, 2.3, q), me(.5, -.10, q), me(1.85, 1.5, q)), q3(-1.1, me(-.05, -.78, q), me(1.14, 1.22, q)), 24, me(2, 0, q))
 def p17(E): E.base('cuarto', ULT, 'v')
 def m17(E, t, d):
     """La otra silla, vacia, con su taza; detras, su retrato en la pared."""

@@ -10,7 +10,7 @@ FRASES = ["In this village, everyone can hear what you're thinking.", "And you j
           "Now the whole village is humming it. Even the cows.", "And at three in the morning, everyone stops.", "And for the first time, you hear what they're thinking.", "He can hear us.", "Act normal. Start again."]
 PAUSA = [.25, .35, .3, .35, .5, .3, .4, .6, .45, .6, 0]
 BLOQUES = [(0, 1), (2, 3), (4, 5), (6, 7), (8, 8), (9, 10)]
-ENTRA = [0, (0, 1.30, 0), 1, (1, 1.20, 0), 2, 3, (3, 1.20, 0), 4, (4, .75, 0), 5, 6, (6, 1.45, 0), 7, (7, 1.20, 0), 8, (8, 1.30, 0), 9, 10, (10, .80, 0)]
+ENTRA = [0, (0, 1.30, 0), 1, (1, 1.15, 0), (2, .15, 0), 3, (3, 1.20, 0), 4, (4, .75, 0), 5, 6, (6, 1.43, 0), 7, (7, 1.55, 0), 8, (8, 1.16, 0), 9, 10, (10, .80, 0)]
 tiempos = lambda voz=None: comun.tiempos(FRASES, PAUSA, voz)
 cortes = lambda T: comun.cortes(T, ENTRA, .9)
 construir = pensar.Pensar
@@ -48,7 +48,7 @@ def m02(E, t, d):
 def p03(E): E.base('dia', CALLE, 'p')
 def m03(E, t, d):
     """El panadero se toca la nariz. Ofendido."""
-    p = E.p; k = en(t, .15, .55); v = en(t, .7, 1.); quieto(p, 0, 0, me(-16, 4, k), t, 0, braD=(me(10, 96, k), me(7, -12, k)), antD=me(16, 74, k), braI=(10, 8), cab=(me(4, -6, v), 0, 0)); p.cara(enfado=v, susto=.7 * (1 - v), pena=.4 * (1 - v), boca=.5 * k, mira=(0, -.8 * (1 - v))); luz3(E, (0, 0), 1.2, h=1.7); q = su(t / d); E.mira((me(3.3, 2.5, q), me(-.9, -.6, q), me(1.55, 1.68, q)), (0, 0, me(1.62, 1.70, q)), 27, me(-4, 2, q))
+    p = E.p; k = en(t, .15, .55); v = en(t, .7, 1.); quieto(p, 0, 0, me(-16, 4, k), t, 0, braD=(me(10, 84, k), me(7, -34, k)), antD=me(16, 52, k), braI=(10, 8), cab=(me(4, -6, v), 0, 0)); p.cara(enfado=v, susto=.7 * (1 - v), pena=.4 * (1 - v), boca=.5 * k, mira=(0, -.8 * (1 - v))); luz3(E, (0, 0), 1.2, h=1.7); q = su(t / d); E.mira((me(3.3, 2.5, q), me(-.9, -.6, q), me(1.55, 1.68, q)), (0, 0, me(1.62, 1.70, q)), 27, me(-4, 2, q))
 
 
 def p04(E): E.base('dia', CALLE, 'sp')
@@ -97,7 +97,7 @@ def m09(E, t, d):
     """Tu cama, en lo alto de una columna. Te asomas."""
     s = E.s; k = en(t, .1, .5); w = math.sin(t * 7) * 2; s.en(H.x - 1.1, H.y + .5, H.z + .56 + .14 - .75, 0); s.pose(musI=(88, 8), musD=(88, 8), panI=-70, panD=-70, braI=(me(20, 34, k), 30), braD=(me(20, 34, k), 30), antI=10, antD=10, tor=(me(-10, 22, k), w), cab=(me(0, 30, k), w)); s.cara(susto=1, pena=.8, boca=.6 * k, parp=parpadeo(t, .1))
     for i, (q, x, y, g) in enumerate(((E.b, .3, -1.6, 30), (E.p, 1.2, .2, 180), (E.f, .2, 1.8, -30))): quieto(q, H.x + x, H.y + y, g, t, i, z=H.z - 7, cab=(-40, 0)); q.cara(susto=.6)
-    E.enciende(t, 1, Vector(h(1.9, -1.2, -7)), 110); foco(E.k1, h(3.0, 2.0, 2.8), h(-1, .5, .9), 120, LUN, 1.4); foco(E.k2, h(2.4, -2.2, 1.8), h(-1, .5, .9), 60, VEL, 1.4); foco(E.k3, h(.5, 0, -3.), h(0, .3, -7), 130, VEL, 1.); q = su(t / d); E.mira(h(me(2.4, 2.9, q), me(-.1, .2, q), me(-1.3, -1.9, q)), h(-.9, .5, me(1.15, .75, q)), 24, me(3, -3, q))
+    E.enciende(t, 1, Vector(h(1.9, -1.2, -7)), 110); foco(E.k1, h(2.6, 1.4, 1.6), h(-1, .5, .9), 330, LUN, 1.4); foco(E.k2, h(2.4, -2.2, 1.2), h(-1, .5, .9), 170, VEL, 1.4); foco(E.k3, h(.5, 0, -3.), h(0, .3, -7), 130, VEL, 1.); q = su(t / d); E.mira(h(me(2.4, 2.9, q), me(-.1, .2, q), me(-1.3, -1.9, q)), h(-.9, .5, me(1.15, .75, q)), 24, me(3, -3, q))
 
 
 def p10(E): E.base('dia', CALLE, 'sp')
@@ -127,7 +127,7 @@ def _calle_noche(E, t, k, abre=0.):
 def p13(E): E.base('luna', NOCHE, 'pbf')
 def m13(E, t, d):
     """Las tres de la madrugada. Siguen tarareando en la calle... y se paran todos a la vez."""
-    G = d * .66; k = 1 - en(t, G, G + .08); tc = min(t, G + .04); _calle_noche(E, tc, k); [E.piensa(i, tc, q, 'nota', .72 * (1 - en(t, G + .15, G + .3)), dz=-.05 - .6 * en(t, G, G + .3) ** 2, giro=9 * late(tc)) for i, q in enumerate((E.b, E.p, E.f))]; luz3(E, (0, 0), .75, 1.2, LUN, LUN); q = su(t / d); E.mira((me(5.2, 4.4, q), me(-.5, 0, q), 1.5), (0, 0, 1.78), 24, me(-3, 0, q))
+    G = d * .74; k = 1 - en(t, G, G + .08); tc = min(t, G + .04); _calle_noche(E, tc, k); [E.piensa(i, tc, q, 'nota', .72 * (1 - en(t, G + .15, G + .3)), dz=-.05 - .6 * en(t, G, G + .3) ** 2, giro=9 * late(tc)) for i, q in enumerate((E.b, E.p, E.f))]; luz3(E, (0, 0), .75, 1.2, LUN, LUN); q = su(t / d); E.mira((me(5.2, 4.4, q), me(-.5, 0, q), 1.5), (0, 0, 1.78), 24, me(-3, 0, q))
 
 
 def p14(E): E.base('cuarto', ('cuarto',), 's')
@@ -161,8 +161,8 @@ def p18(E): E.base('luna', NOCHE, 'pbf')
 def m18(E, t, d):
     """Act normal: de golpe, los tres saludan y sonrien, tiesos."""
     k = en(t, .12, .42); w = math.sin(t * 12) * k
-    for i, (q, y) in enumerate(((E.b, -.86), (E.p, 0), (E.f, .86))): q.en(-.25 * (i != 1), y, 0, 0); q.pose(braI=(4, 5), antI=6, braD=(me(4, 140, k), me(5, 46 + 16 * w, k)), antD=me(6, 10, k), cab=(0, 0, 10 * k * (1 - 2 * (i % 2)))); q.cara(susto=.6 - .2 * k, boca=.9 * k); E.piensa(i, t, q, 'tu', .76 * (1 - en(t, .1, .25)), dz=-.08 + .1 * (i == 1), negra=True)
-    luz3(E, (0, 0), me(.8, 1.2, k), 1.2, LUN, LUN); q = su(t / d); E.mira((me(5.0, 4.6, q), .0, 1.5), (0, 0, 1.86), 25, me(0, 2, q))
+    for i, (q, y) in enumerate(((E.b, -.94), (E.p, 0), (E.f, .94))): q.en(-.25 * (i != 1), y, 0, 0); A, B = ((4, 5), 6), ((me(4, 158, k), me(5, (30 if i == 1 else 17) + 11 * w, k)), me(6, 8, k)); I_, D_ = (A, B) if i < 2 else (B, A); q.pose(braI=I_[0], antI=I_[1], braD=D_[0], antD=D_[1], cab=(0, 0, 9 * k * (1 - 2 * (i % 2)))); q.cara(susto=.6 - .2 * k, boca=.9 * k, mira=(.9 * k * math.sin(t * 9), 0)); E.piensa(i, t, q, 'tu', .76 * (1 - en(t, .1, .25)), dz=-.08 + .1 * (i == 1), negra=True)
+    luz3(E, (0, 0), me(.8, 1.2, k), 1.2, LUN, LUN); q = su(t / d); E.mira((me(6.5, 6.1, q), .0, 1.5), (0, 0, 1.80), 25, me(0, 2, q))
 def p19(E): E.base('dia', CALLE, 'spbf')
 def m19(E, t, d):
     """De dia otra vez: el mismo plano del principio."""
