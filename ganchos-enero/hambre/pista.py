@@ -35,7 +35,7 @@ G = d['p09'] * .36; ev('p09', .02, 'dig_wood1', -14, .5); soplo('p09', 0, G, 200
 [ev('p13', t, 'random_wood_click', -9, .8, 0, .12) for t in np.arange(.04, d['p13'] * .5, .185)]; k = d['p13'] * .30; ev('p13', k + .5, 'random_click', -8, 1.6); cruje('p13', d['p13'] * .6, -7, .5); nota('p13', d['p13'] * .45, 3, -10); nota('p13', d['p13'] * .45 + .15, -3, -10)
 # 14 y 15 la casita
 [ev('p14', t, 'random_wood_click', -12, 1.5, 0, .08) for t in np.arange(d['p14'] * .2, d['p14'], .09)]; ev('p14', d['p14'] * .3, 'villager_hit4', -9, 1.2, .3); soplo('p14', 0, d['p14'], 180, 520, -8); grave('p14', d['p14'] * .15, 60, 60, .8, -9)
-G = d['p15'] * .50; soplo('p15', 0, G, 260, 1500, -6); portazo('p15', G, 0); ev('p15', G, 'random_break', -2, .6); ev('p15', G + .05, 'random_glass1', -7, .8); ev('p15', G, 'dig_stone1', -3, .6); [bocado('p15', t, -6) for t in np.arange(G + .30, d['p15'], .42)]
+G = d['p15'] * .55; soplo('p15', 0, G, 260, 1500, -6); portazo('p15', G, 0); ev('p15', G, 'random_break', -2, .6); ev('p15', G + .05, 'random_glass1', -7, .8); ev('p15', G, 'dig_stone1', -3, .6); [bocado('p15', t, -6) for t in np.arange(G + .30, d['p15'], .42)]
 # 16 traga y te mira
 [bocado('p16', t, -8) for t in np.arange(.06, d['p16'] * .36, .39)]; ev('p16', d['p16'] * .42, 'random_drink', -4, .45, 0, .3); k = d['p16'] * .52; cruje('p16', k, -5, .5); late('p16', k + .15, -4); late('p16', k + .62, -3)
 # 17 y 18 se vende

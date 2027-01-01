@@ -57,7 +57,7 @@ class Casa:
         s.len = [cajas(n + 'len%d' % k, [(0, 0, 0, .34, .92, .10), (0, .42, .012, .34, .10, .10), (0, -.42, .012, .34, .10, .10)], [ro, mc.liso(n + 'fl', (236, 186, 70), .6, .05)], [0, 1, 1]) for k in range(16)]; [setattr(o, 'parent', s.cu) for o in s.len]; s.pon()
     def pon(s, x=0, y=0, z=0, g=0, e=1., abre=0, q=1., cae=0, lado=0, K=()):
         """abre: grados de boca; q: estirada o aplastada; cae: grados que se echa hacia delante; K: cuanto ha crecido cada piso."""
-        s.raiz.location = (x, y, z); s.raiz.rotation_euler = (rad(lado), rad(cae), rad(g)); s.raiz.scale = (e,) * 3; s.cu.scale = (1 + (1 - q) * .45, 1 + (1 - q) * .45, q); s.up.rotation_euler = (0, -rad(abre), 0); zz = s.alto
+        s.raiz.location = (x, y, z - e * (max(0, -math.sin(rad(cae))) * (s.prof / 2 + .1) + abs(math.sin(rad(lado))) * 2.6)); s.raiz.rotation_euler = (rad(lado), rad(cae), rad(g)); s.raiz.scale = (e,) * 3; s.cu.scale = (1 + (1 - q) * .45, 1 + (1 - q) * .45, q); s.up.rotation_euler = (0, -rad(abre), 0); zz = s.alto
         for i, (v, h, dy, gi) in enumerate(s.ps):
             k = K[i] if i < len(K) else 0; v.location = (s.prof / 2, dy, zz); a = .55 + .45 * min(1, k); v.scale = (a, a, max(.001, k)); v.rotation_euler = (0, 0, rad(gi)); zz += h * k
         s.tej.location = (0, s.ps[min(len(K), len(s.ps)) - 1][2] * .6 * min(1, K[-1]) if K and s.ps else 0, zz)
