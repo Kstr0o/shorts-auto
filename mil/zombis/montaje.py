@@ -1,7 +1,7 @@
 # Que toma de voz va en cada frase, los silencios y lo que dice el marcador en cada momento
-TOMA = dict(narrador='guion_narrador_201', zombi='guion_zombi_000', fantasma='guion_fantasma_000', madre='guion_madre_000'); VEL = dict(narrador=1.06, zombi=1.0, fantasma=1.0, madre=1.0)
+TOMA = dict(narrador='guion_narrador_202', zombi='guion_zombi_002', fantasma='guion_fantasma_202', madre='guion_madre_210'); VEL = dict(narrador=1.06, zombi=1.0, fantasma=1.0, madre=1.0)
 HUECO = [.06, .10, .30, .15, .55, 1.10, .35, .40, .80, 1.05, .35, .50, .55, .55, 1.25, .45, .85, .40, .45]       # silencio antes de cada frase: los largos son para el chiste
-SUELTA = {}       # frase -> otra toma
+SUELTA = {5: 'guion_fantasma_112', 8: 'guion_fantasma_112', 9: 'guion_zombi_012', 12: 'guion_zombi_112', 13: 'guion_fantasma_212'}       # frase -> otra toma
 VEL_F = {}       # frase -> otra velocidad
 FIJA = {}
 def marcador(T, B):       # (izquierda, derecha, tantos, tantos, color izquierda, color derecha, desde que segundo)

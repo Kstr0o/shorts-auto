@@ -1,10 +1,12 @@
 # El cementerio de noche (luna enorme, tumbas gigantes, arboles pelados, verja), el muro con la puerta, el tendedero y la tumba mordida.
 from gente import *
-def lapida(k=0, muerde=0):       # de 1 de ancho y 1,25 de alto; muerde = bocados en la esquina
-    t = np.linspace(0, pi, 15); C = [(-.5, 0.), *[(-.5*cos(a), .78 + .46*sin(a)) for a in t], (.5, 0.)]
-    if muerde: C = [(x, z) for x, z in C if not (x > -.12 and z > .30)] [:-1] + [(-.10 + .19*(1 - cos(b)) - .10*sin(b), 1.235 - .15*(1 - cos(b)) - .21*sin(b)) for b in np.linspace(0, pi, 9)] + [(.28 + .11*(1 - cos(b)) - .17*sin(b), .935 - .17*(1 - cos(b)) - .13*sin(b)) for b in np.linspace(0, pi, 9)] + [(.5, .595), (.5, 0.)]
-    n = len(C); P = np.array([(x, y, z) for y in (-.11, .11) for x, z in C], float); F = [tuple(range(n)), tuple(range(2*n - 1, n - 1, -1))] + [(i + n, (i + 1) % n + n, (i + 1) % n, i) for i in range(n)]; pi_, os_ = mat('piedra', (.33, .33, .44), .85), mat('piedra2', (.16, .16, .25), .9); X = [(P, F, pi_), caja((0, 0, .05), (.66, .26, .09), os_, 8., 16)]
-    if k == 0: X += [caja((0, -.12, z), (w, .025, .035), os_, 8., 10) for z, w in ((.86, .24), (.70, .32), (.55, .20))]
+def lapida(k=0, muerde=0):       # de 1 de ancho y 1,25 de alto; muerde = le faltan dos bocados por arriba
+    x = np.linspace(-.5, .5, 41); h = .80 + .45*np.sqrt(np.clip(1 - (x/.5)**2, 0, 1)); D = []
+    if muerde:
+        for cx, cz, r in ((.10, 1.24, .25), (.42, .92, .24)): w = np.abs(x - cx) < r; h = np.where(w, np.minimum(h, cz - np.sqrt(np.clip(r*r - (x - cx)**2, 0, 9))), h); D += [(cx, cz, r)]
+        h = np.where(x > .5 - .24, np.minimum(h, .70), h)
+    pi_, os_ = mat('piedra', (.33, .33, .44), .85), mat('piedra2', (.16, .16, .25), .9); q = lambda A, B: (np.concatenate([A, B]), [(i, i + 1, i + 1 + len(x), i + len(x)) for i in range(len(x) - 1)], pi_); L = lambda y, z: np.stack([x, 0*x + y, z], 1); X = [q(L(-.11, 0*x), L(-.11, h)), q(L(.11, h), L(.11, 0*x)), q(L(-.11, h), L(.11, h))] + [(np.array([(s*.5, -.11, 0), (s*.5, .11, 0), (s*.5, .11, h[-1 if s > 0 else 0]), (s*.5, -.11, h[-1 if s > 0 else 0])]), [(0, 1, 2, 3)], pi_) for s in (-1, 1)] + [caja((0, 0, .05), (.66, .26, .09), os_, 8., 16)]
+    if k == 0: X += [caja((-.20 if muerde else 0, -.12, z), (w*(.6 if muerde else 1), .025, .035), os_, 8., 10) for z, w in ((.86, .24), (.70, .32), (.55, .20))]
     if k == 1: X += [caja((0, -.12, .74), (.045, .025, .26), os_, 8., 10), caja((0, -.12, .82), (.17, .025, .045), os_, 8., 10)]
     return X
 def cruz(): m = mat('piedra', (.33, .33, .44), .85); return [caja((0, 0, .80), (.13, .11, .82), m, 7., 20), caja((0, 0, 1.12), (.46, .11, .13), m, 7., 20), caja((0, 0, .06), (.40, .28, .12), mat('piedra2', (.16, .16, .25), .9), 8., 16)]

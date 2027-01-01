@@ -1,0 +1,484 @@
+[
+{
+"quien": "narrador",
+"texto": "Mil zombis contra mil fantasmas.",
+"ini": 0.06,
+"fin": 1.724,
+"pal": [
+[
+0.06,
+0.233,
+"Mil"
+],
+[
+0.233,
+0.518,
+"zombis"
+],
+[
+0.518,
+0.881,
+"contra"
+],
+[
+0.881,
+1.075,
+"mil"
+],
+[
+1.075,
+1.662,
+"fantasmas."
+]
+]
+},
+{
+"quien": "narrador",
+"texto": "¿Quién da más miedo?",
+"ini": 1.824,
+"fin": 2.503,
+"pal": [
+[
+1.824,
+1.969,
+"¿Quién"
+],
+[
+1.969,
+2.045,
+"da"
+],
+[
+2.045,
+2.177,
+"más"
+],
+[
+2.177,
+2.384,
+"miedo?"
+]
+]
+},
+{
+"quien": "narrador",
+"texto": "Ronda uno: cruzar una puerta.",
+"ini": 2.803,
+"fin": 4.443,
+"pal": [
+[
+2.81,
+3.225,
+"Ronda"
+],
+[
+3.225,
+3.586,
+"uno:"
+],
+[
+3.586,
+3.932,
+"cruzar"
+],
+[
+3.932,
+4.046,
+"una"
+],
+[
+4.046,
+4.31,
+"puerta."
+]
+]
+},
+{
+"quien": "narrador",
+"texto": "Los fantasmas, un segundo.",
+"ini": 4.593,
+"fin": 5.988,
+"pal": [
+[
+4.593,
+4.743,
+"Los"
+],
+[
+4.743,
+5.422,
+"fantasmas,"
+],
+[
+5.422,
+5.516,
+"un"
+],
+[
+5.516,
+5.875,
+"segundo."
+]
+]
+},
+{
+"quien": "narrador",
+"texto": "Los zombis...",
+"ini": 6.538,
+"fin": 7.149,
+"pal": [
+[
+6.538,
+6.709,
+"Los"
+],
+[
+6.709,
+6.96,
+"zombis..."
+]
+]
+},
+{
+"quien": "fantasma",
+"texto": "¡Que pone tirar!",
+"ini": 8.249,
+"fin": 9.106,
+"pal": [
+[
+8.249,
+8.369,
+"¡Que"
+],
+[
+8.369,
+8.649,
+"pone"
+],
+[
+8.649,
+8.969,
+"tirar!"
+]
+]
+},
+{
+"quien": "narrador",
+"texto": "Punto para los fantasmas.",
+"ini": 9.456,
+"fin": 10.519,
+"pal": [
+[
+9.466,
+9.711,
+"Punto"
+],
+[
+9.711,
+9.843,
+"para"
+],
+[
+9.843,
+9.994,
+"los"
+],
+[
+9.994,
+10.409,
+"fantasmas."
+]
+]
+},
+{
+"quien": "narrador",
+"texto": "Ronda dos: comerse un bocadillo.",
+"ini": 10.919,
+"fin": 12.536,
+"pal": [
+[
+10.919,
+11.234,
+"Ronda"
+],
+[
+11.234,
+11.678,
+"dos:"
+],
+[
+11.678,
+11.923,
+"comerse"
+],
+[
+11.923,
+11.998,
+"un"
+],
+[
+11.998,
+12.395,
+"bocadillo."
+]
+]
+},
+{
+"quien": "fantasma",
+"texto": "¡Otra vez al suelo!",
+"ini": 13.336,
+"fin": 14.707,
+"pal": [
+[
+13.506,
+13.876,
+"¡Otra"
+],
+[
+13.876,
+14.076,
+"vez"
+],
+[
+14.076,
+14.216,
+"al"
+],
+[
+14.216,
+14.536,
+"suelo!"
+]
+]
+},
+{
+"quien": "zombi",
+"texto": "Perdón.",
+"ini": 15.757,
+"fin": 16.705,
+"pal": [
+[
+15.757,
+16.377,
+"Perdón."
+]
+]
+},
+{
+"quien": "narrador",
+"texto": "Uno a uno.",
+"ini": 17.055,
+"fin": 17.821,
+"pal": [
+[
+17.215,
+17.423,
+"Uno"
+],
+[
+17.423,
+17.555,
+"a"
+],
+[
+17.555,
+17.706,
+"uno."
+]
+]
+},
+{
+"quien": "narrador",
+"texto": "Ronda final: dar un susto.",
+"ini": 18.321,
+"fin": 19.82,
+"pal": [
+[
+18.366,
+18.63,
+"Ronda"
+],
+[
+18.63,
+19.14,
+"final:"
+],
+[
+19.14,
+19.272,
+"dar"
+],
+[
+19.272,
+19.423,
+"un"
+],
+[
+19.423,
+19.8,
+"susto."
+]
+]
+},
+{
+"quien": "zombi",
+"texto": "Uy, mi brazo.",
+"ini": 20.37,
+"fin": 21.745,
+"pal": [
+[
+20.49,
+21.04,
+"Uy,"
+],
+[
+21.04,
+21.22,
+"mi"
+],
+[
+21.22,
+21.62,
+"brazo."
+]
+]
+},
+{
+"quien": "fantasma",
+"texto": "¡Bu!",
+"ini": 22.295,
+"fin": 23.432,
+"pal": [
+[
+22.545,
+23.025,
+"¡Bu!"
+]
+]
+},
+{
+"quien": "narrador",
+"texto": "Ganan los fantasmas.",
+"ini": 24.682,
+"fin": 25.675,
+"pal": [
+[
+24.682,
+25.0,
+"Ganan"
+],
+[
+25.0,
+25.113,
+"los"
+],
+[
+25.113,
+25.584,
+"fantasmas."
+]
+]
+},
+{
+"quien": "narrador",
+"texto": "Ronda extra: llega tu madre.",
+"ini": 26.125,
+"fin": 27.657,
+"pal": [
+[
+26.125,
+26.423,
+"Ronda"
+],
+[
+26.423,
+26.952,
+"extra:"
+],
+[
+26.952,
+27.14,
+"llega"
+],
+[
+27.14,
+27.272,
+"tu"
+],
+[
+27.272,
+27.499,
+"madre."
+]
+]
+},
+{
+"quien": "madre",
+"texto": "¡Mis sábanas!",
+"ini": 28.507,
+"fin": 29.643,
+"pal": [
+[
+28.507,
+28.927,
+"¡Mis"
+],
+[
+28.927,
+29.607,
+"sábanas!"
+]
+]
+},
+{
+"quien": "narrador",
+"texto": "Gana tu madre.",
+"ini": 30.043,
+"fin": 30.763,
+"pal": [
+[
+30.073,
+30.261,
+"Gana"
+],
+[
+30.261,
+30.393,
+"tu"
+],
+[
+30.393,
+30.62,
+"madre."
+]
+]
+},
+{
+"quien": "narrador",
+"texto": "Y cuando se sequen...",
+"ini": 31.213,
+"fin": 32.268,
+"pal": [
+[
+31.335,
+31.477,
+"Y"
+],
+[
+31.477,
+31.684,
+"cuando"
+],
+[
+31.684,
+31.854,
+"se"
+],
+[
+31.854,
+32.268,
+"sequen..."
+]
+]
+}
+]
