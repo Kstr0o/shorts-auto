@@ -39,12 +39,18 @@ grava('p15', .12, -4, .8); ev('p15', .15, 'dig_grass1', -6, .8, 0, .25); ev('p15
 ev('p16', .0, 'cat_purr2', -2, .42, 0, d['p16'], sale=.15); soplo('p16', .0, 1.2, 1400, 200, -6); grave('p16', .9, 60, 28, 1., 0); nota('p16', .9, -5, -8, 'note_bell')
 tela('p17', .12, 0, .4); ev('p17', .14, 'liquid_lavapop', -9, .5, 0, .2); grave('p17', .14, 70, 34, .6, -2); ev('p17', .50, 'cat_meow1', -4, .36, 0, d['p17'] - .5, sale=.2); tela('p17', .86, -5, .5)
 # 18 a 21 la nana
-nana(P['p18'][0] + .04, .215, 13, -4)
+nana(P['p18'][0] + .04, .215, 13, -9)
 ev('p18', .02, 'cow_say2', -19, .8, -.5, .5); ev('p21', .1, 'cat_purr1', -4, .45, 0, d['p21'] - .1, sale=.3)
 # 22 y 23 de puntillas, a la cama, y otra vez
 [ev('p22', t, 'step_gravel%d' % (1 + k % 2), -12, 1.4, (-.1, .1)[k % 2], .1) for k, t in enumerate(np.arange(.2, d['p22'] - .1, .42))]; ev('p22', .05, 'cat_purr3', -12, .45, 0, d['p22'] - .05, sale=.1)
-tela('p23', .05, -7, .8); ev('p23', .10, 'step_wood2', -11, .6, 0, .25); tela('p23', d['p23'] * .40, -4, .7); ev('p23', d['p23'] * .62, 'step_wood3', -8, .55, 0, .3); soplo('p23', d['p23'] * .78, d['p23'] * .22, 500, 1500, -9)
+tela('p23', .05, -7, .8); ev('p23', .10, 'step_wood2', -11, .6, 0, .25); tela('p23', d['p23'] * .40, -10, .7); ev('p23', d['p23'] * .62, 'step_wood3', -8, .55, 0, .3); soplo('p23', d['p23'] * .78, d['p23'] * .22, 500, 1500, -9)
 
 # musica: arranca con la caida, se corta en seco cuando dejan de respirar, vuelve cuando te ries, se corta cuando el suelo respira y vuelve con todo volando; desde el lomo, solo ella y la nana
 musica(0, P['p04'][0] + .2, 0, 0, .0, .03); musica(P['p08'][0], P['p11'][0], 8, 0, .02, .03); musica(P['p12'][0], P['p15'][0], 16, 1, .0, .05); musica(P['p22'][0], TOT, 0, -1, .03, .05)
 FIN = TOT
+
+# huecos en efectos y musica para que se oiga cada palabra (medido con tapa.py)
+def hueco(a, b, db):
+    t = np.arange(len(FX)) / SR; g = np.interp(t, [a - .06, a, b, b + .12], [0, 1, 1, 0])
+    for X, k in ((FX, 1), (MU, .6)): X *= (10 ** (db * k * g / 20))[:, None].astype(X.dtype)
+for h in ((0.98, 1.36, -2), (2.75, 2.87, -3), (8.54, 8.65, -3), (8.97, 9.05, -2), (10.55, 10.83, -5), (11.08, 11.40, -3), (17.03, 17.36, -2), (17.91, 18.37, -5), (18.91, 19.89, -4), (22.67, 22.91, -3), (23.90, 24.25, -6)): hueco(*h)

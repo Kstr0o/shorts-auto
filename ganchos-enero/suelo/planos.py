@@ -48,12 +48,12 @@ def m02(E, t, d):
     """Toda la calle en zancos, hasta la vaca y la gallina, y tu en el suelo. Se paran en seco."""
     cama(E, -2.6, -.6, 30); k = en(t, .15, .5); tumbado(E, .15, .0, -14, 0, cab=(me(-50, -66, k), 0), braI=(92, 72), braD=(92, 72), antI=6, antD=6); E.s.cara(susto=.4, pena=.6, parp=1 - en(t, .1, .3))
     for i, (n, x, y, g, x0) in enumerate((('f', .4, -1.55, 60, .3), ('p', -3.5, 1.1, -20, .3), ('b', -5.4, .2, -10, .3))): q = E.gente[n]; zanco(q, x - x0 * (1 - k), y, g, t, i * 1.7, 1 - k, cab=(me(2, 34, k), 0), tor=(me(2, 12, k), 0)); q.cara(susto=k, boca=.7 * k, mira=(0, -.8 * k))
-    vaca(E, -1.5, 1.35, -30, t, 1 - k); gallo(E, .5 - .25 * (1 - k), 1.15, -60, t, 1 - k, cab=30 * k); luz3(E, (-.4, 0), 1.3, 1.2); q = su(t / d); E.mira((me(6.6, 5.8, q), me(-.2, .4, q), me(3.3, 3.5, q)), (-1.0, .0, me(1.45, 1.40, q)), 23, me(3, -2, q))
+    vaca(E, -1.5, 1.35, -30, t, 1 - k); gallo(E, .5 - .25 * (1 - k), 1.15, -60, t, 1 - k, cab=30 * k); luz3(E, (-.4, 0), 1.3, 1.2); q = su(t / d); E.mira((me(6.6, 5.8, q), me(-.2, .4, q), me(3.3, 3.5, q)), (-1.0, .0, me(.22, .16, q)), 21, me(3, -2, q))
 def p03(E): E.base('dia', CALLE + CAMA + ZAN, 'sf')
 def m03(E, t, d):
     """Cara aplastada contra la tierra. Abres los ojos y ves donde estas."""
     cama(E, -1.5, .1); zanco(E.f, -2.6, -1.35, 30, t, 0, cab=(24, 0)); E.f.cara(susto=1, boca=.6, mira=(0, -.8)); k = en(t, .25, .55); w = math.sin(t * 40) * golpe(t, .5, .5) * (t > .5); tumbado(E, -.1, .0, 0, .02 + .10 * k, cab=(me(-44, -70, k), me(18, 0, k), me(16, 0, k) + 3 * w), cuerpo=me(88, 80, k), braI=(96, 62), antI=me(40, 62, k), braD=(96, 62), antD=me(40, 62, k)); E.s.cara(parp=1 - en(t, .18, .32), susto=1.0 * k, boca=.7 * en(t, .5, .7), mira=.7 * math.sin(t * 7) * (1 - en(t, .7, .9)))
-    luz3(E, (1.0, 0), 1., .9, h=.5); foco(E.k4, (2.8, .7, .9), (1.3, 0, .4), 42, CAL, .8); q = su(t / d); E.mira((me(3.2, 2.75, q), me(.35, .12, q), me(.42, .50, q)), (.6, .02, me(.52, .60, q)), 24, me(-3, 2, q))
+    luz3(E, (1.0, 0), 1., .9, h=.5); foco(E.k4, (2.8, .7, .9), (1.3, 0, .4), 42, CAL, .8); q = su(t / d); E.mira((me(3.2, 2.75, q), me(.35, .12, q), me(.62, .66, q)), (.6, .02, me(.14, .24, q)), 23, me(-3, 2, q))
 
 
 # ---------- nadie respira ----------
@@ -118,7 +118,7 @@ def _loma(E, t, d, k0=.55): E.hincha(me(k0, 1., sal(t / d)), (-4., 0.), 16., 5.2
 def p12(E): E.base('dia', CALLE + ZAN, 'wg')
 def m12(E, t, d):
     """La vaca sale volando con sus cuatro zancos, y la gallina detras."""
-    _loma(E, t, d); z = me(.6, 3.4, sal(t / d)); a = t * 11; E.w.en(-2.4, .25, z, -26); E.w.raiz.rotation_euler = (rad(-10 + 16 * t), rad(-16 - 10 * t), rad(-26)); w = math.sin(a); E.w.pose(p0=(30 + 20 * w, 22), p1=(30 - 20 * w, -22), p2=(-30 - 20 * w, 22), p3=(-30 + 20 * w, -22)); E.w.j['cab'].rotation_euler.y = rad(-14); E.w.j['jaw'].location.z = (-5.4) * Q; E.g.en(-.4, -1.15, z + .5, 30); E.g.raiz.rotation_euler.x = rad(18 * w); E.g.pose(ala=70 + 50 * math.sin(t * 34), pI=40, pD=-30, cab=-16)
+    _loma(E, t, d); z = me(.6, 3.4, sal(t / d)); a = t * 11; E.w.en(-2.4, .25, z, -26); E.w.raiz.rotation_euler = (rad(-14 + 16 * t), rad(24 + 10 * t), rad(-22)); w = math.sin(a); E.w.pose(p0=(30 + 20 * w, 22), p1=(30 - 20 * w, -22), p2=(-30 - 20 * w, 22), p3=(-30 + 20 * w, -22)); E.w.j['cab'].rotation_euler.y = rad(-14); E.w.j['jaw'].location.z = (-5.4) * Q; E.g.en(-.4, -1.15, z + .5, 30); E.g.raiz.rotation_euler.x = rad(18 * w); E.g.pose(ala=70 + 50 * math.sin(t * 34), pI=40, pD=-30, cab=-16)
     zc = E.zs(-1.5, 0) + z; luz3(E, (-1.5, 0, zc - .4), 1.3, 1.1); q = su(t / d); E.mira((me(4.3, 4.0, q), me(.6, .2, q), _sobre(E, 4.2, .4, me(.9, 1.3, q))), (-1.5, -.25, zc + 1.45), 29, me(6, -4, q))
 def p13(E): E.base('dia', CALLE + ZAN + ('pozo',), 'b')
 def m13(E, t, d):
@@ -177,7 +177,7 @@ def m20(E, t, d):
 def p21(E): E.base('dia', CALLE + ZAN + ('cabeza',) + tuple('nota%d' % k for k in range(6)), 'sfpb')
 def m21(E, t, d):
     """Los ojos de la gata, por encima de los tejados, se van cerrando mientras suben las notas."""
-    a = en(t, .15, d * .72); E.gata((-34 + .5 * math.sin(t * 2.4), 0, me(2.6, 1.4, a)), 0, .66 * (1 - a), me(1., 1.4, a), cabeceo=me(4, 8, a), lado=2.5 * math.sin(t * 2.4 + 2.6)); E.notas(t, [(-15., -3.6, 6.0), (-15., 3.9, 5.8), (-15., 1.4, 5.4)], .45, 5.5, 2.0, (-3, 0)); foco(E.k1, (-8, 12, 22), (-30, 0, 8), 9000, CAL, 6.); foco(E.k2, (-8, -14, 14), (-30, 0, 8), 4500, FRI, 8.); foco(E.k3, (-26, .0, 30), (-33, 0, 12), 3000, CAL, 5.)
+    a = en(t, .15, d * .72); E.gata((-34 + .5 * math.sin(t * 2.4), 0, me(2.6, 1.4, a)), 0, .66 * (1 - a), me(1., 1.4, a), cabeceo=me(4, 8, a), lado=2.5 * math.sin(t * 2.4 + 2.6)); E.notas(t, [(-15., -3.6, 6.0), (-15., 3.9, 5.8), (-15., 1.4, 5.4)], .45, 5.5, 2.0, (-3, 0)); foco(E.k1, (-8, 12, 22), (-30, 0, 8), 5000, CAL, 6.); foco(E.k2, (-8, -14, 14), (-30, 0, 8), 2400, FRI, 8.); foco(E.k3, (-26, .0, 30), (-33, 0, 12), 2000, CAL, 5.)
     q = su(t / d); E.mira((me(.5, -3., q), me(1.6, .8, q), me(9.6, 10.0, q)), (-34, .2, me(8.4, 7.8, q)), 21, me(3, -2, q))
 
 
