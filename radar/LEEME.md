@@ -35,4 +35,4 @@ Lo que se busca es algo nada explotado o, si ya lo hacen unos pocos, con muchís
 
 ## Cuota
 
-49 búsquedas al día de las 100 del cubo de YouTube, que comparte con `originalidad.py` y `nicho.py`. Los martes no busca, para dejárselas a los guiones; la lista por países sigue. Unidades: unas 3.000 de las 10.000 diarias (720 la lista y el resto mirar canales; vigila hasta 2.200, `max_canales`, y a los ya conocidos los mira un día sí y otro no). No repetir `barrer` a mano: el 31/12/2026 dos barridos de prueba seguidos dejaron sin cuota de lectura a todos los canales hasta las 09:00 del día siguiente.
+49 búsquedas al día de las 100 del cubo de YouTube, que comparte con `originalidad.py` y `nicho.py`. Los martes no busca, para dejárselas a los guiones; la lista por países sigue. Unidades: unas 3.000 de las 10.000 diarias (720 la lista y el resto mirar canales; vigila hasta 2.200, `max_canales`, y a los ya conocidos los mira un día sí y otro no). Solo un `barrer` por día de cuota; si se lanza otro, no hace nada: el 31/12/2026 y el 1/1/2027 dos barridos en un día dejaron sin cuota de lectura a todos los canales hasta las 09:00 del siguiente.

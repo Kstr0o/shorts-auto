@@ -255,6 +255,11 @@ def guardar(carpeta, E, md):
 
 def barrer(carpeta):
     E = cargar(carpeta)
+    # el cron de GitHub llega hasta 8 h tarde y puede caer despues de uno lanzado a mano: el 1/1/2027 fueron 8.083 unidades
+    dia_cuota = (AHORA - dt.timedelta(hours=8)).date().isoformat()  # la cuota se repone a las 08:00 UTC
+    if E.get('barrido') == dia_cuota:
+        return print('el barrido de hoy ya esta hecho')
+    E['barrido'] = dia_cuota
     vistos, lista = barrido(), populares()
     F = fichas(vistos + lista + list(E['canales']))
     # de la lista por paises, solo canales jovenes que ya puedan tener 3 Shorts de 1 M: son miles y mirar cada uno cuesta 2 unidades
