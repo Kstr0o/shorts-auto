@@ -40,3 +40,4 @@ ojo('p21', d['p21'] * .20, -8); late('p21', d['p21'] * .1, -8); despega('p21', d
 
 # musica: "Danse Macabre" entra fuerte en el segundo 22,75; se empieza ahi para que se oiga desde el primer fotograma (antes va casi en silencio)
 musica(0, TOT, 22.6, 0, .02, .05)
+FIN = P['p13'][0]       # a partir de aqui, cuando todo es sombra, la musica sube

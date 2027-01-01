@@ -56,7 +56,7 @@ def m03(E, t, d):
     """El panadero corre con su vela; su sombra le alcanza y le pone la mano encima."""
     p, q_ = E.p, E.q; x = me(-2.6, .2, sal(t / d)); f = t * 14; k = en(t, d * .35, d * .8); p.en(x, 0, .04 * abs(math.sin(f)), 0); corre(p, f, 1 - .6 * k, braD=(48, 26), antD=34, cab=(0, me(0, 34, k))); p.cara(susto=.4 + .6 * k, pena=1, boca=.6 * k); E.enciende(t, 1, E.mano(p) + Vector((.05, 0, .05)), 0, 60)
     q_.en(x - me(1.5, .86, k), me(1.15, 1.12, k), 0, me(-6, -14, k)); corre(q_, f + 1.2, 1 - .5 * k, braI=(me(110, 100, k), me(24, 20, k)), braD=(me(104, 86, k), me(24, -4, k)), antI=10, antD=10, tor=(22, 0)); q_.raiz.scale = (1.12,) * 3; toca(E, q_, (x + me(-.7, .12, k), me(.62, .40, k))); q_.cara(susto=.7)
-    foco(E.k1, (3, 2.6, 3.4), (x, 0, 1.3), 120, LUN, 1.6); foco(E.k3, (x - 4., 2.6, 4), (x - .6, .3, 1.2), 480, LUN, 1.4); foco(E.k2, (x - 3, -4., 2.4), (x - .5, 0, 1), 200, LUN, 2.); q = su(t / d); E.mira(Vector((me(3.9, 3.5, q), me(-.5, -.5, q), me(1.05, 1.15, q))) + temblor(t, .012), (x - .35, .36, me(1.25, 1.35, q)), me(23, 25, q), me(4, -1, q))
+    foco(E.k1, (3, 2.6, 3.4), (x, 0, 1.3), 120, LUN, 1.6); foco(E.k3, (max(x - 4., -5.), 2.6, 4), (x - .6, .3, 1.2), 480, LUN, 1.4); foco(E.k2, (x - 3, -4., 2.4), (x - .5, 0, 1), 200, LUN, 2.); q = su(t / d); E.mira(Vector((me(3.9, 3.5, q), me(-.5, -.5, q), me(1.05, 1.15, q))) + temblor(t, .012), (x - .35, .36, me(1.25, 1.35, q)), me(23, 25, q), me(4, -1, q))
 
 
 def p04(E): E.base('luna', ('mundo', 'casas', 'puertas', 'vela', 'estrellas'), 'pq'); consombra(E); sinsombra(E.p, E.q)
@@ -124,7 +124,14 @@ def m12(E, t, d):
     s = E.s; G = d * .50; k = en(t, .02, G - .08); f = 1 - en(t, G, G + .07); s.en(R.x - .4, R.y - .25, R.z, 0); s.pose(braD=(72, -14), antD=44, braI=(66, -14), antI=44, tor=(me(-6, 14, k), 0), cab=(me(-10, 10, k), 0)); s.cara(enfado=.5, boca=.6 * en(t, G - .12, G - .03), susto=.5 * (1 - f), pena=.5, parp=.3 * k * f); E.enciende(t, f, (E.mano(s) + E.mano(s, 'I')) / 2 + Vector((.06, 0, .05)), 0, 70); p = E.vela.location; E.hu.en(E.cam, t, (p.x, p.y, p.z + .4), (.02, .02), .5, .22, 1) if t > G else None; foco(E.k3, r(-.5, 3.4, 3.2), r(-.6, -.3, 1.4), 130, LUN, .9); q = su(t / d); E.mira(Vector(r(me(1.0, .8, q), me(-2.5, -2.3, q), 1.55)) + temblor(t, .006), r(-.05, -.2, me(1.44, 1.48, q)), me(30, 33, q), me(-3, 1, q))
 
 
-_g = random.Random(5); OJ = [((R.x - 2.93, R.y - 3 + _g.uniform(0, 5.6), R.z + _g.uniform(.5, 3.6), _g.uniform(.9, 1.7), 0) if k % 3 else (R.x - 2.6 + _g.uniform(0, 4.2), R.y + 2.93, R.z + _g.uniform(.5, 3.4), _g.uniform(.9, 1.6), 1)) for k in range(26)]
+_g = random.Random(5); OJ = []
+for k in range(26):       # parejas de ojos repartidas por las dos paredes, sin pisar las dos siluetas ni otros ojos
+    for _ in range(400):
+        w = k % 2; a = _g.uniform(-2.6, 2.6); z = _g.uniform(.5, 3.6); e = _g.uniform(.9, 1.6)
+        if w == 0 and any(abs(a - y) < h * .36 + .30 and z < h * 2.0 + .25 for y, h in ((2.05, 1.75), (.10, 1.45))): continue
+        if any(q[4] == w and abs((q[1] - R.y if w == 0 else q[0] - R.x) - a) < .62 and abs(q[2] - R.z - z) < .30 for q in OJ): continue
+        break
+    OJ.append((R.x - 2.93, R.y + a, R.z + z, e, 0) if w == 0 else (R.x + a, R.y + 2.93, R.z + z, e, 1))
 def p13(E): E.base('cuarto', ('cuarto',), 'sor'); consombra(E); sinsombra(E.s, E.o, E.o2)
 def m13(E, t, d):
     """A oscuras: se abren ojos por todas las paredes."""
