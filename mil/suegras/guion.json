@@ -1,0 +1,35 @@
+{
+ "titulo": "1000 SUEGRAS CONTRA 1000 YERNOS",
+ "frases": [
+  ["narrador", "Mil suegras contra mil yernos."],
+  ["narrador", "¿De qué lado estás?"],
+  ["narrador", "Ronda uno: quedar bien."],
+  ["yerno", "¡Flores para usted!"],
+  ["suegra", "¿De la gasolinera?"],
+  ["narrador", "Uno a cero."],
+  ["narrador", "Ronda dos: la siesta."],
+  ["suegra", "¿Te molesto?"],
+  ["narrador", "Uno a uno."],
+  ["narrador", "Ronda final: la visita."],
+  ["suegra", "Me quedo solo dos días."],
+  ["yerno", "¿Dos días?"],
+  ["narrador", "Ganan las suegras."],
+  ["narrador", "Ronda extra: llega la hija."],
+  ["hija", "¿Todo bien por aquí?"],
+  ["suegra", "¡Si es como un hijo!"],
+  ["narrador", "Gana la hija."],
+  ["narrador", "Y en cuanto se va..."]
+ ],
+ "gritos": {
+  "suegra": ["¡A por ellos! ¡Qué poca vergüenza!", "¡Aaaaaaaah! ¡Lo que me faltaba!", "¡Bieeeen! ¡Lo sabía!"],
+  "yerno": ["¡Vamos, vamos, que podemos!", "¡Aaaaaaaah! ¡Que viene mi suegra!", "¡Bieeeen! ¡Por fin!"]
+ },
+ "voces": {
+  "suegra": ["Señora española de sesenta años, elegante y criticona, voz aguda con retintín y mucha sorna, muy graciosa, acento castellano de España, comedia de dibujos animados.",
+             "Suegra española de sesenta y cinco años, voz potente y estirada, falsamente amable, acento de Madrid, dibujos animados."],
+  "yerno": ["Hombre español de treinta y dos años, voz clara y nerviosa, quiere caer bien a toda costa, muy gracioso, acento castellano de España, comedia de dibujos animados.",
+            "Chico español de treinta años, voz temblorosa, adulador y asustado, acento de España, dibujos animados."],
+  "hija": ["Mujer española de treinta años, voz alegre, dulce y cantarina, feliz y sin enterarse de nada, acento castellano de España, comedia de dibujos animados.",
+           "Chica española de veintiocho años, voz risueña y luminosa, acento de España, dibujos animados."]
+ }
+}
