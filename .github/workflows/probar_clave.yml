@@ -19,3 +19,4 @@ jobs:
           e=json.load(open('r.json')).get('error')
           m='FUNCIONA' if not e else 'FALLA %s %s'%(e.get('code'),[x.get('reason') for x in e.get('details',[])+e.get('errors',[]) if x.get('reason')])
           print('::notice title=clave::'+m)"
+# prueba 1/1 9:12
