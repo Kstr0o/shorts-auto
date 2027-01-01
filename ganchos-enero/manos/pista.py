@@ -29,7 +29,7 @@ piedra('p13', .02, -1, .8); roce('p13', .05, .4, -5, .09, .7); ev('p13', .03, 'r
 tela('p14', .05, -9, .9); ev('p14', .15, 'villager_idle3', -7, 1.1, 0, .6); roce('p14', .1, .4, -14, .12, 1.3); arpegio('p14', .1, (0, 3, 7, 12), -11, .22)
 [ev('p15', t, 'dig_stone1', -9, 1.9, .2, .08) for t in (.15, .35, .55)]; arpegio('p15', .05, (8, 7, 3, 0, -4), -11, .22)
 # 16 y 17 la ultima piedra, y el herrero que se sacude las manos
-arrastre('p16', .30, .66, -3, .7); piedra('p16', .95, 2, .45); grave('p16', .95, 90, 32, .6, 2); ev('p16', .2, 'villager_no3', -10, 1.1, -.2, .5)
+arrastre('p16', .40, .46, -3, .7); piedra('p16', .84, 2, .45); grave('p16', .84, 90, 32, .6, 2); ev('p16', .2, 'villager_no3', -10, 1.1, -.2, .5)
 tela('p17', .10, -6, 1.1); tela('p17', .28, -7, 1.2); ev('p17', .55, 'chain_step1', -8, .8, .2, .3); grave('p17', .6, 55, 30, 1., -2); ev('p17', .65, 'villager_idle1', -10, .6, 0, .6, sale=.1)
 # 18 y 19 no las paras; se corta justo antes, y empalma con la primera bofetada
 [tela('p18', t, -13, 1.9, (-.3, .3)[k % 2]) for k, t in enumerate(np.arange(.02, d['p18'] - .1, .09))]; tela('p18', .55, -5, .9); ev('p18', .7, 'villager_hit2', -13, 1.3, .4, .3)
