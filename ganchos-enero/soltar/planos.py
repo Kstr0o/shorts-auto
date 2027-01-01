@@ -33,12 +33,19 @@ def tiran(E, t, k=1.):
     v.en(.52, 0, 0, 180); v.pose(braD=(90 - m * .8, 6), antD=4, braI=(me(16, 112, k) - 8 * q, me(8, 40, k)), antI=30 * k, tor=(-m, 10 * k), cab=(-6 * k, -72 - 6 * w), musI=(-18 * k, 6), musD=(32 * k, 6)); return E.une(s, v)
 
 
-def p01(E): E.base('dia', ('mundo', 'nubes'), 'svqbc')
+def prende(s, p, q):
+    """Lleva a s hasta que su mano, que ahora esta en q, caiga en p."""
+    s.raiz.location += Vector(p) - q
+def p01(E): E.base('dia', ('mundo', 'nubis'), 'svqbcz'); E.grupos['nubis'].location.z = 0
 def m01(E, t, d):
-    """Los dos pegados por la mano, tirando como locos, y la gallina tambien pegada a la tuya. Detras, dos vecinos se apartan con las manos en alto."""
-    tiran(E, t); E.s.cara(susto=.5, enfado=.8, boca=.6 + .4 * math.sin(t * 11), parp=.15); E.v.cara(susto=.9, pena=.5, boca=.7, mira=(.6, 0)); E.gallina(E.mano(E.s, 'D'), 8 + 10 * math.sin(t * 7), **E.aletea(t)); E.plumas(t + .25, E.mano(E.s, 'D') + Vector((0, 0, .3)))
-    for s, x, y, g, f in ((E.b, -2.7, .95, 0, 0), (E.c, -3.2, -.35, 0, 2)): s.en(x - .25 * t, y, 0, g); corre(s, t * 9 + f, .45, braI=(150, 24), braD=(150, 24), tor=(-6, 0)); s.cara(susto=1, boca=.6)
-    luz3(E, (0, 0), 1.05); q = su(t / d); E.mira(Vector((me(3.2, 2.9, q), me(3.7, 3.4, q), me(1.05, .95, q))) + temblor(t, .012), (.04, 0, me(1.50, 1.45, q)), me(38, 40, q), me(4, 0, q))
+    """Un cerdo desbocado arrastra por la calle a tu vecino, cogido de la cola; tu vuelas cogido del vecino, y la gallina, cogida de ti. Nadie puede soltarse."""
+    s, v, z = E.s, E.v, E.z; f = t * 24; w = math.sin(f); o = lambda k: math.sin(t * 9 - k); x = -2.2 + 3.4 * t; y = .15 * o(0)
+    z.raiz.scale = (1.15,) * 3; z.en(x, y, .16 * abs(math.sin(f / 2)), 10 * o(1)); z.pose(p0=48 * w, p1=48 * w, p2=-48 * w, p3=-48 * w, tor=(9 * math.sin(f + .8), 0), cab=(-16, 12 * o(0)))
+    c = Vector((x - .78, y - .05 * o(1), z.raiz.location.z + .84))
+    v.en(c.x - 1.8, y, .6, 7 * o(1.2)); v.pose(cuerpo=98 + 6 * o(1), braI=(120, 2), antI=4, braD=(-64, 4), antD=4, tor=(-16, 8 * o(1)), cab=(-60, -6), musI=(16 + 22 * o(1.5), 10), musD=(-4 - 22 * o(1.5), 10), panI=-26, panD=-40); v.cara(susto=.9, pena=.6, boca=.7 + .3 * math.sin(t * 17)); prende(v, c, E.mano(v, 'I')); h = E.mano(v, 'D')
+    s.en(h.x - 1.8, h.y, .9, -9 * o(2.)); s.pose(cuerpo=98 + 8 * o(2), braI=(112, 2), antI=4, braD=(-62, 30), antD=10, tor=(-16, 10 * o(2)), cab=(-50, -6), musI=(18 - 24 * o(2.4), 12), musD=(-2 + 24 * o(2.4), 12), panI=-30, panD=-44); s.cara(susto=1, pena=.4, boca=.7 + .3 * math.sin(t * 15 + 1)); prende(s, h, E.mano(s, 'I')); g = E.mano(s, 'D'); E.gallina(g, 8 + 12 * math.sin(t * 7), **E.aletea(t)); E.plumas(t + .25, g + Vector((0, 0, .3)))
+    for a, X, Y, G, k in ((E.b, -3.4, 1.7, -50, 0), (E.c, -5.0, -2.3, 40, 2)): u = en(t, .05, .5); a.en(X, Y + .5 * u * (1 if Y > 0 else -1), .25 * math.sin(math.pi * u), G); a.pose(braI=(150 + 14 * math.sin(t * 15 + k), 24), braD=(150 - 14 * math.sin(t * 15 + k), 24), tor=(-14, 0), cab=(6, 0), musI=10, musD=-16); a.cara(susto=1, boca=.9)
+    E.nube_de(t % .5 + .08, (x - .7 - 1.2 * (t % .5), y, .05), .34); luz3(E, (x - 1, y), 1.35, 1.5); q = su(t / d); E.mira(Vector((x + me(4.9, 4.5, q), me(-.85, -.75, q), me(.8, .95, q))) + temblor(t, .02), (x - 1.25, me(-.42, -.50, q), me(1.95, 2.05, q)), 24.5, me(5, -3, q))
 
 
 def p02(E): E.base('dia', ('mundo', 'puerta'), 'pb')
@@ -110,7 +117,7 @@ def m09(E, t, d):
 def vuela(E, x, y, z, g, t, al=0., **p):
     """Agarrado con una mano al palo del cohete, el cuerpo colgando. al: inclinacion del cohete."""
     s = E.s; w = math.sin(t * 16); d = dict(braD=(172, -4), antD=4, braI=(60 + 34 * math.sin(t * 13), 44), antI=20, musI=(14 + 16 * w, 8), musD=(8 - 16 * w, 8), panI=-20 - 10 * w, panD=-34 + 10 * w, tor=(0, 0), cab=(-12, 0)); d.update(p); s.en(x, y, z, g); s.pose(cuerpo=al, **d); h = E.mano(s); a = rad(al); E.cohete(h - Vector((math.sin(a) * .35 * math.cos(rad(g)), math.sin(a) * .35 * math.sin(rad(g)), .35 * math.cos(a))), (0, al, g)); return h
-def p10(E): E.base('dia', ('mundo', 'cohete', 'nubes'), 'snvp')
+def p10(E): E.base('dia', ('mundo', 'cohete', 'nubis'), 'snvp'); E.grupos['nubis'].location.z = 0
 def m10(E, t, d):
     """Desde el suelo: el cohete arranca y te lleva colgando hacia arriba, por encima de los tejados."""
     G = .10; u = max(0, t - G); z = 3.2 * u + 9.5 * u * u; h = vuela(E, -.2, 0, z, -20 + 90 * u, t, 6 * math.sin(t * 9)); E.s.cara(susto=1, boca=1, pena=.5); c = E.coh.location + Vector((0, 0, .74)); E.chorro(t, c, 1, 2.2, .7); E.hu.en(E.cam, t + 2, (-.2, 0, z * .55), (.3 + .1 * z, .3 + .1 * z), -.4 - z * .35, .9 + .15 * z, 1)
@@ -133,7 +140,7 @@ def m11(E, t, d):
     foco(E.k1, (x + 3.2, y + 2.2, z + 3.2), (x, y, z + .8), 260, CAL, 1.6); foco(E.k2, (x + 3., y - 2.6, z + 1.6), (x, y, z + .8), 110, FRI, 2.); foco(E.k3, (x - 2.4, y + 1., z + 3.6), (x, y, z + .8), 160, CAL, 1.2); s_ = su(t / d); E.mira(Vector((x + me(4.7, 4.4, s_), y + me(-.9, -.5, s_), z + me(1.0, 1.2, s_))) + temblor(t, .006 + .14 * golpe(t, G, .3)), (x - .3, y, z + me(.95, 1.5, en(t, G, d))), 34, me(3, -3, s_))
 
 
-def p12(E): E.base('dia', ('nubes', 'campo', 'mundo', 'cohete'), 'sq'); E.nubes.location.x = 0
+def p12(E): E.base('dia', ('nubis', 'campo', 'mundo', 'cohete'), 'sq'); E.grupos['nubis'].location.z = 0
 def m12(E, t, d):
     """Sales disparado de las nubes al sol, con la gallina de sombrero, y todo se va quedando sin prisa."""
     z = CIMA - 15 + 17 * sal(t / d * .9); h = vuela(E, 0, 0, z, 20 + 40 * t, t, 5 * math.sin(t * 6)); E.s.cara(susto=1, boca=1); sombrero(E, t); E.chorro(t, E.coh.location + Vector((0, 0, .74)), 1, 2., .62); E.hu.en(E.cam, t + 2, (0, 0, z + 1.6), (.25, .25), -5.5, 1.1, 1)
@@ -146,7 +153,7 @@ def sombrero(E, t, **k):
 def flota(E, t, z, **p):
     """En lo mas alto: el cuerpo sin peso, quieto un instante."""
     s = E.s; w = math.sin(t * 3.1); d = dict(braD=(118, -6), antD=26, braI=(46 + 8 * w, 30), antI=30, musI=(14 + 7 * w, 8), musD=(24 - 7 * w, 8), panI=-30, panD=-44, tor=(4, 0), cab=(-6, -8)); d.update(p); s.en(0, 0, z, 0); s.pose(**d)
-def p13(E): E.base('dia', ('nubes', 'campo', 'cohete'), 'sq')
+def p13(E): E.base('dia', ('nubis', 'campo', 'cohete'), 'sq'); E.grupos['nubis'].location.z = 0
 def m13(E, t, d):
     """El cohete tose, se vuelve ceniza entre tus dedos y te quedas mirando la mano vacia."""
     G = d * .36; u = t - G; z = CIMA + .3 * math.sin(min(1, t / d) * 2.4); k = en(t, G + .25, G + .5); flota(E, t, z, braD=(me(118, 96, k), -10), antD=me(26, 40, k)); s = E.s; s.cara(susto=.5 + .5 * k, mira=-.9, boca=.6 * en(t, d * .8, d), pena=.4 + .6 * k); sombrero(E, t, g=-6, cab=me(0, 24, k), gira=-24 * k, ala=8); h = E.mano(s); eje = Vector((.16, -.10, .98)).normalized()
@@ -156,25 +163,25 @@ def m13(E, t, d):
     luz3(E, (0, 0, z), 1., e=.9, h=1.7); q = su(t / d); E.mira(Vector((me(2.9, 2.5, q), me(-.95, -.75, q), z + me(1.95, 2.0, q))) + temblor(t, .004), (.12, -.08, z + 1.98), 31, me(-4, 2, q))
 
 
-def p14(E): E.base('dia', ('nubes', 'campo', 'mundo'), 'sq')
+def p14(E): E.base('dia', ('nubis', 'campo', 'mundo'), 'sq'); E.grupos['nubis'].location.z = 0
 def m14(E, t, d):
     """Desde arriba: te caes de espaldas alejandote de la camara, con la aldea diminuta debajo."""
     z = CIMA - 1.0 - 4.5 * t - 3.0 * t * t; s = E.s; g = 40 * t; cae(s, 0, 0, z, g, t, -84, 1., cab=(20, 0)); s.cara(susto=1, boca=1, pena=1); q = E.ga; q.raiz.location = (.9 + .2 * math.sin(t * 3), .75, z + 1.0 + .5 * t); q.raiz.rotation_euler = (rad(20 * math.sin(t * 7)), rad(30), rad(200 + 60 * t)); q.pose(**E.aletea(t, .8)); q.cara(enfado=0); E.plumas(t + .2, (.9, .75, z + 1.6), (0, 0, 4.5))
     luz3(E, (0, 0, z), 1.); foco(E.k4, (1, -1, z + 5), (0, 0, z), 260, CAL, 2.); E.mira(Vector((-1.2, -.35, CIMA + 2.6 - 1.4 * t)) + temblor(t, .02), (.05, .05, z), 38, me(-20, 30, su(t / d)))
 
 
-def p15(E): E.base('dia', ('nubes', 'campo'), 'sq')
+def p15(E): E.base('dia', ('nubis', 'campo'), 'sq')
 def m15(E, t, d):
     """Los dos cayendo, cara a cara. Os mirais."""
-    E.nubes.location.z = 62 + 5 + 9 * t; z = CIMA; s, q = E.s, E.ga; w = math.sin(t * 15); s.en(-.62, 0, z + .04 * math.sin(t * 9), 0); s.pose(cuerpo=62, braI=(118 + 9 * w, 52), braD=(118 - 9 * w, 52), antI=24, antD=24, musI=(-8 + 8 * w, 16), musD=(-8 - 8 * w, 16), panI=-40, panD=-40, cab=(-50, -20)); a = d * .45; s.cara(susto=me(1, .5, en(t, a, a + .2)), boca=me(1, .15, en(t, a, a + .1)), enfado=.3 * en(t, d * .7, d), parp=parpadeo(t, a + .02))
+    E.grupos['nubis'].location.z = 9 * t; z = CIMA; s, q = E.s, E.ga; w = math.sin(t * 15); s.en(-.62, 0, z + .04 * math.sin(t * 9), 0); s.pose(cuerpo=62, braI=(118 + 9 * w, 52), braD=(118 - 9 * w, 52), antI=24, antD=24, musI=(-8 + 8 * w, 16), musD=(-8 - 8 * w, 16), panI=-40, panD=-40, cab=(-50, -20)); a = d * .45; s.cara(susto=me(1, .5, en(t, a, a + .2)), boca=me(1, .15, en(t, a, a + .1)), enfado=.3 * en(t, d * .7, d), parp=parpadeo(t, a + .02))
     q.raiz.location = (1.02 + .02 * w, -.02, z + 1.05 + .05 * math.sin(t * 7)); q.raiz.rotation_euler = (0, 0, math.pi); q.pose(tor=-16, cab=me(-10, 16, en(t, a, a + .15)), gira=me(18, 44, en(t, d * .62, d * .74)), ala=74 + 14 * math.sin(t * 40), pI=30 * w, pD=-30 * w); q.cara(enfado=0)
     r = E.pr; f = (t * 2.2 + (r[:, 0] + 1) / 2) % 1; E.plu.pon(np.stack([r[:, 1] * 1.9 + .2, .5 + r[:, 2] * 1.6, z - 2 + 6.5 * f], 1), np.stack([np.full(40, .012), np.full(40, .012), .28 + .16 * r[:, 3]], 1) * (abs(r[:, 4:5]) < .7)); luz3(E, (.2, 0, z), 1., h=1.1); e = su(t / d); E.mira(Vector((me(1.25, 1.0, e), me(-4.1, -3.6, e), z + me(1.35, 1.25, e))) + temblor(t, .016), (.50, 0, z + 1.16), 38, me(5, -4, e))
 
 
-def p16(E): E.base('dia', ('nubes', 'campo'), 'sq')
+def p16(E): E.base('dia', ('nubis', 'campo'), 'sq')
 def m16(E, t, d):
     """Tu mano se cierra en las dos patas: la gallina pega un grito y suelta plumas."""
-    E.nubes.location.z = 62 + 12 + 9 * t; z = CIMA; s, q = E.s, E.ga; G = d * .40; k = en(t, d * .08, G); g = golpe(t, G, .4); p = Vector((.62, -.02, z + 1.42)); s.en(me(-1.0, -.72, k), .20, z + me(-.12, 0, k), 0); s.pose(cuerpo=me(56, 46, k), braD=(me(96, 134, k), -4), antD=me(50, 2, k), braI=(36 + 16 * math.sin(t * 14), 64), antI=24, cab=(-46, 16), musI=(-10, 14), musD=(6, 14), panI=-40, panD=-30); s.cara(susto=.5, enfado=.8 * k, boca=.5)
+    E.grupos['nubis'].location.z = 9 + 9 * t; z = CIMA; s, q = E.s, E.ga; G = d * .40; k = en(t, d * .08, G); g = golpe(t, G, .4); p = Vector((.62, -.02, z + 1.42)); s.en(me(-1.0, -.72, k), .20, z + me(-.12, 0, k), 0); s.pose(cuerpo=me(56, 46, k), braD=(me(96, 134, k), -4), antD=me(50, 2, k), braI=(36 + 16 * math.sin(t * 14), 64), antI=24, cab=(-46, 16), musI=(-10, 14), musD=(6, 14), panI=-40, panD=-30); s.cara(susto=.5, enfado=.8 * k, boca=.5)
     s.raiz.location += (p - E.mano(s)) * en(t, G - .3, G)
     q.raiz.location = p + Vector((0, 0, -.10)); q.raiz.rotation_euler = (0, 0, rad(196 + 14 * math.sin(t * 38) * g)); q.pose(**(E.aletea(t, .5, ala=40 + 12 * math.sin(t * 30), cab=6) if t < G else E.aletea(t, cab=-26 * g, tor=-12 * g))); q.cara(enfado=float(t > G)); E.plumas(t - G, p + Vector((0, 0, .35)), (0, 0, 2.6), 1.1)
     luz3(E, (.3, 0, z), .9, h=1.4); e = su(t / d); E.mira(Vector((me(1.25, 1.05, e), me(3.3, 3.0, e), z + me(1.25, 1.35, e))) + temblor(t, .014 + .05 * g), (.22, 0, z + me(1.36, 1.46, e)), 29, me(-6, 3, e))
@@ -183,14 +190,14 @@ def m16(E, t, d):
 def cuelga(E, t, x, y, z, g, b=0., **p):
     """Colgado de las patas de la gallina. b: balanceo."""
     s = E.s; w = math.sin(t * 5) * b; d = dict(braD=(174, -4), antD=2, braI=(30 + 14 * math.sin(t * 6), 24), antI=26, musI=(10 + 12 * w, 6), musD=(-4 + 12 * w, 6), panI=-18, panD=-26, cab=(-8, 0)); d.update(p); s.en(x, y, z, g); s.pose(cuerpo=7 * w, **d); h = E.mano(s); E.gallina(h, g, **E.aletea(t)); return h
-def p17(E): E.base('dia', ('nubes', 'campo'), 'sq')
+def p17(E): E.base('dia', ('nubis', 'campo'), 'sq')
 def m17(E, t, d):
     """Las alas se abren de golpe: tiron, y te quedas colgando en el aire."""
-    G = .16; u = max(0, t - G); f = 1 - en(t, G, G + .5); E.nubes.location.z = 62 - 8 + 9 * min(t, G) + 2.2 * (1 - math.exp(-4 * u)); z = CIMA; g = golpe(t, G, .5); h = cuelga(E, t, 0, 0, z - .35 * g * math.cos(u * 11) * en(u, 0, .12), 14, 1., musI=(me(10, -50, f), 10), musD=(me(-4, -70, f), 10)); s = E.s; k = en(t, d * .55, d * .8); s.cara(susto=1 - .6 * k, boca=1 - .5 * k, pena=.3); E.ga.cara(enfado=1); E.plumas(u, h + Vector((0, 0, .3)), (0, 0, .3), 1.1)
+    G = .16; u = max(0, t - G); f = 1 - en(t, G, G + .5); E.grupos['nubis'].location.z = 9 * min(t, G) + 2.2 * (1 - math.exp(-4 * u)); z = CIMA; g = golpe(t, G, .5); h = cuelga(E, t, 0, 0, z - .35 * g * math.cos(u * 11) * en(u, 0, .12), 14, 1., musI=(me(10, -50, f), 10), musD=(me(-4, -70, f), 10)); s = E.s; k = en(t, d * .55, d * .8); s.cara(susto=1 - .6 * k, boca=1 - .5 * k, pena=.3); E.ga.cara(enfado=1); E.plumas(u, h + Vector((0, 0, .3)), (0, 0, .3), 1.1)
     luz3(E, (0, 0, z), 1.05, h=1.6); e = su(t / d); E.mira(Vector((me(3.4, 4.3, e), me(-1.9, -2.3, e), z + me(.9, 1.2, e))) + temblor(t, .012 + .08 * g), (0, 0, z + me(1.75, 1.62, e)), 36, me(-7, 2, e))
 
 
-def p18(E): E.base('dia', ('mundo', 'nubes', 'campo'), 'sqvpnbc')
+def p18(E): E.base('dia', ('mundo', 'nubis', 'campo'), 'sqvpnbc'); E.grupos['nubis'].location.z = 0
 def m18(E, t, d):
     """Bajas planeando hacia la calle, dando vueltas despacio, y toda la aldea te mira."""
     q = t / d; z = me(5.2, .55, q ** .85) + .12 * math.sin(t * 9); cuelga(E, t, -.4, .3 * math.sin(t * 2.4), z, 20 + 60 * math.sin(t * 1.5), 1.); E.s.cara(susto=.3, boca=.5); E.plumas(t + .3, (-.4, 0, 6.5), (0, 0, -.6), 1.)

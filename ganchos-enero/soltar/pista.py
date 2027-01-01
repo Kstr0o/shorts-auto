@@ -12,7 +12,7 @@ def motor(p, a, b, db=-5): soplo(p, a, b - a, 900, 1500, db); soplo(p, a, b - a,
 
 # 1 y 21 los dos tirando y la gallina, aleteando
 def tira(p, a, b): alas(p, a, b, -13); [(tela(p, t, -9, .8), ev(p, t + .05, 'step_gravel%d' % rng.integers(1, 4), -8, .9, 0, .2)) for t in np.arange(a + .04, b, .42)]
-tira('p01', 0, d['p01']); ev('p01', .03, 'mob_chicken_hurt1', -6, 1.05, .2); ev('p01', d['p01'] * .55, 'mob_chicken_say2', -11, 1.15, .2); ev('p01', d['p01'] * .7, 'villager_no1', -13, 1.1, -.3)
+alas('p01', 0, d['p01'], -14); pasos_('p01', .04, d['p01'], -9, .13, .9); ev('p01', .02, 'pig_say2', -6, 1.35); ev('p01', d['p01'] * .48, 'mob_chicken_hurt1', -11, 1.05, -.2); ev('p01', d['p01'] * .75, 'pig_say1', -11, 1.5)
 # 2 el portazo andante
 k = d['p02'] * .42; soplo('p02', k - .16, .22, 400, 1800, -8); ev('p02', k, 'random_door_close', -3, 1.1); ev('p02', k, 'dig_wood2', -4, .8); grave('p02', k, 130, 50, .35, -4); ev('p02', k + .06, 'villager_hit1', -9, 1., .3)
 # 3 el yunque a rastras

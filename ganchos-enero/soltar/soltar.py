@@ -25,7 +25,13 @@ class Soltar(Escenario):
             for j in range(-22, 22):
                 if -3 <= i < 3 and -3 <= j < 3: continue
                 L.append((i * 15 + 7.5, j * 15 + 7.5, -1.5, 15, 15, 1)); k = r.random(); I.append(3 if k < .22 else 4 if k < .27 else r.randrange(3)); L += [(i * 15 + r.uniform(1, 14), j * 15 + r.uniform(1, 14), 2, 4, 4, 5)] * (I[-1] == 3); I += [3] * (I[-1] == 3)
-        E.grupos['campo'] = cajas('campo', L, ve, I)
+        for i in range(-34, 34):                                                 # y mas lejos, hasta el horizonte, a parcelas grandes
+            for j in range(-34, 34):
+                if not (-7 <= i < 7 and -7 <= j < 7): L.append((i * 44 + 22, j * 44 + 22, -2., 44, 44, 1)); k = r.random(); I.append(3 if k < .25 else 4 if k < .33 else r.randrange(3))
+        E.grupos['campo'] = cajas('campo', L, ve, I); L = []
+        for k in range(70):                                                      # nubes sueltas de bloques, con el cielo y el campo a la vista entre ellas
+            w, R = r.uniform(0, 6.283), r.uniform(46, 420); x, y, z = R * math.cos(w), R * math.sin(w), CIMA + r.choice((-34, -26, -20, -14, 16, 26)); L += [(x + 9 * r.randint(-2, 2), y + 9 * r.randint(-2, 2), z + 1.5 * r.randint(0, 1), 9 * r.randint(1, 3), 9 * r.randint(1, 3), 3) for _ in range(4)]
+        E.grupos['nubis'] = cajas('nubis', L, [mc.liso('nubi', (250, 252, 255), .95, .0)], [0] * len(L))
         p = dict(facing='north', hinge='left', open='false', powered='false'); E.puerta = vacio('puerta'); bloque('puertam', {(0, 0, z): ('oak_door', dict(half=h, **p)) for z, h in enumerate(('lower', 'upper'))}, E.puerta, (0, -.094, 0)); E.grupos['puerta'] = E.puerta
         E.yunque = vacio('yunque'); bloque('yunquem', {(0, 0, 0): ('anvil', dict(facing='north'))}, E.yunque, (-.5, -.5, 0)); E.grupos['yunque'] = E.yunque
         E.tarta = vacio('tarta'); bloque('tartam', {(0, 0, 0): ('barrel', dict(facing='up', open='false')), (0, 0, 1): ('cake', dict(bites='0'))}, E.tarta, (-.5, -.5, 0)); E.grupos['tarta'] = E.tarta
@@ -54,7 +60,7 @@ class Soltar(Escenario):
         E.chi = Motas('chispas', 40, mc.liso('chispa', (255, 214, 110), .5, 14.)); E.fue = fx.Sprites('fuego', ['flame'], 26, (255, 214, 150), 6.); E.hu = Humo('hu', 70, (236, 234, 230), .9, 1.1, 5); E.plu = Motas('plumas', 40, mc.liso('pluma', (246, 246, 244), .9, .1)); E.pr = a.uniform(-1, 1, (40, 5)); E.mig = Motas('migas', 26, mc.liso('miga', (244, 236, 226), .9))
         # gente
         al = lambda n, of, **k: seres.Aldeano(n, of, **k); E.s = bichos.Jugador(); E.v = al('vecino', 'farmer'); E.p = al('panadero', 'butcher'); E.h = al('herrero', 'mason', sombrero=False); E.n = al('nino', None, esc=.60, cabeza=1.18); E.b, E.c = al('vb', 'fisherman'), al('vc', 'librarian')
-        E.ga = Gallina(); E.gente = dict(s=E.s, v=E.v, p=E.p, h=E.h, n=E.n, b=E.b, c=E.c, q=E.ga)
+        E.ga = Gallina(); E.z = bichos.Cerdo('cerdo'); E.gente = dict(s=E.s, v=E.v, p=E.p, h=E.h, n=E.n, b=E.b, c=E.c, q=E.ga, z=E.z)
         for q in E.gente.values(): q.en = lambda x, y, z=0, giro=0, en=q.en: en(x, y, z + (camino(x, y) if z < 2 else 0), giro)
         E.sueltos += [E.tablas.c, E.pol.s, E.cen, E.chi, E.fue, E.hu, E.plu, E.mig]
 
