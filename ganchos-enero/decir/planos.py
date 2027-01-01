@@ -190,8 +190,8 @@ def p18(E): E.base('dia', ('mundo', 'nubes', 'cartel', 'cremallera'), 'sbd')
 def m18(E, t, d):
     """Arrancas un cartel del suelo, corriendo, con el fuego detras."""
     s = E.s; G = d * .46; k = en(t, G, G + .16); E.cremallera(1, 20); E.escribe(0); a = en(t, 0, G * .7); x = me(-1.5, -.42, a); s.en(x, 0, 0, 0); f = t * 18; w = 1 - a
-    s.pose(braI=(me(48, 118, k), -6), braD=(me(48, 118, k), -6), antI=me(10, 30, k), antD=me(10, 30, k), tor=(me(34, -14, k), 0), cab=(me(-20, 0, k), 0), musI=(50 * math.sin(f) * w + 16 * a, 6), musD=(-50 * math.sin(f) * w - 16 * a, 6), panI=-20 * a, alto=me(-1.5, 0, k)); s.cara(susto=.8, enfado=.6 * (1 - k)); h = _lleva(E, s)
-    if t < G: E.car.location = (.10, 0, .44)
+    s.pose(braI=(me(48, 118, k), -6), braD=(me(48, 118, k), -6), antI=me(10, 30, k), antD=me(10, 30, k), tor=(me(16, -14, k), 0), cab=(me(-20, 0, k), 0), musI=(50 * math.sin(f) * w + 16 * a, 6), musD=(-50 * math.sin(f) * w - 16 * a, 6), panI=-20 * a, alto=me(-1.5, 0, k)); s.cara(susto=.8, enfado=.6 * (1 - k)); h = _lleva(E, s); E.car.location.x += .34 * math.sin(math.pi * k) + .10 * (1 - k)
+    if t < G: E.car.location = (.24, 0, .44)
     E.car.rotation_euler = (0, rad(4 * math.sin(t * 40) * (a > .9) * (1 - k)), 0); E.tie.P[:] = E.tie.P * 0 + np.array((.10, 0, .02)); E.tie.en(t - G); quieto(E.b, -1.7, 1.3, -20, t, 0, braI=(150, 24), braD=(150, 24), cab=(0, 20 * math.sin(t * 9))); E.b.cara(susto=1, pena=1)
     _posa(E, t, 0, -7.2, -.8, jaw=46, cab=-6); bpy.context.view_layer.update(); b = E.d.boca.matrix_world.translation; E.fuego(t, b, (1, 0, -.35), 1.6, 1, .6, .5); bombilla(E.b1, b + Vector((.6, 0, 0)), 300 * llama(t), NAR)
     luz3(E, (0, 0), 1.2); q = su(t / d); E.mira(Vector((me(3.7, 3.4, q), me(-1.4, -1.0, q), me(.95, 1.05, q))) + temblor(t, .012 + .05 * golpe(t, G, .25)), (-.2, 0, me(1.25, 1.55, q)), 24, me(5, -2, q))
@@ -206,7 +206,7 @@ def m19(E, t, d):
     """Por encima de tu hombro: escribes a toda prisa y, al otro lado de la tabla, la boca del dragon se llena de fuego."""
     s = E.s; n = 2.6 * t / d + .1; E.cremallera(1, 10); E.escribe(n); w = math.sin(t * 36); l = min(int(n), 2); u = min(1, (n - l) / .78); r = su((n - l - .78) / .22) * (l < 2); E.car.location = (0, 0, .74); E.car.rotation_euler = (0, 0, rad(4)); p = Vector((.10, me(me(-.36, .36, u), -.36, r), 1.51 - .245 * (l + r) + .035 * w)); b = (.80, -.40, -.0625)
     s.en(b[0], b[1], 0, 180); s.pose(braD=_brazo(b, p), antD=2, braI=_brazo(b, (.05, -.44, 1.02), n='I'), antI=2, tor=(0, 0), cab=(6, -14 + 5 * math.sin(t * 9))); s.cara(susto=.8); h = E.mano(s); E.plu.location = h + Vector((-.02, .0, .06)); E.plu.rotation_euler = (rad(-24 + 8 * w), rad(-150), 0)
-    _posa(E, t, 0, -5.2, -.15, cue=(-34, -22, 14, 32, 26), jaw=50, cab=-6); bpy.context.view_layer.update(); b = E.d.boca.matrix_world.translation; f = en(t, 0, d); E.fuego(t, b, (1, -.1, -.35), me(1.1, 1.7, f), 1, .7, .5); bombilla(E.b1, b + Vector((.8, 0, -.2)), me(300, 800, f) * llama(t), NAR)
+    _posa(E, t, 0, -5.2, -.15, cue=(-34, -22, 14, 32, 26), jaw=50, cab=-6); bpy.context.view_layer.update(); b = E.d.boca.matrix_world.translation; f = en(t, 0, d); E.fuego(t, b, (1, -.1, -.35), me(1.1, 1.7, f), 1, .7, .5); bombilla(E.b1, b + Vector((.8, 0, -.2)), me(220, 480, f) * llama(t), NAR)
     foco(E.k1, (2.8, 1.8, 3.0), (0, 0, 1.3), 150, CAL, 1.2); foco(E.k2, (2.4, -2.2, 2.0), (.4, 0, 1.3), 60, FRI, 1.2); foco(E.k3, (-2.6, 1.2, 3.4), (.6, -.4, 1.7), 170, NAR, 1.); q = su(t / d); E.mira(Vector((me(2.7, 2.4, q), me(1.35, 1.25, q), me(1.95, 1.88, q))) + temblor(t, .006), (-.1, me(.02, .06, q), me(1.55, 1.60, q)), 25, me(4, 1, q))
 
 
@@ -214,10 +214,14 @@ def p20(E): E.base('dia', ('mundo', 'nubes', 'cartel', 'cremallera'), ['s', 'd',
 def m20(E, t, d):
     """Levantas el cartel. El fuego se queda a un palmo; del cielo cae un gato, y otro, y vuelta a empezar."""
     s = E.s; k = en(t, 0, .22); E.cremallera(1, 10); E.escribe(3); G = d * .58; v = en(t, G - .1, G + .15); s.en(-.10, 0, 0, 0); r = golpe(t, G, .25); s.pose(braI=(me(70, 148, k) - 10 * r, -8), braD=(me(70, 148, k) - 10 * r, -8), antI=8, antD=8, tor=(-3, 0), cab=(me(6, -4, k), 0)); s.cara(susto=.9, pena=me(1, .2, v), parp=parpadeo(t, G + .3)); p = _lleva(E, s, .36); E.car.rotation_euler = (0, 0, rad(2 * math.sin(t * 11) * (1 - v))); z = E.car.location.z + .92
-    _posa(E, t, -4, -4.7, 1.0, cue=(-34, -22, 16, 30, 24), jaw=me(56, 12, v), cab=-8 + 14 * v); bpy.context.view_layer.update(); b = E.d.boca.matrix_world.translation; f = 1 - v; E.fuego(t, b, (1, 0, -.35), 1.8, f, .7, .62); bombilla(E.b1, b + Vector((.7, 0, 0)), 560 * f * llama(t), NAR)
+    _posa(E, t, -4, -4.7, 1.0, cue=(-34, -22, 16, 30, 24), jaw=me(56, 12, v), cab=-8 + 14 * v); bpy.context.view_layer.update(); b = E.d.boca.matrix_world.translation; f = 1 - v; E.fuego(t, b, (1, .30, -.35), 1.8, f, .7, .5); bombilla(E.b1, b + Vector((.7, 0, 0)), 340 * f * llama(t), NAR)
     E.cae(0, t, p.x, 0, G, 0, h=z, v=6.); [E.cae(i, t, x, y, G + tl, g, v=6.) for i, (x, y, tl, g) in enumerate(((.4, 1.30, .18, 30), (.4, -1.35, .34, -40), (-1.0, 1.2, .26, 0), (-1.2, -1.1, .12, 20), (-2.4, .8, .4, 0), (-2.6, -.9, .3, 0), (1.4, -.85, .62, 0)), 1)]
     quieto(E.b, -1.5, 1.45, -30, t, 0, **TAPA); E.b.cara(susto=1); quieto(E.c, -1.6, -1.5, 30, t, 1, **TAPA); E.c.cara(susto=1)
     luz3(E, (0, 0), 1.25); foco(E.k4, (2.6, -.6, 2.6), (0, 0, 2.2), 90, CAL, 1.); q = su(t / d); E.mira(Vector((me(3.9, 4.4, q), me(-.5, -.8, q), me(1.35, 1.15, q))) + temblor(t, .01), (0, .10, me(1.95, 2.05, q)), 23, me(2, -3, q))
 
 
-PLANOS = {'p%02d' % k: (globals()['p%02d' % k], globals()['m%02d' % k]) for k in range(1, 21)}
+def _dos(m):
+    """Dos pasadas: las llamas miran a la camara del fotograma y en el primero del plano aun era la del plano anterior (salian rayadas)."""
+    def f(E, t, d): m(E, t, d); m(E, t, d)
+    return f
+PLANOS = {'p%02d' % k: (globals()['p%02d' % k], _dos(globals()['m%02d' % k])) for k in range(1, 21)}

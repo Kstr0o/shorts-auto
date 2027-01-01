@@ -44,7 +44,11 @@ class Decir(Escenario):
         E.tir = placa('tira', 7.4, 2.5, os_, E.cre, (0, 0, 0), .35); E.dien = [placa('diente%d' % k, .42, .85, me_, E.cre, (.3 * Q, 0, 0), .45) for k in range(15)]; E.cor = vacio('corredera', E.cre); placa('cor1', 1.3, 1.9, do, E.cor, (.4 * Q, 0, 0), .8); E.col = vacio('colgante', E.cor, (1.1 * Q, 0, -.5 * Q)); placa('cor2', .8, 2.6, do, E.col, (0, 0, -1.2 * Q), .4); E.grupos['cremallera'] = E.cre
         # polvo, humo, fuego, tierra
         w = a.uniform(0, 6.283, 60); E.pol = fx.Polvo('pol', 60, np.stack([np.cos(w) * .3, np.sin(w) * .3, a.uniform(0, .3, 60)], 1), np.stack([np.cos(w) * a.uniform(1, 5, 60), np.sin(w) * a.uniform(1, 5, 60), a.uniform(.2, 2., 60)], 1), 1.1, 1.0, (238, 234, 228)); E.pP, E.pt, E.pV = E.pol.P.copy(), E.pol.t.copy(), E.pol.V.copy()
-        E.fue = fx.Sprites('fuego', ['flame'], 90, (255, 190, 110), 7.); E.fr = a.uniform(-1, 1, (90, 5)); E.hu = Humo('hu', 40, (70, 62, 76), .8, 1.2, 5)
+        E.fue = fx.Sprites('fuego', ['flame'] * 3, 90); E.fr = a.uniform(-1, 1, (90, 5)); E.hu = Humo('hu', 40, (70, 62, 76), .8, 1.2, 5)
+        for m, c, e in zip(E.fue.o.data.materials, ((255, 88, 20), (255, 142, 34), (255, 214, 110)), (1.5, 1.9, 2.4)):     # rojo fuera, naranja, amarillo en la boca
+            for n in m.node_tree.nodes:
+                if n.type == 'VECT_MATH': n.inputs[1].default_value = lin(c)
+                if n.type == 'BSDF_PRINCIPLED': n.inputs['Emission Strength'].default_value = e
         E.tie = fx.Estallido('tierra', ['dirt'] * 26, a.uniform(-.2, .2, (26, 3)), np.stack([a.uniform(-1.8, 1.8, 26), a.uniform(-1.8, 1.8, 26), a.uniform(1.5, 4.5, 26)], 1), a.uniform(.06, .17, 26), 4, 12., True, -.02)
         E.gota = Motas('gota', 22, mc.liso('sudor', (150, 200, 250), .1, .4)); E.gr = a.uniform(0, 1, (22, 4)); E.sueltos += [E.troz, E.pol.s, E.fue, E.hu, E.tie.c, E.gota]
         for q in E.gente.values(): q.en = lambda x, y, z=0, giro=0, en=q.en: en(x, y, z + (camino(x, y) if z < .5 else 0), giro)
@@ -75,6 +79,6 @@ class Decir(Escenario):
     def fuego(E, t, p, hacia, largo, k=1., tam=.8, abre=.5, v=2.2):
         """Llamas que nacen en p y salen hacia 'hacia'."""
         r = E.fr; f = (t * v * (.8 + .2 * r[:, 1]) + (r[:, 0] + 1) / 2) % 1; h = Vector(hacia).normalized(); u = h.cross(Vector((0, 0, 1))).normalized(); w = u.cross(h); R = abre * (.15 + f)
-        E.fue.pon(E.cam, np.array(p) + f[:, None] * largo * np.array(h) + (r[:, 2] * R)[:, None] * np.array(u) + (r[:, 3] * R)[:, None] * np.array(w), np.where((r[:, 4] + 1) / 2 < k, tam * np.sin(np.pi * np.clip(.18 + .82 * f, 0, 1)), 0.), np.zeros(90, int), np.zeros(90))
+        E.fue.pon(E.cam, np.array(p) + f[:, None] * largo * np.array(h) + (r[:, 2] * R)[:, None] * np.array(u) + (r[:, 3] * R)[:, None] * np.array(w), np.where((r[:, 4] + 1) / 2 < k, tam * np.sin(np.pi * np.clip(.18 + .82 * f, 0, 1)), 0.), (2.7 - 3 * f + .7 * r[:, 4]).clip(0, 2).astype(int), np.zeros(90))
     def suda(E, s, t, k=1.):
-        bpy.context.view_layer.update(); M = s.j['cab'].matrix_world; r = E.gr; f = (t * (.5 + r[:, 0]) + r[:, 1]) % 1; E.gota.pon(np.array([M @ Vector((4.3 * Q, (a - .5) * 7 * Q, (8 - 6 * b) * Q)) for a, b in zip(r[:, 2], f)]), np.where((r[:, 3] < k)[:, None], (.02, .022, .044), 0.))
+        bpy.context.view_layer.update(); M = s.j['cab'].matrix_world; r = E.gr; f = (t * (.5 + r[:, 0]) + r[:, 1]) % 1; E.gota.pon(np.array([M @ Vector((4.3 * Q, math.copysign(3.35 + 1.1 * abs(a - .5), a - .5) * Q, (7.4 - 6.2 * b) * Q)) for a, b in zip(r[:, 2], f)]), np.where((r[:, 3] < k)[:, None], (.02, .022, .044), 0.))
