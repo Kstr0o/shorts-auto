@@ -45,10 +45,11 @@ class Decir(Escenario):
         # polvo, humo, fuego, tierra
         w = a.uniform(0, 6.283, 60); E.pol = fx.Polvo('pol', 60, np.stack([np.cos(w) * .3, np.sin(w) * .3, a.uniform(0, .3, 60)], 1), np.stack([np.cos(w) * a.uniform(1, 5, 60), np.sin(w) * a.uniform(1, 5, 60), a.uniform(.2, 2., 60)], 1), 1.1, 1.0, (238, 234, 228)); E.pP, E.pt, E.pV = E.pol.P.copy(), E.pol.t.copy(), E.pol.V.copy()
         E.fue = fx.Sprites('fuego', ['flame'] * 3, 90); E.fr = a.uniform(-1, 1, (90, 5)); E.hu = Humo('hu', 40, (70, 62, 76), .8, 1.2, 5)
-        for m, c, e in zip(E.fue.o.data.materials, ((255, 88, 20), (255, 142, 34), (255, 214, 110)), (1.5, 1.9, 2.4)):     # rojo fuera, naranja, amarillo en la boca
+        for m, c, e in zip(E.fue.o.data.materials, ((255, 118, 8), (255, 180, 20), (255, 228, 90)), (1.0, 1.6, 3.0)):     # rojo fuera, naranja, amarillo en la boca
             for n in m.node_tree.nodes:
                 if n.type == 'VECT_MATH': n.inputs[1].default_value = lin(c)
-                if n.type == 'BSDF_PRINCIPLED': n.inputs['Emission Strength'].default_value = e
+                if n.type == 'BSDF_PRINCIPLED':      # solo luz propia: con el sol y la bombilla encima salia salmon
+                    n.inputs['Emission Strength'].default_value = e; [m.node_tree.links.remove(l) for l in list(n.inputs['Base Color'].links)]; n.inputs['Base Color'].default_value = (0, 0, 0, 1)
         E.tie = fx.Estallido('tierra', ['dirt'] * 26, a.uniform(-.2, .2, (26, 3)), np.stack([a.uniform(-1.8, 1.8, 26), a.uniform(-1.8, 1.8, 26), a.uniform(1.5, 4.5, 26)], 1), a.uniform(.06, .17, 26), 4, 12., True, -.02)
         E.gota = Motas('gota', 22, mc.liso('sudor', (150, 200, 250), .1, .4)); E.gr = a.uniform(0, 1, (22, 4)); E.sueltos += [E.troz, E.pol.s, E.fue, E.hu, E.tie.c, E.gota]
         for q in E.gente.values(): q.en = lambda x, y, z=0, giro=0, en=q.en: en(x, y, z + (camino(x, y) if z < .5 else 0), giro)
