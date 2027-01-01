@@ -1,0 +1,146 @@
+{
+ "suelo": {
+  "frases": [
+   "In this village, nobody touches the floor.",
+   "And you just fell out of bed.",
+   "Everybody stops breathing.",
+   "One second. Two. Nothing.",
+   "So you stand up. You laugh. You jump.",
+   "And the floor breathes in.",
+   "Up go the cows. The well. The houses.",
+   "It was never a floor. It's somebody's back.",
+   "And you just woke her up.",
+   "So the whole village sings to her. Very, very softly.",
+   "And she closes her eyes.",
+   "So you tiptoe back to bed. And you roll over."
+  ],
+  "bloques": [
+   "In this village, nobody touches the floor. And you just fell out of bed.",
+   "Everybody stops breathing. One second. Two. Nothing.",
+   "So you stand up. You laugh. You jump. And the floor breathes in.",
+   "Up go the cows. The well. The houses. It was never a floor. It's somebody's back.",
+   "And you just woke her up. So the whole village sings to her. Very, very softly.",
+   "And she closes her eyes. So you tiptoe back to bed. And you roll over."
+  ],
+  "rangos": [
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    6,
+    7
+   ],
+   [
+    8,
+    9
+   ],
+   [
+    10,
+    11
+   ]
+  ]
+ },
+ "gallina": {
+  "frases": [
+   "In this village, you wake up in someone else's body.",
+   "And today, you're the chicken.",
+   "And today is Sunday.",
+   "So you run home, to warn yourself.",
+   "And you're already there. With an axe.",
+   "So you write it in the dirt. It's me.",
+   "And your own face smiles back.",
+   "Because that's the chicken in there. And it remembers every Sunday.",
+   "So you do the only thing you can. You say sorry.",
+   "And at sunrise, you're you again. And the chicken's looking at you.",
+   "So now, on Sundays, everybody eats bread.",
+   "Because tomorrow, it could be you."
+  ],
+  "bloques": [
+   "In this village, you wake up in someone else's body. And today, you're the chicken. And today is Sunday.",
+   "So you run home, to warn yourself. And you're already there. With an axe.",
+   "So you write it in the dirt. It's me. And your own face smiles back. Because that's the chicken in there. And it remembers every Sunday.",
+   "So you do the only thing you can. You say sorry. And at sunrise, you're you again. And the chicken's looking at you.",
+   "So now, on Sundays, everybody eats bread. Because tomorrow, it could be you."
+  ],
+  "rangos": [
+   [
+    0,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    5,
+    7
+   ],
+   [
+    8,
+    9
+   ],
+   [
+    10,
+    11
+   ]
+  ]
+ },
+ "manos": {
+  "frases": [
+   "In this village, your hands do whatever they want.",
+   "And yours just slapped the blacksmith.",
+   "So you tie them up.",
+   "But at night, they drag you out of bed.",
+   "Across the village. Up the hill. Into the mine.",
+   "And they start digging.",
+   "You beg them to stop. And then, something knocks back.",
+   "And they pull out another hand.",
+   "It's the baker. Three days in the dark.",
+   "And only the blacksmith knew.",
+   "So in the morning, you don't stop them."
+  ],
+  "bloques": [
+   "In this village, your hands do whatever they want. And yours just slapped the blacksmith.",
+   "So you tie them up. But at night, they drag you out of bed.",
+   "Across the village. Up the hill. Into the mine. And they start digging.",
+   "You beg them to stop. And then, something knocks back. And they pull out another hand.",
+   "It's the baker. Three days in the dark. And only the blacksmith knew.",
+   "So in the morning, you don't stop them."
+  ],
+  "rangos": [
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    6,
+    7
+   ],
+   [
+    8,
+    9
+   ],
+   [
+    10,
+    10
+   ]
+  ]
+ }
+}
