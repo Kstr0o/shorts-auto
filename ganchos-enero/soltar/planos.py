@@ -45,7 +45,7 @@ def m01(E, t, d):
     v.en(c.x - 1.8, y, .6, 7 * o(1.2)); v.pose(cuerpo=98 + 6 * o(1), braI=(120, 2), antI=4, braD=(-64, 4), antD=4, tor=(-16, 8 * o(1)), cab=(-60, -6), musI=(16 + 22 * o(1.5), 10), musD=(-4 - 22 * o(1.5), 10), panI=-26, panD=-40); v.cara(susto=.9, pena=.6, boca=.7 + .3 * math.sin(t * 17)); prende(v, c, E.mano(v, 'I')); h = E.mano(v, 'D')
     s.en(h.x - 1.8, h.y, .9, -9 * o(2.)); s.pose(cuerpo=98 + 8 * o(2), braI=(112, 2), antI=4, braD=(-62, 30), antD=10, tor=(-16, 10 * o(2)), cab=(-50, -6), musI=(18 - 24 * o(2.4), 12), musD=(-2 + 24 * o(2.4), 12), panI=-30, panD=-44); s.cara(susto=1, pena=.4, boca=.7 + .3 * math.sin(t * 15 + 1)); prende(s, h, E.mano(s, 'I')); g = E.mano(s, 'D'); E.gallina(g, 8 + 12 * math.sin(t * 7), **E.aletea(t)); E.plumas(t + .25, g + Vector((0, 0, .3)))
     for a, X, Y, G, k in ((E.b, -3.4, 1.7, -50, 0), (E.c, -5.0, -2.3, 40, 2)): u = en(t, .05, .5); a.en(X, Y + .5 * u * (1 if Y > 0 else -1), .25 * math.sin(math.pi * u), G); a.pose(braI=(150 + 14 * math.sin(t * 15 + k), 24), braD=(150 - 14 * math.sin(t * 15 + k), 24), tor=(-14, 0), cab=(6, 0), musI=10, musD=-16); a.cara(susto=1, boca=.9)
-    E.nube_de(t % .5 + .08, (x - .7 - 1.2 * (t % .5), y, .05), .34); luz3(E, (x - 1, y), 1.35, 1.5); q = su(t / d); E.mira(Vector((x + me(4.9, 4.5, q), me(-.85, -.75, q), me(.8, .95, q))) + temblor(t, .02), (x - 1.25, me(-.42, -.50, q), me(1.30, 1.40, q)), 24.5, me(5, -3, q))
+    E.nube_de(t % .5 + .08, (x - .7 - 1.2 * (t % .5), y, .05), .34); luz3(E, (x - 1, y), 1.35, 1.5); q = su(t / d); E.mira(Vector((x + me(4.9, 4.6, q), me(-.85, -.75, q), me(1.15, 1.30, q))) + temblor(t, .02), (x - 1.25, me(-.42, -.50, q), me(1.34, 1.44, q)), 22.5, me(5, -3, q))
 
 
 def p02(E): E.base('dia', ('mundo', 'puerta'), 'pb')
@@ -183,7 +183,7 @@ def m16(E, t, d):
     """Tu mano se cierra en las dos patas: la gallina pega un grito y suelta plumas."""
     E.grupos['nubis'].location.z = 9 + 9 * t; z = CIMA; s, q = E.s, E.ga; G = d * .40; k = en(t, d * .08, G); g = golpe(t, G, .4); p = Vector((.62, -.02, z + 1.42)); s.en(me(-1.0, -.72, k), .20, z + me(-.12, 0, k), 0); s.pose(cuerpo=me(56, 46, k), braD=(me(96, 134, k), -4), antD=me(50, 2, k), braI=(36 + 16 * math.sin(t * 14), 64), antI=24, cab=(-46, 16), musI=(-10, 14), musD=(6, 14), panI=-40, panD=-30); s.cara(susto=.5, enfado=.8 * k, boca=.5)
     s.raiz.location += (p - E.mano(s)) * en(t, G - .3, G)
-    q.raiz.location = p + Vector((0, 0, -.10)); q.raiz.rotation_euler = (0, 0, rad(196 + 14 * math.sin(t * 38) * g)); q.pose(**(E.aletea(t, .5, ala=40 + 12 * math.sin(t * 30), cab=6) if t < G else E.aletea(t, cab=-26 * g, tor=-12 * g))); q.cara(enfado=float(t > G)); E.plumas(t - G, p + Vector((0, 0, .35)), (0, 0, 2.6), 1.1)
+    q.raiz.location = p + Vector((0, 0, -.10)); q.raiz.rotation_euler = (0, 0, rad(me(196, 118, en(t, G - .04, G + .12)) + 14 * math.sin(t * 38) * g)); q.pose(**(E.aletea(t, .5, ala=40 + 12 * math.sin(t * 30), cab=6) if t < G else E.aletea(t, cab=-26 * g, tor=-12 * g))); q.cara(enfado=float(t > G)); E.plumas(t - G, p + Vector((0, 0, .35)), (0, 0, 2.6), 1.1)
     luz3(E, (.3, 0, z), .9, h=1.4); e = su(t / d); E.mira(Vector((me(1.25, 1.05, e), me(3.3, 3.0, e), z + me(1.25, 1.35, e))) + temblor(t, .014 + .05 * g), (.22, 0, z + me(1.36, 1.46, e)), 29, me(-6, 3, e))
 
 
