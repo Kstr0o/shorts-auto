@@ -35,7 +35,7 @@ def m01(E, t, d):
 def p02(E): E.base('dia', CALLE + ('sombrero', 'hierba', 'cubo'), 'gwfbp')
 def m02(E, t, d):
     """La calle entera cambiada: el pescador picotea como una gallina, la vaca lleva el cubo, el panadero galopa."""
-    E.pica('b', -.2, -1.0, 40, t); E.b.cara(parp=.0, susto=.5); E.de_pie(-1.7, .65, -14, t, p0=(74, 6), p1=(20, 30)); E.cub.location = E.w.raiz.location + Vector((.95, .25, 1.35)); x = me(-4.4, -2.9, t / d); E.a_gatas('p', x, -1.6, 10, t * 2.2); E.p.raiz.location.z += .12 * abs(math.sin(t * 11)); E.p.cara(boca=.7); E.a_gatas('f', -3.9, 1.7, -60, t, 1.); E.f.cara(parp=.4, boca=.25); k = en(t, .1, .4); E.gallo('g', .95, .75, me(-150, -8, k), t, 0, ala=me(10, 60, k)); E.g.cara(susto=1); luz3(E, (-.6, 0), 1.3, 1.3); q = su(t / d); E.mira((me(5.4, 4.7, q), me(.5, .0, q), me(1.9, 1.75, q)), (-.8, -.05, me(1.15, 1.10, q)), 24, me(3, -2, q))
+    E.pica('b', -.2, -1.0, 40, t); E.b.cara(parp=.0, susto=.5); E.de_pie(-1.7, .65, -14, t, p0=(74, 6), p1=(20, 30)); E.cub.location = E.w.raiz.location + Vector((.95, .25, 1.35)); x = me(-4.4, -2.9, t / d); E.a_gatas('p', x, -1.6, 10, t * 2.2); E.p.raiz.location.z += .12 * abs(math.sin(t * 11)); E.p.cara(boca=.7); E.a_gatas('f', -3.9, 1.7, -60, t, 1.); E.f.cara(parp=.4, boca=.25); k = en(t, .1, .4); E.gallo('g', .95, .75, me(-150, -8, k), t, 0, ala=me(10, 60, k)); E.g.cara(susto=1); luz3(E, (-.6, 0), 1.3, 1.3); q = su(t / d); E.mira((me(5.4, 4.7, q), me(.5, .0, q), me(1.6, 1.45, q)), (-.8, -.05, me(.80, .72, q)), 24, me(3, -2, q))
 def p03(E): E.base('dia', CALLE, 'g')
 def m03(E, t, d):
     """Tu: una gallina con tu pelo. Te lo tocas con el ala. Parpadeas."""
@@ -46,7 +46,7 @@ def m03(E, t, d):
 def p04(E): E.base('dia', CALLE + ('cartel',), 'g')
 def m04(E, t, d):
     """El cartel: SUNDAY y un pollo asado. La gallina lo mira y se gira despacio hacia la camara."""
-    v = E.grupos['cartel']; v.location = (-1.1, .12, 2.25); v.rotation_euler = (0, rad(4), rad(-6)); bpy.data.objects['carteli'].rotation_euler = (rad(7 * math.sin(t * 5)), 0, rad(90)); k = en(t, .62, 1.0); E.gallo('g', .25, -.12, me(170, 6, k), t, 0, cab=me(-26, 4, k), ala=8 + 34 * k * abs(math.sin(t * 22))); E.g.cara(susto=1 * k, pena=1 * k); luz3(E, (-.6, 0), 1.2, 1.1, h=1.5); q = su(t / d); E.mira((me(3.6, 3.0, q), me(-.3, .1, q), me(1.0, .95, q)), (-.5, .04, me(1.62, 1.50, q)), 24, me(-3, 2, q))
+    v = E.grupos['cartel']; v.location = (-1.1, .12, 1.80); v.rotation_euler = (0, rad(4), rad(-6)); bpy.data.objects['carteli'].rotation_euler = (rad(7 * math.sin(t * 5)), 0, rad(90)); k = en(t, .62, 1.0); E.gallo('g', .25, -.12, me(170, 6, k), t, 0, cab=me(-26, 4, k), ala=8 + 34 * k * abs(math.sin(t * 22))); E.g.cara(susto=1 * k, pena=1 * k); luz3(E, (-.6, 0), 1.2, 1.1, h=1.5); q = su(t / d); E.mira((me(3.6, 3.0, q), me(-.3, .1, q), me(.75, .70, q)), (-.5, .04, me(1.14, 1.02, q)), 24, me(-3, 2, q))
 
 
 # ---------- a casa ----------
@@ -78,11 +78,11 @@ def m09(E, t, d):
 def p10(E): E.base('dia', ('tierra', 'escrito'), 'g')
 def m10(E, t, d):
     """IT'S ME. Te señalas con el ala, con ojos de pena."""
-    w = math.sin(t * 20); E.gallo('g', S.x - 1.05, S.y - .05, 0, t, 0, S.z, cab=-30, ala=10); E.g.j['alD'].rotation_euler.x = -rad(10); E.g.j['alI'].rotation_euler.x = rad(118 + 16 * w); E.g.cara(pena=1, susto=.6, parp=parpadeo(t, .5)); foco(E.k1, s3(2.0, 2.0, 3.), s3(-.8, 0, .4), 190, CAL, 1.2); foco(E.k2, s3(1.8, -2.4, 2.2), s3(-.8, 0, .4), 100, FRI, 1.6); foco(E.k3, s3(-3, .6, 2.6), s3(-.8, 0, .4), 130, FRI, .9); q = su(t / d); E.mira(s3(me(2.8, 2.5, q), me(-.35, -.10, q), me(2.8, 2.6, q)), s3(-.22, -.07, me(.10, .14, q)), 24, me(4, -2, q))
+    w = math.sin(t * 20); E.gallo('g', S.x - 1.05, S.y - .05, 0, t, 0, S.z, cab=-30, ala=10); E.g.j['alD'].rotation_euler.x = -rad(10); E.g.j['alI'].rotation_euler.x = rad(118 + 16 * w); E.g.cara(pena=1, susto=.6, parp=parpadeo(t, .5)); foco(E.k1, s3(2.0, 2.0, 3.), s3(-.8, 0, .4), 190, CAL, 1.2); foco(E.k2, s3(1.8, -2.4, 2.2), s3(-.8, 0, .4), 100, FRI, 1.6); foco(E.k3, s3(-3, .6, 2.6), s3(-.8, 0, .4), 130, FRI, .9); q = su(t / d); E.mira(s3(me(2.8, 2.5, q), me(-.35, -.10, q), me(2.8, 2.6, q)), s3(.16, -.07, me(.10, .14, q)), 24, me(4, -2, q))
 def p11(E): E.base('dia', CALLE + ('hacha',), 's')
 def m11(E, t, d):
     """Tu propia cara, de cerca: se ladea y sonrie poco a poco, con todos los dientes."""
-    k = en(t, .25, .85); s = E.s; s.en(-.0, 0, 0, 0); s.pose(tor=(16, 0), cab=(14, 0, me(0, 20, k)), braD=(70, 10), antD=70, braI=(-20, 20), antI=60); s.cara(susto=.55 - .35 * k, parp=.0, enfado=.3 * k); E.sonrie(k); luz3(E, (.3, 0), .75, .8, h=1.6); foco(E.k4, (1.6, .2, .6), (.3, 0, 1.6), 46, CAL, .5); q = su(t / d); E.mira((me(1.85, 1.35, q), me(.12, -.02, q), me(1.20, 1.32, q)), (.25, -.03, me(1.60, 1.62, q)), 26, me(-3, 3, q))
+    k = en(t, .25, .85); s = E.s; s.en(-.0, 0, 0, 0); s.pose(tor=(16, 0), cab=(14, 0, me(0, 20, k)), braD=(70, 10), antD=70, braI=(-20, 20), antI=60); s.cara(susto=.55 - .35 * k, parp=.0, enfado=.3 * k); E.sonrie(k); luz3(E, (.3, 0), .75, .8, h=1.6); foco(E.k4, (1.6, .2, .6), (.3, 0, 1.6), 46, CAL, .5); q = su(t / d); E.mira((me(1.85, 1.35, q), me(.12, -.02, q), me(1.20, 1.32, q)), (.25, -.03, me(1.46, 1.48, q)), 26, me(-3, 3, q))
 
 
 # ---------- la gallina que hay dentro ----------
@@ -117,7 +117,7 @@ def m16(E, t, d):
 def p17(E): E.base('alba', CALLE + ('hacha',), 'hs')
 def m17(E, t, d):
     """A tu lado, la gallina, ya gallina, te mira fijamente. Tu tienes el hacha en la mano. La escondes."""
-    k = en(t, .75, 1.15); g = en(t, .3, .55); s = E.s; s.en(-.35, -.30, 0, 0); s.pose(alto=-5.2, musI=(84, 16), panI=-96, musD=(84, 16), panD=-96, tor=(4, me(0, 6, g)), cab=(me(0, 22, g), me(-10, 52, g) - 34 * k), braD=(me(64, -44, k), me(10, 6, k)), antD=me(40, 26, k), braI=(16, 14), antI=24); s.cara(susto=.9 * g, mira=me(0, .8, g) * (1 - k), pena=.4 * k, boca=.15 * k); E.empuna(me(-6, -14, k), (me(.10, -.35, k), me(.0, .34, k), me(0, -.1, k))); E.gallo('h', .15, .62, me(-112, -106, g), t, 0, cab=-16, gira=0); E.gente['h'].cara(); luz3(E, (-.1, .1), 1.2, 1., ALB, FRI, h=.9); foco(E.k4, (3.0, -2.6, 1.0), (-.2, 0, 1.), 120, (255, 170, 90), .8); q = su(t / d); E.mira((me(3.2, 2.8, q), me(-.2, .15, q), me(.95, 1.05, q)), (-.1, -.14, me(1.06, 1.10, q)), 20, me(-3, 2, q))
+    k = en(t, .75, 1.15); g = en(t, .3, .55); s = E.s; s.en(-.35, -.30, 0, 0); s.pose(alto=-5.2, musI=(84, 16), panI=-96, musD=(84, 16), panD=-96, tor=(4, me(0, 6, g)), cab=(me(0, 22, g), me(-10, 52, g) - 34 * k), braD=(me(64, -44, k), me(10, 6, k)), antD=me(40, 26, k), braI=(16, 14), antI=24); s.cara(susto=.9 * g, mira=me(0, .8, g) * (1 - k), pena=.4 * k, boca=.15 * k); E.empuna(me(-6, -14, k), (me(.10, -.35, k), me(.0, .34, k), me(0, -.1, k))); E.gallo('h', .15, .62, me(-112, -106, g), t, 0, cab=-16, gira=0); E.gente['h'].cara(); luz3(E, (-.1, .1), 1.2, 1., ALB, FRI, h=.9); foco(E.k4, (3.0, -2.6, 1.0), (-.2, 0, 1.), 120, (255, 170, 90), .8); q = su(t / d); E.mira((me(3.2, 2.8, q), me(-.2, .15, q), me(.95, 1.05, q)), (-.1, .10, me(.96, 1.0, q)), 20, me(-3, 2, q))
 
 
 # ---------- pan ----------
