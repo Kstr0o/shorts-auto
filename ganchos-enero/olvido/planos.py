@@ -8,9 +8,9 @@ from olvido import Q, rad, R, W
 
 FRASES = ["In this village, everyone forgets you when they sleep.", "And your best friend just threw you out of your own house.", "So every morning, you win him back.", "By sunset, you're best friends again.", "And then he yawns.", "So tonight, nobody sleeps.",
           "One night. Two nights. Three.", "And that's when the phantoms come.", "So you let them sleep.", "And you write your name on the wall, so they'll know.", "But it's already there. A hundred times. In your handwriting.", "Because you sleep, too."]
-PAUSA = [.25, .35, .25, .3, .45, .35, .35, .4, .45, .4, .45, 0]
+PAUSA = [.25, .35, .25, .3, .7, .35, .35, .75, .45, .55, .45, 0]
 BLOQUES = [(0, 1), (2, 3), (4, 5), (6, 7), (8, 9), (10, 11)]
-ENTRA = [0, (0, 1.15, 0), 1, (1, 1.50, 0), 2, (2, .95, 0), 3, 4, (4, .80, 0), 5, (5, .95, 0), 6, (6, .75, 0), (6, 1.50, 0), 7, (7, 1.05, 0), 8, 9, (9, 1.60, 0), 10, (10, 1.10, 0), (10, 2.10, 0), 11, (11, .95, 0)]
+ENTRA = [0, (0, .95, 0), 1, (1, 1.01, 0), 2, (2, .68, 0), 3, 4, (4, .80, 0), 5, (5, .62, 0), 6, (6, .62, 0), (6, 1.44, 0), 7, (7, .78, 0), 8, 9, (9, 1.20, 0), 10, (10, 1.05, 0), (10, 1.80, 0), 11, (11, .80, 0)]
 tiempos = lambda voz=None: comun.tiempos(FRASES, PAUSA, voz)
 cortes = lambda T: comun.cortes(T, ENTRA, .9)
 construir = olvido.Olvido
@@ -32,7 +32,7 @@ def dentro_casa(E, k=1.): bombilla(E.b3, (-9., .5, 1.9), 60 * k, VEL)
 def p01(E): E.base('dia', CALLE, 'sf'); E.abre(1)
 def m01(E, t, d):
     """Sales volando por la puerta de tu propia casa. En el umbral, tu mejor amigo, furioso, con los brazos todavia estirados."""
-    s, f = E.s, E.f; k = t / d; a = t * 17; s.en(me(-4.5, -3.3, sal(k)), 1.02, 0, -6); s.raiz.location.z = .18 + .34 * math.sin(math.pi * (.25 + .6 * k)); s.pose(cuerpo=me(52, 84, k), braI=(150 + 18 * math.sin(a), 30), antI=20, braD=(150 - 18 * math.sin(a), 30), antD=20, musI=(26 * math.sin(a), 14), musD=(-26 * math.sin(a), 14), panI=-30, panD=-20, cab=(-62, 6 * math.sin(t * 9))); s.cara(susto=1, boca=1, pena=.4)
+    s, f = E.s, E.f; k = t / d; a = t * 17; s.en(me(-4.5, -3.3, sal(k)), 1.02, 0, -6); s.raiz.location.z = .18 + .34 * math.sin(math.pi * (.25 + .6 * k)); s.pose(cuerpo=me(52, 84, k), braI=(150 + 18 * math.sin(a), 30), antI=20, braD=(-8 - 12 * math.sin(a), 9), antD=26, musI=(26 * math.sin(a), 14), musD=(-26 * math.sin(a), 14), panI=-30, panD=-20, cab=(-62, 6 * math.sin(t * 9))); s.cara(susto=1, boca=1, pena=.4)
     f.en(-6.75, .42, 0, 2); u = su(t / .5); f.pose(braI=(me(96, 74, u), -4), antI=6, braD=(me(96, 74, u), -4), antD=6, tor=(me(26, 14, u), 0), cab=(-10, 0), musI=28, musD=-22); f.cara(enfado=1, boca=.8 - .4 * k); luz3(E, (-4.6, .6), 1.2); dentro_casa(E); foco(E.k4, (-4.6, -1.2, 2.6), (-6.8, .4, 1.5), 60, CAL, 1.)
     E.mira(Vector((me(-.45, -.35, k), me(.25, .40, k), me(1.05, .95, k))) + temblor(t, .016), (-5.0, .80, me(1.34, 1.38, k)), 25, me(5, -2, k))
 
@@ -49,7 +49,7 @@ def m03(E, t, d):
     """Aterrizas de morros. Y detras sale tu cama."""
     s, f = E.s, E.f; G = .42; k = sal(t / .3); b = golpe(t, .0, .2) + golpe(t, G, .22); s.en(me(-3.2, -2.45, k), .5, 0, 0); s.raiz.location.z = -.54; s.pose(cuerpo=90, braI=(168, 30), antI=14, braD=(150, 44), antD=30, musI=(6, 12), musD=(-4, 14), panI=-24 * golpe(t, G, .4), panD=-34 * golpe(t, G, .4), cab=(me(-10, -58, en(t, .12, .45)), 8 * math.sin(t * 3))); s.cara(susto=.3 + .6 * golpe(t, G, .5), pena=1, boca=.4 * golpe(t, G, .5), parp=.9 * golpe(t, 0, .12))
     u = min(1, t / G); z = me(1.25, .30, u * u) + .5 * math.sin(math.pi * u) * (1 - u) + .12 * abs(math.sin((t - G) * 16)) * golpe(t, G, .2) * (t > G); E.lec.location = (me(-7., -3.35, u), .5, z); E.lec.rotation_euler = (rad(me(50, 5, u)), rad(me(-40, -9, u)), rad(me(30, 12, u)))
-    v = en(t, G + .1, G + .4); h = math.sin(t * 20) * v; f.en(-6.75, .42, 0, 2); f.pose(braI=(me(100, 62 + 14 * h, v), me(0, -16, v)), antI=me(4, 50, v), braD=(me(100, 62 - 14 * h, v), me(0, -16, v)), antD=me(4, 50, v), tor=(me(20, 2, v), 0), cab=(-4, 0)); f.cara(enfado=1, boca=.3 * (1 - v)); E.nube_de(t if t < G else t - G, (-2.2 if t < G else -3.9, .5, 0), .7, 1.5); luz3(E, (-2.6, .5), 1.2, h=.6); dentro_casa(E); foco(E.k4, (-4.6, -1.2, 2.6), (-6.8, .4, 1.5), 60, CAL, 1.); q = su(t / d)
+    v = en(t, G + .1, G + .4); h = math.sin(t * 20) * v; f.en(-6.75, .42, 0, 2); f.pose(braI=(me(100, 62 + 14 * h, v), me(0, -16, v)), antI=me(4, 50, v), braD=(me(100, 62 - 14 * h, v), me(0, -16, v)), antD=me(4, 50, v), tor=(me(20, 2, v), 0), cab=(-4, 0)); f.cara(enfado=1, boca=.3 * (1 - v)); E.nube_de(t if t < G else t - G, (-3.3 if t < G else -3.9, .5, 0), .7, 1.5); luz3(E, (-2.6, .5), 1.2, h=.6); dentro_casa(E); foco(E.k4, (-4.6, -1.2, 2.6), (-6.8, .4, 1.5), 60, CAL, 1.); q = su(t / d)
     E.mira(Vector((me(.75, .35, q), me(.05, .2, q), me(.72, .62, q))) + temblor(t, .004 + .05 * b), (-3.4, .5, me(.82, .88, q)), 24, me(-5, 2, q))
 
 
@@ -63,8 +63,8 @@ def m04(E, t, d):
 def p05(E): E.base('alba', CALLE + ('pan',), 'sf'); E.abre(1)
 def m05(E, t, d):
     """Amanece. Le ofreces pan; te mira de arriba abajo."""
-    s, f = E.s, E.f; k = en(t, .1, .5); v = en(t, d * .5, d * .85); s.en(-5.05, .5, 0, 180); s.pose(musI=(86, 4), panI=-86, musD=(-4, 4), panD=-84, alto=-5.6, braD=(me(40, 88, k), -8), antD=me(50, 6, k), braI=(me(40, 88, k), -8), antI=me(50, 6, k), tor=(8, 0), cab=(-20, 0)); s.cara(pena=.9, susto=.3); E.pan.location = (E.mano(s) + E.mano(s, 'I')) / 2 + Vector((-.04, 0, .24)); E.pan.rotation_euler = (rad(90), 0, rad(90))
-    f.en(-6.55, .5, 0, 0); f.pose(braD=(me(14, 70, v), me(8, -8, v)), antD=me(20, 14, v), braI=(64, -30), antI=80, tor=(me(-8, 8, v), 0), cab=(me(0, 8, v), 8 * math.sin(t * 4), me(10, 0, v))); f.cara(enfado=me(.8, .0, v), parp=me(.45, 0, v), susto=.4 * v); luz3(E, (-5.6, .5), 1.1, 1., (255, 206, 160)); dentro_casa(E, .6); q = su(t / d); E.mira((me(-3.5, -3.8, q), me(3.9, 3.3, q), me(.8, .9, q)), (-5.85, .50, 1.40), me(25, 26, q), me(-3, 1, q))
+    s, f = E.s, E.f; k = en(t, .1, .5); v = en(t, d * .5, d * .85); s.en(-5.05, .5, 0, 180); s.pose(musI=(86, 4), panI=-86, musD=(-4, 4), panD=-84, alto=-5.6, braD=(me(40, 88, k), -8), antD=me(50, 6, k), braI=(me(40, 88, k), -8), antI=me(50, 6, k), tor=(8, 0), cab=(-20, 0)); s.cara(pena=.9, susto=.3); E.pan.location = (E.mano(s) + E.mano(s, 'I')) / 2 + Vector((-.08, 0, .30)); E.pan.scale = (1.4,) * 3; E.pan.rotation_euler = (rad(90), 0, rad(90))
+    f.en(-6.55, .5, 0, 0); f.pose(braD=(me(14, 70, v), me(8, -8, v)), antD=me(20, 14, v), braI=(14, 10), antI=24, tor=(me(-8, 8, v), 0), cab=(me(0, 8, v), 8 * math.sin(t * 4), me(10, 0, v))); f.cara(enfado=me(.8, .0, v), parp=me(.45, 0, v), susto=.4 * v); luz3(E, (-5.6, .5), 1.1, 1., (255, 206, 160)); dentro_casa(E, .6); q = su(t / d); E.mira((me(-3.5, -3.8, q), me(3.9, 3.3, q), me(.8, .9, q)), (-5.85, .50, 1.40), me(25, 26, q), me(-3, 1, q))
 
 
 def _cabeza(E):
@@ -82,7 +82,7 @@ def _banco(E, t, **p):
 def p07(E): E.base('ocaso', CALLE + ('banco',), 'sf')
 def m07(E, t, d):
     """Al atardecer, en el banco, chocais los cinco."""
-    G = d * .42; k = en(t, G - .35, G); v = en(t, G + .2, G + .6); s, f = _banco(E, t, braD=(me(me(20, 120, k), 84, v), me(me(6, -8, k), 50, v)), antD=me(me(40, 20, k), 10, v), cab=(-6 * k, me(-28 * k, 8, v))); sienta(f, -2.6, -.10, -4, braI=(me(me(20, 120, k), 60, v), me(me(6, -6, k), 6, v)), antI=me(20, 50, v), cab=(-6 * k, me(26 * k, -6, v), 10 * v)); s.cara(boca=.5, susto=.15); f.cara(boca=.7, susto=.2, parp=parpadeo(t, .2)); luz3(E, (-2.6, .4), 1.25, 1., (255, 200, 150), (200, 190, 255)); q = su(t / d)
+    G = d * .42; k = en(t, G - .35, G); v = en(t, G + .2, G + .6); s, f = _banco(E, t, braD=(me(me(20, 120, k), 84, v), me(me(6, -8, k), 50, v)), antD=me(me(40, 20, k), 10, v), cab=(-6 * k, me(-28 * k, 8, v))); sienta(f, -2.6, -.10, -4, braI=(me(me(20, 120, k), 60, v), me(me(6, -6, k), 6, v)), antI=me(20, 50, v), cab=(-6 * k, me(26 * k, -6, v), 10 * v)); s.cara(boca=.5, susto=.2, pena=.55); f.cara(boca=.7, susto=.2, parp=parpadeo(t, .2)); luz3(E, (-2.6, .4), 1.25, 1., (255, 200, 150), (200, 190, 255)); q = su(t / d)
     E.mira(Vector((me(1.5, 1.0, q), me(-.1, .55, q), me(1.35, 1.45, q))) + temblor(t, .03 * golpe(t, G, .2)), (-2.6, .38, me(1.38, 1.42, q)), 25, me(-4, 2, q))
 
 
@@ -101,8 +101,8 @@ def m09(E, t, d):
 def p10(E): E.base('luna', NOCHE + ('lecho',), 'sf'); E.abre(1)
 def m10(E, t, d):
     """De noche, sales corriendo con su cama encima de la cabeza."""
-    s, f = E.s, E.f; x = me(-5.3, -2.6, t / d); a = t * 19; s.en(x, .72, 0, 0); corre(s, a, 1, braI=(172, 12), antI=6, braD=(172, 12), antD=6, tor=(8, 4 * math.sin(a)), alto=abs(math.sin(a))); s.cara(susto=.6, enfado=.6, boca=.5); E.lec.location = (x + .05, .72, 2.18 + .07 * abs(math.sin(a - .5))); E.lec.rotation_euler = (rad(5 * math.sin(a)), rad(-5), rad(90 + 4 * math.sin(a * .5)))
-    f.en(x - me(1.5, 1.75, t / d), -.20, 0, 12); corre(f, a + 1, .8, braI=(100, 4), braD=(100, 4), antI=10, antD=10); f.cara(boca=.9, pena=.8, parp=.35); luz3(E, (x, .4), .9, 1., LUN, LUN); dentro_casa(E); foco(E.k4, (x + 2.4, -.8, 1.4), (x, .5, 1.5), 50, VEL, 1.); E.mira(Vector((x + me(3.9, 3.4, t / d), me(-.3, .1, t / d), .95)) + temblor(t, .03), (x - .2, .42, 1.62), 24, me(4, -4, t / d))
+    s, f = E.s, E.f; x = me(-5.3, -2.6, t / d); a = t * 19; s.en(x, .50, 0, 0); corre(s, a, 1, braI=(172, 12), antI=6, braD=(172, 12), antD=6, tor=(8, 4 * math.sin(a)), alto=abs(math.sin(a))); s.cara(susto=.6, enfado=.6, boca=.5); E.lec.location = (x + .05, .47, 2.18 + .07 * abs(math.sin(a - .5))); E.lec.rotation_euler = (rad(5 * math.sin(a)), rad(-5), rad(90 + 4 * math.sin(a * .5)))
+    f.en(x - me(1.5, 1.75, t / d), -.42, 0, 12); corre(f, a + 1, .8, braI=(100, 4), braD=(100, 4), antI=10, antD=10); f.cara(boca=.9, pena=.8, parp=.35); luz3(E, (x, .4), .9, 1., LUN, LUN); dentro_casa(E); foco(E.k4, (x + 2.4, -.8, 1.4), (x, .5, 1.5), 50, VEL, 1.); E.mira(Vector((x + me(3.9, 3.4, t / d), me(-.3, .1, t / d), .95)) + temblor(t, .03), (x - .2, .40, 1.62), 23, me(4, -4, t / d))
 
 
 def p11(E): E.base('luna', NOCHE + ('cubo', 'palo'), 'sfp')
@@ -110,7 +110,8 @@ def m11(E, t, d):
     """Se duermen de pie. Cubo y palo. Despiertos."""
     s, f, p = E.s, E.f, E.p; G = [.30, .58, .86]; l = max([g for g in G if g <= t], default=None); g = golpe(t, l, .2) if l else 0; n = next((1 - su((q - t) / .13) for q in G if 0 <= q - t < .13), 0.) if l is None or t - l > .1 else 0; z = 1 - en(t, G[0], G[0] + .08)
     s.en(.55, 1.05, 0, 212); s.pose(braI=(104, -6), antI=20, braD=(me(64, 96, max(n, g)), me(34, -18, max(n, g))), antD=30, tor=(8, 0), cab=(0, 0)); s.cara(enfado=.6, boca=.5); E.cub.location = E.mano(s, 'I') + Vector((0, 0, -.14)); E.cub.rotation_euler = (rad(12 * g * math.sin(t * 50)), 0, rad(30)); E.pal.location = E.mano(s); E.pal.rotation_euler = (rad(40), rad(-60), rad(200))
-    for q, y, i in ((f, -.84, 0), (p, .02, 1)): quieto(q, -.55, y, 8 - 10 * i, t, i, z=.16 * g * math.sin(min(1, (t - l) / .2) * math.pi) if l else 0, tor=(16 * z, 0), cab=(40 * z - 6 * g, 0, (12 - 24 * i) * z), braI=(me(6, 40, g), 10 + 30 * g), braD=(me(6, 40, g), 10 + 30 * g)); q.cara(parp=.97 * z, susto=(.5 + .5 * g) * (1 - z), boca=.7 * g)
+    g *= min(1, (t - l) / .12) if l else 0
+    for q, y, i in ((f, -.84, 0), (p, .02, 1)): quieto(q, -.55, y, 8 - 10 * i, t, i, z=.10 * math.sin(min(1, (t - l) / .24) * math.pi) if l else 0, tor=(16 * z, 0), cab=(40 * z - 6 * g, 0, (12 - 24 * i) * z), braI=(me(6, 40, g), 10 + 30 * g), braD=(me(6, 40, g), 10 + 30 * g)); q.cara(parp=.97 * z, susto=(.5 + .5 * g) * (1 - z), boca=.7 * g)
     luz3(E, (0, 0), .95, 1., CAL, LUN); E.mira(Vector((me(4.8, 4.3, t / d), me(-.35, -.15, t / d), 1.3)) + temblor(t, .006 + .05 * g), (-.1, .12, 1.52), 24, me(-3, 3, t / d))
 
 
@@ -139,8 +140,8 @@ def m15(E, t, d):
 def p16(E): E.base('luna', NOCHE + ('luna',), 'sfxpb')
 def m16(E, t, d):
     """Uno se lleva a tu amigo. Tu le agarras de los pies."""
-    s, f, x = E.s, E.f, E.x; a = math.sin(t * 15); z = 1.42 + .22 * en(t, 0, .5) + .10 * a; s.en(.0, 0, 0, 20); s.pose(braI=(168, 4), antI=8, braD=(168, 4), antD=8, tor=(-4, 0, 3 * a), cab=(-34, 0), musI=(14, 10), musD=(-14, 10), alto=.4 * a); s.cara(susto=1, boca=.9, enfado=.4); f.en(-.03, .02 + .04 * a, 0, 20); f.raiz.location.z = z; f.pose(braI=(172, 26), antI=6, braD=(172, 26), antD=6, tor=(0, 0, 7 * math.sin(t * 9)), musI=(6 * a, 3), musD=(-6 * a, 3), cab=(-8, 14 * math.sin(t * 8))); f.cara(susto=1, boca=1, pena=.6)
-    x.en(-.12, .02, z + 2.42, 24); x.pose(f=t * 22, k=1.15, pica=-12, alabeo=7 * math.sin(t * 9), cab=34); [(q.en(px, py, 0, g), corre(q, t * 18 + i, 1, braI=(160, 24), braD=(160, 24)), q.cara(susto=1, boca=.8)) for i, (q, px, py, g) in enumerate(((E.p, -3.4 - 1.6 * t, 1.5 + t, 140), (E.b, -3. - 1.6 * t, -1.9 - t, 215)))]; foco(E.k1, (3.2, 2.0, 3.6), (0, 0, 2.2), 260, CAL, 1.4); foco(E.k2, (2.6, -2.8, 2.4), (0, 0, 2.), 130, LUN, 2.); foco(E.k3, (-3., .8, 5.4), (0, 0, 3.), 240, LUN, 1.2); E.astro(E.luna, 196, 30); E.mira(Vector((me(5.2, 4.7, t / d), me(-1.3, -.9, t / d), .8)) + temblor(t, .02), (0, .02, me(2.42, 2.55, t / d)), 22.5, me(5, -3, t / d))
+    s, f, x = E.s, E.f, E.x; a = math.sin(t * 15); z = 1.86 + .16 * en(t, 0, .5) + .08 * a; s.en(.16, .04, 0, 20); s.pose(braI=(168, 4), antI=8, braD=(168, 4), antD=8, tor=(-4, 0, 3 * a), cab=(-34, 0), musI=(14, 10), musD=(-14, 10), alto=.4 * a); s.cara(susto=1, boca=.9, enfado=.4); f.en(-.03, .02 + .04 * a, 0, 20); f.raiz.location.z = z; f.pose(braI=(172, 26), antI=6, braD=(172, 26), antD=6, tor=(0, 0, 7 * math.sin(t * 9)), musI=(6 * a, 3), musD=(-6 * a, 3), cab=(-8, 14 * math.sin(t * 8))); f.cara(susto=1, boca=1, pena=.6)
+    x.en(-.12, .02, z + 2.42, 24); x.pose(f=t * 22, k=1.15, pica=-12, alabeo=7 * math.sin(t * 9), cab=34); [(q.en(px, py, 0, g), corre(q, t * 18 + i, 1, braI=(160, 24), braD=(160, 24)), q.cara(susto=1, boca=.8)) for i, (q, px, py, g) in enumerate(((E.p, -3.4 - 1.6 * t, 1.5 + t, 140), (E.b, -3. - 1.6 * t, -1.9 - t, 215)))]; foco(E.k1, (3.2, 2.0, 3.6), (0, 0, 2.2), 260, CAL, 1.4); foco(E.k2, (2.6, -2.8, 2.4), (0, 0, 2.), 130, LUN, 2.); foco(E.k3, (-3., .8, 5.4), (0, 0, 3.), 240, LUN, 1.2); E.astro(E.luna, 196, 30); E.mira(Vector((me(6.1, 5.5, t / d), me(-1.4, -1.0, t / d), .8)) + temblor(t, .02), (0, .02, me(2.66, 2.80, t / d)), 22.5, me(5, -3, t / d))
 
 
 def p17(E): E.base('luna', NOCHE + ('luna',), 'sfpbxy')
@@ -161,7 +162,7 @@ def _vela(E, t, s, fuerza=60, n='D'): E.enciende(t, 1, E.mano(s, n) + Vector((.0
 def p18(E): E.base('cuarto', ('pared', 'vela', 'nuevo', 'carbo'), 's')
 def m18(E, t, d):
     """Escribes tu nombre en la pared con un carbon, letra a letra. La segunda E te sale al reves."""
-    s = E.s; a, p = .10, (d - .30) / 5; k = min(4.999, max(0, (t - a) / p)); i = int(k); u = k - i; y = (i - 2) * .375; y1 = (min(i + 1, 4) - 2) * .375; v = en(u, .74, 1); h = .17 * math.cos(min(1, u / .7) * math.pi * 3) * (u < .7); _letras(E, i + (u > .55)); yy = me(y, y1, v) + .07 * math.sin(u * 20) * (u < .7)
+    s = E.s; a, p = .10, (d - .30) / 5; k = min(4.999, max(0, (t - a) / p)); i = int(k); u = k - i; h = .17 * math.cos(u * math.pi * 4); _letras(E, i + (u > .55)); yy = (k - 2.45) * .375 + .05 * math.sin(u * math.pi * 4)
     s.en(W.x - 2.15, W.y + yy + .46, W.z, 186); s.pose(braI=(98 + 40 * h, -2), antI=8, braD=(54, 12), antD=54, tor=(6, 0), cab=(4, 16)); E.toca(s, w(-2.80, yy, 1.6), 'I'); s.cara(enfado=.3, pena=.3, parp=parpadeo(t, .7)); E.car.location = E.mano(s, 'I') + Vector((-.10, 0, .02)); _vela(E, t, s, 46); foco(E.k1, w(.6, -1.6, 3.0), w(-2.9, 0, 1.6), 70, CAL, 1.2); foco(E.k3, w(-1.6, 2.6, 2.8), w(-2.2, .6, 1.5), 60, LUN, 1.); q = su(t / d); E.mira(w(me(.55, 1.05, q), me(-2.0, -1.7, q), me(1.78, 1.70, q)), w(-2.9, me(-.35, .22, q), 1.60), 25, me(-5, 1, q))
 def p19(E): E.base('cuarto', ('pared', 'vela', 'nuevo'), 's')
 def m19(E, t, d):
@@ -172,15 +173,15 @@ def m19(E, t, d):
 def p20(E): E.base('cuarto', ('pared', 'vela', 'nuevo', 'viejos'), 's')
 def m20(E, t, d):
     """Mueves la vela hacia la derecha: tu nombre ya estaba."""
-    s = E.s; k = en(t, .05, d * .62); s.en(W.x - 1.75, W.y + me(-1.05, .52, k), W.z, me(176, 156, k)); s.pose(braD=(me(56, 74, k), me(6, 16, k)), antD=20, braI=(8, 8), antI=14, tor=(2, 0), cab=(0, me(4, -14, k))); s.cara(susto=k); _letras(E, 5); _vela(E, t, s, 46); bombilla(E.b1, w(-2.42, me(-.35, 1.75, k), 1.5), 17 * llama(t), VEL); foco(E.k1, w(.6, me(-1.2, .5, k), 2.6), w(-1.75, me(-1.05, .52, k), 1.3), 8, CAL, .4); q = su(t / d); E.mira(w(me(1.3, 1.0, q), me(-.1, 1.5, k), 1.66), w(-2.95, me(.10, 1.85, k), 1.66), 25, me(-3, 2, q))
+    s = E.s; k = en(t, .05, d * .62); s.en(W.x - 1.75, W.y + me(-1.10, .34, k), W.z, me(176, 156, k)); s.pose(braD=(me(56, 74, k), me(6, 16, k)), antD=20, braI=(8, 8), antI=14, tor=(2, 0), cab=(0, me(4, -14, k))); s.cara(susto=k); _letras(E, 5); _vela(E, t, s, 46); bombilla(E.b1, w(-2.42, me(-.35, 1.75, k), 1.5), 17 * llama(t), VEL); foco(E.k1, w(.6, me(-1.2, .5, k), 2.6), w(-1.75, me(-1.05, .52, k), 1.3), 8, CAL, .4); q = su(t / d); E.mira(w(me(1.5, 1.45, q), me(-.1, 1.6, k), 1.66), w(-2.95, me(.10, 1.98, k), 1.66), 25, me(-3, 2, q))
 def p21(E): E.base('cuarto', ('pared', 'vela', 'nuevo', 'viejos'), 's')
 def m21(E, t, d):
     """La luz se abre: toda la pared, hasta el techo."""
-    s = E.s; k = en(t, .0, d * .75); s.en(W.x - 1.25, W.y + me(.6, .05, k), W.z, 180); s.pose(braD=(me(92, 120, k), 14), antD=16, braI=(me(8, 26, k), me(8, 30, k)), antI=14, tor=(-6 * k, 0), cab=(-26 * k, 14 * math.sin(t * 3))); s.cara(); _letras(E, 5); _vela(E, t, s, 60); foco(E.k1, w(2.2, -2.5, 5.0), w(-3, 0, 2.6), 620 * k, CAL, 2.); foco(E.k2, w(2.2, 2.5, 5.0), w(-3, 0, 2.2), 620 * k, CAL, 2.); q = su(t / (d * .9)); E.mira(w(me(.4, 5.4, q), me(1.2, .0, q), me(1.7, 2.5, q)), w(-3, me(1.4, 0, q), me(1.65, 2.75, q)), 24, me(2, -2, q))
+    s = E.s; k = en(t, .0, d * .75); s.en(W.x - 1.25, W.y + me(.6, .05, k), W.z, 180); s.pose(braD=(me(92, 120, k), 14), antD=16, braI=(me(8, 26, k), me(8, 30, k)), antI=14, tor=(-6 * k, 0), cab=(-26 * k, 14 * math.sin(t * 3))); s.cara(); _letras(E, 5); _vela(E, t, s, 60); foco(E.k1, w(2.2, -2.5, 5.0), w(-3, 0, 2.6), 440 * k, CAL, 2.); foco(E.k2, w(2.2, 2.5, 5.0), w(-3, 0, 2.2), 440 * k, CAL, 2.); q = su(t / (d * .9)); E.mira(w(me(.4, 5.4, q), me(1.2, .0, q), me(1.7, 2.5, q)), w(-3, me(1.4, 0, q), me(1.65, 2.75, q)), 24, me(2, -2, q))
 def p22(E): E.base('cuarto', ('pared', 'vela', 'nuevo', 'viejos'), 's')
 def m22(E, t, d):
     """Te giras: la misma letra, la misma E al reves, detras de ti."""
-    s = E.s; k = en(t, .0, .32); s.en(W.x - 1.9, W.y + 1.02, W.z, me(100, 2, k)); s.pose(braD=(62, 10), antD=40, braI=(me(20, 150, en(t, .3, .7)), 20), antI=me(20, 70, en(t, .3, .7)), tor=(-4, 0), cab=(0, 0)); s.cara(susto=1, pena=.9, boca=.5 * en(t, .3, .6), mira=.9 * math.sin(t * 9) * (t < .7)); _letras(E, 5); _vela(E, t, s, 46); foco(E.k1, w(1.6, .2, 3.4), w(-3, .8, 1.8), 150, CAL, 1.4); foco(E.k2, w(1., 1.8, 1.4), w(-1.9, 1.0, 1.6), 24, VEL, .8); q = sal(t / d); E.mira(Vector(w(me(1.35, .25, q), me(.9, 1.0, q), me(1.62, 1.66, q))) + temblor(t, .006), w(-2.2, 1.02, me(1.72, 1.74, q)), 25, me(-4, 3, q))
+    s = E.s; k = en(t, .0, .32); s.en(W.x - 1.9, W.y + 1.02, W.z, me(100, 2, k)); s.pose(braD=(44, 30), antD=46, braI=(me(20, 150, en(t, .3, .7)), 20), antI=me(20, 70, en(t, .3, .7)), tor=(-4, 0), cab=(0, 0)); s.cara(susto=1, pena=.9, boca=.5 * en(t, .3, .6), mira=.9 * math.sin(t * 9) * (t < .7)); _letras(E, 5); _vela(E, t, s, 46); foco(E.k1, w(1.6, .2, 3.4), w(-3, .8, 1.8), 150, CAL, 1.4); foco(E.k2, w(1., 1.8, 1.4), w(-1.9, 1.0, 1.6), 24, VEL, .8); q = sal(t / d); E.mira(Vector(w(me(1.35, .25, q), me(.9, 1.0, q), me(1.62, 1.66, q))) + temblor(t, .006), w(-2.2, 1.02, me(1.72, 1.74, q)), 25, me(-4, 3, q))
 
 
 def p23(E): E.base('cuarto', ('cuarto',), 's')
@@ -190,7 +191,7 @@ def m23(E, t, d):
 def p24(E): E.base('cuartodia', ('cuarto', 'int0', 'int1'), 'sf')
 def m24(E, t, d):
     """De dia. Os mirais. Ninguno sabe quien es el otro."""
-    s, f = E.s, E.f; k = en(t, .12, .45); G = d * .62; v = en(t, G, G + .3); s.en(R.x - 1.75, R.y - 2.45, R.z + .56 + .14 - .75, 24); s.pose(musI=(88, 4), musD=(88, 4), panI=-20, panD=-20, braI=(me(14, 60, v), 14), antI=40, braD=(me(14, 60, v), 14), antD=40, tor=(me(-20, 4, k), 0), cab=(0, me(-6, 42, k), 8 * k)); s.cara(susto=me(.2, 1, v), parp=.8 * (1 - en(t, 0, .2)), boca=.5 * v); f.en(R.x - 1.55, R.y - .98, R.z, me(-60, -66, k)); f.pose(braI=(me(10, 92, v), me(8, 4, v)), antI=me(16, 8, v), braD=(me(10, 92, v), me(8, 4, v)), antD=me(16, 8, v), tor=(me(4, 16, v), 0), cab=(me(0, 10, k), me(0, -4, k), me(0, -10, k) * (1 - v))); f.cara(susto=.6 * k * (1 - v), enfado=v, boca=.8 * v)
+    s, f = E.s, E.f; k = en(t, .12, .45); G = d * .62; v = en(t, G, G + .3); s.en(R.x - 1.75, R.y - 2.45, R.z + .56 + .14 - .75, 24); s.pose(musI=(88, 4), musD=(88, 4), panI=-20, panD=-20, braI=(me(14, 60, v), 14), antI=40, braD=(me(14, 60, v), 14), antD=40, tor=(me(-20, 4, k), 0), cab=(0, me(-6, 42, k), 8 * k)); s.cara(susto=me(.3, 1, v), pena=.9, parp=.8 * (1 - en(t, 0, .2)), boca=.5 * v); f.en(R.x - 1.55, R.y - .98, R.z, me(-60, -66, k)); f.pose(braI=(me(10, 92, v), me(8, 4, v)), antI=me(16, 8, v), braD=(me(10, 92, v), me(8, 4, v)), antD=me(16, 8, v), tor=(me(4, 16, v), 0), cab=(me(0, 10, k), me(0, -4, k), me(0, -10, k) * (1 - v))); f.cara(susto=.6 * k * (1 - v), enfado=v, boca=.8 * v)
     foco(E.k1, r(1.6, 2.2, 3.4), r(-1.6, -1.6, 1.2), 210, CAL, 1.6); foco(E.k2, r(1.8, -2.4, 2.4), r(-1.7, -1.6, 1.2), 90, FRI, 1.6); foco(E.k3, r(-.5, 3.4, 3.2), r(-1.6, -1.6, 1), 110, (255, 236, 200), 1.); q = su(t / d); E.mira(Vector(r(me(2.75, 2.35, q), me(-1.0, -1.2, q), me(1.55, 1.5, q))) + temblor(t, .02 * v), r(-1.7, me(-1.86, -1.80, q), me(1.40, 1.40, q)), 25, me(-3, 3, q)); [E.interroga(i, t, x, .8 * sal((t - .2 - .08 * i) / .2) * (1 - v)) for i, x in enumerate((Vector(r(-1.75, -2.35, 2.08)), Vector(r(-1.55, -1.0, 2.62))))]
 
 

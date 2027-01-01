@@ -38,3 +38,7 @@ grave('p22', .05, 80, 36, .8, -3); tela('p22', .05, -10, .9)
 # 23 y 24 tu tambien duermes
 tela('p23', .1, -15, .7); nota('p23', d['p23'] * .75, 0, -15, 'note_bell')
 [ev('p24', .2 + .08 * i, 'random_pop', -14, 1.1 + .3 * i, (-.3, .3)[i]) for i in range(2)]; G = d['p24'] * .62; ev('p24', G, 'villager_hit2', -9, .85, .2, .4); soplo('p24', d['p24'] - .25, .25, 300, 1500, -9)
+
+# musica: "The Cannery" entra con todo en el segundo 6; se empieza ahi. Se aparta en la pared de los nombres y vuelve cuando la luz la ensena entera
+musica(0, P['p20'][0] + .1, 5.9, 0, .0, .35); musica(P['p21'][0], TOT, 5.9 + 24, 0, .25, .05)
+FIN = P['p15'][0]

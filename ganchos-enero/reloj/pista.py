@@ -7,7 +7,7 @@ def pasos_(p, a, b, db=-12, paso_=.26, tn=1.1, que='step_gravel', n=2):
 def tabla(p, t, db=-5, tn=.9): ev(p, t, 'dig_wood%d' % rng.integers(1, 5), db, tn, 0, .3); grave(p, t, 120, 46, .25, db)
 
 # el reloj: un tic en cada segundo que cambia, en el mismo sitio que en la imagen (los cuatro numeros son los de planos.py)
-QUINCE, TRES, DOS, UNO = .62, .03, .75, 1.45
+QUINCE, TRES, DOS, UNO = .80, .03, .82, 1.62
 a, b = T[1][0] + QUINCE, T[7][0]; X = [(a, 15), (b + TRES, 3), (b + DOS, 2), (b + UNO, 1), (b + UNO + .85, 0)]
 MAR = [(a - k * .98, 15 + k) for k in range(1, 5)] + [(p + (q - p) * i / (m - o), m - i) for (p, m), (q, o) in zip(X, X[1:]) for i in range(m - o)]; CERO = X[-1][0]
 def plano_de(g): return max((n for n in P if P[n][0] <= g + 1e-6), key=lambda n: P[n][0])
@@ -26,7 +26,7 @@ pasos_('p06', .05, d['p06'], -12, .26, 1.5, 'step_wood', 4)
 soplo('p07', .12, .2, 500, 2400, -10); tela('p07', .30, -2, .8); ev('p07', .31, 'dig_wood2', -9, 1.6, 0, .2); ev('p07', .36, 'villager_hit2', -12, 1., .3, .4)
 # 8 y 9 la caja
 [tabla('p08', t, -6) for t in (.32, .50, .69, .88)]; soplo('p08', .90, .24, 900, 250, -8); tabla('p08', 1.14, -1, .7); ev('p08', 1.16, 'random_door_close', -7, .8, 0, .4)
-[ev('p09', t, 'chicken_step%d' % k, -15, 1., .2, .2) for t, k in ((.3, 1), (.6, 2), (1.3, 1))]; ev('p09', min(1.5, d['p09'] * .6), 'chicken_say1', -14, 1., .2, .5)
+[ev('p09', t, 'chicken_step%d' % k, -15, 1., .2, .2) for t, k in ((.3, 1), (.6, 2))]; ev('p09', min(1.5, d['p09'] * .6), 'chicken_say1', -14, 1., .2, .5)
 # 10 a 12 respiras, tsss, grito
 soplo('p10', .1, .8, 260, 700, -14)
 ev('p11', .04, 'random_fuse', -6, 1.05, .4, d['p11'] - .04); ev('p12', .30, 'villager_hit4', -9, 1.3, -.3, .5); ev('p12', .32, 'creeper_say1', -8, 1.3, .3, .6); tela('p12', .28, -8, 1.)
@@ -43,3 +43,7 @@ tabla('p20', .32, -1, .7); [tabla('p20', t, -7) for t in (.60, .64, .70)]; soplo
 # 22 y 23 el banco; el panadero
 tela('p22', .15, -10, .8); tela('p22', .5, -11, .7)
 G = d['p23'] * .5; ev('p23', G, 'random_wood_click', -5, 1.5, 0, .08); nota('p23', G, 12, -7, 'note_bit'); grave('p23', G, 90, 50, .2, -5); ev('p23', G + .12, 'villager_hit1', -12, 1.1, 0, .4)
+
+# musica: "Volatile Reaction" aprieta desde el primer golpe; se corta en seco al llegar a cero y vuelve, a lo grande, cuando caen las paredes
+musica(0, CERO, 0, 0, .0, .03); musica(P['p20'][0] + .28, TOT, 30, -3, .03, .05)
+FIN = P['p20'][0] + .28

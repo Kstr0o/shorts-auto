@@ -6,12 +6,12 @@ from comun import *
 import comun
 from reloj import Q, rad
 
-FRASES = ["In this village, there's a clock over your head.", "And yours just hit fifteen seconds.", "So you run from everything. Cows. Stairs. Bread.", "You lock yourself in a box, where nothing can hurt you.", "And then the box goes, tsss.", "It's a creeper. And his clock says the same as yours.",
+FRASES = ["In this village, there's a clock over your head.", "And yours just hit fifteen seconds.", "So you run from everything. Cows. Stairs. Bread.", "You lock yourself in a box, where nothing can hurt you.", "And then the box goes...", "It's a creeper. And his clock says the same as yours.",
           "He's shaking. So you hold on to him.", "Three. Two. One.", "And nobody blows up.", "Because it was never how long you had left to live.", "It was how long you had left alone."]
-PAUSA = [.25, .3, .35, .35, .35, .35, .4, .9, .4, .25, 0]
-BLOQUES = [(0, 1), (2, 3), (4, 5), (6, 7), (8,), (9, 10)]
-ENTRA = [0, (0, 1.10, 0), 1, 2, (2, 1.45, 0), (2, 2.05, 0), (2, 2.65, 0), 3, (3, 1.60, 0), 4, (4, 1.15, 0), 5, (5, 1.0, 0), 6, (6, .85, 0), 7, (7, .75, 0), (7, 1.45, 0), 8, 9, (9, 1.45, 0), 10, (10, 1.60, 0)]
-QUINCE, TRES, DOS, UNO = .62, .03, .75, 1.45          # cuando se dice cada numero, desde el principio de su frase
+PAUSA = [.25, .3, .35, .35, .95, .35, .4, .9, .4, .4, 0]
+BLOQUES = [(0, 1), (2, 3), (4, 5), (6, 7), (8, 8), (9, 10)]
+ENTRA = [0, (0, .95, 0), 1, 2, (2, .93, 0), (2, 1.40, 0), (2, 1.85, 0), 3, (3, 1.35, 0), 4, (4, -.04), 5, (5, .75, 0), 6, (6, .60, 0), 7, (7, .76, 0), (7, 1.56, 0), 8, 9, (9, 1.0, 0), 10, (10, .98, 0)]
+QUINCE, TRES, DOS, UNO = .80, .03, .82, 1.62          # cuando se dice cada numero, desde el principio de su frase
 tiempos = lambda voz=None: comun.tiempos(FRASES, PAUSA, voz)
 cortes = lambda T: comun.cortes(T, ENTRA, .9)
 construir = reloj.Relojes
@@ -86,7 +86,7 @@ def m07(E, t, d):
     s.pose(braD=(me(150, 64, k), me(40, -30, k)), antD=me(60, 4, k), braI=(120, 30), antI=70, tor=(-4, me(-26, 26, k)), cab=(4, -24)); s.cara(susto=.9, boca=1, enfado=.5)
     if t < G: E.pan.location = E.mano(p) + Vector((.06, -.16, .08)); E.pan.rotation_euler = (0, rad(90), rad(20))
     else: u = t - G; E.pan.location = Vector((.05 + 4.6 * u, .1 + .7 * u, 1.45 + 2.6 * u - 5 * u * u)); E.pan.rotation_euler = (16 * u, rad(90) + 21 * u, 12 * u)
-    luz3(E, (0, 0), 1.2); E.mira(Vector((4.6, .25, 1.45)) + temblor(t, .008 + .05 * golpe(t, G, .2)), (0, .12, 1.70), 24, -3); E.sobre('s', t, quedan(E, 'p07', t), esc=.9); E.sobre('p', t, esc=.85)
+    luz3(E, (0, 0), 1.2); E.mira(Vector((5.3, .25, 1.45)) + temblor(t, .008 + .05 * golpe(t, G, .2)), (0, .06, 1.74), 24, -3); E.sobre('s', t, quedan(E, 'p07', t), esc=.9); E.sobre('p', t, esc=.85)
 
 
 def p08(E): E.base('dia', ('mundo', 'nubes', 'caja', 'rs'), 's')
@@ -133,7 +133,7 @@ def m13(E, t, d):
     """Fuera: la caja pega un bote y sale otro reloj al lado del tuyo. Los dos marcan lo mismo."""
     G = .16; k = max(0, t - G); e = 1.25 * (1 - math.exp(-k * 14) * math.cos(k * 26)) if t > G else .001; n = quedan(E, 'p13', t); b = golpe(t, G, .25); E.caj.rotation_euler = (rad(3 * b * math.sin(t * 40)), 0, 0); E.caj.location.z = -.0625 + .12 * b * abs(math.sin(t * 22))
     E.g.en(2.3, -1.3 - 2.2 * max(0, t - .2), 0, -90); E.g.pose(ala=60 * abs(math.sin(t * 24)) * (t > .2), pI=40 * math.sin(t * 24) * (t > .2), pD=-40 * math.sin(t * 24) * (t > .2))
-    q = su(t / d); luz3(E, (0, 0), 1.5, 1.4); E.mira(Vector((me(9.6, 7.4, q), me(-1.4, -.6, q), me(2.1, 2.7, q))) + temblor(t, .004 + .05 * b), (0, 0, me(2.5, 2.95, q)), 27, me(-3, 2, q)); E.sobre('s', t, n, pos=(.9, me(0, -.96, en(t, G - .1, G + .15)), 3.65), esc=1.4); E.sobre('c', t, n, pos=(.9, .96, 3.65), esc=1.12 * e)
+    q = su(t / d); luz3(E, (0, 0), 1.5, 1.4); E.mira(Vector((me(10.2, 9.0, q), me(-1.4, -.6, q), me(2.1, 2.6, q))) + temblor(t, .004 + .05 * b), (0, 0, me(2.5, 2.95, q)), 27, me(-3, 2, q)); E.sobre('s', t, n, pos=(.9, me(0, -.96, en(t, G - .1, G + .15)), 3.65), esc=1.4); E.sobre('c', t, n, pos=(.9, .96, 3.65), esc=1.12 * e)
 
 
 def p14(E): _dentro(E); E.s.ver(False)
@@ -178,29 +178,29 @@ def p20(E): E.base('dia', ('mundo', 'nubes', 'caja', 'rs', 'rc'), 'scpbnw')
 def m20(E, t, d):
     """Las cuatro paredes caen hacia fuera y os da el sol: seguis abrazados."""
     h = [en(t, a, a + c) ** 1.6 for a, c in ((.0, .32), (.20, .5), (.14, .5), (.10, .5))]; E.abre(h); k = su(t / .5); E.tec.location = (-5 * k, 0, 2 + 2.2 * math.sin(math.pi * .8 * k) - .2 * k); E.tec.rotation_euler = (0, rad(-150 * k), 0); E.ens(E.tec, t < .5); _abrazo(E, t, 1, 0); g = en(t, .7, 1.1)
-    E.s.cara(susto=.5, parp=parpadeo(t, .9), boca=.3 * g); E.c.cara(pena=.4 * (1 - g))
+    E.s.cara(susto=.5, pena=.8, parp=parpadeo(t, .9), boca=.3 * g); E.c.cara(pena=.4 * (1 - g))
     if t > .3: E.nube_de(t - .3, (2.6, 0, -.1), .7, 1.5)
     for s, x, y, a in ((E.p, -3.2, 2.4, -40), (E.b, -3.3, -2.5, 40), (E.n, -4.0, -.9, 15)): quieto(s, x, y, a, t, x, braI=(150, 20), braD=(150, 20)); s.cara(susto=.8, boca=.5)
     E.w.en(-4.6, 1.3, 0, -20); E.w.pose(); E.w.mastica(t); q = su(t / d); luz3(E, (0, 0), 1.3); E.mira(Vector((me(8.2, 4.8, q), me(-1.2, -.5, q), me(3.1, 1.6, q))) + temblor(t, .004 + .05 * golpe(t, .32, .25)), (-.2, 0, me(1.9, 1.8, q)), 26, me(4, -1, q)); [E.sobre(a, t, 0, pos=(me(.9, -.3, v), me(1.6, 1, v) * y, me(3.65, 2.72, v)), esc=me(1.4, .88, v), late=False) for a, y in (('s', -.58), ('c', .58)) for v in (en(t, .05, .6),)]
 def p21(E): E.base('dia', ('mundo', 'nubes', 'caja', 'rs', 'rc'), 'sc'); E.abre(1); E.ens(E.tec, False)
 def m21(E, t, d):
     """Mirais los dos ceros. Os mirais."""
-    s, c = E.s, E.c; k = en(t, .45, .75); s.en(-.3, -.46, 0, 10); s.pose(braI=(40, 26), antI=40, braD=(10, 6), antD=14, cab=(me(-26, -2, k), me(6, 44, k))); s.cara(susto=.5 * (1 - k), boca=.35 * k); c.en(-.3, .48, 0, -10); c.pose(cab=(me(-28, -4, k), me(-6, -44, k)), tor=(0, 0)); c.cara(parp=parpadeo(t, .95)); q = su(t / d); luz3(E, (0, 0), 1.3); E.mira((me(4.1, 3.7, q), me(.6, .1, q), 1.5), (-.3, .02, 1.90), 25, me(-3, 1, q)); [E.sobre(a, t, 0, pos=(-.3, y, 2.62), esc=.76, late=False) for a, y in (('s', -.50), ('c', .50))]
+    s, c = E.s, E.c; k = en(t, .45, .75); s.en(-.3, -.46, 0, 10); s.pose(braI=(40, 26), antI=40, braD=(10, 6), antD=14, cab=(me(-26, -2, k), me(6, 32, k))); s.cara(susto=.5 * (1 - k) + .15, pena=.8, boca=.35 * k); c.en(-.3, .48, 0, -10); c.pose(cab=(me(-28, -4, k), me(-4, -16, k)), tor=(0, 0)); c.cara(parp=parpadeo(t, 1.25)); q = su(t / d); luz3(E, (0, 0), 1.3); E.mira((me(4.1, 3.7, q), me(.6, .1, q), 1.5), (-.3, .02, 1.90), 25, me(-3, 1, q)); [E.sobre(a, t, 0, pos=(-.3, y, 2.62), esc=.76, late=False) for a, y in (('s', -.50), ('c', .50))]
 
 
 def p22(E): E.base('ocaso', ('mundo', 'nubes', 'banco', 'rs', 'rc', 'rv', 'rh'), 'scvh'); E.ban.location = (0, 0, -.0625); E.ban.scale = (1, .86, 1)
 def m22(E, t, d):
     """Al atardecer, los cuatro en el mismo banco, a cero. Le pasas el brazo por encima."""
     k = en(t, .1, .6); _sienta(E.v, 0, -1.62, 4, braI=(30, 12), antI=30, cab=(0, 12 + 3 * math.sin(t * 3), 8)); _sienta(E.h, 0, -.74, -4, braD=(30, 12), antD=30, cab=(0, -12, -8)); [q.cara(boca=.35, parp=parpadeo(t, .5 + .3 * i)) for i, q in enumerate((E.v, E.h))]
-    s, c = E.s, E.c; _sienta(s, 0, .20, 6, panI=-80, panD=-80, braI=(me(30, 62, k), me(8, 62, k)), antI=20, cab=(0, me(0, 30, k), 6 * k)); s.cara(boca=.3, parp=parpadeo(t, 1.0)); c.en(.02, 1.14, .50, -6); c.pose(cab=(-4, -22 * k, -8 * k), p0=60, p1=60, p2=20, p3=20, alto=-2); c.cara(parp=parpadeo(t, .8))
+    s, c = E.s, E.c; _sienta(s, 0, .20, 6, panI=-80, panD=-80, braI=(me(30, 62, k), me(8, 62, k)), antI=20, cab=(0, me(0, 30, k), 6 * k)); s.cara(boca=.3, pena=.6, susto=.1, parp=parpadeo(t, 1.0)); c.en(.02, 1.14, .50, -6); c.pose(cab=(-4, -22 * k, -8 * k), p0=60, p1=60, p2=20, p3=20, alto=-2); c.cara(parp=parpadeo(t, .8))
     q = su(t / d); luz3(E, (0, 0), 1.3, 1.1, (255, 200, 150), (200, 190, 255)); E.mira((me(7.6, 7.0, q), me(-1.1, .3, q), 1.6), (0, me(-.3, -.22, q), 1.70), 26, me(2, -1, q)); [E.sobre(a, t, 0, pos=(0, y, z), esc=.72, late=False) for a, y, z in (('v', -1.62, 2.34), ('h', -.74, 2.34), ('s', .20, 2.20), ('c', 1.14, 2.52))]
 
 
 def p23(E): E.base('ocaso', ('mundo', 'nubes', 'mostrador', 'rp', 'rq', 'pan'), 'psc'); E.mos.location = (.75, 0, -.0625); E.ens(E.r['q'].o, False)
 def m23(E, t, d):
     """El panadero, solo detras de su mostrador: 41 anos. Os ve llegar y su reloj salta a 0:19."""
-    G = d * .50; p = E.p; k = en(t, G - .05, G + .25); p.en(-.1, 0, 0, 0); r = math.sin(t * 2.5); p.pose(braI=(me(40, 150, k), me(-10, 20, k)), antI=me(60, 30, k), braD=(me(40, 150, k), me(-10, 20, k)), antD=me(60, 30, k), tor=(me(14, -3, k), 0), cab=(me(12, -14, k), 4 * r)); p.cara(pena=1 - k, susto=.9 * k, boca=.5 * k, parp=parpadeo(t, .3)); E.pan.location = (.75, .62, 1.06); E.pan.rotation_euler = (0, 0, .4); si = t >= G
-    E.ens(E.r['p'].o, not si); E.ens(E.r['q'].o, si); s, c = E.s, E.c; x = me(4.0, 2.5, su(t / d)); s.en(x, -.95, 0, 168); s.pose(braD=(165, 10 + 18 * math.sin(t * 13)), antD=10, braI=(10, 6), musI=18 * math.sin(t * 8), musD=-18 * math.sin(t * 8)); c.en(x, 1.05, 0, 190); c.anda(t * 9, .6)
+    G = d * .50; p = E.p; k = en(t, G - .05, G + .25); p.en(-.1, 0, 0, 0); r = math.sin(t * 2.5); p.pose(braI=(me(40, 150, k), me(-10, 20, k)), antI=me(60, 30, k), braD=(me(40, 150, k), me(-10, 20, k)), antD=me(60, 30, k), tor=(me(7, -3, k), 0), cab=(me(4, -14, k), 4 * r)); p.cara(pena=1 - k, susto=.9 * k, boca=.5 * k, parp=parpadeo(t, .3)); E.pan.location = (.75, .62, 1.06); E.pan.rotation_euler = (0, 0, .4); si = t >= G
+    E.ens(E.r['p'].o, not si); E.ens(E.r['q'].o, si); s, c = E.s, E.c; x = me(3.2, 1.85, su(t / d)); s.en(x, -1.12, 0, 168); s.pose(braD=(14, 6), antD=10, braI=(150, 16 + 14 * math.sin(t * 13)), antI=12, musI=18 * math.sin(t * 8), musD=-18 * math.sin(t * 8)); c.en(x, 1.20, 0, 190); c.anda(t * 9, .6)
     q = su(t / d); luz3(E, (0, 0), 1.25, 1., (255, 206, 160), (200, 190, 255)); E.mira((me(5.0, 3.9, q), me(.15, -.5, q), me(1.55, 1.3, q)), (0, 0, me(1.85, 2.0, q)), 27, me(2, -3, q)); 
     if si: E.sobre('q', t, 19, pos=p.raiz.location + Vector((0, 0, 2.68)), esc=1 + .5 * golpe(t, G, .15))
     else: E.sobre('p', t)

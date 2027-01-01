@@ -104,7 +104,7 @@ class Olvido(Escenario):
         for k in range(3): o = letras('int%d' % k, '?', .10, (255, 214, 70), None); o.data.materials[0] = am; E.grupos['int%d' % k] = o; E.int.append(o)
         # gente
         al = lambda n, of, **k: seres.Aldeano(n, of, **k); E.s = bichos.Jugador(); E.f = al('amigo', 'farmer'); E.p, E.b = al('panadero', 'butcher'), al('vb', 'fisherman'); E.x, E.y, E.z = Fantasma('ph1', 2.1), Fantasma('ph2', 1.9), Fantasma('ph3', 1.7)
-        E.gente = dict(s=E.s, f=E.f, p=E.p, b=E.b, x=E.x, y=E.y, z=E.z); mo = mc.liso('ojera', (92, 52, 104), .9); E.oje = {}
+        E.gente = dict(s=E.s, f=E.f, p=E.p, b=E.b, x=E.x, y=E.y, z=E.z); E.f.boca.data.materials[0] = mc.liso('bocaf', (46, 14, 20), .9); mo = mc.liso('ojera', (92, 52, 104), .9); E.oje = {}
         for k in 'sfpb': E.oje[k] = [placa('oj%s%d' % (k, i), 2.3, 1., mo, E.gente[k].j['cab'], (4 * Q, (c - 4) * Q, 2.45 * Q), .18) for i, c in enumerate((2, 6))]
         a = np.random.default_rng(6); w = a.uniform(0, 6.283, 50); E.pol = fx.Polvo('pol', 50, np.stack([np.cos(w) * .3, np.sin(w) * .3, a.uniform(0, .25, 50)], 1), np.stack([np.cos(w) * a.uniform(1, 4, 50), np.sin(w) * a.uniform(1, 4, 50), a.uniform(.2, 1.6, 50)], 1), .9, 1., (226, 206, 176)); E.pP, E.pt, E.pV = E.pol.P.copy(), E.pol.t.copy(), E.pol.V.copy()
         E.sueltos += [E.pol.s]
