@@ -26,11 +26,6 @@ def corre(s, f, k=1., **p): s_ = math.sin(f) * k; d = dict(musI=50 * s_, musD=-5
 def cae(s, x, y, z, g, t, cuerpo=0., k=1., **p):
     """En el aire, braceando."""
     w, v = math.sin(t * 13) * k, math.sin(t * 11 + 1) * k; s.en(x, y, z, g); d = dict(braI=(60 + 40 * w, 46), braD=(60 - 40 * w, 46), antI=30, antD=30, musI=(18 + 24 * v, 12), musD=(18 - 24 * v, 12), panI=-30 + 16 * v, panD=-30 - 16 * v, tor=(0, 6 * w), cab=(-8, 0)); d.update(p); d['cuerpo'] = cuerpo; s.pose(**d)
-def tiran(E, t, k=1.):
-    """Tu y tu vecino, cogidos de la mano, tirais cada uno para su lado; la gallina, en tu otra mano, aletea en lo alto."""
-    s, v = E.s, E.v; w = math.sin(t * 15) * k; q = math.sin(t * 15 + .9) * k; l = 17 * k + 5 * w; m = 17 * k - 5 * w
-    s.en(-.52 - .05 * w, 0, 0, 0); s.pose(braI=(90 - l * .8, 6), antI=4, braD=(me(20, 172, k) + 4 * q, me(8, 10, k)), antD=6, tor=(-l, -10 * k), cab=(-6 * k, 22 + 6 * w), musI=(me(4, 34, k), 6), musD=(me(-4, -20, k), 6), panI=-14 * k, panD=-20 * k)
-    v.en(.52, 0, 0, 180); v.pose(braD=(90 - m * .8, 6), antD=4, braI=(me(16, 112, k) - 8 * q, me(8, 40, k)), antI=30 * k, tor=(-m, 10 * k), cab=(-6 * k, -72 - 6 * w), musI=(-18 * k, 6), musD=(32 * k, 6)); return E.une(s, v)
 
 
 def prende(s, p, q):
@@ -224,12 +219,17 @@ def m20(E, t, d):
     foco(E.k1, (1.2, 2.2, 2.6), (0, .3, 1.36), 60, CAL, .7); foco(E.k2, (-1.2, 2.4, 1.3), (0, .3, 1.3), 24, FRI, 1.); foco(E.k3, (0, -1.4, 2.4), (0, .3, 1.4), 50, FRI, .7); e = su(t / d); E.mira(Vector((me(.15, .05, e), me(2.5, 2.25, e), me(1.72, 1.62, e))) + temblor(t, .004 + .03 * golpe(t, G, .3)), (.0, .36, 1.40), 32, me(6, -4, e))
 
 
-def p21(E): E.base('dia', ('mundo', 'nubes'), 'svqbc')
+def p21(E): E.base('dia', ('mundo', 'nubis'), 'svqbcz'); E.grupos['nubis'].location.z = 0
 def m21(E, t, d):
-    """Os sonreis, mirais las manos, os mirais, y a tirar: el mismo encuadre del principio."""
-    a, b = d * .30, d * .56; k = en(t, b, d); tiran(E, t - d, k); c = en(t, a, a + .10); E.s.cara(susto=c * me(1, .5, k), boca=me(.35, .6, k), enfado=.8 * k, mira=.6 * c * (1 - k), pena=.5 * c * (1 - k)); E.v.cara(susto=c, boca=me(.4, .7, k), pena=.5 * k, mira=(.6 * k, -.8 * c * (1 - k))); E.gallina(E.mano(E.s, 'D'), 8 + 10 * math.sin((t - d) * 7), **(E.aletea(t - d) if k > .1 else dict(cab=8 * c, gira=20 * c, ala=8)))
-    for s, x, y, g, f in ((E.b, -2.7, .95, 0, 0), (E.c, -3.2, -.35, 0, 2)): quieto(s, x, y, g, t, f, braI=(me(8, 150, k), me(7, 24, k)), braD=(me(8, 150, k), me(7, 24, k)), tor=(-6 * k, 0)); s.cara(susto=max(c, .1), boca=.6 * c)
-    luz3(E, (0, 0), 1.05); q = en(t, 0, d); E.mira(Vector((me(2.8, 3.2, q), me(3.3, 3.7, q), me(1.35, 1.05, q))) + temblor(t, .004 + .008 * k), (.04, 0, me(1.36, 1.50, q)), me(37, 38, q), me(-2, 4, q))
+    """Cogido de tu vecino... que tiene la otra mano en la cola de un cerdo. Y el cerdo arranca: acaba justo en la postura del principio."""
+    G = d * .34; T = t - d; u = max(0, t - G) / (d - G); k = en(u, .10, 1.); c = en(t, G - .05, G + .05); m = lambda a, b: me(a, b, k); o = lambda q: math.sin(T * 9 - q); f = T * 24; w = math.sin(f); s, v, z = E.s, E.v, E.z; x = -2.75 + .55 * u * u; y = .15 * o(0) * k
+    z.raiz.scale = (1.15,) * 3; z.en(x, y, .16 * abs(math.sin(f / 2)) * k, 10 * o(1) * k); g = 48 * w * en(u, 0, .3); z.pose(p0=g, p1=g, p2=-g, p3=-g, tor=(9 * math.sin(f + .8) * k - 14 * c * (1 - k), 0), cab=(m(4 - 20 * c, -16), 12 * o(0) * k))
+    h = Vector((x - .78, y - .05 * o(1) * k, z.raiz.location.z + .84)); v.en(h.x - m(.9, 1.8), y, m(0, .6), 7 * o(1.2) * k); v.pose(cuerpo=m(0, 98 + 6 * o(1)), braI=(m(44, 120), 2), antI=m(10, 4), braD=(m(-16, -64), m(52, 4)), antD=m(10, 4), tor=(m(8, -16), 8 * o(1) * k), cab=(m(-4, -60), m(-14, -6)), musI=(m(0, 16 + 22 * o(1.5)), 10 * k), musD=(m(0, -4 - 22 * o(1.5)), 10 * k), panI=-26 * k, panD=-40 * k); v.cara(susto=.9 * c, pena=.6 * c, boca=m(.4, .7 + .3 * math.sin(T * 17)))
+    b = v.raiz.location.z; prende(v, h, E.mano(v, 'I')); v.raiz.location.z = m(b, v.raiz.location.z); h = E.mano(v, 'D')
+    s.en(h.x - m(.5, 1.8), h.y, m(0, .9), -9 * o(2.) * k); s.pose(cuerpo=m(0, 98 + 8 * o(2)), braI=(m(40, 112), m(10, 2)), antI=m(10, 4), braD=(m(150, -62), m(14, 30)), antD=10, tor=(m(0, -16), 10 * o(2) * k), cab=(m(-4, -50), m(10, -6)), musI=(m(0, 18 - 24 * o(2.4)), 12 * k), musD=(m(0, -2 + 24 * o(2.4)), 12 * k), panI=-30 * k, panD=-44 * k); s.cara(susto=c, pena=.4 * c, boca=m(.4, .7 + .3 * math.sin(T * 15 + 1)))
+    b = s.raiz.location.z; prende(s, h, E.mano(s, 'I')); s.raiz.location.z = m(b, s.raiz.location.z); E.gallina(E.mano(s, 'D'), 8 + 12 * math.sin(T * 7), **(E.aletea(T) if c > .5 else dict(gira=20 * c, ala=8)))
+    for a, X, Y, G_, q in ((E.b, -3.4, 1.7, -50, 0), (E.c, -5.0, -2.3, 40, 2)): a.en(X, Y - (Y < 0) * (1 - en(t, G, d)), 0, G_); a.pose(braI=(me(10, 150 + 14 * math.sin(T * 15 + q), c), me(8, 24, c)), braD=(me(10, 150 - 14 * math.sin(T * 15 + q), c), me(8, 24, c)), tor=(-14 * c, 0), cab=(6, 0), musI=10 * c, musD=-16 * c); a.cara(susto=c, boca=.9 * c)
+    E.nube_de(t - G, (x - .7, y, .05), .34); luz3(E, (-3.2, 0), 1.35, 1.5); E.mira(Vector((2.7, -.85, 1.15)) + temblor(t, .004 + .016 * k), (-3.45, -.42, 1.34), 22.5, 5)
 
 
 PLANOS = {'p%02d' % k: (globals()['p%02d' % k], globals()['m%02d' % k]) for k in range(1, 22)}

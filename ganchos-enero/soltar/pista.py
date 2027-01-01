@@ -10,8 +10,7 @@ def pasos_(p, a, b, db=-12, paso_=.26, tn=1.1, que='step_gravel', n=3):
 def chispea(p, a, b, db=-9): soplo(p, a, b - a, 5200, 6800, db); [ev(p, a + k * .09, 'random_click', db - 9, 2.2 + .3 * (k % 3), 0, .05) for k in range(int((b - a) / .09))]
 def motor(p, a, b, db=-5): soplo(p, a, b - a, 900, 1500, db); soplo(p, a, b - a, 160, 260, db + 1)
 
-# 1 y 21 los dos tirando y la gallina, aleteando
-def tira(p, a, b): alas(p, a, b, -13); [(tela(p, t, -9, .8), ev(p, t + .05, 'step_gravel%d' % rng.integers(1, 4), -8, .9, 0, .2)) for t in np.arange(a + .04, b, .42)]
+# 1 el cerdo desbocado
 alas('p01', 0, d['p01'], -14); pasos_('p01', .04, d['p01'], -9, .13, .9); ev('p01', .02, 'pig_say2', -6, 1.35); ev('p01', d['p01'] * .48, 'mob_chicken_hurt1', -11, 1.05, -.2); ev('p01', d['p01'] * .75, 'pig_say1', -11, 1.5)
 # 2 el portazo andante
 k = d['p02'] * .42; soplo('p02', k - .16, .22, 400, 1800, -8); ev('p02', k, 'random_door_close', -3, 1.1); ev('p02', k, 'dig_wood2', -4, .8); grave('p02', k, 130, 50, .35, -4); ev('p02', k + .06, 'villager_hit1', -9, 1., .3)
@@ -41,7 +40,7 @@ alas('p18', 0, d['p18'], -11); [ev('p18', .2 + .45 * i, 'villager_idle%d' % (1 +
 tela('p19', .14, -10, 1.); ev('p19', .06, 'step_gravel2', -9, 1.); ev('p19', d['p19'] * .45, 'villager_idle2', -12, 1.05); ev('p19', d['p19'] * .7, 'mob_chicken_say3', -14, 1.1, .3)
 k = d['p20'] * .42; tela('p20', k, -3, .8); ev('p20', k, 'random_pop', -8, .7); grave('p20', k, 100, 60, .25, -8)
 # 21 os dais cuenta y vuelta a empezar
-k = d['p21'] * .30; nota('p21', k, 3, -9); nota('p21', k + .13, -3, -9); tira('p21', d['p21'] * .62, d['p21']); ev('p21', d['p21'] * .60, 'mob_chicken_say1', -9, 1.2, .2)
+k = d['p21'] * .34; ev('p21', .03, 'pig_say1', -12, 1.1); ev('p21', k, 'pig_say2', -6, 1.3); soplo('p21', k, d['p21'] - k, 400, 1700, -9); pasos_('p21', k + .03, d['p21'], -9, .13, .9); alas('p21', k, d['p21'], -14); tela('p21', k + .05, -6, .8)
 
 # musica: la subida fuerte de la cancion cae cuando despega el cohete (p10); SUBE = segundo de la cancion en que sube
 SUBE = 0.; FIN = P['p10'][0] + .08; musica(0, TOT, max(0, SUBE - FIN), 0, .02, .05)
