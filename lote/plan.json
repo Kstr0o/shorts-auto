@@ -2455,17 +2455,19 @@
    "video": "his039_s3_en",
    "canal": "TONI_ES",
    "publishAt": "2027-01-05T18:00:00Z",
-   "estado": "pendiente",
+   "estado": "subido",
    "tipo": "anzuelo",
-   "largo": "his039_en"
+   "largo": "his039_en",
+   "id": "KgnX-RDVf6o"
   },
   {
    "video": "his039_s4_en",
    "canal": "TONI_ES",
    "publishAt": "2027-01-06T11:00:00Z",
-   "estado": "pendiente",
+   "estado": "subido",
    "tipo": "anzuelo",
-   "largo": "his039_en"
+   "largo": "his039_en",
+   "id": "BQjLujmLE_s"
   },
   {
    "video": "ysi306_es",
@@ -2737,25 +2739,29 @@
    "video": "ep118_en",
    "canal": "TONI_EN",
    "publishAt": "2027-01-05T14:00:00Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "id": "wcGuTLtzWaI"
   },
   {
    "video": "ep119_en",
    "canal": "TONI_EN",
    "publishAt": "2027-01-05T23:00:00Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "id": "KsABpV0W8MQ"
   },
   {
    "video": "ysi324_es",
    "canal": "YSI_ES",
    "publishAt": "2027-01-05T19:30:00Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "id": "OhkuTn6kGBA"
   },
   {
    "video": "ysi334_en",
    "canal": "YSI_EN",
    "publishAt": "2027-01-05T23:00:00Z",
-   "estado": "pendiente"
+   "estado": "subido",
+   "id": "2FgfrJUlL68"
   }
  ]
 }
