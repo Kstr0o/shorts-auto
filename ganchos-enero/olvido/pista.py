@@ -40,5 +40,11 @@ tela('p23', .1, -15, .7); nota('p23', d['p23'] * .75, 0, -15, 'note_bell')
 [ev('p24', .2 + .08 * i, 'random_pop', -14, 1.1 + .3 * i, (-.3, .3)[i]) for i in range(2)]; G = d['p24'] * .62; ev('p24', G, 'villager_hit2', -9, .85, .2, .4); soplo('p24', d['p24'] - .25, .25, 300, 1500, -9)
 
 # musica: "The Cannery" entra con todo en el segundo 6; se empieza ahi. Se aparta en la pared de los nombres y vuelve cuando la luz la ensena entera
-musica(0, P['p20'][0] + .1, 5.9, 0, .0, .35); musica(P['p21'][0], TOT, 5.9 + 24, 0, .25, .05)
+musica(0, P['p20'][0] + .1, 5.9, 0, .0, .35); musica(P['p21'][0], TOT, 5.9 + 24, -2.5, .25, .05)
 FIN = P['p15'][0]
+
+# huecos en efectos y musica para que se oiga cada palabra (medido con tapa.py)
+def hueco(a, b, db):
+    t = np.arange(len(FX)) / SR; g = np.interp(t, [a - .06, a, b, b + .12], [0, 1, 1, 0])
+    for X, k in ((FX, 1), (MU, .6)): X *= (10 ** (db * k * g / 20))[:, None].astype(X.dtype)
+for h in ((3.5, 4.0, -4), (6.5, 6.8, -5), (12.1, 13.1, -3), (13.75, 14.6, -13), (15.25, 16.1, -8), (16.45, 16.75, -5), (20.3, 20.6, -5), (21.75, 22.75, -13)): hueco(*h)

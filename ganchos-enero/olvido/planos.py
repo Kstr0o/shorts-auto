@@ -63,7 +63,7 @@ def m04(E, t, d):
 def p05(E): E.base('alba', CALLE + ('pan',), 'sf'); E.abre(1)
 def m05(E, t, d):
     """Amanece. Le ofreces pan; te mira de arriba abajo."""
-    s, f = E.s, E.f; k = en(t, .1, .5); v = en(t, d * .5, d * .85); s.en(-5.05, .5, 0, 180); s.pose(musI=(86, 4), panI=-86, musD=(-4, 4), panD=-84, alto=-5.6, braD=(me(40, 88, k), -8), antD=me(50, 6, k), braI=(me(40, 88, k), -8), antI=me(50, 6, k), tor=(8, 0), cab=(-20, 0)); s.cara(pena=.9, susto=.3); E.pan.location = (E.mano(s) + E.mano(s, 'I')) / 2 + Vector((-.08, 0, .30)); E.pan.scale = (1.4,) * 3; E.pan.rotation_euler = (rad(90), 0, rad(90))
+    s, f = E.s, E.f; k = en(t, .1, .5); v = en(t, d * .5, d * .85); s.en(-5.05, .5, 0, 180); s.pose(musI=(86, 4), panI=-86, musD=(-4, 4), panD=-84, alto=-5.6, braD=(me(40, 88, k), -8), antD=me(50, 6, k), braI=(me(40, 88, k), -8), antI=me(50, 6, k), tor=(8, 0), cab=(-20, 0)); s.cara(pena=.9, susto=.3); E.pan.location = (E.mano(s) + E.mano(s, 'I')) / 2 + Vector((-.08, 0, .30)); E.pan.scale = (1.4,) * 3; E.pan.rotation_euler = (0, rad(8 * math.sin(t * 5)), rad(-31))
     f.en(-6.55, .5, 0, 0); f.pose(braD=(me(14, 70, v), me(8, -8, v)), antD=me(20, 14, v), braI=(14, 10), antI=24, tor=(me(-8, 8, v), 0), cab=(me(0, 8, v), 8 * math.sin(t * 4), me(10, 0, v))); f.cara(enfado=me(.8, .0, v), parp=me(.45, 0, v), susto=.4 * v); luz3(E, (-5.6, .5), 1.1, 1., (255, 206, 160)); dentro_casa(E, .6); q = su(t / d); E.mira((me(-3.5, -3.8, q), me(3.9, 3.3, q), me(.8, .9, q)), (-5.85, .50, 1.40), me(25, 26, q), me(-3, 1, q))
 
 
@@ -121,7 +121,7 @@ def _fila(E, t, d, n):
     for i, (q, y, sg) in enumerate(((E.b, -1.32, 1), (E.f, -.46, 1), (E.s, .42, -1), (E.p, 1.28, -1))):
         v = math.sin(t * (9, 3, 2)[n] + i * 1.3); L = (0, 5, 15)[n] * sg; quieto(q, -.1 * (i % 2), y - .10 * n * (y > 0) + .10 * n * (y < 0), 0, t, i, braI=((8, 6, 2)[n], 6), braD=((8, 6, 2)[n], 6), tor=((0, 6, 8)[n], 0, L + .8 * v), cab=((-4, 8 + 7 * v, 6 + 3 * v)[n], 0, (0, 6, 16)[n] * sg)); q.cara(susto=(1, .2, .0)[n], parp=(0, .55 + .2 * v, .72 + .1 * v)[n], pena=(0, .7, 1)[n], boca=(.3, .1, .45)[n])
     if n == 0: E.s.pose(braI=(165, 20 + 10 * math.sin(t * 16)), braD=(165, 20 - 10 * math.sin(t * 16)), antI=10, antD=10, alto=1.5 * abs(math.sin(t * 9))); E.s.cara(susto=.6, boca=.8)
-    luz3(E, (0, 0), 1., 1.3, CAL, LUN); E.astro(E.luna, (194, 186, 178)[n], (21, 24, 27)[n]); E.mira(Vector(((7.4, 7.1, 6.8)[n] - .3 * t / d, (.5, -.1, -.5)[n], (1.2, 1.1, 1.0)[n])), (0, -.02, (1.75, 1.66, 1.58)[n]), 24, (-3, 1, 4)[n])
+    luz3(E, (0, 0), 1., 1.3, CAL, LUN); E.astro(E.luna, (194, 186, 178)[n], (21, 24, 27)[n]); E.mira(Vector(((7.4, 4.9, 3.5)[n] - .3 * t / d, (.5, -1.1, .55)[n], (1.2, 1.25, 1.35)[n])), (0, (-.02, -.05, .0)[n], (1.75, 1.72, 1.70)[n]), 24, (-3, 3, -6)[n])
 def p12(E): E.base('luna', NOCHE + ('luna',), 'sfpb')
 def m12(E, t, d): _fila(E, t, d, 0)
 def p13(E): E.base('luna', NOCHE + ('luna',), 'sfpb')
