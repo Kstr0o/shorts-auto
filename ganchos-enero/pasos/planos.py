@@ -20,7 +20,7 @@ CALLE = ('mundo', 'casas', 'puertas', 'hoja', 'nubes', 'edad')
 def luz3(E, c, k=1., e=1., a=CAL, b=FRI, h=1.2):
     """Tres luces alrededor de un punto: principal por la derecha de camara, relleno y contra."""
     x, y, *z = c; z = z[0] if z else 0; P = lambda dx, dy, dz: (x + dx * e, y + dy * e, z + dz * e); q = k * e * e; foco(E.k1, P(3.0, 2.4, 3.6), P(0, 0, h), 190 * q, a, 1.6 * e); foco(E.k2, P(2.6, -2.8, 2.4), P(0, 0, h), 90 * q, b, 2. * e); foco(E.k3, P(-3.0, .8, 4.2), P(0, 0, h + .4), 170 * q, b, 1.2 * e)
-def cuenta(t, v=8.): return 1 - en(t * v % 1, 0, .6)
+def cuenta(t, v=5.5): return 1 - en(t * v % 1, 0, .6)
 def encorvado(t, k=1., **p):
     """Postura de abuelo: chepa, rodillas dobladas y manos que tiemblan."""
     w = math.sin(t * 19) * k; d = dict(tor=(28 * k, 0), cab=(-20 * k, 0), musI=(20 * k, 4), panI=-34 * k, musD=(20 * k, 4), panD=-34 * k, alto=-1.0 * k, braI=(24 * k + 2 * w, 8), antI=40 * k, braD=(30 * k - 2 * w, 8), antD=50 * k); d.update(p); return d
@@ -30,11 +30,11 @@ def encorvado(t, k=1., **p):
 def p01(E): E.base('dia', CALLE, 'sg')
 def m01(E, t, d):
     """Corres hacia la camara detras de la gallina; a cada paso, un ano mas, y la barba crece."""
-    x, n = E.corre(-1.2, 0, 0, t, 50, braI=(78 + 8 * math.sin(t * 25), 6), antI=12, braD=(78 - 8 * math.sin(t * 25), 6), antD=12); E.s.cara(susto=.55, boca=.5); E.pio('g', x + .80, .60, 8, t); E.g.raiz.location.z += .24 + .14 * abs(math.sin(t * 13)); E.g.cara(enfado=1); luz3(E, (x, 0), 1.25, 1., h=1.3); E.mira((x + 3.3, .35, 1.02), (x + .1, .12, 1.30), 24, 3 * math.sin(t * 13)); E.edad(n, E.sobre(E.s), .8, cuenta(t))
+    x, n = E.corre(-1.2, 0, 0, t, 53, braI=(78 + 8 * math.sin(t * 25), 6), antI=12, braD=(78 - 8 * math.sin(t * 25), 6), antD=12); E.s.cara(susto=.55, boca=.5); E.pio('g', x + .80, .60, 8, t); E.g.raiz.location.z += .24 + .14 * abs(math.sin(t * 13)); E.g.cara(enfado=1); luz3(E, (x, 0), 1.25, 1., h=1.3); E.mira((x + 3.3, .35, 1.02), (x + .1, .12, 1.30), 24, 3 * math.sin(t * 13)); E.edad(n, E.sobre(E.s), .8, cuenta(t))
 def p02(E): E.base('dia', CALLE, 'sgfpb')
 def m02(E, t, d):
     """La calle entera quieta a medio paso; solo corres tu."""
-    x, n = E.corre(-3.4, .1, 0, t, 61, dx=.36); E.s.cara(susto=.3, boca=.6); E.pio('g', x + 1.0, .3, 8, t); E.estatua('f', -.9, -1.15, 24, t, 0); E.estatua('p', -1.2, 1.25, -26, t, 2); E.estatua('b', -3.3, -1.35, 20, t, 1); m = entre(x, (-3.4, 0), (-1, .2)); [E.gente[k].cara(susto=.9, pena=.5, boca=.3, mira=(a, 0)) for k, a in (('f', .8 * m), ('p', -.8 * m), ('b', .6))]; luz3(E, (-.6, 0), 1.25, 1.3); q = su(t / d); E.mira((me(3.9, 3.7, q), .1, me(1.35, 1.2, q)), (-1., .05, me(1.16, 1.16, q)), 24, me(-2, 2, q)); E.edad(n, E.sobre(E.s), .9, cuenta(t))
+    x, n = E.corre(-3.4, .1, 0, t, 62, dx=.46); E.s.cara(susto=.3, boca=.6); E.pio('g', x + 1.0, .3, 8, t); E.estatua('f', -.9, -1.15, 24, t, 0); E.estatua('p', -1.2, 1.25, -26, t, 2); E.estatua('b', -3.3, -1.35, 20, t, 1); m = entre(x, (-3.4, 0), (-1, .2)); [E.gente[k].cara(susto=.9, pena=.5, boca=.3, mira=(a, 0)) for k, a in (('f', .8 * m), ('p', -.8 * m), ('b', .6))]; luz3(E, (-.6, 0), 1.25, 1.3); q = su(t / d); E.mira((me(3.9, 3.7, q), .1, me(1.35, 1.2, q)), (-1., .05, me(1.16, 1.16, q)), 24, me(-2, 2, q)); E.edad(n, E.sobre(E.s), .9, cuenta(t))
 def p03(E): E.base('dia', CALLE, 'sg')
 def m03(E, t, d):
     """La tienes. La levantas con las dos manos, orgulloso, y la barba se te desenrolla hasta el suelo."""
@@ -56,7 +56,7 @@ def m05(E, t, d):
 # ---------- el cerdo ----------
 def _monta(E, x, t, n, v=7., barba=0., alto=.0):
     """Tu encima del cerdo, que trota; el numero es el suyo."""
-    c, s = E.c, E.s; f = math.pi * t * v; w = math.sin(f); z = .06 * abs(math.cos(f)); c.en(x, 0, z, 0); c.pose(p0=34 * w, p1=-34 * w, p2=-34 * w, p3=34 * w, cab=(-6 + 5 * w, 0), tor=(2 * w, 0)); E.ens(E.bac, barba > .03); E.bac.scale = (1, .8, max(.02, .42 * barba)); E.bac.rotation_euler.y = rad(-20)
+    c, s = E.c, E.s; f = math.pi * t * v; w = .7 * math.sin(f); z = .06 * abs(math.cos(f)); c.en(x, 0, z, 0); c.pose(p0=34 * w, p1=-34 * w, p2=-34 * w, p3=34 * w, cab=(-6 + 5 * w, 0), tor=(2 * w, 0)); E.ens(E.bac, barba > .03); E.bac.scale = (1, .8, max(.02, .42 * barba)); E.bac.rotation_euler.y = rad(-20)
     s.en(x - .12, 0, z - .18 + alto, 0); s.pose(**encorvado(t, .7, musI=(84, 34), panI=-64, musD=(84, 34), panD=-64, braI=(46 + 6 * w, 8), antI=24, braD=(46 - 6 * w, 8), antD=24)); s.raiz.location.z = z + .24 + alto; E.anos(90, -30)
 def p06(E): E.base('dia', CALLE, 'scp')
 def m06(E, t, d):
@@ -90,15 +90,15 @@ def _atras(E, t, n0, x0, v, **p):
 def p11(E): E.base('dia', CALLE, 'sf')
 def m11(E, t, d):
     """Primer paso atras, con miedo. Ochenta y nueve. Otro. Y otro."""
-    x, n = _atras(E, t, 89, .9, 9); E.s.cara(susto=.5, mira=-.3, pena=.2); E.estatua('f', -2.4, 1.35, -20, t, 1); E.f.cara(susto=.9); luz3(E, (x, 0), 1.2, 1., h=1.3); q = t / d; E.mira((3.6, me(.5, .2, q), 1.05), (x * .8, .05, 1.28), 24, me(3, 0, q)); E.edad(n, E.sobre(E.s), .85, cuenta(t, 9))
+    x, n = _atras(E, t, 89, .9, 6); E.s.cara(susto=.5, mira=-.3, pena=.2); E.estatua('f', -2.4, 1.35, -20, t, 1); E.f.cara(susto=.9); luz3(E, (x, 0), 1.2, 1., h=1.3); q = t / d; E.mira((3.6, me(.5, .2, q), 1.05), (x * .8, .05, 1.28), 24, me(3, 0, q)); E.edad(n, E.sobre(E.s), .85, cuenta(t, 6))
 def p12(E): E.base('dia', CALLE, 'sp')
 def m12(E, t, d):
     """Cincuenta: la barba se encoge, la chepa se va."""
-    x, n = _atras(E, t, 54, .5, 10, tor=(2, 0), cab=(0, 0)); E.s.cara(susto=.2, boca=.5); E.estatua('p', -2.2, -1.3, 20, t, 2); E.p.cara(susto=.9, boca=.4); luz3(E, (x, 0), 1.2, 1., h=1.4); q = t / d; E.mira((3.2, me(-.5, -.2, q), 1.15), (x * .8, .0, 1.34), 24, me(-3, 0, q)); E.edad(n, E.sobre(E.s), .85, cuenta(t, 10))
+    x, n = _atras(E, t, 53, .5, 6.5, tor=(2, 0), cab=(0, 0)); E.s.cara(susto=.2, boca=.5); E.estatua('p', -2.2, -1.3, 20, t, 2); E.p.cara(susto=.9, boca=.4); luz3(E, (x, 0), 1.2, 1., h=1.4); q = t / d; E.mira((3.2, me(-.5, -.2, q), 1.15), (x * .8, .0, 1.34), 24, me(-3, 0, q)); E.edad(n, E.sobre(E.s), .85, cuenta(t, 6.5))
 def p13(E): E.base('dia', CALLE, 'sfp')
 def m13(E, t, d):
     """Veinte. Saltas."""
-    k = en(t, .12, .36); z = .55 * math.sin(math.pi * min(1, max(0, (t - .1) / .55))) if t < .65 else 0; x, n = _atras(E, min(t, .24), 22, .2, 9); s = E.s; s.pose(braI=(20, me(10, 150, k)), antI=10, braD=(20, me(10, 150, k)), antD=10, musI=(30 * k, 16 * k), panI=-60 * k, musD=(8 * k, 16 * k), panD=-50 * k, cab=(-8 * k, 0)); s.raiz.location.z += z; s.cara(boca=1, susto=.45); E.anos(n); E.estatua('f', -2.5, 1.35, -20, t, 1); E.f.cara(boca=.6, susto=.3); E.estatua('p', -2.3, -1.35, 20, t, 0); E.p.cara(boca=.6, susto=.3); luz3(E, (0, 0), 1.3, 1.1, h=1.4); q = su(t / d); E.mira((me(4.2, 3.8, q), .2, .95), (.0, .0, me(1.35, 1.55, q)), 24, me(2, -2, q)); E.edad(n, E.sobre(s), .9, cuenta(t, 9))
+    k = en(t, .12, .36); z = .55 * math.sin(math.pi * min(1, max(0, (t - .1) / .55))) if t < .65 else 0; x, n = _atras(E, min(t, .24), 21, .2, 6); s = E.s; s.pose(braI=(20, me(10, 150, k)), antI=10, braD=(20, me(10, 150, k)), antD=10, musI=(30 * k, 16 * k), panI=-60 * k, musD=(8 * k, 16 * k), panD=-50 * k, cab=(-8 * k, 0)); s.raiz.location.z += z; s.cara(boca=1, susto=.45); E.anos(n); E.estatua('f', -2.5, 1.35, -20, t, 1); E.f.cara(boca=.6, susto=.3); E.estatua('p', -2.3, -1.35, 20, t, 0); E.p.cara(boca=.6, susto=.3); luz3(E, (0, 0), 1.3, 1.1, h=1.4); q = su(t / d); E.mira((me(4.2, 3.8, q), .2, .95), (.0, .0, me(1.35, 1.55, q)), 24, me(2, -2, q)); E.edad(n, E.sobre(s), .9, cuenta(t, 6))
 def p14(E): E.base('dia', CALLE, 'sfpbv')
 def m14(E, t, d):
     """Bailas hacia atras por toda la calle. Los vecinos aplauden y luego dejan de aplaudir."""
@@ -111,11 +111,11 @@ def m14(E, t, d):
 def p15(E): E.base('dia', CALLE, 'sp')
 def m15(E, t, d):
     """Nueve."""
-    x, n = _atras(E, t, 12, .6, 8, dx=-.16) if 0 else E.corre(.6, 0, 0, t, 11, 7, dx=-.18, sg=-1, tor=(0, 0), cab=(-4, 0)); E.s.cara(boca=.8, susto=.2); E.estatua('p', -1.5, 1.2, -22, t, 1, tor=(20, 0)); E.p.cara(susto=1, boca=.8); luz3(E, (x, 0), 1.2, .9, h=1.); E.mira((3.0, -.3, .85), (x * .7, .1, 1.02), 24, -3); E.edad(n, E.sobre(E.s, .28), .7, cuenta(t, 7))
+    x, n = _atras(E, t, 12, .6, 8, dx=-.16) if 0 else E.corre(.6, 0, 0, t, 11, 5.5, dx=-.20, sg=-1, tor=(0, 0), cab=(-4, 0)); E.s.cara(boca=.8, susto=.2); E.estatua('p', -1.5, 1.2, -22, t, 1, tor=(20, 0)); E.p.cara(susto=1, boca=.8); luz3(E, (x, 0), 1.2, .9, h=1.); E.mira((3.0, -.3, .85), (x * .7, .1, 1.02), 24, -3); E.edad(n, E.sobre(E.s, .28), .7, cuenta(t, 5.5))
 def p16(E): E.base('dia', CALLE, 'sb')
 def m16(E, t, d):
     """Cuatro."""
-    x, n = E.corre(.4, 0, 0, t, 5, 5, dx=-.12, sg=-1, tor=(0, 0), cab=(-4, 0)); E.s.cara(boca=.3, susto=.6); E.estatua('b', -1.3, -1.0, 22, t, 2); E.b.cara(susto=1, boca=.8); luz3(E, (x, 0), 1.2, .8, h=.8); E.mira((2.6, .3, .7), (x * .7, .0, .82), 24, 3); E.edad(max(n, 3), E.sobre(E.s, .24), .62, cuenta(t, 5))
+    x, n = E.corre(.4, 0, 0, t, 5, 4.5, dx=-.12, sg=-1, tor=(0, 0), cab=(-4, 0)); E.s.cara(boca=.3, susto=.6); E.estatua('b', -1.3, -1.0, 22, t, 2); E.b.cara(susto=1, boca=.8); luz3(E, (x, 0), 1.2, .8, h=.8); E.mira((2.6, .3, .7), (x * .7, .0, .82), 24, 3); E.edad(max(n, 3), E.sobre(E.s, .24), .62, cuenta(t, 4.5))
 def p17(E): E.base('dia', CALLE, 's')
 def m17(E, t, d):
     """Oh, no. Un bebe con panal se mira las manos."""
@@ -140,9 +140,9 @@ def m20(E, t, d):
 def p21(E): E.base('dia', CALLE, 'sgfp')
 def m21(E, t, d):
     """Y echas a correr detras. Dos. Tres. Cuatro. Los vecinos se llevan las manos a la cabeza."""
-    x, n = E.corre(-1.5, 0, 0, t, 2, 8, dx=.28, braI=(78, 10), antI=12, braD=(78, 10), antD=12); E.s.cara(boca=1, susto=.3); E.pio('g', x + .95, .58, 8, t); E.g.raiz.location.z += .10 * abs(math.sin(t * 13)); E.g.cara(enfado=1); w = math.sin(t * 17)
+    x, n = E.corre(-1.5, 0, 0, t, 2, 6, dx=.36, braI=(78, 10), antI=12, braD=(78, 10), antD=12); E.s.cara(boca=1, susto=.3); E.pio('g', x + .95, .58, 8, t); E.g.raiz.location.z += .10 * abs(math.sin(t * 13)); E.g.cara(enfado=1); w = math.sin(t * 17)
     for q, y, g in (('f', -1.1, 20), ('p', 1.15, -20)): r = E.gente[q]; r.en(-2.5, y, 0, g); r.pose(braI=(60, 128 + 5 * w), antI=100, braD=(60, 128 - 5 * w), antD=100, tor=(6, 0)); r.cara(susto=1, boca=1)
-    luz3(E, (x, 0), 1.25, 1., h=1.); h = entre(n, (2, 11), (.72, 1.2)); E.mira((x + 3.3, .35, 1.02), (x + .1, .05, me(.95, 1.30, t / d)), 24, 3 * math.sin(t * 13)); E.edad(n, E.sobre(E.s, .28), .7, cuenta(t))
+    luz3(E, (x, 0), 1.25, 1., h=1.); h = entre(n, (2, 11), (.72, 1.2)); E.mira((x + 3.3, .35, 1.02), (x + .1, .05, me(.95, 1.30, t / d)), 24, 3 * math.sin(t * 13)); E.edad(n, E.sobre(E.s, .28), .7, cuenta(t, 6))
 
 
 def _dos(m):

@@ -74,10 +74,10 @@ class Pasos(olvido.Olvido):
     def sobre(E, s, dz=.34):
         """Punto encima de la cabeza de s."""
         bpy.context.view_layer.update(); m = s.j['cab'].matrix_world; h = m @ Vector((0, 0, 8 * Q)); return (h.x, h.y, h.z + dz)
-    def corre(E, x0, y, g, t, n0, v=8., z=.34, dx=.34, sg=1, zan=1.25, sopla=-34, **p):
+    def corre(E, x0, y, g, t, n0, v=5.5, z=.34, dx=.40, sg=1, zan=.9, sopla=-34, **p):
         """Pasitos muy rapidos: v por segundo, y en cada uno cumples (sg=1) o descumples (sg=-1) un ano. Da (x, edad)."""
         s = E.s; u = t * v; n = n0 + sg * int(u); e = entre(n, (1, 9, 19), (.44, .7, 1.)); x = x0 + dx * u; f = math.pi * u; vi = entre(n, (62, 90), (0, 1)); w = math.sin(f); s.en(x, y, 0, g); s.raiz.location.z += .07 * abs(math.cos(f)) * e
-        d = dict(musI=(46 * w * zan, 3), musD=(-46 * w * zan, 3), panI=-34 * max(0, -math.cos(f)) - 6, panD=-34 * max(0, math.cos(f)) - 6, braI=(-50 * w, 8), antI=58, braD=(50 * w, 8), antD=58, tor=(10 + 12 * vi, 5 * w), cab=(-6 - 10 * vi, -5 * w)); d.update(p); s.pose(**d); E.anos(n, sopla); return x, n
+        d = dict(musI=(46 * w * zan, 3), musD=(-46 * w * zan, 3), panI=-15 * (1 - math.cos(f)) - 4, panD=-15 * (1 + math.cos(f)) - 4, braI=(-32 * w, 8), antI=58, braD=(32 * w, 8), antD=58, tor=(10 + 12 * vi, 5 * w), cab=(-6 - 10 * vi, -5 * w)); d.update(p); s.pose(**d); E.anos(n, sopla); return x, n
     def pio(E, n, x, y, g, t, v=1., **p): a = math.sin(t * 26); q = E.gente[n]; q.en(x, y, 0, g); q.pose(**{**dict(pI=40 * a * v, pD=-40 * a * v, ala=8 + 56 * abs(a) * v, cab=4 * math.sin(t * 5)), **p})
     def estatua(E, n, x, y, g, t, k=0, **p):
         """Un vecino quieto a medio paso, sin atreverse a pisar. Solo tiembla."""
