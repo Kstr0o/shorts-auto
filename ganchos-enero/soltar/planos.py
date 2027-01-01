@@ -165,7 +165,7 @@ def m14(E, t, d):
     luz3(E, (0, 0, z), 1.); foco(E.k4, (1, -1, z + 5), (0, 0, z), 260, CAL, 2.); E.mira(Vector((-1.2, -.35, CIMA + 2.6 - 1.4 * t)) + temblor(t, .02), (.05, .05, z), 38, me(-20, 30, su(t / d)))
 
 
-def p15(E): E.base('dia', ('nubis', 'campo'), 'sq')
+def p15(E): E.base('dia', ('nubis', 'campo'), 'sq'); E.ga.j['pI'].scale.y = E.ga.j['pD'].scale.y = .96       # patas algo mas estrechas: pegadas al cuerpo daban un parche negro
 def m15(E, t, d):
     """Los dos cayendo, cara a cara. Os mirais."""
     E.grupos['nubis'].location.z = 9 * t; z = CIMA; s, q = E.s, E.ga; w = math.sin(t * 15); s.en(-.62, 0, z + .04 * math.sin(t * 9), 0); s.pose(cuerpo=62, braI=(118 + 9 * w, 52), braD=(118 - 9 * w, 52), antI=24, antD=24, musI=(-8 + 8 * w, 16), musD=(-8 - 8 * w, 16), panI=-40, panD=-40, cab=(-50, -20)); a = d * .45; s.cara(susto=me(1, .5, en(t, a, a + .2)), boca=me(1, .15, en(t, a, a + .1)), enfado=.3 * en(t, d * .7, d), parp=parpadeo(t, a + .02))
