@@ -1,0 +1,149 @@
+{
+ "cerdos": {
+  "frases": [
+   "In this village, the pigs keep the people.",
+   "And yours just brought the saddle.",
+   "He's got a carrot on a stick. And it works.",
+   "He feeds you. He scratches your head. He calls you Kevin.",
+   "And on market day, he sells you. For nine carrots.",
+   "Nine.",
+   "So you cry all night, in a stranger's barn.",
+   "And then, somebody opens the gate.",
+   "It's your pig. And he paid ten.",
+   "And that's when you remember. You had a pig once.",
+   "And you sold him for nine.",
+   "So in the morning, you bring the saddle yourself."
+  ],
+  "bloques": [
+   "In this village, the pigs keep the people. And yours just brought the saddle.",
+   "He's got a carrot on a stick. And it works. He feeds you. He scratches your head. He calls you Kevin.",
+   "And on market day, he sells you. For nine carrots. Nine.",
+   "So you cry all night, in a stranger's barn. And then, somebody opens the gate. It's your pig. And he paid ten.",
+   "And that's when you remember. You had a pig once. And you sold him for nine.",
+   "So in the morning, you bring the saddle yourself."
+  ],
+  "rangos": [
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    6,
+    8
+   ],
+   [
+    9,
+    10
+   ],
+   [
+    11,
+    11
+   ]
+  ]
+ },
+ "luna": {
+  "frases": [
+   "In this village, somebody has to hold up the moon.",
+   "And you just sneezed.",
+   "So now it's rolling.",
+   "Through the farm. Through the bakery. Over the baker.",
+   "And with no moon up there, morning never comes.",
+   "So everybody pushes. The cows. The golem. Even the baker.",
+   "One. Two. Three.",
+   "And it's back. With a few holes in it.",
+   "And it's still your turn.",
+   "And then, your nose starts to itch."
+  ],
+  "bloques": [
+   "In this village, somebody has to hold up the moon. And you just sneezed.",
+   "So now it's rolling. Through the farm. Through the bakery. Over the baker.",
+   "And with no moon up there, morning never comes.",
+   "So everybody pushes. The cows. The golem. Even the baker. One. Two. Three.",
+   "And it's back. With a few holes in it.",
+   "And it's still your turn. And then, your nose starts to itch."
+  ],
+  "rangos": [
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    5,
+    6
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    8,
+    9
+   ]
+  ]
+ },
+ "palabra": {
+  "frases": [
+   "In this village, you only get one word a day.",
+   "And you just said, hi.",
+   "And there's a creeper behind the baker.",
+   "So you point. You jump. You do the creeper.",
+   "He claps.",
+   "Boom.",
+   "And in the morning, the whole village lines up. One word each.",
+   "You. Should. Have. Said. Something.",
+   "So you stay up all night, picking the perfect word.",
+   "And at sunrise, there he is. The baker.",
+   "And you open your mouth."
+  ],
+  "bloques": [
+   "In this village, you only get one word a day. And you just said, hi.",
+   "And there's a creeper behind the baker. So you point. You jump. You do the creeper.",
+   "He claps. Boom.",
+   "And in the morning, the whole village lines up. One word each. You. Should. Have. Said. Something.",
+   "So you stay up all night, picking the perfect word.",
+   "And at sunrise, there he is. The baker. And you open your mouth."
+  ],
+  "rangos": [
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    6,
+    7
+   ],
+   [
+    8,
+    8
+   ],
+   [
+    9,
+    10
+   ]
+  ]
+ }
+}
