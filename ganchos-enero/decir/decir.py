@@ -27,6 +27,9 @@ class Decir(Escenario):
         E.mundo = M.malla('mundo'); E.grupos['mundo'] = E.mundo; a = np.random.default_rng(8); ma = [mc.material('block/oak_planks'), mc.material('block/spruce_planks')]
         E.mesa = vacio('mesa'); o = tabla('mesam', [(0, 0, .94, 1.7, 2.1, .12, 0)] + [(x, y, .44, .16, .16, .88, 1) for x in (-.7, .7) for y in (-.88, .88)], ma); o.parent = E.mesa; E.grupos['mesa'] = E.mesa
         bl, gr = mc.liso('loza', (244, 244, 240), .3, .06), mc.liso('loza2', (120, 170, 214), .4, .04); L = [(0, 0, .012, .52, .52, .024), (0, 0, .030, .38, .38, .02)] + [(.28 * c, .28 * e, .035, .10 if c else .46, .10 if e else .46, .05) for c, e in ((1, 0), (-1, 0), (0, 1), (0, -1))]
+        N = []; rn = random.Random(5)                                            # nubes sueltas de bloques en vez de la capa del juego, que tapa el azul
+        for k in range(70): w, R = rn.uniform(0, 6.283), rn.uniform(46, 420); x, y, z = R * math.cos(w), R * math.sin(w), rn.uniform(50, 105); N += [(x + 9 * rn.randint(-2, 2), y + 9 * rn.randint(-2, 2), z + 1.5 * rn.randint(0, 1), 9 * rn.randint(1, 3), 9 * rn.randint(1, 3), 3) for _ in range(4)]
+        E.nubes.hide_render = True; E.grupos['nubes'] = cajas('nubis', N, [mc.liso('nubi', (250, 252, 255), .95, .0)], [0] * len(N)); E.grupos['nubes'].visible_shadow = E.grupos['nubes'].visible_diffuse = False
         E.plato = cajas('plato', L, [bl, gr], [0, 1, 0, 0, 0, 0]); E.grupos['plato'] = E.plato; E.troz = Motas('trozos', 26, bl); E.tr = a.uniform(-1, 1, (26, 6))
         # cartel: tabla con marco y palo; el origen es la mano que coge el palo
         E.car = vacio('cartel'); o = tabla('cartelm', [(0, 0, .52, .10, 1.04, .80, 0), (0, 0, -.18, .10, .11, .66, 1)], ma); o.parent = E.car; ti = mc.liso('fondo', (232, 214, 170), .9, .10); placa('cartelf', 15.4, 11.4, ti, E.car, (.05, 0, .52), .12); E.grupos['cartel'] = E.car
