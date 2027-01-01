@@ -10,7 +10,7 @@ FRASES = ["In this village, your shadow gets up at night.", "And if it touches y
           "So you blow it out. And now it's all shadow.", "So you run. And it runs faster.", "But then the sun comes up. You made it.", "So why is everyone stepping on you?", "And why is your shadow walking home?", "So you lie there. And you wait for night."]
 PAUSA = [.25, .35, .3, .35, .3, .5, .5, .35, .45, .35, .4, 0]
 BLOQUES = [(0, 1), (2, 3), (4, 5), (6, 7), (8, 9), (10, 11)]
-ENTRA = [0, (0, 1.45, 0), 1, (1, 1.15, 0), 2, (2, 1.35, 0), 3, (3, 1.0, 0), 4, 5, (5, 1.2, 0), 6, (6, 1.25, 0), 7, (7, .95, 0), 8, (8, 1.6, 0), 9, 10, 11, (11, 1.1, 0)]
+ENTRA = [0, (0, 1.10, 0), 1, (1, .93, 0), 2, (2, 1.04, 0), 3, (3, .86, 0), 4, 5, (5, .80, 0), 6, (6, .86, 0), 7, (7, .53, 0), 8, (8, 1.14, 0), 9, 10, 11, (11, .58, 0)]
 tiempos = lambda voz=None: comun.tiempos(FRASES, PAUSA, voz)
 cortes = lambda T: comun.cortes(T, ENTRA, .4)
 construir = sombra.Sombra
@@ -36,19 +36,19 @@ def toca(E, o, p, n='D'):
 
 def _inicio(E, t, k, q, abre, d):
     """El encuadre con el que empieza y acaba: tu, de frente, con la vela; detras, tu sombra."""
-    s, o = E.s, E.o; s.en(0, 0, 0, 0); lleva(E, t, s, 1., 60, cab=(4, 5 * math.sin(t * 1.7)), braI=(10 + 2 * math.sin(t * 3), 9)); E.tumba(o, -.50, .42, 172, k, 0, 1.12, braI=(me(8, 30, k) + 10 * math.sin(t * 5) * k, me(16, 40, k)), braD=(me(8, 30, k) - 10 * math.sin(t * 5) * k, me(16, 40, k)), antI=me(6, 60, k), antD=me(6, 60, k), cab=(me(0, 16, k), 0)); o.cara(parp=1 - abre, susto=.6)
-    foco(E.k1, (2.4, 2.6, 3.4), (0, 0, 1.2), 130, LUN, 1.6); foco(E.k3, (-4.5, 2.6, 4.2), (-.8, .3, .8), 420, LUN, 1.4); foco(E.k2, (-6., -3., 2.5), (-1, .2, .6), 160, LUN, 2.); E.mira(Vector((me(3.5, 3.0, q), me(1.35, 1.15, q), me(1.55, 1.35, q))) + temblor(t, .008), (-.40, .02, me(1.05, 1.25, q)), me(24.5, 27, q), me(-3, 2, q))
+    s, o = E.s, E.o; s.en(0, 0, 0, 0); lleva(E, t, s, 1., 60, cab=(4, 5 * math.sin(t * 1.7)), braI=(10 + 2 * math.sin(t * 3), 9)); E.tumba(o, -.85, .72, 172, k, 0, 1.38, braI=(me(20, 158, k) + 7 * math.sin(t * 9) * k, me(20, 52, k)), braD=(me(20, 158, k) - 7 * math.sin(t * 9) * k, me(20, 52, k)), antI=me(6, 30, k), antD=me(6, 30, k), cab=(me(0, 20, k), 0)); o.raiz.scale = Vector(o.raiz.scale) * me(1, 1.42, k); o.cara(parp=1 - abre, susto=.6)
+    foco(E.k1, (2.4, 2.6, 3.4), (0, 0, 1.2), 130, LUN, 1.6); foco(E.k3, (-4.5, 2.6, 4.2), (-.8, .3, .8), 420, LUN, 1.4); foco(E.k2, (-6., -3., 2.5), (-1, .2, .6), 160, LUN, 2.); E.mira(Vector((me(3.5, 3.0, q), me(1.35, 1.15, q), me(1.55, 1.35, q))) + temblor(t, .008), (-.40, .20, me(1.30, 1.62, q)), me(20.5, 21.5, q), me(-3, 2, q))
 def p01(E): E.base('luna', ('mundo', 'casas', 'puertas', 'vela', 'estrellas', 'nubes'), 'so'); consombra(E); sinsombra(E.s, E.o)
 def m01(E, t, d):
     """Tu, con una vela. Detras, tu sombra se despega del suelo y abre los ojos."""
-    E.s.cara(parp=parpadeo(t, .55), pena=.2); _inicio(E, t, me(.40, 1., en(t, -.25, d * .95)), su(t / d) * .5, 1, d)
+    E.s.cara(parp=parpadeo(t, .55), pena=.2); _inicio(E, t, me(.52, 1., en(t, -.25, d * .85)), su(t / d) * .5, 1, d)
 
 
 def p02(E): E.base('luna', ('mundo', 'casas', 'puertas', 'vela', 'estrellas'), 'so'); consombra(E); sinsombra(E.s, E.o)
 def m02(E, t, d):
     """De cerca: la mano negra va a por tu hombro y tu ni te enteras."""
-    s, o = E.s, E.o; s.en(0, 0, 0, 0); lleva(E, t, s, 1., 50, braD=(74, -4), cab=(5, 6 * math.sin(t * 1.7))); s.cara(parp=parpadeo(t, .3), pena=.2, mira=me(0, .7, en(t, d * .62, d * .72)), susto=.8 * en(t, d * .62, d * .76)); k = en(t, -.1, d * .62); o.en(me(-1.05, -.44, k), 1.02, 0, -6); o.raiz.scale = (1.08,) * 3; o.pose(braD=(me(60, 99, k), me(26, -12, k)), antD=me(40, 2, k), braI=(me(70, 100, k), me(44, 26, k)), antI=30, tor=(14, -8), cab=(-4, 10 * math.sin(t * 2.3)), musI=10, musD=-12); toca(E, o, (me(-.62, .25, k), me(.66, .37, k))); o.cara(susto=.6)
-    foco(E.k1, (2.4, 2.6, 3.2), (0, 0, 1.6), 70, LUN, 1.4); foco(E.k3, (-4., 2.4, 3.8), (-.6, .3, 1.4), 420, LUN, 1.2); foco(E.k2, (-5., -3., 2.5), (-1, .2, 1.2), 200, LUN, 2.); q = su(t / d); E.mira(Vector((me(2.9, 2.5, q), me(.95, .75, q), me(1.72, 1.74, q))) + temblor(t, .006), (-.28, .46, me(1.50, 1.53, q)), me(25, 27, q), me(2, -2, q))
+    s, o = E.s, E.o; s.en(0, 0, 0, 0); lleva(E, t, s, 1., 50, braD=(74, -4), cab=(5, 6 * math.sin(t * 1.7))); s.cara(parp=parpadeo(t, .3), pena=.2, mira=me(0, .7, en(t, d * .62, d * .72)), susto=.8 * en(t, d * .62, d * .76)); k = en(t, -.1, d * .62); o.en(me(-1.05, -.44, k), 1.02, 0, -6); o.raiz.scale = (1.2,) * 3; o.pose(braD=(me(60, 99, k), me(26, -12, k)), antD=me(40, 2, k), braI=(me(70, 100, k), me(44, 26, k)), antI=30, tor=(14, -8), cab=(-4, 10 * math.sin(t * 2.3)), musI=10, musD=-12); toca(E, o, (me(-.62, .25, k), me(.66, .37, k))); o.cara(susto=.6)
+    foco(E.k1, (2.4, 2.6, 3.2), (0, 0, 1.6), 70, LUN, 1.4); foco(E.k3, (-4., 2.4, 3.8), (-.6, .3, 1.4), 420, LUN, 1.2); foco(E.k2, (-5., -3., 2.5), (-1, .2, 1.2), 200, LUN, 2.); q = su(t / d); E.mira(Vector((me(2.9, 2.5, q), me(.95, .75, q), me(1.72, 1.74, q))) + temblor(t, .006), (-.28, .32, me(1.52, 1.56, q)), me(23, 25, q), me(2, -2, q))
 
 
 def p03(E): E.base('luna', ('mundo', 'casas', 'puertas', 'vela', 'estrellas'), 'pq'); consombra(E); sinsombra(E.p, E.q)
@@ -183,7 +183,7 @@ def m20(E, t, d):
 def p21(E): E.base('luna', ('mundo', 'casas', 'puertas', 'vela', 'estrellas', 'nubes'), 'so'); consombra(E); sinsombra(E.s, E.o)
 def m21(E, t, d):
     """Es de noche. El que lleva tu cara enciende una vela, y tu abres los ojos y empiezas a levantarte: vuelve a empezar."""
-    E.s.cara(parp=parpadeo(t, .35), pena=.2); _inicio(E, t - d, .40 * en(t, d * .42, d + .12), 0, en(t, d * .18, d * .36), d)
+    E.s.cara(parp=parpadeo(t, .35), pena=.2); _inicio(E, t - d, .52 * en(t, d * .42, d + .12), 0, en(t, d * .18, d * .36), d)
 
 
 PLANOS = {'p%02d' % k: (globals()['p%02d' % k], globals()['m%02d' % k]) for k in range(1, 22)}
