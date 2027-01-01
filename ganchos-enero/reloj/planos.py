@@ -41,13 +41,13 @@ def m01(E, t, d):
     luz3(E, (0, 0), 1.2); E.mira(Vector((me(3.9, 3.3, k), me(-.7, -.45, k), me(1.25, 1.35, k))) + temblor(t, .010), (0, 0, me(2.0, 2.05, k)), 27, me(-4, 1, k)); E.sobre('s', t, quedan(E, 'p01', t)); E.sobre('p', t, esc=.9); E.sobre('b', t, esc=.9); E.sobre('n', t, esc=.8)
 
 
-def p02(E): E.base('dia', ('mundo', 'nubes', 'rp', 'rv', 'rh', 'rn', 'banco'), 'pvhn'); E.ban.location = (-.1, 1.75, -.0625)
+def p02(E): E.base('dia', ('mundo', 'nubes', 'rp', 'rv', 'rh', 'banco'), 'pvh'); E.ban.location = (-.1, 1.45, -.0625)
 def _sienta(s, x, y, g, **p): s.en(x, y, 0, g); d = dict(musI=(88, 3), musD=(88, 3), alto=-4.4, braI=(18, 5), braD=(18, 5), antI=40, antD=40); d.update(p); s.pose(**d)
 def m02(E, t, d):
-    """De paso: el panadero, 41 anos; un nino, 9; y dos abuelos en un banco, cogidos de la mano, a cero y tan contentos."""
-    quieto(E.p, -.1, -2.3, 12, t, 0, braD=(120 + 20 * math.sin(t * 9), 20), antD=30); E.p.cara(boca=.3); quieto(E.n, .2, -.75, -8, t, 1, braI=(160, 14), braD=(160, 14), tor=(0, 6 * math.sin(t * 8))); E.n.cara(boca=.8)
-    for s, y, g, o in ((E.v, 1.25, 8, 1), (E.h, 2.25, -8, -1)): _sienta(s, -.1, y, g, **({'braI': (30, 12), 'antI': 30} if o > 0 else {'braD': (30, 12), 'antD': 30}), cab=(4, 14 * o + 3 * math.sin(t * 3), 9 * o)); s.cara(boca=.35, parp=parpadeo(t, .9))
-    k = su(t / d); y = me(-2.4, 1.75, k); luz3(E, (0, y), 1.2); E.mira((4.2, y - .2, 1.55), (0, y + .1 * (1 - k), 1.75), 27, me(-4, 3, k)); E.sobre('p', t); E.sobre('n', t, esc=.85); E.sobre('v', t, 0, dz=-.28, esc=.72, late=False); E.sobre('h', t, 0, dz=-.28, esc=.72, late=False)
+    """De paso: el panadero, 41 anos; y dos abuelos en un banco, cogidos de la mano, a cero y tan contentos."""
+    quieto(E.p, -.1, -1.35, 12, t, 0, braD=(120 + 20 * math.sin(t * 9), 20), antD=30); E.p.cara(boca=.3);
+    for s, y, g, o in ((E.v, .95, 8, 1), (E.h, 1.95, -8, -1)): _sienta(s, -.1, y, g, **({'braI': (30, 12), 'antI': 30} if o > 0 else {'braD': (30, 12), 'antD': 30}), cab=(4, 14 * o + 3 * math.sin(t * 3), 9 * o)); s.cara(boca=.35, parp=parpadeo(t, .9))
+    k = en(t, d * .28, d * .72); y = me(-1.40, 1.45, k) + .06 * (t / d - .5); luz3(E, (0, y), 1.2); E.mira((4.2, y - .2, 1.55), (0, y + .1 * (1 - k), 1.75), 27, me(-4, 3, k)); E.sobre('p', t); E.sobre('v', t, 0, dz=-.28, esc=.72, late=False); E.sobre('h', t, 0, dz=-.28, esc=.72, late=False)
 
 
 def p03(E): E.base('dia', ('mundo', 'nubes', 'rs'), 's')
@@ -130,10 +130,10 @@ def m12(E, t, d):
 
 def p13(E): E.base('dia', ('mundo', 'nubes', 'caja', 'rs', 'rc'), 'g')
 def m13(E, t, d):
-    """Fuera: la caja pega un bote y sale otro reloj al lado del tuyo. Los dos marcan lo mismo."""
+    """Fuera: la caja pega un bote y sale otro reloj al lado del tuyo. La camara se va al suyo y luego al tuyo: marcan lo mismo."""
     G = .16; k = max(0, t - G); e = 1.25 * (1 - math.exp(-k * 14) * math.cos(k * 26)) if t > G else .001; n = quedan(E, 'p13', t); b = golpe(t, G, .25); E.caj.rotation_euler = (rad(3 * b * math.sin(t * 40)), 0, 0); E.caj.location.z = -.0625 + .12 * b * abs(math.sin(t * 22))
     E.g.en(2.3, -1.3 - 2.2 * max(0, t - .2), 0, -90); E.g.pose(ala=60 * abs(math.sin(t * 24)) * (t > .2), pI=40 * math.sin(t * 24) * (t > .2), pD=-40 * math.sin(t * 24) * (t > .2))
-    q = su(t / d); luz3(E, (0, 0), 1.5, 1.4); E.mira(Vector((me(10.2, 9.0, q), me(-1.4, -.6, q), me(2.1, 2.6, q))) + temblor(t, .004 + .05 * b), (0, 0, me(2.5, 2.95, q)), 27, me(-3, 2, q)); E.sobre('s', t, n, pos=(.9, me(0, -.96, en(t, G - .1, G + .15)), 3.65), esc=1.4); E.sobre('c', t, n, pos=(.9, .96, 3.65), esc=1.12 * e)
+    q = su(t / d); a, c = en(t, .50, .95), en(t, 1.40, 1.80); luz3(E, (0, 0), 1.5, 1.4); y = me(0, me(1.0, -1.0, c), a); E.mira(Vector((me(10.2, 6.6 - .5 * q, a), me(-1.4, y * .8, a), me(2.1, 3.3, a))) + temblor(t, .004 + .05 * b), (me(0, .9, a), y, me(2.5, 3.75, a)), 27, me(-3, me(3, -3, c), a)); E.sobre('s', t, n, pos=(.9, me(0, -.96, en(t, G - .1, G + .15)), 3.65), esc=1.4); E.sobre('c', t, n, pos=(.9, .96, 3.65), esc=1.12 * e)
 
 
 def p14(E): _dentro(E); E.s.ver(False)

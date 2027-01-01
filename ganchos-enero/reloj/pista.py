@@ -45,5 +45,11 @@ tela('p22', .15, -10, .8); tela('p22', .5, -11, .7)
 G = d['p23'] * .5; ev('p23', G, 'random_wood_click', -5, 1.5, 0, .08); nota('p23', G, 12, -7, 'note_bit'); grave('p23', G, 90, 50, .2, -5); ev('p23', G + .12, 'villager_hit1', -12, 1.1, 0, .4)
 
 # musica: "Volatile Reaction" aprieta desde el primer golpe; se corta en seco al llegar a cero y vuelve, a lo grande, cuando caen las paredes
-musica(0, CERO, 0, 0, .0, .03); musica(P['p20'][0] + .28, TOT, 30, -3, .03, .05)
+musica(0, CERO, 0, 0, .0, .03); musica(P['p20'][0] + .28, TOT, 30, -6.5, .03, .05)
 FIN = P['p20'][0] + .28
+
+# huecos en efectos y musica para que se oiga cada palabra (medido con tapa.py)
+def hueco(a, b, db):
+    t = np.arange(len(FX)) / SR; g = np.interp(t, [a - .06, a, b, b + .12], [0, 1, 1, 0])
+    for X, k in ((FX, 1), (MU, .5)): X *= (10 ** (db * k * g / 20))[:, None].astype(X.dtype)
+for h in ((1.0, 1.3, -5), (20.55, 22.1, -4)): hueco(*h)
