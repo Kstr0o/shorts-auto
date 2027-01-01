@@ -1,0 +1,158 @@
+{
+ "cofre": {
+  "frases": [
+   "In this village, nobody opens their chest.",
+   "And yours is already open.",
+   "Just a crack. And there's a light on in there.",
+   "So the whole street piles on top of it.",
+   "And you wait until they're all asleep.",
+   "And you look.",
+   "It's a village. A tiny one.",
+   "With a tiny chest. And a tiny you, looking in.",
+   "So you poke him.",
+   "And something pokes you.",
+   "You look up. And it's you.",
+   "So you close the lid. Slowly. Slowly.",
+   "Because yours is closing, too."
+  ],
+  "bloques": [
+   "In this village, nobody opens their chest. And yours is already open.",
+   "Just a crack. And there's a light on in there. So the whole street piles on top of it.",
+   "And you wait until they're all asleep. And you look.",
+   "It's a village. A tiny one. With a tiny chest. And a tiny you, looking in.",
+   "So you poke him. And something pokes you.",
+   "You look up. And it's you.",
+   "So you close the lid. Slowly. Slowly. Because yours is closing, too."
+  ],
+  "rangos": [
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    6,
+    7
+   ],
+   [
+    8,
+    9
+   ],
+   [
+    10,
+    10
+   ],
+   [
+    11,
+    12
+   ]
+  ]
+ },
+ "pasos": {
+  "frases": [
+   "In this village, every step costs you a year.",
+   "And you just chased a chicken.",
+   "Now you're ninety. And home is twenty steps away.",
+   "So you take the pig.",
+   "And halfway there, the pig retires.",
+   "Then an old man whispers: try it backwards.",
+   "So you do. Eighty. Fifty. Twenty.",
+   "And you feel so good, you don't stop.",
+   "Nine. Four. Oh no.",
+   "Now you're a baby. And nobody moves.",
+   "And then, you see the chicken."
+  ],
+  "bloques": [
+   "In this village, every step costs you a year. And you just chased a chicken.",
+   "Now you're ninety. And home is twenty steps away.",
+   "So you take the pig. And halfway there, the pig retires.",
+   "Then an old man whispers: try it backwards. So you do. Eighty. Fifty. Twenty.",
+   "And you feel so good, you don't stop. Nine. Four. Oh no.",
+   "Now you're a baby. And nobody moves. And then, you see the chicken."
+  ],
+  "rangos": [
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    5,
+    6
+   ],
+   [
+    7,
+    8
+   ],
+   [
+    9,
+    10
+   ]
+  ]
+ },
+ "risa": {
+  "frases": [
+   "In this village, if you laugh, you float away.",
+   "And the baker just slipped on a fish.",
+   "So everybody bites their lip.",
+   "And then, somebody snorts.",
+   "Nine people gone. One fish.",
+   "So you ban jokes. And birthdays. And fish.",
+   "And for ten years, nobody smiles.",
+   "Until a little kid falls down the mine.",
+   "Too deep to climb. Too deep for a rope.",
+   "So you go and get the fish.",
+   "And down in the dark, somebody giggles.",
+   "And up she comes.",
+   "And now, everybody's laughing."
+  ],
+  "bloques": [
+   "In this village, if you laugh, you float away. And the baker just slipped on a fish.",
+   "So everybody bites their lip. And then, somebody snorts.",
+   "Nine people gone. One fish. So you ban jokes. And birthdays. And fish.",
+   "And for ten years, nobody smiles. Until a little kid falls down the mine.",
+   "Too deep to climb. Too deep for a rope. So you go and get the fish.",
+   "And down in the dark, somebody giggles. And up she comes. And now, everybody's laughing."
+  ],
+  "rangos": [
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    6,
+    7
+   ],
+   [
+    8,
+    9
+   ],
+   [
+    10,
+    12
+   ]
+  ]
+ }
+}
