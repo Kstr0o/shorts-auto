@@ -36,16 +36,17 @@ def m01(E, t, d):
     q = E.ga[0]; q.en(.02, 0, 2.03 + .02 * abs(w), 0); q.pose(aplasta=.35 + .1 * w, abre=.55, f=t * 9, cab=(12, 26 * math.sin(t * 5)), cola=(-30, -30))
     b.en(-2.1 + .4 * t, 1.5 - 1.5 * t, 0, -62); corre(b, t * 17, .8, braI=(158, 16), braD=(158, 16), antI=40, antD=40); b.cara(susto=1, boca=.6); quieto(n, -1.0, -1.35, 20, t, 2, braI=(150 + 14 * w, 24), braD=(150 - 14 * w, 24), cab=(-26, 0)); n.cara(boca=1, susto=.4)
     quieto(c, -2.7, -.9, 14, t, 3, **TAPA, cab=(-14, 0)); c.cara(susto=.9)
-    for i, (x, y, tl, g, va) in enumerate(((.95, 1.05, .22, 40, 1.), (1.25, -.72, .46, -60, 1.2), (-.6, 1.25, .34, 100, 0), (-1.4, -.45, .10, 10, 0), (.4, -1.35, .70, 200, 0), (-1.9, .75, .52, 20, 0), (-3.2, 1.6, .3, 0, .8), (-3.8, -1.7, .62, 40, 0), (.55, .95, .95, 150, 0), (-.9, .55, .86, 0, 0), (-4.6, .3, .18, 0, 1.), (-2.6, -1.9, .95, 60, 0), (1.5, .45, 1.2, 20, 0)), 1): E.cae(i, t, x, y, tl, g, va=va, v=5.2)
+    for i, (x, y, tl, g, va) in enumerate(((.95, 1.05, .22, 40, 1.), (1.25, -1.02, .46, 150, 0), (-.6, 1.25, .34, 100, 0), (-1.4, -.45, .10, 10, 0), (.4, -1.35, .70, 200, 0), (-1.9, .75, .52, 20, 0), (-3.2, 1.6, .3, 0, .8), (-3.8, -1.7, .62, 40, 0), (.55, .95, .95, 150, 0), (-.9, .55, .86, 0, 0), (-4.6, .3, .18, 0, 1.), (-2.6, -1.9, .95, 60, 0), (1.5, .45, 1.2, 20, 0)), 1): E.cae(i, t, x, y, tl, g, va=va, v=5.2)
     luz3(E, (0, 0), 1.3); q = su(t / d); E.mira(Vector((me(4.7, 4.2, q), me(-1.0, -.8, q), me(1.05, 1.15, q))) + temblor(t, .012), (0, .02, me(1.82, 1.78, q)), 25, me(-4, 1, q))
 
 
 def p02(E): E.base('dia', ('mundo', 'nubes'), ['v', 'h', 'c', *GATOS(*range(9))])
 def m02(E, t, d):
-    """Desde el suelo, mirando arriba: un corro de caras y los gatos cayendo con las patas abiertas hasta aplastarse contra la camara."""
-    for i, (s, x, y, g) in enumerate(((E.v, 1.55, -.78, 152), (E.h, 1.60, .82, 208), (E.c, 2.3, .05, 180))): quieto(s, x, y, g, t, i, **(TAPA if i else dict(braI=(120, 20), braD=(120, 20))), cab=(34, 0), tor=(8, 0)); s.cara(susto=.9, boca=.5 * (i == 0))
-    for i, (x, y, tl, h) in enumerate(((.42, .02, d - .02, .80), (.62, .52, d * .62, -1), (.55, -.60, d * .80, -1), (1.15, .30, d * 1.05, .2), (.9, -.35, d * 1.18, .2), (.4, .6, d * 1.3, .2), (.6, -.3, d * 1.45, .2), (1.2, .8, d * 1.6, .2), (.8, 0, d * 1.75, .2))): q = E.ga[i]; q.en(x, y, max(h, h + (tl - t) * 3.8), 40 * i + 50 * t); q.pose(abre=1, f=t * 15 + 2 * i, giro=(0, 24 * math.sin(t * 5 + i), 0), cab=(24, 0))
-    foco(E.k1, (-.6, -.8, .4), (.8, 0, 3), 160, CAL, 1.); foco(E.k2, (-.4, 1., .5), (1, 0, 2), 90, FRI, 1.); E.mira(Vector((.10, 0, .30)) + temblor(t, .006), (.62, 0, 2.0), 17, me(-9, 5, su(t / d)))
+    """Cayendo con los gatos: abajo, tres vecinos con la boca tapada te miran y se hacen cada vez mas grandes."""
+    for i, (s, x, y, g) in enumerate(((E.v, .15, -.72, 8), (E.h, .10, .74, -8), (E.c, -1.25, .02, 0))): quieto(s, x, y, g, t, i, **TAPA, cab=(-46 + 3 * math.sin(t * 9 + i), 0), tor=(-10, 0)); s.cara(susto=.9, parp=parpadeo(t, .3 + .1 * i))
+    z = me(8.6, 4.5, (t / d) ** 1.3)
+    for i, (x, y, b, g) in enumerate(((.75, 1.25, 2.9, -28), (.35, -1.45, 3.1, 14), (1.75, -.55, 3.9, 6), (-1.3, 1.5, 4.4, 10), (-1.6, -1.35, 4.8, -14), (-2.9, .45, 5.4, 0), (1.5, 1.9, 4.6, -40), (1.3, -2.2, 5.2, 30), (-3.5, -1.9, 6.0, 20))): q = E.ga[i]; h = z - b; q.en(x, y, max(0, h), g + 24 * t); q.pose(abre=1. if h > 0 else .1, f=t * 15 + 2 * i, giro=(12 * math.sin(t * 6 + i), 10 * math.sin(t * 5 + i), 0) if h > 0 else (0, 0, 0), cab=(-44, 16 * math.sin(t * 4 + i)))
+    luz3(E, (0, 0), 1.3, h=1.7); foco(E.k4, (3, 1, z + 2), (.5, 0, z - 2), 160, CAL, 1.5); E.mira(Vector((2.35, .05, z)) + temblor(t, .02), (me(-.15, -.05, t / d), 0, me(.9, 1.35, t / d)), 23, me(-12, 7, su(t / d)))
 
 
 def _bocazas(E, t, k):
@@ -122,7 +123,7 @@ def m09(E, t, d):
 def p10(E): E.base('dia', ('mundo', 'nubes', 'mesa', 'plato'), 'sk')
 def m10(E, t, d):
     """El casco aparta el aire, baja y te parte el plato."""
-    G = d * .40; a = en(t, .0, G * .6) * (1 - en(t, G - .07, G)); _jaco(E, t, 0, p1=52 * a, p0=0, cue=me(36, 30, a), cab=20, mastica=.2); E.k.raiz.location.x = -.24; _mesa(E, t, x=1.75, braI=(70, 50), braD=(70, 50), antI=60, antD=60, tor=(-6 - 10 * golpe(t, G, .4), 0), cab=(14, 0)); E.s.cara(susto=1, boca=.5, pena=.8 * (t > G)); E.plato.location = (.42, .20, .9375); E.rompe(t - G, (.42, .20, .95)); m = .05 * golpe(t, G, .25); E.mesa.scale = (1, 1, 1 - m)
+    G = d * .40; a = en(t, .0, G * .6) * (1 - en(t, G - .07, G)); _jaco(E, t, 0, p0=52 * a, p1=0, cue=me(36, 30, a), cab=20, mastica=.2); E.k.raiz.location.x = -.24; _mesa(E, t, x=1.75, braI=(70, 50), braD=(70, 50), antI=60, antD=60, tor=(-6 - 10 * golpe(t, G, .4), 0), cab=(14, 0)); E.s.cara(susto=1, boca=.5, pena=.8 * (t > G)); E.plato.location = (.42, -.20, .9375); E.rompe(t - G, (.42, -.20, .95)); m = .05 * golpe(t, G, .25); E.mesa.scale = (1, 1, 1 - m)
     foco(E.k1, (2.0, -2.2, 2.6), (.3, .1, 1.1), 170, CAL, 1.); foco(E.k2, (-.6, -2.4, 1.8), (.4, .1, 1.1), 80, FRI, 1.2); foco(E.k3, (1.2, 2.4, 3.), (.4, 0, 1.3), 120, FRI, 1.); q = su(t / d); E.mira(Vector((me(1.0, .85, q), me(-1.9, -1.65, q), me(1.42, 1.34, q))) + temblor(t, .004 + .05 * golpe(t, G, .25)), (.50, .1, me(1.22, 1.20, q)), 24, me(-5, -2, q))
 
 
@@ -205,8 +206,8 @@ def m19(E, t, d):
     """Por encima de tu hombro: escribes a toda prisa y, al otro lado de la tabla, la boca del dragon se llena de fuego."""
     s = E.s; n = 2.6 * t / d + .1; E.cremallera(1, 10); E.escribe(n); w = math.sin(t * 36); l = min(int(n), 2); u = min(1, (n - l) / .78); r = su((n - l - .78) / .22) * (l < 2); E.car.location = (0, 0, .74); E.car.rotation_euler = (0, 0, rad(4)); p = Vector((.10, me(me(-.36, .36, u), -.36, r), 1.51 - .245 * (l + r) + .035 * w)); b = (.80, -.40, -.0625)
     s.en(b[0], b[1], 0, 180); s.pose(braD=_brazo(b, p), antD=2, braI=_brazo(b, (.05, -.44, 1.02), n='I'), antI=2, tor=(0, 0), cab=(6, -14 + 5 * math.sin(t * 9))); s.cara(susto=.8); h = E.mano(s); E.plu.location = h + Vector((-.02, .0, .06)); E.plu.rotation_euler = (rad(-24 + 8 * w), rad(-150), 0)
-    _posa(E, t, 0, -5.2, -.15, cue=(-34, -22, 14, 32, 26), jaw=50, cab=-6); bpy.context.view_layer.update(); b = E.d.boca.matrix_world.translation; f = en(t, 0, d); E.fuego(t, b, (1, -.1, -.35), me(1.2, 2.4, f), 1, .7, .6); bombilla(E.b1, b + Vector((.8, 0, -.2)), me(300, 800, f) * llama(t), NAR)
-    foco(E.k1, (2.8, 1.8, 3.0), (0, 0, 1.3), 150, CAL, 1.2); foco(E.k2, (2.4, -2.2, 2.0), (.4, 0, 1.3), 60, FRI, 1.2); foco(E.k3, (-2.6, 1.2, 3.4), (.6, -.4, 1.7), 170, NAR, 1.); q = su(t / d); E.mira(Vector((me(2.75, 2.45, q), me(.75, .62, q), me(1.95, 1.88, q))) + temblor(t, .006), (-.1, me(.02, .06, q), me(1.55, 1.60, q)), 25, me(4, 1, q))
+    _posa(E, t, 0, -5.2, -.15, cue=(-34, -22, 14, 32, 26), jaw=50, cab=-6); bpy.context.view_layer.update(); b = E.d.boca.matrix_world.translation; f = en(t, 0, d); E.fuego(t, b, (1, -.1, -.35), me(1.1, 1.7, f), 1, .7, .5); bombilla(E.b1, b + Vector((.8, 0, -.2)), me(300, 800, f) * llama(t), NAR)
+    foco(E.k1, (2.8, 1.8, 3.0), (0, 0, 1.3), 150, CAL, 1.2); foco(E.k2, (2.4, -2.2, 2.0), (.4, 0, 1.3), 60, FRI, 1.2); foco(E.k3, (-2.6, 1.2, 3.4), (.6, -.4, 1.7), 170, NAR, 1.); q = su(t / d); E.mira(Vector((me(2.7, 2.4, q), me(1.35, 1.25, q), me(1.95, 1.88, q))) + temblor(t, .006), (-.1, me(.02, .06, q), me(1.55, 1.60, q)), 25, me(4, 1, q))
 
 
 def p20(E): E.base('dia', ('mundo', 'nubes', 'cartel', 'cremallera'), ['s', 'd', 'b', 'c', *GATOS(*range(8))])

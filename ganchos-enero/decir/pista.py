@@ -11,7 +11,7 @@ def rugido(p, t, db=-4, tn=1., dur=1.4): ev(p, t, 'enderdragon_growl1', db, tn, 
 
 # 1 y 2 llueven gatos
 [plof('p01', t, -15, pan) for t, pan in ((.22, .5), (.46, -.5), (.86, -.2))]; gato('p01', 0, -9, 1.2)
-soplo('p02', 0, d['p02'], 300, 1500, -9); gato('p02', d['p02'] * .30, -10, 1.35); plof('p02', d['p02'] - .03, -4)
+soplo('p02', 0, d['p02'], 300, 1500, -9); gato('p02', d['p02'] * .30, -10, 1.35); plof('p02', d['p02'] * .75, -10)
 # 3 y 4 el que lo dijo, y el perro
 [plof('p03', t, -14, pan) for t, pan in ((.25, .4), (.70, -.4), (1.0, .3), (1.25, -.3))]; gato('p03', .3, -16, 1.3, .5)
 G = d['p04'] * .30; soplo('p04', 0, G, 1400, 400, -8); tela('p04', G, -2, .6); grave('p04', G, 120, 42, .4, -1); ev('p04', G + .06, 'classic_bark1', -7, 1.1, .1, .4); ev('p04', G + .03, 'villager_hit2', -12, .8)
