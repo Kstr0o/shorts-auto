@@ -387,7 +387,7 @@ def m(E, t, d):
 def m(E, t, d):
     """De dia: los tres se tapan la luz con la mano y miran hacia arriba."""
     k = en(t, .05, .4)
-    for i, (n, x, y, g) in enumerate((('s', -.3, -.85, 6), ('h', .25, .02, 0), ('m', -.3, .9, -6))): quieto(E.gente[n], x, y, g, t, i, braD=(128 * k, -30 * k), antD=70 * k, cab=(-24 * k, 0), tor=(-3, 0)); E.gente[n].cara(parp=.35, susto=.0, boca=.35 * en(t, .5, .7))
+    for i, (n, x, y, g) in enumerate((('s', -.3, -.85, 6), ('h', .25, .02, 0), ('m', -.3, .9, -6))): quieto(E.gente[n], x, y, g, t, i, braD=(150 * k, -22 * k), antD=48 * k, cab=(-14 * k, 0), tor=(-3, 0)); E.gente[n].cara(parp=.35, susto=.0, boca=.35 * en(t, .5, .7))
     lz(E, (0, 0, 0), 1.3, 1., 1.3, (255, 240, 200), (200, 220, 255), (255, 236, 200)); q = su(t / d); E.mira((me(4.4, 4.0, q), me(.6, .2, q), 1.35), (-.1, .02, 1.28), 23, me(3, -2, q))
 @plano((31, .49, 0), 'dia', ALD + ('sun', 'pan'), 'p')
 def m(E, t, d):
