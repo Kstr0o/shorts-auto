@@ -49,7 +49,7 @@ class Lava(ganchos.Banco):
         if charco: E.grupos['charco'].location = (x, OFF['lava'] + y, 0)
     def cara(E, susto=0., mira=(0, 0), pena=0., parp=0., boca=0., gota=None, z=0.):
         """La lava tiene ojos. Solo se ven si se llama."""
-        u = (3.9 + z) / 6.4; E.cl_.location = (-1.7 * math.sin(u * 2.9) + 3.7 * u ** 2.6 - .95 * u + .28 + .5 * max(0., z - 1.5), 0, 3.0 + z); E.cl_.scale = (1, 1.35, 1.35)
+        u = (3.9 + z) / 6.4; E.cl_.location = (-1.7 * math.sin(u * 2.9) + 3.7 * u ** 2.6 - .95 * u + .28 + 1.1 * max(0., z - 1.5), 0, 3.0 + z); E.cl_.scale = (1, 1.35, 1.35)
         for k, s in ((0, -1), (1, 1)):
             al = 1 + .25 * susto; E.ob[k].hide_render = E.on[k].hide_render = E.oc[k].hide_render = False; E.ob[k].location = (0, s * .85, 0); E.ob[k].scale.z = al; E.on[k].location = (.15, s * .85 + .30 * mira[0], .30 * mira[1]); E.oc[k].location = (.12, s * .9, .95 + .22 * susto + .1 * pena); E.oc[k].rotation_euler.x = -s * .42 * pena
             E.op[k].hide_render = parp < .04; E.op[k].scale.z = max(.02, 1.36 * al * parp); E.op[k].location = (.06, s * .85, .68 * al * (1 - parp))
