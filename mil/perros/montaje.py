@@ -1,7 +1,7 @@
 # Que toma de voz va en cada frase, los silencios y lo que dice el marcador en cada momento
-TOMA = dict(narrador='guion_narrador_201', perro='guion_perro_001', gato='guion_gato_001', humano='guion_humano_001', bebe='guion_bebe_001'); VEL = dict(narrador=1.06, perro=1.0, gato=1.0, humano=1.0, bebe=1.0)
+TOMA = dict(narrador='guion_narrador_201', perro='guion_perro_101', gato='guion_gato_100', humano='guion_humano_112', bebe='guion_bebe_010'); VEL = dict(narrador=1.06, perro=1.0, gato=1.0, humano=1.0, bebe=1.0)
 HUECO = [.06, .10, .30, .30, .60, .55, .45, .75, 1.55, .65, .40, 1.35, .75, .45, .50, .55, .95, .45]       # silencio antes de cada frase: los largos son para el chiste
-SUELTA = {}       # frase -> otra toma
+SUELTA = {7: 'guion_perro_000'}       # frase -> otra toma
 VEL_F = {}       # frase -> otra velocidad
 FIJA = {}
 def marcador(T, B):       # (izquierda, derecha, tantos, tantos, color izquierda, color derecha, desde que segundo)

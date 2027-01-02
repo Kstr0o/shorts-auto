@@ -25,7 +25,7 @@ def oreja_p(H, s, k=1., m='pelo', caida=0., ab=0.):       # triangulo; caida = c
 def oreja_c(H, s, l=1., m='pelo'): P, F = tubo([V(s*H[0]*.70, .0, H[2]*.84), V(s*H[0]*1.08, .0, H[2]*.66), V(s*H[0]*1.26, -.01, H[2]*.10), V(s*H[0]*1.24, -.03, -H[2]*.42*l)], [.050, .085, .108, .066], 12); return [(P, F, m)]
 def panza(S, m='lana', a=.72): z = np.linspace(-.86, .74, 9); w = a*np.sqrt(np.clip(1 - ((z + .06)/.84)**2, .02, 1)); return banda([S(q, np.linspace(-v, v, 9), 1.025) for q, v in zip(z, w)], False) + (m,)
 def rabo(e, P, r, m, m2=None):       # puntos respecto a la base del lomo; se menea con Q['cola']
-    b = V(0, e['f']*.85, e['h']*.10); c = e['Q']['cola']; P = [b + V(x + c*.26*(i/len(P)), y, z) for i, (x, y, z) in enumerate(P)]; X = [tubo(P, r, 10) + (m,)]
+    b = V(0, e['f']*.85, e['h']*.10); c = e['Q']['cola']; P = [(0, 0, 0), (.06, .10, -.10), (.18, .14, -.24), (.32, .10, -.36)] if e['Q']['todo'][0] > 60 else P; r = r[:len(P)]; P = [b + V(x + c*.26*(i/len(P)), y, z) for i, (x, y, z) in enumerate(P)]; X = [tubo(P, r, 10) + (m,)]
     if m2: X.append(tubo([mez(P[-2], P[-1], .4), P[-1]], [r[-2]*1.05, r[-1]*1.25], 10) + (m2,))
     return X
 def collar(e, m, d): h = e['h']; t = np.linspace(0, 2*pi, 29); return [(tubo(np.stack([e['a']*.80*np.sin(t), -e['f']*.90*np.cos(t) + .005, 0*t + h*.90], 1), np.full(29, .034), 8)) + (m,), bola((0, -e['f']*1.10, h*.80), d, 'chapa', 12)]
@@ -75,7 +75,7 @@ def menea(q, f, k=1.): a = 2*pi*f; return dict(quieto(q, f), cola=k*sin(2*a), to
 def pide(q, f): a = 2*pi*f; return dict(quieto(q, f), mi=(-.10, -.62, .10 + .03*sin(a)), md=(-.10, -.62, .10 + .03*sin(a)), cab=(-6, 0, 9 + 4*sin(a)), codo=(0, .2, -.9), cola=.4*sin(2*a))
 def bola_(f, mira=0.): a = 2*pi*f; return dict(todo=(84, 0, 0), torso=(0, 0, 0), cab=(-80, mira, 3*sin(a)), mi=(-.18, -.34, .40), md=(-.18, -.34, .40), pi=(.02, .16, .12, 80), pd=(-.02, .16, .12, 80), alto=-.10, codo=(0, .2, -.6), cola=.5*sin(a))       # tumbado como una hogaza, mirando a camara
 def gatea(f): a = 2*pi*f; return dict(todo=(74, 0, 0), cab=(-66, 5*sin(a), 8*sin(a)), torso=(0, 0, 8*sin(a)), mi=(.10, -.95, .10 + .28*sin(a)), md=(.10, -.95, .10 - .28*sin(a)), pi=(.05, .20, .03 - .09*sin(a), 70), pd=(-.05, .20, .03 + .09*sin(a), 70))
-def apunta(q, f): a = 2*pi*f; return dict(sentado(q, f), mi=(.55, -.80, .28 + .10*sin(a)), md=(.10, -.60, -.10))
+def apunta(q, f): a = 2*pi*f; return dict(sentado(q, f), mi=(1.25, -.95, .55 + .12*sin(a)), md=(.10, -.60, -.10))
 CLIP.update({'d_' + n: ('perro', k, fn, g, ex) for n, k, fn, g, ex in (
  ('anima', 10, lambda f: dict(salta('perro', f), cola=sin(4*pi*f)), 'grita', ()), ('fiesta', 10, lambda f: dict(salta('perro', f), cola=sin(4*pi*f)), 'feliz', ('lengua',)), ('corre', 12, lambda f: dict(corre('perro', f, 1.), cola=sin(4*pi*f)), 'ilusion', ('lengua',)), ('mira', 8, lambda f: menea('perro', f), 'ilusion', ()), ('carton', 8, lambda f: menea('perro', f, .6), 'inocente', ('carton',)), ('pena', 8, lambda f: pide('perro', f), 'pena', ()), ('susto', 8, lambda f: dict(quieto('perro', f), mi=(-.10, -.50, .30), md=(-.10, -.50, .30), codo=(0, .2, -.9), cad=(.02*sin(2*pi*f), 0)), 'susto', ()), ('risa', 8, lambda f: dict(quieto('perro', f), torso=(8*sin(4*pi*f), 0, 0), cab=(-10 + 6*sin(4*pi*f), 0, 6), mi=(-.10, -.45, -.30), md=(-.10, -.45, -.30), cola=sin(4*pi*f)), 'risa', ()))})
 CLIP.update({'c_' + n: ('gato', k, fn, g, ex) for n, k, fn, g, ex in (
