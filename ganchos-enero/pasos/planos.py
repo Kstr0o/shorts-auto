@@ -69,7 +69,7 @@ def m07(E, t, d):
 def p08(E): E.base('dia', CALLE + ('mecedora',), 'sc')
 def m08(E, t, d):
     """El cerdo se jubila: en la mecedora, con su barba, balanceandose. Tu lo miras."""
-    a = 9 * math.sin(t * 4.2); m = E.mec; m.location = (.2, .42, -.0625); m.rotation_euler = (0, rad(a), rad(-10)); c = E.c; bpy.context.view_layer.update(); p = m.matrix_world @ Vector((-.06, 0, .60)); c.en(p.x, p.y, .6, -10); c.raiz.location.z = p.z - .05; c.pose(cuerpo=-64 + a, p0=(30, 8), p1=(30, 8), p2=(44, 10), p3=(44, 10), cab=(58 - .4 * a, 0)); E.ens(E.bac, True); E.ens(E.cec, True); E.bac.scale = (1, 1, .8); E.bac.rotation_euler.y = rad(8)
+    a = 9 * math.sin(t * 4.2); m = E.mec; m.location = (.2, .42, -.0625); m.rotation_euler = (0, rad(a), rad(-10)); c = E.c; bpy.context.view_layer.update(); p = m.matrix_world @ Vector((-.06, 0, .60)); c.en(p.x, p.y, .6, -10); c.raiz.location.z = p.z - .05; c.pose(cuerpo=-64 + a, p0=(30, 8), p1=(30, 8), p2=(-18, 10), p3=(-18, 10), cab=(58 - .4 * a, 0)); E.ens(E.bac, True); E.ens(E.cec, True); E.bac.scale = (1, 1, .8); E.bac.rotation_euler.y = rad(8)
     s = E.s; k = en(t, .2, .5); s.en(-.35, -.62, 0, me(0, 20, k)); s.pose(**encorvado(t, 1, cab=(me(-16, -2, k), me(0, 34, k)), braI=(16, 10), antI=14, braD=(16, 10), antD=14)); s.cara(parp=.45, pena=.4, mira=.7 * k); E.anos(90); luz3(E, (.1, .1), 1.2, 1., h=1.); q = su(t / d); E.mira((me(3.5, 3.1, q), me(-.2, .15, q), 1.15), (.0, .0, me(1.00, 1.04, q)), 24, me(-3, 2, q)); E.edad(20, (0, 0, -50))
 
 
