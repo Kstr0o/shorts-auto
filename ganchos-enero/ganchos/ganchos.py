@@ -58,11 +58,13 @@ def tiende(c, P):
 
 
 class Banco(Escenario):
+    SIT = None                                                                   # solo estos sitios; None: todos
     def construye(E):
         G = E.grupos; r = random.Random(7); la = lambda n, **k: mc.material('block/' + n, **k); li = mc.liso; E.L = {}
         def grupo(n, loc=(0, 0, 0)): G[n] = vacio(n, None, loc); return G[n]
         # ---------- cinco sitios con color propio ----------
         def sitio(n, hoja, casas, flores, libre=None, radio=30, arboles=70, hierba=500):
+            if E.SIT and n not in E.SIT: grupo(n, (0, OFF[n], 0)); return
             M = mc.Mundo(); [casa(M, *c) for c in casas]; ocup = {(x, y) for x, y, z in M.b}
             li_ = lambda x, y: False if (x, y) in ocup or x > -5 and abs(y) < 9 or any((x + a, y + b) in ocup for a in (-3, 0, 3) for b in (-3, 0, 3)) else (libre(x, y) if libre else True)
             prado(M, r, li_, radio, arboles, 0, hoja=hoja)
@@ -95,8 +97,8 @@ class Banco(Escenario):
         # barba blanca y cejas; mono y delantal de la madre
         bl = li('canas', (240, 240, 244), .95); cb = E.a.j['cab']; cajas('barba', [(4.3 * Q, y * Q, z * Q, 1.2 * Q, 1.5 * Q, 1.5 * Q) for y in (-3, -1.5, 0, 1.5, 3) for z in (.2, -1.2, -2.6, -4.)[:4 if abs(y) < 2 else 3]] + [(0, 0, 8.3 * Q, 0, 0, 0)], [bl]).parent = cb
         cajas('canasb', [(-4.2 * Q, 0, 5 * Q, 1.2 * Q, 8.6 * Q, 6 * Q)] + [(0, s * 4.3 * Q, 5.4 * Q, 7.6 * Q, 1. * Q, 5 * Q) for s in (-1, 1)], [bl]).parent = cb; cajas('canasc', [(-.6 * Q, 0, 8.6 * Q, 7.8 * Q, 8.6 * Q, 1.6 * Q), (-3.4 * Q, 0, 10.6 * Q, 4 * Q, 4 * Q, 3.6 * Q)], [bl]).parent = E.b.j['cab']
-        pe = li('pelom', (150, 46, 24), .9); cm = E.m.j['cab']; cajas('melenam', [(-.4 * Q, 0, 9. * Q, 8.8 * Q, 9. * Q, 2.4 * Q), (-4.4 * Q, 0, 3 * Q, 1.6 * Q, 9. * Q, 11 * Q)] + [(-1.2 * Q, s * 4.6 * Q, 3.4 * Q, 6.6 * Q, 1.3 * Q, 10 * Q) for s in (-1, 1)] + [(0, 0, 11.6 * Q, 4.4 * Q, 4.4 * Q, 3. * Q)], [pe]).parent = cm
-        E.del_ = cajas('vestido', [(0, 0, -4.2 * Q, 7.4 * Q, 9.6 * Q, 17 * Q), (3.9 * Q, 0, -4 * Q, .5 * Q, 6.4 * Q, 15 * Q)], [li('rojov', (214, 30, 54), .9), li('blancov', (250, 246, 236), .9)], [0, 1]); E.del_.parent = E.m.j['tor']; E.del_.location.z = 0; rj = bpy.data.materials['rojov']; [cajas('manga' + n, [(0, 0, -2 * Q, 4.7 * Q, 4.7 * Q, 8.6 * Q)], [rj]).__setattr__('parent', E.m.j['bra' + n]) for n in 'ID']
+        pe = li('pelom', (150, 46, 24), .9); cm = E.m.j['cab']; cajas('melenam', [(-.1 * Q, 0, 9. * Q, 9. * Q, 9. * Q, 2.4 * Q), (-4.4 * Q, 0, 3 * Q, 1.6 * Q, 9. * Q, 11 * Q)] + [(-1.2 * Q, s * 4.6 * Q, 3.4 * Q, 6.6 * Q, 1.3 * Q, 10 * Q) for s in (-1, 1)] + [(0, 0, 11.6 * Q, 4.4 * Q, 4.4 * Q, 3. * Q)], [pe]).parent = cm
+        E.del_ = cajas('vestido', [(0, 0, -.35 * Q, 7.4 * Q, 9.6 * Q, 24.5 * Q), (3.9 * Q, 0, -4 * Q, .5 * Q, 6.4 * Q, 15 * Q)], [li('rojov', (214, 30, 54), .9), li('blancov', (250, 246, 236), .9)], [0, 1]); E.del_.parent = E.m.j['tor']; E.del_.location.z = 0; rj = bpy.data.materials['rojov']; [cajas('manga' + n, [(0, 0, -2 * Q, 4.7 * Q, 4.7 * Q, 8.6 * Q)], [rj]).__setattr__('parent', E.m.j['bra' + n]) for n in 'ID']
         # jarron roto, tazon, diamante, hilo, cana, palillos
         az = li('jarro', (40, 110, 230), .4); v = grupo('jarron'); E.jr = [cajas('jar%d' % k, [(0, s * .13, .16, .30, .22, .32), (0, s * .10, .38, .18, .14, .14)], [az]) for k, s in enumerate((-1, 1))]; [setattr(o, 'parent', v) for o in E.jr]
         v = grupo('taza'); cajas('tazam', [(0, 0, 0, .34, .34, .16), (0, 0, .09, .26, .26, .03)], [li('madera', (150, 92, 44), .8), li('sopa', (240, 120, 30), .4, .4)], [0, 1]).parent = v
