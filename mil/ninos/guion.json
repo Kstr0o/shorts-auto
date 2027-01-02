@@ -1,32 +1,91 @@
 {
  "titulo": "1000 NIÑOS CONTRA 1000 REYES MAGOS",
  "frases": [
-  ["narrador", "Mil niños contra mil Reyes Magos."],
-  ["narrador", "¿Quién puede más?"],
-  ["narrador", "Ronda uno: la carta."],
-  ["nino", "¡Y también un poni!"],
-  ["rey", "¡Si vives en un quinto!"],
-  ["narrador", "Uno a cero."],
-  ["narrador", "Ronda dos: no dormirse."],
-  ["nino", "Yo no me duermo."],
-  ["narrador", "Uno a uno."],
-  ["narrador", "Ronda final: que no te pillen."],
-  ["rey", "¡Disimulad!"],
-  ["nino", "¿Esa lámpara tiene barba?"],
-  ["narrador", "Ganan los niños."],
-  ["narrador", "Ronda extra: los camellos."],
-  ["nino", "¡El roscón!"],
-  ["narrador", "Ganan los camellos."],
-  ["narrador", "Y esta noche, otra vez..."]
+  [
+   "narrador",
+   "No grites."
+  ],
+  [
+   "narrador",
+   "Hay mil niños durmiendo."
+  ],
+  [
+   "rey",
+   "¡Disimulad!"
+  ],
+  [
+   "nino",
+   "¿Esa lámpara tiene barba?"
+  ],
+  [
+   "narrador",
+   "Uno a cero."
+  ],
+  [
+   "narrador",
+   "Ronda dos: no dormirse."
+  ],
+  [
+   "nino",
+   "Yo no me duermo."
+  ],
+  [
+   "narrador",
+   "Uno a uno."
+  ],
+  [
+   "narrador",
+   "Ronda final: la carta."
+  ],
+  [
+   "nino",
+   "¡Y también un poni!"
+  ],
+  [
+   "rey",
+   "¡Si vives en un quinto!"
+  ],
+  [
+   "narrador",
+   "Ganan los niños."
+  ],
+  [
+   "narrador",
+   "Ronda extra: los camellos."
+  ],
+  [
+   "nino",
+   "¡El roscón!"
+  ],
+  [
+   "narrador",
+   "Ganan los camellos."
+  ],
+  [
+   "narrador",
+   "Y esta noche, si pisas un juguete..."
+  ]
  ],
  "gritos": {
-  "nino": ["¡A por ellos! ¡Regalos, regalos!", "¡Aaaaaaaah! ¡Que vienen!", "¡Bieeeen! ¡Los hemos pillado!"],
-  "rey": ["¡A la carga, mis camellos! ¡A por ellos!", "¡Aaaaaaaah! ¡Mi corona!", "¡Bieeeen! ¡Vivan los Reyes!"]
+  "nino": [
+   "¡A por ellos! ¡Regalos, regalos!",
+   "¡Aaaaaaaah! ¡Que vienen!",
+   "¡Bieeeen! ¡Los hemos pillado!"
+  ],
+  "rey": [
+   "¡A la carga, mis camellos! ¡A por ellos!",
+   "¡Aaaaaaaah! ¡Mi corona!",
+   "¡Bieeeen! ¡Vivan los Reyes!"
+  ]
  },
  "voces": {
-  "nino": ["Niño español de siete años, de Madrid, voz aguda, lista y traviesa, muy seguro de sí mismo, acento castellano de España, comedia de dibujos animados.",
-           "Niña española de siete años, voz aguda, graciosa y mandona de dibujos animados, acento castellano de España."],
-  "rey": ["Rey mago español de sesenta años, voz teatral y pomposa de rey de cabalgata, muy digno pero agobiado, acento castellano de España, comedia.",
-          "Señor español de cincuenta y cinco años, voz grave y engolada, nervioso y con prisa, acento de España, dibujos animados."]
+  "nino": [
+   "Niño español de siete años, de Madrid, voz aguda, lista y traviesa, muy seguro de sí mismo, acento castellano de España, comedia de dibujos animados.",
+   "Niña española de siete años, voz aguda, graciosa y mandona de dibujos animados, acento castellano de España."
+  ],
+  "rey": [
+   "Rey mago español de sesenta años, voz teatral y pomposa de rey de cabalgata, muy digno pero agobiado, acento castellano de España, comedia.",
+   "Señor español de cincuenta y cinco años, voz grave y engolada, nervioso y con prisa, acento de España, dibujos animados."
+  ]
  }
 }
