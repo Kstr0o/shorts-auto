@@ -3,6 +3,7 @@ name: Mil contra mil, imagen del episodio (no sube nada)
 # Pinta los planos de mil/<episodio>/planos.py repartidos (el episodio es el de mil/caso.txt) en 20 maquinas y deja el video mudo en la release mil-imagen (<episodio>_<ancho>.mp4). Se lanza cambiando mil/pedido.json.
 # Con "de": <numero de una ejecucion> en el pedido no pinta: vuelve a unir los fotogramas de aquella.
 # Con "de" y ademas "planos": "p03,p20" pinta solo esos planos y los pone encima de los de aquella ejecucion.
+# Con "corre": 12 los fotogramas de aquella se mueven 12 puestos mas tarde (o antes, si es negativo): para cuando el principio nuevo no dura lo mismo.
 # Con "de", "planos": "todo" y "partes": [6,7] pinta solo las partes que fallaron en aquella.
 on:
   push:
@@ -31,7 +32,7 @@ jobs:
     timeout-minutes: 340
     strategy:
       fail-fast: false
-      max-parallel: 15      # el tope gratis son 20 a la vez y se comparten con los otros hilos: subir a 15 solo si no hay nadie mas pintando
+      max-parallel: 8      # el tope gratis son 20 a la vez y se comparten con los otros hilos: subir a 15 solo si no hay nadie mas pintando
       matrix:
         parte: ${{ fromJSON(needs.lee.outputs.partes) }}
     steps:
@@ -58,6 +59,12 @@ jobs:
       - if: needs.lee.outputs.de != ''
         uses: actions/download-artifact@v4
         with: {pattern: f-*, path: f, merge-multiple: true, run-id: '${{ needs.lee.outputs.de }}', github-token: '${{ github.token }}'}
+      - run: |
+          python3 -c "
+          import glob, json, os
+          d = json.load(open('mil/pedido.json')).get('corre', 0); F = sorted(glob.glob('f/*.jpg'), reverse=d > 0)
+          for f in F if d else []:
+              n = int(f[-9:-4]) + d; os.rename(f, f'f/f{n:05d}.jpg') if n >= 0 else os.remove(f)"
       - if: needs.pinta.result == 'success'
         uses: actions/download-artifact@v4
         with: {pattern: f-*, path: f, merge-multiple: true}
@@ -65,6 +72,7 @@ jobs:
         run: |
           pip install -q --break-system-packages imageio-ffmpeg; FF=$(python3 -c 'import imageio_ffmpeg as i; print(i.get_ffmpeg_exe())')
           W=$(cat mil/caso.txt)_$(jq .w mil/pedido.json); N=$(jq .paso mil/pedido.json); ls f | wc -l; mkdir -p mil/imagen
+          python3 -c "import glob, json, math, os; m = math.ceil(24*max(b for a, b in json.load(open('mil/$(cat mil/caso.txt)/voz/planos.json')).values()) - 1e-6); [os.remove(f) for f in glob.glob('f/*.jpg') if int(f[-9:-4]) >= m]"
           $FF -nostdin -v error -y -framerate $((24 / N)) -pattern_type glob -i 'f/*.jpg' -c:v libx264 -crf 14 -preset slow -pix_fmt yuv420p mil/imagen/$W.mp4; ls -la mil/imagen
           gh release view mil-imagen >/dev/null 2>&1 || gh release create mil-imagen --prerelease --target "$GITHUB_REF_NAME" -t "Mil contra mil: imagen sin montar" -n "Videos mudos a medio hacer; los usa mil/montar.py."       # fuera del git, que si no engorda 100 MB por video
           for i in 1 2 3; do gh release upload mil-imagen mil/imagen/$W.mp4 --clobber && break; sleep 5; done
