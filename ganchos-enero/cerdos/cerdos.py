@@ -21,7 +21,7 @@ class Puerco(bichos.Cerdo):
     def __init__(s, nombre):
         super().__init__(nombre); cab = s.j['cab']; X = 8 * Q; L = lambda n, c, r=.8, e=0.: mc.liso(nombre + n, c, r, e); bl, ne, ro, os_, bo = L('bl', (252, 252, 252), .4, .12), L('ne', (24, 16, 20), .3), L('ro', (236, 150, 148)), L('ce', (150, 74, 78)), L('bo', (96, 34, 44))
         s.bl = [placa(nombre + 'bl', 2, 1, bl, cab, (X, y * Q, .5 * Q), .12) for y in (-3, 3)]; s.ni = [placa(nombre + 'ni', 1, 1, ne, cab, (X, 0, 0), .22) for _ in 'ab']; s.par = [placa(nombre + 'pr', 2.1, 1, ro, cab, (X, y * Q, 0), .32) for y in (-3, 3)]; s.cej = [placa(nombre + 'cj', 2.7, .8, os_, cab, (X, y * Q, 0), .5) for y in (-3, 3)]; s.boca = placa(nombre + 'boca', 3.4, 1, bo, cab, (X, 0, -3.5 * Q), .15); s.cara()
-        for n in ('p2', 'p3'): s.j[n].scale = (1, 1, 1.4)
+        for n in ('p2', 'p3'): o = s.j[n]; o.scale = (1, 1, 1.6); o.location = (4 * Q, math.copysign(7 * Q, o.location.y), 2 * Q)   # hombros a los lados: ningun brazo por delante de la cara
         s.manoD, s.manoI = [vacio(nombre + 'm' + n, s.j[n], (0, 0, -5.6 * Q)) for n in ('p2', 'p3')]
     def cara(s, susto=0., pena=0., enfado=0., parp=0., boca=0., mira=0.):
         if not hasattr(s, 'boca'): return

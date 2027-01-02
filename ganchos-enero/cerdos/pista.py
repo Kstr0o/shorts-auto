@@ -9,7 +9,7 @@ def caen(p, a, n, cada, db=-7, t0=0): [(ev(p, a + cada * k, 'random_pop', db - 2
 # 1 a 4 el paseo y la silla
 trote('p01', 7); ev('p01', .02, 'pig_say1', -4, .95, .2, .5); ev('p01', .1, 'chain_step1', -14, 1.6, -.2, .2)
 trote('p02', 6.4, -9, 1.); ev('p02', .15, 'villager_idle2', -11, 1.15, -.4, .4); ev('p02', .5, 'villager_idle3', -12, 1.2, .5, .4); ev('p02', .3, 'pig_say2', -11, .7, 0, .5)
-ev('p03', .02, 'random_door_open', -9, 1., .3, .3); tela('p03', .12, -6, .9); ev('p03', .35, 'pig_say2', -6, 1.1, .2, .5); nota('p03', .55, 0, -11); nota('p03', .72, -4, -11)
+ev('p03', .02, 'random_door_open', -9, 1., .3, .3); tela('p03', .12, -6, .9); ev('p03', .35, 'pig_say2', -6, 1.1, .2, .5); nota('p03', .5, 0, -11); nota('p03', .64, -4, -11)
 ev('p04', .12, 'armor_equip_generic2', -2, .8, 0, .5); tela('p04', .12, -2, .6); grave('p04', .12, 100, 42, .4, -3); ev('p04', .15, 'villager_hit2', -7, 1.05, 0, .4)
 # 5 y 6 la zanahoria
 soplo('p05', .05, .3, 900, 2200, -10); [ev('p05', t, 'random_wood_click', -15, 1.5 - .2 * (k % 2), 0, .05) for k, t in enumerate(np.arange(.3, d['p05'] - .1, .52))]; [nota('p05', .55 + .18 * k, s, -12) for k, s in enumerate((0, 4, 7)) if .55 + .18 * k < d['p05']]
@@ -17,10 +17,10 @@ trote('p06', 13, -5, 1.25); ev('p06', .03, 'pig_say1', -4, 1.25, 0, .4); soplo('
 # 7 a 9 Kevin
 masca('p07', .05, d['p07'] - .05); [ev('p07', t, 'random_pop', -13, .8 + .1 * (k % 3), .2, .08) for k, t in enumerate(np.arange(.15, d['p07'] - .05, .19))]
 [tela('p08', t, -9, 1.7) for t in np.arange(.02, d['p08'] - .05, .13)]; [ev('p08', t, 'step_gravel%d' % (1 + k % 2), -9, 1.4, -.3, .08) for k, t in enumerate(np.arange(.05, d['p08'] - .05, .2))]; ev('p08', .2, 'cat_purr1', -13, 1., 0, .9)
-ev('p09', .24, 'random_pop', -4, 1., 0, .15); ev('p09', .26, 'note_bell', -11, .9, 0, .6); ev('p09', .8, 'random_wood_click', -14, .7, 0, .06)
+ev('p09', .49, 'random_pop', -4, 1., 0, .15); ev('p09', .51, 'note_bell', -11, .9, 0, .6); ev('p09', .98, 'random_wood_click', -14, .7, 0, .06)
 # 10 a 12 el mercado
 ev('p10', .03, 'bell_bell_use01', -9, 1.05, -.3, 1.); [ev('p10', t, 'pig_say%d' % k, db, tn, pan, .5) for t, k, db, tn, pan in ((.25, 1, -9, .8, .6), (.5, 2, -10, 1.25, -.6), (.85, 1, -12, 1.1, .1)) if t < d['p10'] - .1]
-caen('p11', .28, 9, .115); ev('p11', .05, 'pig_say2', -9, .7, -.5, .4)
+caen('p11', .28, 9, .08); ev('p11', .05, 'pig_say2', -9, .7, -.5, .4)
 ev('p12', .06, 'random_anvil_land', -10, .8, 0, .35, 1800); grave('p12', .06, 90, 40, .5, -3)
 # 13 a 15 el establo
 [ev('p13', t, 'liquid_splash', -19, 1.8, pan, .18) for t, pan in ((.1, -.3), (.45, .3), (.8, -.2), (1.1, .2)) if t < d['p13'] - .1]; ev('p13', .1, 'villager_no1', -8, 1.25, 0, .6); ev('p13', .75, 'villager_no3', -9, 1.3, 0, .6) if d['p13'] > 1. else None
@@ -28,7 +28,7 @@ ev('p14', .1, 'villager_no2', -12, 1.3, 0, .5); soplo('p14', .42, .45, 5200, 680
 ev('p15', .12, 'fence_gate_open1', -3, .8, 0, .6); soplo('p15', .15, .7, 260, 900, -9); grave('p15', .3, 70, 40, .8, -8)
 # 16 a 18 diez
 trote('p16', 9, -7, 1.1, 0, .45); ev('p16', .2, 'pig_say1', -3, 1.05, 0, .5); ev('p16', .7, 'horse_breathe1', -10, 1.5, 0, .5)
-caen('p17', .28, 10, .035, -6, 2); ev('p17', .24, 'random_levelup', -13, 1.3, 0, .7, sale=.2); ev('p17', .35, 'pig_say2', -7, .7, .4, .5)
+caen('p17', .28, 10, .035, -6, 2); ev('p17', .57, 'random_levelup', -13, 1.3, 0, .7, sale=.2); ev('p17', .35, 'pig_say2', -7, .7, .4, .5)
 tela('p18', .08, -3, .7); grave('p18', .08, 70, 40, .4, -6); tela('p18', .55, -12, .8); ev('p18', .25, 'pig_say2', -12, .75, .2, .6)
 # 19 a 21 tu tuviste un cerdo
 grave('p19', .5, 62, 32, 1., -3); soplo('p19', .3, max(.3, d['p19'] - .2), 300, 1700, -10); late('p19', .5, -6)
