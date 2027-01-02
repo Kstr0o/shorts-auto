@@ -19,25 +19,25 @@ def luz3(E, c, k=1., e=1., a=CAL, b=FRI, h=1.2):
 
 
 # ---------- 1. el abuelo lleva cuarenta anos cayendo ----------
-def _cae(E, t, T=.80, z1=6.6, t0=.36):
+def _cae(E, t, T=.74, z1=5.4, t0=.30):
     """El abuelo cae dentro del pozo y vuelve a salir por arriba. Devuelve la altura."""
     u = ((t + t0) % T) / T; z = z1 - (z1 + 2.4) * (.45 * u + .55 * u * u); a = E.a; w = math.sin(t * 21); a.en(0, 0, 0, 0); a.raiz.location = (.0, .0, z); a.raiz.rotation_euler = (0, 0, rad(-14)); a.pose(cuerpo=155, braI=(150 + 12 * w, 34), antI=18, braD=(150 - 12 * w, 34), antD=18, musI=(22 * w, 14), musD=(-22 * w, 14), cab=(-34, 0)); a.cara(boca=.8, parp=.0, susto=.2); return z, u
 @plano('abuelo A', 'vivo', ('aldea', 'pozo', 'taza'), 'abs')
 def m(E, t, d):
-    z, u = _cae(E, t); b = E.b; b.en(.35, 1.95, 0, -62); k = su(1 - min(1, abs(z - 1.6) / 2.5)); b.pose(braI=(96 + 20 * k, 10), antI=14, braD=(96 + 20 * k, 10), antD=14, cab=(-20 * (1 - k), 0)); b.cara(boca=.3, parp=.15); h = E.mano(b); E.grupos['taza'].location = h + Vector((.0, -.12, .10)); s = E.s; s.en(.9, -1.85, 0, 24); w = math.sin(t * 13); s.pose(braD=(165, 16 + 22 * w), antD=8, braI=(0, 6), cab=(-14, 0)); s.cara(boca=.7)
-    luz3(E, (.5, 0, 0), 1., 1.5, h=2.4); q = su(t / d); E.mira((me(8.9, 8.3, q), me(.9, .2, q), me(3.7, 3.9, q)), (0, .05, me(2.05, 2.0, q)), 24, me(-2, 1, q))
+    z, u = _cae(E, t); b = E.b; b.en(.25, 1.50, 0, -62); k = su(1 - min(1, abs(z - 1.6) / 2.5)); b.pose(braI=(96 + 20 * k, 10), antI=14, braD=(96 + 20 * k, 10), antD=14, cab=(-20 * (1 - k), 0)); b.cara(boca=.3, parp=.15); h = E.mano(b); E.grupos['taza'].location = h + Vector((.0, -.12, .10)); s = E.s; s.en(.75, -1.42, 0, 24); w = math.sin(t * 13); s.pose(braD=(165, 16 + 22 * w), antD=8, braI=(0, 6), cab=(-14, 0)); s.cara(boca=.7)
+    luz3(E, (.5, 0, 0), 1., 1.5, h=2.4); q = su(t / d); E.mira((me(6.9, 6.4, q), me(.7, .2, q), me(3.2, 3.4, q)), (0, .05, me(1.75, 1.72, q)), 24, me(-2, 1, q))
 @plano('abuelo B', 'vivo', ('aldea', 'pozo'), 'abs')
 def m(E, t, d):
     """Cayendo con el: la cara del abuelo y, debajo, el pueblo y el pozo que se acerca."""
     T = .9; u = ((t + .25) % T) / T; z = 24 - 24.5 * (.5 * u + .5 * u * u); a = E.a; w = math.sin(t * 23); a.raiz.rotation_euler = (0, 0, rad(6 * math.sin(t * 4))); a.raiz.location = (1.0, 0, z); a.pose(cuerpo=-84, braI=(20, 86 + 8 * w), antI=10, braD=(20, 86 - 8 * w), antD=10, musI=(24 + 12 * w, 20), musD=(24 - 12 * w, 20), cab=(10, 0)); a.cara(boca=.8, susto=.1)
-    E.b.en(.35, 1.95, 0, -62); E.b.pose(braI=(150, 10 + 10 * w), braD=(150, 10 - 10 * w), cab=(-40, 0)); E.s.en(.9, -1.85, 0, 24); E.s.pose(braD=(165, 16 + 22 * w), cab=(-40, 0)); foco(E.k1, (1.5, 2, z + 3.2), (0, 0, z + .5), 170, CAL, 1.5); foco(E.k2, (1.2, -2.4, z + 2.5), (0, 0, z + .5), 80, FRI, 1.5); E.mira((1.3, .15 + .05 * w, z + 3.3), (.25, 0, z + .5), 20, 5 * math.sin(t * 5))
+    E.b.en(.25, 1.50, 0, -62); E.b.pose(braI=(150, 10 + 10 * w), braD=(150, 10 - 10 * w), cab=(-40, 0)); E.s.en(.75, -1.42, 0, 24); E.s.pose(braD=(165, 16 + 22 * w), cab=(-40, 0)); foco(E.k1, (1.5, 2, z + 3.2), (0, 0, z + .5), 170, CAL, 1.5); foco(E.k2, (1.2, -2.4, z + 2.5), (0, 0, z + .5), 80, FRI, 1.5); E.mira((1.3, .15 + .05 * w, z + 3.3), (.25, 0, z + .5), 20, 5 * math.sin(t * 5))
 
 # ---------- 2. las madres crecen cuando se enfadan ----------
 @plano('madre A', 'vivo', ('pueblo', 'jarron'), 'msf')
 def m(E, t, d):
-    o = OFF['pueblo']; k = 3.3 + 1.5 * sal((t - .30) / .16) + 2.1 * sal((t - 1.05) / .16); v = E.m; v.raiz.scale = (k,) * 3; w = math.sin(t * 24); v.en(-5.2 - .62 * k, o + .1, 0, 0); v.pose(braI=(8, 50), antI=86, braD=(me(60, 112, en(t, .0, .25)), 6), antD=10 + 6 * w, tor=(12, 0), cab=(26, 0, 3 * w)); v.cara(enfado=1, boca=.55 + .4 * abs(math.sin(t * 12)))
+    o = OFF['pueblo']; k = 3.9 + 1.4 * sal((t - .22) / .16) + 2.0 * sal((t - .85) / .16); v = E.m; v.raiz.scale = (k,) * 3; w = math.sin(t * 24); v.en(-5.2 - .62 * k, o + .1, 0, 0); v.pose(braI=(8, 50), antI=86, braD=(me(60, 112, en(t, .0, .25)), 6), antD=10 + 6 * w, tor=(12, 0), cab=(26, 0, 3 * w)); v.cara(enfado=1, boca=.55 + .4 * abs(math.sin(t * 12)))
     s = E.s; s.en(1.0, o - .1, .04 * abs(w), 0); s.pose(braI=(52, 34), antI=40, braD=(52, 34), antD=40, tor=(-4, 0), cab=(-4 + 2 * w, 0), musI=(0, 4), musD=(0, 4)); s.cara(susto=1, pena=.8, boca=.35); J = E.grupos['jarron']; J.location = (0, 0, 0); hi, hd = E.mano(s, 'I'), E.mano(s, 'D'); [setattr(a, 'location', p + Vector((.02, 0, -.10))) for a, p in zip(E.jr, (hd, hi))]; [setattr(a, 'rotation_euler', (rad(g), 0, 0)) for a, g in zip(E.jr, (24, -24))]
-    f = E.f; f.en(-3.4, o + 2.7, 0, 150); f.pose(braI=(150, 20 + 10 * w), braD=(150, 20 - 10 * w), cab=(-40, 0)); luz3(E, (1, o, 0), 1., 1., h=1.4); foco(E.k4, (6, o + 6, 9), (-6, o, 7), 2200, CAL, 4); q = su(t / d); E.mira((me(4.9, 5.5, q), o + me(.7, .2, q), me(.95, .75, q)), (-1, o + .0, me(2.5, 3.5, q)), 19, me(-3, 2, q))
+    f = E.f; f.en(-3.4, o + 2.7, 0, 150); f.pose(braI=(150, 20 + 10 * w), braD=(150, 20 - 10 * w), cab=(-40, 0)); luz3(E, (1, o, 0), 1., 1., h=1.4); foco(E.k4, (4, o + 3, 8), (-6, o, 7), 3600, CAL, 4); q = su(t / d); E.mira((me(4.9, 5.5, q), o + me(.7, .2, q), me(.95, .75, q)), (-1, o + .0, me(2.5, 3.5, q)), 19, me(-3, 2, q))
 @plano('madre B', 'vivo', ('pueblo',), 'msfp')
 def m(E, t, d):
     """Desde detras del nino: la madre asoma por encima de las casas y se agacha hacia el."""
@@ -46,11 +46,13 @@ def m(E, t, d):
 
 # ---------- 3. los peces pescan ----------
 def _pez(E, t, x, y, z, g, esc=3.4): z_ = E.z; z_.raiz.scale = (esc,) * 3; z_.en(x, y, z + .10 * math.sin(t * 3), g); z_.pose(ala=20 + 30 * math.sin(t * 9), cab=(4 * math.sin(t * 2.2), 0, 0)); return z_
-@plano('peces A', 'vivo', ('lago', 'diamante', 'cana', 'hilo'), 'zfs')
+@plano('peces A', 'vivo', ('lago', 'diamante', 'vara', 'hilo'), 'zp')
 def m(E, t, d):
     """Un vecino por los aires, colgado del anzuelo con el diamante en la mano; el pez globo, feliz, recoge."""
-    o = OFF['lago']; _pez(E, t, -3.7, o - .95, -.75, 8); k = t / d; c = E.caña; c.location = (-2.7, o + .0, .5); c.rotation_euler = (rad(-26 + 10 * math.sin(t * 9)), rad(-14), 0); bpy.context.view_layer.update(); pu = c.matrix_world @ Vector((0, 0, 2.7)); f = E.f; w = math.sin(t * 25); ph = me(.0, 1., su(k)); p = Vector((me(-1.2, -2.2, ph), o + me(1.25, .75, ph), 1.45 + .9 * math.sin(math.pi * (.35 + .5 * ph)))); f.raiz.location = p; f.raiz.rotation_euler = (rad(20 * w * .3), 0, rad(-20)); f.pose(cuerpo=52, braI=(120, 30 + 18 * w), antI=30, braD=(110, 10), antD=20, musI=(30 * w, 20), musD=(-30 * w, 20), cab=(-40, 0)); f.cara(susto=1, boca=1); h = E.mano(f); E.dia.location = h + Vector((.10, 0, .12)); E.dia.rotation_euler = (0, 0, 0); bpy.context.view_layer.update(); g = f.j['tor'].matrix_world @ Vector((-4 * Q, 0, -8 * Q)); tiende(E.hilo, [pu.lerp(g, i / 14) + Vector((0, 0, -.05 * math.sin(math.pi * i / 14))) for i in range(15)])
-    s = E.s; s.en(.4, o - 1.5, 0, 150); s.pose(braI=(60, 30), antI=50, braD=(150, 10), antD=10, cab=(-20, 0)); luz3(E, (-1, o, 0), 1., 1.4, h=2.2); q = su(k); E.mira((me(4.6, 4.1, q), o + me(.7, .3, q), me(1.9, 2.0, q)), (-1.6, o + .05, me(1.75, 1.85, q)), 24, me(2, -2, q))
+    o = OFF['lago']; z = _pez(E, t, -1.9, o - .74, .02, 10, 2.9); k = su(t / d); w = math.sin(t * 25); a = 9 * math.sin(t * 5.2); y0 = o + .95; top = 4.0 + .10 * math.sin(t * 9)
+    bp, pu = Vector((-.95, o - .05, .85)), Vector((-.9, y0, top)); tiende(E.vara, [bp.lerp(pu, i / 10) + Vector((0, -.55 * math.sin(math.pi * (i / 10) ** 1.0) * .8, .45 * math.sin(math.pi * i / 10))) for i in range(11)])
+    f = E.p; pie = pu + Vector((0, .75 * math.sin(rad(a)), -.75)); f.raiz.location = pie; f.raiz.rotation_euler = (rad(180 + a), 0, rad(8)); f.pose(braI=(150 + 24 * w, 26), antI=14, braD=(118, 10), antD=10, musI=(4, 3), musD=(58 + 14 * w, 26), cab=(-10 + 4 * w, 10 * math.sin(t * 7))); f.cara(susto=1, boca=1); tiende(E.hilo, [pu.lerp(pie, i / 14) for i in range(15)]); h = E.mano(f); E.dia.location = h + Vector((.12, -.02, -.16)); E.dia.scale = (.8,) * 3
+    luz3(E, (-1, o, 0), 1., 1.4, h=2.2); q = k; E.mira((me(4.9, 4.4, q), o + me(.5, .1, q), me(1.9, 2.0, q)), (-1.2, o + .20, me(1.72, 1.78, q)), 24, me(2, -2, q))
 @plano('peces B', 'vivo', ('lago', 'diamante', 'hilo'), 'zs')
 def m(E, t, d):
     """Un diamante con un hilo; vas a cogerlo; detras, dos ojos en el agua. Tiron."""
@@ -80,11 +82,11 @@ def m(E, t, d):
     E.nevada(t, (x, o, 3.), (7, 7, 5), 4.); luz3(E, (x, o, 0), 1.2, 1.5, h=1.); q = su(t / d); E.mira((x + me(6.2, 5.6, q), o + me(-1.2, -.6, q), me(6.2, 5.6, q)), (x - .3, o + y, .5), 23, me(-3, 2, q))
 
 # ---------- 6. tu cuerda se mete en el mar ----------
-@plano('cuerda A', 'vivo', ('lago', 'soga'), 's')
+@plano('cuerda A', 'vivo', ('lago', 'soga', 'surcos'), 's')
 def m(E, t, d):
     """Boca abajo, clavando los dedos, te arrastran hacia el agua por una cuerda roja."""
-    o = OFF['lago']; tir = [en(t, a, a + .22) for a in (.0, .55, 1.1, 1.65)]; x = 2.6 - .75 * sum(tir); w = math.sin(t * 24); s = E.s; s.en(x - 1.0, o, .14, 0); s.pose(cuerpo=88, braI=(168, 22 + 5 * w), antI=-4, braD=(168, 22 - 5 * w), antD=-4, cab=(-66, 4 * w), musI=(-6 + 16 * w, 10), musD=(-6 - 16 * w, 10)); s.raiz.location.z = -.40; s.cara(susto=1, boca=1); a = Vector((x - 1.15, o, .28)); g = Vector((-11, o + .6, .2 + .15 * w)); tiende(E.soga, [a.lerp(g, i / 22) + Vector((0, 0, .03 * math.sin(i * 1.3 + t * 40) * math.sin(math.pi * i / 22))) for i in range(23)]); E.nube_de((t * 1.8) % .55 + .05, (x - 1.2, o, .1), .6, .5)
-    luz3(E, (x, o, 0), 1.1, 1., h=.5); q = su(t / d); E.mira((me(5.2, 4.3, q), o + me(1.0, .5, q), me(1.5, 1.3, q)), (me(1.0, .2, q), o + .05, me(.42, .40, q)), 21, me(-4, 2, q))
+    o = OFF['lago']; tir = [en(t, a, a + .22) for a in (.0, .55, 1.1, 1.65)]; x = 2.6 - .75 * sum(tir); w = math.sin(t * 24); s = E.s; s.en(x - 1.0, o, .14, 0); s.pose(cuerpo=88, braI=(168, 22 + 5 * w), antI=-4, braD=(168, 22 - 5 * w), antD=-4, cab=(-66, 4 * w), musI=(-6 + 16 * w, 10), musD=(-6 - 16 * w, 10)); s.raiz.location.z = -.40; s.cara(susto=1, boca=1); E.sur.location = (x + .55, o, 0); E.sur.scale = (4.2 - x, 1, 1); a = Vector((x - 1.0, o, .34)); g = Vector((-11, o + .6, .2 + .15 * w)); tiende(E.soga, [a.lerp(g, i / 22) + Vector((0, 0, .03 * math.sin(i * 1.3 + t * 40) * math.sin(math.pi * i / 22))) for i in range(23)]); E.nube_de((t * 1.8) % .55 + .05, (x - 1.2, o, .1), .6, .5)
+    luz3(E, (x, o, 0), 1.1, 1., h=.5); q = su(t / d); E.mira((x + me(2.9, 2.5, q), o + me(2.9, 2.5, q), me(1.55, 1.4, q)), (x - .75, o - .02, me(.55, .5, q)), 20, me(-4, 2, q))
 
 # ---------- 7. cada estornudo hace otro tu ----------
 @plano('estornudo A', 'vivo', ('aldea',), ['s'] + ['c%d' % k for k in range(11)])
@@ -93,7 +95,7 @@ def m(E, t, d):
     for i, q in enumerate([E.s] + E.cl):
         if i >= n: q.en(0, 0, -60); continue
         nu = (1, 3, 7, 12)[(n > 1) + (n > 3) + (n > 7) - 1] if n > 1 else 0; e = sal(u / .16) if i >= nu and n > 1 else 1.; x, y = L[i]; x, y = x * e, y * e; z = 1.1 * math.sin(math.pi * min(1, u / .30)) * (i >= nu and n > 1); q.en(x, y, z, 0); q.raiz.scale = (max(.05, e),) * 3; q.pose(tor=(-16 * g + 34 * k, 0), cab=(-22 * g + 26 * k, 0), braI=(20 + 20 * g - 40 * k, 30), antI=50, braD=(20 + 20 * g - 40 * k, 30), antD=50); q.cara(parp=1. if g > .3 or k > .35 else 0., boca=max(g * .7, k), susto=.6 * (g < .2 and k < .3))
-    E.nube_de(u, (.55, 0, 1.62), .5, 1.2) if u < 1 else None; luz3(E, (0, 0, 0), 1.15, 1.2, h=1.5); q = su(t / d); E.mira((me(3.7, 5.2, q), me(.5, .2, q), me(1.6, 2.1, q)), (me(0, -.6, q), .0, me(1.62, 1.55, q)), 24, me(-2, 1, q))
+    E.nube_de(u + .05, (.75, 0, .95), .32, .5) if u < 1 else None; luz3(E, (0, 0, 0), 1.15, 1.2, h=1.5); q = su(t / d); E.mira((me(3.7, 5.2, q), me(.5, .2, q), me(1.6, 2.1, q)), (me(0, -.6, q), .0, me(1.62, 1.55, q)), 24, me(-2, 1, q))
 
 # ---------- 8. todo lo tuyo lo llevas en la cabeza ----------
 @plano('cabeza A', 'vivo', ('pueblo', 'torre', 'florc'), 'psg')

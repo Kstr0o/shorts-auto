@@ -50,7 +50,7 @@ def tubo(nombre, n, px, m):
     c = fx.Cadena.__new__(fx.Cadena); c.n, c.px = n, px; c.m = m; c.o = mc.objeto(nombre, np.zeros((n * 16, 3)), np.zeros((n * 16, 2)), [0] * (n * 4), [m]); return c
 def tiende(c, P):
     """Coloca la cuerda por los puntos P (n+1)."""
-    P = np.asarray(P, float); D = np.diff(P, axis=0); D /= np.linalg.norm(D, axis=1)[:, None] + 1e-9; u = np.cross(D, (0, 0, 1.)); u /= np.linalg.norm(u, axis=1)[:, None] + 1e-9; v = np.cross(D, u); h = c.px / 2; C = [(-1, -1), (1, -1), (1, 1), (-1, 1)]; V = []
+    P = np.asarray(P, float); D = np.diff(P, axis=0); D /= np.linalg.norm(D, axis=1)[:, None] + 1e-9; u = np.cross(D, (0, 0, 1.)); u[np.linalg.norm(u, axis=1) < .02] = (0, 1., 0); u /= np.linalg.norm(u, axis=1)[:, None]; v = np.cross(D, u); h = c.px / 2; C = [(-1, -1), (1, -1), (1, 1), (-1, 1)]; V = []
     for k in range(c.n):
         for q in range(4):
             a, b = C[q], C[(q + 1) % 4]; V += [P[k] + h * (a[0] * u[k] + a[1] * v[k]), P[k] + h * (b[0] * u[k] + b[1] * v[k]), P[k + 1] + h * (b[0] * u[k] + b[1] * v[k]), P[k + 1] + h * (a[0] * u[k] + a[1] * v[k])]
@@ -88,23 +88,21 @@ class Banco(Escenario):
         v = grupo('nieve', (0, OFF['nieve'], 0)); M.malla('nievem', padre=v)
         sitio('lava', 'oak', [(3 - 14, -12, 7, 6, 4, 'white_concrete', 'oak_log', 'brick')], ('poppy', 'dandelion'), lambda x, y: y > 9 or y < -9 or x < -14, arboles=30)
         # ---------- piezas ----------
-        pi = lambda: r.choice(('cobblestone', 'cobblestone', 'mossy_cobblestone', 'stone_bricks')); M = mc.Mundo()      # el pozo: 3 x 3 por fuera, hueco de 1
-        for x in range(-1, 2):
-            for y in range(-1, 2):
-                if max(abs(x), abs(y)) == 1: [M.pon(x, y, z, pi()) for z in (-1, 0)]
-        v = grupo('pozo'); M.malla('pozom', padre=v, filtro=None).location = (-.5, -.5, 0); E.hueco = cajas('pozoh', [(0, 0, .02, 1.02, 1.02, .05)], [li('negro', (6, 8, 20), .9)]); E.hueco.parent = v
-        al = seres.Aldeano; E.s = bichos.Jugador(); E.a = al('abuelo', 'cleric'); E.b = al('abuela', 'shepherd', sombrero=False); E.m = al('madre', 'shepherd', sombrero=False); E.f, E.p, E.v, E.e = al('fa', 'farmer'), al('pa', 'butcher'), al('li', 'librarian'), al('he', 'armorer'); E.z = Puf(); E.g = Gallina('gal')
+        v = grupo('pozo'); tabla('pozom', [(x, y, z, 1. if not x else .5, 1. if not y else .5, .5, (x * 4 + y * 8 + z * 2) % 3 > 1.2) for x in (-.75, 0, .75) for y in (-.75, 0, .75) for z in (.25, .75) if x or y] + [(x, y, 1.06, 1.16 if not x else .58, 1.16 if not y else .58, .12, 2) for x in (-.80, 0, .80) for y in (-.80, 0, .80) if x or y], [la('cobblestone'), la('mossy_cobblestone'), la('stone_bricks')]).parent = v; E.hueco = cajas('pozoh', [(0, 0, .02, 1.02, 1.02, .05)], [li('negro', (6, 8, 20), .9)]); E.hueco.parent = v
+        al = seres.Aldeano; E.s = bichos.Jugador(); E.a = al('abuelo', 'cleric'); E.b = al('abuela', 'shepherd', sombrero=False); E.m = al('madre'); E.f, E.p, E.v, E.e = al('fa', 'farmer'), al('pa', 'butcher'), al('li', 'librarian'), al('he', 'armorer'); E.z = Puf(); E.g = Gallina('gal')
         E.cl = [bichos.Jugador('clon%d' % k) for k in range(11)]; E.nina = bichos.Jugador('nina', 'entity/player/wide/alex')
         E.gente = dict(s=E.s, a=E.a, b=E.b, m=E.m, f=E.f, p=E.p, v=E.v, e=E.e, z=E.z, g=E.g, n=E.nina, **{'c%d' % k: q for k, q in enumerate(E.cl)})
         # barba blanca y cejas; mono y delantal de la madre
         bl = li('canas', (240, 240, 244), .95); cb = E.a.j['cab']; cajas('barba', [(4.3 * Q, y * Q, z * Q, 1.2 * Q, 1.5 * Q, 1.5 * Q) for y in (-3, -1.5, 0, 1.5, 3) for z in (.2, -1.2, -2.6, -4.)[:4 if abs(y) < 2 else 3]] + [(0, 0, 8.3 * Q, 0, 0, 0)], [bl]).parent = cb
         cajas('canasb', [(-4.2 * Q, 0, 5 * Q, 1.2 * Q, 8.6 * Q, 6 * Q)] + [(0, s * 4.3 * Q, 5.4 * Q, 7.6 * Q, 1. * Q, 5 * Q) for s in (-1, 1)], [bl]).parent = cb; cajas('canasc', [(-.6 * Q, 0, 8.6 * Q, 7.8 * Q, 8.6 * Q, 1.6 * Q), (-3.4 * Q, 0, 10.6 * Q, 4 * Q, 4 * Q, 3.6 * Q)], [bl]).parent = E.b.j['cab']
         pe = li('pelom', (150, 46, 24), .9); cm = E.m.j['cab']; cajas('melenam', [(-.4 * Q, 0, 9. * Q, 8.8 * Q, 9. * Q, 2.4 * Q), (-4.4 * Q, 0, 3 * Q, 1.6 * Q, 9. * Q, 11 * Q)] + [(-1.2 * Q, s * 4.6 * Q, 3.4 * Q, 6.6 * Q, 1.3 * Q, 10 * Q) for s in (-1, 1)] + [(0, 0, 11.6 * Q, 4.4 * Q, 4.4 * Q, 3. * Q)], [pe]).parent = cm
-        E.del_ = cajas('vestido', [(0, 0, -4.2 * Q, 7.4 * Q, 9.6 * Q, 17 * Q), (3.9 * Q, 0, -4 * Q, .5 * Q, 6.4 * Q, 15 * Q)], [li('rojov', (214, 30, 54), .9), li('blancov', (250, 246, 236), .9)], [0, 1]); E.del_.parent = E.m.j['tor']; E.del_.location.z = 0
+        E.del_ = cajas('vestido', [(0, 0, -4.2 * Q, 7.4 * Q, 9.6 * Q, 17 * Q), (3.9 * Q, 0, -4 * Q, .5 * Q, 6.4 * Q, 15 * Q)], [li('rojov', (214, 30, 54), .9), li('blancov', (250, 246, 236), .9)], [0, 1]); E.del_.parent = E.m.j['tor']; E.del_.location.z = 0; rj = bpy.data.materials['rojov']; [cajas('manga' + n, [(0, 0, -2 * Q, 4.7 * Q, 4.7 * Q, 8.6 * Q)], [rj]).__setattr__('parent', E.m.j['bra' + n]) for n in 'ID']
         # jarron roto, tazon, diamante, hilo, cana, palillos
         az = li('jarro', (40, 110, 230), .4); v = grupo('jarron'); E.jr = [cajas('jar%d' % k, [(0, s * .13, .16, .30, .22, .32), (0, s * .10, .38, .18, .14, .14)], [az]) for k, s in enumerate((-1, 1))]; [setattr(o, 'parent', v) for o in E.jr]
         v = grupo('taza'); cajas('tazam', [(0, 0, 0, .34, .34, .16), (0, 0, .09, .26, .26, .03)], [li('madera', (150, 92, 44), .8), li('sopa', (240, 120, 30), .4, .4)], [0, 1]).parent = v
         E.dia = grupo('diamante'); item('diam', 'item/diamond', E.dia, .8, (8, 8), 0, .5).rotation_euler.z = rad(90); E.caña = grupo('cana'); cajas('canam', [(0, 0, .9 + .0, .09, .09, 2.2), (0, 0, 2.3, .06, .06, .9)], [li('canac', (120, 76, 36), .8)]).parent = E.caña
+        cz = E.z.j['cab']; tabla('pufs', [(0, 0, 4.6 * Q, 12 * Q, 12 * Q, 1. * Q, 0), (0, 0, 6.2 * Q, 7 * Q, 7 * Q, 2.6 * Q, 0), (0, 0, 5.4 * Q, 7.3 * Q, 7.3 * Q, .9 * Q, 1)], [la('hay_block_side'), la('red_wool')]).parent = cz
+        E.vara = tubo('vara', 10, .085, li('varac', (122, 78, 38), .8)); G['vara'] = E.vara.o; E.sur = grupo('surcos'); cajas('surm', [(.5, s_ * .46, .012, 1., .17, .02) for s_ in (-1, 1)], [la('dirt')]).parent = E.sur
         E.hilo = tubo('hilo', 14, .035, li('hiloc', (250, 250, 250), .6, .6)); G['hilo'] = E.hilo.o; E.soga = tubo('soga', 22, .17, li('sogac', (236, 24, 40), .8, .12)); G['soga'] = E.soga.o; E.soga2 = tubo('soga2', 10, .10, li('sogac2', (250, 200, 30), .8, .1)); G['soga2'] = E.soga2.o
         # la ola de lava: columnas de bloques con cresta que vuela hacia +x
         E.lav = Anim('block/lava_still', .1, 1.25); C = []
@@ -126,7 +124,7 @@ class Banco(Escenario):
     def base(E, amb, ver=(), gente=()):
         super().base(amb, ver, gente)
         for k, q in E.gente.items(): q.raiz.scale = E.esc0[k]; q.cad.scale = (1, 1, 1)
-        for n in ('diamante', 'cana', 'taza', 'jarron', 'florc', 'torre'): o = E.grupos[n]; o.rotation_euler = (0, 0, 0); o.scale = (1, 1, 1); o.location = (0, 0, -60)
+        for n in ('diamante', 'cana', 'taza', 'jarron', 'florc', 'torre', 'surcos'): o = E.grupos[n]; o.rotation_euler = (0, 0, 0); o.scale = (1, 1, 1); o.location = (0, 0, -60)
     def mano(E, s, n='D'): bpy.context.view_layer.update(); return (s.manoD if n == 'D' else s.manoI).matrix_world.translation.copy()
     def nube_de(E, t, c, e=1., v=1.): E.pol.P = E.pP * e + np.array(c); E.pol.t = E.pt * e; E.pol.V = E.pV * v; E.pol.en(E.cam, t)
     def salpica(E, t, c, e=1.): E.gota.P = E.gP * e + np.array(c); E.gota.en(t)
