@@ -1,0 +1,51 @@
+{
+ "titulo": "Gancho nuevo de perros contra gatos: solo lo que se graba de nuevo, con versiones para elegir",
+ "frases": [
+  [
+   "narrador",
+   "Has dicho paseo... delante de mil perros."
+  ],
+  [
+   "narrador",
+   "Y mil gatos."
+  ],
+  [
+   "narrador",
+   "Nunca digas paseo delante de mil perros."
+  ],
+  [
+   "narrador",
+   "Y delante de mil gatos."
+  ],
+  [
+   "narrador",
+   "Y justo cuando se duerme..."
+  ],
+  [
+   "perro",
+   "¡Paseo! ¡Paseo! ¡Paseo!"
+  ],
+  [
+   "perro",
+   "¡Paseo, paseo, paseo, paseo!"
+  ],
+  [
+   "gato",
+   "Ve tú."
+  ],
+  [
+   "gato",
+   "Ve tú. Y tráeme algo."
+  ]
+ ],
+ "gritos": {
+  "perro": [
+   "¿Mmm? ¿Paseo?",
+   "¡Paseooooo! ¡Guau, guau, guau!"
+  ]
+ },
+ "voces": {
+  "perro": "guion_perro_101",
+  "gato": "guion_gato_100"
+ }
+}

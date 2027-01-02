@@ -11,11 +11,13 @@ permissions:
 jobs:
   lee:
     runs-on: ubuntu-latest
-    outputs: {quien: '${{ steps.p.outputs.quien }}'}
+    outputs: {quien: '${{ steps.p.outputs.quien }}', caso: '${{ steps.p.outputs.caso }}'}
     steps:
       - uses: actions/checkout@v4
       - id: p
-        run: echo "quien=$(jq -c '[.frases[][0]] | unique' mil/$(jq -r .guion mil/voces.json).json)" >> "$GITHUB_OUTPUT"
+        run: |
+          echo "quien=$(jq -c '[.frases[][0]] | unique' mil/$(jq -r .guion mil/voces.json).json)" >> "$GITHUB_OUTPUT"
+          echo "caso=$(jq -r '.guion | split("/")[0]' mil/voces.json)" >> "$GITHUB_OUTPUT"
 
   voz:
     needs: lee
@@ -39,7 +41,7 @@ jobs:
         with: {name: 'v-${{ matrix.quien }}-${{ matrix.tanda }}', path: nuevas, retention-days: 3, if-no-files-found: ignore}
 
   guarda:       # un solo commit: con git pull en cada maquina tardaba diez minutos, por la historia del repo
-    needs: voz
+    needs: [lee, voz]
     if: ${{ !cancelled() }}       # si falla una maquina, se guardan las tomas de las demas
     runs-on: ubuntu-latest
     steps:
@@ -49,5 +51,5 @@ jobs:
         with: {pattern: v-*, path: nuevas, merge-multiple: true}
       - run: |
           git config user.name bot && git config user.email bot@users.noreply.github.com
-          D=mil/$(jq -r '.guion | split("/")[0]' mil/voces.json)/voz; mkdir -p $D && cp nuevas/* $D/ && rm -r nuevas
-          git add mil && git commit -qm "Mil contra mil: voces [skip ci]" && git push -q
+          D=mil/${{ needs.lee.outputs.caso }}/voz; mkdir -p $D && cp nuevas/* $D/ && rm -r nuevas
+          git add mil && git commit -qm "Mil contra mil: voces [skip ci]" && (git push -q || (git pull -q --rebase origin ${{ github.ref_name }} && git push -q))

@@ -1,0 +1,46 @@
+{
+ "titulo": "Gancho nuevo de ninos contra Reyes: solo lo que se graba de nuevo, con versiones para elegir",
+ "frases": [
+  [
+   "narrador",
+   "No grites. Hay mil niños durmiendo."
+  ],
+  [
+   "narrador",
+   "Si grita, despierta a mil niños."
+  ],
+  [
+   "narrador",
+   "Ronda final: la carta."
+  ],
+  [
+   "narrador",
+   "Y esta noche, si pisas un juguete..."
+  ],
+  [
+   "narrador",
+   "Ronda uno: no hacer ruido."
+  ],
+  [
+   "rey",
+   "¡Ay! ¡Ay! ¡Ay, mi pie!"
+  ],
+  [
+   "rey",
+   "Uf. Por los pelos."
+  ],
+  [
+   "rey",
+   "¡Disimulad!"
+  ]
+ ],
+ "gritos": {
+  "rey": [
+   "¡Aaaaaaaaaay! ¡Aaaaay!",
+   "¡Mmmmmmmmm! ¡Mmmmmm!"
+  ]
+ },
+ "voces": {
+  "rey": "guion_rey_201"
+ }
+}
