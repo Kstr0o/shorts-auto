@@ -15,7 +15,7 @@ def tarareo(p, a, db=-15, oct=0, pan=0., n=99):
         x = sum(g * np.sin(k * w + k) for k, g in ((1, 1.), (2, .42), (3, .16), (4, .05))) + .02 * rng.standard_normal(m); e = np.clip(u / .09, 0, 1) * np.clip((L + .10 - u) / .14, 0, 1); x = filtro(np.stack([x * e] * 2, 1).astype(np.float32), 1100); x /= abs(x).max() + 1e-6
         if P[p][0] + t < TOT: pon(P[p][0] + t, x, db, pan); pon(P[p][0] + t + .19, x, db - 11, -pan + .25); pon(P[p][0] + t + .37, x, db - 17, pan - .25)
         t += L
-TONO, PUL = 391.995, .34                                                      # sol y pulso de Ghost Story (sol menor, ~89)
+TONO, PUL = 391.995, .337                                                     # sol y pulso de Ghost Story (sol menor, ~89)
 MEL = [(0, 2), (3, 1), (7, 2), (5, 1), (3, 2), (2, 1), (0, 3), (-2, 2), (2, 1), (5, 2), (3, 1), (2, 3)]
 
 # ---- la norma ----
@@ -93,5 +93,5 @@ def seguida(s0, L, baja=-7):
     """Una sola cancion de principio a fin, sin cortes: entera fuera de los tramos L y mas bajita dentro."""
     x = lee(A.musica, s0, TOT); t = np.arange(len(x)) / SR; e = np.where(np.any([(t >= a) & (t < b) for a, b in L], 0), baja, 0.); w = np.hanning(int(.5 * SR)); e = np.convolve(np.pad(e, len(w), 'edge'), w / w.sum(), 'same')[len(w):-len(w)]; pon(0, x * 10 ** (e / 20)[:, None], 0, bus=MU)
 fin = lambda p: P[p][0] + d[p]
-seguida(0, [(P['p18'][0], fin('p18')), (P['p22'][0], fin('p24')), (P['p27'][0], fin('p28')), (P['p33'][0], fin('p35')), (P['p47'][0] + .22, P['p48'][0]), (P['p52'][0], P['p57'][0])])
+seguida(5.97, [(P['p18'][0], fin('p18')), (P['p22'][0], fin('p24')), (P['p27'][0], fin('p28')), (P['p33'][0], fin('p35')), (P['p47'][0] + .22, P['p48'][0]), (P['p52'][0], P['p57'][0])])
 FIN = P['p57'][0]

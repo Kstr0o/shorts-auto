@@ -58,7 +58,10 @@ class Palabra(olvido.Olvido):
     def sobre(E, s, dz=.3, act=True):
         if act: bpy.context.view_layer.update()
         h = s.j['cab'].matrix_world @ Vector((0, 0, 8 * Q)); return Vector((h.x, h.y, h.z + dz))
-    def cuenta(E, k, s, n=1, e=.9, dz=.38, pop=0., act=True): E.encara((E.uno if n else E.cero)[k], E.sobre(s, dz, act), e * (1 + .35 * pop))
+    def cuenta(E, k, s, n=1, e=.9, dz=.38, pop=0., act=True):
+        """El 1 (o el 0) encima de la cabeza de s; el otro se esconde."""
+        for v in (E.cero if n else E.uno)[k:k + 1]: v.location = (0, 0, -60)
+        E.encara((E.uno if n else E.cero)[k], E.sobre(s, dz, act), e * (1 + .35 * pop))
     def dice(E, t, s, k=1., dx=.0, dy=.55, dz=.42, e=1.):
         """El bocadillo con la palabra t, al lado de la cabeza de s. k: cuanto ha salido."""
         p = E.sobre(s, dz); E.encara(E.bo[t], p + Vector((dx, dy, 0)), e * max(.001, k))

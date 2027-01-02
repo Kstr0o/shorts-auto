@@ -38,5 +38,5 @@ ev('p22', .1, 'horse_breathe1', -6, 1.5, 0, .5); soplo('p22', .1, .5, 300, 1700,
 def seguida(s0, L, baja=-7):
     """Una sola cancion de principio a fin, sin cortes: entera en los tramos L y mas bajita en el resto."""
     x = lee(A.musica, s0, TOT); t = np.arange(len(x)) / SR; e = np.where(np.any([(t >= a) & (t < b) for a, b in L], 0), 0., baja); w = np.hanning(int(.24 * SR)); e = np.convolve(np.pad(e, len(w), 'edge'), w / w.sum(), 'same')[len(w):-len(w)]; pon(0, x * 10 ** (e / 20)[:, None], 0, bus=MU)
-seguida(0, [(0, P['p04'][0] + .4), (P['p06'][0], P['p10'][0]), (P['p11'][0], P['p13'][0]), (P['p20'][0], TOT)])
+seguida(160.35, [(0, P['p04'][0] + .4), (P['p06'][0], P['p10'][0]), (P['p11'][0], P['p13'][0]), (P['p20'][0], TOT)])
 FIN = P['p22'][0]

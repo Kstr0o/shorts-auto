@@ -43,5 +43,5 @@ trote('p24', 7); ev('p24', .05, 'pig_say1', -4, .95, .2, .5)
 def seguida(s0, L, baja=-7):
     """Una sola cancion de principio a fin, sin cortes: entera en los tramos L y mas bajita en el resto."""
     x = lee(A.musica, s0, TOT); t = np.arange(len(x)) / SR; e = np.where(np.any([(t >= a) & (t < b) for a, b in L], 0), 0., baja); w = np.hanning(int(.24 * SR)); e = np.convolve(np.pad(e, len(w), 'edge'), w / w.sum(), 'same')[len(w):-len(w)]; pon(0, x * 10 ** (e / 20)[:, None], 0, bus=MU)
-seguida(0, [(0, P['p12'][0]), (P['p17'][0], P['p19'][0]), (P['p22'][0], TOT)])
+seguida(18.58, [(0, P['p12'][0]), (P['p17'][0], P['p19'][0]), (P['p22'][0], TOT)])
 FIN = P['p24'][0]
