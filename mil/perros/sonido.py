@@ -1,17 +1,16 @@
 # Musica y efectos de los perros contra los gatos. Deja voz/mezcla.flac
 import os, sys; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); from sintes import *; from sintes import _
 PE, GA, PE_a, GA_a, PE_f, GA_f = gritos('perro', 0), gritos('gato', 0), gritos('perro', 1), gritos('gato', 1), gritos('perro', 2), gritos('gato', 2); P8 = NEG/2
-def sorbo(d=.36, a=260, b=820): t = ej(d)/d; x = np.sin(2*np.pi*np.cumsum(a + (b - a)*t**1.6)/R)*(.55 + .45*np.sin(2*np.pi*31*t*d))*.35 + fil(ruido(d), 500, 3800)*(.5 + .5*np.sin(2*np.pi*31*t*d))*.45; return x*np.sin(np.pi*np.minimum(1, t))**.7*.8       # lenguetazo
 def rasga(d=.22): t = ej(d)/d; return fil(ruido(d), 700, 5200)*(.35 + .65*(rng.random(len(t)//90 + 1).repeat(90)[:len(t)] > .45))*np.sin(np.pi*t)**.6*.6       # carton que se rompe
 def patitas(a, b, n, db): [pon(u, golpe(rng.uniform(300, 520), .04, 90, .9, 4200), db, rng.uniform(-.8, .8)) for u in np.arange(a, b, 1/n)]
 def triste(m, d): t = ej(d); return borde(fil(sum(np.sin(2*np.pi*nota(m)*h*t + .9*np.sin(2*np.pi*5.5*t))/h for h in range(1, 7)), 200, 4200)*.20, .10, .10)       # violin
-# 1. el lenguetazo
-sec(0, A('p03'), P8, [(lambda: timbal(66), [X, _, _, X, X, _, X, _], -9, 0), (lambda: timbal(92), [_, X, _, _, _, X, _, X], -13, .3), (palma, [_, _, X, _], -14, -.3), (lambda m: metal(m, P8*1.8), [45, _, _, 45, 48, _, 47, _], -17, -.3), (lambda m: marimba(m, .3), [69, _, 69, 72, _, 72, 71, _], -18, .3)])
-pon(0, masa(PE, Z('p01')+.1, 60, .004, .3, (.85, 1.2)), -8, -.2); pon(0, masa(GA, Z('p01')+.1, 60, .004, .3, (.9, 1.2)), -8, .2); pon(0, golpe(58, .7, 6, .8, 2500), -6); pon(0, sorbo(.30, 420, 760), -5); [pon((k - .62)/1.55, sorbo(), -5, 0) for k in range(1, 4) if (k - .62)/1.55 < A('p03') - .2]; pon(A('p02') - .02, aire(.24, 700, 6000, .6), -10)
-# 2. saludar
-a, b, c, d, e = [A(p) for p in ('p03', 'p04', 'p05', 'p06', 'p07')]
-pon(a - .05, aire(.3, 300, 4000), -11); pon(a + .02, np.concatenate([campana(88, .35), campana(84, .8)]), -12); pon(a + .1, golpe(95, .3, 12, .8, 1500), -9, -.2); [pon(a + .25 + .09*k, campana(m, .2), -20, .3) for k, m in enumerate((103, 100, 105, 101))]; sec(a + .1, b, P8, [(lambda m: pizz(m, .4), [60, _, 67, _, 64, _, 67, _], -12, 0), (lambda m: marimba(m, .4), [84, _, 88, _, 91, 88, _, 84], -16, .2)])
-pon(b - .10, masa(PE, c - b + .12, 90, .02, .05, (.8, 1.25)), -10); [pon(b + .1 + .052*k, golpe(rng.uniform(65, 130), .12, 30, .7, 1800), -10, rng.uniform(-.8, .8)) for k in range(int((c - b - .2)/.052))]; sec(b, c, P8, [(lambda: timbal(70), [X, X, _, X], -10, 0), (lambda m: metal(m, P8*.9), [52, _, 55, 57], -16, .2)]); [pon(u, sorbo(.28), -11, .2) for u in (b + .9, b + 1.5)]
+# 1. has dicho paseo
+GU = lee('gancho_perro_g1_20'); a, b, c, d, e = [A(p) for p in ('p02', 'p03', 'p04', 'p05', 'p06')]
+def ladea(t, m): pon(t, tono(goma(.13, m), 1.3), -9); [pon(t + .004*k, crujido(.06), -17, rng.uniform(-.9, .9)) for k in range(14)]; pon(t, pizz(m//12, .3), -13, 0, 'musica')       # mil cuellos a la vez
+pon(0, golpe(62, .5, 8, .7, 2000), -8); pon(0, campana(91, .5), -17); ladea(.34, 560); ladea(I(1) + .04, 700); pon(a - .05, aire(.30, 400, 5000), -12); pon(a, cuerdas((52, 53, 58), b - a + .05, 1700), -16, 0, 'musica'); [pon(a + .05 + .1*k, golpe(70, .10, 30, .5, 900), -16 + 1.2*k) for k in range(int((b - a)/.1))]
+for k, u in enumerate([W(2, n) for n in (0, 1, 2)]): pon(u, golpe(64 - 6*k, .5, 9, .8, 2200), -7 + 1.5*k); pon(u - .06, aire(.18, 500, 5000), -13)
+pon(b, masa(PE + PE_f, c - b + .10, 90, .01, .05, (.85, 1.25)), -14); [pon(u, golpe(rng.uniform(60, 120), .12, 30, .7, 1800), -11, rng.uniform(-.8, .8)) for u in np.arange(b, c, .045)]; sec(b, c, P8, [(lambda: timbal(66), [X, X, _, X], -9, 0), (lambda m: metal(m, P8*.9), [52, _, 55, 57], -15, .2)])
+pon(c - .02, golpe(48, .8, 6, .8, 2200), -4); pon(c, GU, -9); pon(c, masa(PE_f, d - c + .05, 90, .01, .05, (.85, 1.3)), -7); [pon(u, golpe(rng.uniform(60, 120), .12, 30, .7, 1800), -11, rng.uniform(-.8, .8)) for u in np.arange(c, d, .05)]; c, d, e = d, e, A('p07')
 pon(c + .02, campana(84, .8), -18); [pon(u, grillo(), -17, .5*(-1)**k) for k, u in enumerate(np.arange(c + .05, I(4) - .1, .3))]; [pon(c + .12 + .5*k, fil(golpe(900 - 180*(k % 2), .05, 70, .5, 4000), 300), -15, -.3) for k in range(4) if c + .5*k < d - .3]; pon(F(4) + .04, np.concatenate([borde(metal(m, .16), .01, .05) for m in (52, 51)]), -13, 0, 'musica')
 confeti(d - .02); triunfo(d, -3); pon(d, masa(PE_f, e - d + .15, 60, .02, .3, (.85, 1.2)), -11)
 # 3. la caja
@@ -32,6 +31,6 @@ sec(a, b, P8, [(lambda: timbal(58), [X, _, X, _], -10, 0), (lambda m: metal(m, P
 pon(b, pop(620, .1), -11); pon(F(15) + .04, borde(metal(45, .35), .01, .1), -11, 0, 'musica'); pon(F(15) + .10, masa(PE_f, max(.3, c - F(15) - .05), 25, .02, .15, (.9, 1.2)), -14, -.3); sec(b + .05, I(15) - .05, NEG, [(lambda m: marimba(m, .6), [84, 88], -15, 0)])
 confeti(c - .02); triunfo(c, 3); [pon(u, goma(.24, 300 + 60*(k % 2)), -12, .4*(-1)**k) for k, u in enumerate(np.arange(c + .1, d - .15, .26))]; pon(c, masa(PE_f + GA_f, d - c + .1, 40, .02, .3, (.9, 1.2)), -15)
 [pon(d + .03 + .16*k, campana(m, .7), -15, .2*(-1)**k) for k, m in enumerate((91, 88, 84, 88, 91, 86)) if d + .16*k < e]; pon(d + .5, pop(700, .06), -14, .4); pon(d + .56, pop(760, .06), -14, -.4)
-# 6. otra vez la lengua: enlaza con el primer segundo
-q = FIN - .36; pon(q, tono(aire(.2, 700, 6000, .6), 1.), -10); pon(q + .02, sorbo(.33, 220, 420), -5); z = .30; pon(FIN - z, masa(PE, z, 50, .26, .004, (.85, 1.2)), -8, -.2); pon(FIN - z, masa(GA, z, 50, .26, .004, (.9, 1.2)), -8, .2)
+# 6. se duermen... y levantan la cabeza los mil: enlaza con el primer segundo
+q = A('p20'); pon(q, aire(.25, 200, 1500, .6), -14); pon(FIN - .25, campana(96, .25), -12); [pon(FIN - .24 + .008*k, pop(rng.uniform(380, 700), .05), -17, rng.uniform(-.9, .9)) for k in range(22)]
 mezcla()

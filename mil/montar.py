@@ -1,11 +1,12 @@
 # python mil/montar.py video_mudo.mp4 salida.mp4 [ancho]     color + espejo (los mayores, a la izquierda, como en el marcador) + marcador + subtitulos + mezcla de sonido
 import json, os, subprocess, sys; from PIL import Image, ImageDraw, ImageFont
-AQ = os.path.dirname(os.path.abspath(__file__)); CASO = os.environ.get('MIL') or open(AQ + '/caso.txt').read().strip(); DC = f'{AQ}/{CASO}'; V = DC + '/voz/'; sys.path.insert(0, DC); from montaje import marcador as MARCA; T = json.load(open(V + 'tiempos.json', encoding='utf-8')); B = json.load(open(V + 'planos.json')); ent, sal = sys.argv[1:3]; w = int(sys.argv[3]) if len(sys.argv) > 3 else 1080; h = w*16//9; k = w/1080
+AQ = os.path.dirname(os.path.abspath(__file__)); CASO = os.environ.get('MIL') or open(AQ + '/caso.txt').read().strip(); DC = f'{AQ}/{CASO}'; V = DC + '/voz/'; sys.path.insert(0, DC); import montaje; MARCA, GANCHO = montaje.marcador, getattr(montaje, 'GANCHO', {}); T = json.load(open(V + 'tiempos.json', encoding='utf-8')); B = json.load(open(V + 'planos.json')); ent, sal = sys.argv[1:3]; w = int(sys.argv[3]) if len(sys.argv) > 3 else 1080; h = w*16//9; k = w/1080
 FN = lambda n, s: ImageFont.truetype(f'{AQ}/../assets/fuentes/{n}.ttf', max(6, int(s*k))); AM, AZ = (255, 176, 10), (28, 98, 240); COL = dict(narrador=(255, 255, 255), pequeno=(255, 206, 40), mayor=(120, 200, 255), papa=(150, 240, 130), papanoel=(255, 112, 100), rey=(205, 165, 255), hombre=(120, 200, 255), mujer=(255, 160, 205), cachas=(255, 112, 100), vago=(120, 200, 255), madre=(255, 160, 205), abuela=(205, 165, 255), nieto=(255, 206, 40), paisano=(150, 240, 130), urbano=(120, 200, 255), vecina=(205, 165, 255), zombi=(150, 240, 130), fantasma=(200, 195, 255), suegra=(255, 160, 205), yerno=(120, 200, 255), hija=(255, 206, 40), soltero=(255, 190, 60), novia=(255, 160, 205), novio=(255, 160, 205), perro=(255, 190, 110), gato=(170, 200, 255), humano=(150, 240, 130), bebe=(255, 206, 40), nino=(255, 206, 40))
 MAR = MARCA(T, B); FIN = max(b for a, b in B.values())
 def trozos():       # de 1 a 3 palabras por rotulo
     S = []
     for q, f in enumerate(T):
+        if q in GANCHO: S.append((f['ini'] if S else 0, f['fin'] + .12, GANCHO[q], None)); continue
         P = f['texto'].split(); pal = f['pal']; G = [[]]
         for i, p in enumerate(P):
             if G[-1] and (len(G[-1]) == 3 or len(' '.join(P[j] for j in G[-1] + [i])) > 16 or P[G[-1][-1]][-1] in '.?!:' or P[G[-1][-1]][-1] == ','): G.append([])
@@ -20,10 +21,13 @@ def marcador(d, t):
     for s, x, c in ((izq, (x0 + m - 118*k)/2, 0), (der, (x1 + m + 118*k)/2, 0)): f = next(f for f in (FN('Baloo2-ExtraBold', q) for q in range(66, 30, -2)) if f.getlength(s) < 350*k); b = d.textbbox((0, 0), s, font=f); d.text((x - (b[0]+b[2])/2, (y0+y1)/2 - (b[1]+b[3])/2), s, font=f, fill='white')
     a = 126 if na != '2000' else 176; d.rounded_rectangle((m - a*k, y0 - 14*k, m + a*k, y1 + 14*k), 34*k, fill=(22, 24, 38))
     for s, x, e in ((na, m - (60 if na != '2000' else 62)*k, gol(ga)), (nb, m + (60 if na != '2000' else 118)*k, gol(gb)), ('-', m + (0 if na != '2000' else 66)*k, 0)): f = FN('Anton-Regular', (96 if s != '2000' else 84)*(1 + .9*e)); b = d.textbbox((0, 0), s, font=f); d.text((x - (b[0]+b[2])/2, (y0+y1)/2 - (b[1]+b[3])/2), s, font=f, fill=(255, 235, 90) if e or s == '-' else 'white')
+def letrero(d, L, e):       # las frases del gancho, en grande: una linea blanca y debajo la palabra clave en amarillo
+    for s, y, m, c in ((L[0], 1165, 120, 'white'), (L[1], 1335, 235, (255, 225, 40))): q = int(13*k); f = next(f for f in (FN('Anton-Regular', z*e) for z in range(m, 30, -4)) if f.getlength(s) < w*.90*e); x = d.textbbox((0, 0), s, font=f, stroke_width=q); d.text((w/2 - (x[0]+x[2])/2, y*k - (x[1]+x[3])/2), s, font=f, fill=c, stroke_width=q, stroke_fill=(10, 10, 18))
 def rotula(im, t):
     d = ImageDraw.Draw(im); marcador(d, t)
     for a, b, s, c in S:
-        if a <= t < b:
+        if a <= t < b and c is None: letrero(d, s, 1 + .10*max(0, 1 - (t-a)/.10) if a else 1)
+        elif a <= t < b:
             e = 1 + .14*max(0, 1 - (t-a)/.10) if a else 1; f = FN('Baloo2-ExtraBold', 116*e); q = int(12*k); x = d.textbbox((0, 0), s, font=f, stroke_width=q)
             if x[2]-x[0] > w*.93: f = FN('Baloo2-ExtraBold', 116*e*w*.93/(x[2]-x[0])); x = d.textbbox((0, 0), s, font=f, stroke_width=q)
             d.text((w/2 - (x[0]+x[2])/2, 1375*k - (x[1]+x[3])/2), s, font=f, fill=c, stroke_width=q, stroke_fill=(10, 10, 18))

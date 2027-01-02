@@ -1,11 +1,11 @@
 {
  "titulo": "1000 PERROS CONTRA 1000 GATOS",
  "frases": [
-  ["narrador", "Mil perros contra mil gatos."],
-  ["narrador", "¿De cuál eres tú?"],
-  ["narrador", "Ronda uno: saludar."],
-  ["perro", "¡Has vuelto! ¡Has vuelto!"],
-  ["gato", "Ah. ¿Te habías ido?"],
+  ["narrador", "Has dicho paseo..."],
+  ["narrador", "delante de mil perros."],
+  ["perro", "¡Paseo! ¡Paseo! ¡Paseo!"],
+  ["narrador", "Y mil gatos."],
+  ["gato", "Ve tú. Y tráeme algo."],
   ["narrador", "Uno a cero."],
   ["narrador", "Ronda dos: caber en una caja."],
   ["perro", "¿Qué caja?"],
@@ -18,7 +18,7 @@
   ["narrador", "Ronda extra: llega el bebé."],
   ["bebe", "¡Guau, guau!"],
   ["narrador", "Gana el bebé."],
-  ["narrador", "Y cuando se duerme..."]
+  ["narrador", "Y justo cuando se duerme..."]
  ],
  "gritos": {
   "perro": ["¡Guau, guau, guau! ¡Guau!", "¡Auuuuuuuu! ¡Auuuu!", "¡Bieeeen! ¡Guau, guau!"],
