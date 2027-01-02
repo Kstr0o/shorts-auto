@@ -5,4 +5,5 @@ SUELTA = {}       # frase -> otra toma
 VEL_F = {}       # frase -> otra velocidad
 FIJA = {}
 def marcador(T, B):       # (izquierda, derecha, tantos, tantos, color izquierda, color derecha, desde que segundo)
-    a, b, c, d, e, f = T[6]['ini'] + .18, T[11]['ini'] + .18, T[16]['ini'] + .18, B['p19'][0], T[19]['ini'] + .18, B['p22'][0]; M = ('SOLTEROS', 'PAREJAS'); K = ((240, 120, 10), (225, 40, 100)); A = ('TODOS', 'PERRO'); Q = ((110, 60, 200), (150, 80, 25)); return [(*M, '0', '0', *K, 0), (*M, '0', '1', *K, a), (*M, '1', '1', *K, b), (*M, '2', '1', *K, c), (*A, '0', '0', *Q, d), (*A, '0', '1', *Q, e), (*M, '0', '0', *K, f)]
+    a, b, c, d, e, f = T[5]['ini'] + .18, T[10]['ini'] + .18, T[15]['ini'] + .18, B['p19'][0], T[18]['ini'] + .18, B['p22'][0]; M = ('SOLTEROS', 'PAREJAS'); K = ((240, 120, 10), (225, 40, 100)); A = ('TODOS', 'PERRO'); Q = ((110, 60, 200), (150, 80, 25)); return [(*M, '0', '0', *K, 0), (*M, '0', '1', *K, a), (*M, '1', '1', *K, b), (*M, '2', '1', *K, c), (*A, '0', '0', *Q, d), (*A, '0', '1', *Q, e), (*M, '0', '0', *K, f)]
+GANCHO = {0: ('TÚ, PONIENDO LA FUNDA DEL', 'EDREDÓN'), 1: ('Y OTROS', 'MIL SOLTEROS')}       # frases del principio que salen en grande

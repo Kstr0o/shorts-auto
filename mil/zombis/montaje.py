@@ -5,4 +5,5 @@ SUELTA = {5: 'guion_fantasma_112', 8: 'guion_fantasma_112', 9: 'guion_zombi_012'
 VEL_F = {}       # frase -> otra velocidad
 FIJA = {}
 def marcador(T, B):       # (izquierda, derecha, tantos, tantos, color izquierda, color derecha, desde que segundo)
-    a, b, c, d, e, f = T[6]['ini'] + .18, T[10]['ini'] + .18, T[14]['ini'] + .18, B['p17'][0], T[17]['ini'] + .18, B['p20'][0]; M = ('ZOMBIS', 'FANTASMAS'); K = ((52, 150, 50), (112, 104, 225)); A = ('TODOS', 'TU MADRE'); Q = ((80, 70, 120), (225, 40, 100)); return [(*M, '0', '0', *K, 0), (*M, '0', '1', *K, a), (*M, '1', '1', *K, b), (*M, '1', '2', *K, c), (*A, '0', '0', *Q, d), (*A, '0', '1', *Q, e), (*M, '0', '0', *K, f)]
+    a, b, c, d, e, f = T[5]['ini'] + .18, T[9]['ini'] + .18, T[13]['ini'] + .18, B['p17'][0], T[16]['ini'] + .18, B['p20'][0]; M = ('ZOMBIS', 'FANTASMAS'); K = ((52, 150, 50), (112, 104, 225)); A = ('TODOS', 'TU MADRE'); Q = ((80, 70, 120), (225, 40, 100)); return [(*M, '0', '0', *K, 0), (*M, '0', '1', *K, a), (*M, '1', '1', *K, b), (*M, '1', '2', *K, c), (*A, '0', '0', *Q, d), (*A, '0', '1', *Q, e), (*M, '0', '0', *K, f)]
+GANCHO = {0: ('TÚ, EMPUJANDO UNA', 'PUERTA'), 1: ('CON MIL', 'ZOMBIS DETRÁS')}       # frases del principio que salen en grande

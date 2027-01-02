@@ -10,9 +10,11 @@ def aspira(d, tapado=()):       # motor de aspiradora; cuando la boquilla se peg
 def acordeon(m, d): t = ej(d); return borde(fil(sum(g*np.sign(np.sin(2*np.pi*nota(m)*h*t + .6*np.sin(2*np.pi*5*t))) for h, g in ((1, .5), (1.006, .5), (2, .25))), 120, 3000)*.30, .015, .05)
 def timbre(): return np.concatenate([campana(83, .42), campana(79, .9)])
 VALS = [(lambda m: pizz(m, .4), [45, 57, 57, 43, 55, 55], -12, 0), (lambda m: acordeon(m, NEG*.9), [69, 72, 76, 74, 71, 67], -21, .3)]
-# 1. la oreja
-sec(0, A('p03'), P8, [(lambda: timbal(66), [X, _, _, X, X, _, X, _], -9, 0), (lambda: timbal(92), [_, X, _, _, _, X, _, X], -13, .3), (palma, [_, _, X, _], -14, -.3), (lambda m: metal(m, P8*1.8), [45, _, _, 45, 48, _, 47, _], -17, -.3), (lambda m: acordeon(m, P8*.9), [69, _, 69, _, 72, _, 71, _], -21, .3)])
-pon(0, masa(SU, Z('p01')+.1, 70, .004, .3, (.9, 1.15)), -7, -.2); pon(0, masa(YE, Z('p01')+.1, 70, .004, .3, (.85, 1.1)), -7, .2); pon(0, golpe(58, .7, 6, .8, 2500), -6); [pon(u, goma(.30, 340 + 70*(k % 3)), -9, .2*(-1)**k) for k, u in enumerate(np.arange(.02, Z('p01') - .2, .34))]; pon(A('p02') - .02, aire(.24, 700, 6000, .6), -10); pon(A('p02') + .20, goma(.5, 260), -12)
+# 1. has engordado
+a, b, c = [A(p) for p in ('p02', 'p19', 'p03')]
+pon(0, golpe(62, .5, 9, .8, 2200), -7); pon(0, cuerdas((57, 58, 64), a + .05, 2400), -16, 0, 'musica'); pon(.10, borde(cae(.24, 1300, 380), .01, .04), -14); pon(.48, borde(cae(.16, 420, 1100), .01, .04), -15); [pon(u, pizz(45, .3), -11, 0, 'musica') for u in np.arange(0, a - .05, NEG)]
+pon(a, aire(.20, 500, 5000, .7), -11); sec(a + .05, b, P8, [(lambda m: pizz(m, .35), [57, _, 60, _, 64, _, 60, _], -13, 0)]); pon(F(1) + .01, campana(96, .5), -13, .2)
+pon(b, masa(SU_a, c - b + .05, 80, .01, .08, (.95, 1.3)), -4); pon(b, lee('gancho_suegra_g0_00')[:int((c - b + .02)*R)], -9); pon(b, golpe(48, .8, 6, .8, 2200), -4); pon(b, cuerdas((62, 63, 69), c - b, 4000), -11, 0, 'musica')
 # 2. las flores
 a, b, c, d, e = [A(p) for p in ('p03', 'p04', 'p05', 'p06', 'p07')]
 pon(a - .05, aire(.3, 300, 4000), -11); sec(a, b, P8, VALS)
@@ -36,6 +38,6 @@ pon(a, masa(SU_a + YE_a, 1.0, 50, .03, .6, (.85, 1.15)), -11); sec(a + .2, b, P8
 sec(b, c, NEG, [(lambda m: marimba(m, .8), [76, 79, 84, 79], -15, .2)]); pon(b + .03, campana(91, .6), -14); [pon(u, grillo(), -18, .5*(-1)**k) for k, u in enumerate(np.arange(F(14) + .05, c, .3))]
 pon(c, plaf(), -11); [pon(u, goma(.26, 210 + 20*k), -12, -.1) for k, u in enumerate(np.arange(c + .15, d - .2, .36))]; sec(c, d, P8, [(lambda m: acordeon(m, P8*.9), [72, _, 76, _, 79, _, 76, _], -19, .3), (lambda m: pizz(m, .4), [48, _, 55, _], -14, 0)])
 confeti(d - .02); triunfo(d); pon(d + .3, coro((65, 69, 72, 77), .7), -15, 0, 'musica'); pon(d, masa(SU_f + YE_f, e - d + .1, 50, .02, .3, (.9, 1.15)), -13)
-# 6. se va: enlaza con el primer segundo
-q = FIN - .40; pon(e + .02, golpe(70, .25, 14, .7, 1500), -10, -.3); pon(e + .30, borde(metal(45, .3), .01, .1), -15, 0, 'musica'); sec(e + .05, q, NEG, [(lambda m: pizz(m, .45), [57, 56], -13, 0)]); pon(q, tono(aire(.2, 700, 6000, .6), 1.), -9); pon(q + .05, goma(.34, 360), -7); z = .30; pon(FIN - z, masa(SU, z, 60, .26, .004, (.9, 1.15)), -7, -.2); pon(FIN - z, masa(YE, z, 60, .26, .004, (.85, 1.1)), -7, .2)
+# 6. se va la hija: enlaza con el primer segundo
+q = A('p20'); pon(e + .02, golpe(70, .25, 14, .7, 1500), -10, -.3); pon(e + .30, borde(metal(45, .3), .01, .1), -15, 0, 'musica'); sec(e + .05, q, NEG, [(lambda m: pizz(m, .45), [57, 56], -13, 0)]); pon(q, aire(.3, 300, 4000, .7), -12); pon(q + .05, borde(cuerdas((57, 58, 64), FIN - q - .05, 2400), .2, .005), -15, 0, 'musica')
 mezcla()
