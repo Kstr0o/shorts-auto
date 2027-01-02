@@ -1,0 +1,46 @@
+{
+ "titulo": "Gancho nuevo de zombis contra fantasmas: solo lo que se graba de nuevo, con versiones para elegir",
+ "frases": [
+  [
+   "narrador",
+   "Tú, empujando una puerta."
+  ],
+  [
+   "narrador",
+   "Con mil zombis detrás."
+  ],
+  [
+   "narrador",
+   "Mil fantasmas, un segundo."
+  ],
+  [
+   "narrador",
+   "Y a la salida, otra vez..."
+  ],
+  [
+   "zombi",
+   "Ah... tirar."
+  ],
+  [
+   "zombi",
+   "Ah. Perdón."
+  ],
+  [
+   "fantasma",
+   "¡Que pone tirar!"
+  ],
+  [
+   "fantasma",
+   "¡Pone tirar!"
+  ]
+ ],
+ "gritos": {
+  "zombi": [
+   "¡Mmmmmmf! ¡Aaargh!"
+  ]
+ },
+ "voces": {
+  "zombi": "guion_zombi_002",
+  "fantasma": "guion_fantasma_112"
+ }
+}

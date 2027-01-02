@@ -1,0 +1,49 @@
+{
+ "titulo": "Gancho nuevo de solteros contra parejas: solo lo que se graba de nuevo, con versiones para elegir",
+ "frases": [
+  [
+   "narrador",
+   "Tú, poniendo la funda del edredón."
+  ],
+  [
+   "narrador",
+   "Y otros mil solteros."
+  ],
+  [
+   "narrador",
+   "Mil parejas..."
+  ],
+  [
+   "narrador",
+   "Un segundo."
+  ],
+  [
+   "narrador",
+   "Dos horas dentro de la funda del edredón."
+  ],
+  [
+   "narrador",
+   "Y mañana, otra vez..."
+  ],
+  [
+   "soltero",
+   "¿Por dónde se sale?"
+  ],
+  [
+   "soltero",
+   "¡Socorro! ¿Por dónde se sale?"
+  ],
+  [
+   "soltero",
+   "¿Hola? ¿Hay alguien?"
+  ]
+ ],
+ "gritos": {
+  "soltero": [
+   "¡Mmmmm! ¡Mmmmm! ¡Socorro!"
+  ]
+ },
+ "voces": {
+  "soltero": "guion_soltero_010"
+ }
+}

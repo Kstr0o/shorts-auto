@@ -1,0 +1,34 @@
+{
+ "titulo": "Gancho nuevo de suegras contra yernos: solo lo que se graba de nuevo, con versiones para elegir",
+ "frases": [
+  [
+   "suegra",
+   "¡Uy! Has engordado."
+  ],
+  [
+   "suegra",
+   "¿Has engordado?"
+  ],
+  [
+   "suegra",
+   "Tú has engordado, ¿eh?"
+  ],
+  [
+   "yerno",
+   "Pues anda que usted."
+  ],
+  [
+   "yerno",
+   "Usted también."
+  ]
+ ],
+ "gritos": {
+  "suegra": [
+   "¡Oooooooh! ¡Qué poca vergüenza!"
+  ]
+ },
+ "voces": {
+  "suegra": "guion_suegra_111",
+  "yerno": "guion_yerno_111"
+ }
+}
