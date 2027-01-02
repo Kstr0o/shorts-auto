@@ -33,6 +33,9 @@ bisagra('p17', .1, -7, .5, 1.); bisagra('p17', .85, -9, .45, .9); late('p17', .5
 bisagra('p18', .05, -9, .5, 1.); [nota('p18', t, s, -12) for t, s in ((.1, 3), (.45, 2), (.8, 0)) if t < d['p18']]
 ev('p19', .0, 'random_door_open', 1, .28, 0, 1.8, sale=.4); grave('p19', .1, 48, 28, 1.6, 2); soplo('p19', .1, d['p19'] - .15, 500, 120, -3); ev('p19', .5, 'villager_hit2', -11, 1.1, -.4, .4); ev('p19', .7, 'villager_hit4', -12, 1.2, .4, .4)
 
-# musica: al abrir; se corta con la rendija; vuelve con el monton y se corta al dormirse; vuelve con la aldea pequena y se corta con el palo; vuelve con la tapa del cielo
-musica(0, P["p03"][0] + .5, 3.0, 0, .0, .05); musica(P['p06'][0], P['p07'][0], 8, 0, .0, .15); musica(P['p09'][0], P['p14'][0] + .36, 14, -1, .03, .03); musica(P["p19"][0], TOT, 3.0, 0, .05, .0)
+# musica, siempre sonando: al abrir; baja con la rendija; vuelve con el monton y baja al dormirse; vuelve con la aldea pequena y baja con el palo; vuelve con la tapa del cielo
+def seguida(s0, L, baja=-7):
+    """Una sola cancion de principio a fin, sin cortes: entera en los tramos L y mas bajita en el resto."""
+    x = lee(A.musica, s0, TOT); t = np.arange(len(x)) / SR; e = np.where(np.any([(t >= a) & (t < b) for a, b in L], 0), 0., baja); w = np.hanning(int(.24 * SR)); e = np.convolve(np.pad(e, len(w), 'edge'), w / w.sum(), 'same')[len(w):-len(w)]; pon(0, x * 10 ** (e / 20)[:, None], 0, bus=MU)
+seguida(3.0, [(0, P['p03'][0] + .5), (P['p06'][0], P['p07'][0]), (P['p09'][0], P['p14'][0] + .36), (P['p19'][0], TOT)])
 FIN = P['p19'][0]

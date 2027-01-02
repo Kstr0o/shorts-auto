@@ -41,6 +41,9 @@ ev('p18', .05, 'liquid_lavapop', -14, .6, .3, .15); [nota('p18', t, s, -13, 'not
 jaja('p19', 0, d['p19'], -5, 1.85, .12); globo('p19', 0, d['p19'] * .9, -7); arpegio('p19', .1, (0, 4, 7, 12, 16, 19), -9, .12)
 jaja('p20', 0, d['p20'], -6, 1.1, .13, .2); jaja('p20', .05, d['p20'], -10, .9, .15, -.4, 1); jaja('p20', .3, d['p20'], -11, 1.3, .12, .5, 2); globo('p20', d['p20'] * .4, d['p20'] * .6, -10)
 
-# musica: con la carcajada; se corta con el culazo; vuelve cuando se escapa la risa y se corta con el pez solo; vuelve al sacar el pez; y se queda desde que la nina sube
-musica(0, P['p03'][0] + .95, 0, 0, .0, .03); musica(P['p05'][0] + d['p05'] * .58, P['p07'][0], 8, 0, .02, .03); musica(P['p08'][0], P['p11'][0], 14, -2, .0, .2); musica(P['p16'][0] + .2, P['p17'][0] + .84, 0, 0, .02, .03); musica(P['p19'][0], TOT, 0, 1, .02, .0)
+# musica, siempre sonando: con la carcajada; baja con el culazo; vuelve cuando se escapa la risa y baja con el pez solo; vuelve al sacar el pez; y se queda desde que la nina sube
+def seguida(s0, L, baja=-7):
+    """Una sola cancion de principio a fin, sin cortes: entera en los tramos L y mas bajita en el resto."""
+    x = lee(A.musica, s0, TOT); t = np.arange(len(x)) / SR; e = np.where(np.any([(t >= a) & (t < b) for a, b in L], 0), 0., baja); w = np.hanning(int(.24 * SR)); e = np.convolve(np.pad(e, len(w), 'edge'), w / w.sum(), 'same')[len(w):-len(w)]; pon(0, x * 10 ** (e / 20)[:, None], 0, bus=MU)
+seguida(0, [(0, P['p03'][0] + .95), (P['p05'][0] + d['p05'] * .58, P['p07'][0]), (P['p08'][0], P['p11'][0]), (P['p16'][0] + .2, P['p17'][0] + .84), (P['p19'][0], TOT)])
 FIN = P['p19'][0]

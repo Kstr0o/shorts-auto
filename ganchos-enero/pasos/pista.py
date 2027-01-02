@@ -35,6 +35,9 @@ late('p19', .05, -6); late('p19', .62, -5, 1.05) if d['p19'] > .8 else None; lat
 patitas('p20', 0, d['p20'] * .8, -9, .11); ev('p20', .12, 'chicken_say2', -7, 1.05, -.4, .4)
 ev('p21', .0, 'chicken_hurt1', -4, 1.1, .2, .4); pisa('p21', 6, -8, -4, 1.3, .7); patitas('p21', 0, d['p21']); ev('p21', .3, 'villager_no1', -8, 1.3, -.4, .5); ev('p21', .45, 'villager_no2', -9, 1.2, .4, .5)
 
-# musica: con la carrera; se corta al ver la barba; vuelve con el cerdo y se corta cuando se jubila; vuelve marcha atras y se corta en "oh no"; vuelve con la gallina
-musica(0, P['p03'][0] + .62, 0, 0, .0, .03); musica(P['p06'][0], P['p07'][0] + .6, 8, 0, .0, .08); musica(P['p11'][0], P['p17'][0], 12, 1, .0, .02); musica(P['p21'][0], TOT, 0, 0, .0, .0)
+# musica, siempre sonando: con la carrera; baja al ver la barba; vuelve con el cerdo y baja cuando se jubila; vuelve marcha atras y baja en "oh no"; vuelve con la gallina
+def seguida(s0, L, baja=-7):
+    """Una sola cancion de principio a fin, sin cortes: entera en los tramos L y mas bajita en el resto."""
+    x = lee(A.musica, s0, TOT); t = np.arange(len(x)) / SR; e = np.where(np.any([(t >= a) & (t < b) for a, b in L], 0), 0., baja); w = np.hanning(int(.24 * SR)); e = np.convolve(np.pad(e, len(w), 'edge'), w / w.sum(), 'same')[len(w):-len(w)]; pon(0, x * 10 ** (e / 20)[:, None], 0, bus=MU)
+seguida(0, [(0, P['p03'][0] + .62), (P['p06'][0], P['p07'][0] + .6), (P['p11'][0], P['p17'][0]), (P['p21'][0], TOT)])
 FIN = P['p21'][0]
