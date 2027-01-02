@@ -23,20 +23,25 @@ def tiron(S, t, k=1., ojo=0., gn=None, go=None, gs=None, A=(None,)*3):       # l
 CAMT = lambda c, k, t, tb=.008: cam(c, (0, mez(-3.4, -4.75, k), mez(1.35, 1.66, k)), (0, 0, mez(1.02, 1.02, k)), 30, 0, tb, t)
 # ------------------------------------------------------------------ planos
 def CAMO(c, k, t): cam(c, (0, mez(-2.05, -1.85, k), mez(1.50, 1.46, k)), (0, 0, mez(.88, .90, k)), 30, 0, .006, t)
+def rayas():       # tela de sabana a rayas naranjas y blancas
+    m = mat('funda_h', (1., .50, .05), .8); T = m.node_tree; N = T.nodes
+    if 'raya' in N: return m
+    c, w, r = N.new('ShaderNodeTexCoord'), N.new('ShaderNodeTexWave'), N.new('ShaderNodeValToRGB'); w.name = 'raya'; w.inputs['Scale'].default_value = 1.9; r.color_ramp.interpolation = 'CONSTANT'; r.color_ramp.elements[0].color = (1., .42, .03, 1); r.color_ramp.elements[1].position = .62; r.color_ramp.elements[1].color = (1., .90, .72, 1)
+    T.links.new(c.outputs['Object'], w.inputs['Vector']); T.links.new(w.outputs['Fac'], r.inputs['Fac']); T.links.new(r.outputs['Color'], N['Principled BSDF'].inputs['Base Color']); return m
 def atrapado(S, t, g, x=0., y=0., lio=1.):       # el soltero dentro de la funda, a manotazos
-    w = sin(t*13.); e_ = FIJO['soltero']; FIJO['soltero'] = ('nada', ()); S.heroe('soltero', (x, y, 0), 16*sin(t*5.)*lio, dict(quieto('soltero', t), cab=(-5, 12*sin(t*7.)*lio, 8*w*lio), torso=(5, 0, 6*w*lio), mi=(.26 + .16*w*lio, -.70, .20 + .24*w*lio), md=(.26 - .16*w*lio, -.70, .20 - .24*w*lio), codo=(0, .3, -.6)), g, ('funda',)); FIJO['soltero'] = e_; M = S.h['soltero'].data.materials; C = {'m_funda': mat('funda_h', (1., .50, .05), .8), 'm_funda2': mat('funda_h2', (.60, .20, .02), .8)}
+    w = sin(t*13.); e_ = FIJO['soltero']; FIJO['soltero'] = ('nada', ()); S.heroe('soltero', (x, y, 0), 16*sin(t*5.)*lio, dict(quieto('soltero', t), cab=(-5, 12*sin(t*7.)*lio, 8*w*lio), torso=(5, 0, 6*w*lio), mi=(.26 + .16*w*lio, -.70, .20 + .24*w*lio), md=(.26 - .16*w*lio, -.70, .20 - .24*w*lio), codo=(0, .3, -.6)), g, ('funda',)); FIJO['soltero'] = e_; M = S.h['soltero'].data.materials; C = {'m_funda': rayas(), 'm_funda2': mat('funda_h2', (.60, .20, .02), .8)}
     for i, m in enumerate(M): M[i] = C.get(m and m.name, m)       # la suya, naranja: que se le distinga entre las mil blancas
 def p01(S, c, t, a, b):       # tu, dentro de la funda
     S.limpia(); fantasmas(S, t + 10, (np.hypot(FX, FY) > 1.15) & (FY > .5)); atrapado(S, t, dict(abre=.35 + .35*sin(t*17.), ojo=1.1)); CAMO(c, (t-a)/(b-a), t)
 def p02(S, c, t, a, b):       # y otros mil
-    S.limpia(); k = rapido(t, a, a + .45); r = (t-a)/(b-a); fantasmas(S, t + 10, np.hypot(FX, FY) > .95); atrapado(S, t, dict(abre=.3)); cam(c, (0, mez(-1.85, -4.6 - .5*r, k), mez(1.46, 5.6 + .3*r, k)), (0, mez(0, 1.1, k), mez(.90, 0, k)), 30, 0, .006, t)
+    S.limpia(); k = rapido(t, a, a + .45); r = (t-a)/(b-a); fantasmas(S, t + 10, np.hypot(FX, FY - 3.2) > (.95 if k > .5 else 1.9), dy=-3.2); atrapado(S, t, dict(abre=.3)); cam(c, (0, mez(-1.85, -4.6 - .5*r, k), mez(1.46, 5.6 + .3*r, k)), (0, mez(0, 1.1, k), mez(.90, 0, k)), 30, 0, .006, t)
 def p04(S, c, t, a, b):       # un segundo: la ola y puesta
     S.limpia(); r = (t-a)/(b-a); q = F(3) + .10; k = rapido(t, q, q + .22); X, Y = bloque(8, 30, 1.7, 1.25, S.P.j[:240]); m = np.abs(X) > 2.3; S.parejas(X[m], 1.0 + Y[m], 'n_salta', 'o_salta', 0, t, 2.); S.pega(S.camas[0], (0, 1.0, 0)); S.manta(colcha(k, t*13.*(1 - k)), (0, 1.0, 0)); h = mez(.75, -.55, k)
     for q_, s in (('novia', -1), ('novio', 1)): S.heroe(q_, (s*1.10, -.30 + .15, 0), -s*mez(150, 20, paso(t, q + .25, q + .5)), mp(dict(quieto(q_, t), mi=(.10, -.70, .35 + .15*sin(t*13.)), md=(.10, -.70, .35 - .15*sin(t*13.)), torso=(4, 0, 0)), dict(JARRAS), paso(t, q + .2, q + .45)), mg(dict(ceja_ang=.6, abre=.1, curva=.4), dict(SORNA, abre=.1), paso(t, q + .2, q + .4)))
     cam(c, (0, mez(-3.9, -3.5, r), 2.35), (0, .9, .78), 28, 0, .006 + .02*max(0, 1 - abs(t - q - .2)/.12), t)
 def suelta(n, R0, sem): r = np.random.default_rng(sem); g = [(x, y) for x in np.arange(-14, 14.1, .92) for y in np.arange(-1, 31, .92)]; g = np.array(g)[r.permutation(len(g))[:n]]; return g[:, 0] + .22*r.uniform(-1, 1, n), g[:, 1] + .22*r.uniform(-1, 1, n), r.uniform(0, 360, n)
 FX, FY, FG = suelta(1000, 0, 4)
-def fantasmas(S, t, m=None, v=.45): m = np.ones(len(FX), bool) if m is None else m; g = FG[m] + 25*np.sin(t*1.3 + FG[m]); q = np.radians(g); e_ = S.M.e; S.M.e = ['nada']*1000; S.M.pon('s_fantasma', FX[m] + v*(t % 20 - 10)*np.sin(q)*.3, FY[m] - v*(t % 20 - 10)*np.cos(q)*.3, 0, g, t, 1.3, det=.8); S.M.e = e_
+def fantasmas(S, t, m=None, v=.45, dy=0.): m = np.ones(len(FX), bool) if m is None else m; g = FG[m] + 25*np.sin(t*1.3 + FG[m]); q = np.radians(g); e_ = S.M.e; S.M.e = ['nada']*1000; S.M.pon('s_fantasma', FX[m] + v*(t % 20 - 10)*np.sin(q)*.3, FY[m] + dy - v*(t % 20 - 10)*np.cos(q)*.3, 0, g, t, 1.3, det=.8); S.M.e = e_
 def p06(S, c, t, a, b):       # uno se choca con la camara
     S.limpia(); r = (t-a)/(b-a); q = np.clip((t - a)/.16, 0, 1); g = habla('soltero', t, dict(abre=.05), 1.35); fantasmas(S, t, (np.abs(FX) > .9) & (FY > 1.2) | (FY > 2.6)); atrapado(S, t, g, 0., mez(1.1, 0, q*q), .5); cam(c, (0, mez(-2.2, -1.95, r), 1.50), (0, 0, .96), 30, 0, .006 + .05*max(0, 1 - abs(t - a - .20)/.10), t)
 def fiesta2(S, c, t, a, b):       # las parejas saltan juntas
