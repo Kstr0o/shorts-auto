@@ -1,12 +1,19 @@
 # Capa de acabado comun a todas las historias (VIDA=1 en render.py): caras con boca y risa de verdad, parpadeos, rebote y polvo al caer, pulso de camara, estela de movimiento y grano fino en los materiales.
 # No toca los planos: mueve() llama al mover() de cada plano y anade lo demas encima.
 import bpy, math, zlib, numpy as np
-from mathutils import Vector
+from mathutils import Vector, Euler
 import mc, seres, efectos as fx
 from mc import N
 from seres import Q, rad, placa
 
 FPS = 30
+def mezcla(e, r, k=.5):
+    """e movido k hacia r girando por el camino corto; los angulos sueltos no valen cerca de 90 grados."""
+    p, q = e.to_quaternion(), r.to_quaternion(); a = p.rotation_difference(q).angle; a = min(a, 2 * math.pi - a)
+    return p.slerp(q, k).to_euler('XYZ', e) if a < 1. else e.copy()
+def cerca(a, c):
+    """El mismo giro a, escrito con los angulos mas parecidos a los de c."""
+    return a if max(abs(x - y) for x, y in zip(a, c)) < .25 else tuple(Euler(a).to_quaternion().to_euler('XYZ', Euler(c)))
 semilla = lambda s: zlib.crc32(s.encode()) / 2 ** 32
 
 
@@ -128,13 +135,13 @@ class Vida:
         E = V.E; V.t = t; tc = t if tc is None else tc; [setattr(o.raiz, 'scale', V.esc[k]) for k, o in E.gente.items()] if hasattr(V, 'esc') else None
         if not hasattr(V, 'esc'): V.esc = {k: tuple(o.raiz.scale) for k, o in E.gente.items()}
         R = ('cab', 'antI', 'antD'); vj = {}; V.manos = set()                    # inercia: cabeza y antebrazos llegan un poco despues que el cuerpo; el que sujeta algo no, para no despegar la mano
-        if t > .07: V.mov(E, t - .066, V.d); vj = {k: {j: o.j[j].rotation_euler.copy() for j in R if j in o.j} for k, o in E.gente.items() if k in V.caras and V.ve(o)}; V.manos = set(); V.t = t
+        if t > 0: V.mov(E, max(0., t - .066), V.d); vj = {k: {j: o.j[j].rotation_euler.copy() for j in R if j in o.j} for k, o in E.gente.items() if k in V.caras and V.ve(o)}; V.manos = set(); V.t = t
         V.mov(E, t, V.d)
         for k, L in vj.items():
             for j, r in L.items():
                 e = E.gente[k].j[j].rotation_euler
                 if j == 'cab' or k not in V.manos:
-                    for i in range(3): e[i] += .5 * (r[i] - e[i]) * (abs(r[i] - e[i]) < 1.)
+                    E.gente[k].j[j].rotation_euler = mezcla(e, r)
         for k, t0, f, _ in V.caidas:
             u = t - t0
             if u >= 0: s = 1 - .15 * f * math.exp(-u / .10) * math.cos(u / .26 * 6.283)
@@ -155,8 +162,9 @@ class Vida:
         if not (V.estela and t > h): E.sc.render.use_motion_blur = False; return
         E.sc.render.use_motion_blur = True; E.sc.render.motion_blur_shutter = 1.; E.sc.render.motion_blur_position = 'CENTER'
         for o, a, b in zip(L, A, B):
-            if a == b or max(abs(x - y) for x, y in zip(a[1], b[1])) > 1.2 or (Vector(a[0]) - Vector(b[0])).length > 1.5: continue
-            c = g(o)
+            if a == b: continue
+            c = g(o); a, b = [(q[0], cerca(q[1], c[1]), q[2]) for q in (a, b)]
+            if max(abs(x - y) for x, y in zip(a[1], b[1])) > 1.2 or (Vector(a[0]) - Vector(b[0])).length > 1.5: continue
             for fr, q in ((.5, a), (1.5, b)):
                 for na, v, w in zip(('location', 'rotation_euler', 'scale'), q, zip(a, b)):
                     if w[0] != w[1]: setattr(o, na, v); o.keyframe_insert(na, frame=fr)
