@@ -56,6 +56,11 @@ class Risa(olvido.Olvido):
         for k in range(260):                                                     # el bosque del fondo: el prado ya no acaba en blanco
             x, y = r.randrange(-56, -16), r.randrange(-32, 33)
             if all(math.hypot(x - a, y - b) > 3.6 for a, b in ar): ar.append((x, y)); mundo.roble(C, x, y, 0, r.randint(5, 9), r, *(('birch_leaves', 'birch_log') if r.random() < .2 else ('oak_leaves', 'oak_log')))
+        r2 = random.Random(5)
+        for x0 in (-19, -24, -31):                                               # maleza entre los troncos, que no se vea el cielo por debajo
+            for y in range(-33, 34):
+                for z in range(r2.choice((2, 3, 3, 4))):
+                    if (x0, y, z) not in C.b: C.pon(x0, y, z, 'oak_leaves', distance='1', persistent='true', waterlogged='false')
         for k in range(240):
             x, y = r.randrange(-24, 10), r.randrange(-11, 12)
             if max(abs(x), abs(y)) > 2 and (x, y, 0) not in C.b: C.pon(x, y, 0, r.choice(('short_grass', 'short_grass', 'poppy', 'dandelion', 'oxeye_daisy')))

@@ -52,23 +52,57 @@
  "luna": {
   "frases": [
    "In this village, somebody has to hold up the moon.",
-   "And you just sneezed.",
-   "So now it's rolling.",
-   "Through the farm. Through the bakery. Over the baker.",
-   "And with no moon up there, morning never comes.",
-   "So everybody pushes. The cows. The golem. Even the baker.",
-   "One. Two. Three.",
-   "And it's back. With a few holes in it.",
-   "And it's still your turn.",
-   "And then, your nose starts to itch."
+   "One night each. And my dad's on night eleven.",
+   "If you let go, it lands on all of us. That's the rule. Nobody's ever tested it.",
+   "The baker does it with one hand. The farmer brings a chair.",
+   "But my dad shakes. All night. And he won't come down.",
+   "Everybody says, \"What a hero.\" And I say, \"He hasn't eaten since Tuesday.\"",
+   "So I grab some bread, and I climb the tower. A hundred and twelve steps. Twice, because I dropped the bread.",
+   "And up there, it's freezing. And the moon is humming. Like somebody singing with their mouth closed.",
+   "\"Dad. Eat.\" \"I can't.\" \"Then let me hold it.\" \"No!\"",
+   "He's never yelled at me before.",
+   "And that's when I see his boots. They're not touching the floor.",
+   "He's not holding it up. He's holding it down.",
+   "\"Dad. What happened to mom?\"",
+   "And he goes quiet. \"It was her night. You were one day old.\"",
+   "\"Everybody said she fell.\" \"She didn't fall. It went up. And she didn't let go.\"",
+   "And that song? He's hummed it by my bed my whole life.",
+   "It's hers. She's still up there.",
+   "So I drop the bread. Again. And I grab the moon.",
+   "And it pulls. My feet leave the floor. Dad grabs my ankles. His feet leave the tower.",
+   "So I scream. And the baker wakes up. And he doesn't even ask. He grabs my dad's boots.",
+   "Then the farmer. Then the chair. Then the fisherman, who was asleep in the chair.",
+   "One long line of people, from the moon to the street. And it's still going up.",
+   "And then, it stops.",
+   "The golem's got us.",
+   "And he pulls. Down past the tower. Down past the roofs. And it lands in the square. Softly. Like a boat.",
+   "And on top of it, there's a woman. Eyes shut. Still holding on.",
+   "She thinks it's still that night.",
+   "And she says, \"Who's watching the baby?\"",
+   "And I say, \"He's okay. He dropped the bread.\"",
+   "So now, nobody holds the moon. And it's never fallen. Not once.",
+   "We just tied it to the golem.",
+   "Anyway. Has anybody checked on the sun?"
   ],
   "bloques": [
-   "In this village, somebody has to hold up the moon. And you just sneezed.",
-   "So now it's rolling. Through the farm. Through the bakery. Over the baker.",
-   "And with no moon up there, morning never comes.",
-   "So everybody pushes. The cows. The golem. Even the baker. One. Two. Three.",
-   "And it's back. With a few holes in it.",
-   "And it's still your turn. And then, your nose starts to itch."
+   "In this village, somebody has to hold up the moon. One night each. And my dad's on night eleven.",
+   "If you let go, it lands on all of us. That's the rule. Nobody's ever tested it.",
+   "The baker does it with one hand. The farmer brings a chair.",
+   "But my dad shakes. All night. And he won't come down. Everybody says, \"What a hero.\" And I say, \"He hasn't eaten since Tuesday.\"",
+   "So I grab some bread, and I climb the tower. A hundred and twelve steps. Twice, because I dropped the bread.",
+   "And up there, it's freezing. And the moon is humming. Like somebody singing with their mouth closed.",
+   "\"Dad. Eat.\" \"I can't.\" \"Then let me hold it.\" \"No!\" He's never yelled at me before.",
+   "And that's when I see his boots. They're not touching the floor. He's not holding it up. He's holding it down.",
+   "\"Dad. What happened to mom?\" And he goes quiet. \"It was her night. You were one day old.\"",
+   "\"Everybody said she fell.\" \"She didn't fall. It went up. And she didn't let go.\"",
+   "And that song? He's hummed it by my bed my whole life. It's hers. She's still up there.",
+   "So I drop the bread. Again. And I grab the moon. And it pulls. My feet leave the floor. Dad grabs my ankles. His feet leave the tower.",
+   "So I scream. And the baker wakes up. And he doesn't even ask. He grabs my dad's boots. Then the farmer. Then the chair. Then the fisherman, who was asleep in the chair.",
+   "One long line of people, from the moon to the street. And it's still going up. And then, it stops. The golem's got us.",
+   "And he pulls. Down past the tower. Down past the roofs. And it lands in the square. Softly. Like a boat. And on top of it, there's a woman. Eyes shut. Still holding on.",
+   "She thinks it's still that night. And she says, \"Who's watching the baby?\"",
+   "And I say, \"He's okay. He dropped the bread.\" So now, nobody holds the moon. And it's never fallen. Not once.",
+   "We just tied it to the golem. Anyway. Has anybody checked on the sun?"
   ],
   "rangos": [
    [
@@ -77,14 +111,18 @@
    ],
    [
     2,
+    2
+   ],
+   [
+    3,
     3
    ],
    [
     4,
-    4
+    5
    ],
    [
-    5,
+    6,
     6
    ],
    [
@@ -94,6 +132,50 @@
    [
     8,
     9
+   ],
+   [
+    10,
+    11
+   ],
+   [
+    12,
+    13
+   ],
+   [
+    14,
+    14
+   ],
+   [
+    15,
+    16
+   ],
+   [
+    17,
+    18
+   ],
+   [
+    19,
+    20
+   ],
+   [
+    21,
+    23
+   ],
+   [
+    24,
+    25
+   ],
+   [
+    26,
+    27
+   ],
+   [
+    28,
+    29
+   ],
+   [
+    30,
+    31
    ]
   ]
  },

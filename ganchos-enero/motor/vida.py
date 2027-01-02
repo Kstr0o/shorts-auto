@@ -96,7 +96,8 @@ class Cara:
 class Vida:
     """V = Vida(E); V.plano(n, pre, mov, d) una vez por plano y V.mueve(t) por fotograma, justo antes de renderizar."""
     def __init__(V, E, estela=True, grano=True):
-        V.E = E; V.t = 0.; V.estela = estela; V.caidas = []; V.anim = []
+        V.E = E; V.t = 0.; V.estela = estela; V.texto = {q for v in E.grupos.values() if v.type == 'EMPTY' and any(len(o.data.materials) and o.name[:2] in ('cf', 'ja') or o.name[:3] in ('cie', 'nov', 'num', 'int') for o in v.children_recursive if o.type == 'MESH') for q in [v, *v.children_recursive]}      # cifras y letras siempre nitidas
+        V.caidas = []; V.anim = []
         V.caras = {k: Cara(V, k, q) for k, q in E.gente.items() if hasattr(q, 'boca') and hasattr(q, 'cej') and q.cej and 'cab' in q.j}
         if grano: [detalle(m, k if isinstance(k, str) else k[0]) for k, m in list(mc._mat.items())]
         if hasattr(E, 'mano'):
@@ -147,9 +148,9 @@ class Vida:
     def mueve(V, t):
         """Deja la escena lista para renderizar en t. Con estela, guarda donde estaba y donde estara cada cosa medio obturador antes y despues."""
         for o in V.anim: o.animation_data_clear()
-        V.anim = []; E = V.E; h = .25 / FPS; g = lambda o: (tuple(o.location), tuple(o.rotation_euler), tuple(o.scale))
+        V.anim = []; E = V.E; h = .13 / FPS; g = lambda o: (tuple(o.location), tuple(o.rotation_euler), tuple(o.scale))
         if V.estela and t > h:
-            L = [o for o in bpy.data.objects if o.type in ('MESH', 'EMPTY', 'CAMERA')]; V.pon(t - h, t); A = [g(o) for o in L]; V.pon(t + h, t); B = [g(o) for o in L]
+            L = [o for o in bpy.data.objects if o.type in ('MESH', 'EMPTY', 'CAMERA') and o not in V.texto]; V.pon(t - h, t); A = [g(o) for o in L]; V.pon(t + h, t); B = [g(o) for o in L]
         V.pon(t); V.polvo(t); E.sc.frame_set(1)
         if not (V.estela and t > h): E.sc.render.use_motion_blur = False; return
         E.sc.render.use_motion_blur = True; E.sc.render.motion_blur_shutter = 1.; E.sc.render.motion_blur_position = 'CENTER'

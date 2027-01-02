@@ -145,7 +145,7 @@ def m18(E, t, d):
     k = en(t, d * .5, d * .68); w = math.sin(t * 32) * (1 - k) * en(t, .3, .6); n = E.n; n.en(*zz(-.3, .012 * w, FONDO), 0)
     if k < .5: n.pose(braI=(40, -14), antI=80, braD=(40, -14), antD=80, cab=(4 + 2 * w, 2 * w)); n.cara(susto=.6, pena=.8 * (1 - en(t, .3, .6)))
     else: E.carcajada('n', *zz(-.3, 0, FONDO + .25 * en(t, d * .62, d + .2)), 0, t, musI=(10, 4), musD=(6, 4))
-    E.hincha(dict(n=en(t, .3, .6) * (1 - k))); foco(E.k1, zz(.3, .2, FONDO + 5), zz(-.3, 0, FONDO + .6), me(70, 170, k), (200, 220, 255), .6); foco(E.k2, zz(1.0, -.8, FONDO + 1.1), zz(-.3, 0, FONDO + .8), me(7, 22, k), (255, 206, 150), .5); q = su(t / d); E.mira(zz(me(1.45, 1.3, q), me(-.2, .0, q), FONDO + .75), zz(-.3, .0, FONDO + me(.80, .92, q)), 22, me(-4, 3, q)); E.rie(t, zz(.0, 0, FONDO + 1.0), .42 * k, 6)
+    E.hincha(dict(n=en(t, .3, .6) * (1 - k))); foco(E.k1, zz(.3, .2, FONDO + 5), zz(-.3, 0, FONDO + .6), me(70, 170, k), (200, 220, 255), .6); foco(E.k2, zz(1.0, -.8, FONDO + 1.1), zz(-.3, 0, FONDO + .8), me(7, 22, k), (255, 206, 150), .5); q = su(t / d); E.mira(zz(me(1.45, 1.3, q), me(-.2, .0, q), FONDO + .75), zz(-.3, .0, FONDO + me(.80, .92, q)), 22, me(-4, 3, q)); E.rie(t, zz(.0, 0, FONDO + 1.22), .42 * k, 6)
 def p19(E): E.base('dia', ('prado', 'nubes') + JA, 'nsfp')
 def m19(E, t, d):
     """Y sube: sale del pozo riendose, hacia el sol. Tu alargas la mano."""
