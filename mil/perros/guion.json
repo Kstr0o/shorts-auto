@@ -1,0 +1,37 @@
+{
+ "titulo": "1000 PERROS CONTRA 1000 GATOS",
+ "frases": [
+  ["narrador", "Mil perros contra mil gatos."],
+  ["narrador", "¿De cuál eres tú?"],
+  ["narrador", "Ronda uno: saludar."],
+  ["perro", "¡Has vuelto! ¡Has vuelto!"],
+  ["gato", "Ah. ¿Te habías ido?"],
+  ["narrador", "Uno a cero."],
+  ["narrador", "Ronda dos: caber en una caja."],
+  ["perro", "¿Qué caja?"],
+  ["gato", "Queda sitio."],
+  ["narrador", "Uno a uno."],
+  ["narrador", "Ronda final: el pollo."],
+  ["humano", "Vale, un trocito."],
+  ["gato", "Gracias."],
+  ["narrador", "Ganan los gatos."],
+  ["narrador", "Ronda extra: llega el bebé."],
+  ["bebe", "¡Guau, guau!"],
+  ["narrador", "Gana el bebé."],
+  ["narrador", "Y cuando se duerme..."]
+ ],
+ "gritos": {
+  "perro": ["¡Guau, guau, guau! ¡Guau!", "¡Auuuuuuuu! ¡Auuuu!", "¡Bieeeen! ¡Guau, guau!"],
+  "gato": ["¡Miaaaauuu! ¡Miau, miau!", "¡Miaaaaaaaau! ¡Fuuuu!", "¡Bieeeen! ¡Miau, miau!"]
+ },
+ "voces": {
+  "perro": ["Perro que habla, voz de hombre joven español, ronca, feliz y sin aliento, emocionadísimo, tontorrón y adorable, acento castellano de España, comedia de dibujos animados.",
+            "Perro grandote que habla, voz grave, bonachona y eufórica, un poco tonto, acento de España, dibujos animados."],
+  "gato": ["Gato que habla, voz de hombre español elegante, aburrida, lenta y muy creída, con desprecio fino, acento castellano de España, comedia de dibujos animados.",
+           "Gata que habla, voz de mujer española grave y aterciopelada, indiferente, sarcástica y perezosa, acento de Madrid, dibujos animados."],
+  "humano": ["Hombre español de cuarenta años, voz blanda y vencida, enternecido, no sabe decir que no, acento castellano de España, comedia de dibujos animados.",
+             "Señor español de cincuenta años, voz cálida y bonachona, derretido de ternura, acento de España, dibujos animados."],
+  "bebe": ["Bebé español de un año y medio que está aprendiendo a hablar, voz diminuta, muy aguda y feliz, balbucea, dibujos animados.",
+           "Niña de dos años española, vocecita aguda, encantada y torpe al hablar, comedia de dibujos animados."]
+ }
+}
