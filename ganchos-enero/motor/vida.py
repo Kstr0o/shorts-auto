@@ -81,7 +81,7 @@ class Cara:
     def cara(s, **p):
         t = s.V.t; bo, pa, su = p.get('boca', 0.), p.get('parp', 0.), p.get('susto', 0.)
         if pa < .05 and su < .75: u = (t + s.f) % (2.3 + s.f * .5); pa = max(0., 1 - abs(u - .07) / .07) if u < .14 else 0.; p['parp'] = pa
-        s.vieja(**p); vis = s.V.ve(s.q); s.q.boca.hide_render = True; r = min(1., max(0., (bo - .35) / .3)) if p.get('parp', 0.) > .9 else 0.; X = 4 * Q
+        s.vieja(**p); vis = s.V.ve(s.q); s.q.boca.hide_render = True; [setattr(o, 'hide_render', True) for o in getattr(s.q, 'par', ()) if not vis]; r = min(1., max(0., (bo - .35) / .3)) if p.get('parp', 0.) > .9 else 0.; X = 4 * Q
         al = max(.01, bo * (2.1 + .7 * r)); w = (.62 + .38 * r + .10 * bo * (1 - r)) if s.al else (.70 + .30 * r); z = s.z * Q - (.35 * bo) * Q; ve = vis and bo > .05
         for o in (s.hu, s.di, s.le): o.hide_render = not ve
         s.hu.scale = (1, w, al); s.hu.location = (X, 0, z); d = min(.62, al * .34); s.di.scale = (1, w, d); s.di.location = (X, 0, z + (al / 2 - d / 2 - .06) * Q); l = al * .42; s.le.scale = (1, w, l); s.le.location = (X, 0, z - (al / 2 - l / 2 - .05) * Q); s.le.hide_render |= bo < .35; s.di.hide_render |= bo < .22
