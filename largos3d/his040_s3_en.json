@@ -99,7 +99,16 @@
      "id": "ME",
      "en": "lado",
      "pose": "susto",
-     "e": "susto"
+     "e": "susto",
+     "mueve": [
+      [
+       0,
+       -26,
+       0,
+       0,
+       1
+      ]
+     ]
     },
     {
      "id": "WIFE",
@@ -118,7 +127,11 @@
      "golpes": [
       0.22
      ],
-     "peso": 1.7
+     "peso": 1.7,
+     "zoom": [
+      1.4,
+      1.28
+     ]
     },
     {
      "cam": "cara:WIFE",

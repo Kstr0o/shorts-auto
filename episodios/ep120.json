@@ -53,7 +53,7 @@
      "n": "madre",
      "expr": "sorpresa",
      "pose": "señala",
-     "x": 890,
+     "x": 915,
      "y": 1960,
      "escala": 1.35,
      "girar": true,
@@ -82,7 +82,7 @@
      "n": "toni",
      "expr": "sorpresa",
      "pose": "alto",
-     "x": 480,
+     "x": 545,
      "y": 2560,
      "escala": 1.9,
      "sudor": true,
@@ -119,7 +119,7 @@
     {
      "tipo": "dibujo",
      "svg": "<path d=\"M-90,-120 L90,-120 L100,120 L-100,120 Z\" fill=\"#e63946\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-90,-120 L-70,-140 L-45,-120 L-20,-140 L0,-120 L25,-140 L50,-120 L70,-140 L90,-120\" fill=\"#f4f4f4\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-76\" y=\"-40\" width=\"152\" height=\"70\" rx=\"12\" fill=\"#ffd60a\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"12\" font-family=\"Arial\" font-weight=\"900\" font-size=\"28\" text-anchor=\"middle\" fill=\"#1b1b1f\">PEANUTS</text>",
-     "x": 890,
+     "x": 875,
      "y": 1420,
      "escala": 1.15,
      "mueve": [
@@ -146,7 +146,7 @@
     {
      "tipo": "dibujo",
      "svg": "<path d=\"M-95,-150 Q-110,40 0,90 Q110,40 95,-150\" fill=\"none\" stroke=\"#1b1b1f\" stroke-width=\"40\" stroke-linecap=\"round\"/><path d=\"M-95,-150 Q-110,40 0,90 Q110,40 95,-150\" fill=\"none\" stroke=\"#3d7be0\" stroke-width=\"24\" stroke-linecap=\"round\"/><path d=\"M0,90 Q10,170 60,200\" fill=\"none\" stroke=\"#1b1b1f\" stroke-width=\"40\"/><path d=\"M0,90 Q10,170 60,200\" fill=\"none\" stroke=\"#3d7be0\" stroke-width=\"24\"/><circle cx=\"72\" cy=\"214\" r=\"46\" fill=\"#dfe5ee\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"72\" cy=\"214\" r=\"24\" fill=\"#aab4c4\"/>",
-     "x": 480,
+     "x": 545,
      "y": 1660,
      "escala": 1.25,
      "mueve": [
@@ -196,7 +196,7 @@
      -4
     ],
     "foco": [
-     480,
+     500,
      1000
     ],
     "golpes": [
