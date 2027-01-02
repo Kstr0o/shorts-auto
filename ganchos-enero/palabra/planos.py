@@ -123,7 +123,7 @@ def m(E, t, d):
 @plano((7, 1.36, 0), 'dia', CALLE + CERO + B('SAID.'), 'oe')
 def m(E, t, d):
     """«Said.» El golem de hierro, desde arriba."""
-    o = E.o; k = sal((t - .02) / .14) * (1 + .12 * golpe(t, .06, .3)); o.en(-.5, -.1, 0, 0); u = en(t, 0, .12); o.pose(tor=(14 * u, 0), cab=(6, 0), braI=(6, 8), braD=(6, 8)); o.cara(enfado=1); bpy.context.view_layer.update(); h = o.j['cab'].matrix_world @ Vector((0, 0, 10 * Q)); E.encara(E.bo['SAID.'], (h.x + .3, h.y + .25, h.z + .05), .82 * k); luz3(E, (-.3, 0), 1.3, 1.2, h=2.2); E.mira((4.0 - .25 * t, .2, 1.55), (-.3, .18, 2.42), 24, -2)
+    o = E.o; k = sal((t - .02) / .14) * (1 + .12 * golpe(t, .06, .3)); o.en(-.5, -.1, 0, 0); u = en(t, 0, .12); o.pose(tor=(14 * u, 0), cab=(6, 0), braI=(6, 8), braD=(6, 8)); o.cara(enfado=1); bpy.context.view_layer.update(); h = o.j['cab'].matrix_world @ Vector((0, 0, 10 * Q)); E.encara(E.bo['SAID.'], (h.x + .3, h.y + .25, h.z + .05), .82 * k); E.e.en(-1.7, 1.2, 0, -12); vivo(E.e, t); luz3(E, (-.3, 0), 1.3, 1.2, h=2.2); E.mira((4.0 - .25 * t, .2, 1.55), (-.3, .18, 2.42), 24, -2)
 @plano((7, 1.80, 0), 'dia', CALLE + CERO + ('muleta',) + B('SOMETHING.'), 'pf', True)
 def m(E, t, d):
     """«Something.» El panadero. Y se le cae la venda de un ojo."""
