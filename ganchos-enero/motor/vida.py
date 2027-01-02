@@ -122,7 +122,7 @@ class Vida:
                     j = next((j for j in range(i + 1, min(n, i + 6)) if v[j] > .3 * v[i]), None)
                     if j: V.caidas.append((k, (j - .5) / FPS, min(1., -v[i] / 4.5), (A[j, 0], A[j, 1], A[j, 3]))); i = j + 5
                 i += 1
-        V.caidas.sort(key=lambda c: -c[2]); V.caidas = V.caidas[:3]; pre(V.E); return V.caidas
+        V.caidas.sort(key=lambda c: -c[2]); V.caidas = [] if getattr(V.E, 'aire', False) else V.caidas[:3]; pre(V.E); return V.caidas      # E.aire: plano de gente colgada, sin suelo que golpear
     def pon(V, t, tc=None):
         """Un instante del plano con todo lo de encima. tc: segundo del temblor de camara (fijo dentro de un fotograma: la sacudida mueve, no emborrona)."""
         E = V.E; V.t = t; tc = t if tc is None else tc; [setattr(o.raiz, 'scale', V.esc[k]) for k, o in E.gente.items()] if hasattr(V, 'esc') else None
