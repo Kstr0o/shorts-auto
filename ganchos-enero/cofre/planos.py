@@ -73,7 +73,7 @@ def m07(E, t, d):
 def p08(E): E.base('ocaso', CALLE + ('cofre',), 's')
 def m08(E, t, d):
     """Levantas la tapa del todo. La luz te da en la cara."""
-    k = en(t, .0, .55); E.abre_cofre(t + 3, CX, 0, me(.1, 1., k), fuerza=.8); s = E.s; s.en(-.22, .0, 0, 0); asoma(s, t, 1, tor=(me(20, 26, k), 0), cab=(me(10, 4, k), 0), braI=(me(60, 54, k), 12), braD=(me(64, 96, k), 24)); s.cara(susto=me(.3, 1, k), boca=.7 * k); luz3(E, (0, 0), 1., 1., ALB, FRI, h=1.4); q = su(t / d); E.mira((me(3.7, 2.9, q), me(.3, .0, q), me(1.85, 1.75, q)), (-.05, .0, me(1.22, 1.38, q)), 24, me(-3, 2, q))
+    k = en(t, .0, .55); E.abre_cofre(t + 3, CX, 0, me(.1, 1., k), fuerza=me(.6, .30, k)); E.b2.data.energy *= .3; s = E.s; s.en(-.22, .0, 0, 0); asoma(s, t, 1, tor=(me(20, 26, k), 0), cab=(me(10, 4, k), 0), braI=(me(60, 54, k), 12), braD=(me(64, 96, k), 24)); s.cara(susto=me(.3, 1, k), boca=.7 * k); luz3(E, (0, 0), 1., 1., ALB, FRI, h=1.4); q = su(t / d); E.mira((me(3.7, 2.9, q), me(.3, .0, q), me(1.85, 1.75, q)), (-.05, .0, me(1.22, 1.38, q)), 24, me(-3, 2, q))
 
 
 # ---------- la aldea de dentro ----------
@@ -111,7 +111,7 @@ def m13(E, t, d):
 def p14(E): E.base('ocaso', GIG + ('cofre', 'palog'), 's')
 def m14(E, t, d):
     """Un palo enorme baja del cielo y te da a ti en la espalda."""
-    k = en(t, .10, .36); b = en(t, .50, .80); g = en(t, .31, .42) * golpe(max(t, .42), .42, .25); _tuyo(E, t, 1, fu=.6, tor=(34 + 30 * g, 0), cab=(20 - 46 * en(t, .34, .58), 0), braI=(58, 12 + 50 * g), braD=(58, 12 + 50 * g)); E.s.raiz.location.z -= .10 * g; E.s.cara(susto=1, boca=en(t, .34, .42), parp=parpadeo(t, .38)); E.pag.location = (-.62, .05, me(6.5, 1.55, k) + 1.3 * b); E.pag.rotation_euler = (rad(-9), rad(-13), 0); luz3(E, (.1, 0), 1.25, 1.3, ALB, FRI, h=1.3); q = su(t / d); E.mira((me(5.2, 4.6, q), me(.6, .2, q), me(1.3, 1.15, q)), (-.1, .0, me(1.60, 1.55, q)), 22, me(3, -3, q) + 2 * g * math.sin(t * 50))
+    k = en(t, .10, .36); b = en(t, .50, .80); g = en(t, .31, .42) * golpe(max(t, .42), .42, .25); _tuyo(E, t, 1, fu=.26, tor=(34 + 30 * g, 0), cab=(20 - 46 * en(t, .34, .58), 0), braI=(58, 12 + 50 * g), braD=(58, 12 + 50 * g)); E.b2.data.energy *= .3; E.s.raiz.location.z -= .10 * g; E.s.cara(susto=1, boca=en(t, .34, .42), parp=parpadeo(t, .38)); E.pag.location = (-.62, .05, me(6.5, 1.55, k) + 1.3 * b); E.pag.rotation_euler = (rad(-9), rad(-13), 0); luz3(E, (.1, 0), 1.25, 1.3, ALB, FRI, h=1.3); q = su(t / d); E.mira((me(5.2, 4.6, q), me(.6, .2, q), me(1.3, 1.15, q)), (-.1, .0, me(1.60, 1.55, q)), 22, me(3, -3, q) + 2 * g * math.sin(t * 50))
 
 
 # ---------- eres tu ----------
