@@ -183,7 +183,7 @@ def m(E, t, d):
 @plano((13, .85, 0), 'alba', ALD + ('moon', 'bebe'), 'ms')
 def m(E, t, d):
     """Su noche: la madre sujeta la luna tan contenta; el padre, al lado, con el bebe en brazos."""
-    u = math.sin(t * 3); m_ = E.sujeta(t, .1, 'm', .0, cab=(4, -24 + 4 * u), tor=(0, 3 * u)); E.mo.location.z = HT + 2.19; m_.cara(boca=.5, parp=.15); s = E.s; quieto(s, PX + .12, -1.02, 24, t, braI=(52, -20), antI=70, braD=(52, -14), antD=62, cab=(22, 8)); s.raiz.location.z = HT; s.cara(boca=.25, parp=.3); bpy.context.view_layer.update(); E.beb.location = s.j['tor'].matrix_world @ Vector((6.2 * Q, 0, 6.5 * Q)); E.beb.rotation_euler = (rad(6 + 5 * u), rad(-20), rad(24)); lz(E, T0(.2), 1., .95, 1.4, (255, 226, 190), DOR, (255, 190, 150)); brillo(E, E.mo.location.z, .7, rgb=(255, 236, 214)); q = su(t / d); E.mira((PX + me(3.9, 3.5, q), me(.6, .1, q), HT + 1.35), (PX, -.5, HT + 1.5), 23, me(3, -2, q))
+    u = math.sin(t * 3); m_ = E.sujeta(t, .1, 'm', .0, cab=(4, -24 + 4 * u), tor=(0, 3 * u)); E.mo.location.z = HT + 2.19; m_.cara(boca=.5, parp=.15); s = E.s; quieto(s, PX + .12, -1.02, 24, t, braI=(52, -20), antI=70, braD=(52, -14), antD=62, cab=(22, 8)); s.raiz.location.z = HT; s.cara(boca=.25, parp=.3); bpy.context.view_layer.update(); E.beb.location = s.j['tor'].matrix_world @ Vector((6.2 * Q, 0, 6.5 * Q)); E.beb.rotation_euler = (rad(6 + 5 * u), rad(-20), rad(24)); lz(E, T0(.2), .5, .95, 1.4, (255, 226, 190), DOR, (255, 190, 150)); brillo(E, E.mo.location.z, .3, rgb=(255, 236, 214)); q = su(t / d); E.mira((PX + me(3.9, 3.5, q), me(.6, .1, q), HT + 1.35), (PX, -.5, HT + 1.5), 23, me(3, -2, q))
 @plano(14, 'luna', ALD + ('flor',), 'f12b')
 def m(E, t, d):
     """Al pie de la torre, los vecinos con la cabeza baja alrededor de una amapola."""
@@ -192,11 +192,11 @@ def m(E, t, d):
 @plano((14, .96, 0), 'alba', ALD + ('moon', 'bebe'), 'ms')
 def m(E, t, d):
     """La luna sube y la madre no la suelta. El padre, con el bebe en brazos, estira una mano."""
-    z = .1 + 5.2 * (t / 1.9) ** 1.7; m_ = E.sujeta(t, .1, 'm', z, musI=(24 * math.sin(t * 9), 6), musD=(-24 * math.sin(t * 9), 6), panI=-20, panD=-20, cab=(20, 0)); m_.cara(susto=.6, boca=.5); s = E.s; quieto(s, PX + .35, -.95, 12, t, braI=(me(60, 168, en(t, 0, .3)), 4), antI=6, braD=(52, -14), antD=66, cab=(-38, 10), tor=(-8, 0)); s.raiz.location.z = HT; s.cara(susto=1, boca=.8, pena=.6); bpy.context.view_layer.update(); E.beb.location = s.j['tor'].matrix_world @ Vector((6.0 * Q, -.08, 6.0 * Q)); E.beb.rotation_euler = (rad(8), rad(-20), rad(12)); lz(E, T0(.2), 1.1, 1., 1.4, (255, 226, 190), DOR, (255, 190, 150)); k = en(t, .1, d); E.mira((PX + me(4.6, 5.2, k), me(1.2, .7, k), HT + .75), (PX - .2, -.2, HT + me(1.9, 4.6, k)), me(21, 17, k), me(-2, 3, k))
+    z = .1 + 5.2 * (t / 1.9) ** 1.7; m_ = E.sujeta(t, .1, 'm', z, musI=(24 * math.sin(t * 9), 6), musD=(-24 * math.sin(t * 9), 6), panI=-20, panD=-20, cab=(20, 0)); m_.cara(susto=.6, boca=.5); s = E.s; quieto(s, PX + .35, -.95, 12, t, braI=(me(60, 168, en(t, 0, .3)), 4), antI=6, braD=(52, -14), antD=66, cab=(-38, 10), tor=(-8, 0)); s.raiz.location.z = HT; s.cara(susto=1, boca=.8, pena=.6); bpy.context.view_layer.update(); E.beb.location = s.j['tor'].matrix_world @ Vector((6.0 * Q, -.08, 6.0 * Q)); E.beb.rotation_euler = (rad(8), rad(-20), rad(12)); lz(E, T0(.2), .55, 1., 1.4, (255, 226, 190), DOR, (255, 190, 150)); k = en(t, .1, d); E.mira((PX + me(4.6, 5.2, k), me(1.2, .7, k), HT + .75), (PX - .2, -.2, HT + me(1.9, 4.6, k)), me(21, 17, k), me(-2, 3, k))
 @plano((14, 2.57, 0), 'alba', ALD + ('moon',), 'm')
 def m(E, t, d):
     """De cerca, en el aire: aprieta los ojos y se agarra con las dos manos."""
-    z = 9 + 1.2 * t; w = math.sin(t * 5); m_ = E.sujeta(t, .4, 'm', z, musI=(18 * w, 8), musD=(-18 * w, 8), panI=-24, panD=-24, cab=(-4, 6 * w)); m_.raiz.rotation_euler.x = rad(5 * w); m_.cara(parp=en(t, .25, .45), pena=.6, susto=.4 * (t < .3), boca=.2); lz(E, T0(z), .9, .9, 1.4, (255, 226, 190), DOR, (255, 190, 150)); brillo(E, E.mo.location.z, .6); q = su(t / d); E.mira((PX + me(3.5, 3.0, q), me(-.9, -.4, q), HT + z + .6), (PX, 0, HT + z + 1.55), 23, me(5, -3, q))
+    z = 9 + 1.2 * t; w = math.sin(t * 5); m_ = E.sujeta(t, .4, 'm', z, musI=(18 * w, 8), musD=(-18 * w, 8), panI=-24, panD=-24, cab=(-4, 6 * w)); m_.raiz.rotation_euler.x = rad(5 * w); m_.cara(parp=en(t, .25, .45), pena=.6, susto=.4 * (t < .3), boca=.2); lz(E, T0(z), .45, .9, 1.4, (255, 226, 190), DOR, (255, 190, 150)); brillo(E, E.mo.location.z, .25); q = su(t / d); E.mira((PX + me(3.5, 3.0, q), me(-.9, -.4, q), HT + z + .6), (PX, 0, HT + z + 1.55), 23, me(5, -3, q))
 @plano(15, 'cuarto', ('cuarto', 'vela', 'banco') + NOT, 'sh')
 def m(E, t, d):
     """El cuarto: el padre, sentado junto a la cama, tararea; el hijo duerme."""
@@ -272,7 +272,7 @@ def _calle(E, t, zl, L=FI, x=-2.9, am=4., dx=3., w=1.7):
 @plano(21, 'plata', ALD + ('moon', 'silla'), 'hspfb12345', True)
 def m(E, t, d):
     """De lejos: una fila larguisima de gente, de la luna a la calle."""
-    _calle(E, t, _dz(FI) + .2 + .5 * t); _caras(E, 'hspf12345', t); lz(E, (-2.9, 0, 6), 1.5, 2.6, 2.); foco(E.k4, (-3, 0, 20), (-3, 0, 5), 900, LUN, 4); q = su(t / d); E.mira((me(15.5, 13.5, q), me(-5, -3, q), me(3.2, 4.0, q)), (-4.4, 0, me(11.6, 12.2, q)), 17, me(-3, 2, q))
+    _calle(E, t, _dz(FI) + .2 + .5 * t); _caras(E, 'hspf12345', t); lz(E, (-2.9, 0, 6), 1.5, 2.6, 2.); foco(E.k4, (-3, 0, 20), (-3, 0, 5), 900, LUN, 4); q = su(t / d); E.mira((me(15.2, 13.5, q), me(-4.5, -3, q), me(3.2, 4.0, q)), (-4.4, 0, me(11.6, 12.2, q)), 17, me(-3, 2, q))
 @plano((21, 2.13, 0), 'plata', ALD + ('moon', 'silla'), 'hspfb12345', True)
 def m(E, t, d):
     """Desde la luna hacia abajo: la fila entera y la calle, diminuta."""

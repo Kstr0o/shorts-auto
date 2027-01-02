@@ -41,7 +41,7 @@ def astro(nombre, L, pal, emis, semilla=3, n=14, crater=7):
             for _ in range(crater):
                 a, b, R = r.uniform(1.5, n - 1.5), r.uniform(1.5, n - 1.5), r.choice((1.1, 1.6, 2.3, 2.9)); d = np.hypot(U[:, None] - a, U[None] - b); h[d < R] = 1; m[d < R] = 2 + (r.random((n, n))[d < R] < .35); m[(d >= R) & (d < R + .8) & (h == 0)] = 0
             for i in range(n):
-                for j in range(n): p = [0, 0, 0]; t = [q * 1.002] * 3; p[eje] = sg * (L / 2 - q / 2 - .16 * h[i, j]); o = [e for e in range(3) if e != eje]; p[o[0]], p[o[1]] = (i + .5) * q - L / 2, (j + .5) * q - L / 2; C.append((p[0], p[1], p[2] + L / 2, *t)); I.append(int(m[i, j]))
+                for j in range(n): p = [0, 0, 0]; t = [q * (1.002 + .003 * eje)] * 3; p[eje] = sg * (L / 2 - q / 2 - .16 * h[i, j]); o = [e for e in range(3) if e != eje]; p[o[0]], p[o[1]] = (i + .5) * q - L / 2, (j + .5) * q - L / 2; C.append((p[0], p[1], p[2] + L / 2, *t)); I.append(int(m[i, j]))
     return cajas(nombre, C, M, I)
 
 
