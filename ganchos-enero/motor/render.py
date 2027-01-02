@@ -25,6 +25,7 @@ if A.gpu:
 sc.view_settings.view_transform = 'AgX'
 try: sc.view_settings.look = 'AgX - Medium High Contrast'
 except Exception: pass
+if os.environ.get('VISTA'): v = os.environ['VISTA'].split(','); sc.view_settings.view_transform = v[0]; sc.view_settings.look = v[1]; sc.view_settings.exposure = float(v[2])   # prueba de color: transformacion, aspecto, exposicion
 ext = 'png' if A.png else 'webp'; r.image_settings.file_format = ext.upper(); r.image_settings.quality = 97; r.image_settings.compression = 30   # webp: ocupa unas 6 veces menos que png
 sel = [p for p in A.planos.split(',') if p]
 V = None
