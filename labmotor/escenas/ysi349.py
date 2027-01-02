@@ -1,7 +1,7 @@
 # Escena: el ascensor de los ocho cables. El de al lado solo sabe pulsar un boton. Contador de cables arriba en todos los planos.
 from base import *
 from piezas import *
-TX = {'en': dict(hook='', lob='LOBBY', cab='CABLES', ok='1 IS ENOUGH', spare='SPARES', rope='SPEED ROPE', clack='CLACK!', dots='...')}[LANG]
+TX = {'en': dict(hook='', lob='LOBBY', cab='CABLES', ok='1 IS ENOUGH', spare='SPARES', rope='SPEED ROPE', clack='CLACK!', dots='...', piso='FLOOR')}[LANG]
 TIPO = dict(pelo='#3a2b22', piel='#f0b48c', coat='#c2394a')
 ACERO, OSC = '#c9ced8', '#23253a'
 
@@ -21,6 +21,7 @@ def _cuenta(n, q):
     base._D[0].rounded_rectangle([v * S for v in (52, 60, 488, 142)], 22 * S, K, Y, 4 * S)
     for k in range(8): x = 88 + 38 * k; _D = base._D[0]; _D.rounded_rectangle([v * S for v in (x - 9, 78, x + 9, 124)], 6 * S, (VERDE if n > 3 else Y if n > 1 else ROJO) if k < n else '#3a3f5c')
     stxt(436, 101, str(n), 56 + 14 * (1 - q), W_, 3)
+    base._D[0].rounded_rectangle([v * S for v in (168, 152, 372, 208)], 14 * S, K, ROJO, 4 * S); stxt(270, 180, f"{TX['piso']} {32 + n}", 34, ROJO, 0)   # un piso menos por cada cable
 def cabina(y=250, h=560, luz=1., panel=1):
     """cabina abierta por delante: techo, paredes, suelo y botonera"""
     rect(30, y, 480, h, '#d9b98a' if luz else '#6a5a4a', 14, 9); rect(52, y + 34, 436, h - 96, '#8fa3b8' if luz else '#3b4458', 6, 6)
@@ -38,11 +39,11 @@ def el(x, y, m, t, **k): return gente(x, y, m, t, **k, **TIPO)
 
 R1 = .12
 def f0(t, u):
-    hueco(t); q = e((t + .10) / .22); n = 8 if t < .02 else 7; d = 26 * sin(t * 24) * math.exp(-3.2 * max(0, t - R1)); y = 400 + d + 10 * (t > R1)
+    hueco(t, -260); q = e((t + .10) / .22); n = 8 if t < .02 else 7; d = 26 * sin(t * 24) * math.exp(-3.2 * max(0, t - R1)); y = 400 + d + 10 * (t > R1)
     cables(t, 8, -60, y, 3, max(.12, q)); cabina(y, 620); yo(178, y + 235, 1.42, t, eyes=1, scare=1, look=-.2, down=-.7, tilt=-.10 + .05 * sin(t * 20)); el(372, y + 268, 1.15, t, eyes=1, scare=.9, look=.1, down=-.6, tilt=.12)
     chispas(244, 190, (t + .06) / .7, 22, 330); cuenta(n, t, e((t - .05) / .2)) if t > .02 else cuenta(8)
-def f1(t, u): hueco(t); cables(t, 7, -60, 250); cabina(); p = abs(sin(t * 13)); el(300, 510, 1.5, t, grimace=.8, look=.8, reachL=(452 - 30 * p, 545), reach=1); yo(110, 560, 1.05, t, look=.9, scare=.35); golpe(452, 549, 44 * (p < .3), t); stag(388, 700, TX['lob'], ROJO, 34); cuenta(7)
-def f2(t, u): q = e((u - .06) / .16); hueco(t); cables(t, 7, -60, 330, 6, q); cabina(330); yo(170, 560, 1.15, t, scare=.8 * (u < .5), down=-.5 if u < .5 else .9); el(380, 580, 1.0, t, scare=.6); chispas(400, 130, (u - .08) / .3, 14, 200); cuenta(7 if u < .08 else 6, t, e((u - .08) / .1))
+def f1(t, u): hueco(t, -260); cables(t, 7, -60, 250); cabina(); p = abs(sin(t * 13)); el(300, 510, 1.5, t, grimace=.8, look=.8, reachL=(452 - 30 * p, 545), reach=1); yo(110, 560, 1.05, t, look=.9, scare=.35); golpe(452, 549, 44 * (p < .3), t); stag(388, 700, TX['lob'], ROJO, 34); cuenta(7)
+def f2(t, u): q = e((u - .06) / .16); hueco(t, -260); cables(t, 7, -60, 330, 6, q); cabina(330); yo(170, 560, 1.15, t, scare=.8 * (u < .5), down=-.5 if u < .5 else .9); el(380, 580, 1.0, t, scare=.6); chispas(400, 130, (u - .08) / .3, 14, 200); cuenta(7 if u < .08 else 6, t, e((u - .08) / .1))
 def f3(t, u):
     hueco(t); line([(270, -60), (270, 330)], K, 78); line([(270, -60), (270, 330)], ACERO, 62); [line([(242, y), (298, y + 46)], '#8b93a8', 11) for y in range(-60, 330, 44)]
     cabina(330, 520, 1, 0); [gente(x, 560, .82, t, smile=1, look=.4 * sin(t * 2 + x), **k) for x, k in ((116, TIPO), (220, ABUELA), (322, dict(coat='#2f8f5f')), (426, PAPA))]; stag(270, 235, TX['ok'], VERDE, 38)

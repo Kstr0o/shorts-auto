@@ -5,21 +5,20 @@
  "formato": "vertical",
  "formula": "escalera",
  "estilo": "plano",
- "titulo": "My Dog Said I Have Until Friday",
- "descripcion": "He talked last night. Then he went back to being a dog.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "titulo": "My Dog Talked. He Said Don't Trust Your Wife",
+ "descripcion": "He said one thing about my wife. Then he went back to being a dog.\n\nFull story: {enlace_largo}\n\n#story #animation",
  "tags": [
   "talking dog story",
   "funny animated story",
-  "my dog talked"
+  "marriage story"
  ],
- "originalidad": "El perro mete miedo una semana para librarse de que le corten las unas.",
+ "originalidad": "El perro te pone en contra de tu mujer una semana para librarse de que le corten las unas.",
  "reparto": {
   "ME": {
    "color": "#5aa0e0",
    "halo": "#ff7a2e",
    "pelo": "corto",
-   "peloColor": "#8a4a20",
-   "k": 0.82
+   "peloColor": "#8a4a20"
   },
   "DOG": {
    "color": "#c98a4a",
@@ -34,21 +33,30 @@
    "peloColor": "#e8e8ec",
    "gabardina": "#ffffff",
    "piernas": "#e8ecf4"
+  },
+  "WIFE": {
+   "color": "#e86a9a",
+   "halo": "#fff",
+   "pelo": "largo",
+   "peloColor": "#8a4a20"
   }
  },
  "gancho": {
-  "formula": "cuenta atras",
-  "porque": "Un perro enorme hablandote a la cara y una fecha limite.",
+  "formula": "frase-fuera-de-sitio",
+  "porque": "Lo dice un perro, va contra tu mujer y no se puede comprobar: quieres saber que ha hecho ella.",
+  "pierde": "el marido, la confianza en su mujer",
+  "cantidad": "los dias hasta el viernes",
+  "fotograma0": "el perro hablando encima de la cama y el hombre con las manos en alto",
   "descartados": [
-   "My dog wakes me up at three to say one word: run.",
-   "My dog can talk, and he only does it when he's scared.",
-   "Somebody's coming for my dog on Friday.",
+   "My dog talked last night. He said: you've got until Friday.",
+   "My dog just told me my wife is planning something.",
+   "My dog only talks when my wife leaves the room.",
+   "My dog says my wife made a call. Friday, nine in the morning.",
    "My dog told me to push the couch against the door.",
-   "My dog's been counting days. Out loud.",
    "I took out the doorbell because my dog said so.",
+   "My wife says our dog can't talk. He says she's lying.",
    "My dog won't eat. He says it's almost Friday.",
-   "My dog knows who's coming. She wears white.",
-   "My dog said my name last night, and then he said run."
+   "Somebody's coming for my dog on Friday, and my wife knows who."
   ]
  },
  "escenas": [
@@ -59,7 +67,7 @@
    "quien": [
     {
      "id": "DOG",
-     "en": "lado",
+     "en": "encima",
      "pose": "quieto",
      "e": "serio",
      "habla": 1,
@@ -86,60 +94,43 @@
        1
       ]
      ]
-    }
-   ],
-   "planos": [
-    {
-     "cam": "cara:DOG",
-     "zoom": [
-      1.5,
-      1.8,
-      0.3
-     ],
-     "giro": [
-      -9,
-      2
-     ],
-     "golpes": [
-      0.22
-     ]
-    }
-   ],
-   "texto": "My dog talked last night.",
-   "musica": "misterio"
-  },
-  {
-   "sitio": "dormitorio",
-   "hora": "tarde",
-   "animo": "neutro",
-   "quien": [
-    {
-     "id": "DOG",
-     "en": "encima",
-     "pose": "quieto",
-     "e": "serio",
-     "habla": 1
     },
     {
      "id": "ME",
      "en": "lado",
      "pose": "susto",
      "e": "susto"
+    },
+    {
+     "id": "WIFE",
+     "en": "ventana",
+     "pose": "saludar",
+     "e": "feliz"
     }
    ],
    "planos": [
     {
-     "cam": "dos:DOG,ME"
+     "cam": "dos:DOG,ME",
+     "giro": [
+      -7,
+      1
+     ],
+     "golpes": [
+      0.22
+     ],
+     "peso": 1.7
     },
     {
-     "cam": "cara:DOG",
+     "cam": "cara:WIFE",
      "zoom": [
-      1.4,
-      1.8
+      1.2,
+      1.5,
+      0.6
      ]
     }
    ],
-   "texto": "He said: you've got until Friday."
+   "texto": "My dog talked last night. He said: don't trust your wife.",
+   "musica": "misterio"
   },
   {
    "sitio": "dormitorio",
@@ -164,7 +155,45 @@
      "cam": "dos:ME,DOG"
     }
    ],
-   "texto": "I said, what happens Friday? And he went back to being a dog."
+   "texto": "I said, why? And he went back to being a dog."
+  },
+  {
+   "sitio": "cocina",
+   "hora": "dia",
+   "animo": "neutro",
+   "quien": [
+    {
+     "id": "WIFE",
+     "en": "encimera",
+     "pose": "telefono",
+     "e": "feliz",
+     "objeto": "telefono"
+    },
+    {
+     "id": "ME",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "miedo"
+    }
+   ],
+   "planos": [
+    {
+     "cam": {
+      "x": 960,
+      "y": 680,
+      "z": 0.8,
+      "fijo": true
+     }
+    },
+    {
+     "cam": "medio:WIFE"
+    }
+   ],
+   "texto": "Wednesday, she's on the phone. Friday at nine, she says. No, he doesn't know.",
+   "transicion": "barrido",
+   "etiquetas": [
+    "WEDNESDAY"
+   ]
   },
   {
    "sitio": "salon",
@@ -194,11 +223,8 @@
      ]
     }
    ],
-   "texto": "Wednesday, he does it again. She's coming, he says. The lady in white.",
-   "transicion": "barrido",
-   "etiquetas": [
-    "WEDNESDAY"
-   ]
+   "texto": "She's coming, says the dog. The lady in white.",
+   "transicion": "barrido"
   },
   {
    "sitio": "pasillo_casa",
@@ -316,7 +342,7 @@
      "cam": "medio:DOG"
     }
    ],
-   "texto": "Thursday, he won't eat. He just stares at the door. She always finds me, he says.",
+   "texto": "Thursday, he won't eat. He just stares at the door. Your wife smiled at me, he says.",
    "transicion": "barrido",
    "etiquetas": [
     "THURSDAY"
@@ -442,6 +468,12 @@
      "en": "puerta",
      "pose": "quieto",
      "e": "miedo"
+    },
+    {
+     "id": "WIFE",
+     "en": "izquierda",
+     "pose": "saludar",
+     "e": "feliz"
     }
    ],
    "planos": [

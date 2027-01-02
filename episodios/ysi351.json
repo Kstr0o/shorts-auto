@@ -24,17 +24,20 @@
  "originalidad": "A countdown by miles of height with a passenger who never stops chewing.",
  "gancho": {
   "formula": "te-esta-pasando",
-  "porque": "It is the fear everybody has in a window seat, and the height tells you how much is left.",
+  "porque": "The fear everybody has in a window seat, with the height as the thing that runs out, and one person who doesn't care.",
+  "pierde": "tu y todo el avion",
+  "cantidad": "las millas de altura que quedan",
+  "fotograma0": "los dos en sus asientos, el motor soltando humo en la ventana y el cartel 6 MI; el de al lado mastica",
   "descartados": [
+   "Both engines just quit. You're six miles up.",
+   "Your plane has no engines left, and six miles to fall.",
    "What if your plane ran out of fuel?",
    "Your plane just became a glider.",
    "The engines are off, and the captain is looking for an island.",
-   "You are six miles up in something with no engines.",
-   "It is very quiet on this plane.",
-   "The lights just died at thirty thousand feet.",
+   "You have nineteen minutes, no engines, and an ocean.",
    "Your captain gets one try.",
-   "A tiny propeller just fell out of your plane. Good.",
-   "How far can a plane fly with no engines?"
+   "The engine outside your window just stopped.",
+   "Two engines out, three hundred people, one island."
   ]
  },
  "musica": "tension",
@@ -43,12 +46,12 @@
  "escenas": [
   {
    "texto": {
-    "en": "Both engines just quit. You're six miles up."
+    "en": "Both engines just died. Your plane has six miles to land."
    }
   },
   {
    "texto": {
-    "en": "And it's so quiet, you can hear somebody chewing."
+    "en": "And the guy next to you is still chewing."
    }
   },
   {
@@ -103,7 +106,7 @@
   },
   {
    "texto": {
-    "en": "And somebody is still chewing. So you get on the next flight, and..."
+    "en": "And he's still chewing. So you get on the next flight, and..."
    }
   }
  ]

@@ -10,7 +10,7 @@
   "en": "How Long Do You Have in a Sinking Car? 🚗"
  },
  "descripcion": {
-  "en": "About a minute. Seat belt off, window open, everybody out, kids first. Not the door: the water holds it shut. And do not stop to call anyone until you are out.\n\n#Shorts #survival"
+  "en": "About a minute. Seat belt off, window open, everybody out, kids first. Not the door: the water holds it shut. And do not stop to call anyone, not even your mom, until you are out.\n\n#Shorts #survival"
  },
  "tags": {
   "en": [
@@ -23,17 +23,20 @@
  "originalidad": "A one minute countdown where the thing you do by instinct is the thing that wastes it, and it pays off after the end.",
  "gancho": {
   "formula": "reto",
-  "porque": "The clock is in the first line and the viewer is already making the mistake.",
+  "porque": "A clock, a way out and the mistake everybody would make, all in the first breath; mom pays it off after the end.",
+  "pierde": "tu, el minuto que tienes para salir",
+  "cantidad": "los segundos",
+  "fotograma0": "el coche de frente medio hundido, tu dentro con el telefono en la oreja y el reloj en 1:00",
   "descartados": [
-   "What if your car went off a bridge?",
-   "Your car is floating. That is the bad news.",
-   "Your door will not open, and nobody locked it.",
-   "You are calling for help from the bottom of a lake.",
-   "Your feet just got wet inside your car.",
-   "The water is leaning on your door.",
+   "Your car just hit the water. You have one minute.",
+   "Your car is sinking, and you're on hold.",
+   "Your door won't open, and nobody locked it.",
+   "You're calling for help from the bottom of a lake.",
+   "Your car is floating. That's the bad news.",
    "Sixty seconds, and you just wasted ten.",
-   "Your window is the only door left.",
-   "A sinking car gives you one chance."
+   "Your car is filling up, and your mom isn't picking up.",
+   "Half a ton of water is holding your door shut.",
+   "Your window works for thirty more seconds."
   ]
  },
  "musica": "tension",
@@ -41,17 +44,12 @@
  "escenas": [
   {
    "texto": {
-    "en": "Your car just hit the water. You have one minute."
+    "en": "You have sixty seconds to get out of this car. And you're calling your mom."
    }
   },
   {
    "texto": {
-    "en": "And you're about to spend it on the wrong thing."
-   }
-  },
-  {
-   "texto": {
-    "en": "You grab your phone and call for help. It's ringing."
+    "en": "It's ringing."
    }
   },
   {
@@ -66,7 +64,7 @@
   },
   {
    "texto": {
-    "en": "You push the door. It won't move. There's half a ton of water leaning on it."
+    "en": "Forty. You push the door. It won't move. There's half a ton of water leaning on it."
    }
   },
   {
@@ -81,7 +79,7 @@
   },
   {
    "texto": {
-    "en": "A few more seconds, and the water reaches the glass, and that's stuck too."
+    "en": "Twenty. The water reaches the glass, and soon that's stuck too."
    }
   },
   {
@@ -101,12 +99,12 @@
   },
   {
    "texto": {
-    "en": "And down at the bottom, somebody finally picks up."
+    "en": "And down at the bottom, your mom picks up."
    }
   },
   {
    "texto": {
-    "en": "\"Hello? What's your emergency?\""
+    "en": "\"Honey? Are you driving?\""
    }
   }
  ]

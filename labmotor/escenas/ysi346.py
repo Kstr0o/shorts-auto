@@ -47,7 +47,7 @@ def f0(t, u):
     if t > T2 - .24: pata(lerp(330, 250, q2), lerp(330, 812, q2) - 520 * e((t - 1.75) / .3), .82, .3); polvo(250, 830, (t - T2) / .5)
     altura(('%.2f m' % (c / 100)).replace('.', ',') if c >= 100 else '%d cm' % c, 54)
 def f1(t, u):
-    q = e(u / .35); gato(270, 520, 1.62, t, 0, lerp(.02, 1, q), (0, .25), 1.02)
+    q = e(u / .35); gato(270, 520, 1.62, t, .9 * e((u - .35) / .2) * (.6 + .4 * sin(t * 9)), lerp(.02, 1, q), (0, .25), 1.02); [gota(270 + k * 62, 700 + 90 * ((t * 1.3 + k * .4) % 1), 11, '#bfe9ff') for k in (-1, 1)] if u > .5 else None
     for k in (-1, 1): tu(270 + k * 132 + 5, 486, .19, t, scare=1, step=1) if q > .5 else None
     altura(TX['h1'])
 def mesa(y=690): rect(-60, y, 700, 70, '#b9783f', 0, 7); rect(-60, y + 70, 700, 400, '#7a4a2a', 0); line([(-60, y + 22), (640, y + 22)], '#d79a5c', 7)

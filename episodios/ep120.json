@@ -10,10 +10,10 @@
   "en": "DAY 99: PEANUTS"
  },
  "titulo": {
-  "en": "Is There a Doctor on This Plane? He Wanted Peanuts (Day 99) 🥜"
+  "en": "He Wanted Peanuts. Now He's the Plane's Only Doctor (Day 99) 🥜"
  },
  "descripcion": {
-  "en": "Toni is up $688. Day 99: they ask for a doctor on the plane, and he had his hand up for something else.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
+  "en": "Toni is up $688. Day 99: he raised his hand for peanuts, and the plane needed a doctor.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
  },
  "tags": {
   "en": [
@@ -28,18 +28,21 @@
  },
  "originalidad": "A raised hand for peanuts becomes a medical emergency, and the peanuts are the cure.",
  "gancho": {
-  "formula": "frase-fuera-de-sitio",
-  "porque": "Se ve en un plano (la mano arriba) y todos hemos levantado la mano en mal momento.",
+  "formula": "te-esta-pasando",
+  "porque": "Un gesto que hace todo el mundo y el peor lio posible, los dos en la primera frase; la segunda lo sube: el enfermo es el que pilota.",
+  "pierde": "tu, que te descubran con un enfermo delante",
+  "cantidad": "la altura del avion",
+  "fotograma0": "tu con la mano levantada, la azafata con la bolsa de cacahuetes senalandote",
   "descartados": [
+   "\"Is there a doctor on this plane?\" And you just raised your hand for peanuts.",
    "The pilot just fainted, and everybody is looking at you.",
-   "You are the doctor now. You sell sandwiches.",
-   "Two hundred people are clapping for a man who wanted a snack.",
-   "They think you are a doctor, and you are too shy to say no.",
-   "The patient is flying the plane.",
-   "You raised your hand on a plane. Big mistake.",
-   "\"Say ah,\" you tell the pilot.",
-   "He is not a doctor. He is just polite.",
-   "You wanted peanuts. You got a patient."
+   "Two hundred people think you are a doctor. You sell sandwiches.",
+   "You have one patient, and he is flying the plane.",
+   "You wanted peanuts. You got a patient.",
+   "They just pushed you into the cockpit, and you are not a doctor.",
+   "The pilot says ah, and the plane goes down.",
+   "Nobody on this plane can fly it, and you just told them you are a doctor.",
+   "If your patient faints, two hundred people fall with him."
   ]
  },
  "escenas": [
@@ -50,16 +53,16 @@
      "n": "madre",
      "expr": "sorpresa",
      "pose": "señala",
-     "x": 860,
-     "y": 1900,
+     "x": 890,
+     "y": 1960,
      "escala": 1.35,
      "girar": true,
      "mueve": [
       [
        0,
-       330,
+       40,
        0,
-       8
+       4
       ],
       [
        0.28,
@@ -79,15 +82,16 @@
      "n": "toni",
      "expr": "sorpresa",
      "pose": "alto",
-     "x": 400,
+     "x": 480,
      "y": 2560,
      "escala": 1.9,
      "sudor": true,
+     "girar": true,
      "mueve": [
       [
        0,
        0,
-       130,
+       60,
        -5
       ],
       [
@@ -111,14 +115,75 @@
      ]
     }
    ],
-   "objetos": [],
+   "objetos": [
+    {
+     "tipo": "dibujo",
+     "svg": "<path d=\"M-90,-120 L90,-120 L100,120 L-100,120 Z\" fill=\"#e63946\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-90,-120 L-70,-140 L-45,-120 L-20,-140 L0,-120 L25,-140 L50,-120 L70,-140 L90,-120\" fill=\"#f4f4f4\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-76\" y=\"-40\" width=\"152\" height=\"70\" rx=\"12\" fill=\"#ffd60a\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"12\" font-family=\"Arial\" font-weight=\"900\" font-size=\"28\" text-anchor=\"middle\" fill=\"#1b1b1f\">PEANUTS</text>",
+     "x": 890,
+     "y": 1420,
+     "escala": 1.15,
+     "mueve": [
+      [
+       0,
+       0,
+       60,
+       -14
+      ],
+      [
+       0.2,
+       0,
+       -50,
+       8
+      ],
+      [
+       0.4,
+       0,
+       0,
+       -4
+      ]
+     ]
+    },
+    {
+     "tipo": "dibujo",
+     "svg": "<path d=\"M-95,-150 Q-110,40 0,90 Q110,40 95,-150\" fill=\"none\" stroke=\"#1b1b1f\" stroke-width=\"40\" stroke-linecap=\"round\"/><path d=\"M-95,-150 Q-110,40 0,90 Q110,40 95,-150\" fill=\"none\" stroke=\"#3d7be0\" stroke-width=\"24\" stroke-linecap=\"round\"/><path d=\"M0,90 Q10,170 60,200\" fill=\"none\" stroke=\"#1b1b1f\" stroke-width=\"40\"/><path d=\"M0,90 Q10,170 60,200\" fill=\"none\" stroke=\"#3d7be0\" stroke-width=\"24\"/><circle cx=\"72\" cy=\"214\" r=\"46\" fill=\"#dfe5ee\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"72\" cy=\"214\" r=\"24\" fill=\"#aab4c4\"/>",
+     "x": 480,
+     "y": 1660,
+     "escala": 1.25,
+     "mueve": [
+      [
+       0,
+       0,
+       -1700,
+       30
+      ],
+      [
+       1.75,
+       0,
+       -1700,
+       30
+      ],
+      [
+       1.95,
+       0,
+       30,
+       -4
+      ],
+      [
+       2.1,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
    "texto": {
-    "en": "\"Is there a doctor on this plane?\" And you just raised your hand for peanuts."
+    "en": "You raised your hand for peanuts. Now you're the plane's only doctor."
    },
    "destacar": {
     "en": [
-     "doctor",
-     "peanuts."
+     "peanuts.",
+     "doctor."
     ]
    },
    "camara": {
@@ -136,10 +201,110 @@
     ],
     "golpes": [
      0.16,
-     1.2
+     1.95
     ]
    },
-   "y_sub": 1560
+   "y_sub": 1600
+  },
+  {
+   "fondo": "habitacion",
+   "personajes": [
+    {
+     "n": "banquero",
+     "expr": "triste",
+     "pose": "arriba",
+     "x": 620,
+     "y": 1980,
+     "escala": 1.75,
+     "sudor": true,
+     "girar": true,
+     "mueve": [
+      [
+       0,
+       0,
+       -40,
+       -16
+      ],
+      [
+       0.4,
+       0,
+       30,
+       -26
+      ],
+      [
+       0.9,
+       0,
+       -10,
+       -18
+      ],
+      [
+       1.4,
+       0,
+       40,
+       -30
+      ]
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "dibujo",
+     "svg": "<rect x=\"-700\" y=\"-1100\" width=\"1400\" height=\"2300\" fill=\"#3b4254\"/><path d=\"M-600,-640 L-30,-700 L-30,120 L-600,170 Z\" fill=\"#8fd8ff\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M600,-640 L30,-700 L30,120 L600,170 Z\" fill=\"#8fd8ff\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#ffffff\"><ellipse cx=\"-380\" cy=\"-420\" rx=\"120\" ry=\"44\"/><ellipse cx=\"-330\" cy=\"-454\" rx=\"70\" ry=\"46\"/></g><g fill=\"#ffffff\"><ellipse cx=\"-180\" cy=\"-60\" rx=\"120\" ry=\"44\"/><ellipse cx=\"-130\" cy=\"-94\" rx=\"70\" ry=\"46\"/></g><g fill=\"#ffffff\"><ellipse cx=\"230\" cy=\"-300\" rx=\"120\" ry=\"44\"/><ellipse cx=\"280\" cy=\"-334\" rx=\"70\" ry=\"46\"/></g><g fill=\"#ffffff\"><ellipse cx=\"420\" cy=\"40\" rx=\"120\" ry=\"44\"/><ellipse cx=\"470\" cy=\"6\" rx=\"70\" ry=\"46\"/></g><rect x=\"-700\" y=\"-1100\" width=\"1400\" height=\"300\" fill=\"#2b3140\"/><rect x=\"-420\" y=\"-990\" width=\"70\" height=\"44\" rx=\"10\" fill=\"#e63946\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-280\" y=\"-990\" width=\"70\" height=\"44\" rx=\"10\" fill=\"#ffd60a\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-140\" y=\"-990\" width=\"70\" height=\"44\" rx=\"10\" fill=\"#7cd992\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"0\" y=\"-990\" width=\"70\" height=\"44\" rx=\"10\" fill=\"#e63946\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"140\" y=\"-990\" width=\"70\" height=\"44\" rx=\"10\" fill=\"#ffd60a\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"280\" y=\"-990\" width=\"70\" height=\"44\" rx=\"10\" fill=\"#7cd992\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"420\" y=\"-990\" width=\"70\" height=\"44\" rx=\"10\" fill=\"#e63946\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+     "x": 540,
+     "y": 900,
+     "escala": 1,
+     "detras": true,
+     "mueve": [
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "tipo": "dibujo",
+     "svg": "<path d=\"M-560,0 Q0,-120 560,0 L560,420 L-560,420 Z\" fill=\"#2b2f3a\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-420\" cy=\"160\" r=\"46\" fill=\"#10131b\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-420,160 l20,-26\" stroke=\"#7cd992\" stroke-width=\"8\"/><circle cx=\"-280\" cy=\"130\" r=\"46\" fill=\"#10131b\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-280,130 l-20,-26\" stroke=\"#7cd992\" stroke-width=\"8\"/><circle cx=\"-140\" cy=\"100\" r=\"46\" fill=\"#10131b\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-140,100 l20,-26\" stroke=\"#7cd992\" stroke-width=\"8\"/><circle cx=\"0\" cy=\"70\" r=\"46\" fill=\"#10131b\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0,70 l-20,-26\" stroke=\"#7cd992\" stroke-width=\"8\"/><circle cx=\"140\" cy=\"100\" r=\"46\" fill=\"#10131b\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M140,100 l20,-26\" stroke=\"#7cd992\" stroke-width=\"8\"/><circle cx=\"280\" cy=\"130\" r=\"46\" fill=\"#10131b\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M280,130 l-20,-26\" stroke=\"#7cd992\" stroke-width=\"8\"/><circle cx=\"420\" cy=\"160\" r=\"46\" fill=\"#10131b\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M420,160 l20,-26\" stroke=\"#7cd992\" stroke-width=\"8\"/>",
+     "x": 540,
+     "y": 1700,
+     "escala": 1.1,
+     "mueve": [
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "texto": {
+    "en": "And the patient is flying the plane."
+   },
+   "destacar": {
+    "en": [
+     "patient",
+     "flying"
+    ]
+   },
+   "camara": {
+    "zoom": [
+     1.12,
+     1.2
+    ],
+    "giro": [
+     -13,
+     9
+    ],
+    "foco": [
+     560,
+     900
+    ],
+    "golpes": [
+     0.02,
+     0.9
+    ]
+   },
+   "y_sub": 560
   },
   {
    "fondo": "lab:28-avion-pasillo",
@@ -591,11 +756,12 @@
     }
    ],
    "texto": {
-    "en": "Now the whole plane is clapping for you."
+    "en": "The whole plane is clapping."
    },
    "destacar": {
     "en": [
-     "clapping"
+     "plane",
+     "clapping."
     ]
    },
    "camara": {
@@ -717,12 +883,12 @@
    ],
    "objetos": [],
    "texto": {
-    "en": "They push him to the front. Past first class. Past the curtain."
+    "en": "They push him to the front. Past first class. Through the little door."
    },
    "destacar": {
     "en": [
      "push",
-     "curtain."
+     "door."
     ]
    },
    "camara": {
@@ -740,122 +906,6 @@
     ],
     "golpes": [
      0.05
-    ]
-   },
-   "y_sub": 560
-  },
-  {
-   "fondo": "habitacion",
-   "personajes": [
-    {
-     "n": "banquero",
-     "expr": "triste",
-     "pose": "normal",
-     "x": 560,
-     "y": 1880,
-     "escala": 1.6,
-     "girar": true,
-     "mueve": [
-      [
-       0,
-       0,
-       0,
-       0
-      ],
-      [
-       1.7,
-       60,
-       60,
-       -24
-      ],
-      [
-       2.6,
-       70,
-       80,
-       -30
-      ]
-     ]
-    }
-   ],
-   "objetos": [
-    {
-     "tipo": "dibujo",
-     "svg": "<rect x=\"-700\" y=\"-1100\" width=\"1400\" height=\"2300\" fill=\"#3b4254\"/><path d=\"M-600,-640 L-30,-700 L-30,120 L-600,170 Z\" fill=\"#8fd8ff\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M600,-640 L30,-700 L30,120 L600,170 Z\" fill=\"#8fd8ff\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g fill=\"#ffffff\"><ellipse cx=\"-380\" cy=\"-420\" rx=\"120\" ry=\"44\"/><ellipse cx=\"-330\" cy=\"-454\" rx=\"70\" ry=\"46\"/></g><g fill=\"#ffffff\"><ellipse cx=\"-180\" cy=\"-60\" rx=\"120\" ry=\"44\"/><ellipse cx=\"-130\" cy=\"-94\" rx=\"70\" ry=\"46\"/></g><g fill=\"#ffffff\"><ellipse cx=\"230\" cy=\"-300\" rx=\"120\" ry=\"44\"/><ellipse cx=\"280\" cy=\"-334\" rx=\"70\" ry=\"46\"/></g><g fill=\"#ffffff\"><ellipse cx=\"420\" cy=\"40\" rx=\"120\" ry=\"44\"/><ellipse cx=\"470\" cy=\"6\" rx=\"70\" ry=\"46\"/></g><rect x=\"-700\" y=\"-1100\" width=\"1400\" height=\"300\" fill=\"#2b3140\"/><rect x=\"-420\" y=\"-990\" width=\"70\" height=\"44\" rx=\"10\" fill=\"#e63946\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-280\" y=\"-990\" width=\"70\" height=\"44\" rx=\"10\" fill=\"#ffd60a\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-140\" y=\"-990\" width=\"70\" height=\"44\" rx=\"10\" fill=\"#7cd992\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"0\" y=\"-990\" width=\"70\" height=\"44\" rx=\"10\" fill=\"#e63946\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"140\" y=\"-990\" width=\"70\" height=\"44\" rx=\"10\" fill=\"#ffd60a\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"280\" y=\"-990\" width=\"70\" height=\"44\" rx=\"10\" fill=\"#7cd992\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"420\" y=\"-990\" width=\"70\" height=\"44\" rx=\"10\" fill=\"#e63946\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
-     "x": 540,
-     "y": 900,
-     "escala": 1,
-     "detras": true,
-     "mueve": [
-      [
-       0,
-       0,
-       0
-      ]
-     ]
-    },
-    {
-     "tipo": "dibujo",
-     "svg": "<path d=\"M-560,0 Q0,-120 560,0 L560,420 L-560,420 Z\" fill=\"#2b2f3a\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-420\" cy=\"160\" r=\"46\" fill=\"#10131b\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-420,160 l20,-26\" stroke=\"#7cd992\" stroke-width=\"8\"/><circle cx=\"-280\" cy=\"130\" r=\"46\" fill=\"#10131b\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-280,130 l-20,-26\" stroke=\"#7cd992\" stroke-width=\"8\"/><circle cx=\"-140\" cy=\"100\" r=\"46\" fill=\"#10131b\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-140,100 l20,-26\" stroke=\"#7cd992\" stroke-width=\"8\"/><circle cx=\"0\" cy=\"70\" r=\"46\" fill=\"#10131b\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0,70 l-20,-26\" stroke=\"#7cd992\" stroke-width=\"8\"/><circle cx=\"140\" cy=\"100\" r=\"46\" fill=\"#10131b\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M140,100 l20,-26\" stroke=\"#7cd992\" stroke-width=\"8\"/><circle cx=\"280\" cy=\"130\" r=\"46\" fill=\"#10131b\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M280,130 l-20,-26\" stroke=\"#7cd992\" stroke-width=\"8\"/><circle cx=\"420\" cy=\"160\" r=\"46\" fill=\"#10131b\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M420,160 l20,-26\" stroke=\"#7cd992\" stroke-width=\"8\"/>",
-     "x": 540,
-     "y": 1650,
-     "escala": 1.1,
-     "mueve": [
-      [
-       0,
-       0,
-       0
-      ]
-     ]
-    },
-    {
-     "tipo": "dibujo",
-     "svg": "<rect x=\"-250\" y=\"-900\" width=\"500\" height=\"1500\" rx=\"24\" fill=\"#8a5a34\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-190\" y=\"-830\" width=\"380\" height=\"560\" rx=\"14\" fill=\"#a87344\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"190\" cy=\"-80\" r=\"26\" fill=\"#ffd60a\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
-     "x": 540,
-     "y": 1240,
-     "escala": 1.75,
-     "mueve": [
-      [
-       0,
-       0,
-       0
-      ],
-      [
-       0.9,
-       0,
-       0
-      ],
-      [
-       1.35,
-       1300,
-       0
-      ]
-     ]
-    }
-   ],
-   "texto": {
-    "en": "Through the little door. And the patient is the pilot."
-   },
-   "destacar": {
-    "en": [
-     "door.",
-     "pilot."
-    ]
-   },
-   "camara": {
-    "zoom": [
-     1.02,
-     1.2
-    ],
-    "giro": [
-     0,
-     -7
-    ],
-    "foco": [
-     540,
-     900
-    ],
-    "golpes": [
-     1.35
     ]
    },
    "y_sub": 560
@@ -1058,7 +1108,7 @@
      "tipo": "dibujo",
      "svg": "<path d=\"M-90,-120 L90,-120 L100,120 L-100,120 Z\" fill=\"#e63946\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-90,-120 L-70,-140 L-45,-120 L-20,-140 L0,-120 L25,-140 L50,-120 L70,-140 L90,-120\" fill=\"#f4f4f4\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-76\" y=\"-40\" width=\"152\" height=\"70\" rx=\"12\" fill=\"#ffd60a\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"12\" font-family=\"Arial\" font-weight=\"900\" font-size=\"28\" text-anchor=\"middle\" fill=\"#1b1b1f\">PEANUTS</text>",
      "x": 540,
-     "y": 1000,
+     "y": 1400,
      "escala": 1.7,
      "mueve": [
       [

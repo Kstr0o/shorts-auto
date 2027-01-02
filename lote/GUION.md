@@ -8,7 +8,7 @@
 
 ## 0. Las dos metricas (pedido del dueno 30/12: "centrarnos en las dos metricas que hacen que los videos viralicen")
 
-**Meta: que se queden 8 de cada 10 y que vean el 90 %.** Hoy se quedan 44-57 de cada 100 y ven el 60-69 %. De los que empiezan, al final llegan 3 de cada
+**Minimo: que se queden 85 de cada 100 y que vean el 95 %** (pedido del dueno 31/12; antes 80 y 90). Hoy se quedan 47-72 de cada 100 segun el canal y ven el 60-69 %. De los que empiezan, al final llegan 3 de cada
 10; para esa meta tienen que llegar 8. Datos y como rehacerlos: `estudio-retencion/` (256 Shorts nuestros con su curva).
 
 - **Se van entre el segundo 4 y el 10: en la segunda y la tercera frase.** Lo que pierde ahi casi siempre es salirse a un **caso ajeno** ("En 1954, en Alabama, una
@@ -17,18 +17,18 @@
 - **LA ESCALERA: 7 de los 14 de cada Laboratorio** (`"formula": "escalera"`, 35-50 s: 100-150 palabras en ES, 110-160 en EN). Todo te pasa a TI y cada frase es un
   peldano peor: el segundo 1, el segundo 10, el dia 3; 8 cables, 7, 5, 1. Un **contador en pantalla desde el fotograma 0** que baja o sube con cada peldano. El ultimo
   peldano vuelve a la primera frase. Aqui si vale el planeta entero ("Alguien acaba de quitar el tapon del mar") si se cuenta con los pies de alguien en el suelo.
-  Es aparte del tope de 3 de "el reloj". Los otros 7 siguen como en `README.md`. Modelos: `ysi346`-`ysi351`.
+  Es aparte del tope de 3 de "el reloj". Los otros 7 siguen como en `README.md`. Modelos: `ysi346`-`ysi352`.
   Las escaleras eran 24 de 110 y vieron el 74 % de media (caso ajeno, 63 %); desde el 1/12 casi no se hacian.
 - **El primer segundo es accion, no una postal.** Fotograma 0: una sola cosa enorme (media pantalla), clara, a mitad del golpe, y la frase dice lo que se ve. En ese
   segundo, camara torcida que se endereza y dos golpes. Nuestros Shorts de antes se movian 9 veces menos que el del golem de Minecraft (80 % se quedan).
   Como se hace en cada motor: `giro`, `golpes` y `fijo` en LabMotor; `"camara"` y `"mueve"` en Toni; `"zoom"`, `"giro"`, `"golpes"`, `"mueve"` y `"numero"` en el estilo plano de HSB.
-- **Comprobarlo antes de lanzar el lote:** `python3 motor/arranque.py hoja.jpg ysi352 ep123 his040_s4_en ...` pinta el primer segundo de cada guion, sin voz, y avisa si
-  esta casi quieto u oscuro. Con aviso no se lanza. Y la hoja se mira: si no se entiende sin leer, se cambia el dibujo.
+- **Comprobarlo antes de lanzar el lote:** `python3 motor/arranque.py hoja.jpg ysi353 ep123 his040_s4_en ...` pinta el primer segundo de cada guion, sin voz, y avisa si
+  esta casi quieto, oscuro o palido. Con aviso no se lanza. Y la hoja se mira: si no se entiende sin leer, se cambia el dibujo.
 - **Broke Toons:** dos personas con ganas contrarias en el fotograma 0. Despues del gancho **no** se presenta a nadie ("That's Toni, day N" fuera de la voz): el dia va en el cartel del
   saldo. Modelos: `ep120`-`ep122`.
 - **Historias Sin Blanca:** tres de los 4 Shorts del proximo largo ya estan escritos (`his040_s1` a `_s3`, 35-50 s, con cuenta atras visible). Falta el `_s4` (75-100 s, como siempre) y el largo.
-- **Prueba, solo en 2 escaleras por Laboratorio (`"prueba": "bucle"`): la ultima frase se corta a medias y la completa la primera.** "Y sigues dentro del gato. Menos mal que..." / "Te
-  encoges a la mitad cada diez segundos." Se lee en voz alta seguido: si no encaja sola, no se fuerza. Sale de 3 Shorts de otro canal: pista, no prueba. Ya la llevan `ysi346`, `ysi348` e `ysi351`.
+- **Prueba, solo en 2 escaleras por Laboratorio (`"prueba": "bucle"`): la ultima frase se corta a medias y la completa la primera.** "Y sigues dentro del gato. Menos mal que..." / "Cada
+  diez segundos encoges a la mitad." Se lee en voz alta seguido: si no encaja sola, no se fuerza. Sale de 3 Shorts de otro canal: pista, no prueba. Ya la llevan `ysi346` e `ysi351`.
 - **Se juzga con 10 de cada tipo y a la misma edad.** Si las escaleras no pasan del 74 % visto o no ganan a las otras 7, se vuelve atras. Los guiones del 28/12 en adelante aun no tienen
   datos. Y ojo: mas % no asegura vistas (la relacion en nuestros canales es floja, 0,2-0,5).
 
@@ -48,22 +48,54 @@
 
 Propon el doble de ideas de las que hacen falta y quedate con la mitad buena.
 
-## 2. El gancho: la mitad del trabajo
+## 2. El gancho: lo primero y lo que mas tiempo se lleva
+
+> **Pedido del dueno 2/1/2027:** "hay q mejorar muchisimo los ganchos para que el % de gente q se queda sea muchisimo mayor, en todos los q hagas ahora prioriza el gancho en todos
+> y cada uno de ellos y que te lleve el tiempo que te lleve, el gancho es lo mas importante ahora mismo". **El guion no se empieza hasta tener el gancho y su dibujo.**
+
+**La primera frase cuenta la situacion ENTERA: a quien le pasa, con que cosa que se ve, y que le cuesta o cuanto le queda.** No es una frase de intriga.
+
+| Antes (intriga o anuncio) | Ahora (situacion entera) |
+|---|---|
+| "Hoy dejas de cortarte las uñas. Para siempre." | "Te pica la nariz, y tus uñas miden casi un metro." |
+| "Your car just hit the water. You have one minute." | "You have sixty seconds to get out of this car. And you're calling your mom." |
+| "The photo on our stairs shows who's coming home tonight." | "If you're not in our family photo, you don't come home." + "And my wife just faded out." |
+| "There's a million dollars in your account. And a man from the bank is at your door." | "You have a million dollars until midnight." |
+
+1. **Alguien pierde algo concreto dentro de la frase:** su cuerpo, su casa, su mujer, un minuto. Una amenaza sin decir cual ("deadly", "nunca... a medianoche", "algo raro"), un poder sin
+   precio o un sitio curioso sin nadie en peligro no suman nada.
+2. **Una cantidad que se ve crecer, moverse o acabarse** (centimetros, cables, palabras, decibelios, metros), con su numero en pantalla desde el fotograma 0.
+3. **Dos personas, o una y la cosa.** Con alguien mirando, estorbando o sin enterarse (la playa entera, tu gato, el que sigue masticando) el lio se entiende solo.
+4. **El fotograma 0 dibuja la primera frase al pie de la letra:** las caras grandes, de dia, con colores vivos y el numero a la vista. Nunca un sitio vacio, un objeto solo, una imagen
+   oscura o una palida. Se entiende sin leer ni oir.
+5. **La segunda frase te mete el problema encima ya** (antes del segundo 6): no explica la regla, la usa contra ti.
+6. **Historias Sin Blanca y Stud Town: el golpe cae sobre una relacion.** En HSB, mejor la pareja que la madre, el perro o la casa. Modelos: `his040_s1` a `_s3`.
+7. **El titulo cuenta la misma situacion**, no otra intriga.
+8. **Fuera las ideas que no se ven:** reglas sobre sonidos sueltos, habitos, sentimientos u horarios.
+
+**El Laboratorio, ademas:** en cada lote, 1 o 2 con una frase que ha dicho cualquier madre, llevada al limite con numeros de verdad. Modelo: `ysi352` ("Tu madre te llama a cenar. Y cada vez, grita el doble.").
+
+De donde sale (2/1/2027, datos publicos, los titulos etiquetados sin ver sus vistas): 455 titulos de Shorts "con una regla" de 134 canales, cada uno contra lo normal de su canal. Decir lo que se pierde, x2,3 en la
+primera mitad y x1,1 en la segunda; que una a dos personas, x3,1 y x1,3. O sea: **empujan en la misma direccion, pero poco; la idea pesa mas que la frase.** Un canal con el mismo formato en sus 91 videos:
+los de pareja pasan de 300.000 vistas 8 de 18 veces; el resto, 2 de 73. Un canal de dibujo plano en espanol con frases de madre: 2,7 millones de mediana. Los 10 mas vistos, mirados fotograma a fotograma: los 10
+dibujan la primera frase tal cual y 8 abren con dos personajes. Todo eso son **vistas**, no "se quedan" (ese dato de otros canales no es publico): la prueba buena es Studio.
 
 El gancho son TRES cosas a la vez, y se escriben juntas:
 
 | Pieza | Regla |
 |---|---|
-| **Voz** (primera frase) | 16 palabras como mucho. La entiende a la primera, de oido, alguien de 12 anos. Deja UNA pregunta abierta. |
+| **Voz** (primera frase) | 16 palabras como mucho **en toda la primera escena** (mejor 8-13). La entiende a la primera, de oido, alguien de 12 anos. Deja UNA pregunta abierta. |
 | **Fotograma 0** | Lo mas raro del video, ya pasando y grande en pantalla. Si la frase habla de una mano gigante, se ve la mano gigante. |
 | **Texto en pantalla** | 5 palabras como mucho y **distintas** de las que se oyen: lo que grita el personaje ("¿Esa mano es MÍA?"), nunca un resumen. |
 
 **Pasos (en cada guion, sin saltarse ninguno):**
-1. Escribe **15 ganchos** con al menos **5 palancas distintas** de la tabla. Los 5 primeros que salen suelen ser los de todo el mundo.
+1. Escribe **15 ganchos** con al menos **5 palancas distintas** de la tabla. Los 5 primeros que salen suelen ser los de todo el mundo. Cambia QUIEN pierde y QUE pierde, no solo las palabras.
 2. Tacha los que fallen una de estas: ¿se puede dibujar? ¿hay alguien en un lio? ¿queda una pregunta sin responder? ¿se entiende sin saber el
    titulo? ¿es de ESTE video y no valdria para otro?
 3. A los 3 que queden, escribeles la **segunda frase**. Gana el que tenga la segunda frase que mas empeora las cosas.
-4. Apunta en el json `"gancho": {"formula": "<palanca>", "porque": "por que gana a los otros, en una frase", "descartados": [9 o mas]}`.
+4. **Dibuja el fotograma 0 antes de escribir el resto** y miralo con `motor/arranque.py`. Si sin leer no se sabe que pasa, cambia el dibujo; si no hay dibujo que lo cuente, cambia el gancho.
+5. Apunta en el json `"gancho": {"formula": "<palanca>", "porque": "por que gana a los otros, en una frase", "pierde": "quien y que", "cantidad": "lo que crece, se mueve o se acaba",
+   "fotograma0": "que se ve", "descartados": [9 o mas]}`. Si no sabes rellenar `pierde` o `cantidad`, el gancho no vale.
 
 | Palanca (`formula`) | Que hace | Ejemplo |
 |---|---|---|

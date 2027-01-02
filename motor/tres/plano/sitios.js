@@ -159,7 +159,7 @@ const SITIOS = {
   },
   cocina: {
     interior: true, cristal: [760, 160, 300, 230],
-    fondo(g, c) { cuarto(g, c, '#f4e8c8', '#d8d0c4', {azulejo: true, baldosa: true}); PZ.ventana(g, c, 760, 160, 300, 230, {marco: '#ffffff'}); PZ.encimera(g, c, 200, 780, 600); PZ.fogon(g, c, 1100, 780); PZ.encimera(g, c, 1100, 780, 300); PZ.nevera(g, c, 1440, 780); PZ.colgante(g, c, 960, 120); PZ.puerta(g, c, 1700, 760, {col: '#ffffff'}); if ((c.e || {}).mesa === 'no') return; PZ.silla(g, c, 680, 960, '#c0864a', 1); PZ.silla(g, c, 1240, 960, '#c0864a', -1); },
+    fondo(g, c) { cuarto(g, c, '#7fd0c4', '#e2a266', {azulejo: true, baldosa: true}); PZ.ventana(g, c, 760, 160, 300, 230, {marco: '#ffffff'}); PZ.encimera(g, c, 200, 780, 600); PZ.fogon(g, c, 1100, 780); PZ.encimera(g, c, 1100, 780, 300); PZ.nevera(g, c, 1440, 780); PZ.colgante(g, c, 960, 120); PZ.puerta(g, c, 1700, 760, {col: '#ffffff'}); if ((c.e || {}).mesa === 'no') return; PZ.silla(g, c, 680, 960, '#c0864a', 1); PZ.silla(g, c, 1240, 960, '#c0864a', -1); },
     delante(g, c) { if ((c.e || {}).mesa !== 'no') PZ.mesa(g, c, 960, 990, 420, '#b07a4a', 150); },
     marcas: {silla1: [740, 960, 1, 1, true], silla2: [1180, 960, 1, -1, true], encimera: [420, 860, 0.95, 1], puerta: [1780, 880, 0.95, -1], suelo: [860, 1010, 1, 1]},
     camaras: {general: {x: 960, y: 560, z: 1}, mesa: {x: 960, y: 640, z: 1.5}, cristal: {x: 960, y: 670, z: 0.9, fijo: true, ey: 0.35}},

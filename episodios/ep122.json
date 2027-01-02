@@ -10,7 +10,7 @@
   "en": "DAY 101: WAITER"
  },
  "titulo": {
-  "en": "She Gave Him a Million Dollars. He's Her Waiter (Day 101) 🍽️"
+  "en": "She Owes Toni Half Her Company. His Name Tag Says Kevin (Day 101) 🍽️"
  },
  "descripcion": {
   "en": "Toni gave back a million dollars that was his. Day 101: the woman who sent it sits at his table.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
@@ -29,17 +29,20 @@
  "originalidad": "The donor and the man who refused her meet, and a borrowed name tag ruins it.",
  "gancho": {
   "formula": "te-esta-pasando",
-  "porque": "El espectador sabe algo que ella no sabe, y esta a un metro.",
+  "porque": "El premio, quien eres y lo que lo estropea caben en una imagen: el papel que dice Toni y la chapa que dice Kevin.",
+  "pierde": "tu, media empresa",
+  "cantidad": "los minutos hasta el postre",
+  "fotograma0": "la mujer con el papel que dice TONI y tu con la chapa que dice KEVIN",
   "descartados": [
+   "The woman who gave you a million dollars just sat at your table. And you're the waiter.",
    "The million dollars just ordered soup.",
    "She is looking for you, and you are holding her menu.",
-   "She thinks you are rude. She is right.",
    "You gave back a million dollars, and she just sat down.",
-   "She gave you a million. You give her the soup.",
-   "Tell her who you are. Quick.",
-   "Your name tag says Kevin.",
+   "Your name tag says Kevin. That just cost you a million dollars.",
+   "Tell her who you are before she pays the check.",
+   "Half her company is yours, and she thinks you are the waiter.",
    "She has one question for the man who said no.",
-   "You owe the richest woman in town a glass of water."
+   "You borrowed a uniform, and it is about to cost you a company."
   ]
  },
  "escenas": [
@@ -50,7 +53,7 @@
      "n": "madre",
      "expr": "feliz",
      "pose": "señala",
-     "x": 800,
+     "x": 830,
      "y": 2150,
      "escala": 1.6,
      "girar": true,
@@ -73,7 +76,7 @@
      "n": "toni_camarero",
      "expr": "sorpresa",
      "pose": "normal",
-     "x": 300,
+     "x": 310,
      "y": 2330,
      "escala": 1.85,
      "sudor": true,
@@ -102,69 +105,90 @@
    "objetos": [
     {
      "tipo": "dibujo",
-     "svg": "<path d=\"M-70,-110 L70,-110 L84,110 L-84,110 Z\" fill=\"#bfe9ff\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-78,0 L78,0 L84,110 L-84,110 Z\" fill=\"#5bbcf0\"/><path d=\"M78,-60 Q150,-50 140,20 Q130,70 82,60\" fill=\"none\" stroke=\"#1b1b1f\" stroke-width=\"16\"/>",
-     "x": 560,
-     "y": 900,
-     "escala": 1.3,
+     "svg": "<rect x=\"-300.0\" y=\"-115.0\" width=\"600\" height=\"230\" rx=\"14\" fill=\"#fffbe9\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"-51.0\" font-family=\"Arial\" font-weight=\"700\" font-size=\"50\" text-anchor=\"middle\" fill=\"#1b1b1f\">HALF MY COMPANY</text><text x=\"0\" y=\"17.0\" font-family=\"Arial\" font-weight=\"700\" font-size=\"50\" text-anchor=\"middle\" fill=\"#1b1b1f\">FOR: TONI</text>",
+     "x": 700,
+     "y": 560,
+     "escala": 1.0,
      "mueve": [
       [
        0,
-       -20,
-       -40,
-       -40
+       40,
+       -60,
+       10
       ],
       [
-       0.5,
+       0.2,
        0,
-       0,
-       -62
+       20,
+       -6
       ],
       [
-       3,
+       0.4,
        0,
        0,
-       -75
+       -3
       ]
      ]
     },
     {
      "tipo": "dibujo",
-     "svg": "<path d=\"M0,0 Q-60,120 -40,420 L40,420 Q30,140 40,0 Z\" fill=\"#5bbcf0\" stroke=\"#1b1b1f\" stroke-width=\"8\"/>",
-     "x": 690,
-     "y": 960,
-     "escala": 1.1,
+     "svg": "<rect x=\"-210\" y=\"-70\" width=\"420\" height=\"140\" rx=\"20\" fill=\"#ffd60a\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"36\" font-family=\"Arial\" font-weight=\"900\" font-size=\"104\" text-anchor=\"middle\" fill=\"#1b1b1f\">KEVIN</text>",
+     "x": 330,
+     "y": 1560,
+     "escala": 1.0,
      "mueve": [
       [
        0,
        0,
-       -60,
-       0,
-       0.7
+       -30,
+       -10,
+       1.0
       ],
       [
-       0.3,
+       0.2,
        0,
-       0,
-       0,
-       1
+       10,
+       4,
+       1.1
       ],
       [
-       3,
+       0.5,
        0,
-       20,
        0,
-       1.05
+       -3,
+       1.0
+      ],
+      [
+       2.4,
+       0,
+       0,
+       -3,
+       1.0
+      ],
+      [
+       2.6,
+       90,
+       -40,
+       4,
+       1.4
+      ],
+      [
+       3.2,
+       90,
+       -30,
+       0,
+       1.3
       ]
      ]
     }
    ],
    "texto": {
-    "en": "The woman who gave you a million dollars just sat at your table. And you're the waiter."
+    "en": "She's giving half her company to Toni. You're Toni. Your name tag says Kevin."
    },
    "destacar": {
     "en": [
-     "million",
-     "waiter."
+     "half",
+     "Kevin."
     ]
    },
    "camara": {
@@ -181,10 +205,69 @@
      950
     ],
     "golpes": [
-     0.2
+     0.2,
+     2.6
     ]
    },
-   "y_sub": 1580
+   "y_sub": 1760
+  },
+  {
+   "fondo": "restaurante",
+   "personajes": [
+    {
+     "n": "madre",
+     "expr": "feliz",
+     "pose": "normal",
+     "x": 760,
+     "y": 2050,
+     "escala": 1.55,
+     "girar": true
+    },
+    {
+     "n": "toni_camarero",
+     "expr": "preocupado",
+     "pose": "normal",
+     "x": 300,
+     "y": 2050,
+     "escala": 1.45,
+     "sudor": true
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "pegatina",
+     "texto": {
+      "en": "UNTIL DESSERT"
+     },
+     "y": 430,
+     "tam": 100,
+     "color": "#ffd60a"
+    },
+    {
+     "tipo": "dibujo",
+     "svg": "<rect x=\"-210\" y=\"-70\" width=\"420\" height=\"140\" rx=\"20\" fill=\"#ffd60a\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"36\" font-family=\"Arial\" font-weight=\"900\" font-size=\"104\" text-anchor=\"middle\" fill=\"#1b1b1f\">KEVIN</text>",
+     "x": 300,
+     "y": 1390,
+     "escala": 0.43,
+     "mueve": [
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
+   "texto": {
+    "en": "And you have until dessert to prove it."
+   },
+   "destacar": {
+    "en": [
+     "dessert",
+     "prove"
+    ]
+   },
+   "y_sub": 560
   },
   {
    "fondo": "restaurante",
@@ -207,13 +290,28 @@
      "escala": 1.45
     }
    ],
-   "objetos": [],
+   "objetos": [
+    {
+     "tipo": "dibujo",
+     "svg": "<rect x=\"-210\" y=\"-70\" width=\"420\" height=\"140\" rx=\"20\" fill=\"#ffd60a\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"36\" font-family=\"Arial\" font-weight=\"900\" font-size=\"104\" text-anchor=\"middle\" fill=\"#1b1b1f\">KEVIN</text>",
+     "x": 300,
+     "y": 1390,
+     "escala": 0.43,
+     "mueve": [
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
    "texto": {
-    "en": "\"I sent it to a man,\" she says. \"And he gave it all back. So rude.\""
+    "en": "\"I sent him a million dollars,\" she says. \"And he gave it back. So rude.\""
    },
    "destacar": {
     "en": [
-     "back.",
+     "million",
      "rude.\""
     ]
    },
@@ -285,6 +383,20 @@
        1.2
       ]
      ]
+    },
+    {
+     "tipo": "dibujo",
+     "svg": "<rect x=\"-210\" y=\"-70\" width=\"420\" height=\"140\" rx=\"20\" fill=\"#ffd60a\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"36\" font-family=\"Arial\" font-weight=\"900\" font-size=\"104\" text-anchor=\"middle\" fill=\"#1b1b1f\">KEVIN</text>",
+     "x": 300,
+     "y": 1340,
+     "escala": 0.43,
+     "mueve": [
+      [
+       0,
+       0,
+       0
+      ]
+     ]
     }
    ],
    "texto": {
@@ -319,7 +431,22 @@
      "girar": true
     }
    ],
-   "objetos": [],
+   "objetos": [
+    {
+     "tipo": "dibujo",
+     "svg": "<rect x=\"-210\" y=\"-70\" width=\"420\" height=\"140\" rx=\"20\" fill=\"#ffd60a\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"36\" font-family=\"Arial\" font-weight=\"900\" font-size=\"104\" text-anchor=\"middle\" fill=\"#1b1b1f\">KEVIN</text>",
+     "x": 300,
+     "y": 1367,
+     "escala": 0.45,
+     "mueve": [
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
    "texto": {
     "en": "\"Maybe he was being honest,\" says Toni. \"Maybe he was being stupid,\" she says."
    },
@@ -336,7 +463,7 @@
    "personajes": [
     {
      "n": "madre",
-     "expr": "triste",
+     "expr": "normal",
      "pose": "normal",
      "x": 760,
      "y": 2050,
@@ -352,14 +479,29 @@
      "escala": 1.45
     }
    ],
-   "objetos": [],
+   "objetos": [
+    {
+     "tipo": "dibujo",
+     "svg": "<rect x=\"-210\" y=\"-70\" width=\"420\" height=\"140\" rx=\"20\" fill=\"#ffd60a\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"36\" font-family=\"Arial\" font-weight=\"900\" font-size=\"104\" text-anchor=\"middle\" fill=\"#1b1b1f\">KEVIN</text>",
+     "x": 280,
+     "y": 1390,
+     "escala": 0.43,
+     "mueve": [
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   ],
    "texto": {
-    "en": "\"If I ever find him, half of my company is his.\""
+    "en": "\"Dessert?\" says Toni, very slowly. \"No,\" she says. \"Just the check.\""
    },
    "destacar": {
     "en": [
-     "half",
-     "his.\""
+     "Dessert?\"",
+     "check.\""
     ]
    },
    "camara": {
@@ -432,6 +574,33 @@
        0
       ]
      ]
+    },
+    {
+     "tipo": "dibujo",
+     "svg": "<rect x=\"-210\" y=\"-70\" width=\"420\" height=\"140\" rx=\"20\" fill=\"#ffd60a\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"36\" font-family=\"Arial\" font-weight=\"900\" font-size=\"104\" text-anchor=\"middle\" fill=\"#1b1b1f\">KEVIN</text>",
+     "x": 540,
+     "y": 1431,
+     "escala": 0.54,
+     "mueve": [
+      [
+       0,
+       0,
+       260,
+       0
+      ],
+      [
+       0.25,
+       0,
+       -40,
+       0
+      ],
+      [
+       0.45,
+       0,
+       0,
+       0
+      ]
+     ]
     }
    ],
    "texto": {
@@ -477,10 +646,10 @@
    "objetos": [
     {
      "tipo": "dibujo",
-     "svg": "<rect x=\"-210\" y=\"-70\" width=\"420\" height=\"140\" rx=\"20\" fill=\"#fffbe9\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"34\" font-family=\"Arial\" font-weight=\"900\" font-size=\"100\" text-anchor=\"middle\" fill=\"#1b1b1f\">KEVIN</text>",
+     "svg": "<rect x=\"-210\" y=\"-70\" width=\"420\" height=\"140\" rx=\"20\" fill=\"#ffd60a\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"36\" font-family=\"Arial\" font-weight=\"900\" font-size=\"104\" text-anchor=\"middle\" fill=\"#1b1b1f\">KEVIN</text>",
      "x": 540,
-     "y": 1720,
-     "escala": 1.0,
+     "y": 1771,
+     "escala": 0.81,
      "mueve": [
       [
        0,
@@ -548,6 +717,20 @@
      },
      "color": "#2a9d8f",
      "y": 400
+    },
+    {
+     "tipo": "dibujo",
+     "svg": "<rect x=\"-210\" y=\"-70\" width=\"420\" height=\"140\" rx=\"20\" fill=\"#ffd60a\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"36\" font-family=\"Arial\" font-weight=\"900\" font-size=\"104\" text-anchor=\"middle\" fill=\"#1b1b1f\">KEVIN</text>",
+     "x": 300,
+     "y": 1263,
+     "escala": 0.42,
+     "mueve": [
+      [
+       0,
+       0,
+       0
+      ]
+     ]
     }
    ],
    "texto": {

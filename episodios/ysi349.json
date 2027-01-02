@@ -23,16 +23,19 @@
  "originalidad": "A countdown of cables with a second passenger who only knows one solution, and it is the last line too.",
  "gancho": {
   "formula": "te-esta-pasando",
-  "porque": "Everybody has imagined it inside an elevator, and the number says there are seven more to go.",
+  "porque": "A number everybody can see running out, tied to the only thing an elevator does: go down one more floor.",
+  "pierde": "tu, lo que te sujeta",
+  "cantidad": "los cables que quedan, uno menos por piso",
+  "fotograma0": "los dos en la cabina, ocho cables arriba y el primero saltando",
   "descartados": [
+   "Your elevator hangs from eight cables. One just snapped.",
    "What if every elevator cable snapped at once?",
+   "Every floor you go down, this elevator loses a cable.",
    "Your elevator just dropped one foot.",
-   "There is a rope in here that is not holding you.",
-   "You are hanging from something thinner than your thumb.",
    "Forty floors, one cable.",
    "This elevator is about to lose its last cable.",
-   "Something above your head just went snap.",
-   "Your elevator knows it is falling before you do.",
+   "The guy next to you just pressed lobby, and a cable snapped.",
+   "You are hanging from something thinner than your thumb.",
    "How many cables can an elevator lose?"
   ]
  },
@@ -41,17 +44,17 @@
  "escenas": [
   {
    "texto": {
-    "en": "Your elevator hangs from eight cables. One just snapped."
+    "en": "Your elevator has eight cables. It loses one every floor."
    }
   },
   {
    "texto": {
-    "en": "And the guy next to you starts hitting the lobby button."
+    "en": "And the guy next to you keeps hitting the lobby button."
    }
   },
   {
    "texto": {
-    "en": "Snap. Six left. And the floor doesn't even shake."
+    "en": "Snap. Six left. And the box doesn't even shake."
    }
   },
   {

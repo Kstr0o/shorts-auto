@@ -5,49 +5,50 @@
  "formato": "vertical",
  "formula": "escalera",
  "estilo": "plano",
- "titulo": "My Mom Has Ten Words Left for Me",
+ "titulo": "My Wife Has Ten Words Left for Me",
  "descripcion": "Everybody's got a number. She just used three of mine on breakfast.\n\nFull story: {enlace_largo}\n\n#story #animation",
  "tags": [
-  "mom story",
+  "marriage story",
   "sad animated story",
   "words left story"
  ],
- "originalidad": "Las palabras que le quedan a una madre para su hijo; el giro es que ella tambien veia las de el.",
+ "originalidad": "Las palabras que le quedan a tu mujer para ti; el giro es que ella tambien veia las tuyas.",
  "reparto": {
   "ME": {
    "color": "#5aa0e0",
    "halo": "#ff7a2e",
    "pelo": "corto",
-   "peloColor": "#8a4a20",
-   "k": 0.82
+   "peloColor": "#8a4a20"
   },
-  "MOM": {
+  "WIFE": {
    "color": "#e86a9a",
    "halo": "#fff",
    "pelo": "largo",
    "peloColor": "#8a4a20"
   },
-  "BRO": {
+  "SIS": {
    "color": "#f0a03a",
    "halo": "#fff",
-   "pelo": "cresta",
-   "peloColor": "#8a4a20",
-   "k": 0.66
+   "pelo": "coleta",
+   "peloColor": "#8a4a20"
   }
  },
  "gancho": {
   "formula": "cuenta atras",
-  "porque": "El contador esta encima de su cara desde el fotograma 0 y baja tres delante de ti.",
+  "porque": "Una pareja, una cantidad que se acaba y un gasto ridiculo, las tres cosas en diez palabras y con el numero a la vista.",
+  "pierde": "el marido, la voz de su mujer",
+  "cantidad": "las palabras que quedan",
+  "fotograma0": "la mujer con los huevos, el 10 encima de la cabeza y el marido mirandolo",
   "descartados": [
-   "Everybody gets a number of words with you. My mom's down to ten.",
-   "My mom just wasted three words on breakfast.",
-   "My mom stopped talking to me on Tuesday. She's saving up.",
-   "I've got ten words left with my mom, and she keeps saying good night.",
-   "There's a number over my mom's head, and I just made it drop.",
-   "My mom said I love you. Now we're down to four.",
-   "Don't sneeze near my mom. She'll say bless you.",
-   "My brother gets four thousand words from Mom. I get ten.",
-   "My mom's going to run out of words for me before Friday."
+   "My mom has ten words left for me.",
+   "My wife has ten words left for me, and she keeps saying good night.",
+   "Every couple gets a number of words. We're down to ten.",
+   "My wife just wasted three words on breakfast.",
+   "My wife stopped talking to me on Tuesday. She's saving up.",
+   "There's a number over my wife's head, and I just made it drop.",
+   "I said I love you first, so she wouldn't have to spend three.",
+   "Don't sneeze near my wife. She'll say bless you.",
+   "If my wife says my name ten more times, she never speaks to me again."
   ]
  },
  "escenas": [
@@ -57,7 +58,7 @@
    "animo": "neutro",
    "quien": [
     {
-     "id": "MOM",
+     "id": "WIFE",
      "en": "encimera",
      "pose": "llevar",
      "e": "miedo",
@@ -65,21 +66,21 @@
      "mueve": [
       [
        0,
-       20,
+       50,
        10,
        -8,
        1
       ],
       [
        0.3,
-       0,
+       30,
        0,
        4,
        1.08
       ],
       [
        0.8,
-       0,
+       30,
        0,
        0,
        1
@@ -96,26 +97,31 @@
       ]
      ],
      "numeroTxt": "WORDS LEFT"
+    },
+    {
+     "id": "ME",
+     "en": "silla1",
+     "pose": "sentado",
+     "e": "susto"
     }
    ],
    "planos": [
     {
-     "cam": "cara:MOM",
-     "zoom": [
-      1.3,
-      1.42,
-      0.35
-     ],
+     "cam": "dos:WIFE,ME",
      "giro": [
-      -8,
-      2
+      -7,
+      1
      ],
      "golpes": [
       0.3
+     ],
+     "zoom": [
+      1.35,
+      1.22
      ]
     }
    ],
-   "texto": "My mom has ten words left for me.",
+   "texto": "My wife has ten words left for me.",
    "musica": "misterio"
   },
   {
@@ -124,7 +130,7 @@
    "animo": "neutro",
    "quien": [
     {
-     "id": "MOM",
+     "id": "WIFE",
      "en": "encimera",
      "pose": "llevar",
      "e": "triste",
@@ -147,7 +153,16 @@
        7
       ]
      ],
-     "numeroTxt": "WORDS LEFT"
+     "numeroTxt": "WORDS LEFT",
+     "mueve": [
+      [
+       0,
+       30,
+       0,
+       0,
+       1
+      ]
+     ]
     },
     {
      "id": "ME",
@@ -158,11 +173,15 @@
    ],
    "planos": [
     {
-     "cam": "dos:MOM,ME",
+     "cam": "dos:WIFE,ME",
      "golpes": [
       0.45,
       0.75,
       1.05
+     ],
+     "zoom": [
+      1.22,
+      1.22
      ]
     }
    ],
@@ -180,7 +199,7 @@
      "e": "serio"
     },
     {
-     "id": "BRO",
+     "id": "SIS",
      "en": "sofa",
      "pose": "sentado",
      "e": "feliz",
@@ -190,15 +209,15 @@
        4212
       ]
      ],
-     "numeroTxt": "FOR HIM"
+     "numeroTxt": "FOR HER SISTER"
     }
    ],
    "planos": [
     {
-     "cam": "dos:BRO,ME"
+     "cam": "dos:SIS,ME"
     }
    ],
-   "texto": "My brother's got thousands. I've got seven.",
+   "texto": "Her sister's got thousands. I've got seven.",
    "transicion": "barrido"
   },
   {
@@ -213,7 +232,7 @@
      "e": "triste"
     },
     {
-     "id": "MOM",
+     "id": "WIFE",
      "en": "encimera",
      "pose": "quieto",
      "e": "triste",
@@ -228,7 +247,7 @@
    ],
    "planos": [
     {
-     "cam": "dos:MOM,ME"
+     "cam": "dos:WIFE,ME"
     }
    ],
    "texto": "So I stop talking to her. If I don't ask, she can't answer.",
@@ -297,7 +316,7 @@
    "animo": "neutro",
    "quien": [
     {
-     "id": "MOM",
+     "id": "WIFE",
      "en": "centro",
      "pose": "susto",
      "e": "miedo",
@@ -338,7 +357,7 @@
    ],
    "planos": [
     {
-     "cam": "cara:MOM",
+     "cam": "cara:WIFE",
      "zoom": [
       1.25,
       1.42,
@@ -374,7 +393,7 @@
      "cam": "cara:ME"
     }
    ],
-   "texto": "Now I eat in my room. There's a sign on my door: don't talk to me.",
+   "texto": "Now I eat in the bedroom. There's a sign on my door: don't talk to me.",
    "etiquetas": [
     "DON'T TALK TO ME"
    ],
@@ -387,7 +406,7 @@
    "animo": "triste",
    "quien": [
     {
-     "id": "MOM",
+     "id": "WIFE",
      "en": "silla1",
      "pose": "sentado",
      "e": "preocupado",
@@ -416,7 +435,7 @@
      }
     },
     {
-     "cam": "medio:MOM"
+     "cam": "medio:WIFE"
     },
     {
      "cam": "cara:ME"
@@ -431,7 +450,7 @@
    "animo": "triste",
    "quien": [
     {
-     "id": "MOM",
+     "id": "WIFE",
      "en": "silla1",
      "pose": "sentado",
      "e": "triste",
@@ -452,13 +471,13 @@
    ],
    "planos": [
     {
-     "cam": "dos:MOM,ME"
+     "cam": "dos:WIFE,ME"
     },
     {
      "cam": "cara:ME"
     }
    ],
-   "texto": "So I tell her. Mom, you've got four words left. Please don't waste them on me."
+   "texto": "So I tell her. You've got four words left. Please don't waste them on me."
   },
   {
    "sitio": "cocina",
@@ -466,7 +485,7 @@
    "animo": "triste",
    "quien": [
     {
-     "id": "MOM",
+     "id": "WIFE",
      "en": "silla1",
      "pose": "sentado",
      "e": "triste",
@@ -491,7 +510,7 @@
    ],
    "planos": [
     {
-     "cam": "cara:MOM",
+     "cam": "cara:WIFE",
      "zoom": [
       1.2,
       1.42,
@@ -521,10 +540,10 @@
        2
       ]
      ],
-     "numeroTxt": "FOR MOM"
+     "numeroTxt": "FOR HER"
     },
     {
-     "id": "MOM",
+     "id": "WIFE",
      "en": "silla1",
      "pose": "sentado",
      "e": "triste",
@@ -547,7 +566,7 @@
    ],
    "planos": [
     {
-     "cam": "dos:ME,MOM",
+     "cam": "dos:ME,WIFE",
      "golpes": [
       0.1
      ]
@@ -562,7 +581,7 @@
    "animo": "alegre",
    "quien": [
     {
-     "id": "MOM",
+     "id": "WIFE",
      "en": "silla1",
      "pose": "sentado",
      "e": "feliz",
@@ -588,7 +607,7 @@
    ],
    "planos": [
     {
-     "cam": "dos:MOM,ME"
+     "cam": "dos:WIFE,ME"
     },
     {
      "cam": "mesa"
@@ -603,7 +622,7 @@
    "animo": "alegre",
    "quien": [
     {
-     "id": "MOM",
+     "id": "WIFE",
      "en": "encimera",
      "pose": "senalar",
      "e": "feliz",
@@ -624,7 +643,7 @@
    ],
    "planos": [
     {
-     "cam": "dos:MOM,ME"
+     "cam": "dos:WIFE,ME"
     }
    ],
    "texto": "In the morning she puts down my eggs. And she points.",

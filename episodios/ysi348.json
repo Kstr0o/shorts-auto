@@ -20,54 +20,61 @@
    "curiosidades"
   ]
  },
- "originalidad": "Una decisión tonta que se complica por meses y años; lo que te pica en mitad del vídeo es lo que lo cierra.",
+ "originalidad": "Un picor que dura treinta años: todo lo que cuentan las uñas pasa mientras no puedes rascarte, y cuando por fin puedes ya no hace falta.",
  "gancho": {
-  "formula": "te-esta-pasando",
-  "porque": "Todo el mundo tiene uñas y nadie ha llegado hasta el final; el \"para siempre\" obliga a mirar qué pasa.",
+  "formula": "herida",
+  "porque": "Un picor lo siente cualquiera en su propia nariz, y se ve que no hay forma de llegar.",
+  "pierde": "tu, las manos",
+  "cantidad": "centimetros de una",
+  "fotograma0": "tu cara con la nariz roja, las diez unas de casi un metro y tu madre agachandose",
   "descartados": [
+   "Hoy dejas de cortarte las uñas. Para siempre.",
    "¿Cuánto miden tus uñas si no las cortas nunca?",
-   "Tus uñas acaban de crecer un metro.",
-   "Llevas cinco años sin rascarte la nariz.",
+   "Llevas treinta años sin rascarte la nariz.",
    "Con estas uñas no puedes abrir una puerta.",
-   "Tu mano pesa más que ayer.",
-   "¿Y si tus uñas no pararan?",
+   "Tus uñas miden un metro, y acaban de llamar a la puerta.",
    "Hace treinta años que no te abrochas un botón.",
-   "Tus uñas no saben que tienen que parar.",
-   "Hoy tiras el cortaúñas."
+   "Tienes que ir al baño, y tus uñas miden un metro.",
+   "Tus uñas son más largas que tu brazo, y te pica un ojo.",
+   "Alguien te quiere dar la mano, y tus uñas miden un metro."
   ]
  },
  "musica": "jugueton",
  "formula": "escalera",
- "prueba": "bucle",
  "escenas": [
   {
    "texto": {
-    "es": "Hoy dejas de cortarte las uñas. Para siempre."
+    "es": "Te pica la nariz, y tus uñas miden casi un metro."
    }
   },
   {
    "texto": {
-    "es": "Y al mes ya te arañas la cara mientras duermes."
+    "es": "Llevas treinta años sin cortártelas."
    }
   },
   {
    "texto": {
-    "es": "A los seis meses no puedes mandar un mensaje: la pantalla no nota la uña."
+    "es": "Al mes ya te arañabas la cara mientras dormías."
    }
   },
   {
    "texto": {
-    "es": "Al año miden cuatro centímetros, y abrocharte el pantalón es deporte de riesgo."
+    "es": "A los seis meses dejaste de mandar mensajes: la pantalla no nota la uña."
    }
   },
   {
    "texto": {
-    "es": "A los cinco años se enrollan, como una viruta de lápiz."
+    "es": "Al año medían cuatro centímetros, y abrocharte el pantalón era deporte de riesgo."
    }
   },
   {
    "texto": {
-    "es": "Y te pica la nariz. Y no llegas."
+    "es": "A los cinco se enrollaron, como una viruta de lápiz."
+   }
+  },
+  {
+   "texto": {
+    "es": "Y la nariz te sigue picando."
    }
   },
   {
@@ -77,17 +84,12 @@
   },
   {
    "texto": {
-    "es": "A los treinta años, cada una mide como un bate de béisbol."
+    "es": "Pruebas con el codo. No llega. Pruebas con el marco de la puerta."
    }
   },
   {
    "texto": {
-    "es": "Y ya nadie te da la mano."
-   }
-  },
-  {
-   "texto": {
-    "es": "Hasta que un día cierras la puerta de casa con prisa."
+    "es": "Y la puerta se cierra."
    }
   },
   {
@@ -102,7 +104,7 @@
   },
   {
    "texto": {
-    "es": "Y lo primero que haces es rascarte la nariz. Qué gusto. Tanto, que..."
+    "es": "Levantas la mano, despacio, hasta la nariz. Y ya no te pica."
    }
   }
  ]

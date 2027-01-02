@@ -1,0 +1,107 @@
+{
+ "serie": "ysi",
+ "idiomas": [
+  "es"
+ ],
+ "labmotor": {
+  "escena": "ysi352"
+ },
+ "titulo": {
+  "es": "¿Y si tu madre gritara el doble cada vez que te llama? 📢"
+ },
+ "descripcion": {
+  "es": "Cada diez decibelios el oído nota el doble. De un grito normal, unos 80 decibelios, a los 194 hay solo doce gritos: a partir de ahí el aire no puede sonar más fuerte y el sonido se convierte en una onda expansiva.\n\n#Shorts #curiosidades"
+ },
+ "tags": {
+  "es": [
+   "madre",
+   "grito",
+   "decibelios",
+   "sonido",
+   "curiosidades"
+  ]
+ },
+ "originalidad": "La escalera de los decibelios contada con la frase que todos hemos oído en casa; el que no se levanta eres tú y el plato sigue enfriándose.",
+ "gancho": {
+  "formula": "regla-con-castigo",
+  "porque": "Todos hemos dicho ya voy; la regla se entiende al instante y promete que va a acabar fatal.",
+  "pierde": "tu, la casa y la cena",
+  "cantidad": "los decibelios del grito",
+  "fotograma0": "tu madre con la boca enorme y el plato, tu en el sofa con el pelo volando y el cartel 80 dB",
+  "descartados": [
+   "¿Y si tu madre gritara el doble cada vez?",
+   "Tu madre ha gritado trece veces, y ya no hay casa.",
+   "Tu madre te llama a cenar, y se acaba de romper una ventana.",
+   "Si no vas a cenar ya, tu madre tira el edificio.",
+   "Dices que ya vas, y tu madre grita el doble.",
+   "A tu madre le quedan doce gritos para romper el aire.",
+   "Tu madre grita más fuerte que un avión.",
+   "La cena está lista, y los vecinos ya lo saben.",
+   "Cada ya voy que dices, tu madre grita el doble."
+  ]
+ },
+ "musica": "jugueton",
+ "formula": "escalera",
+ "escenas": [
+  {
+   "texto": {
+    "es": "Tu madre te llama a cenar. Y cada vez, grita el doble."
+   }
+  },
+  {
+   "texto": {
+    "es": "Tú dices que ya vas. Y no vas."
+   }
+  },
+  {
+   "texto": {
+    "es": "El tercer grito suena como una moto dentro del pasillo."
+   }
+  },
+  {
+   "texto": {
+    "es": "Al quinto te pitan los oídos, y el perro se muda con los vecinos."
+   }
+  },
+  {
+   "texto": {
+    "es": "Al séptimo grita más fuerte que un avión despegando."
+   }
+  },
+  {
+   "texto": {
+    "es": "Y tú: que ya voy."
+   }
+  },
+  {
+   "texto": {
+    "es": "Al noveno se rompen las ventanas. Las tuyas, y las de enfrente."
+   }
+  },
+  {
+   "texto": {
+    "es": "Al once se caen las paredes, y tú sigues con la partida."
+   }
+  },
+  {
+   "texto": {
+    "es": "El trece ya no es un grito. El aire no puede sonar más fuerte: es una onda expansiva."
+   }
+  },
+  {
+   "texto": {
+    "es": "Cuando se va el polvo ya no queda barrio."
+   }
+  },
+  {
+   "texto": {
+    "es": "Queda tu madre, con un plato en la mano."
+   }
+  },
+  {
+   "texto": {
+    "es": "Y te lo dice bajito: se te ha enfriado."
+   }
+  }
+ ]
+}

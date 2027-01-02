@@ -10,7 +10,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from ganchos import palabras, primera_frase  # noqa: E402
+from ganchos import palabras  # noqa: E402
 import sonido  # noqa: E402
 
 MAX_GANCHO = 16
@@ -20,6 +20,8 @@ MUERTAS = re.compile(
     r"\btodav[ií]a no se sabe|\ben resumen\b|\bas[ií] que ya sabes|\bsab[ií]as que|"
     r"\blet'?s (look|see|go inside)|(^|[.!?] )(and |so )?(it'?s|this is) called\b|\busually lasts|\bgoes away on its own|"
     r"\b(it'?s|it is) (harmless|not dangerous)|\bso next time\b|\bdid you know|\bin short\b|\bthere'?s a reason)", re.I)
+# amenaza sin decir cual es: no suma nada (2/1/2027, 455 titulos de 134 canales)
+VAGO = re.compile(r"\b(deadly|dangerous|terrible|horrible|mortal(es)?|peligros[oa]s?|algo (raro|extra[nñ]o)|something (weird|strange|bad|happens))\b", re.I)
 PIDE = re.compile(r"\b(vota|s[ií]gueme|suscr[ií]bete|comenta|m[aá]ndaselo|follow|subscribe|vote|comment|part (two|2))\b", re.I)
 # "le paso a otro" en las frases 2 o 3 (30/12, 110 Shorts nuestros): del segundo 3 al 10 se queda el 60 %; en las escaleras, el 75 %
 CASO = re.compile(r"\b(1[89]|20)\d\d\b|\bmil novecientos|\bdos mil\b|\b(en|a) (un|una) (hombre|mujer|pueblo|chic[oa]|niñ[oa])\b|\b(le|les) pas[aó]\b|\bpas[oó] de verdad|"
@@ -47,9 +49,12 @@ def revisar(clase, fr, d):
         av.append(f'gancho: {len(g.get("descartados") or [])} descartados, minimo {MIN_DESCARTADOS} (escribe 15 y elige)')
     if not g.get('porque'):
         av.append('gancho: falta "porque" (por que gana a los otros)')
-    n = len(palabras(primera_frase(fr[0])))
-    if n > MAX_GANCHO:
+    av += [f'gancho: falta "{k}" (GUION.md, apartado 2)' for k in ('pierde', 'cantidad', 'fotograma0') if not g.get(k)]
+    n = len(palabras(fr[0]))
+    if n > MAX_GANCHO and clase != 'his_largo':
         av.append(f'gancho de {n} palabras, maximo {MAX_GANCHO}: {fr[0]}')
+    if VAGO.search(fr[0]):
+        av.append(f'gancho con una amenaza vaga, di que se pierde: {fr[0]}')
     av += [f'frase muerta: {f}' for f in fr if MUERTAS.search(f)]
     if fr[-1].endswith('?') or PIDE.search(fr[-1]):
         av.append(f'acaba en pregunta o peticion, no en golpe: {fr[-1]}')

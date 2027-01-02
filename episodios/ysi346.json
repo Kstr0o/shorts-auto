@@ -24,17 +24,20 @@
  "originalidad": "Escalera de tamaños con reloj y con un enemigo que ya estaba en casa: el gato del primer segundo es donde acabas al final.",
  "gancho": {
   "formula": "te-esta-pasando",
-  "porque": "El peligro es enorme, tiene cara y ya te ha visto; la cuenta de cada diez segundos promete que va a empeorar.",
+  "porque": "Una regla que se ve (cada vez eres mas pequeno) y quien se aprovecha, en doce palabras; tu cuerpo es lo que se acaba.",
+  "pierde": "tu, tu tamano",
+  "cantidad": "los centimetros que mides",
+  "fotograma0": "tu en el suelo, el gato enorme encima con la pata cayendo, y el cartel 1,60 m bajando",
   "descartados": [
+   "Te encoges a la mitad cada diez segundos.",
    "¿Y si midieras un milímetro?",
    "Mides lo que una hormiga, y ella ya lo sabe.",
-   "Tu gato te mira distinto desde hace diez segundos.",
-   "En cinco minutos vas a ser más pequeño que el aire.",
-   "¿Cuánto tardas en desaparecer si encoges a la mitad?",
    "Tu gato te acaba de confundir con un ratón.",
-   "Te estás quedando sin cuerpo.",
+   "En cinco minutos vas a ser más pequeño que el aire.",
    "Hoy te puedes ahogar en una gota.",
-   "Tienes diez segundos antes de medir la mitad."
+   "Tienes diez segundos antes de medir la mitad.",
+   "Tu gato ya es más alto que tú, y solo llevas medio minuto.",
+   "Cada diez segundos mides la mitad, y la puerta de la nevera ya te queda alta."
   ]
  },
  "musica": "misterio",
@@ -43,12 +46,12 @@
  "escenas": [
   {
    "texto": {
-    "es": "Te encoges a la mitad cada diez segundos."
+    "es": "Cada diez segundos encoges a la mitad."
    }
   },
   {
    "texto": {
-    "es": "Y tu gato ya se ha dado cuenta."
+    "es": "Y tu gato tiene hambre."
    }
   },
   {

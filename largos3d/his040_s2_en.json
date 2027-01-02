@@ -5,44 +5,36 @@
  "formato": "vertical",
  "formula": "escalera",
  "estilo": "plano",
- "titulo": "This Photo Shows Who's Coming Home Tonight",
- "descripcion": "This morning, my dad wasn't in it.\n\nFull story: {enlace_largo}\n\n#story #animation",
+ "titulo": "If You're Not in Our Photo, You Don't Come Home",
+ "descripcion": "This morning, my wife faded out.\n\nFull story: {enlace_largo}\n\n#story #animation",
  "tags": [
+  "marriage story",
   "family photo story",
-  "animated story",
-  "dad story"
+  "animated story"
  ],
- "originalidad": "La foto ensena quien vuelve a casa; no vuelve nadie porque nace la hermana.",
+ "originalidad": "La foto ensena quien vuelve a casa; esa noche no vuelve nadie porque nace el bebe.",
  "reparto": {
   "ME": {
-   "color": "#5aa0e0",
+   "color": "#2f7fd0",
    "halo": "#ff7a2e",
    "pelo": "corto",
-   "peloColor": "#8a4a20",
-   "k": 0.82
+   "peloColor": "#3a2a1e",
+   "k": 1.05
   },
-  "MOM": {
+  "WIFE": {
    "color": "#e86a9a",
    "halo": "#fff",
    "pelo": "largo",
    "peloColor": "#8a4a20",
    "barriga": true
   },
-  "MOM2": {
+  "WIFE2": {
    "color": "#e86a9a",
    "halo": "#fff",
    "pelo": "largo",
    "peloColor": "#8a4a20"
   },
-  "DAD": {
-   "color": "#3a8a5a",
-   "halo": "#fff",
-   "pelo": "corto",
-   "peloColor": "#3a2a1e",
-   "barba": "#3a2a1e",
-   "k": 1.05
-  },
-  "BRO": {
+  "SON": {
    "color": "#f0a03a",
    "halo": "#fff",
    "pelo": "cresta",
@@ -56,16 +48,7 @@
    "peloColor": "#8a4a20",
    "k": 0.42
   },
-  "DADS": {
-   "color": "#3a8a5a",
-   "halo": "#fff",
-   "pelo": "corto",
-   "peloColor": "#3a2a1e",
-   "barba": "#3a2a1e",
-   "k": 1.05,
-   "sombra": true
-  },
-  "MOMS": {
+  "WIFES": {
    "color": "#e86a9a",
    "halo": "#fff",
    "pelo": "largo",
@@ -73,7 +56,7 @@
    "barriga": true,
    "sombra": true
   },
-  "BROS": {
+  "SONS": {
    "color": "#f0a03a",
    "halo": "#fff",
    "pelo": "cresta",
@@ -82,27 +65,30 @@
    "sombra": true
   },
   "MES": {
-   "color": "#5aa0e0",
+   "color": "#2f7fd0",
    "halo": "#ff7a2e",
    "pelo": "corto",
-   "peloColor": "#8a4a20",
-   "k": 0.82,
+   "peloColor": "#3a2a1e",
+   "k": 1.05,
    "sombra": true
   }
  },
  "gancho": {
-  "formula": "cuenta atras",
-  "porque": "El padre se borra de la foto en el primer segundo: se entiende sin sonido.",
+  "formula": "regla-con-castigo",
+  "porque": "La regla y su precio caben en la primera frase, y la segunda se la hace a su mujer; se ve sin sonido porque ella parpadea en la foto.",
+  "pierde": "el marido, a su mujer",
+  "cantidad": "los que quedan en la foto",
+  "fotograma0": "la foto de familia con la mujer borrandose",
   "descartados": [
+   "The photo on our stairs shows who's coming home tonight.",
+   "My wife just disappeared from our family photo.",
+   "My wife's fading out of our photo, and she's making pancakes.",
+   "I flattened my wife's tires so she'd live.",
+   "I hid my wife's keys, because of a photo.",
    "Every morning I check the photo to see who's coming home.",
-   "My dad just disappeared from our family photo.",
-   "I flattened my dad's tires so he'd live.",
-   "If you're not in the photo, you don't come home.",
-   "I hid my dad's keys, because of a photo.",
-   "This morning there were three of us in the photo. There used to be four.",
-   "My mom's fading out of our photo, and she's making pancakes.",
-   "Our family photo's empty, and it's only noon.",
-   "I just watched myself disappear from a photo."
+   "This morning there were three of us in the photo. Now there's two.",
+   "Whoever fades from our photo doesn't come home.",
+   "I just watched my wife disappear, and she's standing right next to me."
   ]
  },
  "escenas": [
@@ -112,8 +98,14 @@
    "animo": "neutro",
    "quien": [
     {
-     "id": "DADS",
+     "id": "ME",
      "en": "padre",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "WIFES",
+     "en": "madre",
      "pose": "quieto",
      "e": "normal",
      "alfa": [
@@ -124,8 +116,8 @@
      ]
     },
     {
-     "id": "DAD",
-     "en": "padre",
+     "id": "WIFE",
+     "en": "madre",
      "pose": "saludar",
      "e": "feliz",
      "alfa": [
@@ -134,72 +126,64 @@
        1
       ],
       [
-       0.15,
+       0.25,
        1
       ],
       [
-       0.3,
+       0.4,
        0.15
       ],
       [
-       0.45,
+       0.55,
        0.9
       ],
       [
-       0.6,
+       0.75,
        0.1
       ],
       [
-       0.75,
+       0.95,
+       0.75
+      ],
+      [
+       2.2,
+       0.6
+      ],
+      [
+       2.5,
+       0.1
+      ],
+      [
+       2.7,
        0.7
       ],
       [
-       1.2,
-       0
+       3,
+       0.5
       ]
      ]
     },
     {
-     "id": "MOM",
-     "en": "madre",
-     "pose": "quieto",
-     "e": "feliz"
-    },
-    {
-     "id": "BRO",
+     "id": "SON",
      "en": "hijo",
      "pose": "quieto",
-     "e": "feliz"
-    },
-    {
-     "id": "ME",
-     "en": "yo",
-     "pose": "saludar",
      "e": "feliz"
     }
    ],
    "planos": [
     {
-     "cam": "cerca",
+     "cam": "foto",
      "giro": [
-      -8,
-      -2
-     ],
-     "zoom": [
-      1.0,
-      1.12,
-      0.4
+      -6,
+      1
      ],
      "golpes": [
-      0.15,
-      0.6
+      0.25,
+      0.75
      ]
-    },
-    {
-     "cam": "foto"
     }
    ],
-   "texto": "The photo on our stairs shows who's coming home tonight.",
+   "texto": "If you're not in our family photo, you don't come home.",
    "musica": "misterio"
   },
   {
@@ -208,8 +192,14 @@
    "animo": "neutro",
    "quien": [
     {
-     "id": "DADS",
+     "id": "ME",
      "en": "padre",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "WIFES",
+     "en": "madre",
      "pose": "quieto",
      "e": "normal",
      "alfa": [
@@ -220,34 +210,66 @@
      ]
     },
     {
-     "id": "MOM",
+     "id": "WIFE",
      "en": "madre",
-     "pose": "quieto",
-     "e": "feliz"
+     "pose": "saludar",
+     "e": "feliz",
+     "alfa": [
+      [
+       0,
+       0.5
+      ],
+      [
+       0.5,
+       0.8
+      ],
+      [
+       0.9,
+       0
+      ]
+     ]
     },
     {
-     "id": "BRO",
+     "id": "SON",
      "en": "hijo",
      "pose": "quieto",
-     "e": "feliz"
-    },
-    {
-     "id": "ME",
-     "en": "yo",
-     "pose": "saludar",
      "e": "feliz"
     }
    ],
    "planos": [
     {
-     "cam": "cerca",
-     "zoom": [
-      1,
-      1.25
+     "cam": "foto",
+     "golpes": [
+      0.5
      ]
     }
    ],
-   "texto": "This morning, my dad's not in it."
+   "texto": "And my wife just faded out."
+  },
+  {
+   "sitio": "pasillo_casa",
+   "hora": "dia",
+   "animo": "misterio",
+   "quien": [
+    {
+     "id": "WIFE",
+     "en": "centro",
+     "pose": "quieto",
+     "e": "feliz"
+    },
+    {
+     "id": "ME",
+     "en": "puerta",
+     "pose": "quieto",
+     "e": "susto"
+    }
+   ],
+   "planos": [
+    {
+     "cam": "dos:WIFE,ME"
+    }
+   ],
+   "texto": "She's eight months pregnant, and she's standing right next to me."
   },
   {
    "sitio": "pasillo_casa",
@@ -263,10 +285,10 @@
      "objeto": "llave"
     },
     {
-     "id": "DAD",
+     "id": "WIFE",
      "en": "puerta",
      "pose": "quieto",
-     "e": "serio",
+     "e": "feliz",
      "objeto": "llave",
      "mueve": [
       [
@@ -280,10 +302,10 @@
    ],
    "planos": [
     {
-     "cam": "dos:DAD,ME"
+     "cam": "dos:WIFE,ME"
     }
    ],
-   "texto": "So I hide his keys. He finds the spare.",
+   "texto": "So I hide her keys. She finds the spare.",
    "transicion": "barrido"
   },
   {
@@ -298,10 +320,10 @@
      "e": "mueca"
     },
     {
-     "id": "DAD",
+     "id": "WIFE",
      "en": "parada",
      "pose": "quieto",
-     "e": "serio",
+     "e": "feliz",
      "mueve": [
       [
        0,
@@ -324,7 +346,7 @@
      "cam": "cara:ME"
     }
    ],
-   "texto": "I let the air out of his tires. Fine, he says. I'll take the bus.",
+   "texto": "I let the air out of her tires. Fine, she says. I'll take the bus.",
    "transicion": "barrido",
    "coche": [
     900,
@@ -333,129 +355,17 @@
   },
   {
    "sitio": "retrato",
-   "hora": "dia",
-   "animo": "neutro",
-   "quien": [
-    {
-     "id": "DADS",
-     "en": "padre",
-     "pose": "quieto",
-     "e": "normal",
-     "alfa": [
-      [
-       0,
-       0.16
-      ]
-     ]
-    },
-    {
-     "id": "MOMS",
-     "en": "madre",
-     "pose": "quieto",
-     "e": "normal",
-     "alfa": [
-      [
-       0,
-       0.16
-      ]
-     ]
-    },
-    {
-     "id": "MOM",
-     "en": "madre",
-     "pose": "quieto",
-     "e": "feliz",
-     "alfa": [
-      [
-       0,
-       1
-      ],
-      [
-       0.5,
-       1
-      ],
-      [
-       0.9,
-       0.2
-      ],
-      [
-       1.1,
-       0.8
-      ],
-      [
-       1.6,
-       0
-      ]
-     ]
-    },
-    {
-     "id": "BRO",
-     "en": "hijo",
-     "pose": "quieto",
-     "e": "feliz"
-    },
-    {
-     "id": "ME",
-     "en": "yo",
-     "pose": "saludar",
-     "e": "feliz"
-    }
-   ],
-   "planos": [
-    {
-     "cam": "foto",
-     "golpes": [
-      0.5
-     ]
-    }
-   ],
-   "texto": "And when I look again, my mom's gone too.",
-   "transicion": "zoom"
-  },
-  {
-   "sitio": "pasillo_casa",
-   "hora": "dia",
-   "animo": "misterio",
-   "quien": [
-    {
-     "id": "MOM",
-     "en": "centro",
-     "pose": "quieto",
-     "e": "feliz"
-    },
-    {
-     "id": "ME",
-     "en": "puerta",
-     "pose": "quieto",
-     "e": "susto"
-    }
-   ],
-   "planos": [
-    {
-     "cam": "dos:MOM,ME"
-    }
-   ],
-   "texto": "She's eight months pregnant, and she's standing right next to me."
-  },
-  {
-   "sitio": "retrato",
    "hora": "tarde",
    "animo": "neutro",
    "quien": [
     {
-     "id": "DADS",
+     "id": "ME",
      "en": "padre",
-     "pose": "quieto",
-     "e": "normal",
-     "alfa": [
-      [
-       0,
-       0.16
-      ]
-     ]
+     "pose": "saludar",
+     "e": "feliz"
     },
     {
-     "id": "MOMS",
+     "id": "WIFES",
      "en": "madre",
      "pose": "quieto",
      "e": "normal",
@@ -467,7 +377,7 @@
      ]
     },
     {
-     "id": "BROS",
+     "id": "SONS",
      "en": "hijo",
      "pose": "quieto",
      "e": "normal",
@@ -479,7 +389,7 @@
      ]
     },
     {
-     "id": "BRO",
+     "id": "SON",
      "en": "hijo",
      "pose": "quieto",
      "e": "feliz",
@@ -505,12 +415,6 @@
        0
       ]
      ]
-    },
-    {
-     "id": "ME",
-     "en": "yo",
-     "pose": "saludar",
-     "e": "feliz"
     }
    ],
    "planos": [
@@ -521,15 +425,15 @@
      ]
     },
     {
-     "cam": "cerca",
+     "cam": "foto",
      "zoom": [
       1,
-      1.25,
+      1.15,
       2
      ]
     }
    ],
-   "texto": "At noon, my little brother goes. Now it's just me, waving, in an empty yard.",
+   "texto": "At noon, our little boy goes. Now it's just me, waving, in an empty yard.",
    "transicion": "zoom"
   },
   {
@@ -580,7 +484,7 @@
      "cam": "medio:ME"
     }
    ],
-   "texto": "Then the phone rings. It's Dad, and he's yelling. Get in the neighbor's car. Now.",
+   "texto": "Then the phone rings. It's her mother, and she's yelling. Get in the car. Now.",
    "transicion": "flash"
   },
   {
@@ -589,19 +493,7 @@
    "animo": "neutro",
    "quien": [
     {
-     "id": "DADS",
-     "en": "padre",
-     "pose": "quieto",
-     "e": "normal",
-     "alfa": [
-      [
-       0,
-       0.16
-      ]
-     ]
-    },
-    {
-     "id": "MOMS",
+     "id": "WIFES",
      "en": "madre",
      "pose": "quieto",
      "e": "normal",
@@ -613,7 +505,7 @@
      ]
     },
     {
-     "id": "BROS",
+     "id": "SONS",
      "en": "hijo",
      "pose": "quieto",
      "e": "normal",
@@ -626,7 +518,7 @@
     },
     {
      "id": "MES",
-     "en": "yo",
+     "en": "padre",
      "pose": "quieto",
      "e": "normal",
      "alfa": [
@@ -638,7 +530,7 @@
     },
     {
      "id": "ME",
-     "en": "yo",
+     "en": "padre",
      "pose": "saludar",
      "e": "feliz",
      "alfa": [
@@ -667,10 +559,10 @@
    ],
    "planos": [
     {
-     "cam": "cerca",
+     "cam": "foto",
      "zoom": [
       1,
-      1.2,
+      1.15,
       2
      ]
     }
@@ -705,16 +597,16 @@
    "animo": "triste",
    "quien": [
     {
-     "id": "DAD",
+     "id": "WIFE2",
      "en": "pie",
      "pose": "quieto",
-     "e": "triste",
+     "e": "feliz",
      "objeto": "bebe"
     }
    ],
    "planos": [
     {
-     "cam": "cara:DAD",
+     "cam": "cara:WIFE2",
      "zoom": [
       1.2,
       1.4,
@@ -722,7 +614,7 @@
      ]
     }
    ],
-   "texto": "And he's there. He's crying. And he's holding something really small.",
+   "texto": "And she's there. She's crying. And she's holding something really small.",
    "musica": "triste"
   },
   {
@@ -731,19 +623,7 @@
    "animo": "alegre",
    "quien": [
     {
-     "id": "DADS",
-     "en": "padre",
-     "pose": "quieto",
-     "e": "normal",
-     "alfa": [
-      [
-       0,
-       0.16
-      ]
-     ]
-    },
-    {
-     "id": "MOMS",
+     "id": "WIFES",
      "en": "madre",
      "pose": "quieto",
      "e": "normal",
@@ -755,7 +635,7 @@
      ]
     },
     {
-     "id": "BROS",
+     "id": "SONS",
      "en": "hijo",
      "pose": "quieto",
      "e": "normal",
@@ -768,7 +648,7 @@
     },
     {
      "id": "MES",
-     "en": "yo",
+     "en": "padre",
      "pose": "quieto",
      "e": "normal",
      "alfa": [
@@ -793,27 +673,21 @@
    "animo": "alegre",
    "quien": [
     {
-     "id": "DAD",
+     "id": "ME",
      "en": "padre",
      "pose": "saludar",
      "e": "feliz"
     },
     {
-     "id": "MOM2",
+     "id": "WIFE2",
      "en": "madre",
      "pose": "quieto",
      "e": "feliz"
     },
     {
-     "id": "BRO",
+     "id": "SON",
      "en": "hijo",
      "pose": "quieto",
-     "e": "feliz"
-    },
-    {
-     "id": "ME",
-     "en": "yo",
-     "pose": "saludar",
      "e": "feliz"
     },
     {

@@ -10,7 +10,7 @@
   "en": "DAY 100"
  },
  "titulo": {
-  "en": "He Became a Millionaire. The Bank Wants It Back (Day 100) 💸"
+  "en": "You Have a Million Dollars Until Midnight (Day 100) 💸"
  },
  "descripcion": {
   "en": "Day 100 of 100. There is a million dollars in Toni's account, and he has it until midnight.\n\nComedy fiction series. Not financial advice.\n#comedy #animation"
@@ -29,17 +29,20 @@
  "originalidad": "The finale of the series: he makes the million, gives it back, and it was his. It answers the course he sold on day two.",
  "gancho": {
   "formula": "reto",
-  "porque": "El millon esta en la pantalla y la persona que se lo lleva esta en la puerta: las dos cosas a la vez.",
+  "porque": "Un millon, un reloj y el que viene a quitarselo, los tres a la vez en la imagen; todo el mundo piensa que haria el.",
+  "pierde": "tu, un millon de dolares",
+  "cantidad": "las horas hasta medianoche",
+  "fotograma0": "tu con los billetes encima, el del banco senalandote y el reloj en 4:00:00",
   "descartados": [
-   "You are a millionaire until midnight.",
+   "There's a million dollars in your account. And a man from the bank is at your door.",
    "The bank just made a mistake, and you are rich.",
-   "One million dollars, four hours.",
-   "He did it. And somebody is knocking.",
+   "You have a million dollars. Do not touch it.",
    "A stranger just sent you a million dollars.",
    "Would you give back a million dollars?",
-   "You have a million dollars. Do not touch it.",
    "The richest four hours of your life.",
-   "Day one hundred, and the number has seven digits."
+   "Spend a million dollars before midnight, or give it back.",
+   "You have four hours to be a millionaire.",
+   "A man from the bank wants your million dollars back."
   ]
  },
  "escenas": [
@@ -49,10 +52,10 @@
     {
      "n": "toni",
      "expr": "sorpresa",
-     "pose": "normal",
-     "x": 300,
-     "y": 2330,
-     "escala": 1.85,
+     "pose": "arriba",
+     "x": 330,
+     "y": 2300,
+     "escala": 1.8,
      "sudor": true,
      "mueve": [
       [
@@ -86,7 +89,7 @@
      "mueve": [
       [
        0,
-       420,
+       60,
        0,
        6
       ],
@@ -108,45 +111,78 @@
    "objetos": [
     {
      "tipo": "dibujo",
-     "svg": "<rect x=\"-190\" y=\"-330\" width=\"380\" height=\"660\" rx=\"46\" fill=\"#25262b\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-160\" y=\"-290\" width=\"320\" height=\"580\" rx=\"24\" fill=\"#eafff3\"/><text x=\"0\" y=\"-150\" font-family=\"Arial\" font-weight=\"700\" font-size=\"44\" text-anchor=\"middle\" fill=\"#1b1b1f\">BALANCE</text><text x=\"0\" y=\"-40\" font-family=\"Arial\" font-weight=\"900\" font-size=\"52\" text-anchor=\"middle\" fill=\"#2a9d8f\">$1,000,888</text>",
-     "x": 640,
-     "y": 600,
-     "escala": 0.92,
+     "svg": "<rect x=\"-330\" y=\"-120\" width=\"660\" height=\"240\" rx=\"36\" fill=\"#14151a\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"62\" font-family=\"Arial\" font-weight=\"900\" font-size=\"168\" text-anchor=\"middle\" fill=\"#ff4d4d\">4:00:00</text>",
+     "x": 620,
+     "y": 480,
+     "escala": 1.0,
      "mueve": [
       [
        0,
+       0,
+       0,
+       -10
+      ],
+      [
+       0.15,
+       0,
+       0,
+       10
+      ],
+      [
+       0.3,
+       0,
+       0,
+       -8
+      ],
+      [
+       0.45,
+       0,
+       0,
+       6
+      ],
+      [
+       0.6,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "tipo": "dibujo",
+     "svg": "<g transform=\"translate(-250,120) rotate(-8)\"><rect x=\"-120\" y=\"-58\" width=\"240\" height=\"116\" rx=\"10\" fill=\"#6cc06a\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"0\" r=\"34\" fill=\"#dff5d8\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"20\" font-family=\"Arial\" font-weight=\"900\" font-size=\"54\" text-anchor=\"middle\" fill=\"#1b1b1f\">$</text></g><g transform=\"translate(0,130) rotate(4)\"><rect x=\"-120\" y=\"-58\" width=\"240\" height=\"116\" rx=\"10\" fill=\"#7fd07c\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"0\" r=\"34\" fill=\"#dff5d8\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"20\" font-family=\"Arial\" font-weight=\"900\" font-size=\"54\" text-anchor=\"middle\" fill=\"#1b1b1f\">$</text></g><g transform=\"translate(250,120) rotate(10)\"><rect x=\"-120\" y=\"-58\" width=\"240\" height=\"116\" rx=\"10\" fill=\"#6cc06a\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"0\" r=\"34\" fill=\"#dff5d8\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"20\" font-family=\"Arial\" font-weight=\"900\" font-size=\"54\" text-anchor=\"middle\" fill=\"#1b1b1f\">$</text></g><g transform=\"translate(-140,40) rotate(6)\"><rect x=\"-120\" y=\"-58\" width=\"240\" height=\"116\" rx=\"10\" fill=\"#7fd07c\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"0\" r=\"34\" fill=\"#dff5d8\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"20\" font-family=\"Arial\" font-weight=\"900\" font-size=\"54\" text-anchor=\"middle\" fill=\"#1b1b1f\">$</text></g><g transform=\"translate(130,36) rotate(-7)\"><rect x=\"-120\" y=\"-58\" width=\"240\" height=\"116\" rx=\"10\" fill=\"#6cc06a\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"0\" r=\"34\" fill=\"#dff5d8\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"20\" font-family=\"Arial\" font-weight=\"900\" font-size=\"54\" text-anchor=\"middle\" fill=\"#1b1b1f\">$</text></g><g transform=\"translate(0,-50) rotate(3)\"><rect x=\"-120\" y=\"-58\" width=\"240\" height=\"116\" rx=\"10\" fill=\"#7fd07c\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"0\" r=\"34\" fill=\"#dff5d8\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"0\" y=\"20\" font-family=\"Arial\" font-weight=\"900\" font-size=\"54\" text-anchor=\"middle\" fill=\"#1b1b1f\">$</text></g>",
+     "x": 360,
+     "y": 1480,
+     "escala": 1.15,
+     "mueve": [
+      [
+       0,
+       0,
        -60,
-       160,
-       -16
+       -3
       ],
       [
-       0.2,
+       0.25,
        0,
-       -20,
-       -6
+       20,
+       2
       ],
       [
-       0.4,
+       0.45,
        0,
        0,
-       -9
-      ],
-      [
-       2,
-       0,
-       -10,
-       -4
+       0
       ]
      ]
     }
    ],
    "texto": {
-    "en": "There's a million dollars in your account. And a man from the bank is at your door."
+    "en": "You have a million dollars until midnight."
    },
    "destacar": {
     "en": [
      "million",
-     "door."
+     "midnight."
     ]
    },
    "camara": {
@@ -163,11 +199,10 @@
      950
     ],
     "golpes": [
-     0.2,
-     1.7
+     0.2
     ]
    },
-   "y_sub": 1560
+   "y_sub": 1740
   },
   {
    "fondo": "lab:09-pasillo-puerta",
@@ -175,7 +210,7 @@
     {
      "n": "banquero",
      "expr": "enfadado",
-     "pose": "cruzado",
+     "pose": "señala",
      "x": 740,
      "y": 2000,
      "escala": 1.5,
@@ -190,14 +225,42 @@
      "escala": 1.45
     }
    ],
-   "objetos": [],
+   "objetos": [
+    {
+     "tipo": "dibujo",
+     "svg": "<rect x=\"-190\" y=\"-330\" width=\"380\" height=\"660\" rx=\"46\" fill=\"#25262b\" stroke=\"#1b1b1f\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-160\" y=\"-290\" width=\"320\" height=\"580\" rx=\"24\" fill=\"#eafff3\"/><text x=\"0\" y=\"-150\" font-family=\"Arial\" font-weight=\"700\" font-size=\"44\" text-anchor=\"middle\" fill=\"#1b1b1f\">BALANCE</text><text x=\"0\" y=\"-40\" font-family=\"Arial\" font-weight=\"900\" font-size=\"52\" text-anchor=\"middle\" fill=\"#2a9d8f\">$1,000,888</text>",
+     "x": 540,
+     "y": 1450,
+     "escala": 0.8,
+     "mueve": [
+      [
+       0,
+       0,
+       500,
+       -10
+      ],
+      [
+       0.25,
+       0,
+       -20,
+       3
+      ],
+      [
+       0.45,
+       0,
+       0,
+       -2
+      ]
+     ]
+    }
+   ],
    "texto": {
-    "en": "\"It's a mistake,\" says the banker. \"We need it back by midnight.\""
+    "en": "The bank sent it by mistake, and they're already at your door."
    },
    "destacar": {
     "en": [
-     "mistake,\"",
-     "midnight.\""
+     "mistake,",
+     "door."
     ]
    },
    "y_sub": 560
@@ -226,7 +289,7 @@
     }
    ],
    "texto": {
-    "en": "Day one hundred. He did it. He's a millionaire."
+    "en": "Day one hundred. Toni did it. He's a millionaire."
    },
    "destacar": {
     "en": [

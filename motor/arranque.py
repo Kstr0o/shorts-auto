@@ -5,7 +5,7 @@
 
 Una fila por guion: segundos 0 / 0,2 / 0,4 / 0,6 / 0,8 / 1. "Movimiento" = cambio medio de brillo entre imagenes cada 0,1 s
 (estudio-retencion: nuestros Shorts de noviembre y diciembre 1,5; el del golem, 80 % se quedan, 14). Avisa si es menor de 4 o si el
-fotograma 0 es oscuro. No juzga la idea: la hoja hay que mirarla, y el fotograma 0 se tiene que entender sin leer ni oir nada.
+fotograma 0 es oscuro o palido (GUION.md, apartado 2). No juzga la idea: la hoja hay que mirarla, y el fotograma 0 se tiene que entender sin leer ni oir nada.
 """
 import glob
 import json
@@ -20,7 +20,7 @@ from PIL import Image, ImageDraw
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 T = [i / 10 for i in range(11)]
-MINIMO, OSCURO = 4, 60
+MINIMO, OSCURO, PALIDO = 4, 60, 40
 
 
 def toni(vid):
@@ -57,6 +57,13 @@ def tres(vid, tmp):
     return [Image.open(f) for f in sorted(glob.glob(f'{tmp}/{vid}/t_*.jpg'))]
 
 
+def color(f):
+    """lo vivo que es el color (Hasler y Susstrunk): los fotogramas 0 de los 10 Shorts mas vistos que miramos van de 27 a 85"""
+    r, g, b = np.moveaxis(np.asarray(f, np.float32), 2, 0)
+    rg, yb = r - g, (r + g) / 2 - b
+    return np.hypot(rg.std(), yb.std()) + .3 * np.hypot(rg.mean(), yb.mean())
+
+
 def uno(vid):
     with tempfile.TemporaryDirectory() as tmp:
         F = toni(vid) if vid.startswith('ep') else lab(vid, tmp) if vid.startswith('ysi') else tres(vid, tmp)
@@ -69,10 +76,11 @@ def main():
     with ProcessPoolExecutor(3, max_tasks_per_child=1) as ex:   # un proceso por guion: los motores guardan el idioma al cargarse
         for n, (vid, F) in enumerate(zip(ids, ex.map(uno, ids))):
             g = np.stack([np.asarray(f.convert('L').resize((108, 192)), np.float32) for f in F])
-            mov, luz = np.abs(np.diff(g, axis=0)).mean(), g[0].mean()
-            avisos = [a for a, mal in ((f'casi quieto (minimo {MINIMO})', mov < MINIMO), ('fotograma 0 oscuro', luz < OSCURO)) if mal]
+            mov, luz, viv = np.abs(np.diff(g, axis=0)).mean(), g[0].mean(), color(F[0])
+            avisos = [a for a, mal in ((f'casi quieto (minimo {MINIMO})', mov < MINIMO), ('fotograma 0 oscuro', luz < OSCURO),
+                                   (f'fotograma 0 palido (minimo {PALIDO})', viv < PALIDO)) if mal]
             malos += bool(avisos)
-            print(f'{vid}: movimiento {mov:.1f}, luz {luz:.0f}', '| ' + ', '.join(avisos) if avisos else '', flush=True)
+            print(f'{vid}: movimiento {mov:.1f}, luz {luz:.0f}, color {viv:.0f}', '| ' + ', '.join(avisos) if avisos else '', flush=True)
             for k in range(6):
                 hoja.paste(F[2 * k], (k * 216, n * 384))
             ImageDraw.Draw(hoja).text((8, n * 384 + 8), f'{vid}  {mov:.1f}', fill=(255, 0, 0))
