@@ -88,7 +88,7 @@ def m(E, t, d):
 @plano((3, 1.82, 0), 'dia', CALLE + ('kevin',), 'sc', 's')
 def m(E, t, d):
     """KEVIN, en la etiqueta que flota encima de tu cabeza. Miras a la camara sin decir nada."""
-    k = sal((t - .48) / .2); s = E.gatea('s', -.9, -.05, 0, 0, 0, cab=(-4, 0)); pa = float(abs(t - .98) < .08); s.cara(parp=max(.35, pa), pena=.15, mira=0); p = E.sobre(s, .36); E.encara(E.kev, p, max(.01, .62 * k * (1 + .2 * golpe(t, .5, .2)))); c = E.c; c.depie(-1.5, .95, -20, D=(20, 10), I=(me(20, 96, en(t, .1, .35)), -14), cab=(4, -18)); c.cara(boca=.7, parp=.6); luz3(E, (-.3, 0), 1.2, .95, h=1.1); q = su(t / d); E.mira((me(3.2, 2.5, q), me(.35, .05, q), me(1.1, 1.12, q)), (0, .03, me(1.12, 1.14, q)), 24, me(-2, 1, q))
+    k = sal((t - .48) / .2); s = E.gatea('s', -.9, -.05, 0, 0, 0, cab=(-4, 0)); pa = float(abs(t - .98) < .08); s.cara(parp=max(.35, pa), pena=.15, mira=0); p = E.sobre(s, .36); E.encara(E.kev, p, max(.01, .54 * k * (1 + .2 * golpe(t, .5, .2)))); c = E.c; c.depie(-1.5, .95, -20, D=(20, 10), I=(me(20, 96, en(t, .1, .35)), -14), cab=(4, -18)); c.cara(boca=.7, parp=.6); luz3(E, (-.3, 0), 1.2, .95, h=1.1); q = su(t / d); E.mira((me(3.2, 2.5, q), me(.35, .05, q), me(1.1, 1.12, q)), (0, .03, me(1.12, 1.14, q)), 24, me(-2, 1, q))
 
 # ==================== el mercado ====================
 @plano(4, 'dia', CALLE + ('mercado', 'car9', 'car4', 'car6'), 'sfbcrk', 'sfb')
@@ -146,7 +146,7 @@ def m(E, t, d):
     noche(E, t, (-.6, 0, 1.2), 1.2, (-3.4, 2.5, 2.1)); E.encara(E.n10, es(-.6, .05, 2.38), .40 * sal((t - .55) / .18) * (1 + .25 * golpe(t, .57, .25))); q = su(t / d); E.mira(es(me(3.2, 2.9, q), me(-.3, .0, q), 1.5), es(-.7, .0, 1.58), 24, me(3, -2, q))
 def _abrazo(E, t, k=1., g=0.):
     """De rodillas, abrazados de lado: se ven las dos caras. g: giro del conjunto."""
-    w = math.sin(t * 5); a = rad(g); s, c = E.s, E.c; P = lambda x, y: (ET.x + x * math.cos(a) - y * math.sin(a), ET.y + x * math.sin(a) + y * math.cos(a)); x, y = P(.10, -.30 - .30 * (1 - k)); s.en(x, y, ET.z + .06, 48 + g); s.pose(alto=-6, musI=(6, 6), panI=-92, musD=(6, 6), panD=-92, tor=(8 + 1.5 * w, 0), braI=(70 * k, 30 * k), antI=30, braD=(80 * k, -28 * k), antD=46, cab=(4, me(0, -26, k), 22 * k)); x, y = P(-.14, .42 + .30 * (1 - k)); c.en(0, 0, 0, 0); c.depie(x, y, -34 + g, z=ET.z - .20, cu=6 + 1.5 * w, D=(64 * k, 42 * k), I=(38 * k, -22 * k), cab=(0, 14 * k, -14 * k))
+    w = math.sin(t * 5); a = rad(g); s, c = E.s, E.c; P = lambda x, y: (ET.x + x * math.cos(a) - y * math.sin(a), ET.y + x * math.sin(a) + y * math.cos(a)); x, y = P(.10, -.30 - .30 * (1 - k)); s.en(x, y, ET.z + .06, 48 + g); s.pose(alto=-6, musI=(6, 6), panI=-92, musD=(6, 6), panD=-92, tor=(8 + 1.5 * w, 0), braI=(58 * k, 30 * k), antI=26, braD=(62 * k, -28 * k), antD=40, cab=(4, me(0, -26, k), 22 * k)); x, y = P(-.14, .42 + .30 * (1 - k)); c.en(0, 0, 0, 0); c.depie(x, y, -34 + g, z=ET.z - .20, cu=6 + 1.5 * w, D=(64 * k, 42 * k), I=(38 * k, -22 * k), cab=(0, 14 * k, -14 * k))
 @plano((8, .03), 'noche', DENTRO, 'sc', 's', True)
 def m(E, t, d):
     """Y te abraza. Lloras en su hombro."""
