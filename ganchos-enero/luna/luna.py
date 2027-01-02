@@ -65,7 +65,10 @@ class Luna(olvido.Olvido):
         for y in (-3, 2):
             for z in range(3, H - 2): C.pon(-9, y, z, 'spruce_log', axis='y')
         for y in (-2, 1): C.pon(-8, y, 3, 'lantern', hanging='false', waterlogged='false')
-        v = grupo('torre'); C.malla('torrem', padre=v); tl = luce('torrel', (255, 184, 92), 2.2); cajas('torrev', [(-8.45, 0, z + .0, .1, 1.96, 1.96) for z in (6, 11)] + [(-7.6, 0, 1.5, .1, 1.96, 2.96)], [tl]).parent = v
+        v = grupo('torre'); C.malla('torrem', padre=v); ti = [luce('torrel%d' % k, c, e) for k, (c, e) in enumerate((((255, 176, 74), 1.5), ((250, 156, 56), 1.25), ((255, 196, 100), 1.7)))]
+        L = [(-8.45, (j + .5) / 4, z - 1 + (k + .5) / 4, .1, .25, .25) for z in (6, 11) for j in range(-4, 4) for k in range(8)] + [(-7.6, (j + .5) / 4, (k + .5) / 4, .1, .25, .25) for j in range(-4, 4) for k in range(12)]; cajas('torrev', L, ti, [r.choice((0, 0, 1, 2)) for _ in L]).parent = v   # luz calida a pixeles
+        L = [(-8.34, 0, z + d, .14, 2., w, 0) for z in (6, 11) for d, w in ((-.93, .14), (0, .10), (.93, .14))] + [(-8.34, d, z, .13, w, 2., 0) for z in (6, 11) for d, w in ((-.93, .14), (0, .10), (.93, .14))] + [(-7.22, 0, z, .16, 2., .16, 0) for z in (2.08, 2.92)] + [(-7.22, y, 2.5, .15, .12, .9, 0) for y in (-.94, 0, .94)] + [(-7.94, 0, z - 1.06, .30, 2.3, .14, 1) for z in (6, 11)]; tabla('torrem2', L, [la('spruce_planks'), la('stone_bricks')]).parent = v   # marcos, cruceta y alfeizar
+        bloque('torrepu', {(-8, y, z): ('oak_door', dict(facing='west', hinge=b, open='false', powered='false', half=m)) for y, b in ((-1, 'left'), (0, 'right')) for z, m in enumerate(('lower', 'upper'))}, v)
         # almenas: pretil bajo delante, que tapa los pies, y altas a los lados
         L = []
         for y in range(-4, 4): L.append((-7.3, y + .5, HT + .28, .6, 1., .56, y % 2))
@@ -135,8 +138,8 @@ class Luna(olvido.Olvido):
         """Copos que caen de lado alrededor de c."""
         r = E.nr; P = np.stack([c[0] + R[0] * (2 * ((r[:, 0] + .03 * t) % 1) - 1), c[1] + R[1] * (2 * ((r[:, 1] + .09 * t) % 1) - 1), c[2] + R[2] * (1 - 2 * ((r[:, 2] + v * t / (2 * R[2])) % 1))], 1); E.nie.pon(P, np.where(r[:, 3:] < k, .030 + .018 * r[:, :1], 0.) * np.ones(3))
     def vaho(E, t, q, k=1.):
-        """Aliento delante de la boca de q."""
-        bpy.context.view_layer.update(); p = q.j['cab'].matrix_world @ Vector((6 * Q, 0, 1.5 * Q)); E.vah.en(E.cam, t, p, (.03, .05), .22, .26, k * (.5 + .5 * math.sin(t * 5)))
+        """Aliento que sale por un lado de la boca de q, sin taparle los ojos."""
+        bpy.context.view_layer.update(); p = q.j['cab'].matrix_world @ Vector((7 * Q, 7.5 * Q, -1.5 * Q)); E.vah.en(E.cam, t, p, (.03, .04), .10, .20, k * (.5 + .5 * math.sin(t * 5)))
     def canta(E, t, p, e=1., n=7, sube=1.1, ancho=.9, vel=.42):
         """Notas que salen de p y suben balanceandose, de cara a la camara."""
         c = E.cam.location

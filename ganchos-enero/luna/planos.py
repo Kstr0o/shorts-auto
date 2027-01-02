@@ -68,7 +68,7 @@ def m(E, t, d):
 @plano(3, 'plata', ALD + ('moon', 'pan'), 'p')
 def m(E, t, d):
     """El panadero, con una mano, comiendose un pan."""
-    w = math.sin(t * 7); s = E.sujeta(t, .1, 'p', .0, braI=(186, 4), antI=0, braD=(74 + 8 * w, -18), antD=92 + 6 * w, cab=(4, 10 * math.sin(t * 2)), musI=(0, 4), musD=(0, 4), tor=(0, 4)); s.cara(boca=.3 + .3 * max(0, w), parp=.45); lleva(E, E.pan, s, 'D', (0, 20, 60), (.10, .03, .06)); E.nieve(t, T0(2), (3, 4, 4), .4); lz(E, T0(.3), 1.1); brillo(E, E.mo.location.z, .9); q = su(t / d); E.mira((PX + me(5.0, 4.5, q), me(-1.0, -.5, q), HT + 1.2), (PX, .0, HT + 1.85), 22, me(-2, 2, q))
+    w = math.sin(t * 7); s = E.sujeta(t, .1, 'p', .0, braI=(186, 4), antI=0, braD=(74 + 8 * w, -18), antD=92 + 6 * w, cab=(4, 10 * math.sin(t * 2)), musI=(0, 4), musD=(0, 4), tor=(0, 4)); s.cara(boca=.3 + .3 * max(0, w), parp=.45); lleva(E, E.pan, s, 'D', (0, 62, 60), (.16, .02, -.10)); E.pan.scale = (.85,) * 3; E.nieve(t, T0(2), (3, 4, 4), .4); lz(E, T0(.3), 1.1); brillo(E, E.mo.location.z, .9); q = su(t / d); E.mira((PX + me(5.0, 4.5, q), me(-1.0, -.5, q), HT + 1.2), (PX, .0, HT + 1.85), 22, me(-2, 2, q))
 @plano((3, 1.27, 0), 'plata', ALD + ('moon', 'silla'), 'f')
 def m(E, t, d):
     """El granjero, sentado en su silla, con la luna en las manos y los ojos cerrados."""
@@ -100,7 +100,7 @@ def m(E, t, d):
     """El panadero va a morder; el hijo le quita el pan de la mano y sale corriendo hacia la camara."""
     k = en(t, .28, .48); c = en(t, .46, d * .95); p = E.p; quieto(p, -.5, .5, -10, t, braD=(70 - 20 * k, -14), antD=88 - 30 * k, cab=(4, -24 * k)); p.cara(boca=.75 * (1 - .5 * k), susto=k); h = E.h; x = me(-1.5, -.25, en(t, 0, .3)) + 2.6 * c; y = me(-.75, -.28, en(t, 0, .3)) - .55 * c; anda(h, t * 22, 1.15) ; h.en(x, y, .06 * abs(math.sin(t * 22)), me(28, -8, c)); h.pose(musI=40 * math.sin(t * 22), musD=-40 * math.sin(t * 22), braD=(24 * math.sin(t * 22), 6), antD=40, braI=(me(20, 128, en(t, .05, .3)), -4), antI=14, tor=(14, 0), cab=(-10, 0)); h.cara(boca=.5, susto=.2)
     if t < .36: lleva(E, E.pan, p, 'D', (0, 20, 60), (.08, 0, .06))
-    else: lleva(E, E.pan, h, 'I', (0, 10, 80), (.02, 0, .08))
+    else: lleva(E, E.pan, h, 'I', (0, 24, 80), (.02, .10, .26))
     E.pan.scale = (1.15,) * 3; lz(E, (0, 0, 0), .95, 1., 1.1); q = su(t / d); E.mira((me(4.6, 4.4, q), me(.9, .3, q), 1.05), (0, me(.1, -.15, q), 1.05), 22, me(3, -3, q))
 def _escala(E, t, k0, v, f=12.): k = k0 + v * t; return (R3.x + .8, R3.y + k, R3.z + k + .74 + .07 * abs(math.sin(t * f)))
 @plano((6, 1.81, 0), 'cuarto', ('escalera', 'pan'), 'h')
@@ -147,7 +147,7 @@ def m(E, t, d):
 @plano((8, 2.1, 0), 'plata', TOP, 's')
 def m(E, t, d):
     """«¡No!» La cara del padre, enorme."""
-    k = en(t, .0, .16); s = E.sujeta(t, 2.2, cab=(10 * k, -14)); s.cara(enfado=1, susto=.3, boca=1.15 * k * (1 - .5 * en(t, d * .6, d))); E.vaho(t, s, 1.5); E.nieve(t, T0(1.8), (1.6, 1.6, 1.4), .5); lz(E, T0(.9), .6, .7, 1.2); brillo(E, E.mo.location.z, .5); q = sal(t / .3); E.mira((PX + me(2.6, 1.55, q), -.35, HT + me(1.6, 1.55, q)), (PX, -.02, HT + 1.96), 25, 5 + 2 * math.sin(t * 40) * (1 - q))
+    k = en(t, .0, .16); s = E.sujeta(t, 2.2, cab=(10 * k, -14)); s.cara(enfado=1, susto=.3, boca=1.15 * k * (1 - .5 * en(t, d * .6, d))); E.vaho(t, s, 1.5); E.nieve(t, (PX - 1.1, 0, HT + 1.8), (.9, 1.6, 1.4), .5); lz(E, T0(.9), .6, .7, 1.2); brillo(E, E.mo.location.z, .5); q = sal(t / .3); E.mira((PX + me(2.6, 1.55, q), -.35, HT + me(1.6, 1.55, q)), (PX, -.02, HT + 1.96), 25, 5 + 2 * math.sin(t * 40) * (1 - q))
 @plano(9, 'plata', ALD + ('moon',) + ('pan',), 'h')
 def m(E, t, d):
     """El hijo, con el pan contra el pecho. Baja los ojos."""
@@ -368,7 +368,7 @@ def m(E, t, d):
 def _tres(E, t):
     u = math.sin(t * 1.6); E.mo.location = (PX - 5.5, .6 * math.sin(t * .7), HT + 3.3 + .25 * u); E.mo.rotation_euler = (rad(4 * math.sin(t * .8)), rad(3 * u), rad(8 * math.sin(t * .5))); w = math.sin(t * 5)
     for i, (n, y) in enumerate((('s', -.92), ('h', .0), ('m', .92))): s = E.gente[n]; b = E.fue[n][0] if n != 'h' else .66; s.en(-7.15, y, HT + .56 - .75 * b + .1 * b, 0); s.pose(musI=(84, 4), panI=-70 - 16 * math.sin(t * 4 + i), musD=(84, 4), panD=-70 + 16 * math.sin(t * 4 + i), tor=(-3, 0), cab=(-2, (18, 24 * math.sin(t * 1.5), -18)[i]), braI=(40, 6), antI=40, braD=(40, 6), antD=40)
-    E.h.pose(musI=(84, 4), panI=-70 + 14 * w, musD=(84, 4), panD=-70 - 14 * w, braI=(70, -22), antI=92, braD=(70, -22), antD=92, cab=(6, 0)); E.h.cara(boca=.25 + .35 * max(0, math.sin(t * 9))); E.s.cara(boca=.3, parp=.15); E.m.cara(boca=.35); bpy.context.view_layer.update(); E.pan.location = E.h.j['cab'].matrix_world @ Vector((6.5 * Q, 0, .6 * Q)); E.pan.rotation_euler = (0, 0, rad(90))
+    E.h.pose(musI=(84, 4), panI=-70 + 14 * w, musD=(84, 4), panD=-70 - 14 * w, braI=(70, -22), antI=92, braD=(70, -22), antD=92, cab=(6, 0)); E.h.cara(boca=.25 + .35 * max(0, math.sin(t * 9))); E.s.cara(boca=.3, parp=.15); E.m.cara(boca=.35); bpy.context.view_layer.update(); E.pan.location = E.h.j['cab'].matrix_world @ Vector((6.2 * Q, 0, (-2.2 + 1.4 * max(0, w)) * Q)); E.pan.rotation_euler = (0, rad(66), rad(90)); E.pan.scale = (.8,) * 3
 @plano(29, 'plata', ALD + ('moon', 'pan'), 'mhs')
 def m(E, t, d):
     """Los tres, sentados en el pretil de la torre, comiendo pan. La luna flota sola detras."""
@@ -392,7 +392,7 @@ def m(E, t, d):
 @plano((31, .49, 0), 'dia', ALD + ('sun', 'pan'), 'p')
 def m(E, t, d):
     """Lo alto de la torre, como al principio: el panadero cuelga del sol con una mano y se come un pan. Sus pies no tocan el suelo."""
-    w = math.sin(t * 7); k = .5 - .5 * math.cos(t * 3.4); s = E.sujeta(t, .15, 'p', .42, E.so, .55 * k, braI=(186, 2), antI=0, braD=(74 + 8 * w, -18), antD=92 + 6 * w, cab=(4, 10 * math.sin(t * 2)), musI=(16 * math.sin(t * 4), 6), musD=(-16 * math.sin(t * 4), 6)); s.raiz.rotation_euler.x = rad(5 * math.sin(t * 3)); s.cara(boca=.3 + .3 * max(0, w), parp=.45); lleva(E, E.pan, s, 'D', (0, 20, 60), (.10, .03, .06)); lz(E, T0(.3), 1.3, 1., 1.3, (255, 236, 180), (200, 220, 255), (255, 230, 170)); foco(E.k4, (MX + 1.9, 0, E.so.location.z - .03), (MX + 2.2, 0, HT), 160, (255, 214, 120), 2.6); q = su(t / d); E.mira((me(-1.2, -.5, q), me(.7, 1.4, q), HT + me(1.9, 1.7, q)), (PX, .0, HT + me(2.75, 3.1, q)), me(20.5, 19, q), me(2, -2, q))
+    w = math.sin(t * 7); k = .5 - .5 * math.cos(t * 3.4); s = E.sujeta(t, .15, 'p', .42, E.so, .55 * k, braI=(186, 2), antI=0, braD=(74 + 8 * w, -18), antD=92 + 6 * w, cab=(4, 10 * math.sin(t * 2)), musI=(16 * math.sin(t * 4), 6), musD=(-16 * math.sin(t * 4), 6)); s.raiz.rotation_euler.x = rad(5 * math.sin(t * 3)); s.cara(boca=.3 + .3 * max(0, w), parp=.45); lleva(E, E.pan, s, 'D', (0, 62, 60), (.16, .02, -.10)); E.pan.scale = (.85,) * 3; lz(E, T0(.3), 1.3, 1., 1.3, (255, 236, 180), (200, 220, 255), (255, 230, 170)); foco(E.k4, (MX + 1.9, 0, E.so.location.z - .03), (MX + 2.2, 0, HT), 160, (255, 214, 120), 2.6); q = su(t / d); E.mira((me(-1.2, -.5, q), me(.7, 1.4, q), HT + me(1.9, 1.7, q)), (PX, .0, HT + me(2.75, 3.1, q)), me(20.5, 19, q), me(2, -2, q))
 
 
 cortes = lambda T: comun.cortes(T, ENTRA, .5)
