@@ -29,7 +29,7 @@ BL, AM, RO = (1., 1., 1.), (1 / 3, 1., 1.), (1 / 3, 1 / 3, 1.)      # colores de
 _ttf = os.path.join(os.environ.get('HISTORIA') or os.path.dirname(os.path.abspath(__file__)), 'letra.ttf'); FU = None
 if os.path.exists(_ttf): from PIL import Image, ImageDraw, ImageFont; FU = ImageFont.truetype(_ttf, 88)
 AMS = (.05, .84, 1.) if FU else AM
-E_ = 11; gr = []; ancho = (lambda ps: FU.getlength(' '.join(ps).upper())) if FU else lambda ps: sum(glifo(c).shape[1] for c in ' '.join(ps)) * E_
+E_ = 11; gr = []; ancho = (lambda ps: FU.getlength(' '.join(ps))) if FU else lambda ps: sum(glifo(c).shape[1] for c in ' '.join(ps)) * E_
 for k, (i, f, p, fr) in enumerate(PAL):
     u = gr[-1] if gr else None
     if u and u['fr'] == fr and len(u['p']) < 3 and ancho([q[2] for q in u['p']] + [p]) < 960 and u['p'][-1][2][-1] not in '.,?!' and i - u['p'][-1][1] < .45: u['p'].append((i, f, p))
@@ -49,7 +49,7 @@ def subtitulo(im, t):
     for k, g in enumerate(gr):
         if g['i'] <= t < g['f']:
             j = max([n for n, q in enumerate(g['p']) if q[0] - .04 <= t] or [0])
-            if (k, j) not in _l: _l[(k, j)] = linea_sub([(q[2].upper() + (' ' if n < len(g['p']) - 1 else ''), AMS if n == j else BL) for n, q in enumerate(g['p'])])
+            if (k, j) not in _l: _l[(k, j)] = linea_sub([(q[2] + (' ' if n < len(g['p']) - 1 else ''), AMS if n == j else BL) for n, q in enumerate(g['p'])])
             u = min(1, (t - g['i']) / .10); pega(im, _l[(k, j)], W / 2, H * globals().get('ALTO', {}).get(next((n for n, a, b in C if a / FPS <= t < b / FPS), ''), .715), 1., .82 + .18 * (1 + 1.6 * (u - 1) ** 3 + .6 * (u - 1) ** 2) if u < 1 else 1.); return
 # lo propio de cada historia: NUM numeros grandes, FL destellos, LOGROS avisos, HONDO planos bajo el agua, SUAVE planos con menos resplandor, ACERCA segundos de zoom del gancho, CORTES {plano: cambios de encuadre}, ALTO {plano: altura del subtitulo}, EXTRA(imagen, plano, segundo del plano, segundo) dibuja lo demas
 exec(compile(open(os.path.join(os.environ.get('HISTORIA') or os.path.dirname(os.path.abspath(__file__)), 'estilo.py'), encoding='utf-8').read(), 'estilo.py', 'exec'))

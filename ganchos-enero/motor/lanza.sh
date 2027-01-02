@@ -3,7 +3,7 @@
 # Se para solo si hay un juego abierto o existe PARAR.txt en esta carpeta.
 cd "$(dirname "$0")"; W="$(cygpath -m "$PWD")"; R="$(cygpath -m "$PWD/../..")"; L=render_$3.log; FF="$R/herramientas/wangp/app/ffmpeg_bins/ffmpeg.exe"; BL="$R/prueba-blender/blender-5.3.1-windows-x64/blender.exe"; mkdir -p clips
 export RELIEVE=1 VIDA=1      # relieve de las texturas y capa de acabado (vida.py)
-juego() { local v; v=$(reg.exe query 'HKCU\Software\Valve\Steam' //v RunningAppID 2>/dev/null | grep REG_DWORD | tr -d '\r'); [ -n "$v" ] && ! echo "$v" | grep -qE '0x0\s*$' && return 0; tasklist.exe 2>/dev/null | grep -qiE '^(RobloxPlayerBeta|FortniteClient|GTA5|GTAV|GTA6|VALORANT|Minecraft\.Windows|javaw)'; }
+juego() { local v; v=$(reg.exe query 'HKCU\Software\Valve\Steam' //v RunningAppID 2>/dev/null | grep REG_DWORD | tr -d '\r'); [ -n "$v" ] && ! echo "$v" | grep -qE '0x0\s*$' && return 0; tasklist.exe 2>/dev/null | grep -qiE '^(RobloxPlayerBeta|RocketLeague|FortniteClient|GTA5|GTAV|GTA6|VALORANT|Minecraft\.Windows|javaw)'; }
 para() { [ -f PARAR.txt ] || juego; }
 echo "$(date +%H:%M:%S) INICIO $3 $2" >> $L
 for p in $2; do n=0

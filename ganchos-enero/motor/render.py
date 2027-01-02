@@ -28,7 +28,7 @@ except Exception: pass
 ext = 'png' if A.png else 'webp'; r.image_settings.file_format = ext.upper(); r.image_settings.quality = 97; r.image_settings.compression = 30   # webp: ocupa unas 6 veces menos que png
 sel = [p for p in A.planos.split(',') if p]
 V = None
-if os.environ.get('VIDA') == '1': import vida; V = vida.Vida(E)         # caras, rebote, polvo, pulso de camara, estela y grano fino, encima de cualquier historia
+if os.environ.get('VIDA') == '1': import vida; V = vida.Vida(E, grano=False)         # caras, rebote, polvo, pulso de camara, y estela, encima de cualquier historia
 for n, f0, f1 in C:
     if sel and n not in sel: continue
     clip = os.path.join(A.salida, n + '.mp4')
