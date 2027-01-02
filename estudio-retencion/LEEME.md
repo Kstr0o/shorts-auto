@@ -3,7 +3,7 @@
 `curvas.json`: 256 Shorts de 6 canales (100+ vistas, hasta 180 s) con vistas, vistas que se quedan, % visto y la curva de retencion en 100 puntos.
 Se rehace con el workflow "Estudio de retencion (solo lectura)" (`curvas.py`).
 
-- **Se quedan para mirar** = `engagedViews / views` (a menos de 4 puntos de lo que dice Studio, con una excepcion de 9).
+- **Se quedan para mirar** = `engagedViews / views` (se queda corto cuando la gente lo ve mas de una vez; mejor `E / (V - E * (c0 - 1))`, con `c0` = primer punto de la curva. Es una estimacion: manda el "Vistos frente a deslizados" de Studio).
 - **% visto** = `averageViewPercentage`. Es la media de la curva.
 - La curva empieza por encima de 1 porque quien llega al final lo vuelve a empezar: inicio y final van juntos (0,92). Por eso subir los que llegan al final cuenta doble.
 

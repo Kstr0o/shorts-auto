@@ -23,10 +23,10 @@ def canal(c):
     if not isinstance(m, list): return c, m
     m = {x['video']: x for x in m if x['views'] >= 100 and x['video'] in vs and e.segundos(vs[x['video']]['duracion']) <= 180}
     def uno(i):
-        r = q(metrics='audienceWatchRatio,relativeRetentionPerformance,startedWatching,stoppedWatching', dimensions='elapsedVideoTimeRatio', filters=f'video=={i}')
+        r = q(metrics='audienceWatchRatio,relativeRetentionPerformance', dimensions='elapsedVideoTimeRatio', filters=f'video=={i}')
         v = vs[i]
         return i, {'titulo': v['titulo'], 'publicado': v['publicado'], 'dur': e.segundos(v['duracion']), **m[i],
-                   'curva': [[x['elapsedVideoTimeRatio'], round(x['audienceWatchRatio'], 4), x.get('relativeRetentionPerformance'), x.get('startedWatching'), x.get('stoppedWatching')] for x in r]
+                   'curva': [[x['elapsedVideoTimeRatio'], round(x['audienceWatchRatio'], 4), x.get('relativeRetentionPerformance')] for x in r]
                    if isinstance(r, list) else r}
     with ThreadPoolExecutor(3) as p: return c, dict(p.map(uno, m))
 
