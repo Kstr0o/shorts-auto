@@ -27,8 +27,8 @@ class Risa(olvido.Olvido):
             E.mof[k] = [cajas('mof%s%d' % (k, i), [(0, 0, 0, 3.4 * Q, 2.2 * Q, 3. * Q)], [mo]) for i in (0, 1)]
             for o, sg in zip(E.mof[k], (-1, 1)): o.parent = E.gente[k].j['cab']; o.location = (2.9 * Q, sg * 4. * Q, 1.7 * Q)
         # JA JA: letras que salen de la boca
-        E.ja = []; am, ne = luce('jaj', (255, 226, 70), 1.8), mc.liso('jajn', (24, 18, 16), .9)
-        for k in range(14): v = vacio('ja%d' % k); o = letras('jal%d' % k, 'HA', .05, (255, 226, 70), v); o.data.materials[0] = am; w = letras('jas%d' % k, 'HA', .05, (24, 18, 16), v); w.data.materials[0] = ne; w.location = (-.012, .026, -.03); G['ja%d' % k] = v; E.ja.append(v)
+        E.ja = []; am, ne = mc.liso('jaj', (255, 206, 40), .45, .55), mc.liso('jajn', (24, 18, 16), .9)
+        for k in range(14): v = vacio('ja%d' % k); o = letras('jal%d' % k, 'HA', .05, (255, 226, 70), v); o.data.materials[0] = am; q = o.modifiers.new('g', 'SOLIDIFY'); q.thickness, q.offset = .055, -1; w = letras('jas%d' % k, 'HA', .05, (24, 18, 16), v); w.data.materials[0] = ne; w.location = (-.066, .026, -.03); G['ja%d' % k] = v; E.ja.append(v)
         # el pez, el barril, la tarta, el cartel y la cuerda
         E.pez = vacio('pez'); item('pezm', 'item/salmon', E.pez, .95, (8, 8), 0); G['pez'] = E.pez
         for n, ab in (('barril', 'false'), ('barrilab', 'true')): v = grupo(n); bloque(n + 'm', {(0, 0, 0): ('barrel', dict(facing='up', open=ab))}, v, (-.5, -.5, 0))
@@ -42,8 +42,8 @@ class Risa(olvido.Olvido):
         v = grupo('cuerda'); E.cue = cajas('cuerdam', [(.012 * math.sin(k * 1.7), .012 * math.cos(k * 1.7), -.1 * k - .05, .05, .05, .11) for k in range(60)], [mc.liso('cu0', (206, 168, 104), .95), mc.liso('cu1', (170, 132, 78), .95)], [k % 2 for k in range(60)]); E.cue.parent = v
         # el prado con el pozo de la mina
         C = mc.Mundo(); pi = lambda: r.choice(('stone',) * 7 + ('cobblestone', 'andesite', 'coal_ore', 'iron_ore'))
-        for x in range(-15, 13):
-            for y in range(-13, 14):
+        for x in range(-58, 13):
+            for y in range(-34, 35):
                 if abs(x) <= 1 and abs(y) <= 1: continue
                 C.pon(x, y, -1, 'grass_block', snowy='false'); C.pon(x, y, -2, 'dirt')
         for z in range(FONDO, 0):
@@ -52,8 +52,12 @@ class Risa(olvido.Olvido):
                     if max(abs(x), abs(y)) == 2 and z < -1: C.pon(x, y, z, 'dirt' if z > -4 else pi())
         [C.pon(x, y, FONDO - 1, 'gravel' if r.random() < .4 else 'stone') for x in range(-2, 3) for y in range(-2, 3)]
         for x, y, h in ((-11, -7, 5), (-12, 3, 6), (-8, 9, 5), (-9, -11, 6), (-14, -2, 5), (-6, -12, 5), (-13, 10, 6), (-10, 6, 4), (3, 11, 5), (4, -11, 5)): mundo.roble(C, x, y, 0, h, r, 'oak_leaves', 'oak_log')
-        for k in range(60):
-            x, y = r.randrange(-12, 10), r.randrange(-11, 12)
+        ar = []
+        for k in range(260):                                                     # el bosque del fondo: el prado ya no acaba en blanco
+            x, y = r.randrange(-56, -16), r.randrange(-32, 33)
+            if all(math.hypot(x - a, y - b) > 3.6 for a, b in ar): ar.append((x, y)); mundo.roble(C, x, y, 0, r.randint(5, 9), r, *(('birch_leaves', 'birch_log') if r.random() < .2 else ('oak_leaves', 'oak_log')))
+        for k in range(240):
+            x, y = r.randrange(-24, 10), r.randrange(-11, 12)
             if max(abs(x), abs(y)) > 2 and (x, y, 0) not in C.b: C.pon(x, y, 0, r.choice(('short_grass', 'short_grass', 'poppy', 'dandelion', 'oxeye_daisy')))
         v = grupo('prado', Z); C.malla('pradom', padre=v).location = (-.5, -.5, 0)
         v = grupo('brocal', Z); tabla('brocalm', [(x, y, .55, .24, .24, 1.1, 1) for x in (-1.7, 1.7) for y in (-1.7, 1.7)] + [(0, y, .95, 3.4, .14, .16, 0) for y in (-1.7, 1.7)] + [(-1.7, 0, .95, .14, 3.4, .16, 0)], [la('oak_planks'), la('spruce_log')]).parent = v
