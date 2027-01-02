@@ -255,6 +255,11 @@ def guardar(carpeta, E, md):
 
 def barrer(carpeta):
     E = cargar(carpeta)
+    # el cron de GitHub llega hasta 8 h tarde y puede caer despues de uno lanzado a mano: el 1/1/2027 fueron 8.083 unidades
+    dia_cuota = (AHORA - dt.timedelta(hours=8)).date().isoformat()  # la cuota se repone a las 08:00 UTC
+    if E.get('barrido') == dia_cuota:
+        return print('el barrido de hoy ya esta hecho')
+    E['barrido'] = dia_cuota
     vistos, lista = barrido(), populares()
     F = fichas(vistos + lista + list(E['canales']))
     # de la lista por paises, solo canales jovenes que ya puedan tener 3 Shorts de 1 M: son miles y mirar cada uno cuesta 2 unidades
@@ -268,7 +273,9 @@ def barrer(carpeta):
     vivos = sorted((c for c in E['canales'] if ultimo[c] >= (HOY - dt.timedelta(days=60)).isoformat()), key=ultimo.get, reverse=True)
     print('de la busqueda y las listas:', len(set(vistos)), '| conocidos:', len(vivos))
     mirar = [c for c in dict.fromkeys([d['id'] for d in despegues(E)] + vistos + vivos) if c in F and F[c]['subs'] <= CFG['max_subs']][:CFG['max_canales']]
-    nuevos = cortos(mirar, set(E['canales']))
+    # los ya conocidos, un dia si y otro no: las 10.000 unidades del dia son de todos los canales
+    hoy = [c for c in mirar if c not in E['canales'] or (ord(c[-2]) + HOY.toordinal()) % 2]
+    nuevos = cortos(hoy, set(E['canales']))
     E['canales'] = {c: F[c] for c in mirar}
     limite = (HOY - dt.timedelta(days=90)).isoformat()
     E['videos'] = {i: v for i, v in {**E['videos'], **nuevos}.items() if v[1] >= limite and (v[0] in E['canales'] or v[2] >= MILLON)}  # los exitos se guardan siempre: cuentan para los formatos
