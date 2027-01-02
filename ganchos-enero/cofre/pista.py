@@ -37,5 +37,5 @@ ev('p19', .0, 'random_door_open', 1, .28, 0, 1.8, sale=.4); grave('p19', .1, 48,
 def seguida(s0, L, baja=-7):
     """Una sola cancion de principio a fin, sin cortes: entera en los tramos L y mas bajita en el resto."""
     x = lee(A.musica, s0, TOT); t = np.arange(len(x)) / SR; e = np.where(np.any([(t >= a) & (t < b) for a, b in L], 0), 0., baja); w = np.hanning(int(.24 * SR)); e = np.convolve(np.pad(e, len(w), 'edge'), w / w.sum(), 'same')[len(w):-len(w)]; pon(0, x * 10 ** (e / 20)[:, None], 0, bus=MU)
-seguida(3.0, [(0, P['p03'][0] + .5), (P['p06'][0], P['p07'][0]), (P['p09'][0], P['p14'][0] + .36), (P['p19'][0], TOT)])
+seguida(0, [(0, P['p03'][0] + .5), (P['p06'][0], P['p07'][0]), (P['p09'][0], P['p14'][0] + .36), (P['p19'][0], TOT)])
 FIN = P['p19'][0]
