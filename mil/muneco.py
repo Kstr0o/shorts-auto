@@ -115,7 +115,8 @@ def muneco(tipo, pose=None, gesto=None, est='remolino', det=1., extra=()):
     cu = Rt @ V(0, 0, h*.99 + T['cuello']) + cad; Rc = Rt @ rot(*Q['cab']); cc = Rc @ V(0, 0, H[2]*.93) + cu
     if T['cuello'] > 0 or tipo == 'papa': O.append(tubo([Rt @ V(0, 0, h*.88) + cad, cc - Rc @ V(0, 0, H[2]*.6)], [T['r_br']*1.35]*2, n(12)) + ('piel',))
     q, F = elipsoide(H, p, n(40)); X = [(q, F, 'piel')]
-    for s in (-1, 1): q7, F7 = elipsoide((H[0]*.13, H[1]*.22, H[2]*.24), 2.2, n(14)); X.append((q7 + V(s*H[0]*1.02, H[1]*.05, -H[2]*.08), F7, 'piel'))
+    oj = T.get('oreja', 1.)
+    for s in (-1, 1): q7, F7 = elipsoide((H[0]*.13*oj, H[1]*.22*oj, H[2]*.24*oj), 2.2, n(14)); X.append((q7 + V(s*H[0]*1.02, H[1]*.05, -H[2]*.08), F7, 'piel'))
     X += cara(H, p, c, T, det); X += [(P, F, 'pelo') for P, F in pelo(tipo, H, p, est, det)]
     if tipo == 'papa': t = np.linspace(-1, 1, 13); zb = -.335 - .16*np.abs(t)**1.6 + c['abre']*.02; xb = t*.50; y = -(np.clip(1 - np.abs(xb)**p - np.abs(zb)**p, .05, 1))**(1/p)*1.06; X.append(tubo(np.stack([xb*H[0], y*H[1], zb*H[2]], 1), H[2]*(.035 + .115*(1 - np.abs(t)**2.2)), n(10)) + ('pelo',))
     if 'gafas' in extra: d = lambda x: elipsoide((H[0]*.36, H[1]*.09, H[2]*.27), 3., n(18)); X += [(d(0)[0] @ rot(0, s*-16).T + V(s*H[0]*.40, -H[1]*1.04, H[2]*.03), d(0)[1], 'negro') for s in (-1, 1)] + [tubo([V(-H[0]*.12, -H[1]*1.10, H[2]*.10), V(H[0]*.12, -H[1]*1.10, H[2]*.10)], [.012]*2, 8) + ('negro',)]
